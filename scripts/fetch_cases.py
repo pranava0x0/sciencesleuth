@@ -86,6 +86,9 @@ def dc_deep():
     row=next(r for r in json.loads(p.read_text())['results'] if r['contractNumber']=='CW107849' and r['currentOptionPeriod']=='Base Period')
     p=save('dc-laser-contract-detail.json','https://contracts.ocp.dc.gov/api/contracts/details?id='+urllib.parse.quote(row['id']))
     for i,d in enumerate(json.loads(p.read_text())['documents']):save('dc-laser-2023-%d.pdf'%i,'https://contracts.ocp.dc.gov/contracts/attachments/'+urllib.parse.quote(d['id'],safe=''))
+    for po in ['PO'+str(i) for i in range(668159,668169)]+['PO688517','PO688518']:
+        save('dc-payments-'+po+'.json','https://contracts.ocp.dc.gov/api/payments/search',{'FilterBy':[{'name':'PONumber','value':po}],'OrderBy':[]})
+    save('dc-pointe-all-payments.json','https://contracts.ocp.dc.gov/api/payments/search',{'FilterBy':[{'name':'Supplier','value':'7 POINTE PLANNING, INC.'}],'OrderBy':[]})
     save('dc-2019-detail.pdf','https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20January%2015%202019.REV__0.pdf')
 
 if __name__=='__main__':globals()[sys.argv[1]]()

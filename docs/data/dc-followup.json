@@ -64,6 +64,30 @@
     "dc-vendors-all.json": "93ff06671f9b6629ce979a5e74cebc219a970f480875273f345963fc7cf6d46b",
     "dc-laser-2023-0.pdf": "73f3c7cb4d88a350bc2e7f7310d502640532cfc6efffbc2e7e7ba57f8c2347a4",
     "dc-laser-2023-1.pdf": "0edcd2bf7012dd780051451b316253a14456bfffbc976a8971709c943a06c385",
-    "dc-2019-detail.pdf": "90b90d06d60eb4c75304e93b18590cf15fa481201fced2d2408739529b9efb16"
+    "dc-2019-detail.pdf": "90b90d06d60eb4c75304e93b18590cf15fa481201fced2d2408739529b9efb16",
+    "dc-pointe-all-payments.json": "509d8646f23e1da1ab41d66c3cbc675250defbe0b55d6824842d7195f7aeddcb"
+  },
+  "payment_checks": {
+    "laser_voucher_total": "89997.66",
+    "laser_matching_orders": 9,
+    "laser_no_result": "PO668160",
+    "dunbar_voucher_total": "19986.65",
+    "reconciled_payment": [
+      {
+        "poNumber": "PO684680",
+        "voucherNumber": "VOM80738",
+        "paymentDate": "11/21/2023",
+        "paymentAmount": "$10,597.10",
+        "voucherAmount": "$611.90"
+      },
+      {
+        "poNumber": "PO688518",
+        "voucherNumber": "VOM87691",
+        "paymentDate": "11/21/2023",
+        "paymentAmount": "$10,597.10",
+        "voucherAmount": "$9,985.20"
+      }
+    ],
+    "interpretation": "The $10,597.10 payment covers $9,985.20 and $611.90 on different orders. No excess remains. An empty search does not establish nonpayment."
   }
 }
