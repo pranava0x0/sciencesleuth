@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18T18:30:46.998003-05:00",
+  "updated_at": "2026-12-18T18:35:14.124184-05:00",
   "timezone": "America/New_York",
   "scope": "All report records returned by paginated live OIG catalogs and DC Auditor report API; machine acquisition and text coverage only.",
   "counts": {
     "catalog_entries": 1236,
-    "catalog_entries_with_downloaded_documents": 1232,
-    "downloaded_document_links": 1258,
-    "distinct_downloaded_document_urls": 1255,
-    "distinct_pdf_sha256": 1240,
-    "pdf_pages_by_unique_hash": 40199,
-    "native_text_pages_by_unique_hash": 31082,
-    "ocr_attempted_pages_by_unique_hash": 954,
-    "low_native_text_pages_remaining_by_unique_hash": 8163,
+    "catalog_entries_with_downloaded_documents": 1233,
+    "downloaded_document_links": 1259,
+    "distinct_downloaded_document_urls": 1256,
+    "distinct_pdf_sha256": 1241,
+    "pdf_pages_by_unique_hash": 40231,
+    "native_text_pages_by_unique_hash": 31114,
+    "ocr_attempted_pages_by_unique_hash": 1003,
+    "low_native_text_pages_remaining_by_unique_hash": 8114,
     "catalog_entries_with_document_gaps": 30,
-    "catalog_entries_without_downloaded_documents": 4,
+    "catalog_entries_without_downloaded_documents": 3,
     "invalid_catalog_dates": 1,
     "manually_reviewed_entries_asserted": 0
   },
@@ -22409,8 +22409,21 @@
       "date_basis": "OIG catalog date",
       "invalid_date": false,
       "official_url": "https://www.oig.dc.gov/sites/default/files/Reports/DC%20Lottery%20and%20Charitable%20Games%20Control%20Board%20-%20Financial%20Statements%20and%20Management%E2%80%99s%20Discussion%20and%20Analysis%20%28With%20Independent%20Auditor%E2%80%99s%20Report%20Thereon%29%20-%20Fiscal%20Years%20Ended%20September%2030%2C%202014%2C%20and%202013%29.pdf",
-      "acquisition_status": "document downloads failed",
-      "documents": [],
+      "acquisition_status": "downloaded with gaps",
+      "documents": [
+        {
+          "url": "https://dclottery.com/sites/default/files/2020-10/DC-Lottery-2014-FS-FINAL-1-30-15wcf-TC.pdf",
+          "sha256": "c6c2ce7cda560e204d7ac02542b3b3b8d77341a7dca2ead5d9e7a998cc67c5b2",
+          "bytes": 529482,
+          "pages": 32,
+          "native_text_pages": 32,
+          "source_note": "Alternative official DC Lottery copy with matching agency and fiscal years; original OIG attachment remains unavailable and exact byte identity cannot be established.",
+          "ocr_attempted_pages": 0,
+          "ocr_pages_with_nonempty_text": 0,
+          "low_native_text_pages_remaining": 0,
+          "text_coverage_status": "native and OCR processed"
+        }
+      ],
       "manual_review_status": "Not established; machine indexed",
       "title_years": [
         2013,
@@ -34370,9 +34383,9 @@
           "bytes": 1761329,
           "pages": 43,
           "native_text_pages": 0,
-          "ocr_attempted_pages": 0,
-          "ocr_pages_with_nonempty_text": 0,
-          "low_native_text_pages_remaining": 43,
+          "ocr_attempted_pages": 24,
+          "ocr_pages_with_nonempty_text": 24,
+          "low_native_text_pages_remaining": 19,
           "text_coverage_status": "native processed; OCR pending"
         }
       ],
@@ -39276,9 +39289,9 @@
           "bytes": 3204708,
           "pages": 75,
           "native_text_pages": 0,
-          "ocr_attempted_pages": 40,
-          "ocr_pages_with_nonempty_text": 40,
-          "low_native_text_pages_remaining": 35,
+          "ocr_attempted_pages": 65,
+          "ocr_pages_with_nonempty_text": 65,
+          "low_native_text_pages_remaining": 10,
           "text_coverage_status": "native processed; OCR pending"
         }
       ],

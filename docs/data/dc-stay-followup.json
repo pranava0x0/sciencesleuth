@@ -1,0 +1,274 @@
+{
+  "updated_at": "2026-12-18T23:42:49.438049+00:00",
+  "scope": "Aggregate historical audit findings and reported responses through the FY 2025 Single Audit, published August 24, 2026; no payment-level recovery ledger obtained.",
+  "reproduce": "python3 scripts/environment_stay_dc.py (add --fetch to reacquire official PDFs with verified TLS)",
+  "sources": [
+    {
+      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20FS%202021.pdf",
+      "file": "data/raw/new/history/astra-depth/dc-single-audit-2021.pdf",
+      "sha256": "98070eed0857008cda7f234e73957c85b0df28c3b339bba5422f2d7804df134c",
+      "bytes": 993081,
+      "pages": 175,
+      "transport": "HTTPS with certificate verification"
+    },
+    {
+      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20Government%20-%20UG%20S22.pdf",
+      "file": "data/raw/new/history/astra-depth/dc-single-audit-2022.pdf",
+      "sha256": "8ea7494dd908d53f66820db61116b9c7e9169810beb91304f18ce6f923085095",
+      "bytes": 990188,
+      "pages": 171,
+      "transport": "HTTPS with certificate verification"
+    },
+    {
+      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20Single%20Audit%20FY%202023.pdf",
+      "file": "data/raw/new/history/astra-depth/dc-single-audit-2023.pdf",
+      "sha256": "d3523f69ff834e8acf6b42ead4b56b61f44873ea5b2d93d791274a0df116f3a0",
+      "bytes": 1049297,
+      "pages": 174,
+      "transport": "HTTPS with certificate verification"
+    },
+    {
+      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/FY%202024%20Single-Audit%20of%20Federal%20Awards%20Programs.pdf",
+      "file": "data/raw/new/history/astra-depth/dc-single-audit-2024.pdf",
+      "sha256": "4063516a2331e14bd7545c0c7a55a0af005344db94502e97ebdf660afd783bf3",
+      "bytes": 1053705,
+      "pages": 183,
+      "transport": "HTTPS with certificate verification"
+    },
+    {
+      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20FS%202025.pdf",
+      "file": "data/raw/new/history/astra-depth/dc-single-audit-2025.pdf",
+      "sha256": "e08917e3d910337a1232fc99daed50fced087b585aed62ce96f0b8e62e2869ad",
+      "bytes": 1004393,
+      "pages": 162,
+      "transport": "HTTPS with certificate verification"
+    },
+    {
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/Closeout%20Letter%20-%20District%20Contracted%20Services%20-%20%28TIG%20Sig%29%20-%20signed.pdf",
+      "file": "data/raw/new/history/report-f0d0860221b600b0.pdf",
+      "sha256": "c1bf52bb2a32a2bfb0a1b596bad5ebe6cd7b822a12cd4828b1bc4ff220213edc",
+      "bytes": 692209,
+      "pages": 14,
+      "transport": "HTTPS with certificate verification"
+    }
+  ],
+  "checks": [
+    {
+      "year": 2021,
+      "pdf_page": 59,
+      "expected": "$27,564",
+      "passed": true
+    },
+    {
+      "year": 2021,
+      "pdf_page": 60,
+      "expected": "$15,900",
+      "passed": true
+    },
+    {
+      "year": 2022,
+      "pdf_page": 63,
+      "expected": "$315,572",
+      "passed": true
+    },
+    {
+      "year": 2022,
+      "pdf_page": 64,
+      "expected": "$319,764",
+      "passed": true
+    },
+    {
+      "year": 2022,
+      "pdf_page": 64,
+      "expected": "$4,192",
+      "passed": true
+    },
+    {
+      "year": 2022,
+      "pdf_page": 64,
+      "expected": "Local funds",
+      "passed": true
+    },
+    {
+      "year": 2023,
+      "pdf_page": 76,
+      "expected": "$7,165",
+      "passed": true
+    },
+    {
+      "year": 2024,
+      "pdf_page": 142,
+      "expected": "2023-010",
+      "passed": true
+    },
+    {
+      "year": 2024,
+      "pdf_page": 142,
+      "expected": "Corrected.",
+      "passed": true
+    },
+    {
+      "year": 2025,
+      "pdf_page": 120,
+      "expected": "2024-004",
+      "passed": true
+    }
+  ],
+  "historical_2021_duplicate_payments": {
+    "source_pdf_page": 6,
+    "source": "https://www.oig.dc.gov/sites/default/files/Reports/Closeout%20Letter%20-%20District%20Contracted%20Services%20-%20%28TIG%20Sig%29%20-%20signed.pdf",
+    "memo_date": "2021-11-18",
+    "balance_as_of": "October 2021 as stated in source",
+    "issued_count": 342,
+    "issued_usd": "2681278.32",
+    "cancelled_before_cashing_count": 285,
+    "cancelled_before_cashing_usd": "2310218.82",
+    "not_stopped_count": 57,
+    "not_stopped_usd": "371059.50",
+    "recovered_usd": "111341.07",
+    "unrecovered_at_snapshot_usd": "259718.43",
+    "current_unrecovered_usd": null
+  },
+  "historical_2021_wrong_recipient_payments": {
+    "source_pdf_page": 6,
+    "source": "https://www.oig.dc.gov/sites/default/files/Reports/Closeout%20Letter%20-%20District%20Contracted%20Services%20-%20%28TIG%20Sig%29%20-%20signed.pdf",
+    "not_stopped_count": 15,
+    "unrecovered_at_snapshot_usd": "136892.00",
+    "current_unrecovered_usd": null
+  },
+  "oig_internal_arithmetic_note": {
+    "page_7_reported_total_usd": "396614.40",
+    "page_6_components_sum_usd": "396610.43",
+    "difference_usd": "3.97",
+    "interpretation": "Small unresolved printed discrepancy; not evidence of missing money or misconduct. Use attributed approximate $396,600, or individual components, if needed."
+  },
+  "fy2022_payment_errors": {
+    "finding": "2022-004",
+    "pdf_pages": [
+      63,
+      64,
+      127,
+      159
+    ],
+    "known_unrecovered_errors_at_audit_usd": "315572",
+    "separate_sample_improper_payments_usd": "4192",
+    "finding_questioned_costs_usd": "319764",
+    "agency_review_population_usd_rounded": "120100000",
+    "agency_review_date": "January 2023",
+    "planned_action": "Reclass identified erroneous payments from federal ERA to local funds by September 30, 2023; request return of four separate sampled payments.",
+    "completed_reclassification_verified": false,
+    "current_unrecovered_usd": null,
+    "subsequent_refund_receipts_found": false,
+    "do_not_add_to_2021_cohorts": "No payment identifiers or cross-period overlap reconciliation available."
+  },
+  "eligibility_finding_lineage": [
+    {
+      "fiscal_year": 2021,
+      "finding": "2021-004",
+      "pdf_pages": [
+        58,
+        59,
+        60,
+        61
+      ],
+      "questioned_costs_usd": "27564",
+      "qualification": "Mixed sample eligibility/documentation issues. $15,900 refund requested and promised; receipt not established.",
+      "source_url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20FS%202021.pdf",
+      "source_sha256": "98070eed0857008cda7f234e73957c85b0df28c3b339bba5422f2d7804df134c",
+      "source_file": "data/raw/new/history/astra-depth/dc-single-audit-2021.pdf"
+    },
+    {
+      "fiscal_year": 2022,
+      "finding": "2022-004",
+      "predecessor": "2021-004",
+      "pdf_pages": [
+        62,
+        63,
+        64,
+        127
+      ],
+      "questioned_costs_usd": "319764",
+      "qualification": "Includes separate $315,572 payment-error population and $4,192 sampled differences.",
+      "source_url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20Government%20-%20UG%20S22.pdf",
+      "source_sha256": "8ea7494dd908d53f66820db61116b9c7e9169810beb91304f18ce6f923085095",
+      "source_file": "data/raw/new/history/astra-depth/dc-single-audit-2022.pdf"
+    },
+    {
+      "fiscal_year": 2023,
+      "finding": "2023-010",
+      "predecessor": "2022-004",
+      "pdf_pages": [
+        75,
+        76,
+        77,
+        142
+      ],
+      "questioned_costs_usd": "7165",
+      "qualification": "New sample largely FRSP documentation; DHS disputes that household assistance was ineligible. No recovery ledger for prior $315,572.",
+      "source_url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20Single%20Audit%20FY%202023.pdf",
+      "source_sha256": "d3523f69ff834e8acf6b42ead4b56b61f44873ea5b2d93d791274a0df116f3a0",
+      "source_file": "data/raw/new/history/astra-depth/dc-single-audit-2023.pdf"
+    },
+    {
+      "fiscal_year": 2024,
+      "finding": "2023-010",
+      "pdf_pages": [
+        142
+      ],
+      "management_prior_findings_status": "Corrected",
+      "qualification": "Status does not identify a refund or settled balance for the FY2022 payment errors.",
+      "source_url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/FY%202024%20Single-Audit%20of%20Federal%20Awards%20Programs.pdf",
+      "source_sha256": "4063516a2331e14bd7545c0c7a55a0af005344db94502e97ebdf660afd783bf3",
+      "source_file": "data/raw/new/history/astra-depth/dc-single-audit-2024.pdf"
+    },
+    {
+      "fiscal_year": 2025,
+      "finding": null,
+      "qualification": "No 2022-004/2023-010 entry or $315,572 receipt identified. Separate ERA reporting finding 2024-004 marked Corrected at PDF page 120.",
+      "source_url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20FS%202025.pdf",
+      "source_sha256": "e08917e3d910337a1232fc99daed50fced087b585aed62ce96f0b8e62e2869ad",
+      "source_file": "data/raw/new/history/astra-depth/dc-single-audit-2025.pdf"
+    }
+  ],
+  "exclusions": [
+    "No resident identities",
+    "No presumption of recipient or vendor fraud",
+    "No cross-year loss total",
+    "No inference that accounting reclassification returns cash",
+    "No assumption that an omitted or corrected finding proves repayment"
+  ],
+  "later_document_search": {
+    "2023": {
+      "315,572": [],
+      "315.6": [],
+      "STAY DC": [],
+      "2022-004": [
+        75,
+        142
+      ],
+      "2023-010": [
+        7,
+        13,
+        75,
+        142,
+        162
+      ]
+    },
+    "2024": {
+      "315,572": [],
+      "315.6": [],
+      "STAY DC": [],
+      "2022-004": [],
+      "2023-010": [
+        142
+      ]
+    },
+    "2025": {
+      "315,572": [],
+      "315.6": [],
+      "STAY DC": [],
+      "2022-004": [],
+      "2023-010": []
+    }
+  }
+}

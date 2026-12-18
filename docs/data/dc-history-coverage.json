@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:26:50.687010-05:00",
+  "updated_at": "2026-12-18T18:35:17.351686-05:00",
   "timezone": "America/New_York",
   "scope": "Historical source availability and acquisition coverage; not a finding of misconduct",
   "pass": {
@@ -449,7 +449,7 @@
   "reports": {
     "catalog_records": 1236,
     "processed_records": 1236,
-    "downloaded_records": 1232,
+    "downloaded_records": 1233,
     "records_with_attachment_gaps": 30,
     "families": [
       {
@@ -972,8 +972,8 @@
           {
             "year": 2015,
             "catalog_records": 13,
-            "downloaded_records": 12,
-            "unresolved_or_unprocessed": 1
+            "downloaded_records": 13,
+            "unresolved_or_unprocessed": 0
           },
           {
             "year": 2016,
