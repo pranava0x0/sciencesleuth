@@ -53,3 +53,11 @@ from gaiadr3.gaia_source
 where 1=CONTAINS(POINT('ICRS',ra,dec),
                 CIRCLE('ICRS',296.78555,42.880291,0.00833333))
 ```
+
+## Binary tests
+
+`scripts/kepler_binary.py` fits quality-zero PDCSAP windows from all 17 quarters, retaining the published ephemeris. Odd/even numbering uses the original cycle number, so missing Q5 does not shift parity. Odd=251.83±34.64 ppm (4 events); even=310.50±41.77 (3); difference=−58.67±54.27 ppm. Errors are conditional white-residual estimates.
+
+At phase 0.5, six eligible events give −59.29±27.75 ppm for 7.343 hours. Half/double durations give −68.00±35.09 and −84.22±25.88. Reported upper bounds use max(0,depth)+3×error and do not include all time-correlated noise. A scan of 2,001 phases from 0.02 through 0.98, fixed duration, finds a local peak at 0.59408 (143.05±30.49 ppm); the opposite-sign extreme is −4.67σ. The robust scatter of scan z scores is 1.486, and phases are correlated. No global false-alarm probability was measured. The feature persists across four baseline choices, but is not claimed as a secondary detection. A bright, comparable-depth circular secondary is disfavored; eccentric or faint binaries remain possible.
+
+MAST TIC filtering on KIC=7300182 returns TIC 272708009 and the matching Gaia ID. ExoFOP's migrated TESS page for that TIC identifies KOI-7833 and lists zero imaging observations / zero files. Frozen HTML is in data/evidence/exofop-272708009.html. The old /kepler/target.php path returned 404. Targeted KIC/KOI imaging and speckle searches returned no usable observation. This is bounded archive coverage, not evidence of absence everywhere; no image-based companion exclusion is claimed.

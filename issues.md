@@ -14,3 +14,5 @@
 - Seven locally usable events retain a shallow dip after detrending. Q5 has a post-event gap. Near-target localization does not distinguish the star from an unresolved eclipsing companion; PRF calibration and stellar-variability systematics remain outside the bootstrap errors.
 - A straight local line confused the star's broader variability with transit depth. The published analysis uses simultaneous polynomial and box-depth fits and shows baseline sensitivity explicitly.
 - Astropy 8.0.3 `verify_checksum()` assumes zero data checksum when DATASUM is absent. MAST's light-curve/TPF extensions omit DATASUM, producing false failures in that method. The test instead computes the complete raw-HDU one's-complement sum. All original HDUs with CHECKSUM pass; a fresh Q3 pixel download also matches its SHA-256. No input bytes were changed.
+
+Binary follow-up: no AO/speckle image or contrast curve recovered from migrated ExoFOP. Phase 0.59408 has a 143±30 ppm local feature but 2,001 trials and excess phase-scan scatter prevent a detection claim. No global false-alarm calibration yet. Do not describe the target as a confirmed planet or exclude all binaries.

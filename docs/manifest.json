@@ -35,6 +35,16 @@
     "bytes": 131077
   },
   {
+    "file": "data/raw/binary-log.txt",
+    "sha256": "c00d056401e163376f66ec3a2e3c0acd7bd2bd933de4a5d5a200fb24124ec982",
+    "bytes": 4816
+  },
+  {
+    "file": "data/raw/binary-robustness.txt",
+    "sha256": "0e8b0838a8f35e23360d67b2d1b806cd9691070ff1edc083c757e7f94b2f90f0",
+    "bytes": 4440
+  },
+  {
     "file": "data/raw/crossref-000000268.json",
     "sha256": "88ed3f2ccd55a1172c53eed5058a66ebab0b751b86ea4303362c7c94508d5867",
     "bytes": 1726
@@ -73,6 +83,16 @@
     "file": "data/raw/dracula.txt.url",
     "sha256": "11c1f3a0a33fe7a5890a52cd286f5a2fca8f4482827f2aa31e259484bc52df2a",
     "bytes": 46
+  },
+  {
+    "file": "data/raw/exofop-tic-data.txt",
+    "sha256": "a58c758987a827518cc21eeb490a32d1d89df1d968da8bbcf952677da8306386",
+    "bytes": 2961
+  },
+  {
+    "file": "data/raw/exofop-tic.txt",
+    "sha256": "06818c86fc4af1641bb0a244ea767603792f88ea94cf18dc5374bf8a5a9b0a0a",
+    "bytes": 89790
   },
   {
     "file": "data/raw/holmes.txt",
@@ -493,6 +513,11 @@
     "file": "data/raw/retractions.csv.url",
     "sha256": "8bf33a9866ad595f99d751f51274b05c0206c8e1f9d701f220033a29fe951682",
     "bytes": 81
+  },
+  {
+    "file": "data/raw/tic-match.json",
+    "sha256": "cfa7968dd57ed7da517cb1b4175ba28007ed81d1e08d4f1580e28976e43c6fcf",
+    "bytes": 6468
   },
   {
     "file": "data/raw/transit-inspect.png",

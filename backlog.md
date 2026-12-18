@@ -11,3 +11,8 @@
 - [x] Verify fresh findings in all five cases; distinguish a new audit result from a new scientific discovery.
 - [x] Replace starting-point prose with findings, source photographs and report figures.
 - [x] Remove eyebrow labels, repeated introductions and redundant headings; verify and republish.
+
+- [x] Check K07833.01 odd/even depths, secondary phases and archival imaging availability.
+- [x] Explain selection, add category titles and replace vague Kepler headline.
+- [x] Add six science, document-reconstruction and fraud experiments with data-access limits.
+- [ ] Test the phase-0.594 feature with a calibrated correlated-noise null and independent data; obtain a high-resolution contrast curve if available.

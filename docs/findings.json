@@ -28,7 +28,8 @@
           "Field": "Dimensions",
           "Description": "beard (b): L. 6.9 × W. 4.1 × D. 4.5 cm"
         }
-      ]
+      ],
+      "category": "Archaeology"
     },
     {
       "id": "integrity",
@@ -70,12 +71,13 @@
           "Record": "Correction DOI",
           "Linkage": "No update-to field"
         }
-      ]
+      ],
+      "category": "Research integrity"
     },
     {
       "id": "kepler",
-      "title": "Seven dips, close to the target",
-      "summary": "Seven usable events show a 0.028% dip at the known 172.82-day period. Fitting the pixels puts the dimming about 0.4″ from the target’s light center; the nearest separate Gaia source is 8.4″ away. The target or an unresolved companion remains the likely location.",
+      "title": "Is K07833.01 a planet or a binary star?",
+      "summary": "This star dims every 172.82 days. Alternating transits have similar depths, and no eclipse appears halfway between them. The pixels locate the dimming near the star. A planet and an unresolved binary are still possible.",
       "image": "assets/kepler-folded.png",
       "alt": "Measured Kepler flux folded at the known period, with depths for seven usable events",
       "caption": "Our analysis of MAST light curves and target pixels · KIC 7300182",
@@ -117,7 +119,8 @@
           "Measurement": "Leave-one-event-out depths",
           "Result": "262–289 ppm"
         }
-      ]
+      ],
+      "category": "Astronomy"
     },
     {
       "id": "dracula",
@@ -1244,7 +1247,8 @@
           "heading": "_6 November._--It was late in the afternoon when the Professor and I",
           "offset": 829869
         }
-      ]
+      ],
+      "category": "Literary history"
     },
     {
       "id": "holmes",
@@ -1284,7 +1288,8 @@
           "Year": 1909,
           "Story": "Richmond via Rochester / Mars mirrors"
         }
-      ]
+      ],
+      "category": "Popular culture"
     }
   ]
 }

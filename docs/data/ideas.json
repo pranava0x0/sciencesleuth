@@ -1,0 +1,56 @@
+[
+  {
+    "rank": 1,
+    "category": "Document reconstruction",
+    "title": "Reassemble shredded pages with missing pieces",
+    "experiment": "Start with one DARPA puzzle. Hide 10% of its fragments, then measure correct joins and readable text against the known solution.",
+    "why": "Closest match to your interest in destroyed evidence; mistakes can be measured. Existing puzzle solutions are benchmarks, not new historical findings.",
+    "evidence": "Columbia describes its original reconstruction work. Recovering the full-resolution input files still needs verification.",
+    "source": "https://www.ee.columbia.edu/ln/dvmm/shredder/"
+  },
+  {
+    "rank": 2,
+    "category": "Fraud",
+    "title": "Find inflated payroll claims in PPP records",
+    "experiment": "Reconstruct one established case, then test which public loan fields would have flagged it before the prosecution. Compare against legitimate borrowers.",
+    "why": "A concrete fraud example with an independently documented outcome. Shared addresses alone would not establish fraud.",
+    "evidence": "DOJ: CBL Worldwide II claimed 73 employees and $4.8 million payroll; Johnson admitted the company had neither. Two loans totaled $1,007,650. Public loan rows still need to be matched.",
+    "source": "https://www.justice.gov/usao-az/pr/phoenix-man-sentenced-prison-fraudulently-obtaining-1-million-ppp-loans"
+  },
+  {
+    "rank": 3,
+    "category": "Astronomy",
+    "title": "Look for earlier outbursts on century-old photographic plates",
+    "experiment": "Choose one known transient. Retrieve its DASCH measurements and plate cutouts; inspect earlier brightenings against nearby stars and plate defects.",
+    "why": "Old measurements plus the original images allow a candidate event to be checked.",
+    "evidence": "DASCH DR7 provides light curves, cutouts, plate photometry and logbook images. No new outburst has been found in this project yet.",
+    "source": "https://dasch.cfa.harvard.edu/dr7/data-products/"
+  },
+  {
+    "rank": 4,
+    "category": "Fraud",
+    "title": "Reconstruct Luckin\u2019s fabricated-sales transactions",
+    "experiment": "Extract counterparties and transaction dates from the SEC complaint. Compare them with the contemporaneous filings to identify which contradictions were publicly observable.",
+    "why": "Tests whether records available at the time could expose an accounting scheme, rather than relying on hindsight.",
+    "evidence": "The SEC alleged over $300 million in fabricated retail sales through related parties. Luckin agreed to a $180 million settlement without admitting or denying the allegations. Transaction-level evidence may not all be public.",
+    "source": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-24987"
+  },
+  {
+    "rank": 5,
+    "category": "Archaeology",
+    "title": "Check whether faint scroll marks are ink or papyrus structure",
+    "experiment": "Use one labeled Vesuvius segment. Test faint strokes on held-out regions and neighboring scan layers, tracking false letters as well as recovered ink.",
+    "why": "A real image-analysis problem with reference labels; a smaller first task than attempting an entire unread scroll.",
+    "evidence": "The project publishes curated surface and winding annotations. Ink-detection training needs substantial data and GPU compute. No text has been deciphered here.",
+    "source": "https://scrollprize.org/data_datasets"
+  },
+  {
+    "rank": 6,
+    "category": "Document reconstruction",
+    "title": "Reconnect torn Stasi files",
+    "experiment": "Seek a releasable sample of fragments and an independently reconstructed page. Compare handwriting, ruling and paper texture to rank joins.",
+    "why": "The closest real archive analogue to shredded evidence; access is the main obstacle.",
+    "evidence": "The Bundesarchiv describes manual and computer-assisted reconstruction. I have not located an openly downloadable fragment corpus, so this is not ready to run.",
+    "source": "https://www.bundesarchiv.de/stasi-unterlagen-archiv/rekonstruktion/"
+  }
+]

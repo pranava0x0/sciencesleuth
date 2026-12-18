@@ -4,18 +4,25 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>K07833.01 — Science Sleuth</title>
 <meta name="description" content="Actual Kepler light curves and target pixels: seven shallow dips localized close to KIC 7300182.">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <style>
 .case{max-width:1120px;padding-top:35px;padding-bottom:45px}.case h2{max-width:760px}.case .lead{max-width:760px;font-size:18px;margin-bottom:30px}.case>figure{margin:35px 0 45px}.case figure img{height:auto;width:100%}.case figure>a{background:transparent}.case figcaption{font-size:12px;max-width:850px}.pixels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.pixel-note{font-size:13px;color:var(--muted);margin:0 0 12px}.case details{border-top:1px solid var(--line);padding-top:15px;margin-top:35px}.case details p{max-width:800px}.case details figure{margin:25px 0}.case details summary{font-size:15px}.case .links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;margin-top:25px}@media(max-width:700px){.case{padding-top:25px}.case .lead{font-size:16px}.pixels{grid-template-columns:1fr;gap:15px}.case>figure{margin:25px 0 35px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#case">Skip to investigation</a>
-<header><h1><a href="./">Science Sleuth</a></h1><nav><a href="./#kepler">All investigations</a><a href="data/kepler-analysis.json">Measurements ↗</a></nav></header>
+<header><h1><a href="./">Science Sleuth</a></h1><nav><a href="./#kepler">All investigations</a><a href="ideas.html">New ideas</a><a href="data/kepler-analysis.json">Measurements ↗</a></nav></header>
 <main id="case" class="case">
-<h2>Seven dips, close to the target</h2>
-<p class="lead">The signal survives detrending and lands close to KIC 7300182. These pixels cannot distinguish the star from an unresolved companion.</p>
-<figure><a href="assets/kepler-folded.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-folded-mobile.png"><img src="assets/kepler-folded.png" width="2000" height="848" alt="Folded measured flux shows a roughly 276 ppm dip. Each of seven usable events has a positive fitted depth."></picture></a><figcaption>MAST light curves folded at the published 172.82-day period. Dots combine one hour; error bars are statistical. Q5 lacks a nearby post-transit baseline.</figcaption></figure>
+<h2 style="font:500 18px/1.4 sans-serif;margin-bottom:8px">Astronomy</h2><h3 style="font:400 34px/1.15 Georgia,serif;margin:0 0 18px">Is Kepler candidate K07833.01 a planet or a binary star?</h3>
+<p class="lead">The star dims every 172.82 days. Alternating transits have similar depths. No eclipse appears halfway between them. A planet remains possible; a faint or eccentric binary remains possible too.</p>
+<details><summary>Why this star?</summary><p class="pixel-note">Selected from 23 candidates with periods over 100 days, catalog radii below 2.5 Earth radii and disposition scores ≥0.9. K07833.01 had six good NASA difference images but a reported source offset—an ambiguity the pixels could test.</p></details>
+<figure><a href="assets/kepler-binary.png"><img src="assets/kepler-binary.png" alt="Odd and even eclipse depths, secondary-eclipse limits, and a scan of orbital phase"></a><figcaption>Odd: 252 ± 35 ppm. Even: 310 ± 42 ppm. Difference: 1.1σ. At phase 0.5: −59 ± 28 ppm; negative means brightening, not an eclipse.</figcaption></figure>
+<details><summary>What these tests rule out—and what they don’t</summary>
+<p>A circular binary with a second eclipse about as deep as the 276 ppm primary is strongly disfavored by six covered secondary windows. For a 7.343-hour eclipse at phase 0.5, the fit gives an 83 ppm upper bound using max(0, depth) + 3 statistical errors. This is conditional on the baseline and white-noise model. The phase scan has 1.49 times the nominal noise scatter; scaling the bound by that factor gives about 124 ppm, a sensitivity check rather than a calibrated confidence limit.</p>
+<p>Across 2,001 phase trials, the strongest dip is at phase 0.594: 143 ± 30 ppm. It persists at 117–171 ppm across baseline choices. But an equally strong brightening occurs elsewhere (−4.67σ versus +4.69σ), and these are uncorrected local scores. This is a follow-up candidate, not a detected secondary eclipse. Eccentric binaries and unequal-luminosity companions are not excluded.</p>
+<p><a href="https://exofop.ipac.caltech.edu/tess/target.php?id=272708009">ExoFOP TIC 272708009 / KOI-7833</a> lists zero imaging observations and zero uploaded files. The old Kepler URLs return 404; the cross-match was verified through MAST’s TIC catalog. No usable adaptive-optics or speckle image or contrast curve was recovered. This archive check supplies no limit on an unresolved companion and is not proof that no observation exists elsewhere.</p>
+<p><a href="data/kepler-binary.json">All event measurements and phase trials</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/kepler_binary.py">Reproduce these tests</a></p></details>
+<details><summary>Light curves and pixel images</summary><figure><a href="assets/kepler-folded.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-folded-mobile.png"><img src="assets/kepler-folded.png" width="2000" height="848" alt="Folded measured flux shows a roughly 276 ppm dip. Each of seven usable events has a positive fitted depth."></picture></a><figcaption>MAST light curves folded at the published 172.82-day period. Dots combine one hour; error bars are statistical. Q5 lacks a nearby post-transit baseline.</figcaption></figure>
 <figure><a href="assets/kepler-source.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-source-mobile.png"><img src="assets/kepler-source.png" width="1926" height="920" alt="Gaia field and a close-up of the fitted dimming source, 0.33 arcseconds west and 0.22 arcseconds north of the reference star." loading="lazy"></picture></a><figcaption>Open circles: individual quarters. Green cloud: 300 block-bootstrap fits. The ellipse is an approximate 95% statistical region, conditional on the model; calibration errors are additional. The small offset does not resolve the target from a close blend.</figcaption></figure>
 <p class="pixel-note">Actual detector pixels. Green + marks the reference star; × marks each quarter’s fitted dimming source. Red is lost light, blue is excess light. Each stamp has its own scale.</p>
 <div class="pixels">
@@ -40,7 +47,7 @@
 <li><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/docs/KEPLER-METHOD.md">Method, exact queries and reproduction commands</a></li>
 <li><a href="https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/007/007300/007300182/dv/kplr007300182-001-20160209194854_dvs.pdf">NASA’s original validation report</a></li>
 </ul></details>
-<div class="links"><a href="data/kepler-cutouts.json" download>Plotted data ↓</a><a href="data/kepler-analysis.json" download>Measurements & file hashes ↓</a><a href="https://github.com/pranava0x0/sciencesleuth">Analysis code ↗</a></div>
+</details><div class="links"><a href="data/kepler-cutouts.json" download>Plotted data ↓</a><a href="data/kepler-analysis.json" download>Measurements & file hashes ↓</a><a href="https://github.com/pranava0x0/sciencesleuth">Analysis code ↗</a></div>
 </main>
 <footer><a href="./">Science Sleuth</a><span>18 December 2026</span></footer>
 </body></html>

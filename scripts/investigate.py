@@ -34,7 +34,7 @@ findings=[
 'detail':'Object 834275 bundles a wig and a second fragment. The title and objectName use nemes tail, while the dimensions retain beard (b). Matching the suffix b matters: the apparent discrepancy is not a reference to the separate wig. The museum’s prose explicitly explains the reidentification and says no physical join to its other fragments is known. Dimensions remain 6.9 × 4.1 × 4.5 cm. The existing title history became visible by comparing fields rather than searching the current title alone.',
 'sources':[['Met object page',met['objectURL']],['Met API','https://collectionapi.metmuseum.org/public/collection/v1/objects/834275']],
 'rows':[{'Field':'Title','Description':'Wig (a) and nemes tail (b)'},{'Field':'Dimensions','Description':'beard (b): L. 6.9 × W. 4.1 × D. 4.5 cm'}]},
-{'id':'kepler','title':'Seven dips, close to the target','summary':'Seven usable events show a 0.028% dip at the known 172.82-day period. Fitting the pixels puts the dimming about 0.4″ from the target’s light center; the nearest separate Gaia source is 8.4″ away. The target or an unresolved companion remains the likely location.',
+{'id':'kepler','title':'Is K07833.01 a planet or a binary star?','summary':'This star dims every 172.82 days. Alternating transits have similar depths, and no eclipse appears halfway between them. The pixels locate the dimming near the star. A planet and an unresolved binary are still possible.',
 'image':'assets/kepler-folded.png','alt':'Measured Kepler flux folded at the known period, with depths for seven usable events','caption':'Our analysis of MAST light curves and target pixels · KIC 7300182',
 'caseUrl':'kepler.html','caseLabel':'Light curves & pixels →',
 'detail':'Downloaded 17 light curves and 17 target-pixel files. Seven of eight predicted events have usable local baselines; Q5 runs into a gap. A cubic baseline gives 276 ppm in PDCSAP and 275 ppm in SAP. Five baseline choices retain 276–357 ppm dips and put the source 0.25–0.44 arcseconds from the reference star. The 0.40-arcsecond joint result has statistical coordinate uncertainties of 0.15 and 0.17 arcseconds, plus unmodeled calibration errors. This is a new analysis of the measurements, not a new planet discovery. An unresolved eclipsing system remains possible.',
@@ -51,6 +51,7 @@ findings=[
 'sources':[['BookBrowse claim','https://www.bookbrowse.com/expressions/detail/index.cfm/expression_number/337/elementary-my-dear-watson'],['Its cited source','https://quoteinvestigator.com/2016/07/14/watson/'],['Fred Shapiro’s research','https://www.yalealumnimagazine.com/articles/3670-you-can-quote-them-elementary-my-dear-reader']],
 'rows':[{'Source':'BookBrowse','Year':1908,'Story':'Rochester / Mars mirrors'},{'Source':'Quote Investigator','Year':1908,'Story':'London / courtroom'},{'Source':'Quote Investigator','Year':1909,'Story':'Richmond via Rochester / Mars mirrors'}]}
 ]
+for f in findings:f['category']={'amarna':'Archaeology','integrity':'Research integrity','kepler':'Astronomy','dracula':'Literary history','holmes':'Popular culture'}[f['id']]
 findings.sort(key=lambda f:['amarna','integrity','kepler','dracula','holmes'].index(f['id']))
 (OUT/'findings.json').write_text(json.dumps({'date':'2026-12-18','findings':findings},ensure_ascii=False,indent=2)+'\n')
 # Derived observations retained separately for exact replication.
