@@ -44,3 +44,6 @@ Validation: five existing case tests and five new cross-source/coverage tests pa
 
 ### Third V630 plate
 Recovered a distinct 8 December 1982 plate from the full exposure inventory. Verified alignment with a different template and 19 surrounding stars; published six original cutouts, model sensitivities and reproducible results. Retained same-telescope, blending and photographic-systematic limits. Checked 375px layout, image loading and expandable photometry; no horizontal overflow.
+
+### Historical DC catalog
+Added searchable OIG/DC Auditor archive with1,236entries and1,240distinctPDFs; coveredsourceyears1997–2026. Missingattachments and unfinishedscantext are counted, catalogdates distinguishedfromreportperiod. AddedPASS2012–2026coverage and paymentidentity checks; repeatedIDs and whole-checkamounts are notdeduplicated orattributedasPOpayments. DOM checks passedinitialpage,pagination,publisherfilter,search,emptystate. Mobilebrowserconnection interrupted; visualarchivecheckpending. V630literaturecheckupdatedwithSeptember2026primarypaper.
