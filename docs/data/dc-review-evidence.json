@@ -1,0 +1,950 @@
+{
+  "report_priorities": [
+    {
+      "rank": 1,
+      "category": "Contract approvals",
+      "title": "Two device contracts: $11.4m in matched payments",
+      "summary": "OIG listed these MVS contracts among those lacking Council approval as of June 2024. Ten vouchers on two matching POs total $11,412,382.10.",
+      "source_title": "OIG No. 23-E-09-PS0(m) - District Compliance with the Home Rule Act, PPRA, and District Code Evaluation: Part I - DCPS",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-E-09-PS0%28m%29%20-%20District%20Compliance%20with%20the%20Home%20Rule%20Act%2C%20PPRA%2C%20and%20District%20Code%20Evaluation%20Part%20I%20-%20DCPS.pdf",
+      "source_page": 52,
+      "date": "2025-07-09",
+      "next_check": "Match each payment to its contract action and seek any later Council approval.",
+      "context": "The audit covers FY2020\u20132023. These selected POs do not represent every payment under the two contracts. DCPS reported new approval controls introduced in 2024.",
+      "raw_file": "dc-report-4b7a2985f97fbdd8.pdf"
+    },
+    {
+      "rank": 2,
+      "category": "Vendor\u2013official relationship",
+      "title": "A superintendent directed business to her outside employer",
+      "summary": "BEGA\u2019s settlement records M. Stinson influencing a principal to fund $30,000 of work with Relay while consulting for Relay herself.",
+      "source_title": "M. Stinson negotiated disposition, 25-0008-F",
+      "url": "https://bega.dc.gov/sites/bega/files/publication/attachments/25-0008-F%20-%20M%20Stinson%20Negotiated%20Disposition.pdf",
+      "source_page": 2,
+      "date": "2025-10-03",
+      "next_check": "Match the May 2023 budget commitment to a school, PO, invoice and approval record.",
+      "context": "The signed October 2025 settlement imposed a $15,000 fine. We found 30 Relay orders in the 2022\u20132025 snapshot, but no exact $30,000 order. The unnamed school cannot be matched from these fields alone; the other orders are not implicated by association.",
+      "raw_file": "dc-report-5d0acf1b63a4e312.pdf"
+    },
+    {
+      "rank": 3,
+      "category": "Contract oversight",
+      "title": "A contractor approved and rejected invoices",
+      "summary": "OIG identified contractor actions in PASS without contracting-officer approval. DGS disputed the characterization and said its employees make final decisions.",
+      "source_title": "Audit of Agencies\u2019 Contract Administration Effectiveness | OIG No. 24-1-03AT",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/Agencies%E2%80%99%20Contract%20Administration%20Effectiveness%20Audit%20Report%2024-1-03AT_rev5.28.25%201.pdf",
+      "source_page": 17,
+      "date": "2025-05-27",
+      "next_check": "Obtain the approval log for DCAM-21-CS-RFP-0008P, task order 3, and distinguish each approval role.",
+      "context": "The report records a DGS project manager approving one payment after the contractor. It does not establish that the contractor received an improper payment.",
+      "raw_file": "dc-report-d068cd5cbf385305.pdf"
+    },
+    {
+      "rank": 4,
+      "category": "Consulting",
+      "title": "A $69,940 payment with unclear deliverables",
+      "summary": "OIG found no solicitation record for a Robert Bobb Group task order. Its original description requested branding materials and uniforms; later it was changed to temporary personnel.",
+      "source_title": "OIG No. 23-E-08-CR0 Closeout Letter - Compliance with Procurement and Contract Administration Requirements for The Robert Bobb Group Contract DCSS-CW56402",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/DLCP%20PPRA%20-%20Closure%20Letter.pdf",
+      "source_page": 4,
+      "date": "2024-09-10",
+      "next_check": "Match the two named vouchers to timesheets, work products and the July 2023 modification.",
+      "context": "The portal confirms the two vouchers total $69,940. OIG described potential waste, not an established loss; DLCP had already taken corrective steps.",
+      "raw_file": "dc-report-8cf05e12fa7b287b.pdf"
+    },
+    {
+      "rank": 5,
+      "category": "Political spending",
+      "title": "Public money paid for political photographs",
+      "summary": "ODCA attributed $2,225 in partisan political spending to ANC 8C\u2019s chair. Other payments lacked enough documentation to determine their purpose.",
+      "source_title": "ANC 8C Funds Used for Political Activity",
+      "url": "https://dcauditor.org/wp-content/uploads/2025/12/ANC.8C.Political.Activity.Report.12.16.25.pdf",
+      "source_page": 3,
+      "date": "2025-12-16",
+      "next_check": "Check whether reimbursement occurred and compare the invoices with the identified published photographs.",
+      "context": "The audit distinguishes documented political use from spending whose purpose it could not determine. Its review covers October 2021\u2013March 2024.",
+      "raw_file": "dc-report-451cefd870506750.pdf"
+    },
+    {
+      "rank": 6,
+      "category": "Payroll",
+      "title": "Overtime paid without approval or work records",
+      "summary": "ODCA found unapproved overtime payments and missing evidence of hours worked at DOES\u2019s unemployment office.",
+      "source_title": "DOES Unemployment Compensation Can Improve Overtime Policy Compliance and Work Culture",
+      "url": "https://dcauditor.org/wp-content/uploads/2024/07/DOES.Overtime.Report.7.3.24.pdf",
+      "source_page": 3,
+      "date": "2024-07-03",
+      "next_check": "Reconcile payroll entries with approvals, system activity and completed claims.",
+      "context": "Missing work records do not establish that no work occurred. The report\u2019s historical scope is distinct from its July 2024 publication date.",
+      "raw_file": "dc-report-fde48f17fe2b94b6.pdf"
+    },
+    {
+      "rank": 7,
+      "category": "Grants",
+      "title": "More than $2m released without adequate checks",
+      "summary": "OIG\u2019s 2025 management report describes grant payments without sufficient eligibility or milestone verification across agencies.",
+      "source_title": "MIR - Grant Management Practices - OIG No. 2025-MIR-01 (IU-24-00498) - (April 11, 2025)",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/MIR%20Grant%20Management%20Programs.pdf",
+      "source_page": 1,
+      "date": "2025-04-11",
+      "next_check": "Obtain the underlying grants, recipients and payment milestones for investigation IU-24-00498.",
+      "context": "The public report does not name the grantees or establish how much money was lost.",
+      "raw_file": "dc-report-1943d75ee98ba7b1.pdf"
+    },
+    {
+      "rank": 8,
+      "category": "Animal welfare",
+      "title": "Animal-shelter costs outside the contract",
+      "summary": "ODCA found DC Health reimbursed goods and services the shelter contract did not permit, alongside failures to monitor deliverables.",
+      "source_title": "DC Health Did Not Adequately Monitor Animal Shelter Contract",
+      "url": "https://dcauditor.org/wp-content/uploads/2025/08/ODCA_AnimalShelter_Web_v6.pdf",
+      "source_page": 4,
+      "date": "2025-08-20",
+      "next_check": "Identify the disallowed invoice lines and whether DC Health sought repayment.",
+      "context": "The same audit found adequate review and exploration of alternatives before euthanasia; that issue should not be conflated with reimbursement findings.",
+      "raw_file": "dc-report-2cf431f2692bca48.pdf"
+    },
+    {
+      "rank": 9,
+      "category": "Grants",
+      "title": "Main Streets awards to lower-scoring applicants",
+      "summary": "OIG found insufficient documentation for some grant-selection decisions and weak checks on spending and subgrants.",
+      "source_title": "Special Evaluation of D.C. Main Streets Program",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/Report%20No.%2023-I-02EN0%20DCMS%20Final%20Report%202.17.23.pdf",
+      "source_page": 15,
+      "date": "2023-02-17",
+      "next_check": "Compare scoring sheets, award justifications, related-party disclosures and subgrant receipts.",
+      "context": "OIG did not determine the underlying complaints were true. The agency fully agreed with 11 recommendations, partially with four, and disagreed with two.",
+      "raw_file": "dc-report-5be48eec466b6f66.pdf"
+    },
+    {
+      "rank": 10,
+      "category": "Housing loans",
+      "title": "Loan servicing omitted cash-flow analysis",
+      "summary": "OIG found a key DHCD loan-servicing need was absent from the TCAM contract, despite being discussed in the vendor\u2019s proposal.",
+      "source_title": "DHCD Evaluation of Loan Servicing Contracts",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2023-I-01DB0%20--%20DHCD%20Evaluation%20of%20Loan%20Servicing%20Contracts.pdf",
+      "source_page": 4,
+      "date": "2022-12-23",
+      "next_check": "Check later contract terms and whether cash-flow-contingent loan repayments were calculated and collected.",
+      "context": "The omission is in the purchasing requirements. It is not evidence that the contractor failed to deliver a contracted service.",
+      "raw_file": "dc-report-8475dbc97c6a07b5.pdf"
+    },
+    {
+      "rank": 11,
+      "category": "Procurement controls",
+      "title": "Year-end spending and missing purchasing records",
+      "summary": "The 2022 risk assessment identifies weaknesses in year-end purchasing, retained documentation, coordination and receipt checks.",
+      "source_title": "FY 2022 Procurement Risk Assessment",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%20--%20FY%202022%20Procurement%20Risk%20Assessment.pdf",
+      "source_page": 3,
+      "date": "2022-08-01",
+      "next_check": "Test September purchases against actual delivery dates, operational needs and competition records.",
+      "context": "This is a systemwide risk assessment, not a finding against a named vendor.",
+      "raw_file": "dc-report-52ca9dd0636a69a6.pdf"
+    },
+    {
+      "rank": 12,
+      "category": "Split purchases",
+      "title": "OIG found deliberate splitting to retain a vendor",
+      "summary": "A March 2025 investigative summary says a DHS analyst split a requisition above $10,000 to direct the purchase to a particular vendor.",
+      "source_title": "Investigative Summary | Findings of Misconduct by a District of Columbia Department of Human Services Program Analyst | OIG # 21-00708",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/Admin%20Investigative%20Summary%20%2821-00708%29.pdf",
+      "source_page": 1,
+      "date": "2025-03-17",
+      "next_check": "Use the established case to identify the documents needed to resolve new small-order groups.",
+      "context": "This is an attributed administrative misconduct finding. The public summary does not identify the analyst or supplier.",
+      "raw_file": "dc-report-39cc4cc1c6c2868c.pdf"
+    },
+    {
+      "rank": 13,
+      "category": "Relief funds",
+      "title": "CARES subgrants lacked monitoring controls",
+      "summary": "ODCA\u2019s review identified weak subrecipient oversight and appropriation issues. It also found the examined expenditures met federal use requirements.",
+      "source_title": "Controls Lacking in CARES Act/Coronavirus Relief Fund Spending",
+      "url": "https://dcauditor.wpenginepowered.com/wp-content/uploads/2023/11/CARES.Act_.Funding.Report.8.24.23.Web_.pdf",
+      "source_page": 2,
+      "date": "2023-08-24",
+      "next_check": "Inspect subrecipient risk assessments, monitoring and documentation, rather than treating every relief payment as improper.",
+      "context": "The report expressly did not find unnecessary or pandemic-unrelated expenditures in its analysis.",
+      "raw_file": "dc-report-544847b7def903d9.pdf"
+    },
+    {
+      "rank": 14,
+      "category": "Technology spending",
+      "title": "IT projects bypassed central review",
+      "summary": "The 2022 assessment found inconsistent procurement policies and agencies that did not consult OCTO for capital IT purchases.",
+      "source_title": "FY 2022 IT Capital Projects Procurement Risk Assessment",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021%20-%201%20-29MA%28a%29%20--%20IT%20Capital%20Projects%20Risk%20Assessment.pdf",
+      "source_page": 20,
+      "date": "2022-06-23",
+      "next_check": "Follow project amendments, price changes, approvals and acceptance milestones.",
+      "context": "The report identifies governance risks; project cost growth by itself is not evidence of misconduct.",
+      "raw_file": "dc-report-7831ea1b6831c291.pdf"
+    }
+  ],
+  "order_priorities": [
+    {
+      "vendor": "BAYNE LLC",
+      "date": "2025-02-18",
+      "reason": "Three orders, one school and the same supplies title. All contract fields say N/A.",
+      "context": "Separate requisitions and a generic title cannot establish whether this was one requirement. Request invoices and ordering authority.",
+      "orders": [
+        {
+          "PONUMBER": "PO722484",
+          "POTOTAL": 10000.0,
+          "POTITLE": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK296831"
+        },
+        {
+          "PONUMBER": "PO722492",
+          "POTOTAL": 8200.0,
+          "POTITLE": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK298654"
+        },
+        {
+          "PONUMBER": "PO722485",
+          "POTOTAL": 6800.0,
+          "POTITLE": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK298652"
+        }
+      ],
+      "ordered_total": "25000.0",
+      "paid_total": "25000.00",
+      "payment_records": [
+        {
+          "po": "PO722484",
+          "total": "10000.00",
+          "vouchers": [
+            {
+              "poNumber": "PO722484",
+              "voucherNumber": "VOO93708",
+              "voucherAmount": "$3,630.00",
+              "paymentDate": "9/15/2025",
+              "vendorName": "BAYNE LLC"
+            },
+            {
+              "poNumber": "PO722484",
+              "voucherNumber": "VOO95843",
+              "voucherAmount": "$2,200.00",
+              "paymentDate": "9/15/2025",
+              "vendorName": "BAYNE LLC"
+            },
+            {
+              "poNumber": "PO722484",
+              "voucherNumber": "VOO87179",
+              "voucherAmount": "$1,440.00",
+              "paymentDate": "8/25/2025",
+              "vendorName": "BAYNE LLC"
+            },
+            {
+              "poNumber": "PO722484",
+              "voucherNumber": "VOO65351",
+              "voucherAmount": "$680.00",
+              "paymentDate": "6/6/2025",
+              "vendorName": "BAYNE LLC"
+            },
+            {
+              "poNumber": "PO722484",
+              "voucherNumber": "VOO54641",
+              "voucherAmount": "$2,050.00",
+              "paymentDate": "4/29/2025",
+              "vendorName": "BAYNE LLC"
+            }
+          ],
+          "sha256": "12cad41734c1a5776720ee2fe0a26d2e6d970edf0f6ceaed5c7c54b290624b44"
+        },
+        {
+          "po": "PO722492",
+          "total": "8200.00",
+          "vouchers": [
+            {
+              "poNumber": "PO722492",
+              "voucherNumber": "VOO93706",
+              "voucherAmount": "$8,200.00",
+              "paymentDate": "9/15/2025",
+              "vendorName": "BAYNE LLC"
+            }
+          ],
+          "sha256": "77b5cd73ad3d0e8ca682dd3e6f2d81f12a197f9c3f4753c533b914978deed505"
+        },
+        {
+          "po": "PO722485",
+          "total": "6800.00",
+          "vouchers": [
+            {
+              "poNumber": "PO722485",
+              "voucherNumber": "VOO93710",
+              "voucherAmount": "$6,800.00",
+              "paymentDate": "9/15/2025",
+              "vendorName": "BAYNE LLC"
+            }
+          ],
+          "sha256": "bc1b2cb198e33789878733f824e3cdcf33a9aa32fb6fa5621d1a3e0ba85e64eb"
+        }
+      ]
+    },
+    {
+      "vendor": "MDM OFFICE SYSTEMS INC",
+      "date": "2024-06-17",
+      "reason": "Two library-furniture orders share requisition RK269478.",
+      "context": "Both cite C1776. Check supply-contract ordering terms and whether delivery or item allocation explains two orders.",
+      "orders": [
+        {
+          "PONUMBER": "PO709220",
+          "POTOTAL": 3550.24,
+          "POTITLE": "C9-SWWHS_FY24_Local_SBF_Library Furniture_Operational Excellence",
+          "CONTRACTNUMBER": "C1776",
+          "REQUISTIONNUMBER": "RK269478"
+        },
+        {
+          "PONUMBER": "PO709221",
+          "POTOTAL": 9781.78,
+          "POTITLE": "C9-SWWHS_FY24_Local_SBF_Library Furniture_Operational Excellence",
+          "CONTRACTNUMBER": "C1776",
+          "REQUISTIONNUMBER": "RK269478"
+        }
+      ],
+      "ordered_total": "13332.02",
+      "paid_total": "13332.02",
+      "payment_records": [
+        {
+          "po": "PO709220",
+          "total": "3550.24",
+          "vouchers": [
+            {
+              "poNumber": "PO709220",
+              "voucherNumber": "VON77817",
+              "voucherAmount": "$3,550.24",
+              "paymentDate": "10/25/2024",
+              "vendorName": "MDM OFFICE SYSTEMS INC"
+            }
+          ],
+          "sha256": "fb94ed283906f071d7dd7a403c53d5d94bc305efbcccdc5b661ea809aa7359be"
+        },
+        {
+          "po": "PO709221",
+          "total": "9781.78",
+          "vouchers": [
+            {
+              "poNumber": "PO709221",
+              "voucherNumber": "VON77782",
+              "voucherAmount": "$9,781.78",
+              "paymentDate": "8/21/2024",
+              "vendorName": "MDM OFFICE SYSTEMS INC"
+            }
+          ],
+          "sha256": "5104f6c2a51aac65f0c282d9dd9c982c6b81887207b79057f12b0602d1e24d8c"
+        }
+      ]
+    },
+    {
+      "vendor": "ABC TECHNICAL SOLUTIONS INC",
+      "date": "2023-07-26",
+      "reason": "Two orders describe drums and toner for the same kiosk printers. Both were paid on 29 August 2023.",
+      "context": "Both cite C15346-V6. Related supplies may still be legitimate separate purchases.",
+      "orders": [
+        {
+          "PONUMBER": "PO690942",
+          "POTOTAL": 9758.48,
+          "POTITLE": "KAO/OITI/ Permit Office MPD Ricoh Kiosk Printers  Color Drums",
+          "CONTRACTNUMBER": "C15346-V6",
+          "REQUISTIONNUMBER": "RK252694"
+        },
+        {
+          "PONUMBER": "PO690949",
+          "POTOTAL": 9961.09,
+          "POTITLE": "KAO/OITI/ Permit Office MPD Ricoh Kiosk Printers  Toners",
+          "CONTRACTNUMBER": "C15346-V6",
+          "REQUISTIONNUMBER": "RK252692"
+        }
+      ],
+      "ordered_total": "19719.57",
+      "paid_total": "19719.57",
+      "payment_records": [
+        {
+          "po": "PO690942",
+          "total": "9758.48",
+          "vouchers": [
+            {
+              "poNumber": "PO690942",
+              "voucherNumber": "VOM56117",
+              "voucherAmount": "$9,758.48",
+              "paymentDate": "8/29/2023",
+              "vendorName": "ABC TECHNICAL SOLUTIONS I"
+            }
+          ],
+          "sha256": "ea1440ff85180959dafaf0bb91cdbc32bdc411c405f60a0678102ec970c9fdac"
+        },
+        {
+          "po": "PO690949",
+          "total": "9961.09",
+          "vouchers": [
+            {
+              "poNumber": "PO690949",
+              "voucherNumber": "VOM56130",
+              "voucherAmount": "$9,961.09",
+              "paymentDate": "8/29/2023",
+              "vendorName": "ABC TECHNICAL SOLUTIONS I"
+            }
+          ],
+          "sha256": "a6ed4ab9645d24f0c2cf88a47abf4a2b48d04087f93834013c156f86334405cd"
+        }
+      ]
+    },
+    {
+      "vendor": "LELAND NELSON BURTON",
+      "date": "2023-12-13",
+      "reason": "Two orders have identical HD Woodson professional-development titles and no contract number entered.",
+      "context": "Training sessions, dates and participant groups are not available in the ledger.",
+      "orders": [
+        {
+          "PONUMBER": "PO701214",
+          "POTOTAL": 8500.0,
+          "POTITLE": "C8_HDWOODSON_FY24_LOCAL_ProfessionalDevelopment_SocialEmotionalLearning",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK265968"
+        },
+        {
+          "PONUMBER": "PO701215",
+          "POTOTAL": 3900.0,
+          "POTITLE": "C8_HDWOODSON_FY24_LOCAL_ProfessionalDevelopment_SocialEmotionalLearning",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK265975"
+        }
+      ],
+      "ordered_total": "12400.0",
+      "paid_total": "12400.00",
+      "payment_records": [
+        {
+          "po": "PO701214",
+          "total": "8500.00",
+          "vouchers": [
+            {
+              "poNumber": "PO701214",
+              "voucherNumber": "VON08830",
+              "voucherAmount": "$8,500.00",
+              "paymentDate": "2/9/2024",
+              "vendorName": "LELAND NELSON BURTON"
+            }
+          ],
+          "sha256": "dad5ce99caa931b210341cb3c35d144b6c5754d8b405bad1986d4eeed159ee4c"
+        },
+        {
+          "po": "PO701215",
+          "total": "3900.00",
+          "vouchers": [
+            {
+              "poNumber": "PO701215",
+              "voucherNumber": "VON08832",
+              "voucherAmount": "$3,900.00",
+              "paymentDate": "2/9/2024",
+              "vendorName": "LELAND NELSON BURTON"
+            }
+          ],
+          "sha256": "44af01d4f11ad4ca83bba280a22a500e9e29786b702bfdf1c6fc21f38148c006"
+        }
+      ]
+    },
+    {
+      "vendor": "COAST 2 COAST TRAVEL  INC",
+      "date": "2025-06-11",
+      "reason": "Two orders describe the same Cardozo Kings Dominion trip; both were paid on 27 June 2025.",
+      "context": "Bus capacity or separate services may explain two purchases. Compare itemized invoices.",
+      "orders": [
+        {
+          "PONUMBER": "PO726444",
+          "POTOTAL": 9500.0,
+          "POTITLE": "Cluster8_FY25_CardozoEC_Coast2Coast_Kings Dominion Field Trip",
+          "CONTRACTNUMBER": "C18868",
+          "REQUISTIONNUMBER": "RK305633"
+        },
+        {
+          "PONUMBER": "PO726477",
+          "POTOTAL": 6500.0,
+          "POTITLE": "Cluster8_FY25_CardozoEC_Coast2Coast_Kings Dominion Field Trip",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK305631"
+        }
+      ],
+      "ordered_total": "16000.0",
+      "paid_total": "16000.00",
+      "payment_records": [
+        {
+          "po": "PO726444",
+          "total": "9500.00",
+          "vouchers": [
+            {
+              "poNumber": "PO726444",
+              "voucherNumber": "VOO75719",
+              "voucherAmount": "$9,500.00",
+              "paymentDate": "6/27/2025",
+              "vendorName": "COAST 2 COAST TRAVEL  INC"
+            }
+          ],
+          "sha256": "fe9796dc5503e91162e3c6c94238b8dd5f4f41168e824e8bec56430373016410"
+        },
+        {
+          "po": "PO726477",
+          "total": "6500.00",
+          "vouchers": [
+            {
+              "poNumber": "PO726477",
+              "voucherNumber": "VOO74375",
+              "voucherAmount": "$6,500.00",
+              "paymentDate": "6/27/2025",
+              "vendorName": "COAST 2 COAST TRAVEL  INC"
+            }
+          ],
+          "sha256": "2bf288e47eb94ac57b5a12325c478532f7295036efdbfc09ffa66d10217c8c3e"
+        }
+      ]
+    },
+    {
+      "vendor": "AD BOX AGENCY GROUP LLC",
+      "date": "2024-09-17",
+      "reason": "Two OCTO promotional-item orders have identical titles. Paid vouchers total $720 less than the order amounts.",
+      "context": "Both cite C17400-V6. A lower paid amount can reflect partial performance or later adjustments; it is not a loss estimate.",
+      "orders": [
+        {
+          "PONUMBER": "PO713520",
+          "POTOTAL": 9997.5,
+          "POTITLE": "Small Purchase - FY24 - OCTO - HR Promotional Items - InterAgency",
+          "CONTRACTNUMBER": "C17400-V6",
+          "REQUISTIONNUMBER": "RK286198"
+        },
+        {
+          "PONUMBER": "PO713521",
+          "POTOTAL": 3623.45,
+          "POTITLE": "Small Purchase - FY24 - OCTO - HR Promotional Items - InterAgency",
+          "CONTRACTNUMBER": "C17400-V6",
+          "REQUISTIONNUMBER": "RK286207"
+        }
+      ],
+      "ordered_total": "13620.95",
+      "paid_total": "12900.95",
+      "payment_records": [
+        {
+          "po": "PO713520",
+          "total": "9997.50",
+          "vouchers": [
+            {
+              "poNumber": "PO713520",
+              "voucherNumber": "VOO05134",
+              "voucherAmount": "$9,997.50",
+              "paymentDate": "10/9/2024",
+              "vendorName": "AD BOX PROMO AGENCY, LLC"
+            }
+          ],
+          "sha256": "2a83a9e5b12551c8917a1ca4d570d09a52d473b2353f2a25ce5d3146dc7eafd5"
+        },
+        {
+          "po": "PO713521",
+          "total": "2903.45",
+          "vouchers": [
+            {
+              "poNumber": "PO713521",
+              "voucherNumber": "VOO05138",
+              "voucherAmount": "$2,903.45",
+              "paymentDate": "10/11/2024",
+              "vendorName": "AD BOX PROMO AGENCY, LLC"
+            }
+          ],
+          "sha256": "e7bd2fd81b7a5d7c0c073078a067d1a653bfe3a3d83e0ad5fb48f6c24b5c1833"
+        }
+      ]
+    },
+    {
+      "vendor": "FREDERIC YONNET",
+      "date": "2022-08-25",
+      "reason": "Orders on 25 and 26 August have the same Murals DC materials title; both were paid on 14 October 2022. This is a consecutive-day pair, outside the same-day screen.",
+      "context": "The public record lacks itemized scope and approval documents. No personal tie is inferred.",
+      "orders": [
+        {
+          "PONUMBER": "PO669757",
+          "POTOTAL": 6000.0,
+          "POTITLE": "FY22/DPW/OC - Murals DC Materials",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK217472"
+        },
+        {
+          "PONUMBER": "PO669834",
+          "POTOTAL": 9000.0,
+          "POTITLE": "FY22/DPW/OC - Murals DC Materials",
+          "CONTRACTNUMBER": "N/A",
+          "REQUISTIONNUMBER": "RK217691"
+        }
+      ],
+      "ordered_total": "15000.0",
+      "paid_total": "15000.00",
+      "payment_records": [
+        {
+          "po": "PO669757",
+          "total": "6000.00",
+          "vouchers": [
+            {
+              "poNumber": "PO669757",
+              "voucherNumber": "VOL42493",
+              "voucherAmount": "$6,000.00",
+              "paymentDate": "10/14/2022",
+              "vendorName": "FREDERIC YONNET"
+            }
+          ],
+          "sha256": "7ab1f963dc54e66e9da0a97472faa1d0fc318531e515e74ab113e35a86699cc0"
+        },
+        {
+          "po": "PO669834",
+          "total": "9000.00",
+          "vouchers": [
+            {
+              "poNumber": "PO669834",
+              "voucherNumber": "VOL42483",
+              "voucherAmount": "$9,000.00",
+              "paymentDate": "10/14/2022",
+              "vendorName": "FREDERIC YONNET"
+            }
+          ],
+          "sha256": "e59f7f3ec27224368048510f775f238669a0e6808bbac58260e3f394dec8fc58"
+        }
+      ]
+    }
+  ],
+  "mvs_payments": [
+    {
+      "po": "PO666063",
+      "total": "8533471.30",
+      "vouchers": [
+        {
+          "poNumber": "PO666063",
+          "voucherNumber": "VOL36793",
+          "voucherAmount": "$1,196,286.75",
+          "paymentDate": "10/4/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666063",
+          "voucherNumber": "VOL23756",
+          "voucherAmount": "$3,994,009.50",
+          "paymentDate": "9/22/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666063",
+          "voucherNumber": "VOL22661",
+          "voucherAmount": "$1,815,403.80",
+          "paymentDate": "8/26/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666063",
+          "voucherNumber": "VOL22363",
+          "voucherAmount": "$821,167.20",
+          "paymentDate": "8/25/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666063",
+          "voucherNumber": "VOL19623",
+          "voucherAmount": "$706,604.05",
+          "paymentDate": "8/19/2022",
+          "vendorName": "MVS INC"
+        }
+      ],
+      "sha256": "28b95055457da3861b02df530b4c050c9ba0e800e0e888f8e2fd94b1bf300993"
+    },
+    {
+      "po": "PO666822",
+      "total": "2878910.80",
+      "vouchers": [
+        {
+          "poNumber": "PO666822",
+          "voucherNumber": "VOL25545",
+          "voucherAmount": "$165,246.40",
+          "paymentDate": "10/11/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666822",
+          "voucherNumber": "VOL39966",
+          "voucherAmount": "$85,737.40",
+          "paymentDate": "10/7/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666822",
+          "voucherNumber": "VOL17746",
+          "voucherAmount": "$300,448.00",
+          "paymentDate": "8/26/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666822",
+          "voucherNumber": "VOL14353",
+          "voucherAmount": "$1,575,017.20",
+          "paymentDate": "8/9/2022",
+          "vendorName": "MVS INC"
+        },
+        {
+          "poNumber": "PO666822",
+          "voucherNumber": "VOL12340",
+          "voucherAmount": "$752,461.80",
+          "paymentDate": "8/8/2022",
+          "vendorName": "MVS INC"
+        }
+      ],
+      "sha256": "8c35caa4560d99d63a6d3ea7e8e207311c060152038a74348481f4f4ea93bb5d"
+    }
+  ],
+  "mvs_total": "11412382.10",
+  "bobb_payments": {
+    "po": "PO684553",
+    "total": "187020.00",
+    "vouchers": [
+      {
+        "poNumber": "PO684553",
+        "voucherNumber": "VOM84831",
+        "voucherAmount": "$30,020.00",
+        "paymentDate": "10/27/2023",
+        "vendorName": "THE ROBERT BOBB GROUP LLC"
+      },
+      {
+        "poNumber": "PO684553",
+        "voucherNumber": "VOM73391",
+        "voucherAmount": "$30,440.00",
+        "paymentDate": "10/3/2023",
+        "vendorName": "THE ROBERT BOBB GROUP LLC"
+      },
+      {
+        "poNumber": "PO684553",
+        "voucherNumber": "VOM73386",
+        "voucherAmount": "$28,640.00",
+        "paymentDate": "10/3/2023",
+        "vendorName": "THE ROBERT BOBB GROUP LLC"
+      },
+      {
+        "poNumber": "PO684553",
+        "voucherNumber": "VOM55256",
+        "voucherAmount": "$27,980.00",
+        "paymentDate": "9/12/2023",
+        "vendorName": "THE ROBERT BOBB GROUP LLC"
+      },
+      {
+        "poNumber": "PO684553",
+        "voucherNumber": "VOM44343",
+        "voucherAmount": "$28,050.00",
+        "paymentDate": "8/1/2023",
+        "vendorName": "THE ROBERT BOBB GROUP LLC"
+      },
+      {
+        "poNumber": "PO684553",
+        "voucherNumber": "VOM44339",
+        "voucherAmount": "$41,890.00",
+        "paymentDate": "8/1/2023",
+        "vendorName": "THE ROBERT BOBB GROUP LLC"
+      }
+    ],
+    "sha256": "b070e3ca998a5e640fe91f04f3e2d752d6749017faf9db5e7321c1733845cff7"
+  },
+  "bobb_named_vouchers": [
+    {
+      "poNumber": "PO684553",
+      "voucherNumber": "VOM44343",
+      "voucherAmount": "$28,050.00",
+      "paymentDate": "8/1/2023",
+      "vendorName": "THE ROBERT BOBB GROUP LLC"
+    },
+    {
+      "poNumber": "PO684553",
+      "voucherNumber": "VOM44339",
+      "voucherAmount": "$41,890.00",
+      "paymentDate": "8/1/2023",
+      "vendorName": "THE ROBERT BOBB GROUP LLC"
+    }
+  ],
+  "relay_orders": [
+    {
+      "PONUMBER": "PO676253",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C2_Beers_FY23_Local_Relay_Educate the Whole Child",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO676661",
+      "POTOTAL": 75000.0,
+      "POTITLE": "FY23 OSSE TAL SPDG MTSS Professional Development for DCPS Leaders - Federal - Ready for Approval (WP",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO668657",
+      "POTOTAL": 3666.0,
+      "POTITLE": "C4_LafayetteES_FY22_TitleII_RelayGSE_PD_Promote_Equity",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO676550",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C3_Langley_FY23_Local_Relay_Educate the Whole Child",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO658533-V2",
+      "POTOTAL": 175690.0,
+      "POTITLE": "| FY22 | ESSER III | Accelerated Learning | Inclusive Leaders Cohort | 92 - Ready for Approval (WPP)",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO658500",
+      "POTOTAL": 249900.0,
+      "POTITLE": "OES_FY22_Local_Professional Development_EducateTheWholeChild",
+      "CONTRACTNUMBER": "GAGA-2021-C-0023"
+    },
+    {
+      "PONUMBER": "PO678085",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C2_MotenES_SY22-23_Local_PandemicSupplements_Contractual_Relay",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO661314-V3",
+      "POTOTAL": 30426.07,
+      "POTITLE": "FY22 - AA0 - Serve DC - Relay Graduate School of Education Grant AmeriCorps (FOFX) - Deobligate",
+      "CONTRACTNUMBER": null
+    },
+    {
+      "PONUMBER": "PO674951",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C2_Savoy_FY23_ESSER3_ Need by 10/1/22_Relay Contract_EducateTheWholeChild",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO675342",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C3_Nalle_FY22/23_Local _PD- Relay/Regional Support _Educate the whole child",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO676547",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C2_Stanton_FY23_LocalAtRisk_Contract_Relay_EnsureExcellent Schools",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO667060",
+      "POTOTAL": 465000.0,
+      "POTITLE": "DCPS_FY22_SEAD_WeeklyDataMeetingProfessionalDevelopment_Relay_EmpowerOurPeople",
+      "CONTRACTNUMBER": "GAGA-2021-C-0023"
+    },
+    {
+      "PONUMBER": "PO677564",
+      "POTOTAL": 497500.0,
+      "POTITLE": "OSEAD_FY23_ESSER3_ Need by 10/1/22_WeeklyDataMeetingProfessionalDevelopment_Relay_EmpowerOurPeople",
+      "CONTRACTNUMBER": "GAGA-2021-C-0023"
+    },
+    {
+      "PONUMBER": "PO678561",
+      "POTOTAL": 130500.0,
+      "POTITLE": "FY23 OSSE TAL Inclusive Leaders Cohort ESSERIII Federal - Ready for Approval (WPP) - D. Manning 12.6",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO676549",
+      "POTOTAL": 6250.0,
+      "POTITLE": "C3_ThomasES_FY23_Local_RELAYMOUSy22-23Coaching_Educate the whole child",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO691580",
+      "POTOTAL": 55000.0,
+      "POTITLE": "FY24_OES_Data Bootcamp Meeting Relay_September 2023_EmpowerOurPeople",
+      "CONTRACTNUMBER": "n/a"
+    },
+    {
+      "PONUMBER": "PO691527",
+      "POTOTAL": 11700.0,
+      "POTITLE": "C7_AliceDealMS_22-23_RELAY_ESSER",
+      "CONTRACTNUMBER": "n/a"
+    },
+    {
+      "PONUMBER": "PO684184-V2",
+      "POTOTAL": 63000.0,
+      "POTITLE": "FY23 Relay Graduate School of Education Formula Fixed Grant",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO698234",
+      "POTOTAL": 20000.0,
+      "POTITLE": "OSIS_FY24_Transformation_INVSCH_Moten ES Leadership PD_EducateTheWholeChild",
+      "CONTRACTNUMBER": "n/a"
+    },
+    {
+      "PONUMBER": "PO690207",
+      "POTOTAL": 53900.0,
+      "POTITLE": "FY24_OES_Data Bootcamp Meeting Relay_EmpowerOurPeople",
+      "CONTRACTNUMBER": "n/a"
+    },
+    {
+      "PONUMBER": "PO687049",
+      "POTOTAL": 17500.0,
+      "POTITLE": "OLD_FY23_LDD_PD Audio Visual Supports for Summers Events_EmpowerOurPeople",
+      "CONTRACTNUMBER": "n/a"
+    },
+    {
+      "PONUMBER": "PO689197",
+      "POTOTAL": 99750.0,
+      "POTITLE": "FY23-OSSE-TAL ILC Summer 2023 Bridge PD- SPDG Federal Funds - Ready for Approval (WPP) - S. Reshtya ",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO702645",
+      "POTOTAL": 720550.0,
+      "POTITLE": "OS_FY24_Core_ESSER III_Need by 10/1_Relay_EnsureExcellentSchools",
+      "CONTRACTNUMBER": "GAGA-2023-C-0396"
+    },
+    {
+      "PONUMBER": "PO702480",
+      "POTOTAL": 99999.0,
+      "POTITLE": "FY24 OSSE TAL Inclusive Leadership Cohort SPDG Federal Funds - Ready for Approval (WPP) 1.5.24",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO710082",
+      "POTOTAL": 28800.0,
+      "POTITLE": "OSIS_FY24_Transformation_INVSCH_Cardozo EC Relay PD_EducateTheWholeChild",
+      "CONTRACTNUMBER": "n/a"
+    },
+    {
+      "PONUMBER": "PO709906",
+      "POTOTAL": 22000.0,
+      "POTITLE": "OTL_FY24_Title II_PL Team_RELAY PD Training_EmpowerOurPeople",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO705182",
+      "POTOTAL": 99441.0,
+      "POTITLE": "FY24 OSSE TAL Inclusive Leadership Program Evaluation SPDG Federal - Ready for Approval (WPP) - 3.7.",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO708139",
+      "POTOTAL": 71000.0,
+      "POTITLE": "C2_BooneES_SY24_local_Relay_educatethewholechild",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO721258",
+      "POTOTAL": 2750.0,
+      "POTITLE": "OSEAD_FY25_CTE_Perkins_Admission and Conference Fees_Educate the Whole Child",
+      "CONTRACTNUMBER": "N/A"
+    },
+    {
+      "PONUMBER": "PO720747",
+      "POTOTAL": 75000.0,
+      "POTITLE": "FY25 OSSE TAL SPDG Weekly Data Meeting (DCPS Initiative) Federal - Ready for Approval (WPP) - 1.8.25",
+      "CONTRACTNUMBER": "N/A"
+    }
+  ],
+  "ranking": "Follow-up value: documented issue, identifiable transactions, available evidence and a specific unanswered question. Not a probability of misconduct."
+}

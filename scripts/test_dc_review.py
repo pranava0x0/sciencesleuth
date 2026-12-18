@@ -1,0 +1,53 @@
+"""Independent checks of published evidence against downloaded source records."""
+import hashlib,json,unittest,re
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from pathlib import Path
+from decimal import Decimal
+ROOT=Path(__file__).resolve().parents[1];RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
+def read(p):return json.loads(p.read_text())
+def money(s):return Decimal(str(s).replace('$','').replace(',',''))
+class DCReviewTests(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json');cls.d=read(OUT/'dc-four-years.json')
+  cls.raw=[r for y in range(2022,2026) for r in read(RAW/f'dc-all-{y}.json')];cls.pos={(r['PONUMBER'] or '').strip():r for r in cls.raw if (r['PONUMBER'] or '').strip()}
+ def test_report_files_and_scope(self):
+  for r in self.inv:
+   p=RAW/r['raw_file'];self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),r['sha256'])
+   self.assertTrue('2022'<=r['date'][:4]<='2025' or ('FY2025' in r.get('scope_note','') and r['date'].startswith('2026')))
+   self.assertGreater(r['pages'],0)
+   self.assertEqual(r.get('unprocessed_pages',[]),[],r['title'])
+  self.assertEqual(sum(r['family']=='auditor' for r in self.inv),70)
+ def test_population_and_groups(self):
+  self.assertEqual(len(self.raw),78059);self.assertEqual(len(self.pos),71588)
+  self.assertEqual(sum(y['orders'] for y in self.d['years']),len(self.pos))
+  self.assertEqual(datetime.fromtimestamp(self.pos['PO736050']['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).strftime('%Y-%m-%d'),'2025-12-31')
+  for g in self.d['groups']:
+   self.assertTrue(all(datetime.fromtimestamp(self.pos[o['po']]['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).strftime('%Y-%m-%d')==g['date'] for o in g['orders']))
+   self.assertEqual(sum(money(self.pos[o['po']]['POTOTAL']) for o in g['orders']),money(g['total']))
+   self.assertTrue(all(0<money(o['amount'])<=10000 for o in g['orders']))
+ def test_contract_payment_crossmatch(self):
+  expected={'PO666063':'GAGA-2022-C-0132','PO666822':'GAGA-2022-C-0217'}
+  for po,contract in expected.items():
+   self.assertEqual(self.pos[po]['CONTRACTNUMBER'],contract)
+   vs=read(RAW/f'dc-payments-{po}.json')['results']
+   self.assertEqual(len(vs),5);self.assertTrue(all(v['poNumber']==po and v['vendorName']=='MVS INC' for v in vs))
+   self.assertEqual(sum(money(v['voucherAmount']) for v in vs),money(self.pos[po]['POTOTAL']))
+  self.assertEqual(sum(money(r['total']) for r in self.e['mvs_payments']),Decimal('11412382.10'))
+  report=read(RAW/'dc-report-4b7a2985f97fbdd8.pages.json')[51]
+  for contract in expected.values():self.assertIn(contract,report)
+ def test_voucher_subset_and_small_orders(self):
+  named=self.e['bobb_named_vouchers'];self.assertEqual({v['voucherNumber'] for v in named},{'VOM44343','VOM44339'})
+  self.assertEqual(sum(money(v['voucherAmount']) for v in named),Decimal('69940'))
+  for g in self.e['order_priorities']:
+   vs=[v for p in g['payment_records'] for v in read(RAW/f"dc-payments-{p['po']}.json")['results']]
+   self.assertEqual(len({v['voucherNumber'] for v in vs}),len(vs))
+   self.assertEqual(sum(money(v['voucherAmount']) for v in vs),money(g['paid_total']))
+   self.assertTrue(all(v['poNumber'] in {p['po'] for p in g['payment_records']} for v in vs))
+  ad=next(g for g in self.e['order_priorities'] if g['vendor'].startswith('AD BOX'))
+  self.assertEqual(money(ad['ordered_total'])-money(ad['paid_total']),Decimal('720'))
+ def test_no_unjustified_relay_join(self):
+  rows=[r for r in self.pos.values() if 'RELAY' in (r['SUPPLIER'] or '').upper()]
+  self.assertEqual(len(rows),30);self.assertFalse(any(money(r['POTOTAL'])==30000 for r in rows))
+if __name__=='__main__':unittest.main()

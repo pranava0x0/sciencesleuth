@@ -1,0 +1,463 @@
+{
+  "screen": {
+    "raw_rows": 34742,
+    "distinct_orders": 29502,
+    "band_orders": 3096,
+    "band_vendors": 1065,
+    "band": "9900 <= order total < 10000",
+    "scope": "Existing citywide amount-screen snapshot; this is a selection screen, not a fraud rate.",
+    "top_counts": [
+      [
+        "ABC TECHNICAL SOLUTIONS INC",
+        156
+      ],
+      [
+        "METROPOLITAN OFFICE PRODUCTS",
+        123
+      ],
+      [
+        "THE HAMILTON GROUP",
+        65
+      ],
+      [
+        "LASER ART INC",
+        63
+      ],
+      [
+        "SKY LLC DBA/US OFFICE SOLUTIONS",
+        58
+      ],
+      [
+        "Toucan Printing and Promotional Products",
+        52
+      ],
+      [
+        "MVS INC",
+        49
+      ],
+      [
+        "LEXIA LEARNING SYSTEMS LL",
+        42
+      ],
+      [
+        "TOTAL OFFICE PRODUCTS INC",
+        40
+      ],
+      [
+        "GENERAL MERCHANDISE",
+        40
+      ],
+      [
+        "BLUEBAY OFFICE INC",
+        39
+      ],
+      [
+        "MDM OFFICE SYSTEMS INC",
+        37
+      ]
+    ]
+  },
+  "expanded_vendor_counts": [
+    {
+      "vendor": "Kaari Hughs",
+      "orders": 422,
+      "positive_below_10000": 163,
+      "above_10000": 242
+    },
+    {
+      "vendor": "ROZETA JONES",
+      "orders": 46,
+      "positive_below_10000": 46,
+      "above_10000": 0
+    },
+    {
+      "vendor": "VISION SECURITY SOLUTIONS LLC",
+      "orders": 148,
+      "positive_below_10000": 57,
+      "above_10000": 86
+    }
+  ],
+  "vision_small_order_groups": [
+    {
+      "orders": [
+        {
+          "PONUMBER": "PO603595",
+          "POTOTAL": 9750.0,
+          "POTITLE": "OCOO_Facilities_FY19_Local_Furnish Only Electronic Access Control Credentials_Ensure Excellent Schoo",
+          "REQUISTIONNUMBER": "RK114817",
+          "CONTRACTNUMBER": "C15185-V2",
+          "ORDEREDDATE": 1557360473000
+        },
+        {
+          "PONUMBER": "PO603596",
+          "POTOTAL": 9750.0,
+          "POTITLE": "OCOO_Facilities_FY19_Local_Configure New and Existing Electronic Access Control Credentials_Ensure E",
+          "REQUISTIONNUMBER": "RK114818",
+          "CONTRACTNUMBER": "C15185-V2",
+          "ORDEREDDATE": 1557360753000
+        }
+      ],
+      "voucher_total": "19500.00",
+      "vouchers": [
+        {
+          "poNumber": "PO603595",
+          "voucherNumber": "VOH50026",
+          "voucherAmount": "$9,750.00",
+          "paymentDate": "10/10/2019"
+        },
+        {
+          "poNumber": "PO603596",
+          "voucherNumber": "VOH50023",
+          "voucherAmount": "$9,750.00",
+          "paymentDate": "10/10/2019"
+        }
+      ]
+    },
+    {
+      "orders": [
+        {
+          "PONUMBER": "PO625571",
+          "POTOTAL": 9992.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Nalle ES RS2 Access Control Install_Ensure Excellent Schools",
+          "REQUISTIONNUMBER": "RK154385",
+          "CONTRACTNUMBER": "N/A",
+          "ORDEREDDATE": 1592492551000
+        },
+        {
+          "PONUMBER": "PO625572",
+          "POTOTAL": 9977.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Truesdell EC RS2 Access Control Install_Ensure Excellent Schools",
+          "REQUISTIONNUMBER": "RK154386",
+          "CONTRACTNUMBER": "N/A",
+          "ORDEREDDATE": 1592492548000
+        },
+        {
+          "PONUMBER": "PO625573",
+          "POTOTAL": 9958.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Janney ES RS2 Access Control Install_Ensure Excellent Schools",
+          "REQUISTIONNUMBER": "RK154341",
+          "CONTRACTNUMBER": "N/A",
+          "ORDEREDDATE": 1592492549000
+        },
+        {
+          "PONUMBER": "PO625574",
+          "POTOTAL": 9945.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Enterprise Access Control Server_Ensure Excellent Schools",
+          "REQUISTIONNUMBER": "RK154335",
+          "CONTRACTNUMBER": "N/A",
+          "ORDEREDDATE": 1592492550000
+        }
+      ],
+      "voucher_total": "39872.00",
+      "vouchers": [
+        {
+          "poNumber": "PO625571",
+          "voucherNumber": "VOI85519",
+          "voucherAmount": "$9,992.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO625572",
+          "voucherNumber": "VOI85527",
+          "voucherAmount": "$9,977.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO625573",
+          "voucherNumber": "VOI85518",
+          "voucherAmount": "$9,958.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO625574",
+          "voucherNumber": "VOI69419",
+          "voucherAmount": "$9,945.00",
+          "paymentDate": "8/27/2020"
+        }
+      ]
+    },
+    {
+      "orders": [
+        {
+          "PONUMBER": "PO629153",
+          "POTOTAL": 9890.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local)_Intrusion MasterMind Account Maintenance_Ensure Excellent Schools",
+          "REQUISTIONNUMBER": "RK158691",
+          "CONTRACTNUMBER": "C15185-V4",
+          "ORDEREDDATE": 1599600980000
+        },
+        {
+          "PONUMBER": "PO629154",
+          "POTOTAL": 9988.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Repair and Integrate SWW @ FS Intrusion Detection System_Ensure Excellent",
+          "REQUISTIONNUMBER": "RK159050",
+          "CONTRACTNUMBER": "N/A",
+          "ORDEREDDATE": 1599601054000
+        },
+        {
+          "PONUMBER": "PO629155",
+          "POTOTAL": 9905.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Integrate Intrusion Detection Systems at 11 Schools_Ensure Excellent Scho",
+          "REQUISTIONNUMBER": "RK159254",
+          "CONTRACTNUMBER": "N/A",
+          "ORDEREDDATE": 1599601150000
+        },
+        {
+          "PONUMBER": "PO629156",
+          "POTOTAL": 9976.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Repair Intrusion Detection System at Bruce Monroe_Ensure Excellent School",
+          "REQUISTIONNUMBER": "RK159251",
+          "CONTRACTNUMBER": "C15185-V4",
+          "ORDEREDDATE": 1599601195000
+        },
+        {
+          "PONUMBER": "PO629157",
+          "POTOTAL": 9965.0,
+          "POTITLE": "OCOO_Facilities_FY20_Local_Burroughs ES Intrusion System Upgrade and Networking_Ensure Excellent Sch",
+          "REQUISTIONNUMBER": "RK159250",
+          "CONTRACTNUMBER": "C15185-V4",
+          "ORDEREDDATE": 1599601251000
+        }
+      ],
+      "voucher_total": "49724.00",
+      "vouchers": [
+        {
+          "poNumber": "PO629153",
+          "voucherNumber": "VOI85530",
+          "voucherAmount": "$9,890.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO629154",
+          "voucherNumber": "VOI85529",
+          "voucherAmount": "$9,988.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO629155",
+          "voucherNumber": "VOI85528",
+          "voucherAmount": "$9,905.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO629156",
+          "voucherNumber": "VOI85524",
+          "voucherAmount": "$9,976.00",
+          "paymentDate": "10/6/2020"
+        },
+        {
+          "poNumber": "PO629157",
+          "voucherNumber": "VOI85525",
+          "voucherAmount": "$9,965.00",
+          "paymentDate": "10/6/2020"
+        }
+      ]
+    }
+  ],
+  "vision_large_orders": [
+    {
+      "po": "PO614749",
+      "pass_order": {
+        "PONUMBER": "PO614749-V4",
+        "POTOTAL": 1306808.0,
+        "CONTRACTNUMBER": "GAGA-2019-C-0010"
+      },
+      "voucher_total": "1306808.00",
+      "vouchers": [
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI89810",
+          "voucherAmount": "$100,565.50",
+          "paymentDate": "10/19/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI74757",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "9/14/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI63182",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "8/17/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI54574",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "7/17/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI43986",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "6/11/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI35984",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "5/21/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI27070",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "4/28/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI16988",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "4/3/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOI06035",
+          "voucherAmount": "$151,687.50",
+          "paymentDate": "2/25/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOH96274",
+          "voucherAmount": "$100,567.50",
+          "paymentDate": "2/25/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOH93133",
+          "voucherAmount": "$147,497.50",
+          "paymentDate": "1/17/2020"
+        },
+        {
+          "poNumber": "PO614749",
+          "voucherNumber": "VOH90749",
+          "voucherAmount": "$102,517.50",
+          "paymentDate": "12/23/2019"
+        }
+      ]
+    },
+    {
+      "po": "PO656346",
+      "pass_order": {
+        "PONUMBER": "PO656346-V4",
+        "POTOTAL": 1530905.0,
+        "CONTRACTNUMBER": "C15185-V5"
+      },
+      "voucher_total": "1530905.00",
+      "vouchers": [
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOL46084",
+          "voucherAmount": "$259,202.75",
+          "paymentDate": "10/27/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOL31830",
+          "voucherAmount": "$114,188.75",
+          "paymentDate": "10/18/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOL16262",
+          "voucherAmount": "$114,169.75",
+          "paymentDate": "8/26/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOL03953",
+          "voucherAmount": "$194,522.50",
+          "paymentDate": "7/15/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK95595",
+          "voucherAmount": "$34,000.00",
+          "paymentDate": "6/24/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK81386",
+          "voucherAmount": "$112,983.75",
+          "paymentDate": "5/17/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK73728",
+          "voucherAmount": "$122,653.75",
+          "paymentDate": "4/29/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK59678",
+          "voucherAmount": "$121,274.75",
+          "paymentDate": "4/5/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK49935",
+          "voucherAmount": "$118,957.75",
+          "paymentDate": "2/17/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK44115",
+          "voucherAmount": "$112,983.75",
+          "paymentDate": "2/4/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK44121",
+          "voucherAmount": "$112,983.75",
+          "paymentDate": "2/4/2022"
+        },
+        {
+          "poNumber": "PO656346",
+          "voucherNumber": "VOK44118",
+          "voucherAmount": "$112,983.75",
+          "paymentDate": "2/4/2022"
+        }
+      ]
+    }
+  ],
+  "large_voucher_total": "2837713.00",
+  "documented_findings": {
+    "vision": "June 2 2023 OAG memorandum in B25-0315 package: reviews not obtained; modifications missing; advised retroactive Council approval. Separate from small-order clusters; no finding of bribery.",
+    "barnes": "BEGA 23-0007-P: ONSE manager approved payments and monitored ERCPCP while working for it through Bridging the Gap DC; admitted conflict violation; $2,500 fine. Known adjudication, not a new criminal fraud finding."
+  },
+  "sources": {
+    "vision_packet": "https://legiscan.com/DC/text/B25-0315/id/2823617/Washington_D_C_-2023-B25-0315-Introduced.pdf#page=12",
+    "barnes": "https://www.bega.dc.gov/node/61751",
+    "orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+    "payments": "https://contracts.ocp.dc.gov/payments/search",
+    "vision_enrolled": "https://legiscan.com/DC/text/B25-0315/id/2827448/Washington_D_C_-2023-B25-0315-Enrolled.pdf"
+  },
+  "limitations": [
+    "No personal tie established for Vision, Rozeta Jones or Kaari Hughs.",
+    "Current PO revisions may change dates and totals; not all dated clusters are original same-day awards.",
+    "No attempt to identify the unnamed FEMS contractor from the guilty-plea case.",
+    "ONSE prime-vendor records do not establish the specific subcontract payments described in the settlement.",
+    "Enrolled section 2 covers option years two and four; it does not repeat the introduced section 2 approval of PO614749-V4 and PO656346-V4. The July 2025 OIG table p43 lists all four Vision option years as retroactively approved; the sources differ, so the 2023 memo does not establish a continuing absence of approval."
+  ],
+  "input_hashes": {
+    "dc-expanded-vendors.json": "023851a72b912581f2fc6577525427c8e87e7d8519903576c94a503606425f8c",
+    "dc-orders.json": "e281a82f3861165df706d902ef476c8dbd9f6535b3599155096b729d29306009",
+    "dc-barnes.pdf": "14bf6cfc405229ac2b9a50c412e1ba74903562f7aa810b3899518e38641797a4",
+    "dc-2019-july.pdf": "2f79b7c9795e5bac1a7050d12c696c1a0fe197a6a1b1130ffab0daffe3563ab4",
+    "dc-payments-PO603595.json": "838a68163f30a84bfda16eb33149c2937f6cc81093b51088515865f05c464258",
+    "dc-payments-PO603596.json": "3c23f38180fbc4302b1c479dcd95e293d829173df944189dd5ce6d20fe2afa60",
+    "dc-payments-PO625571.json": "63ea32f4b547b8241ba11c2a8c35e28ceb1ec1cc42997a60ff60ebd30e4218bd",
+    "dc-payments-PO625572.json": "e775909d65ad20892708d7bbde2c4839f0ab6dc7c6a5d27069b7aa420f349646",
+    "dc-payments-PO625573.json": "78f2ce62da45470f8d8e0ae0275edaeafae3f38a36f0b360c8830190d08ca270",
+    "dc-payments-PO625574.json": "30f0ecf692ebb6a0cb9da5efded9f68083b7ceb567f92bf08c37a2549b819155",
+    "dc-payments-PO629153.json": "66debd586378d8f14285bc3fbd3ebbf3ea172316c4454fc12a3d7cef68c8e7ca",
+    "dc-payments-PO629154.json": "aa9624c42a31298cbcb7f67432441fe04bec420546dae9d4436e5d0f2b3e6166",
+    "dc-payments-PO629155.json": "54251c3e6e7b99ea97f3d2dabb23d54fb7d2f25be4ac16dbabeb14e2b4f97810",
+    "dc-payments-PO629156.json": "619f60409baf263c3b9a3fa942667771f191b9028c1a87a11817ed4cee02803b",
+    "dc-payments-PO629157.json": "7042d61b5326cc7f36ca6d90009a9e439704b7dbd892cca201026ead651c9fa9",
+    "dc-payments-PO614749.json": "97619f2cf948e4eceeb907e2c004eb753e08b91f3c273254b52bbb1b73010221",
+    "dc-payments-PO656346.json": "3f7afa96c7e49557b7c5b999c4f06ba2cdc981f94649f1adf3edbe4a8e4c3c63"
+  }
+}
