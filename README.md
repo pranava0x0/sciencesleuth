@@ -2,15 +2,15 @@
 
 [Live site](https://pranava0x0.github.io/sciencesleuth/)
 
-Five investigations, with source images and reproducible evidence:
+Current investigations, with original images, numerical results and limits:
 
-- Met object 834275: the corrected title and old dimension label disagree.
-- A journal reinstatement is missing from the original DOI's Crossref update linkage.
-- [Kepler candidate K07833.01](https://pranava0x0.github.io/sciencesleuth/kepler.html): actual light curves show seven usable dips; target pixels locate the dimming close to the star, with no resolved Gaia neighbor at the fitted position.
-- A date-led passage scan finds 13 backward jumps in Dracula, including a 57-day rewind.
-- A Holmes quotation explainer assigns the year of one newspaper story to another.
+- [DC procurement](https://pranava0x0.github.io/sciencesleuth/dc.html): ten $9,999.74 orders under one requisition; separate official findings document deliberate splitting and a friendship scheme. The new order patterns remain unresolved.
+- [V630 Cas](https://pranava0x0.github.io/sciencesleuth/stellar.html): two December 1982 plates support a possible earlier outburst, pending independent confirmation.
+- [PPP](https://pranava0x0.github.io/sciencesleuth/ppp.html): matching borrower records show multiple forgiven first-draw loans; common tax identity and impropriety are unproven.
+- [Shredded documents](https://pranava0x0.github.io/sciencesleuth/shredded.html): 28 physical strips placed with the original as a reference. Edge-only ordering failed; this recovered no unknown historical evidence.
+- [Kepler K07833.01](https://pranava0x0.github.io/sciencesleuth/kepler.html): measured light curves and pixels retain an unresolved planet-versus-binary interpretation.
 
-These include new cross-source checks and corpus measurements, not claims of five unprecedented scientific discoveries. Read the evidence drawers and [source notes](docs/SOURCES.md) for scope and counterevidence.
+[New investigation inputs and reproduction](docs/NEW-METHODS.md). Earlier museum, publication and literary checks remain under “Earlier investigations” on the site. No Astra execution is claimed.
 
 ## Reproduce
 

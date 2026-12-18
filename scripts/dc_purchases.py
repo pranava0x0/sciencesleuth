@@ -51,5 +51,12 @@ def main():
     for j,r in enumerate(dunbar):ax.text(10150,j,f"${r['POTOTAL']:,.2f}",va='center',fontsize=10)
     ax.text(0,1.08,'31 July 2023 · same title · $19,986.65 total · contract field N/A',transform=ax.transAxes,fontsize=10,color='#5b625d')
     fig.tight_layout(h_pad=3);fig.savefig(OUT/'assets/dc-orders.png',dpi=180);plt.close(fig)
+    fig,axes=plt.subplots(2,1,figsize=(5,9),gridspec_kw={'height_ratios':[3,1.3]})
+    for ax,rows,title in [(axes[0],laser,'DCPS → Laser Art\n10 orders of $9,999.74'),(axes[1],dunbar,'Dunbar → 7 Pointe Planning')]:
+        ax.barh(range(len(rows)),[r['POTOTAL'] for r in rows],color='#275441',height=.55)
+        ax.set_yticks(range(len(rows)),[r['PONUMBER'] for r in rows],fontsize=10);ax.invert_yaxis()
+        ax.set_xlim(0,10500);ax.axvline(10000,color='#9b4d2c',ls='--');ax.set_xticks([0,5000,10000],['$0','$5,000','$10,000'],fontsize=10)
+        ax.set_title(title,loc='left',fontsize=14,pad=18)
+    fig.tight_layout(h_pad=3);fig.savefig(OUT/'assets/dc-orders-mobile.png',dpi=180);plt.close(fig)
     print('DC verified:',len(raw),'rows;',len(laser),'same-requisition orders; Dunbar total',sum(r['POTOTAL'] for r in dunbar))
 if __name__=='__main__':main()

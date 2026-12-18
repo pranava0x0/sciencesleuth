@@ -1,33 +1,46 @@
 [
   {
-    "rank": 1,
-    "category": "Document reconstruction",
-    "title": "Reassemble shredded pages with missing pieces",
-    "experiment": "Start with one DARPA puzzle. Hide 10% of its fragments, then measure correct joins and readable text against the known solution.",
-    "why": "Closest match to your interest in destroyed evidence; mistakes can be measured. Existing puzzle solutions are benchmarks, not new historical findings.",
-    "evidence": "Columbia describes its original reconstruction work. Recovering the full-resolution input files still needs verification.",
-    "source": "https://www.ee.columbia.edu/ln/dvmm/shredder/"
+    "category": "DC procurement",
+    "title": "Orders just below $10,000",
+    "why": "The user identified a specific threshold and mechanism. Public purchase orders expose dates, amounts, requisitions and contracts.",
+    "outcome": "Ten $9,999.74 orders share one requisition. A separate OIG case explicitly documents splitting to retain a preferred vendor. The new orders do not establish fraud.",
+    "result_url": "dc.html",
+    "status": "Investigated",
+    "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+    "rank": 1
   },
   {
     "rank": 2,
-    "category": "Fraud",
-    "title": "Find inflated payroll claims in PPP records",
-    "experiment": "Reconstruct one established case, then test which public loan fields would have flagged it before the prosecution. Compare against legitimate borrowers.",
-    "why": "A concrete fraud example with an independently documented outcome. Shared addresses alone would not establish fraud.",
-    "evidence": "DOJ: CBL Worldwide II claimed 73 employees and $4.8 million payroll; Johnson admitted the company had neither. Two loans totaled $1,007,650. Public loan rows still need to be matched.",
-    "source": "https://www.justice.gov/usao-az/pr/phoenix-man-sentenced-prison-fraudulently-obtaining-1-million-ppp-loans"
+    "category": "Document reconstruction",
+    "title": "Physical shredded-page reconstruction",
+    "why": "Two physical scans and an intact reference make recovery errors measurable.",
+    "source": "https://www.ee.columbia.edu/ln/dvmm/shredder/",
+    "outcome": "Placed 28 of 30 strips with reference assistance. Edge-only ordering failed; removing three strips covers 10.5% of reference ink.",
+    "result_url": "shredded.html",
+    "status": "Investigated"
   },
   {
     "rank": 3,
-    "category": "Astronomy",
-    "title": "Look for earlier outbursts on century-old photographic plates",
-    "experiment": "Choose one known transient. Retrieve its DASCH measurements and plate cutouts; inspect earlier brightenings against nearby stars and plate defects.",
-    "why": "Old measurements plus the original images allow a candidate event to be checked.",
-    "evidence": "DASCH DR7 provides light curves, cutouts, plate photometry and logbook images. No new outburst has been found in this project yet.",
-    "source": "https://dasch.cfa.harvard.edu/dr7/data-products/"
+    "category": "Fraud",
+    "title": "Repeated forgiven first-draw PPP loans",
+    "why": "SBA publishes individual loan and forgiveness records; documented duplicate-loan problems provide a concrete test.",
+    "source": "https://www.justice.gov/usao-az/pr/phoenix-man-sentenced-prison-fraudulently-obtaining-1-million-ppp-loans",
+    "outcome": "Eight matching name/address groups have 17 forgiven first-draw records from multiple lenders. Tax IDs and loan files are needed to establish impropriety.",
+    "result_url": "ppp.html",
+    "status": "Investigated"
   },
   {
     "rank": 4,
+    "category": "Astronomy",
+    "title": "V630 Cas in December 1982",
+    "why": "Its sparse published outburst history can be tested against dated photographic plates and nearby stars.",
+    "source": "https://dasch.cfa.harvard.edu/dr7/data-products/",
+    "outcome": "Two plates show a near-target source six days apart. This candidate is absent from the history checked so far; no independent instrument confirms it.",
+    "result_url": "stellar.html",
+    "status": "Investigated"
+  },
+  {
+    "rank": 5,
     "category": "Fraud",
     "title": "Reconstruct Luckin\u2019s fabricated-sales transactions",
     "experiment": "Extract counterparties and transaction dates from the SEC complaint. Compare them with the contemporaneous filings to identify which contradictions were publicly observable.",
@@ -36,7 +49,7 @@
     "source": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-24987"
   },
   {
-    "rank": 5,
+    "rank": 6,
     "category": "Archaeology",
     "title": "Check whether faint scroll marks are ink or papyrus structure",
     "experiment": "Use one labeled Vesuvius segment. Test faint strokes on held-out regions and neighboring scan layers, tracking false letters as well as recovered ink.",
@@ -45,7 +58,7 @@
     "source": "https://scrollprize.org/data_datasets"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "category": "Document reconstruction",
     "title": "Reconnect torn Stasi files",
     "experiment": "Seek a releasable sample of fragments and an independently reconstructed page. Compare handwriting, ruling and paper texture to rank joins.",

@@ -1,6 +1,6 @@
-"""Reconstruct a physically shredded page and test removal of fragments.
-The original digital page is for scoring/verification only. Boundary matching
-must not read its pixels or use the verified ordering.
+"""Reference-assisted placement of physical shreds and an edge-neighbor test.
+The original supplies registration; the edge matcher receives aligned strip
+pixels without the reference horizontal ordering.
 """
 from pathlib import Path
 import numpy as np

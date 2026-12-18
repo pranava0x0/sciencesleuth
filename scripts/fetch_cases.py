@@ -30,6 +30,8 @@ def dc():
         rows.extend(x['attributes'] for x in d['features'])
     assert len(rows)==count,(len(rows),count)
     (RAW/'dc-orders.json').write_text(json.dumps(rows));print('DC complete',len(rows),flush=True)
+    selected="REQUISTIONNUMBER = 'RK216601' OR PONUMBER IN ('PO688517-V2','PO688518-V2','PO644926','PO645984')"
+    save('dc-selected-live.json',base+urllib.parse.urlencode(dict(f='json',where=selected,outFields='*',returnGeometry='false')))
 
 def ppp():
     url='https://data.sba.gov/sites/default/files/distribution/SBA-OCA-2022-07-001/public_150k_plus_240930.csv'

@@ -16,3 +16,9 @@
 - Astropy 8.0.3 `verify_checksum()` assumes zero data checksum when DATASUM is absent. MAST's light-curve/TPF extensions omit DATASUM, producing false failures in that method. The test instead computes the complete raw-HDU one's-complement sum. All original HDUs with CHECKSUM pass; a fresh Q3 pixel download also matches its SHA-256. No input bytes were changed.
 
 Binary follow-up: no AO/speckle image or contrast curve recovered from migrated ExoFOP. Phase 0.59408 has a 143±30 ppm local feature but 2,001 trials and excess phase-scan scatter prevent a detection claim. No global false-alarm calibration yet. Do not describe the target as a confirmed planet or exclude all binaries.
+
+## Four investigations, 2026-12-18
+- DC: the threshold concerns competition, not reporting. Ten same-requisition orders cite an existing supply contract; invoices and applicable V5 terms are missing. No personal connections established for the new vendors.
+- PPP: matching names/addresses plus forgiveness do not establish the same EIN or fraud. Recovery and repayment ledgers are not public in this file.
+- V630 Cas: repeated 1982 plate detections remain an outburst candidate; second epoch is near the detection limit, same telescope, unresolved neighbors possible, and first jacket records later water damage.
+- Shreds: reference-assisted placement recovered 28 strips, but the edge-only neighbor baseline failed 0/27. No unknown historical evidence recovered. Do not relabel this as a successful blind reconstruction.
