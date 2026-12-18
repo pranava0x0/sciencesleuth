@@ -1,0 +1,378 @@
+{
+  "checked_at": "2026-12-18T18:38:03.816758-05:00",
+  "timezone": "America/New_York",
+  "source_url": "https://contracts.ocp.dc.gov/api/payments/search",
+  "source_raw_file": "data/raw/new/history/streetcar-payments-by-contract.json",
+  "source_sha256": "95a44c17bfe3f119cedc98a583af992fde9fbbce5fe7f0f360db1303c4a62090",
+  "cases": {
+    "mvs": {
+      "published_voucher_count": 10,
+      "published_voucher_amount_total_usd": "11412382.10",
+      "all_named_vouchers_uniquely_supported": true,
+      "results": [
+        {
+          "published_record": {
+            "poNumber": "PO666063",
+            "voucherNumber": "VOL36793",
+            "voucherAmount": "$1,196,286.75",
+            "paymentDate": "10/4/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjYwNjPCpjAyMkkxNDAwLVYy",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0132",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666063",
+              "voucherNumber": "VOL36793",
+              "paymentDate": "10/4/2022",
+              "paymentAmount": "$1,196,286.75",
+              "voucherAmount": "$1,196,286.75",
+              "paymentNumber": "XXXXX4148"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjYwNjPCpjAyMkkxNDAwLVYy": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666063",
+            "voucherNumber": "VOL23756",
+            "voucherAmount": "$3,994,009.50",
+            "paymentDate": "9/22/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjYwNjPCpjAyMkkxMzc3",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0132",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666063",
+              "voucherNumber": "VOL23756",
+              "paymentDate": "9/22/2022",
+              "paymentAmount": "$3,994,009.50",
+              "voucherAmount": "$3,994,009.50",
+              "paymentNumber": "XXXXX2682"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjYwNjPCpjAyMkkxMzc3": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666063",
+            "voucherNumber": "VOL22661",
+            "voucherAmount": "$1,815,403.80",
+            "paymentDate": "8/26/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjYwNjPCpjAyMkkxMzYy",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0132",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666063",
+              "voucherNumber": "VOL22661",
+              "paymentDate": "8/26/2022",
+              "paymentAmount": "$1,815,403.80",
+              "voucherAmount": "$1,815,403.80",
+              "paymentNumber": "XXXXX9233"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjYwNjPCpjAyMkkxMzYy": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666063",
+            "voucherNumber": "VOL22363",
+            "voucherAmount": "$821,167.20",
+            "paymentDate": "8/25/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjYwNjPCpjAyMkkxMzYxLVYy",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0132",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666063",
+              "voucherNumber": "VOL22363",
+              "paymentDate": "8/25/2022",
+              "paymentAmount": "$821,167.20",
+              "voucherAmount": "$821,167.20",
+              "paymentNumber": "XXXXX8862"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjYwNjPCpjAyMkkxMzYxLVYy": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666063",
+            "voucherNumber": "VOL19623",
+            "voucherAmount": "$706,604.05",
+            "paymentDate": "8/19/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjYwNjPCpjAyMkkxMzU1",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0132",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666063",
+              "voucherNumber": "VOL19623",
+              "paymentDate": "8/19/2022",
+              "paymentAmount": "$706,604.05",
+              "voucherAmount": "$706,604.05",
+              "paymentNumber": "XXXXX8445"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjYwNjPCpjAyMkkxMzU1": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666822",
+            "voucherNumber": "VOL25545",
+            "voucherAmount": "$165,246.40",
+            "paymentDate": "10/11/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjY4MjLCpjAyMkkxMzg0",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0217",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666822",
+              "voucherNumber": "VOL25545",
+              "paymentDate": "10/11/2022",
+              "paymentAmount": "$165,246.40",
+              "voucherAmount": "$165,246.40",
+              "paymentNumber": "XXXXX5477"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjY4MjLCpjAyMkkxMzg0": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666822",
+            "voucherNumber": "VOL39966",
+            "voucherAmount": "$85,737.40",
+            "paymentDate": "10/7/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjY4MjLCpjAyMkkxNDc2",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0217",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666822",
+              "voucherNumber": "VOL39966",
+              "paymentDate": "10/7/2022",
+              "paymentAmount": "$85,737.40",
+              "voucherAmount": "$85,737.40",
+              "paymentNumber": "XXXXX5187"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjY4MjLCpjAyMkkxNDc2": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666822",
+            "voucherNumber": "VOL17746",
+            "voucherAmount": "$300,448.00",
+            "paymentDate": "8/26/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjY4MjLCpjAyMkkxMzUy",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0217",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666822",
+              "voucherNumber": "VOL17746",
+              "paymentDate": "8/26/2022",
+              "paymentAmount": "$300,448.00",
+              "voucherAmount": "$300,448.00",
+              "paymentNumber": "XXXXX9278"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjY4MjLCpjAyMkkxMzUy": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666822",
+            "voucherNumber": "VOL14353",
+            "voucherAmount": "$1,575,017.20",
+            "paymentDate": "8/9/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjY4MjLCpjAyMkkxMzM3",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0217",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666822",
+              "voucherNumber": "VOL14353",
+              "paymentDate": "8/9/2022",
+              "paymentAmount": "$1,575,017.20",
+              "voucherAmount": "$1,575,017.20",
+              "paymentNumber": "XXXXX7161"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjY4MjLCpjAyMkkxMzM3": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO666822",
+            "voucherNumber": "VOL12340",
+            "voucherAmount": "$752,461.80",
+            "paymentDate": "8/8/2022",
+            "vendorName": "MVS INC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82NjY4MjLCpjAyMkkxMzE4",
+              "agencyName": "District of Columbia Public Schools (DCPS)",
+              "contractNumber": "GAGA-2022-C-0217",
+              "vendorName": "MVS INC",
+              "poNumber": "PO666822",
+              "voucherNumber": "VOL12340",
+              "paymentDate": "8/8/2022",
+              "paymentAmount": "$752,461.80",
+              "voucherAmount": "$752,461.80",
+              "paymentNumber": "XXXXX6934"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82NjY4MjLCpjAyMkkxMzE4": 1
+          },
+          "unambiguous_distinct_voucher": true
+        }
+      ],
+      "interpretation": "Cross-check of distinct portal voucher records and their reported voucher amounts; not bank-clearing verification, invoice validation, proof of performance or a finding of loss."
+    },
+    "bobb": {
+      "published_voucher_count": 2,
+      "published_voucher_amount_total_usd": "69940.00",
+      "all_named_vouchers_uniquely_supported": true,
+      "results": [
+        {
+          "published_record": {
+            "poNumber": "PO684553",
+            "voucherNumber": "VOM44343",
+            "voucherAmount": "$28,050.00",
+            "paymentDate": "8/1/2023",
+            "vendorName": "THE ROBERT BOBB GROUP LLC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82ODQ1NTPCpjAwMQ==",
+              "agencyName": "Licensing & Consumer Protection (DLCP)",
+              "contractNumber": "CW106438",
+              "vendorName": "THE ROBERT BOBB GROUP LLC",
+              "poNumber": "PO684553",
+              "voucherNumber": "VOM44343",
+              "paymentDate": "8/1/2023",
+              "paymentAmount": "$72,940.00",
+              "voucherAmount": "$28,050.00",
+              "paymentNumber": "XXX8973"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82ODQ1NTPCpjAwMQ==": 1
+          },
+          "unambiguous_distinct_voucher": true
+        },
+        {
+          "published_record": {
+            "poNumber": "PO684553",
+            "voucherNumber": "VOM44339",
+            "voucherAmount": "$41,890.00",
+            "paymentDate": "8/1/2023",
+            "vendorName": "THE ROBERT BOBB GROUP LLC"
+          },
+          "snapshot_rows_same_voucher": 1,
+          "snapshot_rows_matching_all_published_fields": 1,
+          "snapshot_rows": [
+            {
+              "id": "UE82ODQ1NTPCpjAwMg==",
+              "agencyName": "Licensing & Consumer Protection (DLCP)",
+              "contractNumber": "CW106438",
+              "vendorName": "THE ROBERT BOBB GROUP LLC",
+              "poNumber": "PO684553",
+              "voucherNumber": "VOM44339",
+              "paymentDate": "8/1/2023",
+              "paymentAmount": "$72,940.00",
+              "voucherAmount": "$41,890.00",
+              "paymentNumber": "XXX8973"
+            }
+          ],
+          "snapshot_id_occurrences": {
+            "UE82ODQ1NTPCpjAwMg==": 1
+          },
+          "unambiguous_distinct_voucher": true
+        }
+      ],
+      "interpretation": "Cross-check of distinct portal voucher records and their reported voucher amounts; not bank-clearing verification, invoice validation, proof of performance or a finding of loss."
+    }
+  },
+  "global_source_cautions": [
+    "Response IDs are not globally unique; named vouchers checked independently.",
+    "paymentAmount can be a batch/check amount. Totals use voucherAmount only.",
+    "Public portal dates/records do not independently prove cleared cash."
+  ]
+}

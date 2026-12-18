@@ -7,7 +7,7 @@ from pathlib import Path
 from dc_history_acquire import ROOT,RAW,write,now
 
 def document_coverage(d):
- path=ROOT/d['raw_file'];out={k:d[k] for k in ['url','sha256','bytes','pages','native_text_pages'] if k in d};native=[]
+ path=ROOT/d['raw_file'];out={k:d[k] for k in ['url','sha256','bytes','pages','native_text_pages','source_note'] if k in d};native=[]
  if d.get('text_file') and (ROOT/d['text_file']).exists():native=json.loads((ROOT/d['text_file']).read_text())
  low=[i for i,s in enumerate(native) if len(re.sub(r'\s+','',s))<60];ocr={}
  for p in [path.with_suffix('.ocr.json'),RAW/(path.stem+'.ocr.json'),RAW/(path.stem+'.priority.ocr.json')]:
