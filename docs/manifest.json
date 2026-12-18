@@ -1,5 +1,65 @@
 [
   {
+    "file": "data/raw/K02770.01-pdf.txt",
+    "sha256": "b7557ca517a2746d3e1aaac456bb0eae91e2e7136491d02f4160f271ceda1a84",
+    "bytes": 2313
+  },
+  {
+    "file": "data/raw/K02770.01.pdf",
+    "sha256": "aea071b6cdf6560d10ff77dbe14873d31ea25b949e23b5adbccc32012e534ccd",
+    "bytes": 2576426
+  },
+  {
+    "file": "data/raw/K03508.01-pdf.txt",
+    "sha256": "bbd6d29ef71782cd7dfdddf5445f782daccf808a9d48ece76e597d648c281167",
+    "bytes": 2217
+  },
+  {
+    "file": "data/raw/K03508.01.pdf",
+    "sha256": "b7780a903614af787f16120fdd93a77365663b79733e951e0b15766c02ce9248",
+    "bytes": 3338459
+  },
+  {
+    "file": "data/raw/K07833.01-pdf.txt",
+    "sha256": "e26636897312e6b4c9f094809e1ebaebceb74e6d4f4aa30151aac1231e817ded",
+    "bytes": 2263
+  },
+  {
+    "file": "data/raw/K07833.01.pdf",
+    "sha256": "b88cf0a653b47be805edff0dc0af6874cb24a9b7dfd48c82d1c5e30964679854",
+    "bytes": 3321217
+  },
+  {
+    "file": "data/raw/crossref-000000268.json",
+    "sha256": "88ed3f2ccd55a1172c53eed5058a66ebab0b751b86ea4303362c7c94508d5867",
+    "bytes": 1726
+  },
+  {
+    "file": "data/raw/crossref-000000297.json",
+    "sha256": "0c2a18fe76ffd5a997a67e322d41ac644ad5adee4b3e941f7603edb450baec5f",
+    "bytes": 1449
+  },
+  {
+    "file": "data/raw/crossref-000443123.json",
+    "sha256": "917172b59bf404092dfc8a063f6dcb6100396860ab705655dfaf0008fb1a70c7",
+    "bytes": 3037
+  },
+  {
+    "file": "data/raw/dracula-edition-pdf.txt",
+    "sha256": "7d84121367e0293175d45db948be8db62b05491641344d2e91e13a32b445038d",
+    "bytes": 886488
+  },
+  {
+    "file": "data/raw/dracula-edition.pdf",
+    "sha256": "36bdefa1e3513b641609950d175e54b8ad2177bb36481f9a2643fa383c6ac3bb",
+    "bytes": 1636136
+  },
+  {
+    "file": "data/raw/dracula-headings.json",
+    "sha256": "4fe187846d3ad5ffc01c9caba12dfecb4a00ef2fcfab47bb67f7a842247211b7",
+    "bytes": 24326
+  },
+  {
     "file": "data/raw/dracula.txt",
     "sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
     "bytes": 890348
@@ -18,6 +78,11 @@
     "file": "data/raw/holmes.txt.url",
     "sha256": "ece12d89638b8b175b34055c9e1fd4965907d48f1497f3da7ff0012a69e87afb",
     "bytes": 47
+  },
+  {
+    "file": "data/raw/kepler-detail.json",
+    "sha256": "06d6c9241bcbc8223bba550f9cca02da73c2a562df1efaf7dd51577c1278b128",
+    "bytes": 92190
   },
   {
     "file": "data/raw/kepler.json",
@@ -158,6 +223,31 @@
     "file": "data/raw/met-search.json.url",
     "sha256": "f4f4428472ba3f8efe06c38fb1b626e4745f8c33238cecb7a8a1b698046e5857",
     "bytes": 99
+  },
+  {
+    "file": "data/raw/names.json",
+    "sha256": "66225e3feff6eac3580be82d2dbd717bee54a3aa145bfcbb0d0d2e8d7404e699",
+    "bytes": 297761
+  },
+  {
+    "file": "data/raw/outdated-fpp.txt",
+    "sha256": "e0a48d959766f6d522f69c6f9f37b6ec856640d8c678827a93ceef50dbd7dba2",
+    "bytes": 970
+  },
+  {
+    "file": "data/raw/ps.json",
+    "sha256": "cf7b6769ea09e44126edab12a0701f5e2bf0d42c4c273ebe9224d0d60001fc12",
+    "bytes": 1314403
+  },
+  {
+    "file": "data/raw/quoteinvestigator.html",
+    "sha256": "341d7860398c584e2b271d226114a3a8ab625790cfa6825a8ff059f59c9c7c1c",
+    "bytes": 94666
+  },
+  {
+    "file": "data/raw/reinstatement.pdf",
+    "sha256": "d9561d43c31957de7c0acde1be002e13131e95089e8c346710affaf0c652512d",
+    "bytes": 121865
   },
   {
     "file": "data/raw/retractions.csv",

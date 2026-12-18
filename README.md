@@ -1,26 +1,30 @@
 # Science Sleuth
 
-[Open the investigation desk](https://pranava0x0.github.io/sciencesleuth/).
+[Live site](https://pranava0x0.github.io/sciencesleuth/)
 
-Five executed, bounded pilots on public archival data: Amarna catalogue context, Kepler candidate triage, retraction intervals, Dracula's cargo ledger and Sherlock quotation provenance. Nine opportunities ranked. Findings are exploratory; known candidates and known literary facts are not presented as new discoveries.
+Five investigations, with source images and reproducible evidence:
 
-## Run
+- Met object 834275: the corrected title and old dimension label disagree.
+- A journal reinstatement is missing from the original DOI's Crossref update linkage.
+- Kepler candidate K07833.01 has two significant centroid offsets; comparison with a weaker diagnostic prevents a misleading ranking.
+- A date-led passage scan finds 13 backward jumps in Dracula, including a 57-day rewind.
+- A Holmes quotation explainer assigns the year of one newspaper story to another.
 
-Python 3, no third-party packages required:
+These include new cross-source checks and corpus measurements, not claims of five unprecedented scientific discoveries. Read the evidence drawers and [source notes](docs/SOURCES.md) for scope and counterevidence.
+
+## Reproduce
 
 ```sh
 python3 scripts/fetch.py
 python3 scripts/analyze.py
+python3 scripts/investigate.py
 python3 scripts/test.py
+python3 scripts/test_findings.py
 python3 -m http.server 8769 --directory docs
 ```
 
-Fetch caches raw inputs locally (about 75 MB). Delete selected raw files to refresh intentionally. The published JSON and snapshot checksums record this run; refreshed upstream data may differ. Fetch errors fail loudly. Analysis is deterministic for identical inputs.
+Python 3 standard library suffices for the data rebuild. Frozen second-pass source responses are committed under `data/evidence/`; the main fetch caches larger first-pass datasets locally. `scripts/investigate.py` rebuilds `docs/findings.json` and `docs/audit.json`. The first-pass case files remain in `docs/pilots.json` and `docs/cases.json` for comparison; they are not shown on the homepage.
 
-GitHub Pages serves `main:/docs`. Static HTML/CSS/JS, no runtime API dependencies or build step. `docs/cases.json` is the presentation source of truth. `docs/manifest.json` records input SHA-256 hashes. Public-domain literary excerpts retain links to the complete Gutenberg editions; museum data is from the Met Open Access API. Retraction Watch attribution and source links accompany its results. Raw data is not redistributed in this repository.
+PDF figures were rendered from downloaded source PDFs using bundled Poppler/PDFium tools; no generative imagery. Re-rendering figures requires a PDF renderer, but rebuilding data does not. NASA source figures and Gutenberg text are public domain. Met photographs are linked from the museum's public-domain API. The publisher notice appears only as a 21-word cropped excerpt; the full notice is linked. The Sidney Paget illustration is public domain, with source attribution. Raw PDFs remain local.
 
-## Scope and limits
-
-Astra 6.3-specific execution is not verified. Deterministic computation and assistant interpretation are labeled separately from proposed model experiments. The archaeology work groups catalogue records and reads curatorial context; the space work does not fit light curves; the integrity work does not detect new fraud. The two literary pilots are known-answer benchmarks. No claim of exhaustive novelty checking.
-
-Verification: contract and filter checks, source-span checks, identical second build, browser interactions and responsive checks at 375, 800 and 1280 CSS pixels. Local issues and next steps are tracked in `issues.md` and `backlog.md`.
+GitHub Pages serves `main:/docs`. No runtime API calls beyond loading static JSON, and no external JavaScript, fonts or package dependencies. Sources can change: these claims describe the captured responses, not perpetual status.

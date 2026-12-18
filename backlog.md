@@ -5,3 +5,8 @@
 - [x] Publish new sciencesleuth GitHub repository and Pages.
 - [ ] Reconcile with Dot's earlier ideas once their location is provided.
 - [ ] Execute Astra 6.3 experiments once the actual interface is identified.
+
+## Deeper investigation and simpler site (user request)
+- [x] Verify fresh findings in all five cases; distinguish a new audit result from a new scientific discovery.
+- [x] Replace starting-point prose with findings, source photographs and report figures.
+- [x] Remove eyebrow labels, repeated introductions and redundant headings; verify and republish.

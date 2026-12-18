@@ -1,0 +1,58 @@
+"""Rebuild verified second-pass findings from local source snapshots."""
+import json,re,datetime,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];RAW=ROOT/'data/raw';OUT=ROOT/'docs'
+def read(n):
+ p=ROOT/'data/evidence'/n.replace('met/','met-')
+ return (p if p.exists() else RAW/n).read_text()
+def load(n):return json.loads(read(n))
+met=load('met/834275.json')
+assert 'nemes tail' in met['title'] and 'beard (b)' in met['dimensions']
+cr=load('crossref-000443123.json')['message'];err=load('crossref-000000297.json')['message']
+assert any(x['type']=='retraction' for x in cr['updated-by'])
+assert not any(x.get('DOI')=='10.33594/000000297' for x in cr['updated-by'])
+ks=load('kepler-detail.json');poor=[x for x in ks if x['koi_max_mult_ev']<10]
+x=next(x for x in ks if x['kepoi_name']=='K07833.01');r=read('K07833.01-pdf.txt')
+assert '3.58' in r and '4.14' in r and '1.00 [6/6]' in r
+pattern=r'(?m)^[ \t_“\"]*(?:On )?(\d{1,2}) (May|June|July|August|September|October|November)(?=[_., \t])[^\n]*'
+text=read('dracula.txt');entries=[]
+for m in re.finditer(pattern,text):
+ d=datetime.datetime.strptime(m.group(1)+' '+m.group(2)+' 1897','%d %B %Y')
+ entries.append({'date':d.strftime('%m-%d'),'day':d.timetuple().tm_yday,'heading':m.group(0).strip(),'offset':m.start()})
+jumps=[{'from':a['date'],'to':b['date'],'days':a['day']-b['day']} for a,b in zip(entries,entries[1:]) if b['day']<a['day']]
+jumps.sort(key=lambda x:-x['days']);assert jumps[0]['days']==57
+# Values below are transcribed from the displayed primary report, not rounded ratios.
+report_url='https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/'+x['koi_datalink_dvs']
+findings=[
+{'id':'integrity','title':'A reinstatement missing from the citation trail','summary':'The journal reinstated this paper in 2020. Crossref’s current record links only to its retraction. The correction exists as a separate DOI, but has no link back to the original paper.',
+'image':'assets/reinstatement-excerpt.png','alt':'Publisher statement that the paper’s results and conclusions continue to be valid','caption':'Publisher erratum, cropped excerpt · 10.33594/000000297',
+'visual':'status','detail':'We joined Retraction Watch records by valid DOI, excluding placeholders such as “unavailable”, then fetched the original paper and both notices from Crossref. DOI 10.1159/000443123 has one updated-by item: retraction DOI 10.33594/000000268. The reinstatement DOI 10.33594/000000297 is registered as an Erratum but its update-to field is absent. This demonstrates missing linkage in these responses, not that every database gets the status wrong. The notice and reinstatement are known; this cross-source linkage audit is the new result here.',
+'sources':[['Publisher correction','https://www.cellphysiolbiochem.com/Articles/000297/PDF/000297.pdf'],['Original DOI metadata','https://api.crossref.org/works/10.1159/000443123'],['Correction metadata','https://api.crossref.org/works/10.33594/000000297'],['Retraction Watch data','https://gitlab.com/crossref/retraction-watch-data']],
+'rows':[{'Record':'Original article','Linkage':'Retraction only'},{'Record':'Publisher correction','Linkage':'Restores validity'},{'Record':'Correction DOI','Linkage':'No update-to field'}]},
+{'id':'amarna','title':'The Met’s lingering “beard” label','summary':'The title calls this fragment a nemes-headdress tail. The dimensions still call it “beard (b)”. Both the museum page and its API preserve the mismatch after the curatorial reidentification.',
+'image':met['additionalImages'][1],'alt':'Limestone nemes-tail fragment, formerly described as a beard','caption':'The Met · 2019.344b · public domain',
+'detail':'Object 834275 bundles a wig and a second fragment. The title and objectName use nemes tail, while the dimensions retain beard (b). Matching the suffix b matters: the apparent discrepancy is not a reference to the separate wig. The museum’s prose explicitly explains the reidentification and says no physical join to its other fragments is known. Dimensions remain 6.9 × 4.1 × 4.5 cm. The existing title history became visible by comparing fields rather than searching the current title alone.',
+'sources':[['Met object page',met['objectURL']],['Met API','https://collectionapi.metmuseum.org/public/collection/v1/objects/834275']],
+'rows':[{'Field':'Title','Description':'Wig (a) and nemes tail (b)'},{'Field':'Dimensions','Description':'beard (b): L. 6.9 × W. 4.1 × D. 4.5 cm'}]},
+{'id':'kepler','title':'A Kepler signal offset from its star','summary':'K07833.01 passed our score filter, but its NASA report shows offsets of 3.58σ and 4.14σ against two reference positions, across six good images. The signal’s origin needs closer scrutiny. It remains an unconfirmed candidate.',
+'image':'assets/kepler-centroid.png','alt':'NASA centroid plot showing quarterly transit-source offsets from the target star','caption':'NASA Kepler validation report · KIC 7300182 · 30 Jan 2016',
+'detail':f'We retrieved full diagnostics for all {len(ks)} shortlisted candidates and read three original DV reports. {len(poor)} have MES below 10 despite their high disposition scores. K07833.01 has MES 7.6 and a 0.923 disposition score; the two centroid references both show >3σ offsets, with difference-image quality 6/6. K03508.01 looks more extreme if ranked by its 4.68σ out-of-transit offset alone, but that result uses only one good image out of three, and its KIC-relative offset is 1.00σ. This audit prioritizes K07833.01 for pixel-level checks, rather than calling the largest catalogue offset a discovery. These diagnostics were already published; the comparative audit is new to this project. No new light-curve fit was performed.',
+'sources':[['Original NASA report',report_url],['Column definitions','https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html'],['NASA FPP reliability criteria','https://exoplanetarchive.ipac.caltech.edu/docs/fpp_TableDescription.html']],
+'rows':[{'KOI':'K07833.01','OOT offset (σ)':3.58,'KIC offset (σ)':4.14,'Good images':'6/6'},{'KOI':'K03508.01','OOT offset (σ)':4.68,'KIC offset (σ)':1.00,'Good images':'1/3'},{'KOI':'K02770.01','OOT offset (σ)':1.31,'KIC offset (σ)':1.67,'Good images':'6/6'}],
+'extraImage':'assets/kepler-report.png'},
+{'id':'dracula','title':'Dracula rewinds 57 days','summary':f'A scan of {len(entries)} explicitly date-led passages found {len(jumps)} backward jumps. The largest cuts from Mina’s 1 August entry to Seward’s 5 June account of Renfield—larger than the 52-day rewind after Harker’s castle diary. A second edition confirms the sequence.',
+'image':'assets/dracula-page.png','alt':'Dracula page showing the transition to Seward’s June entries','caption':'Dracula · Toronto Metropolitan University edition · PDF p. 87',
+'visual':'chronology','detail':'The script counts paragraph openings containing an explicit day and month, including the ship log’s “On …” entries. It excludes undated “Later” entries, dates mentioned inside prose, and non-date-led headings. Days are converted with one non-leap calendar solely to measure intervals; the novel’s year is not inferred. The largest three rewinds are Aug 1 → Jun 5 (57 days), Jun 30 → May 9 (52), and Aug 9 → Jul 6 (34). The independently typeset PDF places Aug 1 on PDF p.83 and Jun 5 on p.87. The numeric comparison is our corpus result; out-of-order narration is already a known feature of the novel.',
+'sources':[['Gutenberg full text','https://www.gutenberg.org/ebooks/345'],['Second edition PDF','https://pressbooks.library.torontomu.ca/dracula/open/download?type=pdf']],
+'rows':[{'From':j['from'],'Back to':j['to'],'Days':j['days']} for j in jumps],'timeline':entries},
+{'id':'holmes','title':'1908 in the explainer. 1909 in its source.','summary':'BookBrowse assigns 1908 to a Rochester story about signaling Mars. Its cited source dates that example to 1909. The 1908 item is a different London courtroom story: two citations have been mixed together.',
+'image':'https://quoteinvestigator.com/wp-content/uploads/2016/07/holmes09.jpg','alt':'Sidney Paget illustration of Holmes and Watson from Silver Blaze','caption':'Sidney Paget · The Strand, 1892 · public domain, via Quote Investigator',
+'detail':'We followed BookBrowse’s stated citation and compared the topic, place and year. Quote Investigator separates the London courtroom anecdote (27 February 1908) from the Mars-signaling piece (Richmond Times Dispatch, 24 August 1909, p.6 col.7, acknowledging Rochester Post-Express). Fred Shapiro independently reports the Richmond date. This verifies a mismatch between the explainer and its cited source. The underlying newspaper scan was blocked by LOC (403), so we do not claim a fresh scan verification or a new earliest occurrence. The original one-book absence test did not settle provenance.',
+'sources':[['BookBrowse claim','https://www.bookbrowse.com/expressions/detail/index.cfm/expression_number/337/elementary-my-dear-watson'],['Its cited source','https://quoteinvestigator.com/2016/07/14/watson/'],['Fred Shapiro’s research','https://www.yalealumnimagazine.com/articles/3670-you-can-quote-them-elementary-my-dear-reader']],
+'rows':[{'Source':'BookBrowse','Year':1908,'Story':'Rochester / Mars mirrors'},{'Source':'Quote Investigator','Year':1908,'Story':'London / courtroom'},{'Source':'Quote Investigator','Year':1909,'Story':'Richmond via Rochester / Mars mirrors'}]}
+]
+findings.sort(key=lambda f:['amarna','integrity','kepler','dracula','holmes'].index(f['id']))
+(OUT/'findings.json').write_text(json.dumps({'date':'2026-12-17','findings':findings},ensure_ascii=False,indent=2)+'\n')
+# Derived observations retained separately for exact replication.
+(OUT/'audit.json').write_text(json.dumps({'date_entries':entries,'backward_jumps':jumps,'low_mes':[x['kepoi_name'] for x in poor],'crossref_updated_by':cr['updated-by'],'correction_update_to':err.get('update-to'),'met_title':met['title'],'met_dimensions':met['dimensions']},ensure_ascii=False,indent=2)+'\n')
+print(f'{len(findings)} findings; {len(entries)} date-led passages; {len(jumps)} rewinds; {len(poor)} low-MES candidates')
