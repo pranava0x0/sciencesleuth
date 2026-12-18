@@ -10,4 +10,6 @@ for oid in ids:
   b=urllib.request.urlopen(req,timeout=20).read();json.loads(b);p.write_bytes(b)
  except Exception as e: print(oid,str(e))
  time.sleep(.15)
-print('Saved',len(list(out.glob('*.json'))),'of',len(ids))
+missing=[oid for oid in ids if not (out/f'{oid}.json').exists()]
+print('Saved',len(ids)-len(missing),'of',len(ids))
+if missing: raise SystemExit(f'Incomplete Met sample: {missing}; rerun to resume')
