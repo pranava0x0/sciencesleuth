@@ -30,3 +30,7 @@ Shreds are actual photographs from [Razvan Ranca's sample archive](https://githu
 - DC: V5 supply-contract terms, requisition approvals, competing quotes and invoices not recovered. Friendship links were not established for new examples.
 - PPP: EINs, loan applications and recovery ledgers are absent from the public release. No eligibility/fraud determination.
 - V630: no independent telescope confirmation of December 1982; unresolved neighbors and plate systematics remain possible. A first-discovery claim would need a wider literature and observation-log check.
+
+## DC vendor-history follow-up
+
+Run `python3 scripts/fetch_cases.py dc_deep`, then `.venv-kepler/bin/python scripts/dc_followup.py`. This removes the earlier amount restriction for the two vendor names only. The portal search and attachment routes were identified from its public application code. Contract CW107849 is from 2023; its terms cannot be applied retroactively to C1652-V5. The original contract cover was rendered with PDFium at 1.5× from page 1 of `dc-laser-2023-0.pdf`. Phelps costs were independently read from PDF page 413 of the January 2019 report and sum to $9,999. The records-request draft is unsubmitted.

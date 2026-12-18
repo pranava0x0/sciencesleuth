@@ -72,4 +72,20 @@ def v630():
     for plate in ['dnb03343','dnb03373']:save('v630-'+plate+'-meta.json',api+'plates/p/'+plate)
     save('v630-dnb03343-jacket_images.jpg',api+'plates/p/dnb03343/download?portion=all&image_type=jacket')
 
+def dc_deep():
+    base='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?'
+    where="UPPER(SUPPLIER) LIKE '%LASER ART%' OR UPPER(SUPPLIER) LIKE '%POINTE PLANNING%'"
+    count=json.loads(fetch(base+urllib.parse.urlencode(dict(f='json',where=where,returnCountOnly='true'))))['count']
+    rows=[]
+    for offset in range(0,count,1000):
+        p=save('dc-vendors-%05d.json'%offset,base+urllib.parse.urlencode(dict(f='json',where=where,outFields='*',returnGeometry='false',orderByFields='OBJECT_ID ASC',resultOffset=offset,resultRecordCount=1000)))
+        rows.extend(x['attributes'] for x in json.loads(p.read_text())['features'])
+    assert len(rows)==count
+    (RAW/'dc-vendors-all.json').write_text(json.dumps(rows))
+    p=save('dc-laser-contracts.json','https://contracts.ocp.dc.gov/api/contracts/search',{'FilterBy':[{'name':'Supplier','value':'LASER ART INC'}],'OrderBy':[]})
+    row=next(r for r in json.loads(p.read_text())['results'] if r['contractNumber']=='CW107849' and r['currentOptionPeriod']=='Base Period')
+    p=save('dc-laser-contract-detail.json','https://contracts.ocp.dc.gov/api/contracts/details?id='+urllib.parse.quote(row['id']))
+    for i,d in enumerate(json.loads(p.read_text())['documents']):save('dc-laser-2023-%d.pdf'%i,'https://contracts.ocp.dc.gov/contracts/attachments/'+urllib.parse.quote(d['id'],safe=''))
+    save('dc-2019-detail.pdf','https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20January%2015%202019.REV__0.pdf')
+
 if __name__=='__main__':globals()[sys.argv[1]]()
