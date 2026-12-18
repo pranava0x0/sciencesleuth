@@ -1,0 +1,257 @@
+{
+  "source": "https://github.com/RazvanRanca/UnShredder",
+  "scanned_strips": 30,
+  "scored_strips": 28,
+  "registration_assistance": "Known original supplies orientation, scale and vertical alignment. Edge matching uses only registered strip pixels; original x positions define scoring order. This is not blind page recovery.",
+  "excluded_ids": [
+    17,
+    18
+  ],
+  "correct_best_neighbors": 0,
+  "total_testable_neighbors": 27,
+  "withheld_ids": [
+    5,
+    12,
+    28
+  ],
+  "erased_reference_ink_pixels": 11097,
+  "total_reference_ink_pixels": 105668,
+  "erased_ink_percent": 10.501760230154824,
+  "example": {
+    "left_id": 24,
+    "true_right_id": 27,
+    "false_right_id": 26
+  },
+  "registration": [
+    {
+      "id": 0,
+      "flipped": true,
+      "scale": 2.2249999999999996,
+      "score": 0.46520811629126546,
+      "x": 400,
+      "y": 148
+    },
+    {
+      "id": 1,
+      "flipped": false,
+      "scale": 2.2349999999999994,
+      "score": 0.4391196670656831,
+      "x": 120,
+      "y": 132
+    },
+    {
+      "id": 2,
+      "flipped": false,
+      "scale": 2.2199999999999998,
+      "score": 0.4665119304594659,
+      "x": 384,
+      "y": 132
+    },
+    {
+      "id": 3,
+      "flipped": true,
+      "scale": 2.2299999999999995,
+      "score": 0.44074820798227476,
+      "x": 43,
+      "y": 160
+    },
+    {
+      "id": 4,
+      "flipped": true,
+      "scale": 2.2299999999999995,
+      "score": 0.4463558224143867,
+      "x": 148,
+      "y": 156
+    },
+    {
+      "id": 5,
+      "flipped": false,
+      "scale": 2.2299999999999995,
+      "score": 0.4294559809373233,
+      "x": 209,
+      "y": 133
+    },
+    {
+      "id": 6,
+      "flipped": false,
+      "scale": 2.2299999999999995,
+      "score": 0.44889701459683395,
+      "x": 306,
+      "y": 131
+    },
+    {
+      "id": 7,
+      "flipped": true,
+      "scale": 2.2199999999999998,
+      "score": 0.4667682436157151,
+      "x": 364,
+      "y": 162
+    },
+    {
+      "id": 8,
+      "flipped": false,
+      "scale": 2.2349999999999994,
+      "score": 0.41646126790218324,
+      "x": 132,
+      "y": 132
+    },
+    {
+      "id": 9,
+      "flipped": true,
+      "scale": 2.2199999999999998,
+      "score": 0.4772895163461688,
+      "x": 271,
+      "y": 161
+    },
+    {
+      "id": 10,
+      "flipped": true,
+      "scale": 2.2349999999999994,
+      "score": 0.47115760460981915,
+      "x": 158,
+      "y": 162
+    },
+    {
+      "id": 11,
+      "flipped": true,
+      "scale": 2.2299999999999995,
+      "score": 0.44013367985690216,
+      "x": 292,
+      "y": 162
+    },
+    {
+      "id": 12,
+      "flipped": false,
+      "scale": 2.2199999999999998,
+      "score": 0.45017212765878595,
+      "x": 243,
+      "y": 132
+    },
+    {
+      "id": 13,
+      "flipped": false,
+      "scale": 2.2299999999999995,
+      "score": 0.41259462444765743,
+      "x": 173,
+      "y": 132
+    },
+    {
+      "id": 14,
+      "flipped": true,
+      "scale": 2.2199999999999998,
+      "score": 0.4641442384444964,
+      "x": 335,
+      "y": 162
+    },
+    {
+      "id": 15,
+      "flipped": false,
+      "scale": 2.2199999999999998,
+      "score": 0.49407221194326434,
+      "x": 349,
+      "y": 130
+    },
+    {
+      "id": 16,
+      "flipped": true,
+      "scale": 2.2199999999999998,
+      "score": 0.47011014031349135,
+      "x": 197,
+      "y": 163
+    },
+    {
+      "id": 19,
+      "flipped": true,
+      "scale": 2.2199999999999998,
+      "score": 0.4315721802518825,
+      "x": 71,
+      "y": 149
+    },
+    {
+      "id": 20,
+      "flipped": false,
+      "scale": 2.2249999999999996,
+      "score": 0.4881303455548074,
+      "x": 415,
+      "y": 144
+    },
+    {
+      "id": 21,
+      "flipped": true,
+      "scale": 2.2299999999999995,
+      "score": 0.4655518908493428,
+      "x": 56,
+      "y": 148
+    },
+    {
+      "id": 22,
+      "flipped": true,
+      "scale": 2.2199999999999998,
+      "score": 0.508243438586077,
+      "x": 427,
+      "y": 149
+    },
+    {
+      "id": 23,
+      "flipped": false,
+      "scale": 2.2349999999999994,
+      "score": 0.4214887318703423,
+      "x": 28,
+      "y": 145
+    },
+    {
+      "id": 24,
+      "flipped": false,
+      "scale": 2.2299999999999995,
+      "score": 0.4378243374214547,
+      "x": 90,
+      "y": 146
+    },
+    {
+      "id": 25,
+      "flipped": true,
+      "scale": 2.2249999999999996,
+      "score": 0.46446898850980134,
+      "x": 255,
+      "y": 144
+    },
+    {
+      "id": 26,
+      "flipped": false,
+      "scale": 2.2199999999999998,
+      "score": 0.4335732084005742,
+      "x": 322,
+      "y": 150
+    },
+    {
+      "id": 27,
+      "flipped": false,
+      "scale": 2.2299999999999995,
+      "score": 0.4765691048205882,
+      "x": 103,
+      "y": 152
+    },
+    {
+      "id": 28,
+      "flipped": true,
+      "scale": 2.2249999999999996,
+      "score": 0.49243898378420287,
+      "x": 229,
+      "y": 141
+    },
+    {
+      "id": 29,
+      "flipped": true,
+      "scale": 2.2349999999999994,
+      "score": 0.44505456468491317,
+      "x": 9,
+      "y": 140
+    }
+  ],
+  "input_sha256": {
+    "unshred-original.png": "0b7138626f8e44226bc1c48c7b04e8d613fb636062e4835a02e7ee701b5aed18",
+    "unshred-scanned.jpg": "f6492b7b6daa56caf9da41c17cda273918fd687e373f8b73f4307669743062e1",
+    "unshred-scanned1.jpg": "73124b97ae3521012c657cabf13b5f454c90d982242207920174a4506eefd262"
+  },
+  "limits": "One public benchmark page, not recovered criminal evidence. Threshold .4 is a registration selection, not calibrated confidence. The baseline failed on all tested neighbors. Cropping, residual skew and lost edge pixels can contribute; this does not evaluate the source author\u2019s algorithm. No text has been invented to fill gaps."
+}

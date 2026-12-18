@@ -18,9 +18,9 @@
 - [ ] Test the phase-0.594 feature with a calibrated correlated-noise null and independent data; obtain a high-resolution contrast curve if available.
 
 ## Four investigations requested 2026-12-18
-- [ ] Reconstruct physical document shreds; test withheld fragments against known order.
+- [x] Run physical-shred reconstruction and withheld-fragment test. Reference-assisted placement worked for 28 strips; blind edge-ordering baseline failed.
 - [x] Search archival stellar photometry and inspect candidate outbursts in source images.
 - [x] Analyze actual SBA loan rows beyond the cited prosecution.
-- [ ] Test DC purchase splitting below competition thresholds; verify any personal connections independently.
+- [x] Test DC purchase splitting below competition thresholds; verify any personal connections independently.
 
 Implementation choice: use original tabular/image archives and publish computed results with downloadable evidence. A literature-only recap would not answer this request; automated anomaly scores alone cannot establish fraud. Each page leads with measured results and figures, with methods collapsed. Numerical checks must reproduce source rows and distinguish known cases, newly measured patterns, and unresolved explanations.
