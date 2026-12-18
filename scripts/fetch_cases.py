@@ -91,4 +91,28 @@ def dc_deep():
     save('dc-pointe-all-payments.json','https://contracts.ocp.dc.gov/api/payments/search',{'FilterBy':[{'name':'Supplier','value':'7 POINTE PLANNING, INC.'}],'OrderBy':[]})
     save('dc-2019-detail.pdf','https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20January%2015%202019.REV__0.pdf')
 
+def dc_citywide():
+    base='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?'
+    where="UPPER(SUPPLIER) LIKE '%VISION SECURITY%' OR UPPER(SUPPLIER) LIKE '%ROZETA JONES%' OR UPPER(SUPPLIER) LIKE '%KAARI HUGHS%'"
+    count=json.loads(fetch(base+urllib.parse.urlencode(dict(f='json',where=where,returnCountOnly='true'))))['count']
+    rows=[]
+    for offset in range(0,count,1000):
+        p=save('dc-expanded-vendors-%d.json'%offset,base+urllib.parse.urlencode(dict(f='json',where=where,outFields='*',returnGeometry='false',orderByFields='OBJECT_ID ASC',resultOffset=offset,resultRecordCount=1000)))
+        rows.extend(x['attributes'] for x in json.loads(p.read_text())['features'])
+    assert len(rows)==count
+    (RAW/'dc-expanded-vendors.json').write_text(json.dumps(rows))
+    for po in ['PO603595','PO603596','PO625571','PO625572','PO625573','PO625574','PO629153','PO629154','PO629155','PO629156','PO629157','PO614749','PO656346']:
+        save('dc-payments-'+po+'.json','https://contracts.ocp.dc.gov/api/payments/search',{'FilterBy':[{'name':'PONumber','value':po}],'OrderBy':[]})
+    save('dc-barnes.pdf','https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0007P%20In%20re%20K.%20Barnes%20-%20Negotiated%20Disposition.signed_Redacted.pdf')
+    save('dc-2019-july.pdf','https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20July%2015%202019.REV_.pdf')
+    print('Expanded vendor rows:',len(rows))
+
+def dc_review():
+    evidence=json.loads((ROOT/'docs/data/dc-review-evidence.json').read_text())
+    ids={r['po'] for r in evidence['mvs_payments']}|{evidence['bobb_payments']['po']}
+    ids.update(v['po'] for g in evidence['order_priorities'] for v in g['payment_records'])
+    for po in sorted(ids):
+        save('dc-payments-'+po+'.json','https://contracts.ocp.dc.gov/api/payments/search',{'FilterBy':[{'name':'PONumber','value':po}],'OrderBy':[]})
+    print('Payment searches',len(ids))
+
 if __name__=='__main__':globals()[sys.argv[1]]()

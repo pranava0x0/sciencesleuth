@@ -34,3 +34,47 @@ Shreds are actual photographs from [Razvan Ranca's sample archive](https://githu
 ## DC vendor-history follow-up
 
 Run `python3 scripts/fetch_cases.py dc_deep`, then `.venv-kepler/bin/python scripts/dc_followup.py`. This removes the earlier amount restriction for the two vendor names only. The portal search and attachment routes were identified from its public application code. Contract CW107849 is from 2023; its terms cannot be applied retroactively to C1652-V5. The original contract cover was rendered with PDFium at 1.5× from page 1 of `dc-laser-2023-0.pdf`. Phelps costs were independently read from PDF page 413 of the January 2019 report and sum to $9,999. The records-request draft is unsubmitted.
+
+## DC citywide follow-up
+
+Run `python3 scripts/fetch_cases.py dc_citywide`, then `.venv-kepler/bin/python scripts/dc_citywide.py`; the earlier `dc` download supplies the citywide screen. This adds all-amount histories for Vision Security, Rozeta Jones and Kaari Hughs. Counts retain full PO version IDs and exclude duplicate commodity rows. The screen is not a complete procurement population.
+
+Eleven small Vision orders were matched individually to payment vouchers. The July 2019 contracting report independently describes PO603595 and PO603596 on PDF pages 132 and 408. The larger PO614749-V4 and PO656346-V4 were joined to base-number payment searches: twelve distinct vouchers each, $2,837,713 combined, all dated before 2 June 2023. Assertions verify supplier, PO, uniqueness, PASS totals and dates. Summing voucher amounts avoids repeating combined payment totals.
+
+The OAG memorandum was read on pages 12–13 of the B25-0315 introduction packet via the web reader; direct PDF download was blocked. The enrolled text was also checked: its operative section 2 covers option years two and four, not the introduced approval provision naming the two POs. The later July 2025 OIG DCPS report lists all four Vision option years as retroactively approved through A25-0141 on 27 June 2023 (PDF p43). The operative enrolled text and the later audit describe the approval scope differently. The June 2023 memo establishes the earlier approval problem, not that it continued indefinitely. The PASS contract field for PO656346 differs from the memo; matching is by explicit PO number. These larger orders are distinct from the C15185 small-order groups.
+
+BEGA's redacted K. Barnes disposition was downloaded, hashed, rendered with PDFium, and visually checked on pages 1–2. The relationship diagram summarizes that adjudicated conflict. The settlement contains inconsistent subcontract dates, so no date-specific match to a public prime-vendor payment is claimed. It is a 2023 ethics settlement, not a newly proven criminal fraud. No personal tie was established for the three expanded vendors.
+
+## DC full review, 2022–2025
+
+The [report manifest](data/dc-report-inventory.json) records every recovered 2022–2025 publication from the listed OIG report catalogs and the DC Auditor report archive, across all subjects. It also includes BEGA quarterly and annual reports, attachments, and the two cited ethics settlements. The OIG archive was checked through older years; 35 FY2025 reports published in 2026 are included with their actual dates. Publication dates are distinct from spending dates. Year-only dates are retained when no exact day was established. Identical PDFs count once in the site; amended versions remain separate.
+
+Use Python with `pypdf`, `pypdfium2`, `numpy`, `Pillow`, `rapidocr_onnxruntime` and `matplotlib` installed. The manifest is the canonical input for reproducing this snapshot; the catalog-discovery scripts are retained for auditability and may return a different inventory on a later run.
+
+```sh
+python3 scripts/dc_four_years_fetch.py
+python3 scripts/dc_four_years.py
+python3 scripts/dc_report_reproduce.py
+python3 scripts/dc_reports_extract.py
+python3 scripts/dc_ocr_jobs.py /tmp/dc-ocr-jobs.json
+python3 scripts/dc_ocr.py /tmp/dc-ocr-jobs.json
+python3 scripts/dc_reports_extract.py
+python3 scripts/fetch_cases.py dc_review
+python3 scripts/dc_review_evidence.py
+python3 scripts/dc_review_figures.py
+python3 scripts/test_dc_review.py
+```
+
+`dc_report_reproduce.py` verifies every PDF against its published SHA-256, failing if a source has changed. PDF text is extracted locally; PDFium handles a file that exceeded pypdf's stream limit. RapidOCR's local ONNX models process pages with fewer than 60 non-whitespace characters. OCR is used for search, not as proof of a finding. The manifest identifies OCR pages with no returned text, pages not yet processed, and keyword-hit page numbers. Text screening is not a manual reading or audit of every page. Ranked findings were checked in their primary documents, including agency responses where relevant. The final corpus has 293 distinct PDFs and 10,348 pages. OCR processed 705 pages; the 16 pages with no returned text were rendered and visually checked as blank separators or decorative covers. No pages remain unprocessed.
+
+The complete PASS query returned 78,059 rows, representing 71,588 usable, distinct POs. Timestamps use America/New_York, the timezone declared by the layer; grouping UTC dates would misassign late-evening orders. Twenty-six rows without a PO identifier are excluded. Repeated commodity and agency-name joins do not represent extra purchases. For each year, the output records the raw count, retained count, date bounds and input hash. There is one current returned version per base PO; modification dates can replace original award dates. The source's description does not assure coverage below $2,500. OCP's separate contracting-activity publication archive stopped at January 2020 in the checked listing.
+
+The screen groups positive, noncancelled POs of $10,000 or less by vendor, agency and date, then checks shared requisitions, identical descriptions or repeated $9,500–$10,000 amounts. Combined related-work totals must exceed $10,000. Revised POs are marked separately. Individual tuition/support records under agency FK0 are excluded from the vendor-splitting list. This produces 97 groups: 18 related-work groups, 64 amount-only groups and 15 revision-date checks. It cannot establish whether competition rules applied. Publicly cited supply contracts may explain multiple orders.
+
+Seven new groups were matched to 15 PO payment searches. The Yonnet pair is on consecutive local dates and is therefore outside the same-day screen. Each voucher is unique within its PO, and voucher amounts—not repeated aggregate payment amounts—are summed. The AdBox orders total $13,620.95; recorded vouchers total $12,900.95. The $720 difference is not described as a loss. Search results may change with later payments or corrections.
+
+MVS: the 2025 OIG DCPS report's appendix lists contracts GAGA-2022-C-0132 and GAGA-2022-C-0217 among those lacking Council approval **as of June 2024** (PDF p52). PASS POs 666063 and 666822 cite those exact contract IDs. Ten vouchers total $11,412,382.10. Those orders cover part of the contracts; this is not an allegation of nondelivery or a current approval-status finding. Robert Bobb Group: two voucher IDs named in the OIG letter independently match $69,940. Other vouchers on the same PO are excluded from that figure.
+
+Stinson–Relay: the signed BEGA disposition, PDF pp1–4, establishes the outside financial relationship, influence over a subordinate principal's $30,000 commitment and the $15,000 fine. Thirty Relay POs appear in the four-year snapshot; none has an exact $30,000 total. The source does not name the school, so no specific order is attributed to the conflict. The relationship figure depicts the settlement's facts, not a newly discovered criminal scheme.
+
+Report priorities rank the usefulness of further investigation: a specific documented issue, identifiable transaction or decision, and records that could resolve the remaining question. The order screen is not a ranking of people by likelihood of misconduct. No records requests or outside messages were sent.
