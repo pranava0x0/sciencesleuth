@@ -19,7 +19,7 @@
 
 ## Four investigations requested 2026-12-18
 - [ ] Reconstruct physical document shreds; test withheld fragments against known order.
-- [ ] Search archival stellar photometry and inspect candidate outbursts in source images.
+- [x] Search archival stellar photometry and inspect candidate outbursts in source images.
 - [x] Analyze actual SBA loan rows beyond the cited prosecution.
 - [ ] Test DC purchase splitting below competition thresholds; verify any personal connections independently.
 

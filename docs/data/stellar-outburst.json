@@ -1,0 +1,649 @@
+{
+  "target": "V630 Cas",
+  "coordinates_icrs_deg": [
+    357.2163264,
+    51.4608792
+  ],
+  "ref_number": "11012032332196",
+  "gsc_bin_index": 150572214,
+  "source": "https://dasch.cfa.harvard.edu/dr7/",
+  "catalog_rows": 4866,
+  "catalog_detections": 16,
+  "measurements": [
+    {
+      "plate": "dnb03276",
+      "date": "1982-10-11",
+      "jd": 2445253.6368113426,
+      "magnitude": null,
+      "uncertainty": null,
+      "limiting_magnitude": 14.784044,
+      "aflags": "",
+      "local_bin_reject_flag": "",
+      "detector_x": null,
+      "detector_y": null,
+      "image_centroid": {
+        "x": 410.13424222479665,
+        "y": 422.74520257390964,
+        "amplitude": 480.2204562279357,
+        "sigma_x": 3.2030076019382294,
+        "sigma_y": 14.999999977883089,
+        "residual_rms": 167.814763789833,
+        "at_boundary": false
+      },
+      "control_centroids": [
+        {
+          "id": "N0120323691",
+          "dx": 0.7223574426324717,
+          "dy": 2.351234455757208,
+          "x": 310.3200119080807,
+          "y": 387.69126098188997,
+          "amplitude": 2708.2192376099306,
+          "sigma_x": 10.021050909915461,
+          "sigma_y": 8.59222645415602,
+          "residual_rms": 137.34420187284127,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234835.5+512647",
+          "dx": 3.2143731084642013,
+          "dy": 4.008652427496941,
+          "x": 527.0235813098456,
+          "y": 385.1706191930442,
+          "amplitude": 2770.4688427731585,
+          "sigma_x": 10.192509140717904,
+          "sigma_y": 7.253663547337095,
+          "residual_rms": 147.43714821221573,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234838.7+512513",
+          "dx": 3.318750090413289,
+          "dy": 4.731065462241759,
+          "x": 505.94321727373745,
+          "y": 320.24013019898086,
+          "amplitude": 3689.37340589526,
+          "sigma_x": 11.820864694973055,
+          "sigma_y": 9.346616834471332,
+          "residual_rms": 116.96213727819581,
+          "at_boundary": false
+        },
+        {
+          "id": "T365106181",
+          "dx": 3.910696031189957,
+          "dy": -2.3473985582028263,
+          "x": 321.67429186178697,
+          "y": 540.6528673143174,
+          "amplitude": 3438.155910851397,
+          "sigma_x": 10.917314929394749,
+          "sigma_y": 13.587381621487808,
+          "residual_rms": 141.17049380923888,
+          "at_boundary": false
+        }
+      ],
+      "corrected_offset_arcsec": [
+        -14.590539899484614,
+        3.693973150499496
+      ],
+      "control_registration_scatter_arcsec": 4.622845072440192,
+      "controls": [
+        {
+          "source": "N0120323691",
+          "magnitude": 13.213068,
+          "local_median": 13.213068,
+          "residual": 0.0
+        },
+        {
+          "source": "APASS_J234835.5+512647",
+          "magnitude": 13.15666,
+          "local_median": 13.108023,
+          "residual": 0.04863700000000115
+        },
+        {
+          "source": "APASS_J234838.7+512513",
+          "magnitude": 12.423927,
+          "local_median": 12.5500865,
+          "residual": -0.12615949999999998
+        },
+        {
+          "source": "T365106181",
+          "magnitude": 11.978501,
+          "local_median": 12.001715,
+          "residual": -0.023214000000001178
+        }
+      ]
+    },
+    {
+      "plate": "dnb03315",
+      "date": "1982-11-08",
+      "jd": 2445281.5759490742,
+      "magnitude": null,
+      "uncertainty": null,
+      "limiting_magnitude": 14.529606,
+      "aflags": "",
+      "local_bin_reject_flag": "",
+      "detector_x": null,
+      "detector_y": null,
+      "image_centroid": {
+        "x": 416.8082577421273,
+        "y": 408.0,
+        "amplitude": 894.7793268326643,
+        "sigma_x": 3.351843258928773,
+        "sigma_y": 5.273534663586953,
+        "residual_rms": 245.85185450664704,
+        "at_boundary": true
+      },
+      "control_centroids": [
+        {
+          "id": "N0120323691",
+          "dx": -1.2951388565252842,
+          "dy": 3.084396978009522,
+          "x": 308.30251560892293,
+          "y": 388.4244235041423,
+          "amplitude": 2694.89039165284,
+          "sigma_x": 10.23462343078988,
+          "sigma_y": 9.074187492417861,
+          "residual_rms": 186.5528994696922,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234835.5+512647",
+          "dx": 2.4810713703080864,
+          "dy": 6.245587795289339,
+          "x": 526.2902795716894,
+          "y": 387.4075545608366,
+          "amplitude": 3592.2349762137824,
+          "sigma_x": 12.492817377143101,
+          "sigma_y": 8.543457837976321,
+          "residual_rms": 134.62606485231368,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234838.7+512513",
+          "dx": 3.2980670025156655,
+          "dy": 5.424863331599909,
+          "x": 505.9225341858398,
+          "y": 320.933928068339,
+          "amplitude": 3424.6141668878245,
+          "sigma_x": 8.715910858907323,
+          "sigma_y": 10.886246942962174,
+          "residual_rms": 155.4489208929161,
+          "at_boundary": false
+        },
+        {
+          "id": "T365106181",
+          "dx": 3.195151464515561,
+          "dy": -0.22716341422619735,
+          "x": 320.9587472951126,
+          "y": 542.773102458294,
+          "amplitude": 3839.1551006511227,
+          "sigma_x": 14.446229421355504,
+          "sigma_y": 11.940036938670092,
+          "residual_rms": 184.16279260673537,
+          "at_boundary": false
+        }
+      ],
+      "corrected_offset_arcsec": [
+        -4.36298929240972,
+        -19.086667422906185
+      ],
+      "control_registration_scatter_arcsec": 4.794332324498304,
+      "controls": [
+        {
+          "source": "N0120323691",
+          "magnitude": 13.258159,
+          "local_median": 13.213068,
+          "residual": 0.045090999999999326
+        },
+        {
+          "source": "APASS_J234835.5+512647",
+          "magnitude": 13.067382,
+          "local_median": 13.108023,
+          "residual": -0.04064099999999904
+        },
+        {
+          "source": "APASS_J234838.7+512513",
+          "magnitude": 12.489699,
+          "local_median": 12.5500865,
+          "residual": -0.06038750000000093
+        },
+        {
+          "source": "T365106181",
+          "magnitude": 11.87313,
+          "local_median": 12.001715,
+          "residual": -0.12858500000000106
+        }
+      ]
+    },
+    {
+      "plate": "dnb03343",
+      "date": "1982-12-08",
+      "jd": 2445311.549371,
+      "magnitude": 14.110322,
+      "uncertainty": 0.192232,
+      "limiting_magnitude": 14.668774,
+      "aflags": "524288",
+      "local_bin_reject_flag": "0",
+      "detector_x": 4997.782,
+      "detector_y": 15552.208,
+      "image_centroid": {
+        "x": 419.9294962208225,
+        "y": 420.1205673285572,
+        "amplitude": 1844.0305779628902,
+        "sigma_x": 5.761330631493551,
+        "sigma_y": 7.10528077047582,
+        "residual_rms": 167.7428068461413,
+        "at_boundary": false
+      },
+      "control_centroids": [
+        {
+          "id": "N0120323691",
+          "dx": 0.6945740077504752,
+          "dy": 3.2603248142501684,
+          "x": 310.2922284731987,
+          "y": 388.60035134038293,
+          "amplitude": 2405.1930164853457,
+          "sigma_x": 8.39766252203432,
+          "sigma_y": 7.135690193726627,
+          "residual_rms": 162.77182409935762,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234835.5+512647",
+          "dx": 1.4417913435902392,
+          "dy": 3.9969248592902886,
+          "x": 525.2509995449716,
+          "y": 385.15889162483757,
+          "amplitude": 3364.359351119646,
+          "sigma_x": 9.141881672945928,
+          "sigma_y": 7.298428823722966,
+          "residual_rms": 168.63311007405477,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234838.7+512513",
+          "dx": 1.4664732762713015,
+          "dy": 5.979173551848476,
+          "x": 504.09094045959546,
+          "y": 321.4882382885876,
+          "amplitude": 5115.8823595727345,
+          "sigma_x": 10.59228899420022,
+          "sigma_y": 12.358015814914555,
+          "residual_rms": 136.77116817534124,
+          "at_boundary": false
+        },
+        {
+          "id": "T365106181",
+          "dx": 2.68123889302052,
+          "dy": -2.3579192762315415,
+          "x": 320.44483472361753,
+          "y": 540.6423465962887,
+          "amplitude": 3175.510631902956,
+          "sigma_x": 8.76905767343208,
+          "sigma_y": 13.398845564791813,
+          "residual_rms": 154.39083312415482,
+          "at_boundary": false
+        }
+      ],
+      "corrected_offset_arcsec": [
+        2.124524031684091,
+        -0.7316028118141957
+      ],
+      "control_registration_scatter_arcsec": 4.760616014728454,
+      "controls": [
+        {
+          "source": "N0120323691",
+          "magnitude": 13.122476,
+          "local_median": 13.213068,
+          "residual": -0.09059199999999912
+        },
+        {
+          "source": "APASS_J234835.5+512647",
+          "magnitude": 13.238205,
+          "local_median": 13.108023,
+          "residual": 0.13018200000000135
+        },
+        {
+          "source": "APASS_J234838.7+512513",
+          "magnitude": 12.679357,
+          "local_median": 12.5500865,
+          "residual": 0.12927049999999873
+        },
+        {
+          "source": "T365106181",
+          "magnitude": 11.909343,
+          "local_median": 12.001715,
+          "residual": -0.09237200000000101
+        }
+      ]
+    },
+    {
+      "plate": "dnb03373",
+      "date": "1982-12-14",
+      "jd": 2445317.555896,
+      "magnitude": 14.033399,
+      "uncertainty": 0.479286,
+      "limiting_magnitude": 14.254092,
+      "aflags": "532480",
+      "local_bin_reject_flag": "0",
+      "detector_x": 4276.156,
+      "detector_y": 7061.9,
+      "image_centroid": {
+        "x": 418.32346413627846,
+        "y": 415.9226892607553,
+        "amplitude": 1235.4073539794642,
+        "sigma_x": 10.885069851265907,
+        "sigma_y": 5.278614032170601,
+        "residual_rms": 111.86545335760201,
+        "at_boundary": false
+      },
+      "control_centroids": [
+        {
+          "id": "N0120323691",
+          "dx": -4.378144484703228,
+          "dy": -0.6103749851570797,
+          "x": 305.219509980745,
+          "y": 384.7296515409757,
+          "amplitude": 1743.899785976903,
+          "sigma_x": 6.962082889024683,
+          "sigma_y": 7.745321567886998,
+          "residual_rms": 175.57003393593516,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234835.5+512647",
+          "dx": -1.960030485115226,
+          "dy": 2.4232588038318568,
+          "x": 521.8491777162661,
+          "y": 383.58522556937913,
+          "amplitude": 1703.9074853191466,
+          "sigma_x": 6.15142139597966,
+          "sigma_y": 9.042633146679673,
+          "residual_rms": 143.68239344539342,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234838.7+512513",
+          "dx": -2.103299216580126,
+          "dy": 0.9378247902812404,
+          "x": 500.52116796674403,
+          "y": 316.44688952702035,
+          "amplitude": 2607.6051990188466,
+          "sigma_x": 10.400286962264033,
+          "sigma_y": 8.527378354596067,
+          "residual_rms": 88.21948069348448,
+          "at_boundary": false
+        },
+        {
+          "id": "T365106181",
+          "dx": -2.3174639111095985,
+          "dy": -4.469439755041776,
+          "x": 315.4461319194874,
+          "y": 538.5308261174785,
+          "amplitude": 3182.457945775267,
+          "sigma_x": 10.565188074674063,
+          "sigma_y": 14.59785963794178,
+          "residual_rms": 129.72832820454974,
+          "at_boundary": false
+        }
+      ],
+      "corrected_offset_arcsec": [
+        5.088737808177584,
+        -1.7870913241891502
+      ],
+      "control_registration_scatter_arcsec": 4.108101601113013,
+      "controls": [
+        {
+          "source": "N0120323691",
+          "magnitude": 13.481004,
+          "local_median": 13.213068,
+          "residual": 0.2679360000000006
+        },
+        {
+          "source": "APASS_J234835.5+512647",
+          "magnitude": 12.907867,
+          "local_median": 13.108023,
+          "residual": -0.20015599999999978
+        },
+        {
+          "source": "APASS_J234838.7+512513",
+          "magnitude": 12.451643,
+          "local_median": 12.5500865,
+          "residual": -0.09844350000000013
+        },
+        {
+          "source": "T365106181",
+          "magnitude": 12.032183,
+          "local_median": 12.001715,
+          "residual": 0.03046799999999905
+        }
+      ]
+    },
+    {
+      "plate": "dnb03400",
+      "date": "1983-01-08",
+      "jd": 2445343.4716261574,
+      "magnitude": null,
+      "uncertainty": null,
+      "limiting_magnitude": 14.316416,
+      "aflags": "",
+      "local_bin_reject_flag": "",
+      "detector_x": null,
+      "detector_y": null,
+      "image_centroid": {
+        "x": 426.0,
+        "y": 408.0,
+        "amplitude": 844.980191014242,
+        "sigma_x": 6.0120544817907495,
+        "sigma_y": 14.999999999999998,
+        "residual_rms": 175.86046351579884,
+        "at_boundary": true
+      },
+      "control_centroids": [
+        {
+          "id": "N0120323691",
+          "dx": -2.267782948580475,
+          "dy": 1.3174843629633983,
+          "x": 307.32987151686774,
+          "y": 386.65751088909616,
+          "amplitude": 2022.8321663108966,
+          "sigma_x": 9.89706002846747,
+          "sigma_y": 5.901274088108413,
+          "residual_rms": 191.1135973887469,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234835.5+512647",
+          "dx": 2.161771068493522,
+          "dy": 4.979361432913436,
+          "x": 525.9709792698749,
+          "y": 386.1413281984607,
+          "amplitude": 2850.562736448958,
+          "sigma_x": 8.823623501871234,
+          "sigma_y": 9.99832895077415,
+          "residual_rms": 234.35634484316026,
+          "at_boundary": false
+        },
+        {
+          "id": "APASS_J234838.7+512513",
+          "dx": 0.67678945017758,
+          "dy": 3.5561737335488033,
+          "x": 503.30125663350174,
+          "y": 319.0652384702879,
+          "amplitude": 3364.9827386899406,
+          "sigma_x": 10.195971530043073,
+          "sigma_y": 7.424702872124591,
+          "residual_rms": 185.64234839634867,
+          "at_boundary": false
+        },
+        {
+          "id": "T365106181",
+          "dx": 1.6244538549652816,
+          "dy": -0.17064240697015975,
+          "x": 319.3880496855623,
+          "y": 542.8296234655501,
+          "amplitude": 2911.9323462659304,
+          "sigma_x": 7.431183396205319,
+          "sigma_y": 12.962697298212765,
+          "residual_rms": 158.53907899321493,
+          "at_boundary": false
+        }
+      ],
+      "corrected_offset_arcsec": [
+        11.30310482029714,
+        -16.469033829476178
+      ],
+      "control_registration_scatter_arcsec": 3.8723813244851644,
+      "controls": [
+        {
+          "source": "N0120323691",
+          "magnitude": 13.336529,
+          "local_median": 13.213068,
+          "residual": 0.12346100000000071
+        },
+        {
+          "source": "APASS_J234835.5+512647",
+          "magnitude": 13.032298,
+          "local_median": 13.108023,
+          "residual": -0.07572499999999849
+        },
+        {
+          "source": "APASS_J234838.7+512513",
+          "magnitude": 12.533671,
+          "local_median": 12.5500865,
+          "residual": -0.016415500000000804
+        },
+        {
+          "source": "T365106181",
+          "magnitude": 12.09715,
+          "local_median": 12.001715,
+          "residual": 0.09543499999999838
+        }
+      ]
+    }
+  ],
+  "all_detections": [
+    {
+      "plate": "i02900",
+      "date": "1891-01-24",
+      "mag": 13.227872,
+      "aflags": "302561408",
+      "local_bin_reject": "5"
+    },
+    {
+      "plate": "ac02796",
+      "date": "1902-08-31",
+      "mag": 11.485495,
+      "aflags": "8927232",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "ac22134",
+      "date": "1919-12-21",
+      "mag": 12.327314,
+      "aflags": "1583104",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "rh01768",
+      "date": "1929-12-22",
+      "mag": 13.212356,
+      "aflags": "532480",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "rh13462",
+      "date": "1945-10-30",
+      "mag": 11.871287,
+      "aflags": "310943744",
+      "local_bin_reject": "5"
+    },
+    {
+      "plate": "rh13543",
+      "date": "1945-11-24",
+      "mag": 12.491626,
+      "aflags": "370704384",
+      "local_bin_reject": "5"
+    },
+    {
+      "plate": "rh13624",
+      "date": "1945-12-13",
+      "mag": 12.800309,
+      "aflags": "524416",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "ac40453",
+      "date": "1947-10-13",
+      "mag": 14.53284,
+      "aflags": "42500096",
+      "local_bin_reject": "4"
+    },
+    {
+      "plate": "rh15461",
+      "date": "1950-10-07",
+      "mag": 13.800683,
+      "aflags": "524288",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "rh15474",
+      "date": "1950-10-17",
+      "mag": 13.379756,
+      "aflags": "42475520",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "rh15488",
+      "date": "1950-11-02",
+      "mag": 12.640931,
+      "aflags": "43515904",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "ac41802",
+      "date": "1950-11-07",
+      "mag": 12.577888,
+      "aflags": "1572864",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "dnr00285",
+      "date": "1971-08-24",
+      "mag": 15.609712,
+      "aflags": "277352576",
+      "local_bin_reject": "1"
+    },
+    {
+      "plate": "dnb03343",
+      "date": "1982-12-08",
+      "mag": 14.110322,
+      "aflags": "524288",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "dnb03373",
+      "date": "1982-12-14",
+      "mag": 14.033399,
+      "aflags": "532480",
+      "local_bin_reject": "0"
+    },
+    {
+      "plate": "dnb05349",
+      "date": "1986-07-15",
+      "mag": 12.979334,
+      "aflags": "278396928",
+      "local_bin_reject": "1"
+    }
+  ],
+  "finding": "Candidate outburst in December 1982. Two original plate scans contain a near-target source; date verified on the first jacket and metadata for both. No independent instrument confirmation yet.",
+  "novelty": "Not among the 1950, 1992 and 2009 events discussed by Shears & Poyner (2009). Targeted literature search found no 1982 report; this is not proof of priority.",
+  "limits": "Both detections are from Damons North Blue, so a shared systematic remains possible. Second epoch is close to the plate limit. Low-resolution photographic profiles cannot exclude an unresolved neighbor. Centroid fit errors are not a calibrated uncertainty; comparison-star scatter measures registration only.",
+  "input_sha256": {
+    "v630-lc-0.json": "d86615502c5da2e33398251ea1c1d3effbc2017c18e83cd1ac926f8d104f5e0f",
+    "v630-dnb03276.fits.gz": "91233f0e3eb0fb80700d9567213faad75343309b7e3aba2eec1bfb42991c3f94",
+    "v630-dnb03315.fits.gz": "e78d72ae79606208686ad74ead9d9060aa4f7464355661a4ff45b54385c9b480",
+    "v630-dnb03343.fits.gz": "8a0eddaa0a8d5166bac01a204c0e771c5374da5eee78bc97efceb67c0a2f4c90",
+    "v630-dnb03373.fits.gz": "d77e90989a1e9d6937f7f8a1063c43f9a4ad990cc189636a552be63222fc3f21",
+    "v630-dnb03400.fits.gz": "e6afd2aecb1e02417c2e40a075209804cf1c67327a6504740fa0c80b8c6e2605"
+  }
+}

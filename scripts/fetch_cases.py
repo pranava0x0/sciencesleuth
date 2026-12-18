@@ -49,4 +49,25 @@ def stellar():
         p=save('v960-lc-%d.json'%i,api+'lightcurve',payload)
         print('lightcurve',i,p.stat().st_size,flush=True)
     save('v960-exposures.json',api+'queryexps',coords)
+def shreds():
+    base='https://raw.githubusercontent.com/RazvanRanca/UnShredder/master/code/SampleDocs/'
+    for local,remote in [('unshred-original.png','p01.png'),('unshred-scanned.jpg','p01Strips0.jpg'),('unshred-scanned1.jpg','p01Strips1.jpg')]:save(local,base+remote)
+
+def v630():
+    import base64
+    api='https://api.starglass.cfa.harvard.edu/public/'
+    coords=dict(ra_deg=357.2163264,dec_deg=51.4608792)
+    p=save('v630-catalog-wide.json',api+'dasch/dr7/querycat',dict(refcat='apass',radius_arcsec=300,**coords))
+    cats=list(csv.DictReader(json.loads(p.read_bytes())))
+    save('v630-lc-0.json',api+'dasch/dr7/lightcurve',dict(refcat='apass',ref_number=11012032332196,gsc_bin_index=150572214))
+    ids=['110120323691','423483551512647','423483871512513','5365106181']
+    controls=[next(r for r in cats if r['ref_number']==n) for n in ids]
+    (RAW/'v630-controls-catalog.json').write_text(json.dumps(controls,indent=2))
+    for i,r in enumerate(controls):save('v630-control-%d.json'%i,api+'dasch/dr7/lightcurve',dict(refcat='apass',ref_number=int(r['ref_number']),gsc_bin_index=int(r['gsc_bin_index'])))
+    for plate in ['dnb03276','dnb03315','dnb03343','dnb03373','dnb03400']:
+        p=save('v630-'+plate+'-cutout.json',api+'dasch/dr7/cutout',dict(plate_id=plate,solution_number=0,center_ra_deg=coords['ra_deg'],center_dec_deg=coords['dec_deg']))
+        (RAW/('v630-'+plate+'.fits.gz')).write_bytes(base64.b64decode(json.loads(p.read_bytes())))
+    for plate in ['dnb03343','dnb03373']:save('v630-'+plate+'-meta.json',api+'plates/p/'+plate)
+    save('v630-dnb03343-jacket_images.jpg',api+'plates/p/dnb03343/download?portion=all&image_type=jacket')
+
 if __name__=='__main__':globals()[sys.argv[1]]()
