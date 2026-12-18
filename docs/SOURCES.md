@@ -7,3 +7,7 @@
 5. BookBrowse attributes a Rochester Mars-signaling example to 1908 while its cited investigator dates that example August 1909; the investigator's 1908 example is a different London court story. This is a verified mismatch between a page and its citation, not a new earliest-attestation discovery. QI footnote 8: Richmond Times Dispatch 24 August 1909, p6 c7, reprinted from Rochester Post-Express. Fred Shapiro independently reports Richmond's date in Yale Alumni Magazine. Direct LOC scan request returned 403, so do not claim independent scan verification. Sidney Paget illustration is public domain, via QI with its attribution.
 
 Negative checks: no 23-candidate matches in NASA keplernames; no overlap with NASA's 77 outdated FPP model list. Legacy FPP endpoint returned 520; do not infer missing probabilities. A NASA ps query using kepid failed because that field is not provided; replaced with keplernames. No new astrophysical object or historical first use established.
+
+## Kepler measured-data follow-up, 2026-12-18
+
+The earlier report-reading result is superseded on the site by actual light-curve and pixel analysis. [Method, exact Gaia query, input URLs, caveats and reproduction](KEPLER-METHOD.md). [Numerical results and input hashes](data/kepler-analysis.json). [Plotted numerical data](data/kepler-cutouts.json).

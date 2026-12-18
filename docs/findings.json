@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "findings": [
     {
       "id": "amarna",
@@ -74,47 +74,50 @@
     },
     {
       "id": "kepler",
-      "title": "A Kepler signal offset from its star",
-      "summary": "K07833.01 passed our score filter, but its NASA report shows offsets of 3.58σ and 4.14σ against two reference positions, across six good images. The signal’s origin needs closer scrutiny. It remains an unconfirmed candidate.",
-      "image": "assets/kepler-centroid.png",
-      "alt": "NASA centroid plot showing quarterly transit-source offsets from the target star",
-      "caption": "NASA Kepler validation report · KIC 7300182 · 30 Jan 2016",
-      "detail": "We retrieved full diagnostics for all 23 shortlisted candidates and read three original DV reports. 6 have MES below 10 despite their high disposition scores. K07833.01 has MES 7.6 and a 0.923 disposition score; the two centroid references both show >3σ offsets, with difference-image quality 6/6. K03508.01 looks more extreme if ranked by its 4.68σ out-of-transit offset alone, but that result uses only one good image out of three, and its KIC-relative offset is 1.00σ. This audit prioritizes K07833.01 for pixel-level checks, rather than calling the largest catalogue offset a discovery. These diagnostics were already published; the comparative audit is new to this project. No new light-curve fit was performed.",
+      "title": "Seven dips, close to the target",
+      "summary": "Seven usable events show a 0.028% dip at the known 172.82-day period. Fitting the pixels puts the dimming about 0.4″ from the target’s light center; the nearest separate Gaia source is 8.4″ away. The target or an unresolved companion remains the likely location.",
+      "image": "assets/kepler-folded.png",
+      "alt": "Measured Kepler flux folded at the known period, with depths for seven usable events",
+      "caption": "Our analysis of MAST light curves and target pixels · KIC 7300182",
+      "caseUrl": "kepler.html",
+      "caseLabel": "Light curves & pixels →",
+      "detail": "Downloaded 17 light curves and 17 target-pixel files. Seven of eight predicted events have usable local baselines; Q5 runs into a gap. A cubic baseline gives 276 ppm in PDCSAP and 275 ppm in SAP. Five baseline choices retain 276–357 ppm dips and put the source 0.25–0.44 arcseconds from the reference star. The 0.40-arcsecond joint result has statistical coordinate uncertainties of 0.15 and 0.17 arcseconds, plus unmodeled calibration errors. This is a new analysis of the measurements, not a new planet discovery. An unresolved eclipsing system remains possible.",
       "sources": [
+        [
+          "Full light-curve and pixel investigation",
+          "kepler.html"
+        ],
+        [
+          "Measurements and file hashes",
+          "data/kepler-analysis.json"
+        ],
+        [
+          "MAST target pixels",
+          "https://archive.stsci.edu/pub/kepler/target_pixel_files/0073/007300182/"
+        ],
         [
           "Original NASA report",
           "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/007/007300/007300182/dv/kplr007300182-001-20160209194854_dvs.pdf"
-        ],
-        [
-          "Column definitions",
-          "https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html"
-        ],
-        [
-          "NASA FPP reliability criteria",
-          "https://exoplanetarchive.ipac.caltech.edu/docs/fpp_TableDescription.html"
         ]
       ],
       "rows": [
         {
-          "KOI": "K07833.01",
-          "OOT offset (σ)": 3.58,
-          "KIC offset (σ)": 4.14,
-          "Good images": "6/6"
+          "Measurement": "Dip depth",
+          "Result": "276 ± 27 ppm (white-noise error)"
         },
         {
-          "KOI": "K03508.01",
-          "OOT offset (σ)": 4.68,
-          "KIC offset (σ)": 1.0,
-          "Good images": "1/3"
+          "Measurement": "Joint source offset",
+          "Result": "0.33″ west, 0.22″ north"
         },
         {
-          "KOI": "K02770.01",
-          "OOT offset (σ)": 1.31,
-          "KIC offset (σ)": 1.67,
-          "Good images": "6/6"
+          "Measurement": "Nearest separate Gaia source",
+          "Result": "8.4″ away"
+        },
+        {
+          "Measurement": "Leave-one-event-out depths",
+          "Result": "262–289 ppm"
         }
-      ],
-      "extraImage": "assets/kepler-report.png"
+      ]
     },
     {
       "id": "dracula",

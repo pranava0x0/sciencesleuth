@@ -1,4 +1,5 @@
 # Authorized scope
+- [x] Analyze K07833.01 measured light curves and target pixels; locate the variable flux, test robustness, publish the measurements and figures.
 - [x] Rank a bounded slate of relevant investigation opportunities.
 - [x] Execute five real-data pilots with reproducible analysis and source trails.
 - [x] Build and verify a responsive investigation desk.

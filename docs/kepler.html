@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K07833.01 — Science Sleuth</title>
+<meta name="description" content="Actual Kepler light curves and target pixels: seven shallow dips localized close to KIC 7300182.">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.case{max-width:1120px;padding-top:35px;padding-bottom:45px}.case h2{max-width:760px}.case .lead{max-width:760px;font-size:18px;margin-bottom:30px}.case>figure{margin:35px 0 45px}.case figure img{height:auto;width:100%}.case figure>a{background:transparent}.case figcaption{font-size:12px;max-width:850px}.pixels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.pixel-note{font-size:13px;color:var(--muted);margin:0 0 12px}.case details{border-top:1px solid var(--line);padding-top:15px;margin-top:35px}.case details p{max-width:800px}.case details figure{margin:25px 0}.case details summary{font-size:15px}.case .links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;margin-top:25px}@media(max-width:700px){.case{padding-top:25px}.case .lead{font-size:16px}.pixels{grid-template-columns:1fr;gap:15px}.case>figure{margin:25px 0 35px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#case">Skip to investigation</a>
+<header><h1><a href="./">Science Sleuth</a></h1><nav><a href="./#kepler">All investigations</a><a href="data/kepler-analysis.json">Measurements ↗</a></nav></header>
+<main id="case" class="case">
+<h2>Seven dips, close to the target</h2>
+<p class="lead">The signal survives detrending and lands close to KIC 7300182. These pixels cannot distinguish the star from an unresolved companion.</p>
+<figure><a href="assets/kepler-folded.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-folded-mobile.png"><img src="assets/kepler-folded.png" width="2000" height="848" alt="Folded measured flux shows a roughly 276 ppm dip. Each of seven usable events has a positive fitted depth."></picture></a><figcaption>MAST light curves folded at the published 172.82-day period. Dots combine one hour; error bars are statistical. Q5 lacks a nearby post-transit baseline.</figcaption></figure>
+<figure><a href="assets/kepler-source.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-source-mobile.png"><img src="assets/kepler-source.png" width="1926" height="920" alt="Gaia field and a close-up of the fitted dimming source, 0.33 arcseconds west and 0.22 arcseconds north of the reference star." loading="lazy"></picture></a><figcaption>Open circles: individual quarters. Green cloud: 300 block-bootstrap fits. The ellipse is an approximate 95% statistical region, conditional on the model; calibration errors are additional. The small offset does not resolve the target from a close blend.</figcaption></figure>
+<p class="pixel-note">Actual detector pixels. Green + marks the reference star; × marks each quarter’s fitted dimming source. Red is lost light, blue is excess light. Each stamp has its own scale.</p>
+<div class="pixels">
+<figure><a href="assets/kepler-pixels-q3.png"><img src="assets/kepler-pixels-q3.png" alt="Quarter 3 reference and signed difference image" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-pixels-q7.png"><img src="assets/kepler-pixels-q7.png" alt="Quarter 7 reference and signed difference image" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-pixels-q9.png"><img src="assets/kepler-pixels-q9.png" alt="Quarter 9 reference and signed difference image" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-pixels-q10.png"><img src="assets/kepler-pixels-q10.png" alt="Quarter 10 reference and signed difference image" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-pixels-q12.png"><img src="assets/kepler-pixels-q12.png" alt="Quarter 12 reference and signed difference image" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-pixels-q14.png"><img src="assets/kepler-pixels-q14.png" alt="Quarter 14 reference and signed difference image" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-pixels-q16.png"><img src="assets/kepler-pixels-q16.png" alt="Quarter 16 reference and signed difference image" loading="lazy"></a></figure>
+</div>
+<details><summary>Checks, uncertainty & sources</summary>
+<p>The star’s larger brightness changes can hide the dip or make it look like a brightening. A local cubic baseline separates the shallow component. SAP and PDCSAP give 275 and 276 ppm. Five baseline choices give 276–357 ppm; dropping any one event gives 262–289 ppm. All seven fitted depths remain positive.</p>
+<figure><a href="assets/kepler-local-lightcurves.png"><img src="assets/kepler-local-lightcurves.png" alt="Seven measured light curves before detrending, with fitted local stellar baselines" loading="lazy"></a></figure>
+<figure><a href="assets/kepler-checks.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-checks-mobile.png"><img src="assets/kepler-checks.png" alt="Shifted-time controls lack the measured transit depth; alternative baselines retain the dip" loading="lazy"></picture></a><figcaption>The 17 usable shifted-time controls span −54 to +75 ppm, with 36 ppm scatter. They overlap in time and are not an independent false-alarm test.</figcaption></figure>
+<p>The joint pixel-response fit is 0.33″ west and 0.22″ north of the reference image, with bootstrap standard deviations of 0.15″ and 0.17″. Baseline changes put the separation at 0.25–0.44″. NASA’s earlier pipeline fit reported 0.92″; the different models are not interchangeable. A small apparent offset remains. These data do not establish a planet, rule out an unresolved eclipsing system, or exclude every instrumental cause.</p>
+<p>Forcing the dimming onto the three nearest separate Gaia sources worsens χ² by 126–139, even with each quarter’s amplitude free. Those resolved neighbors fit the pixels much worse than a source close to the target.</p>
+<p>Downloaded 17 light curves, 17 target-pixel files and four calibration files. Used quality-zero cadences, a fixed published ephemeris, independent per-pixel detrending, and one shared sky position with separate quarterly amplitudes. Pixel sums reproduce SAP flux to better than one part per million. Synthetic position injections recover their inputs; they test the code, not the telescope calibration.</p>
+<ul>
+<li><a href="https://archive.stsci.edu/pub/kepler/lightcurves/0073/007300182/">MAST light curves</a> · <a href="https://archive.stsci.edu/pub/kepler/target_pixel_files/0073/007300182/">target pixels</a> · <a href="https://archive.stsci.edu/missions/kepler/fpc/prf/">pixel-response calibration</a></li>
+<li><a href="https://gea.esac.esa.int/archive/">ESA Gaia DR3</a> · positions propagated from 2016.0 to 2011.5</li>
+<li><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/docs/KEPLER-METHOD.md">Method, exact queries and reproduction commands</a></li>
+<li><a href="https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/007/007300/007300182/dv/kplr007300182-001-20160209194854_dvs.pdf">NASA’s original validation report</a></li>
+</ul></details>
+<div class="links"><a href="data/kepler-cutouts.json" download>Plotted data ↓</a><a href="data/kepler-analysis.json" download>Measurements & file hashes ↓</a><a href="https://github.com/pranava0x0/sciencesleuth">Analysis code ↗</a></div>
+</main>
+<footer><a href="./">Science Sleuth</a><span>18 December 2026</span></footer>
+</body></html>
