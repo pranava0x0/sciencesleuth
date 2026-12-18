@@ -26,3 +26,8 @@ Promise.all(['dc-report-inventory','dc-four-years','dc-review-evidence'].map(x=>
  const pages=reports.reduce((s,r)=>s+(r.pages||0),0),gaps=reports.filter(r=>!r.raw_file||r.review.includes('remain')||r.review.includes('failed'));
  $('method-coverage').innerHTML=`<p>${reports.length} distinct PDF files; ${pages.toLocaleString()} pages. Catalogs checked: OIG audits, inspections, investigations, Medicaid cases, annual publications and recommendation follow-up; all DC Auditor topics; BEGA quarterly and annual publications, plus cited settlements.</p><p>${gaps.length?`${gaps.length} files still have incomplete extraction or access; their individual statuses appear in the index.`:'Every indexed file was downloaded and processed for text. Scanned pages were processed with local OCR; selected findings were checked against their sources.'}${empty?` ${empty} pages produced no OCR text. Rendered checks found blank separators or decorative covers; page numbers are in the manifest.`:''}</p>`;
 }).catch(e=>{$('coverage').textContent='The data could not load. Download the report manifest and order data using the links below.';console.error(e)});
+
+const libraryPanel=document.getElementById('library');
+function openLibrary(){if(location.hash==='#library')libraryPanel.open=true}
+window.addEventListener('hashchange',openLibrary);openLibrary();
+document.querySelector('a[href="#library"]').addEventListener('click',()=>{libraryPanel.open=true});

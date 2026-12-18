@@ -1,0 +1,501 @@
+{
+  "updated_at": "2026-12-18T18:12:52.138234-05:00",
+  "timezone": "America/New_York",
+  "project": "Streetcar program prime contractor",
+  "oig_project": "19-2-22KA",
+  "contract_number": "DCKA-2010-C-0145",
+  "summary": "Seven recoupment or documentation recommendations remained open in the OIG FY2025 follow-up; a separate $1,431,231 recommendation was administratively closed unresolved in FY2024. Actual money recovered is not established by these reports.",
+  "latest_followup_publication_date": "2025-11-19",
+  "latest_status_as_of": "2025-09-30",
+  "original_audit_reported_improper_payments_usd": 5232349,
+  "recommendations": [
+    {
+      "number": 1,
+      "description": "Additional fixed administrative fees",
+      "cited_amount_usd": 1431231,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "disagreed",
+          "status": "closed-unresolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "not listed",
+          "note": "Omission does not establish recovery, corrective action, or a new closure status."
+        }
+      ],
+      "administrative_closure": {
+        "source_id": "followup-2024",
+        "pdf_page": 98,
+        "status": "administratively closed",
+        "resolution": "unresolved",
+        "note": "The source does not state an item-specific reason for closure; closed-unresolved does not mean repayment."
+      }
+    },
+    {
+      "number": 2,
+      "description": "Unauthorized subcontracting charges",
+      "cited_amount_usd": 764843,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 65,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "description": "Expenses without required support: recoup or obtain evidence",
+      "cited_amount_usd": 935544,
+      "amount_basis": "recoupment OR documentation alternative",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 65,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ],
+      "note": "Recommendation may be satisfied by obtaining evidence that expenses were incurred as required; not an unconditional demand for repayment."
+    },
+    {
+      "number": 4,
+      "description": "Direct labor costs not specifically incurred for the contract",
+      "cited_amount_usd": 94413,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 65,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "description": "Charges exceeding actual overhead costs",
+      "cited_amount_usd": 580515,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "disagreed",
+          "status": "open-unresolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 65,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "description": "Excess overhead charges for staff augmentation",
+      "cited_amount_usd": 753502,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 66,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "description": "Excessive fees for service",
+      "cited_amount_usd": 584012,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "disagreed",
+          "status": "open-unresolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "not listed",
+          "note": "Omission does not establish recovery, corrective action, or a new closure status."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "description": "Difference between first-class air travel charges and permissible lower-class fare",
+      "cited_amount_usd": 73250,
+      "amount_basis": "gross first-class charges; recommendation seeks only fare difference",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "not listed",
+          "note": "Omission does not establish recovery, corrective action, or a new closure status."
+        }
+      ],
+      "repayment_amount_usd": null,
+      "note": "Do not count the entire $73,250 as a fixed recoupment demand."
+    },
+    {
+      "number": 9,
+      "description": "Unreasonable lodging expenses",
+      "cited_amount_usd": 11772,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 66,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "description": "Unallowable employee meal and alcohol charges",
+      "cited_amount_usd": 3267,
+      "amount_basis": "fixed recommendation amount",
+      "statuses": [
+        {
+          "source_id": "audit-2020",
+          "as_of": "2020-09-23",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 5
+        },
+        {
+          "source_id": "followup-2021",
+          "as_of": "2021-09-30",
+          "agency_response": "agreed",
+          "status": "open",
+          "pdf_page": 23
+        },
+        {
+          "source_id": "followup-2024",
+          "as_of": "2024-10-24",
+          "agency_response": "agreed",
+          "status": "open-resolved",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "followup-2025",
+          "as_of": "2025-09-30",
+          "status": "open",
+          "pdf_page": 66,
+          "note": "Table reports Open without resolved/unresolved subtype."
+        }
+      ]
+    }
+  ],
+  "nonoverlapping_open_fixed_recoupment_recommendations": {
+    "recommendation_numbers": [
+      2,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "sum_cited_amounts_usd": 2208312,
+    "as_of": "2025-09-30",
+    "interpretation": "Sum of amounts in six open fixed recoupment recommendations. Not an amount proved still owed or unrecovered. Excludes recommendation 3 documentation alternative and recommendation 8 fare-difference demand."
+  },
+  "open_documentation_alternative": {
+    "recommendation_number": 3,
+    "cited_amount_usd": 935544,
+    "as_of": "2025-09-30"
+  },
+  "actual_recovered_usd": null,
+  "actual_recovery_status": "Not established from reviewed audit and follow-up reports; cash receipts, offsets, settlement, revised allowability determinations and closure evidence have not been obtained.",
+  "status_definitions": {
+    "source_id": "followup-2025",
+    "pdf_page": 7,
+    "closed-resolved": "Agency supplied evidence of implemented corrective action sufficient to address the recommendation.",
+    "closed-unresolved": "Closed without agency implementation; circumstances may have changed or agency may have chosen not to implement. Item-specific reason requires separate evidence.",
+    "open-resolved": "Adequate corrective action identified, but implementation remains pending OIG confirmation.",
+    "open-unresolved": "OIG and agency have not agreed on appropriate action."
+  },
+  "sources": [
+    {
+      "id": "followup-2021",
+      "title": "FY 2021 OIG Recommendation Follow-up Report",
+      "publication_date": "2021-09-30",
+      "status_as_of": "2021-09-30",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20Final%20Report%20--%20FY%202021%20Recommendation%20Follow-up%20Report.pdf",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 23,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20Final%20Report%20--%20FY%202021%20Recommendation%20Follow-up%20Report.pdf#page=23"
+        }
+      ],
+      "raw_file": "data/raw/new/history/report-a9a337f4594cd29b.pdf",
+      "text_file": "data/raw/new/history/report-a9a337f4594cd29b.pages.json",
+      "sha256": "b235ef0c88b7e9ae35b9e71dee18bb20753fe94593c84a92a973c1941cd97c76"
+    },
+    {
+      "id": "followup-2024",
+      "title": "OIG No. 24-2-05MA - FY 2024 OIG Recommendation Follow-up Report",
+      "publication_date": "2024-10-24",
+      "status_as_of": "2024-10-24",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/FY%202024%20OIG%20Recommendation%20Follow-up%20Report%20%28OIG%20No.%2024-2-05MA%29.pdf",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 80,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/FY%202024%20OIG%20Recommendation%20Follow-up%20Report%20%28OIG%20No.%2024-2-05MA%29.pdf#page=80"
+        },
+        {
+          "pdf_page": 98,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/FY%202024%20OIG%20Recommendation%20Follow-up%20Report%20%28OIG%20No.%2024-2-05MA%29.pdf#page=98"
+        }
+      ],
+      "raw_file": "data/raw/new/dc-report-304fb39a58ae0401.pdf",
+      "text_file": "data/raw/new/history/report-304fb39a58ae0401.pages.json",
+      "sha256": "bbe92cb2f702d1ac5a6475f75a23a2c07d053484dc72192092a5fd1160d2c9bf"
+    },
+    {
+      "id": "followup-2025",
+      "title": "FY 2025 OIG Recommendation Follow-Up Report",
+      "publication_date": "2025-11-19",
+      "status_as_of": "2025-09-30",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 7,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf#page=7"
+        },
+        {
+          "pdf_page": 8,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf#page=8"
+        },
+        {
+          "pdf_page": 65,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf#page=65"
+        },
+        {
+          "pdf_page": 66,
+          "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf#page=66"
+        }
+      ],
+      "raw_file": "data/raw/new/dc-report-9e6ec8467f276711.pdf",
+      "text_file": "data/raw/new/history/report-9e6ec8467f276711.pages.json",
+      "sha256": "e8e4d7a1cffb4e36eb0f9a4b835a390d2dc72b06eb3f2bdbb8795c5586279a8f"
+    },
+    {
+      "id": "audit-2020",
+      "title": "OIG final report 19-2-22KA",
+      "publication_date": "2020-09-23",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2019-2-22KA%20--%20Final%20Report%20on%20the%20Audit%20of%20the%20Streetcar%20Program%20....pdf",
+      "raw_file": "data/raw/new/history/streetcar-2020.pdf",
+      "text_file": "data/raw/new/history/streetcar-2020.pages.json",
+      "sha256": "f78edc13dbe3afec48f6aed28a6fab600a1d8dc419823894349b8ddd42e503e5"
+    },
+    {
+      "id": "concurrence-2020",
+      "title": "DDOT revised response to OIG report 19-2-22KA",
+      "publication_date": "2020-11-05",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Update%20to%20Report%20No.%2019-2-22-KA%20--%20DDOT%20Updated%20Recommendation%20Concurrence--.pdf",
+      "raw_file": "data/raw/new/history/streetcar-2020-update.pdf",
+      "text_file": "data/raw/new/history/streetcar-2020-update.pages.json",
+      "sha256": "6befebbdb8352d25cc3377d403285811e9eb29a0e1709aaa9108de2883858c38"
+    }
+  ],
+  "limits": [
+    "Open recommendation status is not proof that money has not been recovered.",
+    "Administrative closure unresolved is not proof of repayment or a judicial finding.",
+    "The original audit does not name the contractor; exact contract-number matching to HDR Engineering Inc. is separately supported by PASS and official contracting records.",
+    "Recommendation 1 changed from agreed/open in2021 to disagreed/closed-unresolved in2024; reason for that change is not stated in the tables.",
+    "2025 table omits recommendations1,7,8; no current repayment or closure conclusion follows from omission.",
+    "2024 status-as-of date is report publication date where item-level review date is not stated."
+  ],
+  "reproduce": "python3 scripts/dc_history_streetcar_followup.py && python3 scripts/dc_history_streetcar_curate.py"
+}
