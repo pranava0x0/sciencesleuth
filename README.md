@@ -5,7 +5,7 @@
 Current investigations, with original images, numerical results and limits:
 
 - [DC procurement](https://pranava0x0.github.io/sciencesleuth/dc.html): ten $9,999.74 orders under one requisition; separate official findings document deliberate splitting and a friendship scheme. The new order patterns remain unresolved.
-- [V630 Cas](https://pranava0x0.github.io/sciencesleuth/stellar.html): two December 1982 plates support a possible earlier outburst, pending independent confirmation.
+- [V630 Cas](https://pranava0x0.github.io/sciencesleuth/stellar.html): three December 1982 plates support a possible earlier outburst, pending independent confirmation.
 - [PPP](https://pranava0x0.github.io/sciencesleuth/ppp.html): matching borrower records show multiple forgiven first-draw loans; common tax identity and impropriety are unproven.
 - [Shredded documents](https://pranava0x0.github.io/sciencesleuth/shredded.html): 28 physical strips placed with the original as a reference. Edge-only ordering failed; this recovered no unknown historical evidence.
 - [Kepler K07833.01](https://pranava0x0.github.io/sciencesleuth/kepler.html): measured light curves and pixels retain an unresolved planet-versus-binary interpretation.
