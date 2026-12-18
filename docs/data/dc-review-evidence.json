@@ -42,15 +42,19 @@
     {
       "rank": 4,
       "category": "Consulting",
-      "title": "A $69,940 payment with unclear deliverables",
-      "summary": "OIG found no solicitation record for a Robert Bobb Group task order. Its original description requested branding materials and uniforms; later it was changed to temporary personnel.",
+      "title": "The Bobb order names both uniforms and temporary staff",
+      "summary": "The posted March 2023 order contradicts itself: section 1 describes branding and uniforms; Attachment A already specifies temporary staff and operational reviews. Two vouchers named by OIG total $69,940.",
       "source_title": "OIG No. 23-E-08-CR0 Closeout Letter - Compliance with Procurement and Contract Administration Requirements for The Robert Bobb Group Contract DCSS-CW56402",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/DLCP%20PPRA%20-%20Closure%20Letter.pdf",
       "source_page": 4,
       "date": "2024-09-10",
-      "next_check": "Match the two named vouchers to timesheets, work products and the July 2023 modification.",
-      "context": "The portal confirms the two vouchers total $69,940. OIG described potential waste, not an established loss; DLCP had already taken corrective steps.",
-      "raw_file": "dc-report-8cf05e12fa7b287b.pdf"
+      "next_check": "Obtain the July 25 modification, applicable master rates, approved timesheets and dated work products.",
+      "context": "Section 15 gives Attachment A precedence. Staffing duties therefore appear in the posted signed order, not just the later modification. This does not establish performance or resolve OIG\u2019s potential-waste and pricing concerns. PDF metadata supports March 2023 origin but does not prove version history.",
+      "raw_file": "dc-report-8cf05e12fa7b287b.pdf",
+      "additional_source": {
+        "label": "Posted signed order: scope p2/p12, precedence p11",
+        "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDY0MzjCpkJhc2UgUGVyaW9kwqZ7MEZBRUE1MTctRUY4RC00NkE5LUI4NDctRTJGMTk3MDU1MjBGfQ%3D%3D#page=12"
+      }
     },
     {
       "rank": 5,
