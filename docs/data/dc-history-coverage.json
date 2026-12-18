@@ -1,0 +1,1807 @@
+{
+  "updated_at": "2026-12-18T18:26:50.687010-05:00",
+  "timezone": "America/New_York",
+  "scope": "Historical source availability and acquisition coverage; not a finding of misconduct",
+  "pass": {
+    "source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+    "source_description": "DC Office of Contracting and Procurement Purchase Orders from Procurement Automated Support System (PASS). This dataset contains purchase orders with the amount spend greater than $2500. Questions regarding details within the data, contact the Office of Contract and Procurement at https://contracts.ocp.dc.gov/contact.",
+    "earliest_ordered_timestamp_utc_ms": 1349092113000,
+    "latest_ordered_timestamp_utc_ms": 1797547335000,
+    "source_rows": 283200,
+    "distinct_po_numbers": 258900,
+    "full_layer_union_verification": {
+      "verified_at": "2026-12-18T18:13:22.117698-05:00",
+      "source_timezone": "America/New_York",
+      "source_unique_object_ids": 258938,
+      "cached_unique_object_ids": 258938,
+      "missing_object_ids": [],
+      "extra_object_ids": [],
+      "year_checks": [
+        {
+          "year": 2012,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2013,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2014,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2015,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 2
+        },
+        {
+          "year": 2016,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2017,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2018,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 1
+        },
+        {
+          "year": 2019,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2020,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2021,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 5
+        },
+        {
+          "year": 2022,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 1
+        },
+        {
+          "year": 2023,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 0
+        },
+        {
+          "year": 2024,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 16
+        },
+        {
+          "year": 2025,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 9
+        },
+        {
+          "year": 2026,
+          "NY_year_timestamp_violations": [],
+          "blank_po_rows": 4
+        }
+      ],
+      "all_verified": true,
+      "note": "Every unique OBJECT_ID from unfiltered live layer query is present in combined cached extracts. All cached rows lie in their America/New_York calendar-year bounds. This rules out boundary gaps between historical and existing extracts."
+    },
+    "distinct_po_numbers_new_years": 187312,
+    "unique_object_id_verification": {
+      "updated_at": "2026-12-18T18:07:55.687083-05:00",
+      "years": [
+        {
+          "year": 2012,
+          "source_joined_ids_count": 4985,
+          "source_distinct_object_ids": 4381,
+          "cached_distinct_object_ids": 4381,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 0,
+          "verified": true
+        },
+        {
+          "year": 2013,
+          "source_joined_ids_count": 20536,
+          "source_distinct_object_ids": 18765,
+          "cached_distinct_object_ids": 18765,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 6,
+          "verified": true
+        },
+        {
+          "year": 2014,
+          "source_joined_ids_count": 22734,
+          "source_distinct_object_ids": 20732,
+          "cached_distinct_object_ids": 20732,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 0,
+          "verified": true
+        },
+        {
+          "year": 2015,
+          "source_joined_ids_count": 20030,
+          "source_distinct_object_ids": 18856,
+          "cached_distinct_object_ids": 18856,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 9,
+          "verified": true
+        },
+        {
+          "year": 2016,
+          "source_joined_ids_count": 19971,
+          "source_distinct_object_ids": 18582,
+          "cached_distinct_object_ids": 18582,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 0,
+          "verified": true
+        },
+        {
+          "year": 2017,
+          "source_joined_ids_count": 19323,
+          "source_distinct_object_ids": 17689,
+          "cached_distinct_object_ids": 17689,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 14,
+          "verified": true
+        },
+        {
+          "year": 2018,
+          "source_joined_ids_count": 19752,
+          "source_distinct_object_ids": 17887,
+          "cached_distinct_object_ids": 17887,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 5,
+          "verified": true
+        },
+        {
+          "year": 2019,
+          "source_joined_ids_count": 20581,
+          "source_distinct_object_ids": 19291,
+          "cached_distinct_object_ids": 19291,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 6,
+          "verified": true
+        },
+        {
+          "year": 2020,
+          "source_joined_ids_count": 21742,
+          "source_distinct_object_ids": 17729,
+          "cached_distinct_object_ids": 17729,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 3,
+          "verified": true
+        },
+        {
+          "year": 2021,
+          "source_joined_ids_count": 19073,
+          "source_distinct_object_ids": 18003,
+          "cached_distinct_object_ids": 18003,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 6,
+          "verified": true
+        },
+        {
+          "year": 2022,
+          "source_joined_ids_count": 22111,
+          "source_distinct_object_ids": 20240,
+          "cached_distinct_object_ids": 20240,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 1,
+          "verified": true
+        },
+        {
+          "year": 2023,
+          "source_joined_ids_count": 21623,
+          "source_distinct_object_ids": 19413,
+          "cached_distinct_object_ids": 19413,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 0,
+          "verified": true
+        },
+        {
+          "year": 2024,
+          "source_joined_ids_count": 18463,
+          "source_distinct_object_ids": 17031,
+          "cached_distinct_object_ids": 17031,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 3,
+          "verified": true
+        },
+        {
+          "year": 2025,
+          "source_joined_ids_count": 15862,
+          "source_distinct_object_ids": 14930,
+          "cached_distinct_object_ids": 14930,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 3,
+          "verified": true
+        },
+        {
+          "year": 2026,
+          "source_joined_ids_count": 16414,
+          "source_distinct_object_ids": 15409,
+          "cached_distinct_object_ids": 15409,
+          "missing_ids": [],
+          "extra_ids": [],
+          "exact_duplicate_cached_rows": 0,
+          "verified": true
+        }
+      ],
+      "all_years_verified": true,
+      "note": "returnIdsOnly exposes every unique OBJECT_ID; exact duplicate joined rows can arise at pagination ties without losing unique purchase order records."
+    },
+    "years": [
+      {
+        "year": 2012,
+        "expected_source_rows": 4985,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272012-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272013-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 4985,
+        "unique_po_numbers": 4381,
+        "raw_file": "data/raw/new/history/pass-2012.json",
+        "sha256": "8d389747980a0fe5efee64ca97182da3d68c2b709d63d33ad3ccb36f028ba07d",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2013,
+        "expected_source_rows": 20536,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272013-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272014-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 20536,
+        "unique_po_numbers": 18765,
+        "raw_file": "data/raw/new/history/pass-2013.json",
+        "sha256": "702d7bfc3de1d7971badb172d9fc4dde0f51208edd781b9a9cc64e7cd8901380",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2014,
+        "expected_source_rows": 22734,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272014-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272015-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 22734,
+        "unique_po_numbers": 20732,
+        "raw_file": "data/raw/new/history/pass-2014.json",
+        "sha256": "f094d4022eebfec51295284333814d4249daafb74850680c075bb16f9527e390",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2015,
+        "expected_source_rows": 20030,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272015-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272016-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 20030,
+        "unique_po_numbers": 18854,
+        "raw_file": "data/raw/new/history/pass-2015.json",
+        "sha256": "0ddef1c91cc67e4b6ab8e517227374bb36e388051a1ffe61a640198d77059e5a",
+        "rows_without_usable_po_number": 2
+      },
+      {
+        "year": 2016,
+        "expected_source_rows": 19971,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272016-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272017-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 19971,
+        "unique_po_numbers": 18582,
+        "raw_file": "data/raw/new/history/pass-2016.json",
+        "sha256": "cd00dea8d38f0c5cf6837b91783b8b236065360ed1d2d27b540c200061157132",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2017,
+        "expected_source_rows": 19323,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272017-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272018-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 19323,
+        "unique_po_numbers": 17689,
+        "raw_file": "data/raw/new/history/pass-2017.json",
+        "sha256": "f06d3343a55722d654d138d83136b6b6fb4c33531ca9924492056fe9958c479c",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2018,
+        "expected_source_rows": 19752,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272018-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272019-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 19752,
+        "unique_po_numbers": 17886,
+        "raw_file": "data/raw/new/history/pass-2018.json",
+        "sha256": "b6dbce5e4af62c478d7de400794c174cbb9eaf2ad76302bb8db0f1418127ae1e",
+        "rows_without_usable_po_number": 1
+      },
+      {
+        "year": 2019,
+        "expected_source_rows": 20581,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272020-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 20581,
+        "unique_po_numbers": 19291,
+        "raw_file": "data/raw/new/history/pass-2019.json",
+        "sha256": "1cac840de0a2ebe8d82858aeaf7f25240f9a69e63096ac8c383f8b30b38444fa",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2020,
+        "expected_source_rows": 21742,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272020-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272021-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 21742,
+        "unique_po_numbers": 17729,
+        "raw_file": "data/raw/new/history/pass-2020.json",
+        "sha256": "51c2db671f294f43af222b84fe715265ebf02c8eebd9ce28d9791e0b0d485d50",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2021,
+        "expected_source_rows": 19073,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272021-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272022-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 19073,
+        "unique_po_numbers": 17998,
+        "raw_file": "data/raw/new/history/pass-2021.json",
+        "sha256": "b80f6a7ea59176a273ffec2224718f240d03ecb5a3bbbbaef9b40c521b683b3b",
+        "rows_without_usable_po_number": 5
+      },
+      {
+        "year": 2022,
+        "expected_source_rows": 22111,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "existing cache; not refreshed",
+        "cached_source_rows": 22111,
+        "unique_po_numbers": 20239,
+        "raw_file": "data/raw/new/dc-all-2022.json",
+        "sha256": "15897760904c8a6054e73365f5c0b07bee4d47a6591dd92650c5ee08cfd22a3f",
+        "rows_without_usable_po_number": 1
+      },
+      {
+        "year": 2023,
+        "expected_source_rows": 21623,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "existing cache; not refreshed",
+        "cached_source_rows": 21623,
+        "unique_po_numbers": 19413,
+        "raw_file": "data/raw/new/dc-all-2023.json",
+        "sha256": "b923794bfc4b7da6eb12010e052fdbe88a9b0f0348520ebb39a0ac3321883c4a",
+        "rows_without_usable_po_number": 0
+      },
+      {
+        "year": 2024,
+        "expected_source_rows": 18463,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "existing cache; not refreshed",
+        "cached_source_rows": 18463,
+        "unique_po_numbers": 17015,
+        "raw_file": "data/raw/new/dc-all-2024.json",
+        "sha256": "248b93626e99d414a6e3b9f757c0d05fdfd848077706b5cb233982fab10fb86b",
+        "rows_without_usable_po_number": 16
+      },
+      {
+        "year": 2025,
+        "expected_source_rows": 15862,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "existing cache; not refreshed",
+        "cached_source_rows": 15862,
+        "unique_po_numbers": 14921,
+        "raw_file": "data/raw/new/dc-all-2025.json",
+        "sha256": "ae3677be4d95773d6accf14799485893c4a994952f3190938a4d26fcac96e0fa",
+        "rows_without_usable_po_number": 9
+      },
+      {
+        "year": 2026,
+        "expected_source_rows": 16414,
+        "count_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272027-01-01+00%3A00%3A00%27&returnCountOnly=true",
+        "date_basis": "America/New_York ORDEREDDATE calendar year; layer-timezone SQL TIMESTAMP literals",
+        "status": "row count verified",
+        "cached_source_rows": 16414,
+        "unique_po_numbers": 15405,
+        "raw_file": "data/raw/new/history/pass-2026.json",
+        "sha256": "6174085974290a7d29524b9411c6c5613719a55daaec0de55d768ec473e6766f",
+        "rows_without_usable_po_number": 4
+      }
+    ],
+    "limitations": [
+      "Source describes purchase orders with amount spent greater than $2,500, but some smaller orders are returned. Completeness below that stated floor is not assured.",
+      "No pre-October-2012 ORDEREDDATE records in this layer.",
+      "2022\u20132025 reused existing cached raw extracts; live row counts match, but contents were not refreshed.",
+      "Source agency join repeats OBJECT_ID; source rows are not unique purchase orders. Pagination ties may repeat joined rows; independent returnIdsOnly verification establishes unique OBJECT_ID coverage.",
+      "PO totals are commitments, not actual payment totals.",
+      "Calendar-year ranges use layer America/New_York timezone; all returned timestamps independently checked against local year bounds. Fiscal year may differ.",
+      "2026 partial year ends at source latest timestamp."
+    ]
+  },
+  "reports": {
+    "catalog_records": 1236,
+    "processed_records": 1236,
+    "downloaded_records": 1232,
+    "records_with_attachment_gaps": 30,
+    "families": [
+      {
+        "family": "annual-comprehensive-financial-report",
+        "catalog_records": 49,
+        "earliest_valid_catalog_date": "2025-01-31",
+        "latest_catalog_date": "2026-02-04",
+        "pagination": [
+          {
+            "family": "annual-comprehensive-financial-report",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-comprehensive-financial-report?page=0",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-comprehensive-financial-report-000.html"
+          },
+          {
+            "family": "annual-comprehensive-financial-report",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-comprehensive-financial-report?page=1",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-comprehensive-financial-report-001.html"
+          },
+          {
+            "family": "annual-comprehensive-financial-report",
+            "page": 2,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-comprehensive-financial-report?page=2",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-comprehensive-financial-report-002.html"
+          },
+          {
+            "family": "annual-comprehensive-financial-report",
+            "page": 3,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-comprehensive-financial-report?page=3",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-comprehensive-financial-report-003.html"
+          },
+          {
+            "family": "annual-comprehensive-financial-report",
+            "page": 4,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-comprehensive-financial-report?page=4",
+            "rows": 9,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-comprehensive-financial-report-004.html"
+          },
+          {
+            "family": "annual-comprehensive-financial-report",
+            "page": 5,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-comprehensive-financial-report?page=5",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-comprehensive-financial-report-005.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2025,
+            "catalog_records": 23,
+            "downloaded_records": 23,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 26,
+            "downloaded_records": 26,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "annual-reports",
+        "catalog_records": 27,
+        "earliest_valid_catalog_date": "2014-04-01",
+        "latest_catalog_date": "2026-12-01",
+        "pagination": [
+          {
+            "family": "annual-reports",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-reports?page=0",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-reports-000.html"
+          },
+          {
+            "family": "annual-reports",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-reports?page=1",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-reports-001.html"
+          },
+          {
+            "family": "annual-reports",
+            "page": 2,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-reports?page=2",
+            "rows": 7,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-reports-002.html"
+          },
+          {
+            "family": "annual-reports",
+            "page": 3,
+            "url": "https://www.oig.dc.gov/oig-services/reports/annual-reports?page=3",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-annual-reports-003.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2014,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2015,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2016,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2017,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2018,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2019,
+            "catalog_records": 3,
+            "downloaded_records": 3,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2020,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2022,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2023,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2025,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "audit-reports",
+        "catalog_records": 318,
+        "earliest_valid_catalog_date": "2013-01-31",
+        "latest_catalog_date": "2026-11-25",
+        "pagination": [
+          {
+            "family": "audit-reports",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=0",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-000.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=1",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-001.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 2,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=2",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-002.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 3,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=3",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-003.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 4,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=4",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-004.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 5,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=5",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-005.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 6,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=6",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-006.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 7,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=7",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-007.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 8,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=8",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-008.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 9,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=9",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-009.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 10,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=10",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-010.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 11,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=11",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-011.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 12,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=12",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-012.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 13,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=13",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-013.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 14,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=14",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-014.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 15,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=15",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-015.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 16,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=16",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-016.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 17,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=17",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-017.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 18,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=18",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-018.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 19,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=19",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-019.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 20,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=20",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-020.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 21,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=21",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-021.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 22,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=22",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-022.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 23,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=23",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-023.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 24,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=24",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-024.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 25,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=25",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-025.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 26,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=26",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-026.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 27,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=27",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-027.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 28,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=28",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-028.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 29,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=29",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-029.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 30,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=30",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-030.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 31,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=31",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-031.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 32,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=32",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-032.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 33,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=33",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-033.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 34,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=34",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-034.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 35,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=35",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-035.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 36,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=36",
+            "rows": 7,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-036.html"
+          },
+          {
+            "family": "audit-reports",
+            "page": 37,
+            "url": "https://www.oig.dc.gov/oig-services/reports/audit-reports?page=37",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-audit-reports-037.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2013,
+            "catalog_records": 33,
+            "downloaded_records": 33,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2014,
+            "catalog_records": 29,
+            "downloaded_records": 29,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2015,
+            "catalog_records": 13,
+            "downloaded_records": 12,
+            "unresolved_or_unprocessed": 1
+          },
+          {
+            "year": 2016,
+            "catalog_records": 16,
+            "downloaded_records": 16,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2017,
+            "catalog_records": 17,
+            "downloaded_records": 17,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2018,
+            "catalog_records": 15,
+            "downloaded_records": 15,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2019,
+            "catalog_records": 13,
+            "downloaded_records": 13,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2020,
+            "catalog_records": 34,
+            "downloaded_records": 34,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 32,
+            "downloaded_records": 32,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2022,
+            "catalog_records": 31,
+            "downloaded_records": 31,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2023,
+            "catalog_records": 29,
+            "downloaded_records": 29,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 26,
+            "downloaded_records": 26,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2025,
+            "catalog_records": 15,
+            "downloaded_records": 15,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 15,
+            "downloaded_records": 15,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "auditor",
+        "catalog_records": 650,
+        "earliest_valid_catalog_date": "1997-11-25",
+        "latest_catalog_date": "2026-12-08",
+        "pagination": [
+          {
+            "family": "auditor",
+            "page": 1,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=1",
+            "rows": 100,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-001.json"
+          },
+          {
+            "family": "auditor",
+            "page": 2,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=2",
+            "rows": 100,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-002.json"
+          },
+          {
+            "family": "auditor",
+            "page": 3,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=3",
+            "rows": 100,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-003.json"
+          },
+          {
+            "family": "auditor",
+            "page": 4,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=4",
+            "rows": 100,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-004.json"
+          },
+          {
+            "family": "auditor",
+            "page": 5,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=5",
+            "rows": 100,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-005.json"
+          },
+          {
+            "family": "auditor",
+            "page": 6,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=6",
+            "rows": 100,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-006.json"
+          },
+          {
+            "family": "auditor",
+            "page": 7,
+            "url": "https://dcauditor.org/wp-json/wp/v2/report?per_page=100&page=7",
+            "rows": 50,
+            "total_pages": 7,
+            "raw_file": "data/raw/new/history/odca-api-007.json"
+          }
+        ],
+        "invalid_catalog_dates": [
+          {
+            "url": "https://dcauditor.org/report/auditors-certification-of-the-department-of-mental-healths-fy-2008-performance-accountability-report/",
+            "date": "1010-07-20",
+            "title": "Auditor\u2019s Certification of the Department of Mental Health\u2019s FY 2008 Performance Accountability Report"
+          }
+        ],
+        "years": [
+          {
+            "year": 1997,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 1998,
+            "catalog_records": 10,
+            "downloaded_records": 10,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 1999,
+            "catalog_records": 12,
+            "downloaded_records": 12,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2000,
+            "catalog_records": 16,
+            "downloaded_records": 16,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2001,
+            "catalog_records": 22,
+            "downloaded_records": 22,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2002,
+            "catalog_records": 25,
+            "downloaded_records": 25,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2003,
+            "catalog_records": 22,
+            "downloaded_records": 22,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2004,
+            "catalog_records": 21,
+            "downloaded_records": 21,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2005,
+            "catalog_records": 24,
+            "downloaded_records": 23,
+            "unresolved_or_unprocessed": 1
+          },
+          {
+            "year": 2006,
+            "catalog_records": 19,
+            "downloaded_records": 19,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2007,
+            "catalog_records": 22,
+            "downloaded_records": 22,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2008,
+            "catalog_records": 23,
+            "downloaded_records": 23,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2009,
+            "catalog_records": 27,
+            "downloaded_records": 27,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2010,
+            "catalog_records": 15,
+            "downloaded_records": 14,
+            "unresolved_or_unprocessed": 1
+          },
+          {
+            "year": 2011,
+            "catalog_records": 32,
+            "downloaded_records": 32,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2012,
+            "catalog_records": 18,
+            "downloaded_records": 18,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2013,
+            "catalog_records": 31,
+            "downloaded_records": 31,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2014,
+            "catalog_records": 39,
+            "downloaded_records": 39,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2015,
+            "catalog_records": 25,
+            "downloaded_records": 25,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2016,
+            "catalog_records": 31,
+            "downloaded_records": 31,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2017,
+            "catalog_records": 22,
+            "downloaded_records": 21,
+            "unresolved_or_unprocessed": 1
+          },
+          {
+            "year": 2018,
+            "catalog_records": 25,
+            "downloaded_records": 25,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2019,
+            "catalog_records": 25,
+            "downloaded_records": 25,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2020,
+            "catalog_records": 24,
+            "downloaded_records": 24,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 28,
+            "downloaded_records": 28,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2022,
+            "catalog_records": 14,
+            "downloaded_records": 14,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2023,
+            "catalog_records": 16,
+            "downloaded_records": 16,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 17,
+            "downloaded_records": 17,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2025,
+            "catalog_records": 23,
+            "downloaded_records": 23,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 20,
+            "downloaded_records": 20,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "inspections-and-evaluations-reports",
+        "catalog_records": 73,
+        "earliest_valid_catalog_date": "2012-10-04",
+        "latest_catalog_date": "2026-07-28",
+        "pagination": [
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=0",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-000.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=1",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-001.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 2,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=2",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-002.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 3,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=3",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-003.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 4,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=4",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-004.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 5,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=5",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-005.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 6,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=6",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-006.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 7,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=7",
+            "rows": 3,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-007.html"
+          },
+          {
+            "family": "inspections-and-evaluations-reports",
+            "page": 8,
+            "url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=8",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-inspections-and-evaluations-reports-008.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2012,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2013,
+            "catalog_records": 7,
+            "downloaded_records": 7,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2014,
+            "catalog_records": 8,
+            "downloaded_records": 8,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2015,
+            "catalog_records": 7,
+            "downloaded_records": 7,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2016,
+            "catalog_records": 6,
+            "downloaded_records": 6,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2017,
+            "catalog_records": 6,
+            "downloaded_records": 6,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2018,
+            "catalog_records": 6,
+            "downloaded_records": 6,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2019,
+            "catalog_records": 7,
+            "downloaded_records": 7,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2020,
+            "catalog_records": 5,
+            "downloaded_records": 5,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 4,
+            "downloaded_records": 4,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2022,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2023,
+            "catalog_records": 4,
+            "downloaded_records": 4,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 3,
+            "downloaded_records": 3,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2025,
+            "catalog_records": 4,
+            "downloaded_records": 4,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 3,
+            "downloaded_records": 3,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "investigations-reports",
+        "catalog_records": 103,
+        "earliest_valid_catalog_date": "2012-10-28",
+        "latest_catalog_date": "2026-12-04",
+        "pagination": [
+          {
+            "family": "investigations-reports",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=0",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-000.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=1",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-001.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 2,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=2",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-002.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 3,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=3",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-003.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 4,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=4",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-004.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 5,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=5",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-005.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 6,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=6",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-006.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 7,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=7",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-007.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 8,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=8",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-008.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 9,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=9",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-009.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 10,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=10",
+            "rows": 3,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-010.html"
+          },
+          {
+            "family": "investigations-reports",
+            "page": 11,
+            "url": "https://www.oig.dc.gov/oig-services/reports/investigations-reports?page=11",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-investigations-reports-011.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2012,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2013,
+            "catalog_records": 24,
+            "downloaded_records": 24,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2014,
+            "catalog_records": 35,
+            "downloaded_records": 35,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2015,
+            "catalog_records": 8,
+            "downloaded_records": 8,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2016,
+            "catalog_records": 5,
+            "downloaded_records": 5,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2017,
+            "catalog_records": 4,
+            "downloaded_records": 4,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2018,
+            "catalog_records": 3,
+            "downloaded_records": 3,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2019,
+            "catalog_records": 8,
+            "downloaded_records": 8,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 4,
+            "downloaded_records": 4,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2023,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2025,
+            "catalog_records": 5,
+            "downloaded_records": 5,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "medicaid-fraud-control-unit",
+        "catalog_records": 12,
+        "earliest_valid_catalog_date": "2014-10-30",
+        "latest_catalog_date": "2026-03-18",
+        "pagination": [
+          {
+            "family": "medicaid-fraud-control-unit",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/medicaid-fraud-control-unit?page=0",
+            "rows": 10,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-medicaid-fraud-control-unit-000.html"
+          },
+          {
+            "family": "medicaid-fraud-control-unit",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/medicaid-fraud-control-unit?page=1",
+            "rows": 2,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-medicaid-fraud-control-unit-001.html"
+          },
+          {
+            "family": "medicaid-fraud-control-unit",
+            "page": 2,
+            "url": "https://www.oig.dc.gov/oig-services/reports/medicaid-fraud-control-unit?page=2",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-medicaid-fraud-control-unit-002.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2014,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2015,
+            "catalog_records": 3,
+            "downloaded_records": 3,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2016,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2017,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 2,
+            "downloaded_records": 2,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2022,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2026,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      },
+      {
+        "family": "recommendation-follow-up",
+        "catalog_records": 4,
+        "earliest_valid_catalog_date": "2017-11-28",
+        "latest_catalog_date": "2025-11-19",
+        "pagination": [
+          {
+            "family": "recommendation-follow-up",
+            "page": 0,
+            "url": "https://www.oig.dc.gov/oig-services/reports/recommendation-follow-up?page=0",
+            "rows": 4,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-recommendation-follow-up-000.html"
+          },
+          {
+            "family": "recommendation-follow-up",
+            "page": 1,
+            "url": "https://www.oig.dc.gov/oig-services/reports/recommendation-follow-up?page=1",
+            "rows": 0,
+            "repeated_page": false,
+            "raw_file": "data/raw/new/history/oig-recommendation-follow-up-001.html"
+          }
+        ],
+        "invalid_catalog_dates": [],
+        "years": [
+          {
+            "year": 2017,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2021,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2024,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          },
+          {
+            "year": 2025,
+            "catalog_records": 1,
+            "downloaded_records": 1,
+            "unresolved_or_unprocessed": 0
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Catalog enumeration is complete through observed terminal pages or declared WordPress page totals; historical completeness beyond live catalogs is not established.",
+      "Catalog dates and WordPress publication timestamps may differ from PDF cover dates.",
+      "One ODCA catalog record has invalid year 1010; retained separately and excluded from year coverage.",
+      "Report downloads and native-text extraction are ongoing; OCR coverage is not yet complete.",
+      "PDFs may be executive summaries or multiple documents linked from one report page."
+    ]
+  },
+  "reproduce": [
+    "python3 scripts/dc_history_acquire.py --pass --catalogs",
+    "python3 scripts/dc_history_reports.py",
+    "python3 scripts/dc_history_manifest.py"
+  ],
+  "raw_inventory": "data/raw/new/history/report-catalogs.json",
+  "raw_documents": "data/raw/new/history/report-documents.json"
+}
