@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:12:52.138234-05:00",
+  "updated_at": "2026-12-18T18:16:41.086357-05:00",
   "timezone": "America/New_York",
   "project": "Streetcar program prime contractor",
   "oig_project": "19-2-22KA",
@@ -395,6 +395,16 @@
     "cited_amount_usd": 935544,
     "as_of": "2025-09-30"
   },
+  "agency_counterevidence": {
+    "source_id": "audit-2020",
+    "pdf_page": 24,
+    "positions": [
+      "DDOT believed the recommendation3 services and deliverables had been received; it would seek reimbursement to the extent expenses lacked support.",
+      "DDOT said HDR had received final payment before DDOT received the draft audit, and OCP was pursuing reimbursement measures.",
+      "Initial agreement to recommendations was conditional on contractual excess, documentation review, rate negotiations and fare-difference calculation."
+    ],
+    "qualification": "These are the agency\u2019s positions appended to the audit; later response and follow-up statuses must also be considered."
+  },
   "actual_recovered_usd": null,
   "actual_recovery_status": "Not established from reviewed audit and follow-up reports; cash receipts, offsets, settlement, revised allowability determinations and closure evidence have not been obtained.",
   "status_definitions": {
@@ -492,7 +502,7 @@
   "limits": [
     "Open recommendation status is not proof that money has not been recovered.",
     "Administrative closure unresolved is not proof of repayment or a judicial finding.",
-    "The original audit does not name the contractor; exact contract-number matching to HDR Engineering Inc. is separately supported by PASS and official contracting records.",
+    "The original audit body anonymizes the contractor, but DDOT\u2019s appended response names HDR (PDF page24). Exact contract-number matching to HDR Engineering Inc. is independently supported by PASS and official records.",
     "Recommendation 1 changed from agreed/open in2021 to disagreed/closed-unresolved in2024; reason for that change is not stated in the tables.",
     "2025 table omits recommendations1,7,8; no current repayment or closure conclusion follows from omission.",
     "2024 status-as-of date is report publication date where item-level review date is not stated."
