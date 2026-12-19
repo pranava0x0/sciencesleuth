@@ -147,6 +147,15 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   - Fire and EMS: 4 days before the $10,000 change with two or more Bound
     Tree Medical charges together over $5,000, each at or under it (largest
     $14,909.48 on 2023-10-24). No invoices seen.
+- Fifth round (expert red flags, 19 Dec): new `dc-card-outliers.html` from
+  `data/evidence/dc-card-outliers/`. 87 card charges over $10,000 in
+  2022-2025 ($2.4m). Public Works: ten $88,300 charges and one $35,320 on
+  2023-04-26 with "MASTERS" (auto dealer code), $918,320, record numbers
+  mostly sequential, no matching purchase order. Police: nine $24,960 US Mint
+  coin sales charges 2022-11-28 to 12-01 plus $16,000 in May 2023. Identical
+  same-day charges are mostly Tenant Advocate hotels, fees and rebills.
+  Watched merchant codes total about $360,000. Taxonomy of 16 categories is
+  in a Claude Doc for the owner, not in the repo.
   - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
     the Public Works committee's FY27 budget report do not give it.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
