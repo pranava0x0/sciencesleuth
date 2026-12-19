@@ -255,5 +255,15 @@
     "OCP": "Office of Contracting and Procurement, the District procurement office.",
     "OCFO": "Office of the Chief Financial Officer.",
     "NTE": "Not-to-exceed amount, a spending ceiling rather than proof of payment or loss."
-  }
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "ODCA 2008 CFSA contracting audit, scanned PDF read in a browser viewer",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082008.pdf#page=25",
+      "confirms": "Table II (PDF page 25, printed page 17) lists both letter contracts exactly as recorded above, totals $1,555,498.99 in letter-contract amounts and $929,265.52 paid. The text on PDF pages 24 to 25 says the series of letter contracts let CFSA split the actual costs over short periods, thereby circumventing Council scrutiny, and that these expenditures above $1,000,000 in 12 months should have gone to the Council first.",
+      "adds": "Table I (PDF page 24, printed page 16) shows two earlier memoranda of understanding with the same vendor, 1 December 2005 to 9 January 2006 and 9 January to 16 March 2006, with no ceiling (a per diem rate of $139.06 per individual plus prorated costs), under which CFSA paid $431,469.42 and $416,388.32 ($847,857.74). The audit also says that as of 22 January 2008 the parties were still negotiating and that services had continued without a valid contract since 16 March 2006.",
+      "caution": "The memoranda and letter contracts are listed separately by the Auditor; this file does not add them into one total."
+    }
+  ]
 }
