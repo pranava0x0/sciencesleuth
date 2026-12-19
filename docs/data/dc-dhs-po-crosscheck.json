@@ -94,5 +94,15 @@
     "OCP": "Office of Contracting and Procurement, the District procurement office.",
     "PASS": "Procurement Automated Support System, whose public data contains purchase-order headers.",
     "PO": "Purchase order; its value is a commitment or order value, not necessarily a payment."
-  }
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "DC OIG Annual Activities Report dated 26 November 2025 (report 2026-ES-02), read in a browser PDF viewer",
+      "url": "https://oig.dc.gov/sites/default/files/DCOIG_Report_2026-ES-02.pdf#page=34",
+      "confirms": "PDF page 34 (printed page 30) carries the case: report 21-00708 dated 17 March 2025, an initial $18,938 request split into $9,110 and $9,828, each below the $10,000 threshold that triggers competition. OIG substantiated violations of DC Code 2-359.01, 27 DCMR 1800.2 (contract splitting) and 6-B DCMR 1800.3(f).",
+      "page_note": "A text extraction of the same PDF reports the case on page 31; the printed footer on that sheet reads 30 and the viewer shows it at PDF page 34, so the existing pdf_page 34 anchor stands.",
+      "does_not_establish": "The OIG summary still names no vendor, requisition or purchase order, so the PO match above remains a candidate correspondence."
+    }
+  ]
 }
