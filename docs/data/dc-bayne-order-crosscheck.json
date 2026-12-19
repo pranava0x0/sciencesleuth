@@ -368,5 +368,16 @@
   "reproduce": [
     "python3 scripts/dc_history_dcps_oversight_sources.py",
     "python3 scripts/dc_history_bayne_crosscheck.py"
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "DC purchase orders layer (PASS), DCGIS Government_Operations MapServer layer 16, queried for SUPPLIER LIKE '%BAYNE%' with ORDEREDDATE from 2025-01-01 to 2025-06-30",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27%25BAYNE%25%27+AND+ORDEREDDATE+%3E%3D+DATE+%272025-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272025-07-01%27&outFields=PONUMBER,POTITLE,POTOTAL,ORDEREDDATE,AGENCYCODE,CONTRACTNUMBER,SUPPLIER&orderByFields=ORDEREDDATE&returnGeometry=false&f=pjson",
+      "confirms": "PO722484 ($10,000), PO722485 ($6,800) and PO722492 ($8,200) all carry the same title, budget code GA0 and order date 18 February 2025. The three order timestamps fall within 24 minutes of each other (17:53, 17:54 and 18:17 UTC).",
+      "adjusts": "All three orders list the contract number as N/A in the purchase-order layer. The CW96185 schedule context above is therefore not the contract these orders cite; it stays background on what terms might have applied if the schedule was used.",
+      "adds": "The same layer shows two other Kramer orders to Bayne in the first half of 2025: PO721131 ($77,750, instructional support, 17 January 2025, contract n/a) and PO723314 ($70,000, professional services, 11 March 2025, GAGA-2023-P-0115). Bayne also had 2025 orders at other agencies (DOES, OSSE, DPR, DCPL, OSSE grants), which are separate work.",
+      "does_not_establish": "Order timestamps show when the purchase orders were entered, not who requested the goods or whether one requirement was divided."
+    }
   ]
 }
