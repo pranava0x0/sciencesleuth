@@ -1,0 +1,75 @@
+{
+ "run_date": "2026-12-19",
+ "detectors": [
+  {
+   "name": "card_bunching",
+   "category": "Charges just under the card limit",
+   "question": "Do card charges pile up just under the card limit?",
+   "summary": "1,509 charges fall in $4,900-$4,999, 4.94\u00d7 the average $100 bin from $4,000 to $4,799; 10 agencies pass the agency test.",
+   "flags": 10
+  },
+  {
+   "name": "card_splits",
+   "category": "Split purchases",
+   "question": "Which agencies made several charges with one seller on one day that add up past the limit?",
+   "summary": "52 same-day groups pass the test; 23 are with sellers other than hotels, travel, registrations or marketplaces.",
+   "flags": 23
+  },
+  {
+   "name": "card_over_limit",
+   "category": "Charges above the card limit",
+   "question": "Which card charges are far above the card limit?",
+   "summary": "87 charges over $10,000 total $2,438,729.91; 6 agency and seller pairs reach $50,000.",
+   "flags": 6
+  },
+  {
+   "name": "card_identical",
+   "category": "Duplicate or repeated charges",
+   "question": "Which agencies were charged the same amount several times by one seller on one day?",
+   "summary": "35 groups of 5 or more identical charges of $2,000 or more; 28 are hotels and 7 are other sellers.",
+   "flags": 7
+  },
+  {
+   "name": "card_merchant_categories",
+   "category": "Personal or blocked merchant categories",
+   "question": "How much did DC cards spend in merchant categories auditors watch?",
+   "summary": "325 charges in watched categories total $358,554.36; 4 categories reach $10,000.",
+   "flags": 4
+  },
+  {
+   "name": "weekend_holiday",
+   "category": "Weekend and holiday charges",
+   "question": "Which agencies have an unusual share of card charges on weekends and holidays?",
+   "summary": "2,425 of 27,555 charges in 2025 (8.8%) posted on a weekend or holiday; 6 agencies with 100 or more charges reach 1.5\u00d7 that share.",
+   "flags": 6
+  },
+  {
+   "name": "repeat_findings",
+   "category": "Repeat audit findings",
+   "question": "Do agencies with past card-splitting findings still show a pile-up under the limit?",
+   "summary": "3 of 5 agencies with a past card-splitting finding still have 3.0\u00d7 or more charges per $100 just under $5,000 than from $4,000 to $4,799.",
+   "flags": 3
+  },
+  {
+   "name": "order_revisions",
+   "category": "Orders that grow after award",
+   "question": "Which large purchase orders were revised many times?",
+   "summary": "78 of 2,134 orders of $1,000,000 or more (3.7%) have 5 or more versions, against 1.5% of smaller orders.",
+   "flags": 15
+  },
+  {
+   "name": "order_labels",
+   "category": "Non-competitive and no-contract orders",
+   "question": "Which agencies place the most orders labeled sole source or emergency, or with no contract?",
+   "summary": "777 orders worth $329.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
+   "flags": 14
+  },
+  {
+   "name": "vendor_share",
+   "category": "One supplier dominating an agency",
+   "question": "Which suppliers hold the largest share of an agency's purchase orders?",
+   "summary": "30 agency and supplier pairs reach $75m in 2022-2025 orders; in 5 the supplier holds 25% or more of the agency's order dollars.",
+   "flags": 5
+  }
+ ]
+}
