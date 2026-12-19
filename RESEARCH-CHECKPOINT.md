@@ -112,6 +112,10 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   reopened). The $10,000 limit's October 29, 2025 date rests only on LIMS
   hearing attachment 150FE589-4E5E-4EB6-9B52-6764F4F6742B, page 252, which
   downloads rather than opens here.
+- Library spot check (`docs/data/dc-history-library-spotcheck.json`): 25 random
+  entries all exist with matching titles; 6 dates differ from the document
+  (five OIG catalog dates off by one or two days, one Auditor WordPress date
+  off by ten months). Cite document dates, not catalog dates.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a
