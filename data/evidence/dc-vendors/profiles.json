@@ -1,0 +1,2300 @@
+{
+ "retrieved": "2026-12-19",
+ "vendors": [
+  {
+   "name": "ABC Technical Solutions",
+   "patterns": {
+    "po": "SUPPLIER LIKE 'ABC TECHNICAL%'",
+    "card": "VENDOR_NAME LIKE 'ABC TECHNICAL%'"
+   },
+   "names_kept": {
+    "purchase_orders": [
+     "ABC TECHNICAL SOLUTIONS INC"
+    ],
+    "card": [
+     "ABC TECHNICAL SOLUTION"
+    ]
+   },
+   "names_dropped": {
+    "purchase_orders": [],
+    "card": []
+   },
+   "purchase_orders": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+    "rows": [
+     {
+      "agency": "BOE",
+      "year": 2022,
+      "rows": 2,
+      "total": 7792.4
+     },
+     {
+      "agency": "BOE",
+      "year": 2023,
+      "rows": 6,
+      "total": 86600.9
+     },
+     {
+      "agency": "BOE",
+      "year": 2024,
+      "rows": 6,
+      "total": 124152.29
+     },
+     {
+      "agency": "BOE",
+      "year": 2025,
+      "rows": 4,
+      "total": 67994.8
+     },
+     {
+      "agency": "CAH",
+      "year": 2022,
+      "rows": 1,
+      "total": 20394.45
+     },
+     {
+      "agency": "CAH",
+      "year": 2023,
+      "rows": 1,
+      "total": 21152.7
+     },
+     {
+      "agency": "CAH",
+      "year": 2024,
+      "rows": 2,
+      "total": 108553.86
+     },
+     {
+      "agency": "CAH",
+      "year": 2025,
+      "rows": 1,
+      "total": 21152.7
+     },
+     {
+      "agency": "CFSA",
+      "year": 2023,
+      "rows": 1,
+      "total": 18289.04
+     },
+     {
+      "agency": "CJCC",
+      "year": 2023,
+      "rows": 1,
+      "total": 45634.89
+     },
+     {
+      "agency": "DACL",
+      "year": 2022,
+      "rows": 2,
+      "total": 108623.2
+     },
+     {
+      "agency": "DACL",
+      "year": 2023,
+      "rows": 1,
+      "total": 63410.8
+     },
+     {
+      "agency": "DBH",
+      "year": 2022,
+      "rows": 9,
+      "total": 188126.23
+     },
+     {
+      "agency": "DBH",
+      "year": 2023,
+      "rows": 8,
+      "total": 276211.85
+     },
+     {
+      "agency": "DBH",
+      "year": 2024,
+      "rows": 3,
+      "total": 634456.91
+     },
+     {
+      "agency": "DBH",
+      "year": 2025,
+      "rows": 2,
+      "total": 32670.46
+     },
+     {
+      "agency": "DCNG",
+      "year": 2025,
+      "rows": 2,
+      "total": 31957.04
+     },
+     {
+      "agency": "DCOZ",
+      "year": 2023,
+      "rows": 1,
+      "total": 12220.67
+     },
+     {
+      "agency": "DCPS",
+      "year": 2022,
+      "rows": 37,
+      "total": 209893.49
+     },
+     {
+      "agency": "DCPS",
+      "year": 2023,
+      "rows": 16,
+      "total": 104973.02
+     },
+     {
+      "agency": "DCPS",
+      "year": 2024,
+      "rows": 57,
+      "total": 305131.93
+     },
+     {
+      "agency": "DCPS",
+      "year": 2025,
+      "rows": 29,
+      "total": 246133.68
+     },
+     {
+      "agency": "DDOT",
+      "year": 2022,
+      "rows": 25,
+      "total": 881950.08
+     },
+     {
+      "agency": "DDOT",
+      "year": 2023,
+      "rows": 24,
+      "total": 534264.85
+     },
+     {
+      "agency": "DDOT",
+      "year": 2024,
+      "rows": 34,
+      "total": 861091.3
+     },
+     {
+      "agency": "DDOT",
+      "year": 2025,
+      "rows": 26,
+      "total": 712055.89
+     },
+     {
+      "agency": "DDS",
+      "year": 2022,
+      "rows": 4,
+      "total": 126487.27
+     },
+     {
+      "agency": "DDS",
+      "year": 2023,
+      "rows": 6,
+      "total": 204948.89
+     },
+     {
+      "agency": "DDS",
+      "year": 2024,
+      "rows": 5,
+      "total": 138192.18
+     },
+     {
+      "agency": "DDS",
+      "year": 2025,
+      "rows": 5,
+      "total": 190790.65
+     },
+     {
+      "agency": "DFHV",
+      "year": 2025,
+      "rows": 1,
+      "total": 13225.69
+     },
+     {
+      "agency": "DFS",
+      "year": 2022,
+      "rows": 1,
+      "total": 97039.7
+     },
+     {
+      "agency": "DFS",
+      "year": 2023,
+      "rows": 7,
+      "total": 215614.58
+     },
+     {
+      "agency": "DFS",
+      "year": 2024,
+      "rows": 4,
+      "total": 236299.49
+     },
+     {
+      "agency": "DFS",
+      "year": 2025,
+      "rows": 3,
+      "total": 114323.67
+     },
+     {
+      "agency": "DGS",
+      "year": 2025,
+      "rows": 2,
+      "total": 400000.0
+     },
+     {
+      "agency": "DHS",
+      "year": 2022,
+      "rows": 2,
+      "total": 48722.5
+     },
+     {
+      "agency": "DHS",
+      "year": 2024,
+      "rows": 5,
+      "total": 469237.28
+     },
+     {
+      "agency": "DISB",
+      "year": 2022,
+      "rows": 5,
+      "total": 182817.72
+     },
+     {
+      "agency": "DISB",
+      "year": 2023,
+      "rows": 11,
+      "total": 196175.14
+     },
+     {
+      "agency": "DISB",
+      "year": 2024,
+      "rows": 4,
+      "total": 133433.48
+     },
+     {
+      "agency": "DISB",
+      "year": 2025,
+      "rows": 5,
+      "total": 167457.89
+     },
+     {
+      "agency": "DLCP",
+      "year": 2023,
+      "rows": 4,
+      "total": 191140.34
+     },
+     {
+      "agency": "DLCP",
+      "year": 2024,
+      "rows": 7,
+      "total": 381779.4
+     },
+     {
+      "agency": "DLCP",
+      "year": 2025,
+      "rows": 2,
+      "total": 30003.4
+     },
+     {
+      "agency": "DMV",
+      "year": 2022,
+      "rows": 1,
+      "total": 14728.0
+     },
+     {
+      "agency": "DMV",
+      "year": 2024,
+      "rows": 4,
+      "total": 55606.54
+     },
+     {
+      "agency": "DOB",
+      "year": 2022,
+      "rows": 6,
+      "total": 461262.86
+     },
+     {
+      "agency": "DOB",
+      "year": 2023,
+      "rows": 3,
+      "total": 242949.51
+     },
+     {
+      "agency": "DOB",
+      "year": 2024,
+      "rows": 5,
+      "total": 167558.91
+     },
+     {
+      "agency": "DOB",
+      "year": 2025,
+      "rows": 2,
+      "total": 75631.06
+     },
+     {
+      "agency": "DOC",
+      "year": 2023,
+      "rows": 2,
+      "total": 125000.0
+     },
+     {
+      "agency": "DOC",
+      "year": 2024,
+      "rows": 4,
+      "total": 343145.36
+     },
+     {
+      "agency": "DOC",
+      "year": 2025,
+      "rows": 2,
+      "total": 113641.76
+     },
+     {
+      "agency": "DOEE",
+      "year": 2022,
+      "rows": 4,
+      "total": 75640.6
+     },
+     {
+      "agency": "DOEE",
+      "year": 2023,
+      "rows": 2,
+      "total": 48267.99
+     },
+     {
+      "agency": "DOEE",
+      "year": 2024,
+      "rows": 18,
+      "total": 199586.39
+     },
+     {
+      "agency": "DOEE",
+      "year": 2025,
+      "rows": 16,
+      "total": 145330.12
+     },
+     {
+      "agency": "DOES",
+      "year": 2022,
+      "rows": 23,
+      "total": 775854.39
+     },
+     {
+      "agency": "DOES",
+      "year": 2023,
+      "rows": 33,
+      "total": 515887.87
+     },
+     {
+      "agency": "DOES",
+      "year": 2024,
+      "rows": 15,
+      "total": 200817.99
+     },
+     {
+      "agency": "DOES",
+      "year": 2025,
+      "rows": 11,
+      "total": 179991.85
+     },
+     {
+      "agency": "DOH",
+      "year": 2022,
+      "rows": 3,
+      "total": 32708.8
+     },
+     {
+      "agency": "DOH",
+      "year": 2023,
+      "rows": 5,
+      "total": 869903.05
+     },
+     {
+      "agency": "DOH",
+      "year": 2024,
+      "rows": 2,
+      "total": 187436.68
+     },
+     {
+      "agency": "DOH",
+      "year": 2025,
+      "rows": 2,
+      "total": 177211.11
+     },
+     {
+      "agency": "DPR",
+      "year": 2023,
+      "rows": 1,
+      "total": 57289.3
+     },
+     {
+      "agency": "DPR",
+      "year": 2024,
+      "rows": 1,
+      "total": 56456.46
+     },
+     {
+      "agency": "DPR",
+      "year": 2025,
+      "rows": 1,
+      "total": 297727.62
+     },
+     {
+      "agency": "DPW",
+      "year": 2022,
+      "rows": 1,
+      "total": 7773.04
+     },
+     {
+      "agency": "DPW",
+      "year": 2023,
+      "rows": 2,
+      "total": 166045.5
+     },
+     {
+      "agency": "DPW",
+      "year": 2024,
+      "rows": 2,
+      "total": 159993.87
+     },
+     {
+      "agency": "DPW",
+      "year": 2025,
+      "rows": 1,
+      "total": 150000.0
+     },
+     {
+      "agency": "DYRS",
+      "year": 2022,
+      "rows": 3,
+      "total": 69516.8
+     },
+     {
+      "agency": "DYRS",
+      "year": 2023,
+      "rows": 3,
+      "total": 139023.4
+     },
+     {
+      "agency": "DYRS",
+      "year": 2024,
+      "rows": 3,
+      "total": 207720.92
+     },
+     {
+      "agency": "DYRS",
+      "year": 2025,
+      "rows": 9,
+      "total": 866519.33
+     },
+     {
+      "agency": "FEMS",
+      "year": 2022,
+      "rows": 1,
+      "total": 237536.0
+     },
+     {
+      "agency": "FEMS",
+      "year": 2023,
+      "rows": 3,
+      "total": 465284.7
+     },
+     {
+      "agency": "FEMS",
+      "year": 2024,
+      "rows": 6,
+      "total": 351080.65
+     },
+     {
+      "agency": "FEMS",
+      "year": 2025,
+      "rows": 4,
+      "total": 366810.58
+     },
+     {
+      "agency": "HSEMA",
+      "year": 2022,
+      "rows": 1,
+      "total": 7444.77
+     },
+     {
+      "agency": "HSEMA",
+      "year": 2023,
+      "rows": 1,
+      "total": 9944.77
+     },
+     {
+      "agency": "HSEMA",
+      "year": 2025,
+      "rows": 3,
+      "total": 227879.08
+     },
+     {
+      "agency": "MPD",
+      "year": 2023,
+      "rows": 1,
+      "total": 283740.0
+     },
+     {
+      "agency": "MPD",
+      "year": 2024,
+      "rows": 1,
+      "total": 6470.0
+     },
+     {
+      "agency": "OAG",
+      "year": 2022,
+      "rows": 3,
+      "total": 68855.65
+     },
+     {
+      "agency": "OAG",
+      "year": 2023,
+      "rows": 7,
+      "total": 230240.62
+     },
+     {
+      "agency": "OAG",
+      "year": 2024,
+      "rows": 6,
+      "total": 412309.82
+     },
+     {
+      "agency": "OAG",
+      "year": 2025,
+      "rows": 5,
+      "total": 212673.34
+     },
+     {
+      "agency": "OAH",
+      "year": 2024,
+      "rows": 1,
+      "total": 18013.8
+     },
+     {
+      "agency": "OCA",
+      "year": 2024,
+      "rows": 1,
+      "total": 87695.68
+     },
+     {
+      "agency": "OCF",
+      "year": 2023,
+      "rows": 1,
+      "total": 59194.5
+     },
+     {
+      "agency": "OCF",
+      "year": 2024,
+      "rows": 1,
+      "total": 70926.24
+     },
+     {
+      "agency": "OCME",
+      "year": 2023,
+      "rows": 1,
+      "total": 45982.9
+     },
+     {
+      "agency": "OCME",
+      "year": 2025,
+      "rows": 1,
+      "total": 9164.1
+     },
+     {
+      "agency": "OCTFME",
+      "year": 2024,
+      "rows": 2,
+      "total": 183282.95
+     },
+     {
+      "agency": "OCTO",
+      "year": 2022,
+      "rows": 1,
+      "total": 112907.65
+     },
+     {
+      "agency": "OCTO",
+      "year": 2023,
+      "rows": 1,
+      "total": 9155.2
+     },
+     {
+      "agency": "OP",
+      "year": 2022,
+      "rows": 2,
+      "total": 13525.2
+     },
+     {
+      "agency": "OP",
+      "year": 2023,
+      "rows": 1,
+      "total": 49859.39
+     },
+     {
+      "agency": "OP",
+      "year": 2024,
+      "rows": 2,
+      "total": 28246.71
+     },
+     {
+      "agency": "ORE",
+      "year": 2024,
+      "rows": 1,
+      "total": 87695.68
+     },
+     {
+      "agency": "ORM",
+      "year": 2023,
+      "rows": 1,
+      "total": 64877.43
+     },
+     {
+      "agency": "ORM",
+      "year": 2025,
+      "rows": 1,
+      "total": 8385.1
+     },
+     {
+      "agency": "OS",
+      "year": 2022,
+      "rows": 5,
+      "total": 42393.08
+     },
+     {
+      "agency": "OS",
+      "year": 2023,
+      "rows": 3,
+      "total": 20080.44
+     },
+     {
+      "agency": "OS",
+      "year": 2025,
+      "rows": 3,
+      "total": 21501.29
+     },
+     {
+      "agency": "OSSE",
+      "year": 2022,
+      "rows": 8,
+      "total": 119439.78
+     },
+     {
+      "agency": "OSSE",
+      "year": 2023,
+      "rows": 9,
+      "total": 720748.25
+     },
+     {
+      "agency": "OSSE",
+      "year": 2024,
+      "rows": 2,
+      "total": 43367.62
+     },
+     {
+      "agency": "OSSE",
+      "year": 2025,
+      "rows": 3,
+      "total": 107541.48
+     },
+     {
+      "agency": "OSSE-DOT",
+      "year": 2023,
+      "rows": 1,
+      "total": 6493.33
+     },
+     {
+      "agency": "OTA",
+      "year": 2024,
+      "rows": 1,
+      "total": 9985.0
+     },
+     {
+      "agency": "OUC",
+      "year": 2022,
+      "rows": 7,
+      "total": 134079.66
+     },
+     {
+      "agency": "OUC",
+      "year": 2023,
+      "rows": 5,
+      "total": 94903.98
+     },
+     {
+      "agency": "OUC",
+      "year": 2024,
+      "rows": 7,
+      "total": 184989.2
+     },
+     {
+      "agency": "OUC",
+      "year": 2025,
+      "rows": 7,
+      "total": 104653.08
+     },
+     {
+      "agency": "OVSJG",
+      "year": 2025,
+      "rows": 1,
+      "total": 30524.1
+     },
+     {
+      "agency": "PSC",
+      "year": 2022,
+      "rows": 9,
+      "total": 137495.37
+     },
+     {
+      "agency": "PSC",
+      "year": 2023,
+      "rows": 12,
+      "total": 323468.68
+     },
+     {
+      "agency": "PSC",
+      "year": 2024,
+      "rows": 7,
+      "total": 99121.83
+     },
+     {
+      "agency": "PSC",
+      "year": 2025,
+      "rows": 8,
+      "total": 198905.84
+     },
+     {
+      "agency": null,
+      "year": 2022,
+      "rows": 3,
+      "total": 69516.8
+     },
+     {
+      "agency": null,
+      "year": 2023,
+      "rows": 4,
+      "total": 171573.13
+     },
+     {
+      "agency": null,
+      "year": 2024,
+      "rows": 5,
+      "total": 227710.08
+     },
+     {
+      "agency": null,
+      "year": 2025,
+      "rows": 9,
+      "total": 866519.33
+     }
+    ],
+    "overall": {
+     "rows": 753,
+     "total": 23912999.64,
+     "distinct_ponumber": 734,
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outFields=PONUMBER&returnDistinctValues=true&returnCountOnly=true&returnGeometry=false&f=pjson"
+     ]
+    },
+    "null_agency_check": {
+     "finding": "The 21 rows with a null AGENCY_ACRONYM include 18 rows whose PONUMBER, total, date and title match rows tagged DYRS exactly (2022: 3 rows $69,516.80; 2023: 3 rows $139,023.40; 2024: 3 rows $207,720.92; 2025: 9 rows $866,519.33; together $1,282,780.45). These look like duplicate copies of DYRS orders. The other 3 null-agency rows are PO693710 ($32,549.73, OLRCB laptops, 2023), PO709991 ($4,999.56, OLRCB equipment, 2024) and PO713674 ($14,989.60, OFRM laptops for DOES, 2024).",
+     "total_without_duplicate_dyrs_rows": 22630219.19,
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27+AND+AGENCY_ACRONYM+IS+NULL%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outFields=PONUMBER%2CAGENCY_ACRONYM%2CPOTOTAL%2CORDEREDDATE%2CCONTRACTNUMBER%2CPOTITLE&orderByFields=PONUMBER&returnGeometry=false&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27+AND+AGENCY_ACRONYM+%3D+%27DYRS%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outFields=PONUMBER%2CAGENCY_ACRONYM%2CPOTOTAL%2CORDEREDDATE%2CCONTRACTNUMBER%2CPOTITLE&orderByFields=PONUMBER&returnGeometry=false&f=pjson"
+     ]
+    },
+    "version_suffix_rows": {
+     "rows": 44,
+     "total": 3592355.77,
+     "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+IN+%28%27ABC+TECHNICAL+SOLUTIONS+INC%27%2C%27BAYNE+LLC%27%2C%27MDM+OFFICE+SYSTEMS+INC%27%2C%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+PONUMBER+LIKE+%27%25-V%25%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=SUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+    }
+   },
+   "card": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+%3D+%27ABC+TECHNICAL+SOLUTION%27%29+AND+TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY%2CEXTRACT%28YEAR+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+    "rows": [
+     {
+      "agency": "Board of Elections & Ethics",
+      "year": 2023,
+      "charges": 1,
+      "total": 1880.63
+     },
+     {
+      "agency": "Board of Elections & Ethics",
+      "year": 2024,
+      "charges": 4,
+      "total": 14710.87
+     },
+     {
+      "agency": "Board of Elections & Ethics",
+      "year": 2025,
+      "charges": 2,
+      "total": 12671.02
+     },
+     {
+      "agency": "City Administrator/Deputy Mayor",
+      "year": 2025,
+      "charges": 1,
+      "total": 2271.12
+     },
+     {
+      "agency": "DC Department of Human Resources",
+      "year": 2024,
+      "charges": 1,
+      "total": 3093.72
+     },
+     {
+      "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+      "year": 2023,
+      "charges": 1,
+      "total": 3258.8
+     },
+     {
+      "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+      "year": 2024,
+      "charges": 2,
+      "total": 7988.17
+     },
+     {
+      "agency": "Department of Consumer & Regulatory Affairs",
+      "year": 2023,
+      "charges": 1,
+      "total": 1555.5
+     },
+     {
+      "agency": "Department of Consumer & Regulatory Affairs",
+      "year": 2025,
+      "charges": 2,
+      "total": 937.67
+     },
+     {
+      "agency": "Department of Employment Services",
+      "year": 2024,
+      "charges": 4,
+      "total": 5116.43
+     },
+     {
+      "agency": "Department of Employment Services",
+      "year": 2025,
+      "charges": 7,
+      "total": 11295.03
+     },
+     {
+      "agency": "Department of Human Services",
+      "year": 2024,
+      "charges": 1,
+      "total": 169.95
+     },
+     {
+      "agency": "Department of Insurance, Securities & Banking",
+      "year": 2023,
+      "charges": 1,
+      "total": 3721.8
+     },
+     {
+      "agency": "Department of Insurance, Securities & Banking",
+      "year": 2024,
+      "charges": 2,
+      "total": 3704.86
+     },
+     {
+      "agency": "Department of Insurance, Securities & Banking",
+      "year": 2025,
+      "charges": 1,
+      "total": 4581.2
+     },
+     {
+      "agency": "Department of Mental Health",
+      "year": 2023,
+      "charges": 1,
+      "total": 2457.5
+     },
+     {
+      "agency": "Department of Mental Health",
+      "year": 2024,
+      "charges": 13,
+      "total": 25396.21
+     },
+     {
+      "agency": "Department of Mental Health",
+      "year": 2025,
+      "charges": 4,
+      "total": 4117.7
+     },
+     {
+      "agency": "Department of Motor Vehicles",
+      "year": 2024,
+      "charges": 1,
+      "total": 3228.14
+     },
+     {
+      "agency": "Department of Public Works",
+      "year": 2024,
+      "charges": 1,
+      "total": 1648.46
+     },
+     {
+      "agency": "Department of Public Works",
+      "year": 2025,
+      "charges": 1,
+      "total": 1794.0
+     },
+     {
+      "agency": "Department of Youth Rehabilitation Services",
+      "year": 2024,
+      "charges": 1,
+      "total": 2982.72
+     },
+     {
+      "agency": "Department on Disability Services",
+      "year": 2025,
+      "charges": 4,
+      "total": 3106.46
+     },
+     {
+      "agency": "District Department of Transportation",
+      "year": 2022,
+      "charges": 3,
+      "total": 14953.14
+     },
+     {
+      "agency": "District Department of Transportation",
+      "year": 2023,
+      "charges": 2,
+      "total": 6943.48
+     },
+     {
+      "agency": "District Department of Transportation",
+      "year": 2024,
+      "charges": 8,
+      "total": 33865.72
+     },
+     {
+      "agency": "District Department of Transportation",
+      "year": 2025,
+      "charges": 5,
+      "total": 21120.02
+     },
+     {
+      "agency": "District Department of the Environment",
+      "year": 2024,
+      "charges": 1,
+      "total": 2039.9
+     },
+     {
+      "agency": "District of Columbia Public Schools",
+      "year": 2022,
+      "charges": 11,
+      "total": 30213.45
+     },
+     {
+      "agency": "District of Columbia Public Schools",
+      "year": 2023,
+      "charges": 74,
+      "total": 179371.88
+     },
+     {
+      "agency": "District of Columbia Public Schools",
+      "year": 2024,
+      "charges": 240,
+      "total": 642425.67
+     },
+     {
+      "agency": "District of Columbia Public Schools",
+      "year": 2025,
+      "charges": 314,
+      "total": 856906.78
+     },
+     {
+      "agency": "Fire & Emergency Medical Services",
+      "year": 2024,
+      "charges": 2,
+      "total": 9997.84
+     },
+     {
+      "agency": "Fire & Emergency Medical Services",
+      "year": 2025,
+      "charges": 1,
+      "total": 3976.0
+     },
+     {
+      "agency": "Homeland Security/Emergency Management",
+      "year": 2025,
+      "charges": 1,
+      "total": 3267.47
+     },
+     {
+      "agency": "Metropolitan Police Department",
+      "year": 2023,
+      "charges": 1,
+      "total": 3997.67
+     },
+     {
+      "agency": "Metropolitan Police Department",
+      "year": 2024,
+      "charges": 6,
+      "total": 22267.06
+     },
+     {
+      "agency": "Office of Unified Communications",
+      "year": 2022,
+      "charges": 2,
+      "total": 2101.91
+     },
+     {
+      "agency": "Office of Unified Communications",
+      "year": 2023,
+      "charges": 6,
+      "total": 4208.5
+     },
+     {
+      "agency": "Office of Unified Communications",
+      "year": 2024,
+      "charges": 19,
+      "total": 15289.06
+     },
+     {
+      "agency": "Office of Unified Communications",
+      "year": 2025,
+      "charges": 6,
+      "total": 1786.67
+     },
+     {
+      "agency": "Office of the Attorney General",
+      "year": 2024,
+      "charges": 2,
+      "total": 3412.18
+     },
+     {
+      "agency": "Office of the Attorney General",
+      "year": 2025,
+      "charges": 1,
+      "total": 4899.07
+     },
+     {
+      "agency": "Office of the Secretary",
+      "year": 2023,
+      "charges": 1,
+      "total": 1913.11
+     },
+     {
+      "agency": "Office of the Secretary",
+      "year": 2024,
+      "charges": 4,
+      "total": 10686.5
+     },
+     {
+      "agency": "Office of the Secretary",
+      "year": 2025,
+      "charges": 3,
+      "total": 16784.0
+     },
+     {
+      "agency": "Office of the State Superintendent of Education",
+      "year": 2023,
+      "charges": 1,
+      "total": 1555.32
+     },
+     {
+      "agency": "Office of the State Superintendent of Education",
+      "year": 2024,
+      "charges": 11,
+      "total": 16959.53
+     },
+     {
+      "agency": "Office of the State Superintendent of Education",
+      "year": 2025,
+      "charges": 4,
+      "total": 8359.84
+     },
+     {
+      "agency": "Public Service Commission",
+      "year": 2023,
+      "charges": 1,
+      "total": 3511.76
+     },
+     {
+      "agency": "Unknown New Agency",
+      "year": 2024,
+      "charges": 4,
+      "total": 9555.33
+     },
+     {
+      "agency": "Unknown New Agency",
+      "year": 2025,
+      "charges": 5,
+      "total": 14256.45
+     }
+    ],
+    "overall": {
+     "charges": 796,
+     "total": 2068313.27,
+     "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+%3D+%27ABC+TECHNICAL+SOLUTION%27%29+AND+TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+    },
+    "by_year": {
+     "2023": {
+      "charges": 91,
+      "total": 214375.95
+     },
+     "2024": {
+      "charges": 327,
+      "total": 834538.32
+     },
+     "2025": {
+      "charges": 362,
+      "total": 972130.5
+     },
+     "2022": {
+      "charges": 16,
+      "total": 47268.5
+     }
+    }
+   },
+   "odca_fy25": {
+    "source_url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+    "header": "(blank),(blank),(blank),Rank by Total Received along Supplier,Supplier Total Cleared (LOD)",
+    "rows": [
+     {
+      "raw": "ABC TECHNICAL SOLUTIONS INC,,Other,316,\"6,578,158\"",
+      "supplier": "ABC TECHNICAL SOLUTIONS INC",
+      "category": "Other",
+      "rank_by_total_received": 316,
+      "supplier_total_cleared": 6578158
+     }
+    ],
+    "method": "Read through WebFetch (characters 0-100000 and 100000-120000); exactly one row per vendor found. The fetched text ended mid-row at 120,000 characters, so the tail of the file may not have been read; no second row for any vendor was seen."
+   },
+   "council_filings": [],
+   "council_filings_source": "docs/data/dc-council-contract-history.json (8,013 records, 1999-02-03 to 2026-12-17), case-insensitive title match",
+   "library_mentions": [],
+   "library_note": "Titles only in dc-history-library.json (1,236 reports) and dc-bega-history-library.json (413 reports); no title names this vendor. Full text was not searched.",
+   "notes": "Purchase-order rows double-count 18 DYRS orders that also appear with a blank agency ($1,282,780.45); without them the 2022-2025 PO total is $22,630,219.19. Rows 753 vs distinct PO numbers 734. 44 rows ($3,592,355.77) have version suffixes (-V2 etc.); versions carry their own PO numbers, so distinct PONUMBER does not collapse them. Three FY26 orders dated December 2025 fall in the 2025 calendar year. Card: 796 charges, $2,068,313.27, mostly DCPS (639 charges, $1,708,917.78). Council and library titles: no matches.",
+   "name_check_query_urls": [
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=pjson",
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson"
+   ]
+  },
+  {
+   "name": "Bayne LLC",
+   "patterns": {
+    "po": "SUPPLIER LIKE '%BAYNE%'",
+    "card": "VENDOR_NAME LIKE '%BAYNE%'"
+   },
+   "names_kept": {
+    "purchase_orders": [
+     "BAYNE LLC"
+    ],
+    "card": [
+     "BAYNE",
+     "BAYNE LLC"
+    ]
+   },
+   "names_dropped": {
+    "purchase_orders": [],
+    "card": [
+     "INCORD AND BAYNETS SAF",
+     "WWW.THEBAYNET.COM",
+     "BAYNESVILLE ELECTRONIC"
+    ]
+   },
+   "purchase_orders": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27BAYNE+LLC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+    "rows": [
+     {
+      "agency": "CAH",
+      "year": 2022,
+      "rows": 2,
+      "total": 349308.09
+     },
+     {
+      "agency": "DCHR",
+      "year": 2023,
+      "rows": 2,
+      "total": 61000.0
+     },
+     {
+      "agency": "DCPL",
+      "year": 2024,
+      "rows": 1,
+      "total": 14824.24
+     },
+     {
+      "agency": "DCPL",
+      "year": 2025,
+      "rows": 5,
+      "total": 554000.0
+     },
+     {
+      "agency": "DCPS",
+      "year": 2024,
+      "rows": 5,
+      "total": 229938.0
+     },
+     {
+      "agency": "DCPS",
+      "year": 2025,
+      "rows": 6,
+      "total": 247865.04
+     },
+     {
+      "agency": "DFHV",
+      "year": 2022,
+      "rows": 1,
+      "total": 65157.0
+     },
+     {
+      "agency": "DISB",
+      "year": 2024,
+      "rows": 2,
+      "total": 157560.0
+     },
+     {
+      "agency": "DISB",
+      "year": 2025,
+      "rows": 2,
+      "total": 81151.2
+     },
+     {
+      "agency": "DLCP",
+      "year": 2024,
+      "rows": 2,
+      "total": 816242.72
+     },
+     {
+      "agency": "DLCP",
+      "year": 2025,
+      "rows": 1,
+      "total": 307000.0
+     },
+     {
+      "agency": "DME",
+      "year": 2024,
+      "rows": 1,
+      "total": 13641.12
+     },
+     {
+      "agency": "DME",
+      "year": 2025,
+      "rows": 1,
+      "total": 13810.5
+     },
+     {
+      "agency": "DOB",
+      "year": 2022,
+      "rows": 5,
+      "total": 1284648.0
+     },
+     {
+      "agency": "DOB",
+      "year": 2023,
+      "rows": 2,
+      "total": 512044.0
+     },
+     {
+      "agency": "DOB",
+      "year": 2024,
+      "rows": 2,
+      "total": 1152173.6
+     },
+     {
+      "agency": "DOB",
+      "year": 2025,
+      "rows": 2,
+      "total": 753600.0
+     },
+     {
+      "agency": "DOC",
+      "year": 2023,
+      "rows": 1,
+      "total": 0.0
+     },
+     {
+      "agency": "DOES",
+      "year": 2022,
+      "rows": 7,
+      "total": 521500.0
+     },
+     {
+      "agency": "DOES",
+      "year": 2023,
+      "rows": 5,
+      "total": 788842.8
+     },
+     {
+      "agency": "DOES",
+      "year": 2024,
+      "rows": 6,
+      "total": 344061.56
+     },
+     {
+      "agency": "DOES",
+      "year": 2025,
+      "rows": 6,
+      "total": 376628.23
+     },
+     {
+      "agency": "DOH",
+      "year": 2022,
+      "rows": 1,
+      "total": 725131.0
+     },
+     {
+      "agency": "DOH",
+      "year": 2023,
+      "rows": 3,
+      "total": 1170904.68
+     },
+     {
+      "agency": "DPR",
+      "year": 2024,
+      "rows": 1,
+      "total": 78720.0
+     },
+     {
+      "agency": "DPR",
+      "year": 2025,
+      "rows": 1,
+      "total": 6195.0
+     },
+     {
+      "agency": "FEMS",
+      "year": 2024,
+      "rows": 1,
+      "total": 64979.03
+     },
+     {
+      "agency": "FEMS",
+      "year": 2025,
+      "rows": 1,
+      "total": 73330.0
+     },
+     {
+      "agency": "OCF",
+      "year": 2022,
+      "rows": 1,
+      "total": 339680.0
+     },
+     {
+      "agency": "OCF",
+      "year": 2024,
+      "rows": 1,
+      "total": 236100.0
+     },
+     {
+      "agency": "OCFO",
+      "year": 2022,
+      "rows": 1,
+      "total": 0.0
+     },
+     {
+      "agency": "OHR",
+      "year": 2022,
+      "rows": 1,
+      "total": 74700.0
+     },
+     {
+      "agency": "ONSE",
+      "year": 2022,
+      "rows": 2,
+      "total": 54925.0
+     },
+     {
+      "agency": "OP",
+      "year": 2023,
+      "rows": 1,
+      "total": 41190.0
+     },
+     {
+      "agency": "OP",
+      "year": 2024,
+      "rows": 1,
+      "total": 7000.0
+     },
+     {
+      "agency": "OSSE",
+      "year": 2023,
+      "rows": 3,
+      "total": 289680.47
+     },
+     {
+      "agency": "OSSE",
+      "year": 2024,
+      "rows": 1,
+      "total": 68560.0
+     },
+     {
+      "agency": "OSSE",
+      "year": 2025,
+      "rows": 4,
+      "total": 254096.49
+     }
+    ],
+    "by_year": {
+     "2022": {
+      "rows": 21,
+      "total": 3415049.09
+     },
+     "2023": {
+      "rows": 17,
+      "total": 2863661.95
+     },
+     "2024": {
+      "rows": 24,
+      "total": 3183800.27
+     },
+     "2025": {
+      "rows": 29,
+      "total": 2667676.46
+     }
+    },
+    "overall": {
+     "rows": 91,
+     "total": 12130187.77,
+     "distinct_ponumber": 91,
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27BAYNE+LLC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27BAYNE+LLC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outFields=PONUMBER&returnDistinctValues=true&returnCountOnly=true&returnGeometry=false&f=pjson"
+     ]
+    },
+    "version_suffix_rows": {
+     "rows": 25,
+     "total": 3055590.66,
+     "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+IN+%28%27ABC+TECHNICAL+SOLUTIONS+INC%27%2C%27BAYNE+LLC%27%2C%27MDM+OFFICE+SYSTEMS+INC%27%2C%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+PONUMBER+LIKE+%27%25-V%25%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=SUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+    }
+   },
+   "card": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+IN+%28%27BAYNE%27%2C%27BAYNE+LLC%27%29%29+AND+TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY%2CEXTRACT%28YEAR+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+    "rows": [],
+    "overall": {
+     "charges": 0,
+     "total": 0.0
+    },
+    "outside_window": {
+     "note": "All-time query found 3 charges totalling $7,028.00, all outside 2022-2025.",
+     "charges": [
+      {
+       "vendor_name": "BAYNE LLC",
+       "agency": "Department of Employment Services",
+       "date": "2021-09-28",
+       "amount": 4500.0
+      },
+      {
+       "vendor_name": "BAYNE",
+       "agency": "Department of Employment Services",
+       "date": "2021-11-10",
+       "amount": 1310.0
+      },
+      {
+       "vendor_name": "BAYNE LLC",
+       "agency": "DC Public Library",
+       "date": "2026-09-18",
+       "amount": 1218.0
+      }
+     ],
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+IN+%28%27BAYNE%27%2C%27BAYNE+LLC%27%29%29+AND+1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+IN+%28%27BAYNE%27%2C%27BAYNE+LLC%27%29&outFields=VENDOR_NAME%2CAGENCY%2CTRANSACTION_DATE%2CTRANSACTION_AMOUNT&returnGeometry=false&f=pjson"
+     ]
+    }
+   },
+   "odca_fy25": {
+    "source_url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+    "header": "(blank),(blank),(blank),Rank by Total Received along Supplier,Supplier Total Cleared (LOD)",
+    "rows": [
+     {
+      "raw": "BAYNE LLC,,Other,550,\"3,174,807\"",
+      "supplier": "BAYNE LLC",
+      "category": "Other",
+      "rank_by_total_received": 550,
+      "supplier_total_cleared": 3174807
+     }
+    ],
+    "method": "Read through WebFetch (characters 0-100000 and 100000-120000); exactly one row per vendor found. The fetched text ended mid-row at 120,000 characters, so the tail of the file may not have been read; no second row for any vendor was seen."
+   },
+   "council_filings": [
+    {
+     "number": "CA25-1034",
+     "introduction_date": "2024-09-26",
+     "title": "Proposed contract with Bayne, LLC. to Contract No. CW81914",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA25-1034"
+    },
+    {
+     "number": "CA25-0454",
+     "introduction_date": "2023-10-10",
+     "title": "Proposed contract with Bayne, LLC",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA25-0454"
+    },
+    {
+     "number": "CA24-0688",
+     "introduction_date": "2022-10-25",
+     "title": "Proposed contact with Bayne, LLC",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA24-0688"
+    },
+    {
+     "number": "CA24-0302",
+     "introduction_date": "2021-10-15",
+     "title": "Proposed contract with Bayne, LLC",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA24-0302"
+    },
+    {
+     "number": "CA23-0719",
+     "introduction_date": "2020-10-27",
+     "title": "Proposed contract with Bayne, LLC",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA23-0719"
+    }
+   ],
+   "council_filings_source": "docs/data/dc-council-contract-history.json (8,013 records, 1999-02-03 to 2026-12-17), case-insensitive title match",
+   "library_mentions": [],
+   "library_note": "Titles only in dc-history-library.json (1,236 reports) and dc-bega-history-library.json (413 reports); no title names this vendor. Full text was not searched.",
+   "notes": "No duplicate blank-agency rows. Rows 91 = distinct PO numbers 91; 25 rows ($3,055,590.66) carry version suffixes. Two OCFO/DOC rows have $0 totals. Card: none in 2022-2025; 3 charges outside the window ($7,028). Five council filings (CA23-0719 through CA25-1034, 2020-2024), one per year. Repository also has docs/data/dc-bayne-order-crosscheck.json, not compared here.",
+   "name_check_query_urls": [
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27%25BAYNE%25%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=pjson",
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27%25BAYNE%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson"
+   ]
+  },
+  {
+   "name": "MDM Office Systems",
+   "patterns": {
+    "po": "SUPPLIER LIKE 'MDM%'",
+    "card": "VENDOR_NAME LIKE 'MDM%'"
+   },
+   "names_kept": {
+    "purchase_orders": [
+     "MDM OFFICE SYSTEMS INC"
+    ],
+    "card": []
+   },
+   "names_dropped": {
+    "purchase_orders": [
+     "MDM ENTERPRISES LLC DBA/EQUUS (different company)"
+    ],
+    "card": []
+   },
+   "purchase_orders": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27MDM+OFFICE+SYSTEMS+INC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+    "rows": [
+     {
+      "agency": "ABCA",
+      "year": 2024,
+      "rows": 1,
+      "total": 43608.03
+     },
+     {
+      "agency": "CAH",
+      "year": 2024,
+      "rows": 1,
+      "total": 151231.16
+     },
+     {
+      "agency": "CFSA",
+      "year": 2022,
+      "rows": 2,
+      "total": 12296.18
+     },
+     {
+      "agency": "CFSA",
+      "year": 2023,
+      "rows": 2,
+      "total": 13662.41
+     },
+     {
+      "agency": "CFSA",
+      "year": 2024,
+      "rows": 3,
+      "total": 9370.24
+     },
+     {
+      "agency": "CFSA",
+      "year": 2025,
+      "rows": 4,
+      "total": 9053.16
+     },
+     {
+      "agency": "DACL",
+      "year": 2023,
+      "rows": 1,
+      "total": 9475.65
+     },
+     {
+      "agency": "DBH",
+      "year": 2022,
+      "rows": 4,
+      "total": 60079.94
+     },
+     {
+      "agency": "DBH",
+      "year": 2023,
+      "rows": 1,
+      "total": 14330.82
+     },
+     {
+      "agency": "DCCOUNCIL",
+      "year": 2024,
+      "rows": 1,
+      "total": 5318.15
+     },
+     {
+      "agency": "DCCOUNCIL",
+      "year": 2025,
+      "rows": 1,
+      "total": 17704.0
+     },
+     {
+      "agency": "DCNG",
+      "year": 2024,
+      "rows": 2,
+      "total": 13243.95
+     },
+     {
+      "agency": "DCPL",
+      "year": 2022,
+      "rows": 19,
+      "total": 91551.51
+     },
+     {
+      "agency": "DCPL",
+      "year": 2023,
+      "rows": 17,
+      "total": 193527.55
+     },
+     {
+      "agency": "DCPL",
+      "year": 2024,
+      "rows": 20,
+      "total": 144006.4
+     },
+     {
+      "agency": "DCPL",
+      "year": 2025,
+      "rows": 9,
+      "total": 137738.91
+     },
+     {
+      "agency": "DCPS",
+      "year": 2022,
+      "rows": 35,
+      "total": 198430.9
+     },
+     {
+      "agency": "DCPS",
+      "year": 2023,
+      "rows": 42,
+      "total": 338147.84
+     },
+     {
+      "agency": "DCPS",
+      "year": 2024,
+      "rows": 39,
+      "total": 283818.75
+     },
+     {
+      "agency": "DCPS",
+      "year": 2025,
+      "rows": 16,
+      "total": 102358.9
+     },
+     {
+      "agency": "DDOT",
+      "year": 2022,
+      "rows": 6,
+      "total": 125696.01
+     },
+     {
+      "agency": "DDOT",
+      "year": 2023,
+      "rows": 4,
+      "total": 140253.0
+     },
+     {
+      "agency": "DDOT",
+      "year": 2024,
+      "rows": 6,
+      "total": 37000.0
+     },
+     {
+      "agency": "DDOT",
+      "year": 2025,
+      "rows": 2,
+      "total": 10000.0
+     },
+     {
+      "agency": "DFS",
+      "year": 2022,
+      "rows": 2,
+      "total": 137327.14
+     },
+     {
+      "agency": "DGS",
+      "year": 2022,
+      "rows": 1,
+      "total": 4000.0
+     },
+     {
+      "agency": "DGS",
+      "year": 2023,
+      "rows": 1,
+      "total": 3990.32
+     },
+     {
+      "agency": "DGS",
+      "year": 2024,
+      "rows": 1,
+      "total": 81743.2
+     },
+     {
+      "agency": "DHCD",
+      "year": 2022,
+      "rows": 1,
+      "total": 10000.0
+     },
+     {
+      "agency": "DHCF",
+      "year": 2023,
+      "rows": 1,
+      "total": 42102.0
+     },
+     {
+      "agency": "DHS",
+      "year": 2022,
+      "rows": 1,
+      "total": 27467.51
+     },
+     {
+      "agency": "DHS",
+      "year": 2023,
+      "rows": 1,
+      "total": 6833.22
+     },
+     {
+      "agency": "DLCP",
+      "year": 2022,
+      "rows": 1,
+      "total": 8039.44
+     },
+     {
+      "agency": "DLCP",
+      "year": 2023,
+      "rows": 1,
+      "total": 15000.0
+     },
+     {
+      "agency": "DMV",
+      "year": 2022,
+      "rows": 3,
+      "total": 74289.8
+     },
+     {
+      "agency": "DMV",
+      "year": 2023,
+      "rows": 5,
+      "total": 57978.08
+     },
+     {
+      "agency": "DMV",
+      "year": 2024,
+      "rows": 7,
+      "total": 559729.01
+     },
+     {
+      "agency": "DMV",
+      "year": 2025,
+      "rows": 5,
+      "total": 138266.43
+     },
+     {
+      "agency": "DOEE",
+      "year": 2022,
+      "rows": 1,
+      "total": 5999.9
+     },
+     {
+      "agency": "DOEE",
+      "year": 2024,
+      "rows": 2,
+      "total": 1659.9
+     },
+     {
+      "agency": "DOH",
+      "year": 2022,
+      "rows": 9,
+      "total": 165178.04
+     },
+     {
+      "agency": "DOH",
+      "year": 2023,
+      "rows": 4,
+      "total": 117408.68
+     },
+     {
+      "agency": "DOH",
+      "year": 2024,
+      "rows": 6,
+      "total": 94788.36
+     },
+     {
+      "agency": "DPR",
+      "year": 2023,
+      "rows": 6,
+      "total": 57981.34
+     },
+     {
+      "agency": "DPW",
+      "year": 2022,
+      "rows": 1,
+      "total": 80000.0
+     },
+     {
+      "agency": "DPW",
+      "year": 2023,
+      "rows": 10,
+      "total": 231999.02
+     },
+     {
+      "agency": "DPW",
+      "year": 2024,
+      "rows": 7,
+      "total": 223357.26
+     },
+     {
+      "agency": "DPW",
+      "year": 2025,
+      "rows": 7,
+      "total": 179350.0
+     },
+     {
+      "agency": "DYRS",
+      "year": 2022,
+      "rows": 1,
+      "total": 99999.0
+     },
+     {
+      "agency": "DYRS",
+      "year": 2023,
+      "rows": 3,
+      "total": 299996.06
+     },
+     {
+      "agency": "DYRS",
+      "year": 2024,
+      "rows": 2,
+      "total": 151869.68
+     },
+     {
+      "agency": "DYRS",
+      "year": 2025,
+      "rows": 3,
+      "total": 208738.7
+     },
+     {
+      "agency": "FEMS",
+      "year": 2022,
+      "rows": 1,
+      "total": 10109.06
+     },
+     {
+      "agency": "MPD",
+      "year": 2022,
+      "rows": 2,
+      "total": 28660.5
+     },
+     {
+      "agency": "MPD",
+      "year": 2024,
+      "rows": 2,
+      "total": 31444.4
+     },
+     {
+      "agency": "MPD",
+      "year": 2025,
+      "rows": 1,
+      "total": 17000.0
+     },
+     {
+      "agency": "OAG",
+      "year": 2022,
+      "rows": 2,
+      "total": 23383.61
+     },
+     {
+      "agency": "OAH",
+      "year": 2024,
+      "rows": 1,
+      "total": 6589.15
+     },
+     {
+      "agency": "OCFO",
+      "year": 2022,
+      "rows": 1,
+      "total": 0.0
+     },
+     {
+      "agency": "OCFO",
+      "year": 2023,
+      "rows": 3,
+      "total": 89365.64
+     },
+     {
+      "agency": "OCFO",
+      "year": 2024,
+      "rows": 3,
+      "total": 58534.6
+     },
+     {
+      "agency": "OCFO",
+      "year": 2025,
+      "rows": 3,
+      "total": 154292.18
+     },
+     {
+      "agency": "OCME",
+      "year": 2022,
+      "rows": 2,
+      "total": 33961.18
+     },
+     {
+      "agency": "OCME",
+      "year": 2023,
+      "rows": 2,
+      "total": 13320.22
+     },
+     {
+      "agency": "OCME",
+      "year": 2025,
+      "rows": 1,
+      "total": 10000.0
+     },
+     {
+      "agency": "OCP",
+      "year": 2023,
+      "rows": 1,
+      "total": 4537.38
+     },
+     {
+      "agency": "OHR",
+      "year": 2023,
+      "rows": 1,
+      "total": 6985.3
+     },
+     {
+      "agency": "OHR",
+      "year": 2024,
+      "rows": 1,
+      "total": 5000.0
+     },
+     {
+      "agency": "ONSE",
+      "year": 2023,
+      "rows": 1,
+      "total": 8360.4
+     },
+     {
+      "agency": "ONSE",
+      "year": 2025,
+      "rows": 1,
+      "total": 36458.04
+     },
+     {
+      "agency": "OP",
+      "year": 2024,
+      "rows": 1,
+      "total": 5906.02
+     },
+     {
+      "agency": "OSSE",
+      "year": 2023,
+      "rows": 3,
+      "total": 47229.39
+     },
+     {
+      "agency": "OSSE",
+      "year": 2024,
+      "rows": 3,
+      "total": 49786.3
+     },
+     {
+      "agency": "OSSE",
+      "year": 2025,
+      "rows": 1,
+      "total": 67693.79
+     },
+     {
+      "agency": "OSSE-DOT",
+      "year": 2022,
+      "rows": 1,
+      "total": 39891.12
+     },
+     {
+      "agency": "OSSE-DOT",
+      "year": 2023,
+      "rows": 1,
+      "total": 7681.5
+     },
+     {
+      "agency": "OUC",
+      "year": 2023,
+      "rows": 1,
+      "total": 33534.76
+     },
+     {
+      "agency": "PERB",
+      "year": 2022,
+      "rows": 1,
+      "total": 4012.7
+     },
+     {
+      "agency": "PSC",
+      "year": 2022,
+      "rows": 1,
+      "total": 60000.0
+     },
+     {
+      "agency": "PSC",
+      "year": 2023,
+      "rows": 2,
+      "total": 39281.52
+     },
+     {
+      "agency": "PSC",
+      "year": 2024,
+      "rows": 3,
+      "total": 132346.13
+     },
+     {
+      "agency": "PSC",
+      "year": 2025,
+      "rows": 3,
+      "total": 100585.0
+     },
+     {
+      "agency": null,
+      "year": 2022,
+      "rows": 1,
+      "total": 99999.0
+     },
+     {
+      "agency": null,
+      "year": 2023,
+      "rows": 3,
+      "total": 299996.06
+     },
+     {
+      "agency": null,
+      "year": 2024,
+      "rows": 2,
+      "total": 151869.68
+     },
+     {
+      "agency": null,
+      "year": 2025,
+      "rows": 3,
+      "total": 208738.7
+     }
+    ],
+    "by_year": {
+     "2022": {
+      "rows": 99,
+      "total": 1400372.54
+     },
+     "2023": {
+      "rows": 117,
+      "total": 2092978.16
+     },
+     "2024": {
+      "rows": 114,
+      "total": 2242220.37
+     },
+     "2025": {
+      "rows": 60,
+      "total": 1397977.81
+     }
+    },
+    "overall": {
+     "rows": 390,
+     "total": 7133548.88,
+     "distinct_ponumber": 381,
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27MDM+OFFICE+SYSTEMS+INC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27MDM+OFFICE+SYSTEMS+INC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outFields=PONUMBER&returnDistinctValues=true&returnCountOnly=true&returnGeometry=false&f=pjson"
+     ]
+    },
+    "null_agency_check": {
+     "finding": "All 9 rows with a null AGENCY_ACRONYM match the DYRS groups exactly by year (2022: 1 row $99,999.00; 2023: 3 rows $299,996.06; 2024: 2 rows $151,869.68; 2025: 3 rows $208,738.70; together $760,603.44). Rows minus distinct PO numbers is also 9 (390 vs 381), consistent with these being duplicate copies of DYRS orders.",
+     "total_without_duplicate_dyrs_rows": 6372945.44
+    },
+    "version_suffix_rows": {
+     "rows": 50,
+     "total": 950682.67,
+     "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+IN+%28%27ABC+TECHNICAL+SOLUTIONS+INC%27%2C%27BAYNE+LLC%27%2C%27MDM+OFFICE+SYSTEMS+INC%27%2C%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+PONUMBER+LIKE+%27%25-V%25%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=SUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+    }
+   },
+   "card": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27MDM%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson",
+    "rows": [],
+    "overall": {
+     "charges": 0,
+     "total": 0.0
+    },
+    "note": "No card vendor name starts with MDM, at any date.",
+    "possible_dba_not_counted": {
+     "note": "Card vendor names STANDARD OFFICE SUPPLY / STANDARD OFFICE SUP / STANDARD OFFICE SUP & exist. Council filing CA17-0101 (2007) names MDM Office Systems d/b/a Standard Office Supply, but the card data does not tie these names to MDM and this is not counted above. 2022-2025 by year: 2022 747 charges $480,231.38; 2023 604 $452,845.90; 2024 536 $419,119.69; 2025 379 $379,122.63; total 2,266 charges $1,731,319.60.",
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27STANDARD+B%25%27+OR+VENDOR_NAME+LIKE+%27STANDARD+OFF%25%27+OR+VENDOR_NAME+LIKE+%27%25MDM+OFF%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+LIKE+%27STANDARD+OFFICE+SUP%25%27%29+AND+TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+     ]
+    }
+   },
+   "odca_fy25": {
+    "source_url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+    "header": "(blank),(blank),(blank),Rank by Total Received along Supplier,Supplier Total Cleared (LOD)",
+    "rows": [
+     {
+      "raw": "MDM OFFICE SYSTEMS INC,,Other,873,\"1,584,472\"",
+      "supplier": "MDM OFFICE SYSTEMS INC",
+      "category": "Other",
+      "rank_by_total_received": 873,
+      "supplier_total_cleared": 1584472
+     }
+    ],
+    "method": "Read through WebFetch (characters 0-100000 and 100000-120000); exactly one row per vendor found. The fetched text ended mid-row at 120,000 characters, so the tail of the file may not have been read; no second row for any vendor was seen."
+   },
+   "council_filings": [
+    {
+     "number": "CA18-0208",
+     "introduction_date": "2009-12-17",
+     "title": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEM, INC. (DBA STANDARD BUSINESS FURNITURE) FOR $1,370,347.96.",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA18-0208"
+    },
+    {
+     "number": "CA18-0131",
+     "introduction_date": "2009-07-13",
+     "title": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEMS, INC. DBA STANDARD BUSINESS FURNITURE FOR $5,000,000.00.",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA18-0131"
+    },
+    {
+     "number": "CA17-0442",
+     "introduction_date": "2008-04-18",
+     "title": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEMS, INC. FOR $5,000,000.00.",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA17-0442"
+    },
+    {
+     "number": "CA17-0101",
+     "introduction_date": "2007-03-23",
+     "title": "PROPOSED CONTRACT MODIFICATION OF A DISTRICT OF COLUMBIA SUPPLY SCHEDULE (DCSS) CONTRACT WITH MDM OFFICE SYSTEMS, INC. D/B/A STANDARD OFFICE SUPPLY/ STANDARD BUSINESS FURNITURE IN AN AMOUNT NOT TO EXCEED $5,000,000.00 TO RAISE THE MAXIMUM CUMULATIVE VALUE OF ALL DELIVERY/TASK ORDERS THAT MAY BE PLACED THIS SCHEDULE.",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA17-0101"
+    },
+    {
+     "number": "CA16-0404",
+     "introduction_date": "2006-11-20",
+     "title": "PROPOSED CONTRACT MODIFICATION NUMBERS M00007 AND M00008 FOR $5,000,000.00 OF A DC SUPPLY SCHEDULE CONTRACT WITH MDM OFFICE SYSTEMS INC..",
+     "official_url": "https://lims.dccouncil.gov/Legislation/CA16-0404"
+    }
+   ],
+   "council_filings_source": "docs/data/dc-council-contract-history.json (8,013 records, 1999-02-03 to 2026-12-17), case-insensitive title match",
+   "library_mentions": [],
+   "library_note": "Titles only in dc-history-library.json (1,236 reports) and dc-bega-history-library.json (413 reports); no title names this vendor. Full text was not searched.",
+   "notes": "Purchase-order rows double-count 9 DYRS orders that also appear with a blank agency ($760,603.44); without them the PO total is $6,372,945.44. Rows 390 vs distinct PO numbers 381. 50 rows ($950,682.67) carry version suffixes. MDM ENTERPRISES LLC DBA/EQUUS dropped as a different company. No card vendor names start with MDM; STANDARD OFFICE SUPPLY variants (2,266 charges, $1,731,319.60) recorded separately and not counted. Council filings are all 2006-2009.",
+   "name_check_query_urls": [
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27MDM%25%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=pjson",
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27MDM%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson"
+   ]
+  },
+  {
+   "name": "SAMU First Response / SAMU Foundation",
+   "patterns": {
+    "po": "SUPPLIER LIKE '%SAMU%'",
+    "card": "VENDOR_NAME LIKE '%SAMU%'"
+   },
+   "names_kept": {
+    "purchase_orders": [
+     "SAMU Foundation (dba SAMU First Response"
+    ],
+    "card": []
+   },
+   "names_dropped": {
+    "purchase_orders": [
+     "15 supplier names of individual people containing SAMUEL or SAMUELS (names omitted; not the company)"
+    ],
+    "card": [
+     "PAYPAL *SAMULNORI (different merchant)"
+    ]
+   },
+   "purchase_orders": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+    "rows": [
+     {
+      "agency": "DHS",
+      "year": 2024,
+      "rows": 24,
+      "total": 16416155.43
+     },
+     {
+      "agency": "DHS",
+      "year": 2025,
+      "rows": 13,
+      "total": 5539274.99
+     }
+    ],
+    "by_year": {
+     "2024": {
+      "rows": 24,
+      "total": 16416155.43
+     },
+     "2025": {
+      "rows": 13,
+      "total": 5539274.99
+     }
+    },
+    "overall": {
+     "rows": 37,
+     "total": 21955430.42,
+     "distinct_ponumber": 37,
+     "query_urls": [
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+      "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&outFields=PONUMBER&returnDistinctValues=true&returnCountOnly=true&returnGeometry=false&f=pjson"
+     ]
+    },
+    "version_suffix_rows": {
+     "rows": 11,
+     "total": 5870432.58,
+     "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+IN+%28%27ABC+TECHNICAL+SOLUTIONS+INC%27%2C%27BAYNE+LLC%27%2C%27MDM+OFFICE+SYSTEMS+INC%27%2C%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+PONUMBER+LIKE+%27%25-V%25%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=SUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+    }
+   },
+   "card": {
+    "query_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27%25SAMU%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson",
+    "rows": [],
+    "overall": {
+     "charges": 0,
+     "total": 0.0
+    },
+    "note": "The only card vendor name matching %SAMU% is PAYPAL *SAMULNORI, a different merchant; no card charges to SAMU at any date."
+   },
+   "odca_fy25": {
+    "source_url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+    "header": "(blank),(blank),(blank),Rank by Total Received along Supplier,Supplier Total Cleared (LOD)",
+    "rows": [
+     {
+      "raw": "SAMU Foundation (dba SAMU First Response,,Other,213,\"10,836,740\"",
+      "supplier": "SAMU Foundation (dba SAMU First Response",
+      "category": "Other",
+      "rank_by_total_received": 213,
+      "supplier_total_cleared": 10836740
+     }
+    ],
+    "method": "Read through WebFetch (characters 0-100000 and 100000-120000); exactly one row per vendor found. The fetched text ended mid-row at 120,000 characters, so the tail of the file may not have been read; no second row for any vendor was seen."
+   },
+   "council_filings": [],
+   "council_filings_source": "docs/data/dc-council-contract-history.json (8,013 records, 1999-02-03 to 2026-12-17), case-insensitive title match",
+   "library_mentions": [],
+   "library_note": "Titles only in dc-history-library.json (1,236 reports) and dc-bega-history-library.json (413 reports); no title names this vendor. Full text was not searched.",
+   "notes": "All 37 PO rows are DHS, all in 2024-2025 (none in 2022-2023). Rows 37 = distinct PO numbers 37; 11 rows ($5,870,432.58) carry version suffixes. The supplier name is truncated in the source (no closing parenthesis). No card charges. No council filing or library title names SAMU.",
+   "name_check_query_urls": [
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27%25SAMU%25%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=pjson",
+    "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27%25SAMU%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson"
+   ]
+  }
+ ],
+ "method": {
+  "window": "2022-01-01 to 2025-12-31 (calendar years), ORDEREDDATE for orders and TRANSACTION_DATE for card charges",
+  "po_rows_note": "Order rows can be versions of one order (-V2 etc.) and each version has its own PONUMBER, so distinct PONUMBER does not merge versions. Sums of POTOTAL across versions may overstate spending.",
+  "years": "Year groups use EXTRACT(YEAR ...) on the server; totals per vendor were checked against an ungrouped count and sum.",
+  "library_search": "Titles only; full text was not searched."
+ }
+}
