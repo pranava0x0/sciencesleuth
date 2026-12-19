@@ -137,6 +137,9 @@ def main():
              'The dashboard excludes payroll and taxpayer refunds and excludes approximately $1.9 million of employee reimbursements/advances. It includes certain payroll-related withholdings, taxes and contributions.',
              'Recipient names are preserved as published; spelling, legal-entity and aggregation ambiguities remain. Smaller recipients are not individually visible in this export.'
          ]}
+    prev=ROOT/'docs/data/dc-fy25-payment-crosscheck.json'
+    if prev.exists() and 'independent_checks' in json.loads(prev.read_text()):
+        out['independent_checks']=json.loads(prev.read_text())['independent_checks']  # keep hand-recorded checks across rebuilds
     write(ROOT/'docs/data/dc-fy25-payment-crosscheck.json',out)
     print(now(),coverage)
     for row in comparisons:
