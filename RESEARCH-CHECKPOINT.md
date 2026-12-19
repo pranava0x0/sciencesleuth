@@ -144,6 +144,9 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
     budget chapter still says "under $2,500"; the FY2015 chapter drops the
     figure; OCP's March 2015 testimony mentions "new limits". No policy found.
     CFSA's 2010 card policy set a $2,500 single purchase limit.
+  - Fire and EMS: 4 days before the $10,000 change with two or more Bound
+    Tree Medical charges together over $5,000, each at or under it (largest
+    $14,909.48 on 2023-10-24). No invoices seen.
   - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
     the Public Works committee's FY27 budget report do not give it.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
