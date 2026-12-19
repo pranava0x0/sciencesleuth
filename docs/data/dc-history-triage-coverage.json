@@ -1,0 +1,38 @@
+{
+  "updated_at": "2026-12-18T18:58:50.931999-05:00",
+  "timezone": "America/New_York",
+  "scope": "Available native/OCR PDF text from OIG, DC Auditor and BEGA scoped publication attachments; OCR remains in progress.",
+  "status": "Machine screening only. A flag is a candidate passage, not a validated finding of misconduct.",
+  "counts": {
+    "catalog_records_screened": 1649,
+    "catalog_records_with_flags": 645,
+    "distinct_pdf_hashes_with_text": 1655,
+    "distinct_pdf_pages_with_text_screened": 34823,
+    "category_catalog_records": {
+      "agency_dispute": 225,
+      "questioned_or_improper_costs": 178,
+      "noncompetitive_selection": 143,
+      "recovery_request": 397,
+      "procurement_splitting": 38,
+      "undisclosed_relationship": 61
+    },
+    "category_distinct_pdf_pages": {
+      "agency_dispute": 789,
+      "questioned_or_improper_costs": 438,
+      "noncompetitive_selection": 397,
+      "recovery_request": 808,
+      "procurement_splitting": 50,
+      "undisclosed_relationship": 125
+    },
+    "individual_manual_reviews_asserted": 0
+  },
+  "limitations": [
+    "TOC dot-leader lines and identifiable contents pages are excluded; some headings, quoted legal rules or response allegations may remain.",
+    "OCR can omit spaces or misrecognize words; negative screening does not establish absence.",
+    "Native text is preferred when at least60 non-whitespace characters exist on a page; otherwise available OCR is used.",
+    "Duplicate PDF hashes are screened once; evidence remains linked to every catalog entry that contains the document.",
+    "Catalog dates can be migration dates and are not verified report issuance years.",
+    "Individual review requires reading original findings, responses and later developments; none is asserted by this automated index."
+  ],
+  "reproduce": "python3 scripts/dc_history_triage.py"
+}
