@@ -11,11 +11,17 @@ Promise.all(['dc-report-inventory','dc-four-years','dc-review-evidence'].map(x=>
  const total=orders.years.reduce((a,r)=>a+r.orders,0);
  $('coverage').textContent=`${total.toLocaleString()} purchase orders. ${reports.length} report files.`;
  $('years').innerHTML=orders.years.map(y=>`<div><strong>${y.year}</strong><span>${y.orders.toLocaleString()} orders</span><span>${reports.filter(r=>reportYear(r)===String(y.year)).length} report files</span></div>`).join('');
- $('mvs-source').href=evidence.report_priorities[0].url+'#page=52';
+
  let showAll=false;
- function priorities(){const year=$('priority-year').value;let list=evidence.report_priorities.filter(r=>!year||r.date.startsWith(year));const count=list.length;if(!showAll&&!year)list=list.slice(0,5);$('priorities').innerHTML=list.map(r=>`<div class="review-row"><div class="review-meta">${r.rank}. ${esc(r.category)} · ${r.date.slice(0,4)} · <strong>${esc(r.status)}</strong></div><h4>${esc(r.title)}</h4><p>${esc(r.summary)}</p><p class="our-check">${esc(r.contribution)}</p><details><summary>Evidence and follow-up</summary><p>${esc(r.context)}</p><p>${esc(r.next_check)}</p><p><a href="${esc(r.url)}#page=${r.source_page}">${esc(r.source_title)}, PDF p${r.source_page}</a>${[...(r.additional_sources||[]),...(r.additional_source?[r.additional_source]:[])].map(a=>`<br><a href="${esc(a.url)}">${esc(a.label)}</a>`).join("")}</p></details></div>`).join('');$('more-priorities').hidden=showAll||!!year||count<=5;}
+ function priorities(){
+  const year=$('priority-year').value;
+  let list=evidence.report_priorities.filter(r=>!year||r.date.startsWith(year));
+  const count=list.length;if(!showAll&&!year)list=list.slice(0,5);
+  $('priorities').innerHTML=list.map(r=>`<details class="review-row"><summary>${esc(r.title)}</summary><p class="review-meta">${esc(r.category)} · ${r.date.slice(0,4)} · Previously investigated</p><p>${esc(r.summary)}</p><p>${esc(r.contribution)}</p>${r.rank===1?$('mvs-evidence').innerHTML:''}<p>${esc(r.context)}</p><p>${esc(r.next_check)}</p><p><a href="${esc(r.url)}#page=${r.source_page}">${esc(r.source_title)}, page ${r.source_page}</a>${[...(r.additional_sources||[]),...(r.additional_source?[r.additional_source]:[])].map(a=>`<br><a href="${esc(a.url)}">${esc(a.label)}</a>`).join("")}</p></details>`).join('');
+  $('more-priorities').hidden=showAll||!!year||count<=5;
+ }
  $('priority-year').addEventListener('change',priorities);$('more-priorities').addEventListener('click',()=>{showAll=true;priorities()});priorities();
- $('order-picks').innerHTML=evidence.order_priorities.map((r,i)=>`<details${i===0?' open':''}><summary>${esc(r.vendor)} · ${r.date} · ${money(r.paid_total)} paid</summary><p class="our-check">${esc(r.status)}</p><p>${esc(r.reason)}</p><p>${esc(r.context)}</p><div class="connection"><table><thead><tr><th>Purchase order</th><th>Description</th><th>Ordered</th></tr></thead><tbody>${r.orders.map(o=>`<tr><td>${esc(o.PONUMBER)}</td><td>${esc(o.POTITLE)}</td><td>${money(o.POTOTAL)}</td></tr>`).join('')}</tbody></table></div><p><a href="data/dc-review-evidence.json">Voucher IDs</a> · <a href="https://contracts.ocp.dc.gov/payments/search">Official payment search</a></p></details>`).join('');
+ $('order-picks').innerHTML=evidence.order_priorities.map((r,i)=>`<details><summary>${esc(r.vendor)} · ${r.date} · ${money(r.paid_total)} paid</summary><p class="our-check">${esc(r.status)}</p><p>${esc(r.reason)}</p><p>${esc(r.context)}</p><div class="connection"><table><thead><tr><th>Purchase order</th><th>Description</th><th>Ordered</th></tr></thead><tbody>${r.orders.map(o=>`<tr><td>${esc(o.PONUMBER)}</td><td>${esc(o.POTITLE)}</td><td>${money(o.POTOTAL)}</td></tr>`).join('')}</tbody></table></div><p><a href="data/dc-review-evidence.json">Voucher IDs</a> · <a href="https://contracts.ocp.dc.gov/payments/search">Official payment search</a></p></details>`).join('');
  $('all-groups-label').textContent=`All ${orders.groups.length} flagged groups`;
  function groups(){const y=$('group-year').value,reason=$('group-reason').value,q=$('group-search').value.toLowerCase();const rows=orders.groups.filter(g=>(!y||String(g.year)===y)&&(!reason||g.review_group===reason)&&(!q||JSON.stringify(g).toLowerCase().includes(q)));$('group-list').innerHTML=rows.map(g=>`<div class="group"><strong>${esc(g.vendor)}</strong><p>${g.date} · ${esc(g.agency)} · ${g.count} orders · ${money(g.total)}</p><p>${esc(g.reason)}${g.review_group==='Check revision dates'?' · Includes a revised purchase order':''}. ${g.missing_contract_fields} missing contract reference${g.missing_contract_fields===1?'':'s'}.</p><details><summary>Purchase orders and descriptions</summary>${g.orders.map(o=>`<p><b>${esc(o.po)} · ${money(o.amount)}</b><br>${esc(o.title)}<br>Requisition ${esc(o.requisition)} · Contract ${esc(o.contract)}</p>`).join('')}<p>${esc(g.limitation)}</p></details></div>`).join('')||'<p>No matching groups.</p>';}
  ['group-year','group-reason','group-search'].forEach(id=>$(id).addEventListener('input',groups));groups();
@@ -27,7 +33,32 @@ Promise.all(['dc-report-inventory','dc-four-years','dc-review-evidence'].map(x=>
  $('method-coverage').innerHTML=`<p>${reports.length} distinct PDF files; ${pages.toLocaleString()} pages. Catalogs checked: OIG audits, inspections, investigations, Medicaid cases, annual publications and recommendation follow-up; all DC Auditor topics; BEGA quarterly and annual publications, plus cited settlements.</p><p>${gaps.length?`${gaps.length} files still have incomplete extraction or access; their individual statuses appear in the index.`:'Every indexed file was downloaded and processed for text. Scanned pages were processed with local OCR; selected findings were checked against their sources.'}${empty?` ${empty} pages produced no OCR text. Rendered checks found blank separators or decorative covers; page numbers are in the manifest.`:''}</p>`;
 }).catch(e=>{$('coverage').textContent='The data could not load. Download the report manifest and order data using the links below.';console.error(e)});
 
-const libraryPanel=document.getElementById('library');
-function openLibrary(){if(location.hash==='#library')libraryPanel.open=true}
-window.addEventListener('hashchange',openLibrary);openLibrary();
-document.querySelector('a[href="#library"]')?.addEventListener('click',()=>{libraryPanel.open=true});
+const viewTabs = [...document.querySelectorAll('[role="tab"][data-view]')];
+function selectView(view, updateHash = false) {
+ if (!viewTabs.some(tab => tab.dataset.view === view)) view='new';
+ viewTabs.forEach(tab => {
+  const active=tab.dataset.view===view;
+  tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;
+  document.getElementById(tab.getAttribute('aria-controls')).hidden=!active;
+ });
+ if(updateHash)history.replaceState(null,'',`#${view}`);
+}
+function viewFromHash(){
+ const hash=location.hash.slice(1);
+ const view=({reports:'known',purchases:'new',library:'records'})[hash]||hash;
+ selectView(view);
+ if(hash==='library')$('library').open=true;
+ if(hash==='purchases')document.querySelector('.order-review').open=true;
+}
+viewTabs.forEach((tab,i)=>{
+ tab.addEventListener('click',()=>selectView(tab.dataset.view,true));
+ tab.addEventListener('keydown',event=>{
+  let next;
+  if(event.key==='ArrowRight')next=(i+1)%viewTabs.length;
+  if(event.key==='ArrowLeft')next=(i+viewTabs.length-1)%viewTabs.length;
+  if(event.key==='Home')next=0;
+  if(event.key==='End')next=viewTabs.length-1;
+  if(next!==undefined){event.preventDefault();viewTabs[next].focus();selectView(viewTabs[next].dataset.view,true)}
+ });
+});
+window.addEventListener('hashchange',viewFromHash);viewFromHash();

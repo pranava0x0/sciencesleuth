@@ -8,13 +8,13 @@
 <style>
 .case{max-width:1120px;padding-top:35px;padding-bottom:45px}.case h2{max-width:760px}.case .lead{max-width:760px;font-size:18px;margin-bottom:30px}.case>figure{margin:35px 0 45px}.case figure img{height:auto;width:100%}.case figure>a{background:transparent}.case figcaption{font-size:12px;max-width:850px}.pixels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.pixel-note{font-size:13px;color:var(--muted);margin:0 0 12px}.case details{border-top:1px solid var(--line);padding-top:15px;margin-top:35px}.case details p{max-width:800px}.case details figure{margin:25px 0}.case details summary{font-size:15px}.case .links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;margin-top:25px}@media(max-width:700px){.case{padding-top:25px}.case .lead{font-size:16px}.pixels{grid-template-columns:1fr;gap:15px}.case>figure{margin:25px 0 35px}}
 </style>
-</head>
+<link rel="stylesheet" href="navigation.css?v=1"></head>
 <body>
 <a class="skip" href="#case">Skip to investigation</a>
-<header><h1><a href="./">Science Sleuth</a></h1><nav><a href="./">All investigations</a><a href="ideas.html">New ideas</a><a href="data/kepler-analysis.json">Measurements ↗</a></nav></header>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main id="case" class="case">
-<p style="font:500 15px/1.4 sans-serif;margin:0 0 8px">Astronomy</p><h2 style="font:400 34px/1.15 Georgia,serif;margin:0 0 18px">K07833.01: planet or binary star?</h2>
-<p class="lead">Kepler’s 172.82-day signal survives a second extraction. A planet and an unresolved binary both remain possible.</p>
+<p class="category">Space · Planet candidates</p><h2 style="font:400 34px/1.15 Georgia,serif;margin:0 0 18px">K07833.01: planet or binary star?</h2>
+<p class="lead">The Kepler space telescope recorded a star dimming every 173 days. A small planet could cause it, but so could a second star. We chose candidate K07833.01 because its catalog measurements disagreed about where the dimming comes from. Rechecking the original images has not yet distinguished those explanations.</p>
 <details><summary>Why this star?</summary><p class="pixel-note">Selected from 23 candidates with periods over 100 days, catalog radii below 2.5 Earth radii and disposition scores ≥0.9. K07833.01 had six good NASA difference images but a reported source offset—an ambiguity the pixels could test.</p></details>
 <figure><a href="assets/kepler-kbonus-common.png"><picture><source media="(max-width:700px)" srcset="assets/kepler-kbonus-mobile.png"><img src="assets/kepler-kbonus-common.png" width="1620" height="1260" alt="Two methods applied to the same Kepler exposures give matching transit depths: KBONUS 251 ± 27 ppm and SPOC 268 ± 27 ppm."></picture></a><figcaption>Both methods use the same 648 measurements. Errors shown are statistical; changing the baseline and transit shape also changes the depth.</figcaption></figure>
 <details><summary>Second extraction: what it adds</summary><p><a href="https://archive.stsci.edu/hlsp/kbonus-bkg">KBONUS</a> estimates the star’s light by fitting the image shape. On exactly the same exposures, it gives 251 ± 27 ppm versus 268 ± 27 ppm for the Kepler pipeline. The agreement reduces concern about an extraction-specific artifact; both inherit the same telescope data.</p><p>Fits with a physical transit shape give 285–305 ppm. Varying the fitting window, duration and timing gives 238–388 ppm. The catalog’s 549 ppm depth is not reproduced here; these tests do not establish that the catalog is wrong. The two nearby stars’ KBONUS curves have too little coverage to add a useful exclusion.</p><p><a href="data/kepler-kbonus.json">Measurements and source files</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/environment_kbonus_depth.py">Analysis</a></p></details>
@@ -53,4 +53,4 @@
 </details><div class="links"><a href="data/kepler-cutouts.json" download>Plotted data ↓</a><a href="data/kepler-analysis.json" download>Measurements & file hashes ↓</a><a href="https://github.com/pranava0x0/sciencesleuth">Analysis code ↗</a></div>
 </main>
 <footer><a href="./">Science Sleuth</a><span>18 December 2026</span></footer>
-</body></html>
+<script src="navigation.js?v=1"></script></body></html>
