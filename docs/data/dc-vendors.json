@@ -1,0 +1,237 @@
+{
+ "retrieved": "2026-12-19",
+ "title": "Four vendors in purchase orders, card charges, payments and Council filings",
+ "vendors": [
+  {
+   "name": "ABC Technical Solutions",
+   "short": "ABC Technical Solutions",
+   "orders": 732,
+   "order_total": 22577680.3,
+   "blank_rows": 21,
+   "blank_total": 1335319.34,
+   "agencies": 46,
+   "top_agencies": [
+    [
+     "DDOT",
+     2989362.12
+    ],
+    [
+     "DOES",
+     1672552.1
+    ],
+    [
+     "FEMS",
+     1420711.93
+    ]
+   ],
+   "order_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "card_charges": 796,
+   "card_total": 2068313.27,
+   "card_top": [
+    [
+     "District of Columbia Public Schools",
+     1708917.78
+    ]
+   ],
+   "dcps_card": 639,
+   "odca_fy25": 6578158,
+   "odca_rank": 316,
+   "council": [],
+   "library_mentions": 0,
+   "notes": "Purchase-order rows double-count 18 DYRS orders that also appear with a blank agency ($1,282,780.45); without them the 2022-2025 PO total is $22,630,219.19. Rows 753 vs distinct PO numbers 734. 44 rows ($3,592,355.77) have version suffixes (-V2 etc.); versions carry their own PO numbers, so distinct PONUMBER does not collapse them. Three FY26 orders dated December 2025 fall in the 2025 calendar year. Card: 796 charges, $2,068,313.27, mostly DCPS (639 charges, $1,708,917.78). Council and library titles: no matches.",
+   "page": [
+    "dc-card-limits.html",
+    "card charges just under $5,000"
+   ],
+   "po_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+   "card_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+%3D+%27ABC+TECHNICAL+SOLUTION%27%29+AND+TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY%2CEXTRACT%28YEAR+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+  },
+  {
+   "name": "Bayne LLC",
+   "short": "Bayne",
+   "orders": 91,
+   "order_total": 12130187.77,
+   "blank_rows": 0,
+   "blank_total": 0,
+   "agencies": 20,
+   "top_agencies": [
+    [
+     "DOB",
+     3702465.6
+    ],
+    [
+     "DOES",
+     2031032.59
+    ],
+    [
+     "DOH",
+     1896035.68
+    ]
+   ],
+   "order_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "card_charges": 0,
+   "card_total": 0,
+   "card_top": [],
+   "dcps_card": 0,
+   "odca_fy25": 3174807,
+   "odca_rank": 550,
+   "council": [
+    {
+     "number": "CA25-1034",
+     "date": "2024-09-26",
+     "title": "Proposed contract with Bayne, LLC. to Contract No. CW81914"
+    },
+    {
+     "number": "CA25-0454",
+     "date": "2023-10-10",
+     "title": "Proposed contract with Bayne, LLC"
+    },
+    {
+     "number": "CA24-0688",
+     "date": "2022-10-25",
+     "title": "Proposed contact with Bayne, LLC"
+    },
+    {
+     "number": "CA24-0302",
+     "date": "2021-10-15",
+     "title": "Proposed contract with Bayne, LLC"
+    },
+    {
+     "number": "CA23-0719",
+     "date": "2020-10-27",
+     "title": "Proposed contract with Bayne, LLC"
+    }
+   ],
+   "library_mentions": 0,
+   "notes": "No duplicate blank-agency rows. Rows 91 = distinct PO numbers 91; 25 rows ($3,055,590.66) carry version suffixes. Two OCFO/DOC rows have $0 totals. Card: none in 2022-2025; 3 charges outside the window ($7,028). Five council filings (CA23-0719 through CA25-1034, 2020-2024), one per year. Repository also has docs/data/dc-bayne-order-crosscheck.json, not compared here.",
+   "page": [
+    "dc-card-limits.html",
+    "card charges just under $5,000 (Bayne and MDM section)"
+   ],
+   "po_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27BAYNE+LLC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+   "card_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=%28VENDOR_NAME+IN+%28%27BAYNE%27%2C%27BAYNE+LLC%27%29%29+AND+TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY%2CEXTRACT%28YEAR+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson"
+  },
+  {
+   "name": "MDM Office Systems",
+   "short": "MDM Office Systems",
+   "orders": 381,
+   "order_total": 6372945.44,
+   "blank_rows": 9,
+   "blank_total": 760603.44,
+   "agencies": 37,
+   "top_agencies": [
+    [
+     "DCPS",
+     922756.39
+    ],
+    [
+     "DMV",
+     830263.32
+    ],
+    [
+     "DYRS",
+     760603.44
+    ]
+   ],
+   "order_years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "card_charges": 0,
+   "card_total": 0,
+   "card_top": [],
+   "dcps_card": 0,
+   "odca_fy25": 1584472,
+   "odca_rank": 873,
+   "council": [
+    {
+     "number": "CA18-0208",
+     "date": "2009-12-17",
+     "title": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEM, INC. (DBA STANDARD BUSINESS FURNITURE) FOR $1,370,347.96."
+    },
+    {
+     "number": "CA18-0131",
+     "date": "2009-07-13",
+     "title": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEMS, INC. DBA STANDARD BUSINESS FURNITURE FOR $5,000,000.00."
+    },
+    {
+     "number": "CA17-0442",
+     "date": "2008-04-18",
+     "title": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEMS, INC. FOR $5,000,000.00."
+    },
+    {
+     "number": "CA17-0101",
+     "date": "2007-03-23",
+     "title": "PROPOSED CONTRACT MODIFICATION OF A DISTRICT OF COLUMBIA SUPPLY SCHEDULE (DCSS) CONTRACT WITH MDM OFFICE SYSTEMS, INC. D/B/A STANDARD OFFICE SUPPLY/ STANDARD BUSINESS FURNITURE IN AN AMOUNT NOT TO EXCEED $5,000,000.00 TO RAISE THE MAXIMUM CUMULATIVE VALUE OF ALL DELIVERY/TASK ORDERS THAT MAY BE PLACED THIS SCHEDULE."
+    },
+    {
+     "number": "CA16-0404",
+     "date": "2006-11-20",
+     "title": "PROPOSED CONTRACT MODIFICATION NUMBERS M00007 AND M00008 FOR $5,000,000.00 OF A DC SUPPLY SCHEDULE CONTRACT WITH MDM OFFICE SYSTEMS INC.."
+    }
+   ],
+   "library_mentions": 0,
+   "notes": "Purchase-order rows double-count 9 DYRS orders that also appear with a blank agency ($760,603.44); without them the PO total is $6,372,945.44. Rows 390 vs distinct PO numbers 381. 50 rows ($950,682.67) carry version suffixes. MDM ENTERPRISES LLC DBA/EQUUS dropped as a different company. No card vendor names start with MDM; STANDARD OFFICE SUPPLY variants (2,266 charges, $1,731,319.60) recorded separately and not counted. Council filings are all 2006-2009.",
+   "page": [
+    "dc-card-limits.html",
+    "card charges just under $5,000 (Bayne and MDM section)"
+   ],
+   "po_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27MDM+OFFICE+SYSTEMS+INC%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+   "card_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27MDM%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson"
+  },
+  {
+   "name": "SAMU First Response / SAMU Foundation",
+   "short": "SAMU First Response",
+   "orders": 37,
+   "order_total": 21955430.42,
+   "blank_rows": 0,
+   "blank_total": 0,
+   "agencies": 1,
+   "top_agencies": [
+    [
+     "DHS",
+     21955430.42
+    ]
+   ],
+   "order_years": [
+    2024,
+    2025
+   ],
+   "card_charges": 0,
+   "card_total": 0,
+   "card_top": [],
+   "dcps_card": 0,
+   "odca_fy25": 10836740,
+   "odca_rank": 213,
+   "council": [],
+   "library_mentions": 0,
+   "notes": "All 37 PO rows are DHS, all in 2024-2025 (none in 2022-2023). Rows 37 = distinct PO numbers 37; 11 rows ($5,870,432.58) carry version suffixes. The supplier name is truncated in the source (no closing parenthesis). No card charges. No council filing or library title names SAMU.",
+   "page": [
+    "dc-million-line.html",
+    "orders just under $1 million"
+   ],
+   "po_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28SUPPLIER+%3D+%27SAMU+Foundation+%28dba+SAMU+First+Response%27%29+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=AGENCY_ACRONYM%2CEXTRACT%28YEAR+FROM+ORDEREDDATE%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&f=pjson",
+   "card_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27%25SAMU%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson"
+  }
+ ],
+ "sources": {
+  "purchase_orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "card": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "odca": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+  "council_catalog": "data/dc-council-contract-history.json",
+  "frozen": "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/dc-vendors/profiles.json"
+ },
+ "reproduce": "python3 scripts/dc_vendors.py"
+}
