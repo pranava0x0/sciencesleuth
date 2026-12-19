@@ -1,0 +1,99 @@
+{
+ "name": "card_identical",
+ "category": "Duplicate or repeated charges",
+ "question": "Which agencies were charged the same amount several times by one seller on one day?",
+ "run_date": "2026-12-19",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "min_amount": 2000,
+  "min_copies": 5
+ },
+ "inputs": {
+  "groups": {
+   "retrieved": "2026-12-19",
+   "capture": "browser snapshot transcription",
+   "query": "card layer 50: 2022-01-01..2025-12-31, amount>=2000, vendor not DISPUTE%, group by agency,vendor,date,amount having count>=5"
+  }
+ },
+ "queries": {
+  "groups": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E%3D+2000+AND+VENDOR_NAME+NOT+LIKE+%27DISPUTE%25%27&returnGeometry=false&groupByFieldsForStatistics=AGENCY%2CVENDOR_NAME%2CTRANSACTION_DATE%2CTRANSACTION_AMOUNT&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+5"
+ },
+ "result": {
+  "summary": "35 groups of 5 or more identical charges of $2,000 or more; 28 are hotels and 7 are other sellers.",
+  "lodging_groups": 28,
+  "lodging_total": 618363.51,
+  "flags": [
+   {
+    "agency": "Department of Public Works",
+    "vendor": "MASTERS",
+    "date": "2023-04-26",
+    "amount": 88300.0,
+    "copies": 10,
+    "total": 883000.0,
+    "kind": "",
+    "round_amount": false
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-12-01",
+    "amount": 24960.0,
+    "copies": 5,
+    "total": 124800.0,
+    "kind": "",
+    "round_amount": false
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "IN *EDCONNECTIVE",
+    "date": "2023-08-14",
+    "amount": 2500.0,
+    "copies": 8,
+    "total": 20000.0,
+    "kind": "",
+    "round_amount": true
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "IN *EDCONNECTIVE",
+    "date": "2023-09-13",
+    "amount": 2500.0,
+    "copies": 6,
+    "total": 15000.0,
+    "kind": "",
+    "round_amount": true
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "vendor": "2500 PENN",
+    "date": "2022-07-18",
+    "amount": 2450.0,
+    "copies": 5,
+    "total": 12250.0,
+    "kind": "",
+    "round_amount": false
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "UD PCS",
+    "date": "2023-01-13",
+    "amount": 2205.75,
+    "copies": 5,
+    "total": 11028.75,
+    "kind": "",
+    "round_amount": false
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "vendor": "SQ *NORTHERN VIRGINIA",
+    "date": "2023-09-29",
+    "amount": 2200.0,
+    "copies": 5,
+    "total": 11000.0,
+    "kind": "",
+    "round_amount": false
+   }
+  ]
+ }
+}
