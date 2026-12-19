@@ -21,6 +21,8 @@
   "dcps_same_day_sellers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=VENDOR_NAME&f=json",
   "limit_shift": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-29%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+10000&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_DATE+%3C+DATE+%272025-10-29%27+THEN+%27before%27+ELSE+%27after%27+END%2CCASE+WHEN+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+THEN+%27dcps%27+ELSE+%27other%27+END%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+4800+THEN+%27base5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9000+AND+TRANSACTION_AMOUNT+%3C+9800+THEN+%27base10%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9900+AND+TRANSACTION_AMOUNT+%3C+10000+THEN+%27near10%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
   "abc_2026": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
+  "contract_c16077": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&groupByFieldsForStatistics=AGENCYCODE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22PONUMBER%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22first%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
+  "contract_c16077_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=json",
   "abc_same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=AGENCY%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22mx%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=TRANSACTION_DATE&f=json"
  },
  "citywide": {
@@ -2863,6 +2865,82 @@
   "near": 63,
   "near_share": 0.251,
   "last_date": "2026-11-23"
+ },
+ "contract_c16077": {
+  "suppliers": [
+   "ABC TECHNICAL SOLUTIONS INC"
+  ],
+  "lines": 157,
+  "dcps_lines": 143,
+  "agencies": 10,
+  "first": "2019-08-12",
+  "last": "2026-11-12",
+  "rows": [
+   {
+    "agency_code": "GA0",
+    "lines": 143,
+    "first_ms": 1565616183000,
+    "last_ms": 1794516803000
+   },
+   {
+    "agency_code": "HC0",
+    "lines": 3,
+    "first_ms": 1657569153000,
+    "last_ms": 1782500991000
+   },
+   {
+    "agency_code": "BA0",
+    "lines": 3,
+    "first_ms": 1662066570000,
+    "last_ms": 1662755899000
+   },
+   {
+    "agency_code": "JZ0",
+    "lines": 2,
+    "first_ms": 1619472338000,
+    "last_ms": 1619472338000
+   },
+   {
+    "agency_code": "SR0",
+    "lines": 1,
+    "first_ms": 1637339532000,
+    "last_ms": 1637339532000
+   },
+   {
+    "agency_code": "KA0",
+    "lines": 1,
+    "first_ms": 1695658998000,
+    "last_ms": 1695658998000
+   },
+   {
+    "agency_code": "NS0",
+    "lines": 1,
+    "first_ms": 1632750194000,
+    "last_ms": 1632750194000
+   },
+   {
+    "agency_code": "AM0",
+    "lines": 1,
+    "first_ms": 1754964009000,
+    "last_ms": 1754964009000
+   },
+   {
+    "agency_code": "UC0",
+    "lines": 1,
+    "first_ms": 1723822143000,
+    "last_ms": 1723822143000
+   },
+   {
+    "agency_code": "AK0",
+    "lines": 1,
+    "first_ms": 1693588397000,
+    "last_ms": 1693588397000
+   }
+  ],
+  "dcss_listing": {
+   "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/page_content/attachments/DC%20SUPPLY%20SCHEDULE%20AWARDED%20CONTRACTS%207-31-18.pdf",
+   "note": "OCP's July 2018 DC Supply Schedule list shows ABC Technical Solutions, Inc. under IT Equipment & Software, contract CW59406, contract end 4/3/2019. Schedule contracts in that list all use the CW##### form."
+  }
  },
  "other_vendors": {
   "card_names_with_no_rows": [

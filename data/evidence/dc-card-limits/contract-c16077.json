@@ -1,0 +1,20 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics and distinct-value responses read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch. Counts are purchase-order lines, not unique orders.",
+ "query_id": "contract_c16077",
+ "suppliers": ["ABC TECHNICAL SOLUTIONS INC"],
+ "rows": [
+  {"agency_code": "GA0", "lines": 143, "first_ms": 1565616183000, "last_ms": 1794516803000},
+  {"agency_code": "HC0", "lines": 3, "first_ms": 1657569153000, "last_ms": 1782500991000},
+  {"agency_code": "BA0", "lines": 3, "first_ms": 1662066570000, "last_ms": 1662755899000},
+  {"agency_code": "JZ0", "lines": 2, "first_ms": 1619472338000, "last_ms": 1619472338000},
+  {"agency_code": "SR0", "lines": 1, "first_ms": 1637339532000, "last_ms": 1637339532000},
+  {"agency_code": "KA0", "lines": 1, "first_ms": 1695658998000, "last_ms": 1695658998000},
+  {"agency_code": "NS0", "lines": 1, "first_ms": 1632750194000, "last_ms": 1632750194000},
+  {"agency_code": "AM0", "lines": 1, "first_ms": 1754964009000, "last_ms": 1754964009000},
+  {"agency_code": "UC0", "lines": 1, "first_ms": 1723822143000, "last_ms": 1723822143000},
+  {"agency_code": "AK0", "lines": 1, "first_ms": 1693588397000, "last_ms": 1693588397000}
+ ],
+ "dcss_listing": {"url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/page_content/attachments/DC%20SUPPLY%20SCHEDULE%20AWARDED%20CONTRACTS%207-31-18.pdf", "note": "OCP's July 2018 DC Supply Schedule list shows ABC Technical Solutions, Inc. under IT Equipment & Software, contract CW59406, contract end 4/3/2019. Schedule contracts in that list all use the CW##### form."}
+}

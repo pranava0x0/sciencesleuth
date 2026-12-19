@@ -71,6 +71,8 @@ QUERIES = {
     'limit_shift': dict(where="TRANSACTION_DATE >= DATE '2024-10-29' AND TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 10000",
                         groupByFieldsForStatistics="CASE WHEN TRANSACTION_DATE < DATE '2025-10-29' THEN 'before' ELSE 'after' END," + f"CASE WHEN AGENCY = '{DCPS}' THEN 'dcps' ELSE 'other' END," + LIMIT_BANDS, outStatistics=stats(COUNT)),
     'abc_2026': dict(where=f"TRANSACTION_DATE >= DATE '2026-01-01' AND TRANSACTION_AMOUNT > 0 AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_DATE', 'last'))),
+    'contract_c16077': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", groupByFieldsForStatistics='AGENCYCODE', outStatistics=json.dumps([{'statisticType': 'count', 'onStatisticField': 'PONUMBER', 'outStatisticFieldName': 'n'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'first'}, {'statisticType': 'max', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'last'}])),
+    'contract_c16077_suppliers': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", outFields='SUPPLIER', returnDistinctValues='true', returnGeometry='false'),
     'abc_same_day': dict(where=YEARS + " AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics='AGENCY,TRANSACTION_DATE', outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_AMOUNT', 'mx')), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='TRANSACTION_DATE'),
 }
 
@@ -125,6 +127,9 @@ def fetch():
     write(EVID / 'limit-shift.json', dict(old, **common, rows=[dict(period=p, group=g, band=b, count=got.get((p, g, b), 0)) for p in ('before', 'after') for g in ('other', 'dcps') for b in ('base5', 'near5', 'base10', 'near10')]))
     a26 = get('abc_2026')
     write(EVID / 'abc-2026.json', dict(common, query_id='abc_2026', rows=[dict(agency=DCPS, near=list(r.values())[0] == 'near', count=r['N'], total=round(r['TOTAL'], 2)) for r in a26], last_transaction_ms=max(r['LAST'] for r in a26)))
+    old = load('contract-c16077.json')
+    write(EVID / 'contract-c16077.json', dict(old, **common, layer=PASS_LAYER, suppliers=sorted({r['SUPPLIER'] for r in get('contract_c16077_suppliers')}),
+          rows=[dict(agency_code=r['AGENCYCODE'], lines=r['N'], first_ms=r['FIRST'], last_ms=r['LAST']) for r in get('contract_c16077')]))
     write(EVID / 'abc-same-day.json', dict(common, query_id='abc_same_day', rows=[dict(agency=r['AGENCY'], transaction_date_ms=r['TRANSACTION_DATE'], count=r['N'], total=round(r['TOTAL'], 2), max_charge=r['MX']) for r in get('abc_same_day')]))
 
 
@@ -178,7 +183,10 @@ def ad_near_check(merch):
 def build():
     yb, bins, merch, abc, same = (load(n) for n in ['year-band.json', 'bins.json', 'near-limit-merchants.json', 'abc-by-agency-year.json', 'abc-same-day.json'])
     share, dyear, cat, apass, hist, sdays = (load(n) for n in ['dcps-merchant-share.json', 'dcps-year-near.json', 'abc-dcps-category-2500.json', 'abc-pass-dcps.json', 'card-audit-history.json', 'dcps-same-day-sellers.json'])
-    shift, a26 = load('limit-shift.json'), load('abc-2026.json')
+    shift, a26, c160 = load('limit-shift.json'), load('abc-2026.json'), load('contract-c16077.json')
+    c_rows = c160['rows']
+    c16077 = dict(suppliers=c160['suppliers'], lines=sum(r['lines'] for r in c_rows), dcps_lines=sum(r['lines'] for r in c_rows if r['agency_code'] == 'GA0'), agencies=len(c_rows),
+                  first=day(min(r['first_ms'] for r in c_rows)).isoformat(), last=day(max(r['last_ms'] for r in c_rows)).isoformat(), rows=c_rows, dcss_listing=c160['dcss_listing'])
     retrieved = max(x['retrieved'] for x in (yb, bins, merch, abc, same, share, dyear, cat, apass, hist, sdays, shift, a26))
     sh = {(r['period'], r['group'], r['band']): r['count'] for r in shift['rows']}
     shift_out = dict(split_date=shift['split_date'], split_reason=shift['split_reason'], periods=shift['periods'], bands=shift['bands'], rows=shift['rows'])
@@ -293,7 +301,7 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
-        limit_shift=shift_out, abc_dcps_2026=abc_2026,
+        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077,
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
             'The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.',
@@ -429,7 +437,7 @@ def page(d):
     sd_top = cmp_['same_day_by_seller'][0]
     sd_abc = next(g for g in cmp_['same_day_by_seller'] if g['seller'].startswith('ABC Technical'))
     sd_rest = [g for g in cmp_['same_day_by_seller'] if g is not sd_abc and g['charges'] >= 150]
-    ls, a26 = d['limit_shift'], d['abc_dcps_2026']
+    ls, a26, cc = d['limit_shift'], d['abc_dcps_2026'], d['contract_c16077']
     hist_items = ''.join(f'<li><a href="{e(h["url"])}">{e(h["publisher"])}, {e(h["date"][:4])}</a>: {e(h["finding"])}</li>' for h in d['audit_history'])
     dcps_po = [g for g in a['purchase_order_groups'] if g['agency'] == DCPS]
     ddot_po = [g for g in a['purchase_order_groups'] if g['agency'] != DCPS]
@@ -451,7 +459,8 @@ def page(d):
 <p>Other large DCPS office and supply sellers have {cmp_['others_min']:.0%} to {cmp_['others_max']:.0%} of their DCPS card charges in that range. ABC Technical Solution has {cmp_['abc']['near_share']:.0%}. Across all DCPS cards the share is {cmp_['dcps_near_limit_charges'] / cmp_['dcps_charges']:.1%}.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-sellers-mobile.svg"><img src="assets/dc-card-limits-sellers.svg" alt="Horizontal bars: ABC Technical Solution {cmp_['abc']['near_share']:.0%}; {len([r for r in cmp_['rows'] if r['charges'] >= 150]) - 1} other DCPS sellers between {cmp_['others_min']:.0%} and {cmp_['others_max']:.0%}."></picture><figcaption>Card merchant names as the bank reports them. <a href="data/dc-card-limits.json">Counts by seller</a>.</figcaption></figure>
 <p>The same company appears in purchase-order records as ABC Technical Solutions Inc, where the site already flagged {len(a['purchase_order_groups'])} pairs or trios of orders each just under $10,000, the amount up to which <a href="dc.html">DC rules let buyers skip competing quotes</a>: {len(ddot_po)} at the District Department of Transportation and {len(dcps_po)} at DCPS. Several other DCPS office sellers show order groups near $10,000 too (listed under Other sellers below); on cards, ABC stands out.</p>
-<p>What does it sell to schools? Its {apo['orders']} DCPS purchase orders in 2022–2025 ({millions(apo['total'])}) cite contract C16077 in {apo['contract_c16077_orders']} cases. The 2022–2023 order titles we read mostly describe custodial or cleaning supplies for individual schools, with some IT equipment. {apo['near_10k_orders']} of them fall between $9,800 and $9,999.99. The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied.</p>
+<p>What does it sell to schools? Its {apo['orders']} DCPS purchase orders in 2022–2025 ({millions(apo['total'])}) cite contract C16077 in {apo['contract_c16077_orders']} cases. That number appears in the order records only with this company: {cc['lines']} order lines from {long_date(datetime.fromisoformat(cc['first']).date())} on, {cc['dcps_lines']} of them at DCPS. We have not found its terms; it does not use the CW form of <a href="{e(cc['dcss_listing']['url'])}">DC Supply Schedule</a> contracts, where the company held an IT equipment contract that ended in 2019. The 2022–2023 order titles we read mostly describe custodial or cleaning supplies for individual schools, with some IT equipment. {apo['near_10k_orders']} of the {apo['orders']} orders fall between $9,800 and $9,999.99.</p>
+<p>The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder or school, so charges on one day may come from different schools buying separately. We have not seen an invoice or approval for any of these charges.</p>
 <details><summary>Largest same-day groups and purchase orders</summary><div class="connection"><table><thead><tr><th>Date</th><th>Charges</th><th>Total</th><th>Largest</th></tr></thead><tbody>{day_rows}</tbody></table></div><p class="small">All {sd['days']} days are listed in the <a href="data/dc-card-limits.json">data file</a>. Outside DCPS, the seller had {a['all_agencies']['charges'] - ad['charges']} card charges with {a['all_agencies']['agencies'] - 1} other agencies.</p><div class="connection"><table><thead><tr><th>Order date</th><th>Agency</th><th>Purchase orders</th></tr></thead><tbody>{po_rows}</tbody></table></div><p class="small"><a href="dc-review.html#purchases">Order groups and payment checks</a></p></details>
 <details><summary>Same-day groups by DCPS seller</summary><p>Days in 2022–2025 with two or more charges from one seller, each at or below $5,000, together above $5,000. Sellers with at least 150 DCPS charges; obvious variants of one name are combined.</p><div class="connection"><table><thead><tr><th>Seller</th><th>Days</th><th>Per 100 charges</th></tr></thead><tbody>{sd_rows}</tbody></table></div><p class="small">Schools buying from the same supplier on the same day would also produce these groups.</p></details>
