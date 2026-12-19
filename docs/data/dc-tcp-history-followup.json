@@ -243,5 +243,15 @@
     "DHS": "Department of Human Services.",
     "TCP": "The Community Partnership for the Prevention of Homelessness, a nonprofit services contractor.",
     "DCHA": "District of Columbia Housing Authority."
-  }
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "ODCA 2016 homeless-services audit, text of the published PDF",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf",
+      "confirms": "The four Permanent Supportive Housing duplicate-payment categories and amounts match (printed page 33, where the Auditor also says that in other cases TCP recovered the duplicate rent). The LRSP section says TCP caught those duplicate payments and the money was recovered (printed page 42).",
+      "wording_note": "On the self-managed services the Auditor's words are that DHS allowed TCP to manage itself for 10 services without written agreements, collecting approximately $1,763,058 in an administrative management fee (printed page 29). The separate finding that TCP did not consistently re-bid subcontracts (printed page 18) concerns its 58 subcontracts. The summary line above that the ten services 'were not competitively bid' should be read with that distinction.",
+      "page_note": "Printed page numbers come from a text extraction; the pdf_page values above are PDF page indexes and are not changed here."
+    }
+  ]
 }
