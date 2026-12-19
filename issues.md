@@ -22,3 +22,9 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - PPP: matching names/addresses plus forgiveness do not establish the same EIN or fraud. Recovery and repayment ledgers are not public in this file.
 - V630 Cas: repeated 1982 plate detections remain an outburst candidate; second epoch is near the detection limit, same telescope, unresolved neighbors possible, and first jacket records later water damage.
 - Shreds: reference-assisted placement recovered 28 strips, but the edge-only neighbor baseline failed 0/27. No unknown historical evidence recovered. Do not relabel this as a successful blind reconstruction.
+
+## Purchase cards near $5,000, 2026-12-19
+- Charges from $4,900 to $4,999.99 are 5.0 times the $4,000–$4,799.99 average. Heaping at a limit is expected when buyers spend up to approved amounts; it does not establish splitting.
+- ABC Technical Solution: 639 DCPS card charges, $1.71m, in 2022–2025; 123 same-day groups above $5,000 with each charge at or below it. The public layer has no cardholder or school, so these may be separate schools. No invoice, approval or audit finding has been located.
+- Bayne and MDM Office Systems have no card rows under those names. Their PASS order groups remain unresolved.
+- maps2.dcgis.dc.gov was unreachable from the sandbox shell; statistics were captured in a browser and transcribed. Rerun `--fetch` on a machine with direct access to confirm.
