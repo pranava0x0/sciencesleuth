@@ -1,0 +1,25 @@
+/* Shared navigation: the same destinations on every page. */
+header.site-header{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;background:var(--paper);min-height:65px}
+.site-header h1{font-size:24px}
+.site-menu{position:relative;margin:0;padding:0;border:0;color:var(--ink);font-size:15px}
+.site-menu>summary{display:flex;align-items:center;gap:9px;min-height:44px;padding:8px 12px;font:500 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;list-style:none;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+.site-menu>summary::-webkit-details-marker{display:none}
+.site-menu>summary:after{content:'⌄';font-size:18px;line-height:1}
+.site-menu[open]>summary:after{content:'×'}
+.site-menu nav{position:absolute;right:0;top:calc(100% + 8px);display:grid;gap:0;width:280px;max-width:calc(100vw - 40px);margin:0;padding:8px;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px #20282220;overflow:visible;font-size:16px}
+.site-menu nav a{padding:12px;min-height:48px;line-height:1.4;border-radius:4px}
+.site-menu nav a:hover,.site-menu nav a[aria-current=page]{background:#eaf0e9;color:var(--ink)}
+.site-menu nav a:last-child{border-top:1px solid var(--line);border-radius:0;margin-top:4px}
+.case .category{font-size:14px;margin:0 0 10px;line-height:1.4;color:var(--muted)}
+.case .category a{color:inherit;text-decoration:none}
+.case .category a:hover{text-decoration:underline}
+.case h2{font-size:clamp(28px,4vw,40px);line-height:1.16;margin-bottom:16px}
+.case>p{line-height:1.55}
+.case figure{margin:22px 0}
+.case figcaption{font-size:12px;line-height:1.4}
+.case summary{font-size:15px;min-height:44px;padding:7px 0}
+.case details{padding-top:10px;margin-top:16px}
+.case details p{line-height:1.55}
+.case button:focus-visible,button:focus-visible{outline:3px solid #843f22;outline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:700px){header.site-header{padding:9px 18px;min-height:62px}.site-header h1{font-size:23px}main.case{padding-top:22px}.case .category{font-size:13px}.case>p{font-size:16px}.case h2{font-size:30px}.case details{font-size:15px}.case figure img{max-height:70vh;object-fit:contain}footer{font-size:12px}}

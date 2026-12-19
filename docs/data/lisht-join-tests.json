@@ -1,0 +1,4243 @@
+{
+  "title": "Four authentic Lisht detached-to-main join hypotheses",
+  "status": "Exploratory verification, not confirmed historical recovery",
+  "question": "Do any of the four detached pieces photographed with Met09.180.537a directly join its main compound patch, with independent fiber or ink support compared with matched external Lisht material?",
+  "protocol": {
+    "created_utc": "2026-12-19T00:46:55.577975+00:00",
+    "question": "Do any of the four detached pieces photographed with Met09.180.537a directly join its main compound patch, with independent fiber or ink support compared with matched external Lisht material?",
+    "status": "Separate exploratory authentic-fragment case. Earlier Meketre outcomes and comparator measurements already seen; not a pristine independent validation.",
+    "source_hashes": {
+      "shred_lisht_two_test.py": "29aac95939b09e6362f32bc60a32a5a4d1ed23041bbcfac872a6530af831206b",
+      "shred_met_join.py": "ac809e076d8268ffe17df1d5eb5a0aeb930e755ec0a2dbf077f63848c708b9fb",
+      "shred_met_texture.py": "407aea5829fae04e524ac3c3d901511b9038b1924248f6d45a184c9afefabfe1",
+      "shred_met_native_texture.py": "3822a86c572b20bea17fb34e9f6e6283a2914b93b3f513441d602dedef472ab3"
+    },
+    "preparation_sha256": "0b6e27c6a4fc7c04530c06145f177321332f3bad47893441970c9aabb0ad1295",
+    "anchor": "inputs/photo0-patch0.png",
+    "anchor_sha256": "d3f55e4654039f350e7e80f09884fc51d287add40bc12a3fd154ae8fe531f23d",
+    "external_inputs": [
+      {
+        "file": "external-inputs/lisht9-00.png",
+        "sha256": "15fa0f76443ec170f447029b08621cd8a449c316f52b933d44dae8e21cf33a35",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-00.png",
+        "source_box": [
+          950,
+          176,
+          1181,
+          448
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          3166.666666666667,
+          586.808837772397
+        ]
+      },
+      {
+        "file": "external-inputs/lisht9-01.png",
+        "sha256": "ac511061d15288bc02e740267e0346574e70b515b9d80996036a9680206ecaa5",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-01.png",
+        "source_box": [
+          462,
+          566,
+          664,
+          741
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          1540.0,
+          1887.123607748184
+        ]
+      },
+      {
+        "file": "external-inputs/lisht9-02.png",
+        "sha256": "68adb439846344d0eca23df5749541e5276efc0b4521aca25c96b77663a074ba",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-02.png",
+        "source_box": [
+          341,
+          593,
+          414,
+          691
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          1136.6666666666667,
+          1977.1453995157383
+        ]
+      },
+      {
+        "file": "external-inputs/lisht9-03.png",
+        "sha256": "e6c3202a78b19e34c65d40b2459e3e5999c7dc147e07b3e98022ae9afcd79b4b",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-03.png",
+        "source_box": [
+          841,
+          506,
+          1180,
+          784
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          2803.3333333333335,
+          1687.0751815980627
+        ]
+      },
+      {
+        "file": "external-inputs/lisht9-04.png",
+        "sha256": "3643ea4e50d0435eef31b5a8a15f75019af002c89b1be9f648e5c85aeaec4d68",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-04.png",
+        "source_box": [
+          34,
+          566,
+          298,
+          763
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          113.33333333333334,
+          1887.123607748184
+        ]
+      },
+      {
+        "file": "external-inputs/lisht9-05.png",
+        "sha256": "132a59a7370cb4a9d01b87c7d587a8d67cca4b113e4b3893ae52f27f4c7508a0",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-05.png",
+        "source_box": [
+          679,
+          498,
+          808,
+          801
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          2263.3333333333335,
+          1660.40205811138
+        ]
+      },
+      {
+        "file": "external-inputs/lisht9-06.png",
+        "sha256": "387977dd97e18886157eeda345a5a3227a93bb01680057a86524314132583994",
+        "source": "native/546511-original-0.jpg",
+        "source_sha256": "0e02fa67746188a690b5a91e48774d5d6435e9fb845848db5ab30fcac842d101",
+        "frozen_pilot_mask": "inputs/decoy/lisht9-06.png",
+        "source_box": [
+          722,
+          104,
+          943,
+          320
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0002421307506053
+        ],
+        "output_to_native_xy_offset": [
+          2406.666666666667,
+          346.7507263922518
+        ]
+      },
+      {
+        "file": "external-inputs/lisht7-00.png",
+        "sha256": "d6b6759a983d96161e0c0110e6265b4cc2f3134ec0afa2511d2290d874bbbbd1",
+        "source": "native/546512-original-0.jpg",
+        "source_sha256": "6483a132e7210d1f3ad4b8a583431efa395a47b2726a16f05ed69f0206412418",
+        "frozen_pilot_mask": "inputs/decoy/lisht7-00.png",
+        "source_box": [
+          315,
+          893,
+          426,
+          1005
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0000563965568419
+        ],
+        "output_to_native_xy_offset": [
+          885.1000834028357,
+          2509.3300281982783
+        ]
+      },
+      {
+        "file": "external-inputs/lisht7-01.png",
+        "sha256": "620f3ac82a6e8936abe14829eb8cffb0343cc6f07477695841d77c682e61031e",
+        "source": "native/546512-original-0.jpg",
+        "source_sha256": "6483a132e7210d1f3ad4b8a583431efa395a47b2726a16f05ed69f0206412418",
+        "frozen_pilot_mask": "inputs/decoy/lisht7-01.png",
+        "source_box": [
+          57,
+          406,
+          289,
+          779
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0000563965568419
+        ],
+        "output_to_native_xy_offset": [
+          160.16096747289407,
+          1140.8600281982785
+        ]
+      },
+      {
+        "file": "external-inputs/lisht7-03.png",
+        "sha256": "4fc2b934da1eec989a83cc1d38f119b30d007e3137df7bc54c27b07bdf931429",
+        "source": "native/546512-original-0.jpg",
+        "source_sha256": "6483a132e7210d1f3ad4b8a583431efa395a47b2726a16f05ed69f0206412418",
+        "frozen_pilot_mask": "inputs/decoy/lisht7-03.png",
+        "source_box": [
+          345,
+          437,
+          660,
+          739
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0000563965568419
+        ],
+        "output_to_native_xy_offset": [
+          969.3953294412009,
+          1227.9700281982784
+        ]
+      },
+      {
+        "file": "external-inputs/lisht7-04.png",
+        "sha256": "2336b6a9f631f16284664e943342c2693fb2c5df5e4f8d87e614ec3b118a3e89",
+        "source": "native/546512-original-0.jpg",
+        "source_sha256": "6483a132e7210d1f3ad4b8a583431efa395a47b2726a16f05ed69f0206412418",
+        "frozen_pilot_mask": "inputs/decoy/lisht7-04.png",
+        "source_box": [
+          523,
+          892,
+          704,
+          1147
+        ],
+        "output_to_native_xy_coefficient": [
+          1.0,
+          1.0000563965568419
+        ],
+        "output_to_native_xy_offset": [
+          1469.5471226021684,
+          2506.5200281982784
+        ]
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch1.png",
+        "partner_sha256": "3ae7923532c8f9d8768e818fe818d93599c7672b2187a2c507d76fa81883e4fb",
+        "comparisons": [
+          {
+            "file": "external-inputs/lisht9-03.png",
+            "scale": 1.4872627768471294,
+            "log_area_distance": 0.7938747359397805
+          },
+          {
+            "file": "external-inputs/lisht7-03.png",
+            "scale": 1.7357856506765477,
+            "log_area_distance": 1.1029202710042767
+          },
+          {
+            "file": "external-inputs/lisht9-00.png",
+            "scale": 1.8346610433341546,
+            "log_area_distance": 1.2137194938301572
+          },
+          {
+            "file": "external-inputs/lisht7-01.png",
+            "scale": 1.893957327701822,
+            "log_area_distance": 1.2773369285152132
+          },
+          {
+            "file": "external-inputs/lisht9-06.png",
+            "scale": 1.8981978564455628,
+            "log_area_distance": 1.281809878914499
+          }
+        ],
+        "eligible_comparison_count": 5
+      },
+      {
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch2.png",
+        "partner_sha256": "fe356ffa435280b8b0d3278a2bc98edfaafd753474c67506fa307f5eedb56f84",
+        "comparisons": [
+          {
+            "file": "external-inputs/lisht9-03.png",
+            "scale": 1.06984431347397,
+            "log_area_distance": 0.13502627292251804
+          },
+          {
+            "file": "external-inputs/lisht7-03.png",
+            "scale": 1.2486162073677018,
+            "log_area_distance": 0.4440718079870143
+          },
+          {
+            "file": "external-inputs/lisht9-00.png",
+            "scale": 1.3197410134369385,
+            "log_area_distance": 0.5548710308128947
+          },
+          {
+            "file": "external-inputs/lisht7-01.png",
+            "scale": 1.3623950713670154,
+            "log_area_distance": 0.6184884654979508
+          },
+          {
+            "file": "external-inputs/lisht9-06.png",
+            "scale": 1.365445443926081,
+            "log_area_distance": 0.6229614158972366
+          }
+        ],
+        "eligible_comparison_count": 9
+      },
+      {
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch3.png",
+        "partner_sha256": "f1b4d62adc99434f53cdbb6a36b239871ad59113c9fef621266f00ac782972ea",
+        "comparisons": [
+          {
+            "file": "external-inputs/lisht9-06.png",
+            "scale": 0.975714120718144,
+            "log_area_distance": 0.049171289151111935
+          },
+          {
+            "file": "external-inputs/lisht7-01.png",
+            "scale": 0.9735343986409487,
+            "log_area_distance": 0.05364423955039754
+          },
+          {
+            "file": "external-inputs/lisht9-04.png",
+            "scale": 1.0385681842159893,
+            "log_area_distance": 0.07568603724335257
+          },
+          {
+            "file": "external-inputs/lisht9-00.png",
+            "scale": 0.9430548457496661,
+            "log_area_distance": 0.11726167423545387
+          },
+          {
+            "file": "external-inputs/lisht7-03.png",
+            "scale": 0.8922307883522834,
+            "log_area_distance": 0.2280608970613342
+          }
+        ],
+        "eligible_comparison_count": 9
+      },
+      {
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch4.png",
+        "partner_sha256": "e6da6b3cca75610bae99a86eb9753e0de7bd12e26586ea08bc47f69614a553d4",
+        "comparisons": [
+          {
+            "file": "external-inputs/lisht9-05.png",
+            "scale": 1.0106916062454812,
+            "log_area_distance": 0.021269710343642906
+          },
+          {
+            "file": "external-inputs/lisht9-04.png",
+            "scale": 0.9218191488983065,
+            "log_area_distance": 0.16281245107031353
+          },
+          {
+            "file": "external-inputs/lisht9-06.png",
+            "scale": 0.8660307276863448,
+            "log_area_distance": 0.287669777464778
+          },
+          {
+            "file": "external-inputs/lisht9-01.png",
+            "scale": 1.1548687542757452,
+            "log_area_distance": 0.2879734097107689
+          },
+          {
+            "file": "external-inputs/lisht7-01.png",
+            "scale": 0.8640960356934914,
+            "log_area_distance": 0.29214272786406376
+          }
+        ],
+        "eligible_comparison_count": 9
+      }
+    ],
+    "protocol": {
+      "geometry_grid_native_pixels_per_unit": 3.0,
+      "search": "Native crops padded transparently bottom/right to multiples of3 before downsampling. Unchanged pilot silhouette method: quarter turns\u00b15degrees, all translations, tolerance1.25gridpx, overlap\u22640.5%small area; save top40poses before texture.",
+      "selection": "Evaluate all four detached-to-main pairs, not only strongest target. For each, five closest eligible external areas chosen before scores; scales0.5\u20132.",
+      "texture": "Transfer each saved best pose analytically to native source crops; no texture pose fitting. Both physical-band and finer-native-band variants retained. Physical supports/depth scale3, support bins remain geometry-grid units.",
+      "calibration": "Known main a/b patches on both photographed faces calibrate reflected registration; not discoveries or held-out join truth."
+    },
+    "limitations": [
+      "a-verso omits detached pieces, so proposed joins cannot receive full reverse-face corroboration.",
+      "Compound patches are not separated into invented physical fragments.",
+      "Native-source segmentation is approximate, and comparison masks were fixed in the earlier1200px pilot.",
+      "Comparison photographic scale and fiber pitch are not physically calibrated; area matching only.",
+      "No reference catalog pairwise placements or historical language interpretation enters the solver.",
+      "Limited catalog searching does not establish that possible joins are unknown to scholars."
+    ]
+  },
+  "assessment_sha256": "95ed84fb84f5b33075493527df5acd4e247a5a15f40427c1a234d172afdf3718",
+  "all_geometry_proposals_sha256": "e3147ec58b31ee4aa4d15edcaa7b7f810cfc170a53e838ddc2187852ac255061",
+  "source_patch_provenance": [
+    {
+      "photo": "native/546510-original-0.jpg",
+      "sha256": "0ee9df201cad72cae64c8aeffcc0456f128ea7416bbbf5e67b89b0e110b55d5f",
+      "source_image_index": 0,
+      "components": [
+        {
+          "label": 30,
+          "area": 2008955,
+          "box": [
+            48,
+            106,
+            1594,
+            2723
+          ],
+          "file": "inputs/photo0-patch0.png",
+          "sha256": "d3f55e4654039f350e7e80f09884fc51d287add40bc12a3fd154ae8fe531f23d"
+        },
+        {
+          "label": 27,
+          "area": 1211915,
+          "box": [
+            1545,
+            100,
+            2785,
+            2579
+          ],
+          "file": "inputs/photo0-patch1.png",
+          "sha256": "3ae7923532c8f9d8768e818fe818d93599c7672b2187a2c507d76fa81883e4fb"
+        },
+        {
+          "label": 216,
+          "area": 655034,
+          "box": [
+            1191,
+            2442,
+            1940,
+            3432
+          ],
+          "file": "inputs/photo0-patch2.png",
+          "sha256": "fe356ffa435280b8b0d3278a2bc98edfaafd753474c67506fa307f5eedb56f84"
+        },
+        {
+          "label": 218,
+          "area": 331739,
+          "box": [
+            2020,
+            2758,
+            2704,
+            3341
+          ],
+          "file": "inputs/photo0-patch3.png",
+          "sha256": "f1b4d62adc99434f53cdbb6a36b239871ad59113c9fef621266f00ac782972ea"
+        },
+        {
+          "label": 214,
+          "area": 259770,
+          "box": [
+            153,
+            2345,
+            625,
+            3449
+          ],
+          "file": "inputs/photo0-patch4.png",
+          "sha256": "e6da6b3cca75610bae99a86eb9753e0de7bd12e26586ea08bc47f69614a553d4"
+        }
+      ]
+    },
+    {
+      "photo": "native/546510-original-1.jpg",
+      "sha256": "b27e7f59e3f99b566d0239ad3d0e5daa4700132a4f4adebb3aa904d03ceef749",
+      "source_image_index": 1,
+      "components": [
+        {
+          "label": 168,
+          "area": 1998899,
+          "box": [
+            902,
+            1343,
+            3512,
+            2886
+          ],
+          "file": "inputs/photo1-patch0.png",
+          "sha256": "78809feaafc77c408962678c205396a7947fa35b0ee5525ea128401d673a3a41"
+        }
+      ]
+    },
+    {
+      "photo": "native/546510-original-2.jpg",
+      "sha256": "e86504445e354fd15089ec697d34543fe31362c3a499c656c1fd465f11029526",
+      "source_image_index": 2,
+      "components": [
+        {
+          "label": 16,
+          "area": 6655525,
+          "box": [
+            137,
+            133,
+            2952,
+            3898
+          ],
+          "file": "inputs/photo2-patch0.png",
+          "sha256": "fb84fd6af6d80f1ecef68c157512c57ca28b1ea388e60955a7cc45af51ed56a8"
+        }
+      ]
+    },
+    {
+      "photo": "native/546510-original-3.jpg",
+      "sha256": "e2659a8e0481196fc17b55c272ee4c9523013d246f9b2d98b298c7d710a16092",
+      "source_image_index": 3,
+      "components": [
+        {
+          "label": 35,
+          "area": 6617852,
+          "box": [
+            152,
+            96,
+            2957,
+            3819
+          ],
+          "file": "inputs/photo3-patch0.png",
+          "sha256": "ef08156f61cf2909c40c26f6f09749f4461c7cec773a088c56bedcca7cf3a719"
+        }
+      ]
+    }
+  ],
+  "known_same_object_controls": [
+    {
+      "initial_rotation_degrees": 90,
+      "matrix_row_xy": [
+        [
+          0.008249845540388384,
+          0.9995964787113288
+        ],
+        [
+          -0.9995964787113287,
+          0.008249845540388302
+        ]
+      ],
+      "translation_xy": [
+        2919.4489980237404,
+        -11.734463674965905
+      ],
+      "mean_outline_error_native_px": 4.435892870450936,
+      "p90_outline_error_native_px": 6.753932496564756,
+      "scale": 0.9996305218447106,
+      "recto_photo_index": 0,
+      "verso_photo_index": 1,
+      "role": "Known same physical main patch on both photographed faces; calibration only, not an inter-fragment discovery.",
+      "reflection": "Verso x coordinate -> image_width\u22121\u2212x, followed by fitted proper similarity transform.",
+      "mean_error_fraction_recto_width": 0.0028860721343207133
+    },
+    {
+      "initial_rotation_degrees": 180,
+      "matrix_row_xy": [
+        [
+          -1.000987562533269,
+          0.00269939384655421
+        ],
+        [
+          -0.0026993938465538006,
+          -1.0009875625332694
+        ]
+      ],
+      "translation_xy": [
+        3041.5589410828875,
+        3996.5899731993304
+      ],
+      "mean_outline_error_native_px": 7.4942846717007106,
+      "p90_outline_error_native_px": 13.565206281161876,
+      "scale": 1.0009912022957217,
+      "recto_photo_index": 2,
+      "verso_photo_index": 3,
+      "role": "Known same physical main patch on both photographed faces; calibration only, not an inter-fragment discovery.",
+      "reflection": "Verso x coordinate -> image_width\u22121\u2212x, followed by fitted proper similarity transform.",
+      "mean_error_fraction_recto_width": 0.0026670052212458043
+    }
+  ],
+  "digital_measurement_controls": {
+    "created_utc": "2026-12-19T00:52:14.004796+00:00",
+    "freeze_sha256": "89fdb608f3c57db1c2d261f335ca8c7b027972d42a49c5358b16b55f51e04f39",
+    "records": [
+      {
+        "file": "control-component0.png",
+        "split_axis": 0,
+        "variants": {
+          "physical-scale-matched": {
+            "aligned": {
+              "contact_outline_pixels": 174,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 42,
+                  "transverse_span_pixels": 55,
+                  "std_a": 0.0914841832434645,
+                  "std_b": 0.15253655220324253,
+                  "correlation": 0.5330672732135859,
+                  "phase_shift_null_median": -0.11392628484816474,
+                  "phase_shift_null_95": 0.10385186515757916,
+                  "phase_shift_null_count": 23
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.5330672732135859,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 56,
+                  "correlation": 0.4013741903038063,
+                  "mean_ink_a": 0.017857142857142856,
+                  "mean_ink_b": 0.008928571428571428
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 174,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 17,
+                  "transverse_span_pixels": 31,
+                  "std_a": 0.10420907088222492,
+                  "std_b": 0.19041879083969934,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 36,
+                  "correlation": -0.047345003526421695,
+                  "mean_ink_a": 0.023148148148148147,
+                  "mean_ink_b": 0.013888888888888888
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          },
+          "native-fine-band": {
+            "aligned": {
+              "contact_outline_pixels": 174,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 42,
+                  "transverse_span_pixels": 55,
+                  "std_a": 0.10957502061666327,
+                  "std_b": 0.13214219856407589,
+                  "correlation": 0.36487435366634335,
+                  "phase_shift_null_median": -0.07130653912886498,
+                  "phase_shift_null_95": 0.14567732988744636,
+                  "phase_shift_null_count": 23
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.36487435366634335,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 56,
+                  "correlation": 0.4013741903038063,
+                  "mean_ink_a": 0.017857142857142856,
+                  "mean_ink_b": 0.008928571428571428
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 174,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 17,
+                  "transverse_span_pixels": 31,
+                  "std_a": 0.14345218440653493,
+                  "std_b": 0.15242461920647477,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 36,
+                  "correlation": -0.047345003526421695,
+                  "mean_ink_a": 0.023148148148148147,
+                  "mean_ink_b": 0.013888888888888888
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      },
+      {
+        "file": "control-component0.png",
+        "split_axis": 1,
+        "variants": {
+          "physical-scale-matched": {
+            "aligned": {
+              "contact_outline_pixels": 946,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 160,
+                  "transverse_span_pixels": 318,
+                  "std_a": 0.1322575537962118,
+                  "std_b": 0.09408027632567761,
+                  "correlation": 0.3557278059743713,
+                  "phase_shift_null_median": -0.0016484981924643218,
+                  "phase_shift_null_95": 0.18467967137103994,
+                  "phase_shift_null_count": 141
+                }
+              ],
+              "fiber_combined_correlation": 0.3557278059743713,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 302,
+                  "correlation": 0.6941612852964586,
+                  "mean_ink_a": 0.13189845474613685,
+                  "mean_ink_b": 0.1467991169977925
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 946,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 105,
+                  "transverse_span_pixels": 297,
+                  "std_a": 0.1387284323812986,
+                  "std_b": 0.09693785434746534,
+                  "correlation": 0.3132655580833971,
+                  "phase_shift_null_median": -0.026667859139655737,
+                  "phase_shift_null_95": 0.16964951328543681,
+                  "phase_shift_null_count": 86
+                }
+              ],
+              "fiber_combined_correlation": 0.3132655580833971,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 272,
+                  "correlation": 0.17649618890836238,
+                  "mean_ink_a": 0.14644607843137256,
+                  "mean_ink_b": 0.15808823529411764
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          },
+          "native-fine-band": {
+            "aligned": {
+              "contact_outline_pixels": 946,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 160,
+                  "transverse_span_pixels": 318,
+                  "std_a": 0.08550124213478358,
+                  "std_b": 0.07230909064739444,
+                  "correlation": 0.01682671904185427,
+                  "phase_shift_null_median": -0.005670110758209086,
+                  "phase_shift_null_95": 0.15150085777493655,
+                  "phase_shift_null_count": 141
+                }
+              ],
+              "fiber_combined_correlation": 0.01682671904185427,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 302,
+                  "correlation": 0.6941612852964586,
+                  "mean_ink_a": 0.13189845474613685,
+                  "mean_ink_b": 0.1467991169977925
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 946,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 105,
+                  "transverse_span_pixels": 297,
+                  "std_a": 0.09915082975563973,
+                  "std_b": 0.06623202291159522,
+                  "correlation": -0.11583612156032463,
+                  "phase_shift_null_median": -0.00716626842433901,
+                  "phase_shift_null_95": 0.15138806984182177,
+                  "phase_shift_null_count": 86
+                }
+              ],
+              "fiber_combined_correlation": -0.11583612156032463,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 272,
+                  "correlation": 0.17649618890836238,
+                  "mean_ink_a": 0.14644607843137256,
+                  "mean_ink_b": 0.15808823529411764
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      },
+      {
+        "file": "control-component4.png",
+        "split_axis": 0,
+        "variants": {
+          "physical-scale-matched": {
+            "aligned": {
+              "contact_outline_pixels": 606,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 117,
+                  "transverse_span_pixels": 177,
+                  "std_a": 0.06600186969104561,
+                  "std_b": 0.0620254211644856,
+                  "correlation": 0.53995049100575,
+                  "phase_shift_null_median": -0.011567349175302836,
+                  "phase_shift_null_95": 0.1998757522952717,
+                  "phase_shift_null_count": 98
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.53995049100575,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 188,
+                  "correlation": 0.23077036025567027,
+                  "mean_ink_a": 0.038120567375886524,
+                  "mean_ink_b": 0.04343971631205674
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 606,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 92,
+                  "transverse_span_pixels": 171,
+                  "std_a": 0.06889824631531388,
+                  "std_b": 0.06720660631023306,
+                  "correlation": 0.43512266184658693,
+                  "phase_shift_null_median": -0.018289831211233364,
+                  "phase_shift_null_95": 0.21737693338899314,
+                  "phase_shift_null_count": 73
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.43512266184658693,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 177,
+                  "correlation": -0.07456194841514012,
+                  "mean_ink_a": 0.04048964218455744,
+                  "mean_ink_b": 0.05555555555555556
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          },
+          "native-fine-band": {
+            "aligned": {
+              "contact_outline_pixels": 606,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 117,
+                  "transverse_span_pixels": 177,
+                  "std_a": 0.06008591196720779,
+                  "std_b": 0.06501031651853637,
+                  "correlation": 0.12832453275399677,
+                  "phase_shift_null_median": -0.005707680656268307,
+                  "phase_shift_null_95": 0.14479820947508135,
+                  "phase_shift_null_count": 98
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.12832453275399677,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 188,
+                  "correlation": 0.23077036025567027,
+                  "mean_ink_a": 0.038120567375886524,
+                  "mean_ink_b": 0.04343971631205674
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 606,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 92,
+                  "transverse_span_pixels": 171,
+                  "std_a": 0.05879613864913929,
+                  "std_b": 0.07073057960817249,
+                  "correlation": 0.15171834210836127,
+                  "phase_shift_null_median": -0.00480586520774629,
+                  "phase_shift_null_95": 0.131825208954087,
+                  "phase_shift_null_count": 73
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.15171834210836127,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 177,
+                  "correlation": -0.07456194841514012,
+                  "mean_ink_a": 0.04048964218455744,
+                  "mean_ink_b": 0.05555555555555556
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      },
+      {
+        "file": "control-component4.png",
+        "split_axis": 1,
+        "variants": {
+          "physical-scale-matched": {
+            "aligned": {
+              "contact_outline_pixels": 272,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 65,
+                  "transverse_span_pixels": 79,
+                  "std_a": 0.09559809564865067,
+                  "std_b": 0.0752947212429232,
+                  "correlation": 0.5414229489844682,
+                  "phase_shift_null_median": -0.02069264466784831,
+                  "phase_shift_null_95": 0.28935158491258917,
+                  "phase_shift_null_count": 46
+                }
+              ],
+              "fiber_combined_correlation": 0.5414229489844682,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 85,
+                  "correlation": -0.026346937457278775,
+                  "mean_ink_a": 0.013725490196078433,
+                  "mean_ink_b": 0.00980392156862745
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 272,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 53,
+                  "transverse_span_pixels": 69,
+                  "std_a": 0.09102660999253619,
+                  "std_b": 0.07649590439949062,
+                  "correlation": -0.22143949676759017,
+                  "phase_shift_null_median": 0.012732437119431218,
+                  "phase_shift_null_95": 0.2924473243889717,
+                  "phase_shift_null_count": 34
+                }
+              ],
+              "fiber_combined_correlation": -0.22143949676759017,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 66,
+                  "correlation": null,
+                  "mean_ink_a": 0.01767676767676768,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          },
+          "native-fine-band": {
+            "aligned": {
+              "contact_outline_pixels": 272,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 65,
+                  "transverse_span_pixels": 79,
+                  "std_a": 0.0882894537189486,
+                  "std_b": 0.09464329962910652,
+                  "correlation": 0.2439685410856418,
+                  "phase_shift_null_median": -0.012221017606831377,
+                  "phase_shift_null_95": 0.16785787648452283,
+                  "phase_shift_null_count": 46
+                }
+              ],
+              "fiber_combined_correlation": 0.2439685410856418,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 85,
+                  "correlation": -0.026346937457278775,
+                  "mean_ink_a": 0.013725490196078433,
+                  "mean_ink_b": 0.00980392156862745
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "displaced": {
+              "contact_outline_pixels": 272,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 53,
+                  "transverse_span_pixels": 69,
+                  "std_a": 0.09050404043925658,
+                  "std_b": 0.08740392040928376,
+                  "correlation": -0.21653231261325886,
+                  "phase_shift_null_median": -0.028618258362449158,
+                  "phase_shift_null_95": 0.26010144173516114,
+                  "phase_shift_null_count": 34
+                }
+              ],
+              "fiber_combined_correlation": -0.21653231261325884,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 66,
+                  "correlation": null,
+                  "mean_ink_a": 0.01767676767676768,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      }
+    ]
+  },
+  "results": [
+    {
+      "label": "P1",
+      "candidate": {
+        "target_index": 0,
+        "role": "target",
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch1.png",
+        "partner_scale": 1.0,
+        "saved_geometry_pose": {
+          "angle_degrees": 182.5,
+          "translation_xy": [
+            197,
+            405
+          ],
+          "contact_pixels": 150.99999999999997,
+          "overlap_pixels": 412.9999999999909,
+          "a_boundary_pixels": 3308,
+          "b_boundary_pixels": 4065,
+          "geometry_score": 0.04117787414291978
+        },
+        "native_pose": {
+          "angle_degrees": 182.5,
+          "translation_xy": [
+            591.5,
+            1215.5
+          ]
+        },
+        "variants": {
+          "physical-scale-matched": {
+            "contact_outline_pixels": 459,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 103,
+                "transverse_span_pixels": 356,
+                "std_a": 0.05667992311766726,
+                "std_b": 0.14213021309076393,
+                "correlation": 0.018316854446612654,
+                "phase_shift_null_median": -0.021718931618430456,
+                "phase_shift_null_95": 0.20313016781682075,
+                "phase_shift_null_count": 84
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 6,
+                "transverse_span_pixels": 10,
+                "std_a": 0.03209318548655594,
+                "std_b": 0.20267637408120767,
+                "correlation": null,
+                "phase_shift_null_median": null,
+                "phase_shift_null_95": null,
+                "phase_shift_null_count": 0
+              }
+            ],
+            "fiber_combined_correlation": 0.018316854446612654,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 132,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.026136363636363638
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 8,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.0625
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          },
+          "native-fine-band": {
+            "contact_outline_pixels": 459,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 103,
+                "transverse_span_pixels": 356,
+                "std_a": 0.0649668834426726,
+                "std_b": 0.1467083243220408,
+                "correlation": -0.08642323368591281,
+                "phase_shift_null_median": 0.006912166037944919,
+                "phase_shift_null_95": 0.1802038131680054,
+                "phase_shift_null_count": 84
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 6,
+                "transverse_span_pixels": 10,
+                "std_a": 0.06660125468073046,
+                "std_b": 0.11458703999039366,
+                "correlation": null,
+                "phase_shift_null_median": null,
+                "phase_shift_null_95": null,
+                "phase_shift_null_count": 0
+              }
+            ],
+            "fiber_combined_correlation": -0.0864232336859128,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 132,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.026136363636363638
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 8,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.0625
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "target_index": 0,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-03.png",
+          "partner_scale": 1.4872627768471294,
+          "saved_geometry_pose": {
+            "angle_degrees": 270.0,
+            "translation_xy": [
+              172,
+              -311
+            ],
+            "contact_pixels": 112.0,
+            "overlap_pixels": 551.9999999999841,
+            "a_boundary_pixels": 3262,
+            "b_boundary_pixels": 2476,
+            "geometry_score": 0.03940948178467019
+          },
+          "native_pose": {
+            "angle_degrees": 270.0,
+            "translation_xy": [
+              516.0,
+              -933.0
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 354,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 103,
+                  "transverse_span_pixels": 219,
+                  "std_a": 0.05272202885596668,
+                  "std_b": 0.08912044658054948,
+                  "correlation": 0.05227515453788692,
+                  "phase_shift_null_median": -0.0029315208453430976,
+                  "phase_shift_null_95": 0.19091330236328338,
+                  "phase_shift_null_count": 84
+                }
+              ],
+              "fiber_combined_correlation": 0.05227515453788693,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 114,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.014619883040935672
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 354,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 103,
+                  "transverse_span_pixels": 219,
+                  "std_a": 0.08296217190318138,
+                  "std_b": 0.07666465730498147,
+                  "correlation": -0.033129940162805196,
+                  "phase_shift_null_median": 0.010348638004995367,
+                  "phase_shift_null_95": 0.12762129296725228,
+                  "phase_shift_null_count": 84
+                }
+              ],
+              "fiber_combined_correlation": -0.033129940162805196,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 114,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.014619883040935672
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 0,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-03.png",
+          "partner_scale": 1.7357856506765477,
+          "saved_geometry_pose": {
+            "angle_degrees": 5.0,
+            "translation_xy": [
+              266,
+              310
+            ],
+            "contact_pixels": 114.99999999999999,
+            "overlap_pixels": 670.999999999987,
+            "a_boundary_pixels": 3363,
+            "b_boundary_pixels": 4185,
+            "geometry_score": 0.03065396629400662
+          },
+          "native_pose": {
+            "angle_degrees": 5.0,
+            "translation_xy": [
+              798.0,
+              930.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 388,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 12,
+                  "transverse_span_pixels": 41,
+                  "std_a": 0.05253459580193264,
+                  "std_b": 0.09847447224045937,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 22,
+                  "transverse_span_pixels": 73,
+                  "std_a": 0.07043283633642539,
+                  "std_b": 0.11913071833376808,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 16,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.056361607142857144
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 29,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.029885057471264367
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 388,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 12,
+                  "transverse_span_pixels": 41,
+                  "std_a": 0.049936568034651956,
+                  "std_b": 0.0996397067681003,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 22,
+                  "transverse_span_pixels": 73,
+                  "std_a": 0.05089598512546157,
+                  "std_b": 0.14613285159436518,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 16,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.056361607142857144
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 29,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.029885057471264367
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 0,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-00.png",
+          "partner_scale": 1.8346610433341546,
+          "saved_geometry_pose": {
+            "angle_degrees": -2.5,
+            "translation_xy": [
+              -324,
+              -432
+            ],
+            "contact_pixels": 163.99999999999994,
+            "overlap_pixels": 663.0000000000013,
+            "a_boundary_pixels": 3311,
+            "b_boundary_pixels": 2370,
+            "geometry_score": 0.05854503698098169
+          },
+          "native_pose": {
+            "angle_degrees": -2.5,
+            "translation_xy": [
+              -971.5,
+              -1295.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 523,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 124,
+                  "transverse_span_pixels": 326,
+                  "std_a": 0.051531821590851234,
+                  "std_b": 0.13380022777536552,
+                  "correlation": 0.017589239149506053,
+                  "phase_shift_null_median": -0.004719423071868628,
+                  "phase_shift_null_95": 0.1879823116905276,
+                  "phase_shift_null_count": 105
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 9,
+                  "transverse_span_pixels": 94,
+                  "std_a": 0.04328042331096664,
+                  "std_b": 0.09628492059857287,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.017589239149506053,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 148,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.034025096525096526
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 17,
+                  "correlation": null,
+                  "mean_ink_a": 0.058823529411764705,
+                  "mean_ink_b": 0.19362745098039214
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 523,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 124,
+                  "transverse_span_pixels": 326,
+                  "std_a": 0.06006359802378077,
+                  "std_b": 0.08892013251411812,
+                  "correlation": -0.033185273733239554,
+                  "phase_shift_null_median": 0.0017335080856855898,
+                  "phase_shift_null_95": 0.1439101742503733,
+                  "phase_shift_null_count": 105
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 9,
+                  "transverse_span_pixels": 94,
+                  "std_a": 0.05500841294379688,
+                  "std_b": 0.06989417658903622,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.033185273733239554,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 148,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.034025096525096526
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 17,
+                  "correlation": null,
+                  "mean_ink_a": 0.058823529411764705,
+                  "mean_ink_b": 0.19362745098039214
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 0,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-01.png",
+          "partner_scale": 1.893957327701822,
+          "saved_geometry_pose": {
+            "angle_degrees": 5.0,
+            "translation_xy": [
+              -426,
+              -215
+            ],
+            "contact_pixels": 119.0,
+            "overlap_pixels": 588.9999999999953,
+            "a_boundary_pixels": 3363,
+            "b_boundary_pixels": 2145,
+            "geometry_score": 0.04430674844462854
+          },
+          "native_pose": {
+            "angle_degrees": 5.0,
+            "translation_xy": [
+              -1278.0,
+              -644.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 394,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 56,
+                  "transverse_span_pixels": 185,
+                  "std_a": 0.03979643848964545,
+                  "std_b": 0.16011109891606484,
+                  "correlation": 0.21275792802055687,
+                  "phase_shift_null_median": -0.012755327641444868,
+                  "phase_shift_null_95": 0.25518983651074834,
+                  "phase_shift_null_count": 37
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 74,
+                  "std_a": 0.04255584830822979,
+                  "std_b": 0.11942930384474987,
+                  "correlation": 0.5954241393557397,
+                  "phase_shift_null_median": -0.023992060729097802,
+                  "phase_shift_null_95": 0.1616353188147726,
+                  "phase_shift_null_count": 19
+                }
+              ],
+              "fiber_combined_correlation": 0.36745277941137544,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 72,
+                  "correlation": -0.01808195007932085,
+                  "mean_ink_a": 0.0023148148148148147,
+                  "mean_ink_b": 0.016493055555555556
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 52,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.03685897435897435
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 394,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 56,
+                  "transverse_span_pixels": 185,
+                  "std_a": 0.03797962295928643,
+                  "std_b": 0.1302047091495508,
+                  "correlation": 0.05914377829975103,
+                  "phase_shift_null_median": 0.029353148818468143,
+                  "phase_shift_null_95": 0.20403113642776777,
+                  "phase_shift_null_count": 37
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 74,
+                  "std_a": 0.036614555904364805,
+                  "std_b": 0.09894219176239372,
+                  "correlation": 0.32495873242501966,
+                  "phase_shift_null_median": -0.0018960975747286508,
+                  "phase_shift_null_95": 0.2607002903087143,
+                  "phase_shift_null_count": 19
+                }
+              ],
+              "fiber_combined_correlation": 0.16660088741422133,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 72,
+                  "correlation": -0.01808195007932085,
+                  "mean_ink_a": 0.0023148148148148147,
+                  "mean_ink_b": 0.016493055555555556
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 52,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.03685897435897435
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 0,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-06.png",
+          "partner_scale": 1.8981978564455628,
+          "saved_geometry_pose": {
+            "angle_degrees": 180.0,
+            "translation_xy": [
+              257,
+              -32
+            ],
+            "contact_pixels": 126.0,
+            "overlap_pixels": 679.0000000000141,
+            "a_boundary_pixels": 3262,
+            "b_boundary_pixels": 2389,
+            "geometry_score": 0.045135732182754316
+          },
+          "native_pose": {
+            "angle_degrees": 180.0,
+            "translation_xy": [
+              771.0,
+              -96.0
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 391,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 88,
+                  "transverse_span_pixels": 315,
+                  "std_a": 0.05310851257980885,
+                  "std_b": 0.14222052976536126,
+                  "correlation": -0.06130839034693528,
+                  "phase_shift_null_median": -0.016876050084437145,
+                  "phase_shift_null_95": 0.1955868634406889,
+                  "phase_shift_null_count": 69
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 29,
+                  "transverse_span_pixels": 52,
+                  "std_a": 0.05181200311266101,
+                  "std_b": 0.10067202343325495,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.061308390346935276,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 99,
+                  "correlation": null,
+                  "mean_ink_a": 0.023569023569023566,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 34,
+                  "correlation": null,
+                  "mean_ink_a": 0.03186274509803922,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 391,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 88,
+                  "transverse_span_pixels": 315,
+                  "std_a": 0.07751688317365052,
+                  "std_b": 0.11258734309275337,
+                  "correlation": -0.03583592105208567,
+                  "phase_shift_null_median": -0.03357774769928959,
+                  "phase_shift_null_95": 0.1784160227099462,
+                  "phase_shift_null_count": 69
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 29,
+                  "transverse_span_pixels": 52,
+                  "std_a": 0.03629087035456683,
+                  "std_b": 0.10382943485965392,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.03583592105208567,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 99,
+                  "correlation": null,
+                  "mean_ink_a": 0.023569023569023566,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 34,
+                  "correlation": null,
+                  "mean_ink_a": 0.03186274509803922,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "candidate": {
+        "target_index": 1,
+        "role": "target",
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch2.png",
+        "partner_scale": 1.0,
+        "saved_geometry_pose": {
+          "angle_degrees": 182.5,
+          "translation_xy": [
+            50,
+            -36
+          ],
+          "contact_pixels": 141.0,
+          "overlap_pixels": 347.0000000000038,
+          "a_boundary_pixels": 3308,
+          "b_boundary_pixels": 1315,
+          "geometry_score": 0.06760417009773252
+        },
+        "native_pose": {
+          "angle_degrees": 182.5,
+          "translation_xy": [
+            150.5,
+            -107.5
+          ]
+        },
+        "variants": {
+          "physical-scale-matched": {
+            "contact_outline_pixels": 504,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 140,
+                "transverse_span_pixels": 284,
+                "std_a": 0.06921630315732907,
+                "std_b": 0.0878026632121668,
+                "correlation": 0.17542955085491815,
+                "phase_shift_null_median": 0.008793331579855049,
+                "phase_shift_null_95": 0.16018763706343148,
+                "phase_shift_null_count": 121
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 8,
+                "transverse_span_pixels": 19,
+                "std_a": 0.038015430925046834,
+                "std_b": 0.05440991013224621,
+                "correlation": null,
+                "phase_shift_null_median": null,
+                "phase_shift_null_95": null,
+                "phase_shift_null_count": 0
+              }
+            ],
+            "fiber_combined_correlation": 0.17542955085491815,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 163,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.0020449897750511245
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 8,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.0
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          },
+          "native-fine-band": {
+            "contact_outline_pixels": 504,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 140,
+                "transverse_span_pixels": 284,
+                "std_a": 0.08095448789220765,
+                "std_b": 0.0981416007715987,
+                "correlation": 0.06610812438936485,
+                "phase_shift_null_median": -0.003336741830489059,
+                "phase_shift_null_95": 0.16961739911228912,
+                "phase_shift_null_count": 121
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 8,
+                "transverse_span_pixels": 19,
+                "std_a": 0.09025727590690258,
+                "std_b": 0.1042699165562014,
+                "correlation": null,
+                "phase_shift_null_median": null,
+                "phase_shift_null_95": null,
+                "phase_shift_null_count": 0
+              }
+            ],
+            "fiber_combined_correlation": 0.06610812438936485,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 163,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.0020449897750511245
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 8,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.0
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "target_index": 1,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-03.png",
+          "partner_scale": 1.06984431347397,
+          "saved_geometry_pose": {
+            "angle_degrees": 267.5,
+            "translation_xy": [
+              -38,
+              -328
+            ],
+            "contact_pixels": 113.0,
+            "overlap_pixels": 291.0,
+            "a_boundary_pixels": 3311,
+            "b_boundary_pixels": 1736,
+            "geometry_score": 0.047132881633968116
+          },
+          "native_pose": {
+            "angle_degrees": 267.5,
+            "translation_xy": [
+              -113.5,
+              -983.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 349,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 3,
+                  "transverse_span_pixels": 2,
+                  "std_a": 0.02645942138431138,
+                  "std_b": 0.04167795894601038,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 84,
+                  "transverse_span_pixels": 305,
+                  "std_a": 0.051145322684291804,
+                  "std_b": 0.0982956186671308,
+                  "correlation": 0.2648548547693205,
+                  "phase_shift_null_median": -0.004068787647792779,
+                  "phase_shift_null_95": 0.18946961116838562,
+                  "phase_shift_null_count": 65
+                }
+              ],
+              "fiber_combined_correlation": 0.2648548547693205,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 7,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.023809523809523808
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 102,
+                  "correlation": -0.025436381993079234,
+                  "mean_ink_a": 0.014705882352941176,
+                  "mean_ink_b": 0.027982026143790847
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 349,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 3,
+                  "transverse_span_pixels": 2,
+                  "std_a": 0.061753787639159056,
+                  "std_b": 0.0024061634999030367,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 84,
+                  "transverse_span_pixels": 305,
+                  "std_a": 0.07167887597991006,
+                  "std_b": 0.085628274015568,
+                  "correlation": 0.3221912921707836,
+                  "phase_shift_null_median": -0.0034405398477932304,
+                  "phase_shift_null_95": 0.14215754025342664,
+                  "phase_shift_null_count": 65
+                }
+              ],
+              "fiber_combined_correlation": 0.3221912921707836,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 7,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.023809523809523808
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 102,
+                  "correlation": -0.025436381993079234,
+                  "mean_ink_a": 0.014705882352941176,
+                  "mean_ink_b": 0.027982026143790847
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 1,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-03.png",
+          "partner_scale": 1.2486162073677018,
+          "saved_geometry_pose": {
+            "angle_degrees": 265.0,
+            "translation_xy": [
+              -522,
+              -495
+            ],
+            "contact_pixels": 97.99999999999996,
+            "overlap_pixels": 318.99999999999557,
+            "a_boundary_pixels": 3361,
+            "b_boundary_pixels": 2864,
+            "geometry_score": 0.03158677687676347
+          },
+          "native_pose": {
+            "angle_degrees": 265.0,
+            "translation_xy": [
+              -1565.5,
+              -1485.0
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 297,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 13,
+                  "transverse_span_pixels": 34,
+                  "std_a": 0.0802836733010977,
+                  "std_b": 0.11819206815508279,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 46,
+                  "transverse_span_pixels": 203,
+                  "std_a": 0.033951922815716205,
+                  "std_b": 0.09282396830574081,
+                  "correlation": -0.014506080718152752,
+                  "phase_shift_null_median": -0.013652400575992676,
+                  "phase_shift_null_95": 0.21346503035464143,
+                  "phase_shift_null_count": 27
+                }
+              ],
+              "fiber_combined_correlation": -0.01450608071815275,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 20,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.016666666666666666
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 55,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.02462121212121212
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 297,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 13,
+                  "transverse_span_pixels": 34,
+                  "std_a": 0.08341400347159574,
+                  "std_b": 0.1189499450734831,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 46,
+                  "transverse_span_pixels": 203,
+                  "std_a": 0.04668673856761358,
+                  "std_b": 0.09482765096064917,
+                  "correlation": -0.13530250666123514,
+                  "phase_shift_null_median": -0.004068390763410478,
+                  "phase_shift_null_95": 0.25291527103862155,
+                  "phase_shift_null_count": 27
+                }
+              ],
+              "fiber_combined_correlation": -0.13530250666123514,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 20,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.016666666666666666
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 55,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.02462121212121212
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 1,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-00.png",
+          "partner_scale": 1.3197410134369385,
+          "saved_geometry_pose": {
+            "angle_degrees": 177.5,
+            "translation_xy": [
+              112,
+              -25
+            ],
+            "contact_pixels": 118.0,
+            "overlap_pixels": 316.99999999999835,
+            "a_boundary_pixels": 3311,
+            "b_boundary_pixels": 1647,
+            "geometry_score": 0.05053073523107518
+          },
+          "native_pose": {
+            "angle_degrees": 177.5,
+            "translation_xy": [
+              336.5,
+              -74.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 328,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 79,
+                  "transverse_span_pixels": 192,
+                  "std_a": 0.04396245455551871,
+                  "std_b": 0.11467939057619299,
+                  "correlation": -0.06974648960515764,
+                  "phase_shift_null_median": 0.045325474752305715,
+                  "phase_shift_null_95": 0.2884122879015736,
+                  "phase_shift_null_count": 60
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.06974648960515764,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 101,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.03358085808580858
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 328,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 79,
+                  "transverse_span_pixels": 192,
+                  "std_a": 0.05540351457632075,
+                  "std_b": 0.12157158917007271,
+                  "correlation": 0.13610037033812397,
+                  "phase_shift_null_median": 0.0027961649535378774,
+                  "phase_shift_null_95": 0.2077332897250012,
+                  "phase_shift_null_count": 60
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.13610037033812397,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 101,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.03358085808580858
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 0,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 1,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-01.png",
+          "partner_scale": 1.3623950713670154,
+          "saved_geometry_pose": {
+            "angle_degrees": 90.0,
+            "translation_xy": [
+              169,
+              -149
+            ],
+            "contact_pixels": 83.00000000000001,
+            "overlap_pixels": 351.99999999999045,
+            "a_boundary_pixels": 3262,
+            "b_boundary_pixels": 1542,
+            "geometry_score": 0.03700785613676952
+          },
+          "native_pose": {
+            "angle_degrees": 90.0,
+            "translation_xy": [
+              507.0,
+              -447.0
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 254,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 51,
+                  "transverse_span_pixels": 178,
+                  "std_a": 0.08076833455212043,
+                  "std_b": 0.1785027328888257,
+                  "correlation": 0.0037110304194475515,
+                  "phase_shift_null_median": -0.015743172372915833,
+                  "phase_shift_null_95": 0.27567020387750824,
+                  "phase_shift_null_count": 32
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 31,
+                  "transverse_span_pixels": 77,
+                  "std_a": 0.060842653275007944,
+                  "std_b": 0.11117736946531089,
+                  "correlation": -0.19035488433003092,
+                  "phase_shift_null_median": -0.09869946740724056,
+                  "phase_shift_null_95": 0.3719739089194388,
+                  "phase_shift_null_count": 12
+                }
+              ],
+              "fiber_combined_correlation": -0.06965535198584309,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 52,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 33,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 254,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 51,
+                  "transverse_span_pixels": 178,
+                  "std_a": 0.08227952936184231,
+                  "std_b": 0.13059004111848793,
+                  "correlation": -0.20348288247044366,
+                  "phase_shift_null_median": 0.02441997575425457,
+                  "phase_shift_null_95": 0.17252158887888086,
+                  "phase_shift_null_count": 32
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 31,
+                  "transverse_span_pixels": 77,
+                  "std_a": 0.07009566939814084,
+                  "std_b": 0.08265339429184176,
+                  "correlation": 0.3367469230075492,
+                  "phase_shift_null_median": -0.017259308449502252,
+                  "phase_shift_null_95": 0.3129346342737137,
+                  "phase_shift_null_count": 12
+                }
+              ],
+              "fiber_combined_correlation": 0.00075033667367559,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 52,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 33,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 1,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-06.png",
+          "partner_scale": 1.365445443926081,
+          "saved_geometry_pose": {
+            "angle_degrees": 182.5,
+            "translation_xy": [
+              119,
+              -140
+            ],
+            "contact_pixels": 119.00000000000004,
+            "overlap_pixels": 256.9999999999966,
+            "a_boundary_pixels": 3308,
+            "b_boundary_pixels": 1683,
+            "geometry_score": 0.05043385354577667
+          },
+          "native_pose": {
+            "angle_degrees": 182.5,
+            "translation_xy": [
+              357.5,
+              -419.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 416,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 106,
+                  "transverse_span_pixels": 287,
+                  "std_a": 0.05236334641864385,
+                  "std_b": 0.1147128052181253,
+                  "correlation": 0.0986837016772916,
+                  "phase_shift_null_median": -0.019361802121676718,
+                  "phase_shift_null_95": 0.18417860786102713,
+                  "phase_shift_null_count": 87
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.0986837016772916,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 124,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.017809139784946238
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 4,
+                  "correlation": null,
+                  "mean_ink_a": 0.6125,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 416,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 106,
+                  "transverse_span_pixels": 287,
+                  "std_a": 0.06890861335085306,
+                  "std_b": 0.09476583873319222,
+                  "correlation": 0.0326625285296534,
+                  "phase_shift_null_median": -0.02103413766167598,
+                  "phase_shift_null_95": 0.2150369121900697,
+                  "phase_shift_null_count": 87
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 0,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.0326625285296534,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 124,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.017809139784946238
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 4,
+                  "correlation": null,
+                  "mean_ink_a": 0.6125,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "candidate": {
+        "target_index": 2,
+        "role": "target",
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch3.png",
+        "partner_scale": 1.0,
+        "saved_geometry_pose": {
+          "angle_degrees": 272.5,
+          "translation_xy": [
+            -55,
+            -53
+          ],
+          "contact_pixels": 110.99999999999999,
+          "overlap_pixels": 175.9999999999932,
+          "a_boundary_pixels": 3308,
+          "b_boundary_pixels": 865,
+          "geometry_score": 0.06561938784856008
+        },
+        "native_pose": {
+          "angle_degrees": 272.5,
+          "translation_xy": [
+            -164.5,
+            -158.5
+          ]
+        },
+        "variants": {
+          "physical-scale-matched": {
+            "contact_outline_pixels": 337,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 51,
+                "transverse_span_pixels": 187,
+                "std_a": 0.0640649943457522,
+                "std_b": 0.07611124759309656,
+                "correlation": -0.07091446361953312,
+                "phase_shift_null_median": -0.07244080972096335,
+                "phase_shift_null_95": 0.26546684692224704,
+                "phase_shift_null_count": 32
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 43,
+                "transverse_span_pixels": 128,
+                "std_a": 0.06776585773940264,
+                "std_b": 0.14194970246208585,
+                "correlation": -0.31567826223558376,
+                "phase_shift_null_median": 0.008300920425659086,
+                "phase_shift_null_95": 0.2980523162009003,
+                "phase_shift_null_count": 24
+              }
+            ],
+            "fiber_combined_correlation": -0.18288088213538609,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 59,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.013418079096045197
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 50,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.015
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          },
+          "native-fine-band": {
+            "contact_outline_pixels": 337,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 51,
+                "transverse_span_pixels": 187,
+                "std_a": 0.06567513193384902,
+                "std_b": 0.10705421896677964,
+                "correlation": -0.022057634186377593,
+                "phase_shift_null_median": -0.02157236533598489,
+                "phase_shift_null_95": 0.2751191773767743,
+                "phase_shift_null_count": 32
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 43,
+                "transverse_span_pixels": 128,
+                "std_a": 0.07241461424217766,
+                "std_b": 0.12824999391038494,
+                "correlation": -0.19238472119134448,
+                "phase_shift_null_median": -0.04122920010159109,
+                "phase_shift_null_95": 0.279212019803917,
+                "phase_shift_null_count": 24
+              }
+            ],
+            "fiber_combined_correlation": -0.09997321653971351,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 59,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.013418079096045197
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 50,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.015
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "target_index": 2,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-06.png",
+          "partner_scale": 0.975714120718144,
+          "saved_geometry_pose": {
+            "angle_degrees": 267.5,
+            "translation_xy": [
+              -46,
+              -8
+            ],
+            "contact_pixels": 91.0,
+            "overlap_pixels": 149.00000000000207,
+            "a_boundary_pixels": 3311,
+            "b_boundary_pixels": 1165,
+            "geometry_score": 0.04633389810595558
+          },
+          "native_pose": {
+            "angle_degrees": 267.5,
+            "translation_xy": [
+              -137.5,
+              -23.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 362,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 89,
+                  "std_a": 0.0642527368299251,
+                  "std_b": 0.09632781355028296,
+                  "correlation": -0.025014544610570955,
+                  "phase_shift_null_median": -0.037282091035152565,
+                  "phase_shift_null_95": 0.06225761479367849,
+                  "phase_shift_null_count": 19
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 59,
+                  "transverse_span_pixels": 158,
+                  "std_a": 0.07545099955979612,
+                  "std_b": 0.10898159704127236,
+                  "correlation": 0.3662911811318076,
+                  "phase_shift_null_median": 0.024090676345085923,
+                  "phase_shift_null_95": 0.2286345635716761,
+                  "phase_shift_null_count": 40
+                }
+              ],
+              "fiber_combined_correlation": 0.21299615455231907,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 48,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.046875
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 68,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0027573529411764708
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 362,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 89,
+                  "std_a": 0.06251270942456048,
+                  "std_b": 0.1236823183409721,
+                  "correlation": -0.03211119368996381,
+                  "phase_shift_null_median": -0.003334784038328979,
+                  "phase_shift_null_95": 0.18860282704820616,
+                  "phase_shift_null_count": 19
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 59,
+                  "transverse_span_pixels": 158,
+                  "std_a": 0.07542871335314456,
+                  "std_b": 0.1124082552906769,
+                  "correlation": 0.11438754070244458,
+                  "phase_shift_null_median": -0.007961183034973908,
+                  "phase_shift_null_95": 0.1365999245962153,
+                  "phase_shift_null_count": 40
+                }
+              ],
+              "fiber_combined_correlation": 0.05699628393016088,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 48,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.046875
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 68,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0027573529411764708
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 2,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-01.png",
+          "partner_scale": 0.9735343986409487,
+          "saved_geometry_pose": {
+            "angle_degrees": 2.5,
+            "translation_xy": [
+              -87,
+              -608
+            ],
+            "contact_pixels": 76.0,
+            "overlap_pixels": 156.99999999999955,
+            "a_boundary_pixels": 3308,
+            "b_boundary_pixels": 1067,
+            "geometry_score": 0.04045280417376498
+          },
+          "native_pose": {
+            "angle_degrees": 2.5,
+            "translation_xy": [
+              -260.5,
+              -1823.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 278,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 50,
+                  "transverse_span_pixels": 248,
+                  "std_a": 0.07009323832120457,
+                  "std_b": 0.14942545363609888,
+                  "correlation": 0.20436268515262862,
+                  "phase_shift_null_median": -0.05583905115976815,
+                  "phase_shift_null_95": 0.22314959781016006,
+                  "phase_shift_null_count": 31
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 28,
+                  "transverse_span_pixels": 150,
+                  "std_a": 0.04768258773498271,
+                  "std_b": 0.10126191555620953,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.20436268515262865,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 54,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 28,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 278,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 50,
+                  "transverse_span_pixels": 248,
+                  "std_a": 0.07493818564495124,
+                  "std_b": 0.12226217056370131,
+                  "correlation": 0.16729037587186052,
+                  "phase_shift_null_median": -0.01950362486613825,
+                  "phase_shift_null_95": 0.20714222656489245,
+                  "phase_shift_null_count": 31
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 28,
+                  "transverse_span_pixels": 150,
+                  "std_a": 0.051410171351465424,
+                  "std_b": 0.11911050536268192,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.16729037587186052,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 54,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 28,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 2,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-04.png",
+          "partner_scale": 1.0385681842159893,
+          "saved_geometry_pose": {
+            "angle_degrees": 0.0,
+            "translation_xy": [
+              -447,
+              -75
+            ],
+            "contact_pixels": 91.00000000000001,
+            "overlap_pixels": 130.00000000000196,
+            "a_boundary_pixels": 3262,
+            "b_boundary_pixels": 993,
+            "geometry_score": 0.050562063499219996
+          },
+          "native_pose": {
+            "angle_degrees": 0.0,
+            "translation_xy": [
+              -1341.0,
+              -225.0
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 277,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 95,
+                  "std_a": 0.050974653219596426,
+                  "std_b": 0.1302041926790016,
+                  "correlation": 0.011207040492717249,
+                  "phase_shift_null_median": 0.017099565689154213,
+                  "phase_shift_null_95": 0.2848620403888427,
+                  "phase_shift_null_count": 19
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 6,
+                  "transverse_span_pixels": 5,
+                  "std_a": 0.041593531510676796,
+                  "std_b": 0.05604042648690208,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.011207040492717249,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 86,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.15562015503875967
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 6,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 277,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 95,
+                  "std_a": 0.07134344082226801,
+                  "std_b": 0.14439150309798018,
+                  "correlation": -0.025026438748646716,
+                  "phase_shift_null_median": 0.011634264523825977,
+                  "phase_shift_null_95": 0.34685755507478877,
+                  "phase_shift_null_count": 19
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 6,
+                  "transverse_span_pixels": 5,
+                  "std_a": 0.08247155986290977,
+                  "std_b": 0.05151731914297156,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.025026438748646716,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 86,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.15562015503875967
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 6,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 2,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-00.png",
+          "partner_scale": 0.9430548457496661,
+          "saved_geometry_pose": {
+            "angle_degrees": 2.5,
+            "translation_xy": [
+              -359,
+              -647
+            ],
+            "contact_pixels": 100.0,
+            "overlap_pixels": 148.99999999999827,
+            "a_boundary_pixels": 3308,
+            "b_boundary_pixels": 1153,
+            "geometry_score": 0.051203847554144304
+          },
+          "native_pose": {
+            "angle_degrees": 2.5,
+            "translation_xy": [
+              -1076.5,
+              -1940.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 344,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 83,
+                  "transverse_span_pixels": 164,
+                  "std_a": 0.05915204972590444,
+                  "std_b": 0.12934036946289346,
+                  "correlation": -0.24974984070677142,
+                  "phase_shift_null_median": -0.0027897365749354843,
+                  "phase_shift_null_95": 0.19314950131342204,
+                  "phase_shift_null_count": 64
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 1,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.24974984070677142,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 111,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.015540540540540541
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 1,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 344,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 83,
+                  "transverse_span_pixels": 164,
+                  "std_a": 0.07402545918977627,
+                  "std_b": 0.1398576284534473,
+                  "correlation": -0.11832648754347284,
+                  "phase_shift_null_median": 0.0009558310189729617,
+                  "phase_shift_null_95": 0.14561217433582796,
+                  "phase_shift_null_count": 64
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 1,
+                  "transverse_span_pixels": 0,
+                  "std_a": 0.0,
+                  "std_b": 0.0,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.11832648754347284,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 111,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.015540540540540541
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 1,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 2,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-03.png",
+          "partner_scale": 0.8922307883522834,
+          "saved_geometry_pose": {
+            "angle_degrees": -5.0,
+            "translation_xy": [
+              166,
+              -240
+            ],
+            "contact_pixels": 77.0,
+            "overlap_pixels": 178.0,
+            "a_boundary_pixels": 3361,
+            "b_boundary_pixels": 1865,
+            "geometry_score": 0.030755093442258158
+          },
+          "native_pose": {
+            "angle_degrees": -5.0,
+            "translation_xy": [
+              498.0,
+              -719.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 237,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 18,
+                  "transverse_span_pixels": 207,
+                  "std_a": 0.1066164615705753,
+                  "std_b": 0.10006872387170881,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 5,
+                  "transverse_span_pixels": 14,
+                  "std_a": 0.06361444686978793,
+                  "std_b": 0.08972830252094378,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 62,
+                  "correlation": -0.061137809337209865,
+                  "mean_ink_a": 0.2633064516129032,
+                  "mean_ink_b": 0.030241935483870965
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 5,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 237,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 18,
+                  "transverse_span_pixels": 207,
+                  "std_a": 0.10841706720666203,
+                  "std_b": 0.16587641133843958,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 5,
+                  "transverse_span_pixels": 14,
+                  "std_a": 0.1109878970564364,
+                  "std_b": 0.12257658526691485,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 62,
+                  "correlation": -0.061137809337209865,
+                  "mean_ink_a": 0.2633064516129032,
+                  "mean_ink_b": 0.030241935483870965
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 5,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "candidate": {
+        "target_index": 3,
+        "role": "target",
+        "anchor": "inputs/photo0-patch0.png",
+        "partner": "inputs/photo0-patch4.png",
+        "partner_scale": 1.0,
+        "saved_geometry_pose": {
+          "angle_degrees": 275.0,
+          "translation_xy": [
+            -108,
+            87
+          ],
+          "contact_pixels": 105.99999999999999,
+          "overlap_pixels": 138.00000000000185,
+          "a_boundary_pixels": 3363,
+          "b_boundary_pixels": 1306,
+          "geometry_score": 0.05057907040196279
+        },
+        "native_pose": {
+          "angle_degrees": 275.0,
+          "translation_xy": [
+            -323.5,
+            261.0
+          ]
+        },
+        "variants": {
+          "physical-scale-matched": {
+            "contact_outline_pixels": 393,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 41,
+                "transverse_span_pixels": 201,
+                "std_a": 0.04876510470943448,
+                "std_b": 0.07920634353410907,
+                "correlation": 0.10763159095821868,
+                "phase_shift_null_median": 0.009232629006710492,
+                "phase_shift_null_95": 0.12597952080509423,
+                "phase_shift_null_count": 22
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 64,
+                "transverse_span_pixels": 106,
+                "std_a": 0.08361327199458327,
+                "std_b": 0.11612653797065796,
+                "correlation": -0.1587147689181699,
+                "phase_shift_null_median": 0.011798321589838923,
+                "phase_shift_null_95": 0.20136159879638363,
+                "phase_shift_null_count": 45
+              }
+            ],
+            "fiber_combined_correlation": -0.05471285696643722,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 50,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.016666666666666666
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 72,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.019097222222222224
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          },
+          "native-fine-band": {
+            "contact_outline_pixels": 393,
+            "fiber_axes": [
+              {
+                "axis": "horizontal fibers",
+                "unique_transverse_samples": 41,
+                "transverse_span_pixels": 201,
+                "std_a": 0.05012572709559979,
+                "std_b": 0.09632767621583992,
+                "correlation": -0.11159730620617275,
+                "phase_shift_null_median": 0.024234887197681135,
+                "phase_shift_null_95": 0.14394296684695712,
+                "phase_shift_null_count": 22
+              },
+              {
+                "axis": "vertical fibers",
+                "unique_transverse_samples": 64,
+                "transverse_span_pixels": 106,
+                "std_a": 0.07917550914330601,
+                "std_b": 0.14307754710433493,
+                "correlation": -0.29678530296108735,
+                "phase_shift_null_median": 0.019732483464571498,
+                "phase_shift_null_95": 0.17367392901928366,
+                "phase_shift_null_count": 45
+              }
+            ],
+            "fiber_combined_correlation": -0.22447379946631116,
+            "ink_axes": [
+              {
+                "axis": "horizontal crossing",
+                "samples": 50,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.016666666666666666
+              },
+              {
+                "axis": "vertical crossing",
+                "samples": 72,
+                "correlation": null,
+                "mean_ink_a": 0.0,
+                "mean_ink_b": 0.019097222222222224
+              }
+            ],
+            "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "target_index": 3,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-05.png",
+          "partner_scale": 1.0106916062454812,
+          "saved_geometry_pose": {
+            "angle_degrees": 185.0,
+            "translation_xy": [
+              -499,
+              -319
+            ],
+            "contact_pixels": 96.00000000000001,
+            "overlap_pixels": 126.00000000000647,
+            "a_boundary_pixels": 3363,
+            "b_boundary_pixels": 1055,
+            "geometry_score": 0.05096611966260707
+          },
+          "native_pose": {
+            "angle_degrees": 185.0,
+            "translation_xy": [
+              -1497.0,
+              -956.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 313,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 248,
+                  "std_a": 0.08165504776683613,
+                  "std_b": 0.09637344956912292,
+                  "correlation": -0.12790503814343057,
+                  "phase_shift_null_median": -0.1146216016376646,
+                  "phase_shift_null_95": 0.12251795573021251,
+                  "phase_shift_null_count": 19
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 25,
+                  "transverse_span_pixels": 40,
+                  "std_a": 0.04958226992385346,
+                  "std_b": 0.08107783040243682,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.12790503814343057,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 67,
+                  "correlation": -0.1369372464304359,
+                  "mean_ink_a": 0.18097014925373134,
+                  "mean_ink_b": 0.043843283582089554
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 28,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.005952380952380952
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 313,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 38,
+                  "transverse_span_pixels": 248,
+                  "std_a": 0.10533076900490473,
+                  "std_b": 0.0953183082912362,
+                  "correlation": -0.03406544140190764,
+                  "phase_shift_null_median": -0.005046287047330538,
+                  "phase_shift_null_95": 0.15854693227440383,
+                  "phase_shift_null_count": 19
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 25,
+                  "transverse_span_pixels": 40,
+                  "std_a": 0.05720379534874147,
+                  "std_b": 0.07649666144106722,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.03406544140190764,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 67,
+                  "correlation": -0.1369372464304359,
+                  "mean_ink_a": 0.18097014925373134,
+                  "mean_ink_b": 0.043843283582089554
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 28,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.005952380952380952
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 3,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-04.png",
+          "partner_scale": 0.9218191488983065,
+          "saved_geometry_pose": {
+            "angle_degrees": 177.5,
+            "translation_xy": [
+              -489,
+              -315
+            ],
+            "contact_pixels": 82.99999999999999,
+            "overlap_pixels": 144.0,
+            "a_boundary_pixels": 3311,
+            "b_boundary_pixels": 862,
+            "geometry_score": 0.04912978562135448
+          },
+          "native_pose": {
+            "angle_degrees": 177.5,
+            "translation_xy": [
+              -1466.5,
+              -944.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 237,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 18,
+                  "transverse_span_pixels": 86,
+                  "std_a": 0.06481824243058774,
+                  "std_b": 0.1109811989624142,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 5,
+                  "transverse_span_pixels": 4,
+                  "std_a": 0.055553874019221024,
+                  "std_b": 0.08373026388697535,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 71,
+                  "correlation": -0.015979484142142807,
+                  "mean_ink_a": 0.06737089201877934,
+                  "mean_ink_b": 0.19190140845070422
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 10,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.04
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 237,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 18,
+                  "transverse_span_pixels": 86,
+                  "std_a": 0.09286975980162922,
+                  "std_b": 0.09275672798601924,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 5,
+                  "transverse_span_pixels": 4,
+                  "std_a": 0.07294243604120146,
+                  "std_b": 0.0777247536636759,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": null,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 71,
+                  "correlation": -0.015979484142142807,
+                  "mean_ink_a": 0.06737089201877934,
+                  "mean_ink_b": 0.19190140845070422
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 10,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.04
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 3,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-06.png",
+          "partner_scale": 0.8660307276863448,
+          "saved_geometry_pose": {
+            "angle_degrees": 185.0,
+            "translation_xy": [
+              6,
+              -97
+            ],
+            "contact_pixels": 99.99999999999997,
+            "overlap_pixels": 139.0,
+            "a_boundary_pixels": 3363,
+            "b_boundary_pixels": 1016,
+            "geometry_score": 0.054099059164734786
+          },
+          "native_pose": {
+            "angle_degrees": 185.0,
+            "translation_xy": [
+              18.0,
+              -290.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 299,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 76,
+                  "transverse_span_pixels": 135,
+                  "std_a": 0.06387992325638668,
+                  "std_b": 0.11105437450733602,
+                  "correlation": -0.1786882910735023,
+                  "phase_shift_null_median": -0.014003835880022181,
+                  "phase_shift_null_95": 0.22181809983392967,
+                  "phase_shift_null_count": 57
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 4,
+                  "transverse_span_pixels": 3,
+                  "std_a": 0.02986819905134854,
+                  "std_b": 0.00627889373637591,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.1786882910735023,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 93,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.053210872162485066
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 4,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 299,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 76,
+                  "transverse_span_pixels": 135,
+                  "std_a": 0.06838479265795615,
+                  "std_b": 0.11971939751607073,
+                  "correlation": -0.2643499088062967,
+                  "phase_shift_null_median": 0.001187259591060363,
+                  "phase_shift_null_95": 0.14292397547485017,
+                  "phase_shift_null_count": 57
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 4,
+                  "transverse_span_pixels": 3,
+                  "std_a": 0.09597845800385547,
+                  "std_b": 0.026904980229569102,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": -0.2643499088062967,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 93,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.053210872162485066
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 4,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 3,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht9-01.png",
+          "partner_scale": 1.1548687542757452,
+          "saved_geometry_pose": {
+            "angle_degrees": 92.5,
+            "translation_xy": [
+              -610,
+              -298
+            ],
+            "contact_pixels": 102.0,
+            "overlap_pixels": 141.99999999999355,
+            "a_boundary_pixels": 3308,
+            "b_boundary_pixels": 1356,
+            "geometry_score": 0.04816012179409132
+          },
+          "native_pose": {
+            "angle_degrees": 92.5,
+            "translation_xy": [
+              -1829.5,
+              -893.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 346,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 36,
+                  "transverse_span_pixels": 89,
+                  "std_a": 0.08603616362199856,
+                  "std_b": 0.08566074603342176,
+                  "correlation": -0.09174369969706894,
+                  "phase_shift_null_median": -0.012586133201055172,
+                  "phase_shift_null_95": 0.17599118458858287,
+                  "phase_shift_null_count": 17
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 60,
+                  "transverse_span_pixels": 103,
+                  "std_a": 0.08913752012717259,
+                  "std_b": 0.15735395814202902,
+                  "correlation": 0.0025553850645741076,
+                  "phase_shift_null_median": -0.01413011060169282,
+                  "phase_shift_null_95": 0.3323672895782497,
+                  "phase_shift_null_count": 41
+                }
+              ],
+              "fiber_combined_correlation": -0.03280677172104204,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 40,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 73,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0136986301369863
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 346,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 36,
+                  "transverse_span_pixels": 89,
+                  "std_a": 0.07662645159771635,
+                  "std_b": 0.08567157319554804,
+                  "correlation": 0.16477817160340466,
+                  "phase_shift_null_median": -0.05549220513805109,
+                  "phase_shift_null_95": 0.2622862180710731,
+                  "phase_shift_null_count": 17
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 60,
+                  "transverse_span_pixels": 103,
+                  "std_a": 0.08183108454420798,
+                  "std_b": 0.09274544312932363,
+                  "correlation": -0.052904050815771334,
+                  "phase_shift_null_median": -0.0051879545571798125,
+                  "phase_shift_null_95": 0.19354516006053676,
+                  "phase_shift_null_count": 41
+                }
+              ],
+              "fiber_combined_correlation": 0.028726782591419666,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 40,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 73,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0136986301369863
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        },
+        {
+          "target_index": 3,
+          "role": "external comparison",
+          "anchor": "inputs/photo0-patch0.png",
+          "partner": "external-inputs/lisht7-01.png",
+          "partner_scale": 0.8640960356934914,
+          "saved_geometry_pose": {
+            "angle_degrees": -5.0,
+            "translation_xy": [
+              -514,
+              -138
+            ],
+            "contact_pixels": 75.00000000000001,
+            "overlap_pixels": 137.99999999999665,
+            "a_boundary_pixels": 3361,
+            "b_boundary_pixels": 944,
+            "geometry_score": 0.04210571145845634
+          },
+          "native_pose": {
+            "angle_degrees": -5.0,
+            "translation_xy": [
+              -1542.0,
+              -413.5
+            ]
+          },
+          "variants": {
+            "physical-scale-matched": {
+              "contact_outline_pixels": 286,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 60,
+                  "transverse_span_pixels": 218,
+                  "std_a": 0.049113733994681136,
+                  "std_b": 0.15647012817913325,
+                  "correlation": 0.15498512171470794,
+                  "phase_shift_null_median": -0.006102203075547859,
+                  "phase_shift_null_95": 0.204539497923619,
+                  "phase_shift_null_count": 41
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 8,
+                  "transverse_span_pixels": 24,
+                  "std_a": 0.030602411938111602,
+                  "std_b": 0.13146295076913708,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.15498512171470794,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 73,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.07545662100456621
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 8,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            },
+            "native-fine-band": {
+              "contact_outline_pixels": 286,
+              "fiber_axes": [
+                {
+                  "axis": "horizontal fibers",
+                  "unique_transverse_samples": 60,
+                  "transverse_span_pixels": 218,
+                  "std_a": 0.06488980470457507,
+                  "std_b": 0.16589908431274825,
+                  "correlation": 0.1000719490595859,
+                  "phase_shift_null_median": -0.014723720818980799,
+                  "phase_shift_null_95": 0.2055828403006203,
+                  "phase_shift_null_count": 41
+                },
+                {
+                  "axis": "vertical fibers",
+                  "unique_transverse_samples": 8,
+                  "transverse_span_pixels": 24,
+                  "std_a": 0.0476591458282627,
+                  "std_b": 0.15658228203111352,
+                  "correlation": null,
+                  "phase_shift_null_median": null,
+                  "phase_shift_null_95": null,
+                  "phase_shift_null_count": 0
+                }
+              ],
+              "fiber_combined_correlation": 0.1000719490595859,
+              "ink_axes": [
+                {
+                  "axis": "horizontal crossing",
+                  "samples": 73,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.07545662100456621
+                },
+                {
+                  "axis": "vertical crossing",
+                  "samples": 8,
+                  "correlation": null,
+                  "mean_ink_a": 0.0,
+                  "mean_ink_b": 0.0
+                }
+              ],
+              "interpretation": "Measurement at fixed pose only; phase shifts are diagnostics, not a calibrated discovery probability."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "interpretation": "Silhouette fit and fiber-sensitive contrast are separate measured features, not calibrated authentication probabilities. Stronger values than a few comparisons do not establish a physical join. Every candidate and comparison is retained.",
+  "limitations": [
+    "a-verso omits detached pieces, so proposed joins cannot receive full reverse-face corroboration.",
+    "Compound patches are not separated into invented physical fragments.",
+    "Native-source segmentation is approximate, and comparison masks were fixed in the earlier1200px pilot.",
+    "Comparison photographic scale and fiber pitch are not physically calibrated; area matching only.",
+    "No reference catalog pairwise placements or historical language interpretation enters the solver.",
+    "Limited catalog searching does not establish that possible joins are unknown to scholars.",
+    "The original comparisons come from other accessions/seasons at the same Lisht pyramid-temple site. They are not proven nonjoins; a shared ancient document cannot be excluded. No negative-control accuracy or false-positive rate follows.",
+    "The support threshold can create a sharp eligible/ineligible boundary; a missing value is not zero correlation or a disproof of adjacency.",
+    "Digital sanity controls include displaced correlations as high as 0.435 and one reversed finer-band aligned/displaced comparison. They are not physical-recovery accuracy.",
+    "No scholar novelty claim follows limited source searching; no expert has authenticated the proposed placements."
+  ],
+  "no_words_reconstructed": true,
+  "sources": [
+    {
+      "title": "Two papyrus fragments, 09.180.537a,b",
+      "url": "https://www.metmuseum.org/art/collection/search/546510"
+    },
+    {
+      "title": "Nine fragments of hieratic text, 15.3.1136",
+      "url": "https://www.metmuseum.org/art/collection/search/546511"
+    },
+    {
+      "title": "Seven papyrus fragments, 15.3.1137",
+      "url": "https://www.metmuseum.org/art/collection/search/546512"
+    },
+    {
+      "title": "Met Collection API documentation",
+      "url": "https://metmuseum.github.io/"
+    },
+    {
+      "title": "Met CC0 Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access"
+    }
+  ],
+  "rights": "Met photographs and metadata are marked Public Domain/CC0; montages show source pixels with stated transformations.",
+  "artifacts": {
+    "chart_svg": "comparison.svg",
+    "chart_png": "comparison.png",
+    "source_pixels": "source-pixel-comparisons.png"
+  }
+}

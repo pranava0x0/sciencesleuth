@@ -3,8 +3,8 @@
   "findings": [
     {
       "id": "amarna",
-      "title": "The Met’s lingering “beard” label",
-      "summary": "The title calls this fragment a nemes-headdress tail. The dimensions still call it “beard (b)”. Both the museum page and its API preserve the mismatch after the curatorial reidentification.",
+      "title": "A museum fragment was reidentified, but one label was not updated",
+      "summary": "The Met changed an Egyptian statue fragment’s identification from a beard to part of a headdress. Its dimension label still says “beard.” This is a catalog correction to pursue, not a newly discovered artifact.",
       "image": "https://images.metmuseum.org/CRDImages/eg/original/LC-2019_344b_EGDP030788.jpg",
       "alt": "Limestone nemes-tail fragment, formerly described as a beard",
       "caption": "The Met · 2019.344b · public domain",
@@ -33,8 +33,8 @@
     },
     {
       "id": "integrity",
-      "title": "A reinstatement missing from the citation trail",
-      "summary": "The journal reinstated this paper in 2020. Crossref’s current record links only to its retraction. The correction exists as a separate DOI, but has no link back to the original paper.",
+      "title": "A reinstated paper still has only a retraction link",
+      "summary": "Readers checking citation metadata may see a retraction without the later reinstatement. The journal restored this paper in 2020, but Crossref’s record links only to the retraction; the correction has a separate, unlinked record.",
       "image": "assets/reinstatement-excerpt.png",
       "alt": "Publisher statement that the paper’s results and conclusions continue to be valid",
       "caption": "Publisher erratum, cropped excerpt · 10.33594/000000297",
@@ -124,8 +124,8 @@
     },
     {
       "id": "dracula",
-      "title": "Dracula rewinds 57 days",
-      "summary": "A scan of 173 explicitly date-led passages found 13 backward jumps. The largest cuts from Mina’s 1 August entry to Seward’s 5 June account of Renfield—larger than the 52-day rewind after Harker’s castle diary. A second edition confirms the sequence.",
+      "title": "Dracula’s largest date jump goes back 57 days",
+      "summary": "The novel moves from Mina’s August 1 entry to Seward’s June 5 account of Renfield. That is the largest backward jump among 173 explicitly dated passages we checked. A second edition confirms the sequence; this measures narrative structure, not a newly found manuscript.",
       "image": "assets/dracula-page.png",
       "alt": "Dracula page showing the transition to Seward’s June entries",
       "caption": "Dracula · Toronto Metropolitan University edition · PDF p. 87",
@@ -1252,8 +1252,8 @@
     },
     {
       "id": "holmes",
-      "title": "1908 in the explainer. 1909 in its source.",
-      "summary": "BookBrowse assigns 1908 to a Rochester story about signaling Mars. Its cited source dates that example to 1909. The 1908 item is a different London courtroom story: two citations have been mixed together.",
+      "title": "A Sherlock Holmes explainer conflates two news stories",
+      "summary": "An explainer dates a Rochester story about signaling Mars to 1908, but its source gives 1909. The separate 1908 item concerns a London courtroom. This is a source correction, not a new historical event.",
       "image": "https://quoteinvestigator.com/wp-content/uploads/2016/07/holmes09.jpg",
       "alt": "Sidney Paget illustration of Holmes and Watson from Silver Blaze",
       "caption": "Sidney Paget · The Strand, 1892 · public domain, via Quote Investigator",
