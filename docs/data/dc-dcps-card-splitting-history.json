@@ -50,8 +50,9 @@
   ],
   "finding_source": {
     "source_id": "audit",
-    "pdf_page": 18,
-    "printed_page": 10,
+    "pdf_page": 19,
+    "printed_page": 11,
+    "page_check": "The splitting section starts after the page-10 footer, at the top of printed page 11 (PDF page 19); the $2,500 limit footnote is on printed page 10 (PDF page 18). Checked 2026-12-19.",
     "attribution": "DC Auditor finding that these purchases circumvented the card limit; not an inference from amounts alone.",
     "amount_scope": "Purchase-group amounts, not established loss or a net recovery balance. No vendor/cardholder identities are inferred from other appendix transactions."
   },
@@ -236,7 +237,7 @@
     "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
   },
   "agency_and_acronym_guide": {
-    "ODCA": "Office of the District of Columbia Auditor, the District\u2019s independent auditing office.",
+    "ODCA": "Office of the District of Columbia Auditor, the District’s independent auditing office.",
     "DCPS": "District of Columbia Public Schools.",
     "OCP": "Office of Contracting and Procurement, the District procurement office.",
     "OCFO": "Office of the Chief Financial Officer."
