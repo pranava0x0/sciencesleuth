@@ -253,7 +253,7 @@ def build():
                              abc=abc_row, others_min=min(r['near_share'] for r in others), others_max=max(r['near_share'] for r in others), rows=comparison, by_year=dyear['rows']),
         abc_purchase_orders_dcps=dict(orders=len(po), total=round(po_total, 2), near_10k_orders=len(po_band), near_10k_total=round(sum(r['amount'] for r in po_band), 2),
                                       contract_c16077_orders=po_contract, rows=po,
-                                      what_titles_describe='Order titles in the purchase-order layer describe custodial and cleaning supplies for individual schools and IT equipment; the contract field most often reads C16077, which we have not identified.'),
+                                      what_titles_describe='The 2022-2023 order titles read in the purchase-order layer mostly describe custodial and cleaning supplies for individual schools, with some IT equipment; the contract field most often reads C16077, which we have not identified.'),
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
@@ -331,6 +331,14 @@ def chart(rows, wide):
 '''
 
 
+def display_name(descriptor):
+    # Card descriptors are cut at 22 characters; a cut word is shown with an ellipsis.
+    cut = len(descriptor) >= 22
+    words = [w for w in descriptor.replace('IN *', '').rstrip(', ').split() if w != 'INC']
+    label = ' '.join(w if w in ('ABC', 'U.S.', '&') else w.capitalize() for w in words)
+    return label + '…' if cut else label
+
+
 def share_chart(rows, wide):
     rows = [r for r in rows if r['charges'] >= 150]
     w = 720 if wide else 420
@@ -344,7 +352,7 @@ def share_chart(rows, wide):
         y = top + i * row_h
         bw = (w - label_w - right) * r['near_share'] / mx
         hot = r['merchant'].startswith('ABC TECHNICAL')
-        name = r['merchant'] if wide else r['merchant'][:20]
+        name = display_name(r['merchant'])
         bars.append(f'<text x="{label_w - 8}" y="{y + 19}" text-anchor="end" font-size="{13 if wide else 12}"{" font-weight=\"bold\"" if hot else ""}>{html.escape(name)}</text>'
                     f'<rect x="{label_w}" y="{y + 6}" width="{bw:.1f}" height="18" fill="{"#275441" if hot else "#a9bcb0"}"/>'
                     f'<text x="{label_w + bw + 6:.1f}" y="{y + 19}" font-size="12">{r["near_share"]:.0%}</text>')
@@ -394,8 +402,8 @@ def page(d):
 <div class="connection"><table><thead><tr><th>Year</th><th>Charges</th><th>Total</th><th>$4,900–$5,000</th></tr></thead><tbody>{year_rows}</tbody></table></div>
 <p>Other large DCPS office and supply sellers have {cmp_['others_min']:.0%} to {cmp_['others_max']:.0%} of their DCPS card charges in that range. ABC Technical Solution has {cmp_['abc']['near_share']:.0%}. Across all DCPS cards the share is {cmp_['dcps_near_limit_charges'] / cmp_['dcps_charges']:.1%}.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-sellers-mobile.svg"><img src="assets/dc-card-limits-sellers.svg" alt="Horizontal bars: ABC Technical Solution {cmp_['abc']['near_share']:.0%}; {len([r for r in cmp_['rows'] if r['charges'] >= 150]) - 1} other DCPS sellers between {cmp_['others_min']:.0%} and {cmp_['others_max']:.0%}."></picture><figcaption>Card merchant names as the bank reports them. <a href="data/dc-card-limits.json">Counts by seller</a>.</figcaption></figure>
-<p>The same company appears in purchase-order records as ABC Technical Solutions Inc, where the site already flagged {len(a['purchase_order_groups'])} pairs or trios of orders each just under $10,000, the amount up to which <a href="dc.html">DC rules let buyers skip competing quotes</a>: {len(ddot_po)} at the District Department of Transportation and {len(dcps_po)} at DCPS. So the seller sits near both limits, in two separate record systems.</p>
-<p>What does it sell to schools? Its {apo['orders']} DCPS purchase orders in 2022–2025 ({millions(apo['total'])}) are mostly titled as custodial or cleaning supplies for individual schools, with some IT equipment; {apo['contract_c16077_orders']} cite contract C16077. {apo['near_10k_orders']} of them fall between $9,800 and $9,999.99. The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied.</p>
+<p>The same company appears in purchase-order records as ABC Technical Solutions Inc, where the site already flagged {len(a['purchase_order_groups'])} pairs or trios of orders each just under $10,000, the amount up to which <a href="dc.html">DC rules let buyers skip competing quotes</a>: {len(ddot_po)} at the District Department of Transportation and {len(dcps_po)} at DCPS. Several other DCPS office sellers show order groups near $10,000 too (listed under Other sellers below); on cards, ABC stands out.</p>
+<p>What does it sell to schools? Its {apo['orders']} DCPS purchase orders in 2022–2025 ({millions(apo['total'])}) cite contract C16077 in {apo['contract_c16077_orders']} cases. The 2022–2023 order titles we read mostly describe custodial or cleaning supplies for individual schools, with some IT equipment. {apo['near_10k_orders']} of them fall between $9,800 and $9,999.99. The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder or school, so charges on one day may come from different schools buying separately. We have not seen an invoice or approval for any of these charges.</p>
 <details><summary>Largest same-day groups and purchase orders</summary><div class="connection"><table><thead><tr><th>Date</th><th>Charges</th><th>Total</th><th>Largest</th></tr></thead><tbody>{day_rows}</tbody></table></div><p class="small">All {sd['days']} days are listed in the <a href="data/dc-card-limits.json">data file</a>. Outside DCPS, the seller had {a['all_agencies']['charges'] - ad['charges']} card charges with {a['all_agencies']['agencies'] - 1} other agencies.</p><div class="connection"><table><thead><tr><th>Order date</th><th>Agency</th><th>Purchase orders</th></tr></thead><tbody>{po_rows}</tbody></table></div><p class="small"><a href="dc-review.html#purchases">Order groups and payment checks</a></p></details>
 <details><summary>Other sellers with many charges just under $5,000</summary><p>Merchant and agency pairs with at least 15 charges from $4,900 to $4,999.99. Laser Art Inc is the seller in the <a href="dc.html">ten-order, $99,997 example</a>.</p><div class="connection"><table><thead><tr><th>Card merchant name</th><th>Agency</th><th>Charges</th><th>Total</th></tr></thead><tbody>{merch_rows}</tbody></table></div><p>Several of these sellers also have purchase-order groups just under $10,000 that the <a href="dc-review.html#purchases">order screen</a> flagged. Names are matched by text only.</p><div class="connection"><table><thead><tr><th>Card merchant name</th><th>DCPS share near $5,000</th><th>Purchase-order name</th><th>Flagged order groups</th></tr></thead><tbody>{both_rows}</tbody></table></div><p class="small">{cmp_['dcps_share_of_citywide_near']:.0%} of all city card charges from $4,900 to $4,999.99 were made by DCPS.</p></details>
