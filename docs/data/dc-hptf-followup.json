@@ -38,9 +38,10 @@
     {
       "year": 2025,
       "status": "Closed-Unresolved",
-      "pdf_page": 44,
+      "pdf_page": 43,
       "legend_page": 7,
-      "meaning": "Closed without agency implementation. The general legend lists possible reasons; this source does not identify a case-specific reason."
+      "meaning": "Closed without agency implementation. The general legend lists possible reasons; this source does not identify a case-specific reason.",
+      "page_note": "Corrected from 44 on 2026-12-19: the viewer shows recommendation 10 on PDF page 43; page 44 continues with recommendations 13 to 20."
     }
   ],
   "voucher_groups": [
@@ -161,7 +162,7 @@
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01.pdf",
       "pdf_pages": [
         7,
-        44
+        43
       ],
       "sha256": "257125888ab6a489544daaf4ddbf0f63d106b6ea8bd9486b1868930317135621"
     },
@@ -203,7 +204,7 @@
       "source": "OIG FY2025 recommendation follow-up report (2026-ES-01, 19 November 2025), read in a browser PDF viewer",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01.pdf#page=43",
       "confirms": "Recommendation 10 reads: recoup from the contractor $2,352,000 in improper payments for not conducting required ongoing multi-family asset monitoring and reporting services under CLIN 1002 during the option year 4 contract term. Its status is Closed with the warning-triangle symbol, which the legend (PDF page 7) defines as closed and unresolved: OIG closed it without agency implementation of the corrective action.",
-      "page_note": "The viewer's page anchor shows this row on PDF page 43; the recorded page 44 shows the continuation of the same table (recommendations 13 to 20). Both anchors are kept until the page index is settled.",
+      "page_note": "The viewer's page anchor shows this row on PDF page 43; page 44 shows the continuation (recommendations 13 to 20). The status entry above was corrected to 43.",
       "clin_note": "The OIG wording names CLIN 1002; the contract record above uses 4002 for the option-year-four line. These appear to be the same monitoring line under base and option numbering, which this check does not confirm.",
       "adds": "Recommendations 9 (reconcile deliverables under CLINs 1002, 2002 and 3002 and recoup any excess payments), 11 (recoup $114,528 a year in unauthorized excess rent from a landlord) and 12 (recoup rent outside the audit period) carry the same closed-and-unresolved symbol."
     }
