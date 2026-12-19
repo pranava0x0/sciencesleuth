@@ -105,6 +105,13 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   November 2026 has fewer than 800 rows (yearly rows 15,861 to 22,111).
 - OCP's FY2025 performance report still describes P-card single purchases as
   under $5,000 (section 5.5), which fits a limit change in fiscal 2026.
+- Second round: Bayne, housing trust (PDF page 43) and TCP wording corrected
+  in their files; DYRS card rows and two Auditor cover dates confirmed; 28 of
+  29 key claims in the construction-terms, Eliot-Hine, snow, streetcar and
+  Walker-Tyson files confirmed (the BEGA spreadsheet dates could not be
+  reopened). The $10,000 limit's October 29, 2025 date rests only on LIMS
+  hearing attachment 150FE589-4E5E-4EB6-9B52-6764F4F6742B, page 252, which
+  downloads rather than opens here.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a
