@@ -248,6 +248,10 @@ def chart(d, wide):
     note = (f'<path d="M{px:.1f} {label_y + 4:.1f}V{y(peak["count"]) - 3:.1f}" stroke="#275441"/>'
             f'<text x="{px + 6:.1f}" y="{label_y:.1f}" text-anchor="end" font-size="14" font-weight="bold">$990,000–$999,999.99: {peak["count"]:,} orders</text>')
     t1, t2 = 'Purchase orders by amount, 2022–2025', '$10,000 ranges from $800,000 to $1,199,999.99'
+    legend_text = 'Dashed line: contracts above $1 million in 12 months need Council approval.'
+    legend = (f'<text x="{left}" y="{h - 12}" font-size="12" fill="#5b625d">{legend_text}</text>' if wide else
+              f'<text x="{left}" y="{h - 28}" font-size="12" fill="#5b625d">Dashed line: contracts above $1 million in</text>'
+              f'<text x="{left}" y="{h - 12}" font-size="12" fill="#5b625d">12 months need Council approval.</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
 <title id="t">{t1}</title>
 <desc id="d">Counts of DC purchase orders in $10,000 ranges. The range from $990,000 to $999,999.99 has {peak["count"]} orders, several times its neighbors. Counts fall sharply above $1 million.</desc>
@@ -260,7 +264,7 @@ def chart(d, wide):
 {line}
 {note}
 {xt}
-<text x="{left}" y="{h - 12}" font-size="12" fill="#5b625d">Dashed line: contracts above $1 million in 12 months need Council approval.</text>
+{legend}
 </g></svg>
 '''
 
