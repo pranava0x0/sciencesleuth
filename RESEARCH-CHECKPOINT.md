@@ -96,6 +96,13 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
 - Card coverage: UDC card rows stop in 2013 (so the 2022 BEGA purchase cannot
   be checked there), and the layer holds 28,554 FY2025 charges against OCP's
   stated 33,000 transactions.
+- Card layer gaps: December 2024 has 87 rows and February 2023 has 201,
+  against 1,700 to 5,200 in other recent months; several 2019 to 2021 months
+  are thin too (`data/evidence/dc-card-limits/monthly-counts.json`). The
+  missing December explains much of the FY2025 gap against OCP's 33,000. Any
+  page that counts card charges by year should note these months.
+- OCP's FY2025 performance report still describes P-card single purchases as
+  under $5,000 (section 5.5), which fits a limit change in fiscal 2026.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a
