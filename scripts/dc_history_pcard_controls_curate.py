@@ -131,6 +131,9 @@ def main():
                'Amounts are transaction scope, not loss. No new group is labeled misconduct solely from repeated amounts.',
                'No cardholder names or individual beneficiary/support details are exported.'
            ]}
+    prev=ROOT/'docs/data/dc-purchase-card-context-checks.json'
+    if prev.exists() and 'independent_checks' in json.loads(prev.read_text()):
+        out['independent_checks']=json.loads(prev.read_text())['independent_checks']  # keep hand-recorded checks
     write(ROOT/'docs/data/dc-purchase-card-context-checks.json', out)
     print(out['updated_at'], len(checks), 'checks')
 
