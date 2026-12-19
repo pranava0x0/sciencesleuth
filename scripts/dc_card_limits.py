@@ -17,7 +17,7 @@ import re
 import sys
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -391,6 +391,7 @@ def build():
         audit_history=hist['items'],
         policy_history=hist.get('policy_history', []),
         limit_history=load('limit-history.json'),
+        boundtree_same_day=load('boundtree-fems-same-day.json'),
         limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, abc_po_near10k_agencies=abc10, repeat_agencies=rep_out, outside_dcps_2500=o25_out, monthly_counts=dict(months=mon, low_months_2019_2023=mon_all['low_months_2019_2023']), odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
@@ -546,6 +547,9 @@ def page(d):
     hist_items = ''.join(f'<li><a href="{e(h["url"])}">{e(h["publisher"])}, {e(h["date"][:4])}</a>: {e(h["finding"])}</li>' for h in d['audit_history'])
     pol = d.get('policy_history') or []
     pol_p = ''.join(f'<p>The <a href="{e(x["url"])}">Child and Family Services Agency\'s purchase card policy</a>, effective May 4, 2010, still set a $2,500 single purchase limit and told cardholders and approvers to avoid split purchases. We have not found when the citywide goods limit rose to $5,000; the next section looks for the change in the records.</p>' for x in pol if x['id'] == 'cfsa-2010-pcard-policy')
+    bt_pre = [g for g in d['boundtree_same_day']['groups'] if g['date'] < '2025-10-29']
+    bt_top = max(bt_pre, key=lambda g: g['total'])
+    bt_html = (f', a medical supply seller. Before the move to $10,000, Fire and EMS had {len(bt_pre)} days when two or more Bound Tree charges together passed $5,000 while each stayed at or below it; the largest was three charges totaling ${bt_top["total"]:,.2f} on {long_date(date.fromisoformat(bt_top["date"]))}. The card file names no station or cardholder, and we have not seen the invoices.') if od_name == 'Bound Tree Medical' and bt_pre else '.'
     lh = d['limit_history']
     ly = {r['year']: r for r in lh['by_year']}
     pile25 = lambda yr: ly[yr]['n25'] / (ly[yr]['b25'] / 4)
@@ -590,7 +594,7 @@ def page(d):
 <p>The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied, and whether any charge bought computers, which <a href="{DCPS_RULE}">DCPS's card rules</a> restrict or require prior approval for.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder or school, so charges on one day may come from different schools buying separately. We have not seen an invoice or approval for any of these charges.</p>
 <h3>Do agencies with earlier splitting findings still pile up under $5,000?</h3>
-<p>Two of them do. Fire and EMS, where a 2004 inspector general audit described split card purchases, has {rp['rows'][1]['near']} charges from $4,900 to $4,999.99 in 2022–2025, {rp['rows'][1]['ratio']:.1f} times a typical $100 range just below, more than DCPS's {rp['rows'][0]['ratio']:.1f}; {od_top['near']} of them are with {e(od_name)}. The others have few charges in that range. A pile-up repeats the pattern, not the finding: it does not show that any of these charges was split.</p>
+<p>Two of them do. Fire and EMS, where a 2004 inspector general audit described split card purchases, has {rp['rows'][1]['near']} charges from $4,900 to $4,999.99 in 2022–2025, {rp['rows'][1]['ratio']:.1f} times a typical $100 range just below, more than DCPS's {rp['rows'][0]['ratio']:.1f}; {od_top['near']} of them are with {e(od_name)}{bt_html} The others have few charges in that range. A pile-up repeats the pattern, not the finding: it does not show that any of these charges was split.</p>
 <div class="connection"><table><thead><tr><th>Agency</th><th>Earlier finding</th><th>$4,900–$4,999.99</th><th>Times typical</th></tr></thead><tbody>{rp_rows}</tbody></table></div>
 <p class="small">Typical is the average of the eight $100 ranges from $4,000 to $4,799.99 for that agency. Youth Rehabilitation Services, where an agency table says the purchasing office approved dividing one electrical payment into four charges, has no charges from $4,000 to $4,999.99 in these years. Citywide the figure is {hp['ratio']:.1f}.</p>
 <h3>Do other agencies pile up under $2,500?</h3>
