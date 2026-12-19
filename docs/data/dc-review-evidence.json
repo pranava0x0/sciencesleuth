@@ -3,47 +3,63 @@
     {
       "rank": 1,
       "category": "Contract approvals",
-      "title": "Two device contracts: $11.4m in matched payments",
-      "summary": "OIG listed these MVS contracts among those lacking Council approval as of June 2024. Ten vouchers on two matching POs total $11,412,382.10.",
+      "title": "School laptops: $11.4m paid under contracts missing approval",
+      "summary": "DC Public Schools bought Lenovo student laptops and Dell teacher laptops from MVS Inc., a Washington-based technology supplier. The Office of the Inspector General (OIG) found the contracts lacked Council approval as of June 2024.",
       "source_title": "OIG No. 23-E-09-PS0(m) - District Compliance with the Home Rule Act, PPRA, and District Code Evaluation: Part I - DCPS",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-E-09-PS0%28m%29%20-%20District%20Compliance%20with%20the%20Home%20Rule%20Act%2C%20PPRA%2C%20and%20District%20Code%20Evaluation%20Part%20I%20-%20DCPS.pdf",
       "source_page": 52,
       "date": "2025-07-09",
       "next_check": "Match each payment to its contract action and seek any later Council approval.",
-      "context": "The audit covers FY2020\u20132023. These selected POs do not represent every payment under the two contracts. DCPS reported new approval controls introduced in 2024.",
-      "raw_file": "dc-report-4b7a2985f97fbdd8.pdf"
+      "context": "We matched ten payment records totaling $11,412,382.10 to two purchase orders (POs) under these contracts. This establishes payments, not missing computers or a loss. The audit covers fiscal years 2020\u20132023; the school system reported new approval controls in 2024.",
+      "raw_file": "dc-report-4b7a2985f97fbdd8.pdf",
+      "status": "Previously investigated",
+      "contribution": "Our check: $11.4m in payments matched; later approval remains unresolved.",
+      "additional_sources": [
+        {
+          "label": "School oversight report: Lenovo student computers",
+          "url": "https://dccouncil.gov/wp-content/uploads/2024/08/DCPS-Responses-to-FY24-POH-Questions.pdf#page=20"
+        },
+        {
+          "label": "MVS Inc.: company description",
+          "url": "https://www.mvsconsulting.com/about-us"
+        }
+      ]
     },
     {
       "rank": 2,
       "category": "Vendor\u2013official relationship",
       "title": "A superintendent directed business to her outside employer",
-      "summary": "BEGA\u2019s settlement records M. Stinson influencing a principal to fund $30,000 of work with Relay while consulting for Relay herself.",
+      "summary": "The Board of Ethics and Government Accountability (BEGA) found that superintendent M. Stinson helped secure a $30,000 school commitment to Relay Graduate School of Education, which provides teacher and principal training. Relay was also paying her as a consultant.",
       "source_title": "M. Stinson negotiated disposition, 25-0008-F",
       "url": "https://bega.dc.gov/sites/bega/files/publication/attachments/25-0008-F%20-%20M%20Stinson%20Negotiated%20Disposition.pdf",
       "source_page": 2,
       "date": "2025-10-03",
       "next_check": "Match the May 2023 budget commitment to a school, PO, invoice and approval record.",
-      "context": "The signed October 2025 settlement imposed a $15,000 fine. We found 30 Relay orders in the 2022\u20132025 snapshot, but no exact $30,000 order. The unnamed school cannot be matched from these fields alone; the other orders are not implicated by association.",
-      "raw_file": "dc-report-5d0acf1b63a4e312.pdf"
+      "context": "The October 2025 settlement imposed a $15,000 fine. Our search found 30 Relay purchase orders in 2022\u20132025, but none for exactly $30,000. Two $30,000 payments elsewhere belong to a different education agency, so they do not identify the unnamed school. Other Relay orders are not implicated by association.",
+      "raw_file": "dc-report-5d0acf1b63a4e312.pdf",
+      "status": "Previously investigated",
+      "contribution": "Our check: the school purchase remains unidentified."
     },
     {
       "rank": 3,
       "category": "Contract oversight",
-      "title": "A contractor approved and rejected invoices",
-      "summary": "OIG identified contractor actions in PASS without contracting-officer approval. DGS disputed the characterization and said its employees make final decisions.",
+      "title": "A construction inspector took invoice-approval actions",
+      "summary": "A construction-inspection contractor approved one invoice and rejected another without the contracting officer\u2019s approval, according to the Office of the Inspector General (OIG). The Department of General Services (DGS), which manages city buildings, disputed this finding and said its employees make final decisions.",
       "source_title": "Audit of Agencies\u2019 Contract Administration Effectiveness | OIG No. 24-1-03AT",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/Agencies%E2%80%99%20Contract%20Administration%20Effectiveness%20Audit%20Report%2024-1-03AT_rev5.28.25%201.pdf",
       "source_page": 17,
       "date": "2025-05-27",
       "next_check": "Obtain the approval log for DCAM-21-CS-RFP-0008P, task order 3, and distinguish each approval role.",
-      "context": "The report records a DGS project manager approving one payment after the contractor. It does not establish that the contractor received an improper payment.",
-      "raw_file": "dc-report-d068cd5cbf385305.pdf"
+      "context": "The actions occurred in the Procurement Automated Support System (PASS), the city\u2019s purchasing and invoice software. The audit notes that a government project manager approved one payment after the contractor. It does not establish an improper payment. We have not obtained the approval log.",
+      "raw_file": "dc-report-d068cd5cbf385305.pdf",
+      "status": "Previously investigated",
+      "contribution": "Audit finding only; the agency disputes it."
     },
     {
       "rank": 4,
       "category": "Consulting",
-      "title": "The Bobb order names both uniforms and temporary staff",
-      "summary": "The posted March 2023 order contradicts itself: section 1 describes branding and uniforms; Attachment A already specifies temporary staff and operational reviews. Two vouchers named by OIG total $69,940.",
+      "title": "A consulting order describes uniforms and temporary staff",
+      "summary": "The Office of the Inspector General (OIG) questioned spending on the Robert Bobb Group, a management consultancy. The posted March 2023 order describes branding and uniforms in section 1, but temporary staff and operational reviews in Attachment A. Two payments named in the audit total $69,940.",
       "source_title": "OIG No. 23-E-08-CR0 Closeout Letter - Compliance with Procurement and Contract Administration Requirements for The Robert Bobb Group Contract DCSS-CW56402",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/DLCP%20PPRA%20-%20Closure%20Letter.pdf",
       "source_page": 4,
@@ -51,6 +67,8 @@
       "next_check": "Obtain the July 25 modification, applicable master rates, approved timesheets and dated work products.",
       "context": "Section 15 gives Attachment A precedence. Staffing duties therefore appear in the posted signed order, not just the later modification. This does not establish performance or resolve OIG\u2019s potential-waste and pricing concerns. PDF metadata supports March 2023 origin but does not prove version history.",
       "raw_file": "dc-report-8cf05e12fa7b287b.pdf",
+      "status": "Previously investigated",
+      "contribution": "Our check: the signed order already included staffing duties.",
       "additional_source": {
         "label": "Posted signed order: scope p2/p12, precedence p11",
         "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDY0MzjCpkJhc2UgUGVyaW9kwqZ7MEZBRUE1MTctRUY4RC00NkE5LUI4NDctRTJGMTk3MDU1MjBGfQ%3D%3D#page=12"
@@ -60,79 +78,91 @@
       "rank": 5,
       "category": "Political spending",
       "title": "Public money paid for political photographs",
-      "summary": "ODCA attributed $2,225 in partisan political spending to ANC 8C\u2019s chair. Other payments lacked enough documentation to determine their purpose.",
+      "summary": "The Office of the DC Auditor attributed $2,225 in partisan political spending to the chair of Advisory Neighborhood Commission 8C, a local elected body. Other payments lacked enough documentation to determine their purpose.",
       "source_title": "ANC 8C Funds Used for Political Activity",
       "url": "https://dcauditor.org/wp-content/uploads/2025/12/ANC.8C.Political.Activity.Report.12.16.25.pdf",
       "source_page": 3,
       "date": "2025-12-16",
       "next_check": "Check whether reimbursement occurred and compare the invoices with the identified published photographs.",
       "context": "The audit distinguishes documented political use from spending whose purpose it could not determine. Its review covers October 2021\u2013March 2024.",
-      "raw_file": "dc-report-451cefd870506750.pdf"
+      "raw_file": "dc-report-451cefd870506750.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 6,
       "category": "Payroll",
       "title": "Overtime paid without approval or work records",
-      "summary": "ODCA found unapproved overtime payments and missing evidence of hours worked at DOES\u2019s unemployment office.",
+      "summary": "The Office of the DC Auditor found unapproved overtime payments and missing work records at the Department of Employment Services\u2019 unemployment office.",
       "source_title": "DOES Unemployment Compensation Can Improve Overtime Policy Compliance and Work Culture",
       "url": "https://dcauditor.org/wp-content/uploads/2024/07/DOES.Overtime.Report.7.3.24.pdf",
       "source_page": 3,
       "date": "2024-07-03",
       "next_check": "Reconcile payroll entries with approvals, system activity and completed claims.",
       "context": "Missing work records do not establish that no work occurred. The report\u2019s historical scope is distinct from its July 2024 publication date.",
-      "raw_file": "dc-report-fde48f17fe2b94b6.pdf"
+      "raw_file": "dc-report-fde48f17fe2b94b6.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 7,
       "category": "Grants",
       "title": "More than $2m released without adequate checks",
-      "summary": "OIG\u2019s 2025 management report describes grant payments without sufficient eligibility or milestone verification across agencies.",
+      "summary": "The Office of the Inspector General\u2019s 2025 management report describes grant payments without sufficient checks that recipients qualified or had completed the required work.",
       "source_title": "MIR - Grant Management Practices - OIG No. 2025-MIR-01 (IU-24-00498) - (April 11, 2025)",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/MIR%20Grant%20Management%20Programs.pdf",
       "source_page": 1,
       "date": "2025-04-11",
       "next_check": "Obtain the underlying grants, recipients and payment milestones for investigation IU-24-00498.",
       "context": "The public report does not name the grantees or establish how much money was lost.",
-      "raw_file": "dc-report-1943d75ee98ba7b1.pdf"
+      "raw_file": "dc-report-1943d75ee98ba7b1.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 8,
       "category": "Animal welfare",
       "title": "Animal-shelter costs outside the contract",
-      "summary": "ODCA found DC Health reimbursed goods and services the shelter contract did not permit, alongside failures to monitor deliverables.",
+      "summary": "The Office of the DC Auditor found that the health department reimbursed goods and services the animal-shelter contract did not permit and failed to check some required work.",
       "source_title": "DC Health Did Not Adequately Monitor Animal Shelter Contract",
       "url": "https://dcauditor.org/wp-content/uploads/2025/08/ODCA_AnimalShelter_Web_v6.pdf",
       "source_page": 4,
       "date": "2025-08-20",
       "next_check": "Identify the disallowed invoice lines and whether DC Health sought repayment.",
       "context": "The same audit found adequate review and exploration of alternatives before euthanasia; that issue should not be conflated with reimbursement findings.",
-      "raw_file": "dc-report-2cf431f2692bca48.pdf"
+      "raw_file": "dc-report-2cf431f2692bca48.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 9,
       "category": "Grants",
       "title": "Main Streets awards to lower-scoring applicants",
-      "summary": "OIG found insufficient documentation for some grant-selection decisions and weak checks on spending and subgrants.",
+      "summary": "Main Streets funds neighborhood business districts. The Office of the Inspector General found poorly documented award decisions, including awards to lower-scoring applicants, and weak checks on spending.",
       "source_title": "Special Evaluation of D.C. Main Streets Program",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/Report%20No.%2023-I-02EN0%20DCMS%20Final%20Report%202.17.23.pdf",
       "source_page": 15,
       "date": "2023-02-17",
       "next_check": "Compare scoring sheets, award justifications, related-party disclosures and subgrant receipts.",
       "context": "OIG did not determine the underlying complaints were true. The agency fully agreed with 11 recommendations, partially with four, and disagreed with two.",
-      "raw_file": "dc-report-5be48eec466b6f66.pdf"
+      "raw_file": "dc-report-5be48eec466b6f66.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 10,
       "category": "Housing loans",
       "title": "Loan servicing omitted cash-flow analysis",
-      "summary": "OIG found a key DHCD loan-servicing need was absent from the TCAM contract, despite being discussed in the vendor\u2019s proposal.",
+      "summary": "The Department of Housing and Community Development hired TCAM to service housing loans. The Office of the Inspector General found the contract omitted analysis needed to calculate repayments tied to borrowers\u2019 cash flow, although the company\u2019s proposal discussed it.",
       "source_title": "DHCD Evaluation of Loan Servicing Contracts",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2023-I-01DB0%20--%20DHCD%20Evaluation%20of%20Loan%20Servicing%20Contracts.pdf",
       "source_page": 4,
       "date": "2022-12-23",
       "next_check": "Check later contract terms and whether cash-flow-contingent loan repayments were calculated and collected.",
       "context": "The omission is in the purchasing requirements. It is not evidence that the contractor failed to deliver a contracted service.",
-      "raw_file": "dc-report-8475dbc97c6a07b5.pdf"
+      "raw_file": "dc-report-8475dbc97c6a07b5.pdf",
+      "status": "Previously investigated",
+      "contribution": "Follow-up underway: later contract terms and repayment records."
     },
     {
       "rank": 11,
@@ -145,52 +175,61 @@
       "date": "2022-08-01",
       "next_check": "Test September purchases against actual delivery dates, operational needs and competition records.",
       "context": "This is a systemwide risk assessment, not a finding against a named vendor.",
-      "raw_file": "dc-report-52ca9dd0636a69a6.pdf"
+      "raw_file": "dc-report-52ca9dd0636a69a6.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 12,
       "category": "Split purchases",
-      "title": "OIG found deliberate splitting to retain a vendor",
-      "summary": "A March 2025 investigative summary says a DHS analyst split a requisition above $10,000 to direct the purchase to a particular vendor.",
+      "title": "An analyst split a purchase to keep a preferred vendor",
+      "summary": "The Office of the Inspector General found that a Department of Human Services analyst divided an $18,938 purchase into $9,110 and $9,828 requests to retain a preferred vendor. The finding concerns a deliberate split, supported by an email\u2014not merely similar amounts.",
       "source_title": "Investigative Summary | Findings of Misconduct by a District of Columbia Department of Human Services Program Analyst | OIG # 21-00708",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/Admin%20Investigative%20Summary%20%2821-00708%29.pdf",
       "source_page": 1,
       "date": "2025-03-17",
       "next_check": "Use the established case to identify the documents needed to resolve new small-order groups.",
-      "context": "This is an attributed administrative misconduct finding. The public summary does not identify the analyst or supplier.",
-      "raw_file": "dc-report-39cc4cc1c6c2868c.pdf"
+      "context": "The March 2025 summary and later annual report document an administrative misconduct finding. They do not name the analyst or supplier. Two matching orders and payments to Formost Advanced Creations are a possible match; the published finding gives no order numbers to confirm it.",
+      "raw_file": "dc-report-39cc4cc1c6c2868c.pdf",
+      "status": "Previously investigated",
+      "contribution": "Our check: matching order and payment amounts; case identity unconfirmed."
     },
     {
       "rank": 13,
       "category": "Relief funds",
-      "title": "CARES subgrants lacked monitoring controls",
-      "summary": "ODCA\u2019s review identified weak subrecipient oversight and appropriation issues. It also found the examined expenditures met federal use requirements.",
+      "title": "Pandemic-relief grants lacked monitoring controls",
+      "summary": "The Office of the DC Auditor found weak oversight of organizations receiving pandemic-relief grants and problems with spending authorization. It also found that the examined expenses met federal use requirements.",
       "source_title": "Controls Lacking in CARES Act/Coronavirus Relief Fund Spending",
       "url": "https://dcauditor.wpenginepowered.com/wp-content/uploads/2023/11/CARES.Act_.Funding.Report.8.24.23.Web_.pdf",
       "source_page": 2,
       "date": "2023-08-24",
       "next_check": "Inspect subrecipient risk assessments, monitoring and documentation, rather than treating every relief payment as improper.",
       "context": "The report expressly did not find unnecessary or pandemic-unrelated expenditures in its analysis.",
-      "raw_file": "dc-report-544847b7def903d9.pdf"
+      "raw_file": "dc-report-544847b7def903d9.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     },
     {
       "rank": 14,
       "category": "Technology spending",
-      "title": "IT projects bypassed central review",
-      "summary": "The 2022 assessment found inconsistent procurement policies and agencies that did not consult OCTO for capital IT purchases.",
+      "title": "Technology projects bypassed central review",
+      "summary": "The 2022 assessment found that agencies bought technology without consulting the Office of the Chief Technology Officer, which coordinates the city\u2019s technology systems.",
       "source_title": "FY 2022 IT Capital Projects Procurement Risk Assessment",
       "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021%20-%201%20-29MA%28a%29%20--%20IT%20Capital%20Projects%20Risk%20Assessment.pdf",
       "source_page": 20,
       "date": "2022-06-23",
       "next_check": "Follow project amendments, price changes, approvals and acceptance milestones.",
       "context": "The report identifies governance risks; project cost growth by itself is not evidence of misconduct.",
-      "raw_file": "dc-report-7831ea1b6831c291.pdf"
+      "raw_file": "dc-report-7831ea1b6831c291.pdf",
+      "status": "Previously investigated",
+      "contribution": "No new finding; follow-up records needed."
     }
   ],
   "order_priorities": [
     {
       "vendor": "BAYNE LLC",
       "date": "2025-02-18",
+      "status": "New lead \u00b7 unresolved",
       "reason": "Three orders, one school and the same supplies title. All contract fields say N/A.",
       "context": "Separate requisitions and a generic title cannot establish whether this was one requirement. Request invoices and ordering authority.",
       "orders": [
@@ -294,6 +333,7 @@
     {
       "vendor": "MDM OFFICE SYSTEMS INC",
       "date": "2024-06-17",
+      "status": "New lead \u00b7 unresolved",
       "reason": "Two library-furniture orders share requisition RK269478.",
       "context": "Both cite C1776. Check supply-contract ordering terms and whether delivery or item allocation explains two orders.",
       "orders": [
@@ -348,6 +388,7 @@
     {
       "vendor": "ABC TECHNICAL SOLUTIONS INC",
       "date": "2023-07-26",
+      "status": "New lead \u00b7 unresolved",
       "reason": "Two orders describe drums and toner for the same kiosk printers. Both were paid on 29 August 2023.",
       "context": "Both cite C15346-V6. Related supplies may still be legitimate separate purchases.",
       "orders": [
@@ -402,6 +443,7 @@
     {
       "vendor": "LELAND NELSON BURTON",
       "date": "2023-12-13",
+      "status": "New lead \u00b7 unresolved",
       "reason": "Two orders have identical HD Woodson professional-development titles and no contract number entered.",
       "context": "Training sessions, dates and participant groups are not available in the ledger.",
       "orders": [
@@ -456,6 +498,7 @@
     {
       "vendor": "COAST 2 COAST TRAVEL  INC",
       "date": "2025-06-11",
+      "status": "New lead \u00b7 unresolved",
       "reason": "Two orders describe the same Cardozo Kings Dominion trip; both were paid on 27 June 2025.",
       "context": "Bus capacity or separate services may explain two purchases. Compare itemized invoices.",
       "orders": [
@@ -510,7 +553,8 @@
     {
       "vendor": "AD BOX AGENCY GROUP LLC",
       "date": "2024-09-17",
-      "reason": "Two OCTO promotional-item orders have identical titles. Paid vouchers total $720 less than the order amounts.",
+      "status": "New lead \u00b7 unresolved",
+      "reason": "Two Office of the Chief Technology Officer promotional-item orders have identical titles. Paid vouchers total $720 less than the order amounts.",
       "context": "Both cite C17400-V6. A lower paid amount can reflect partial performance or later adjustments; it is not a loss estimate.",
       "orders": [
         {
@@ -564,6 +608,7 @@
     {
       "vendor": "FREDERIC YONNET",
       "date": "2022-08-25",
+      "status": "New lead \u00b7 unresolved",
       "reason": "Orders on 25 and 26 August have the same Murals DC materials title; both were paid on 14 October 2022. This is a consecutive-day pair, outside the same-day screen.",
       "context": "The public record lacks itemized scope and approval documents. No personal tie is inferred.",
       "orders": [
