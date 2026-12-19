@@ -1,0 +1,86 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed to this compact form; the sandbox shell could not reach the host. `python3 scripts/dc_card_limits.py --fetch` rebuilds this file from live responses.",
+ "query_id": "near_limit_merchants",
+ "rows": [
+  {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "agency": "District of Columbia Public Schools",
+   "count": 147,
+   "total": 731139.94
+  },
+  {
+   "merchant": "IN *PRECISION CAPITAL",
+   "agency": "District of Columbia Public Schools",
+   "count": 74,
+   "total": 368231.0
+  },
+  {
+   "merchant": "METROPOLITAN",
+   "agency": "District of Columbia Public Schools",
+   "count": 51,
+   "total": 253781.36
+  },
+  {
+   "merchant": "U.S. OFFICE SOLUTIONS",
+   "agency": "District of Columbia Public Schools",
+   "count": 47,
+   "total": 233751.81
+  },
+  {
+   "merchant": "BLUEBAY OFFICE INC",
+   "agency": "District of Columbia Public Schools",
+   "count": 42,
+   "total": 208852.13
+  },
+  {
+   "merchant": "ABC SUPPLY",
+   "agency": "District of Columbia Public Schools",
+   "count": 37,
+   "total": 183996.32
+  },
+  {
+   "merchant": "TOTAL OFFICE PRODUCTS,",
+   "agency": "District of Columbia Public Schools",
+   "count": 30,
+   "total": 149404.77
+  },
+  {
+   "merchant": "LASER ART INC",
+   "agency": "District of Columbia Public Schools",
+   "count": 25,
+   "total": 124896.84
+  },
+  {
+   "merchant": "BOUND TREE MEDICAL LLC",
+   "agency": "Fire & Emergency Medical Services",
+   "count": 25,
+   "total": 124049.21
+  },
+  {
+   "merchant": "IN *GENERAL MERCHANDIS",
+   "agency": "District of Columbia Public Schools",
+   "count": 19,
+   "total": 94631.79
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Department of Parks & Recreation",
+   "count": 19,
+   "total": 94396.32
+  },
+  {
+   "merchant": "METROPOLITAN OFFICE",
+   "agency": "District of Columbia Public Schools",
+   "count": 16,
+   "total": 79695.88
+  },
+  {
+   "merchant": "IN *BRISCOE & WOODS SE",
+   "agency": "District of Columbia Public Schools",
+   "count": 15,
+   "total": 74708.95
+  }
+ ]
+}
