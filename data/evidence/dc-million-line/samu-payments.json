@@ -1,0 +1,293 @@
+{
+ "source": "https://contracts.ocp.dc.gov/api/payments/search",
+ "filter": "Supplier = SAMU Foundation (dba SAMU First Response",
+ "rows": [
+  {
+   "poNumber": "PO701234",
+   "voucherNumber": "VON03209",
+   "paymentDate": "12/24/2023",
+   "voucherAmount": "$627,573.64",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO703007",
+   "voucherNumber": "VON12900",
+   "paymentDate": "2/10/2024",
+   "voucherAmount": "$616,650.81",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO703006",
+   "voucherNumber": "VON12905",
+   "paymentDate": "2/10/2024",
+   "voucherAmount": "$608,868.35",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO705529",
+   "voucherNumber": "VON33870",
+   "paymentDate": "4/12/2024",
+   "voucherAmount": "$992,874.51",
+   "contractNumber": "CW115239"
+  },
+  {
+   "poNumber": "PO705528",
+   "voucherNumber": "VON37516",
+   "paymentDate": "5/17/2024",
+   "voucherAmount": "$992,874.51",
+   "contractNumber": "CW115321"
+  },
+  {
+   "poNumber": "PO706190",
+   "voucherNumber": "VON37532",
+   "paymentDate": "4/23/2024",
+   "voucherAmount": "$831,583.49",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO707648",
+   "voucherNumber": "VON50017",
+   "paymentDate": "5/29/2024",
+   "voucherAmount": "$992,874.51",
+   "contractNumber": "CW116144"
+  },
+  {
+   "poNumber": "PO707631",
+   "voucherNumber": "VON55852",
+   "paymentDate": "6/11/2024",
+   "voucherAmount": "$992,874.51",
+   "contractNumber": "CW116146"
+  },
+  {
+   "poNumber": "PO707632",
+   "voucherNumber": "VON55863",
+   "paymentDate": "6/11/2024",
+   "voucherAmount": "$802,993.50",
+   "contractNumber": "CW116149"
+  },
+  {
+   "poNumber": "PO711263",
+   "voucherNumber": "VON76020",
+   "paymentDate": "8/13/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW117791"
+  },
+  {
+   "poNumber": "PO711265",
+   "voucherNumber": "VON76021",
+   "paymentDate": "8/13/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW117794"
+  },
+  {
+   "poNumber": "PO711264",
+   "voucherNumber": "VON76042",
+   "paymentDate": "8/13/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW117789"
+  },
+  {
+   "poNumber": "PO711644",
+   "voucherNumber": "VON81554",
+   "paymentDate": "8/24/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW117796"
+  },
+  {
+   "poNumber": "PO712907",
+   "voucherNumber": "VON91802",
+   "paymentDate": "9/24/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW119259"
+  },
+  {
+   "poNumber": "PO713310",
+   "voucherNumber": "VON93767",
+   "paymentDate": "9/28/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW119257"
+  },
+  {
+   "poNumber": "PO713678",
+   "voucherNumber": "VON99054",
+   "paymentDate": "10/9/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO713877",
+   "voucherNumber": "VOO04239",
+   "paymentDate": "10/17/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW119390"
+  },
+  {
+   "poNumber": "PO713784",
+   "voucherNumber": "VOO08658",
+   "paymentDate": "10/22/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW120834"
+  },
+  {
+   "poNumber": "PO713783",
+   "voucherNumber": "VOO09284",
+   "paymentDate": "10/17/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW120881"
+  },
+  {
+   "poNumber": "PO719062",
+   "voucherNumber": "VOO21919",
+   "paymentDate": "12/20/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO719059",
+   "voucherNumber": "VOO21920",
+   "paymentDate": "12/24/2024",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "TBD"
+  },
+  {
+   "poNumber": "PO719061",
+   "voucherNumber": "VOO21921",
+   "paymentDate": "12/24/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO719042",
+   "voucherNumber": "VOO21931",
+   "paymentDate": "12/20/2024",
+   "voucherAmount": "$677,000.00",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO719871",
+   "voucherNumber": "VOO31192",
+   "paymentDate": "1/31/2025",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO719872",
+   "voucherNumber": "VOO38828",
+   "paymentDate": "3/4/2025",
+   "voucherAmount": "$471,702.51",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO721602",
+   "voucherNumber": "VOO52297",
+   "paymentDate": "4/14/2025",
+   "voucherAmount": "$495,286.94",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO723920",
+   "voucherNumber": "VOO52976",
+   "paymentDate": "4/10/2025",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW11932"
+  },
+  {
+   "poNumber": "PO723239",
+   "voucherNumber": "VOO58263",
+   "paymentDate": "4/21/2025",
+   "voucherAmount": "$483,592.20",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO723923",
+   "voucherNumber": "VOO58352",
+   "paymentDate": "4/21/2025",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO721604",
+   "voucherNumber": "VOO63125",
+   "paymentDate": "5/12/2025",
+   "voucherAmount": "$520,998.45",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO723922",
+   "voucherNumber": "VOO65587",
+   "paymentDate": "5/20/2025",
+   "voucherAmount": "$425,135.15",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO724655",
+   "voucherNumber": "VOO66287",
+   "paymentDate": "5/19/2025",
+   "voucherAmount": "$345,000.00",
+   "contractNumber": "CW119312"
+  },
+  {
+   "poNumber": "PO725968",
+   "voucherNumber": "VOO79155",
+   "paymentDate": "7/21/2025",
+   "voucherAmount": "$214,401.55",
+   "contractNumber": "CW126234"
+  },
+  {
+   "poNumber": "PO724454",
+   "voucherNumber": "VOO81864",
+   "paymentDate": "7/21/2025",
+   "voucherAmount": "$430,920.14",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO727640",
+   "voucherNumber": "VOO85075",
+   "paymentDate": "8/1/2025",
+   "voucherAmount": "$115,560.90",
+   "contractNumber": "CW126234"
+  },
+  {
+   "poNumber": "PO726044",
+   "voucherNumber": "VOO88644",
+   "paymentDate": "9/2/2025",
+   "voucherAmount": "$275,079.32",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO726044",
+   "voucherNumber": "VOO88678",
+   "paymentDate": "8/29/2025",
+   "voucherAmount": "$267,681.55",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO724454",
+   "voucherNumber": "VOO89858",
+   "paymentDate": "8/25/2025",
+   "voucherAmount": "$35,750.00",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO727640",
+   "voucherNumber": "VOO89876",
+   "paymentDate": "8/19/2025",
+   "voucherAmount": "$115,560.90",
+   "contractNumber": "CW126234"
+  },
+  {
+   "poNumber": "PO726044",
+   "voucherNumber": "VOO91976",
+   "paymentDate": "8/25/2025",
+   "voucherAmount": "$267,699.29",
+   "contractNumber": null
+  },
+  {
+   "poNumber": "PO724454",
+   "voucherNumber": "VOO91978",
+   "paymentDate": "8/25/2025",
+   "voucherAmount": "$17,381.65",
+   "contractNumber": null
+  }
+ ]
+}
