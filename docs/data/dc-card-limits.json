@@ -14,6 +14,10 @@
   "bins": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+2000+AND+TRANSACTION_AMOUNT+%3C+5500&groupByFieldsForStatistics=FLOOR%28TRANSACTION_AMOUNT%2F100%29&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
   "near_limit_merchants": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=VENDOR_NAME%2CAGENCY&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+15&orderByFields=n+DESC&f=json",
   "abc_by_agency_year": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+%28VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27+OR+VENDOR_NAME+LIKE+%27%25BAYNE%25%27+OR+VENDOR_NAME+LIKE+%27MDM%25%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CAGENCY%2CEXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C%3D+5000+THEN+%27near5k%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "dcps_merchant_share": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "dcps_year_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "abc_dcps_category_2500": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E+2500+THEN+%27over2500%27+ELSE+%27upto2500%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "abc_pass_dcps": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27GA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
   "abc_same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=AGENCY%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22mx%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=TRANSACTION_DATE&f=json"
  },
  "citywide": {
@@ -1532,6 +1536,1087 @@
    }
   ]
  },
+ "dcps_comparison": {
+  "note": "Share of each seller descriptor's positive DCPS charges, 2022-2025, from $4,900 to $4,999.99. Purchase-order names are matched by name only.",
+  "dcps_near_limit_charges": 735,
+  "dcps_charges": 44943,
+  "dcps_share_of_citywide_near": 0.47,
+  "abc": {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "charges": 629,
+   "total": 1729433.1,
+   "near": 147,
+   "near_share": 0.234,
+   "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
+   "flagged_purchase_order_groups": 7
+  },
+  "others_min": 0.032,
+  "others_max": 0.103,
+  "rows": [
+   {
+    "merchant": "ABC TECHNICAL SOLUTION",
+    "charges": 629,
+    "total": 1729433.1,
+    "near": 147,
+    "near_share": 0.234,
+    "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
+    "flagged_purchase_order_groups": 7
+   },
+   {
+    "merchant": "ABC SUPPLY",
+    "charges": 359,
+    "total": 842482.14,
+    "near": 37,
+    "near_share": 0.103,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0
+   },
+   {
+    "merchant": "IN *BRISCOE & WOODS SE",
+    "charges": 151,
+    "total": 303335.19,
+    "near": 15,
+    "near_share": 0.099,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0
+   },
+   {
+    "merchant": "TOTAL OFFICE PRODUCTS",
+    "charges": 144,
+    "total": 252563.27,
+    "near": 12,
+    "near_share": 0.083,
+    "purchase_order_name": "TOTAL OFFICE PRODUCTS INC",
+    "flagged_purchase_order_groups": 3
+   },
+   {
+    "merchant": "METROPOLITAN OFFICE PR",
+    "charges": 41,
+    "total": 84212.93,
+    "near": 3,
+    "near_share": 0.073,
+    "purchase_order_name": "METROPOLITAN OFFICE PRODUCTS",
+    "flagged_purchase_order_groups": 12
+   },
+   {
+    "merchant": "IN *PRECISION CAPITAL",
+    "charges": 1141,
+    "total": 1970807.58,
+    "near": 74,
+    "near_share": 0.065,
+    "purchase_order_name": "PRECISION CAPITAL PARTNERS, LLC",
+    "flagged_purchase_order_groups": 1
+   },
+   {
+    "merchant": "BLUEBAY OFFICE INC",
+    "charges": 676,
+    "total": 1100572.96,
+    "near": 42,
+    "near_share": 0.062,
+    "purchase_order_name": "BLUEBAY OFFICE INC",
+    "flagged_purchase_order_groups": 1
+   },
+   {
+    "merchant": "LASER ART INC",
+    "charges": 456,
+    "total": 746934.51,
+    "near": 25,
+    "near_share": 0.055,
+    "purchase_order_name": "LASER ART INC",
+    "flagged_purchase_order_groups": 5
+   },
+   {
+    "merchant": "IN *GENERAL MERCHANDIS",
+    "charges": 383,
+    "total": 532391.58,
+    "near": 19,
+    "near_share": 0.05,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0
+   },
+   {
+    "merchant": "U.S. OFFICE SOLUTIONS",
+    "charges": 975,
+    "total": 1525315.12,
+    "near": 47,
+    "near_share": 0.048,
+    "purchase_order_name": "SKY LLC DBA/US OFFICE SOLUTIONS",
+    "flagged_purchase_order_groups": 6
+   },
+   {
+    "merchant": "METROPOLITAN",
+    "charges": 1102,
+    "total": 1821156.99,
+    "near": 51,
+    "near_share": 0.046,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0
+   },
+   {
+    "merchant": "TOTAL OFFICE PRODUCTS,",
+    "charges": 758,
+    "total": 1046805.78,
+    "near": 30,
+    "near_share": 0.04,
+    "purchase_order_name": "TOTAL OFFICE PRODUCTS INC",
+    "flagged_purchase_order_groups": 3
+   },
+   {
+    "merchant": "METROPOLITAN OFFICE",
+    "charges": 503,
+    "total": 688331.38,
+    "near": 16,
+    "near_share": 0.032,
+    "purchase_order_name": "METROPOLITAN OFFICE PRODUCTS",
+    "flagged_purchase_order_groups": 12
+   }
+  ],
+  "by_year": [
+   {
+    "year": 2022,
+    "near": 124,
+    "near_total": 616515.47,
+    "other": 11678,
+    "other_total": 7942558.57
+   },
+   {
+    "year": 2023,
+    "near": 163,
+    "near_total": 811220.88,
+    "other": 12736,
+    "other_total": 9739986.25
+   },
+   {
+    "year": 2024,
+    "near": 200,
+    "near_total": 995706.27,
+    "other": 11415,
+    "other_total": 9637051.23
+   },
+   {
+    "year": 2025,
+    "near": 248,
+    "near_total": 1233594.08,
+    "other": 8379,
+    "other_total": 8396386.91
+   }
+  ]
+ },
+ "abc_purchase_orders_dcps": {
+  "orders": 139,
+  "total": 866132.12,
+  "near_10k_orders": 26,
+  "near_10k_total": 258422.04,
+  "contract_c16077_orders": 108,
+  "rows": [
+   {
+    "po": "PO662672",
+    "contract": "C16077",
+    "amount": 4973.62,
+    "ordered_ms": 1649950640000
+   },
+   {
+    "po": "PO663346",
+    "contract": "C16077",
+    "amount": 4472.42,
+    "ordered_ms": 1651498228000
+   },
+   {
+    "po": "PO663530",
+    "contract": "C16077",
+    "amount": 6986.68,
+    "ordered_ms": 1651752089000
+   },
+   {
+    "po": "PO663531",
+    "contract": "C16077",
+    "amount": 4945.14,
+    "ordered_ms": 1651752091000
+   },
+   {
+    "po": "PO665480",
+    "contract": "C16077",
+    "amount": 2322.0,
+    "ordered_ms": 1654776058000
+   },
+   {
+    "po": "PO666467",
+    "contract": "C16077",
+    "amount": 1257.2,
+    "ordered_ms": 1656105276000
+   },
+   {
+    "po": "PO666610",
+    "contract": "C16077",
+    "amount": 4997.41,
+    "ordered_ms": 1656502305000
+   },
+   {
+    "po": "PO667854",
+    "contract": "C16077",
+    "amount": 500.0,
+    "ordered_ms": 1658942301000
+   },
+   {
+    "po": "PO668113",
+    "contract": "C16077",
+    "amount": 8883.88,
+    "ordered_ms": 1659361963000
+   },
+   {
+    "po": "PO668539",
+    "contract": "C16077",
+    "amount": 6485.88,
+    "ordered_ms": 1659699992000
+   },
+   {
+    "po": "PO669059",
+    "contract": "C16077",
+    "amount": 7265.6,
+    "ordered_ms": 1660585635000
+   },
+   {
+    "po": "PO669235",
+    "contract": "C16077",
+    "amount": 9916.5,
+    "ordered_ms": 1660763365000
+   },
+   {
+    "po": "PO669236",
+    "contract": "C16077",
+    "amount": 7428.4,
+    "ordered_ms": 1660764261000
+   },
+   {
+    "po": "PO669238",
+    "contract": "C16077",
+    "amount": 2871.96,
+    "ordered_ms": 1660764528000
+   },
+   {
+    "po": "PO669281",
+    "contract": "C16077",
+    "amount": 2741.6,
+    "ordered_ms": 1660765554000
+   },
+   {
+    "po": "PO669282",
+    "contract": "C16077",
+    "amount": 17342.52,
+    "ordered_ms": 1660765575000
+   },
+   {
+    "po": "PO669941",
+    "contract": "C16077",
+    "amount": 4827.0,
+    "ordered_ms": 1661561727000
+   },
+   {
+    "po": "PO669913",
+    "contract": "C15346-V6",
+    "amount": 6103.5,
+    "ordered_ms": 1661561952000
+   },
+   {
+    "po": "PO670214",
+    "contract": "C16077",
+    "amount": 12761.8,
+    "ordered_ms": 1661813872000
+   },
+   {
+    "po": "PO670321",
+    "contract": "C16077",
+    "amount": 5398.6,
+    "ordered_ms": 1661898499000
+   },
+   {
+    "po": "PO670546",
+    "contract": "C16077",
+    "amount": 18438.16,
+    "ordered_ms": 1662072475000
+   },
+   {
+    "po": "PO671121",
+    "contract": "C16077",
+    "amount": 6103.5,
+    "ordered_ms": 1662983504000
+   },
+   {
+    "po": "PO671143",
+    "contract": "n/a",
+    "amount": 14223.84,
+    "ordered_ms": 1662999749000
+   },
+   {
+    "po": "PO671461",
+    "contract": "C16077",
+    "amount": 1840.9,
+    "ordered_ms": 1663199110000
+   },
+   {
+    "po": "PO671537",
+    "contract": "C16077",
+    "amount": 2853.64,
+    "ordered_ms": 1663279173000
+   },
+   {
+    "po": "PO671685",
+    "contract": "C16077",
+    "amount": 4100.0,
+    "ordered_ms": 1663351384000
+   },
+   {
+    "po": "PO671990",
+    "contract": "C16077",
+    "amount": 9119.08,
+    "ordered_ms": 1663801058000
+   },
+   {
+    "po": "PO674927",
+    "contract": "C16077",
+    "amount": 1896.08,
+    "ordered_ms": 1666200055000
+   },
+   {
+    "po": "PO675166",
+    "contract": "C16077",
+    "amount": 3582.52,
+    "ordered_ms": 1666378468000
+   },
+   {
+    "po": "PO675605",
+    "contract": "C16077",
+    "amount": 1994.46,
+    "ordered_ms": 1666879559000
+   },
+   {
+    "po": "PO675620",
+    "contract": "C16077",
+    "amount": 4981.8,
+    "ordered_ms": 1666880799000
+   },
+   {
+    "po": "PO675974",
+    "contract": "C16077",
+    "amount": 1319.14,
+    "ordered_ms": 1667347118000
+   },
+   {
+    "po": "PO676209",
+    "contract": "C16077",
+    "amount": 1903.02,
+    "ordered_ms": 1667495528000
+   },
+   {
+    "po": "PO677183",
+    "contract": "C16077",
+    "amount": 1769.62,
+    "ordered_ms": 1668633437000
+   },
+   {
+    "po": "PO677829",
+    "contract": "C16077",
+    "amount": 1340.88,
+    "ordered_ms": 1669656307000
+   },
+   {
+    "po": "PO678842",
+    "contract": "C16077",
+    "amount": 9861.8,
+    "ordered_ms": 1670639267000
+   },
+   {
+    "po": "PO679814",
+    "contract": "C16077",
+    "amount": 2083.34,
+    "ordered_ms": 1671844057000
+   },
+   {
+    "po": "PO681708",
+    "contract": "C16077",
+    "amount": 5055.0,
+    "ordered_ms": 1674094667000
+   },
+   {
+    "po": "PO683113",
+    "contract": "C16077",
+    "amount": 1210.16,
+    "ordered_ms": 1675958954000
+   },
+   {
+    "po": "PO683384",
+    "contract": "C16077",
+    "amount": 1102.02,
+    "ordered_ms": 1676333970000
+   },
+   {
+    "po": "PO685357",
+    "contract": "C16077",
+    "amount": 24963.5,
+    "ordered_ms": 1680032903000
+   },
+   {
+    "po": "PO686686",
+    "contract": "C16077",
+    "amount": 3459.3,
+    "ordered_ms": 1682440281000
+   },
+   {
+    "po": "PO688713",
+    "contract": "N/A",
+    "amount": 20284.02,
+    "ordered_ms": 1685996191000
+   },
+   {
+    "po": "PO689421",
+    "contract": "C16077",
+    "amount": 6001.8,
+    "ordered_ms": 1687451366000
+   },
+   {
+    "po": "PO689737",
+    "contract": "C16077",
+    "amount": 9387.74,
+    "ordered_ms": 1687966594000
+   },
+   {
+    "po": "PO689967",
+    "contract": "C16077",
+    "amount": 5000.1,
+    "ordered_ms": 1688408685000
+   },
+   {
+    "po": "PO693259",
+    "contract": "C16077",
+    "amount": 7376.32,
+    "ordered_ms": 1693230250000
+   },
+   {
+    "po": "PO693515",
+    "contract": "N/A",
+    "amount": 6999.0,
+    "ordered_ms": 1693418438000
+   },
+   {
+    "po": "PO698014",
+    "contract": "C16077",
+    "amount": 2076.18,
+    "ordered_ms": 1697754176000
+   },
+   {
+    "po": "PO698523",
+    "contract": "C16077",
+    "amount": 4383.1,
+    "ordered_ms": 1698423050000
+   },
+   {
+    "po": "PO701017",
+    "contract": "C16077",
+    "amount": 4190.38,
+    "ordered_ms": 1702300695000
+   },
+   {
+    "po": "PO701115",
+    "contract": "C16077",
+    "amount": 1140.56,
+    "ordered_ms": 1702395559000
+   },
+   {
+    "po": "PO701717",
+    "contract": "C16077",
+    "amount": 2343.84,
+    "ordered_ms": 1703166678000
+   },
+   {
+    "po": "PO703339",
+    "contract": "C16077",
+    "amount": 9915.0,
+    "ordered_ms": 1706194127000
+   },
+   {
+    "po": "PO704210",
+    "contract": "C16077",
+    "amount": 9900.0,
+    "ordered_ms": 1707918738000
+   },
+   {
+    "po": "PO704780",
+    "contract": "C16077",
+    "amount": 4848.0,
+    "ordered_ms": 1709212037000
+   },
+   {
+    "po": "PO704934",
+    "contract": "C16077",
+    "amount": 2052.68,
+    "ordered_ms": 1709566788000
+   },
+   {
+    "po": "PO704940",
+    "contract": "C16077",
+    "amount": 3609.58,
+    "ordered_ms": 1709568648000
+   },
+   {
+    "po": "PO705067",
+    "contract": "C16077",
+    "amount": 3373.7,
+    "ordered_ms": 1709665093000
+   },
+   {
+    "po": "PO705135",
+    "contract": "C16077",
+    "amount": 1998.32,
+    "ordered_ms": 1709753940000
+   },
+   {
+    "po": "PO705339",
+    "contract": "C16077",
+    "amount": 2857.9,
+    "ordered_ms": 1710248543000
+   },
+   {
+    "po": "PO705684",
+    "contract": "C16077",
+    "amount": 9998.1,
+    "ordered_ms": 1710952601000
+   },
+   {
+    "po": "PO705838",
+    "contract": "C16077",
+    "amount": 369.11,
+    "ordered_ms": 1711382146000
+   },
+   {
+    "po": "PO706374",
+    "contract": "N/A",
+    "amount": 4950.0,
+    "ordered_ms": 1712591619000
+   },
+   {
+    "po": "PO706421",
+    "contract": "N/A",
+    "amount": 3462.5,
+    "ordered_ms": 1712669651000
+   },
+   {
+    "po": "PO707126",
+    "contract": "C16077",
+    "amount": 1365.82,
+    "ordered_ms": 1714393821000
+   },
+   {
+    "po": "PO707332",
+    "contract": "C16077",
+    "amount": 1498.4,
+    "ordered_ms": 1714663807000
+   },
+   {
+    "po": "PO707554",
+    "contract": "C16077",
+    "amount": 2869.6,
+    "ordered_ms": 1715257136000
+   },
+   {
+    "po": "PO707555",
+    "contract": "C16077",
+    "amount": 9990.0,
+    "ordered_ms": 1715258502000
+   },
+   {
+    "po": "PO707899",
+    "contract": "C16077",
+    "amount": 1398.25,
+    "ordered_ms": 1715966663000
+   },
+   {
+    "po": "PO707936",
+    "contract": "N/A",
+    "amount": 7503.12,
+    "ordered_ms": 1716174864000
+   },
+   {
+    "po": "PO708085",
+    "contract": "C16077",
+    "amount": 9961.0,
+    "ordered_ms": 1716393158000
+   },
+   {
+    "po": "PO708610",
+    "contract": "C16077",
+    "amount": 9914.23,
+    "ordered_ms": 1717515736000
+   },
+   {
+    "po": "PO708835",
+    "contract": "C16077",
+    "amount": 7000.0,
+    "ordered_ms": 1718126183000
+   },
+   {
+    "po": "PO708876",
+    "contract": "C16077",
+    "amount": 1400.12,
+    "ordered_ms": 1718126234000
+   },
+   {
+    "po": "PO708878",
+    "contract": "C16077",
+    "amount": 9950.0,
+    "ordered_ms": 1718126252000
+   },
+   {
+    "po": "PO708992",
+    "contract": "C16077",
+    "amount": 9954.89,
+    "ordered_ms": 1718205534000
+   },
+   {
+    "po": "PO709250",
+    "contract": "C16077",
+    "amount": 511.6,
+    "ordered_ms": 1718645281000
+   },
+   {
+    "po": "PO709264",
+    "contract": "C16077",
+    "amount": 9990.0,
+    "ordered_ms": 1718648919000
+   },
+   {
+    "po": "PO709345",
+    "contract": "C16077",
+    "amount": 9869.7,
+    "ordered_ms": 1718733007000
+   },
+   {
+    "po": "PO709462",
+    "contract": "N/A",
+    "amount": 9956.0,
+    "ordered_ms": 1718975622000
+   },
+   {
+    "po": "PO709460",
+    "contract": "N/A",
+    "amount": 9720.63,
+    "ordered_ms": 1718976513000
+   },
+   {
+    "po": "PO709467",
+    "contract": "C16077",
+    "amount": 2519.18,
+    "ordered_ms": 1718977388000
+   },
+   {
+    "po": "PO709583",
+    "contract": "C16077",
+    "amount": 9927.64,
+    "ordered_ms": 1719326719000
+   },
+   {
+    "po": "PO709616",
+    "contract": "C16077",
+    "amount": 9286.62,
+    "ordered_ms": 1719406792000
+   },
+   {
+    "po": "PO709710",
+    "contract": "C16077",
+    "amount": 9990.68,
+    "ordered_ms": 1719503423000
+   },
+   {
+    "po": "PO709883",
+    "contract": "C16077",
+    "amount": 6493.42,
+    "ordered_ms": 1719947929000
+   },
+   {
+    "po": "PO709907",
+    "contract": "C16077",
+    "amount": 3134.88,
+    "ordered_ms": 1720013708000
+   },
+   {
+    "po": "PO710226",
+    "contract": "C16077",
+    "amount": 9966.15,
+    "ordered_ms": 1720632190000
+   },
+   {
+    "po": "PO710240",
+    "contract": "C16077",
+    "amount": 4358.46,
+    "ordered_ms": 1720636183000
+   },
+   {
+    "po": "PO710252",
+    "contract": "C16077",
+    "amount": 4995.0,
+    "ordered_ms": 1720636333000
+   },
+   {
+    "po": "PO710242",
+    "contract": "C16077",
+    "amount": 1379.4,
+    "ordered_ms": 1720636357000
+   },
+   {
+    "po": "PO710298",
+    "contract": "N/A",
+    "amount": 5836.4,
+    "ordered_ms": 1720715656000
+   },
+   {
+    "po": "PO710563",
+    "contract": "n/a",
+    "amount": 2171.9,
+    "ordered_ms": 1721235317000
+   },
+   {
+    "po": "PO710578",
+    "contract": "N/A",
+    "amount": 778.44,
+    "ordered_ms": 1721238772000
+   },
+   {
+    "po": "PO710611",
+    "contract": "N/A",
+    "amount": 1650.0,
+    "ordered_ms": 1721311628000
+   },
+   {
+    "po": "PO710649",
+    "contract": "C16077",
+    "amount": 945.25,
+    "ordered_ms": 1721322057000
+   },
+   {
+    "po": "PO710797",
+    "contract": "C16077",
+    "amount": 4995.0,
+    "ordered_ms": 1721663506000
+   },
+   {
+    "po": "PO710857",
+    "contract": "C16077",
+    "amount": 9953.56,
+    "ordered_ms": 1721738465000
+   },
+   {
+    "po": "PO710855",
+    "contract": "N/A",
+    "amount": 1600.0,
+    "ordered_ms": 1721739244000
+   },
+   {
+    "po": "PO710875",
+    "contract": "N/A",
+    "amount": 2586.68,
+    "ordered_ms": 1721744451000
+   },
+   {
+    "po": "PO711327",
+    "contract": "C16077",
+    "amount": 7992.22,
+    "ordered_ms": 1722439844000
+   },
+   {
+    "po": "PO711659",
+    "contract": "C16077",
+    "amount": 3215.0,
+    "ordered_ms": 1723048886000
+   },
+   {
+    "po": "PO711729",
+    "contract": "N/A",
+    "amount": 5977.4,
+    "ordered_ms": 1723129338000
+   },
+   {
+    "po": "PO712217",
+    "contract": "N/A",
+    "amount": 1621.0,
+    "ordered_ms": 1724074004000
+   },
+   {
+    "po": "PO718045",
+    "contract": "C16077",
+    "amount": 3421.0,
+    "ordered_ms": 1731524753000
+   },
+   {
+    "po": "PO718679",
+    "contract": "N/A",
+    "amount": 1837.44,
+    "ordered_ms": 1732561541000
+   },
+   {
+    "po": "PO719080",
+    "contract": "N/A",
+    "amount": 6550.0,
+    "ordered_ms": 1733403705000
+   },
+   {
+    "po": "PO719786",
+    "contract": "N/A",
+    "amount": 6894.4,
+    "ordered_ms": 1734440741000
+   },
+   {
+    "po": "PO719826",
+    "contract": "N/A",
+    "amount": 4866.56,
+    "ordered_ms": 1734460099000
+   },
+   {
+    "po": "PO720771",
+    "contract": "N/A",
+    "amount": 1910.26,
+    "ordered_ms": 1736423123000
+   },
+   {
+    "po": "PO722048",
+    "contract": "N/A",
+    "amount": 9828.06,
+    "ordered_ms": 1738843540000
+   },
+   {
+    "po": "PO723086",
+    "contract": "N/A",
+    "amount": 5938.34,
+    "ordered_ms": 1741175943000
+   },
+   {
+    "po": "PO723636",
+    "contract": "C16077",
+    "amount": 9993.28,
+    "ordered_ms": 1742386991000
+   },
+   {
+    "po": "PO724421",
+    "contract": "C16077",
+    "amount": 6674.46,
+    "ordered_ms": 1744023906000
+   },
+   {
+    "po": "PO724598",
+    "contract": "C1650-V4",
+    "amount": 2748.06,
+    "ordered_ms": 1744285216000
+   },
+   {
+    "po": "PO725010",
+    "contract": "C16077",
+    "amount": 9958.08,
+    "ordered_ms": 1745860494000
+   },
+   {
+    "po": "PO725012",
+    "contract": "C16077",
+    "amount": 2783.2,
+    "ordered_ms": 1745860573000
+   },
+   {
+    "po": "PO725139",
+    "contract": "C16077",
+    "amount": 3950.0,
+    "ordered_ms": 1746193580000
+   },
+   {
+    "po": "PO725249",
+    "contract": "C16077",
+    "amount": 2083.35,
+    "ordered_ms": 1746624892000
+   },
+   {
+    "po": "PO725256",
+    "contract": "C16077",
+    "amount": 9960.0,
+    "ordered_ms": 1746625930000
+   },
+   {
+    "po": "PO725248",
+    "contract": "C16077",
+    "amount": 1878.0,
+    "ordered_ms": 1746626195000
+   },
+   {
+    "po": "PO725676",
+    "contract": "C16077",
+    "amount": 9884.4,
+    "ordered_ms": 1747742302000
+   },
+   {
+    "po": "PO725773",
+    "contract": "C16077",
+    "amount": 9879.7,
+    "ordered_ms": 1747919665000
+   },
+   {
+    "po": "PO725929",
+    "contract": "C15346-V6",
+    "amount": 9995.88,
+    "ordered_ms": 1748439389000
+   },
+   {
+    "po": "PO726311",
+    "contract": "C15346-V6",
+    "amount": 2163.31,
+    "ordered_ms": 1749222540000
+   },
+   {
+    "po": "PO726340",
+    "contract": "C16077",
+    "amount": 25752.4,
+    "ordered_ms": 1749471362000
+   },
+   {
+    "po": "PO726422",
+    "contract": "C16077",
+    "amount": 4982.2,
+    "ordered_ms": 1749642890000
+   },
+   {
+    "po": "PO726660",
+    "contract": "C16077",
+    "amount": 3990.66,
+    "ordered_ms": 1750175676000
+   },
+   {
+    "po": "PO727369",
+    "contract": "C16077",
+    "amount": 1876.0,
+    "ordered_ms": 1752149299000
+   },
+   {
+    "po": "PO727380",
+    "contract": "N/A",
+    "amount": 9948.89,
+    "ordered_ms": 1752156696000
+   },
+   {
+    "po": "PO727593",
+    "contract": "N/A",
+    "amount": 55120.0,
+    "ordered_ms": 1752667784000
+   },
+   {
+    "po": "PO727777",
+    "contract": "N/A",
+    "amount": 3580.5,
+    "ordered_ms": 1753097940000
+   },
+   {
+    "po": "PO727865",
+    "contract": "C16077",
+    "amount": 8401.58,
+    "ordered_ms": 1753195090000
+   },
+   {
+    "po": "PO728051",
+    "contract": "C16077",
+    "amount": 1500.45,
+    "ordered_ms": 1753702586000
+   },
+   {
+    "po": "PO732584",
+    "contract": "N/A",
+    "amount": 9734.48,
+    "ordered_ms": 1761582198000
+   },
+   {
+    "po": "PO732864",
+    "contract": "C16077",
+    "amount": 9958.5,
+    "ordered_ms": 1761741973000
+   },
+   {
+    "po": "PO735016",
+    "contract": "C16077",
+    "amount": 2060.52,
+    "ordered_ms": 1765290980000
+   },
+   {
+    "po": "PO735019",
+    "contract": "C16077",
+    "amount": 9599.12,
+    "ordered_ms": 1765291391000
+   }
+  ],
+  "what_titles_describe": "Order titles in the purchase-order layer describe custodial and cleaning supplies for individual schools and IT equipment; the contract field most often reads C16077, which we have not identified."
+ },
+ "abc_card_category": {
+  "rows": [
+   {
+    "category": "COMPUTER MAIN.-REPAIR-SERVICES NOT ELSEWHERE CLASS",
+    "over_2500": false,
+    "count": 310,
+    "total": 362747.53
+   },
+   {
+    "category": "COMPUTER MAIN.-REPAIR-SERVICES NOT ELSEWHERE CLASS",
+    "over_2500": true,
+    "count": 308,
+    "total": 1336472.12
+   },
+   {
+    "category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED",
+    "over_2500": false,
+    "count": 6,
+    "total": 10584.03
+   },
+   {
+    "category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED",
+    "over_2500": true,
+    "count": 5,
+    "total": 19629.42
+   }
+  ],
+  "over_2500_charges": 313,
+  "over_2500_total": 1356101.54,
+  "note": "Merchant category describes the seller as registered with the card network, not the item bought."
+ },
+ "audit_history": [
+  {
+   "id": "dca-2003-dcps",
+   "date": "2003-06-16",
+   "publisher": "DC Auditor",
+   "title": "Mismanagement, Noncompliance, and Ineffective Internal Controls Exposed School System Funds to a Significant Risk of Fraud, Waste, and Abuse",
+   "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf",
+   "scope": "DCPS, fiscal year 2001, extended to 2002 where appropriate (printed page 1)",
+   "limit_then": "$2,500 single purchase limit (printed pages 3 and 11)",
+   "finding": "DCPS cardholders circumvented the single purchase limit by splitting purchases (printed page 11). Examples: one cardholder's same-day, same-vendor classroom-supply purchases of $3,620.83 split into four transactions; another cardholder's four same-day plumbing-supply purchases totaling $4,346.85.",
+   "relevance": "Documented precedent: same-day, same-vendor charges that together exceed the limit were the pattern auditors found at DCPS."
+  },
+  {
+   "id": "oig-fy2023-ml",
+   "date": "2024",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 23-1-05MA(a) - District of Columbia Management Recommendations FY 2023",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-1-05MA%28a%29%20-%20District%20of%20Columbia%20Management%20Recommendations%20FY%202023.pdf",
+   "finding": "Findings 2023-003 (DHS, page 5) and 2023-008 (OCP, page 13): one of 40 sampled emergency purchase-card transactions in each lacked properly dated or signed receipt documentation.",
+   "relevance": "Documentation findings on emergency card use; not about splitting or DCPS."
+  },
+  {
+   "id": "oig-fy2024-ml",
+   "date": "2025-01-31",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 24-1-07MA(a) - District of Columbia Government Management Recommendations for Fiscal Year 2024",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20No.%2024-1-07MA%28a%29%20-%20District%20of%20Columbia%20Government%20Management%20Recommendations%20for%20Fiscal%20Year%202024.pdf",
+   "finding": "Finding 2024-001 (pages 3-4): controls over emergency and regular purchase-card disbursements were not operating effectively. 7 of 35 regular and 3 of 45 emergency transactions were not posted to the correct accounts; $4,207,121 remained in the card clearing account as of 18 October 2024. Cause cited: expense reports not submitted and approvals not timely. Management concurred and said a new process from 1 September 2024 resolves it.",
+   "relevance": "Citywide card review and approval weakness in the same period as the near-limit pattern; no splitting finding."
+  },
+  {
+   "id": "oig-fy2025-ml",
+   "date": "2026-01-30",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 25-1-01MA(a) - District of Columbia Government Management Recommendations for Fiscal Year 2025",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf",
+   "finding": "No purchase-card finding was reported in the web reader's text, and its status table of prior findings did not list finding 2024-001.",
+   "relevance": "Whether the 2024 card finding was closed is not stated in the text we could read; confirm against the PDF."
+  }
+ ],
  "other_vendors": {
   "card_names_with_no_rows": [
    "%BAYNE%",
@@ -1601,13 +2686,15 @@
   "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
   "Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.",
   "Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.",
+  "Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.",
   "Dates are the layer's transaction dates. The layer is refreshed monthly and may revise earlier rows."
  ],
  "next_records": [
   "Card statements with cardholder and school for the largest same-day ABC groups",
   "Invoices or quotes showing whether each group was one requirement",
   "DCPS purchase-card reviews or exception approvals for these merchants",
-  "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions"
+  "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is",
+  "Receipts showing whether the card charges above $2,500 bought goods or services"
  ],
  "reproduce": "python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)"
 }
