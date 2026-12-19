@@ -1,0 +1,1109 @@
+{
+  "checked_on": "2026-12-19",
+  "title": "Near-$1 million orders with no Council record by contract number: same-vendor filings in the Council catalog",
+  "method": "For each order on the $1 million page listed with no Council record, the vendor name (legal suffixes removed) was matched as a whole phrase against the titles of the 8,013 Council contract filings in dc-council-contract-history.json, within 400 days of the order date.",
+  "caution": "A same-vendor filing near the order date is a candidate link, not proof that the order was reviewed: the filing can cover a different contract with the same vendor, and an order can fall under a filing outside the 400-day window. Vendor spellings that differ between the two sources are missed.",
+  "orders_without_record": 106,
+  "orders_with_candidate_filing": 38,
+  "vendors": 30,
+  "rows": [
+    {
+      "po": "PO656228-V2",
+      "date": "2022-04-04",
+      "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+      "agency": "DGS",
+      "amount": "995000.00",
+      "contract": "SCAM-22-NC-EM-0004",
+      "catalog_filings": [
+        {
+          "number": "CA24-0060",
+          "introduced": "2021-03-24",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0060"
+        },
+        {
+          "number": "CA24-0225",
+          "introduced": "2021-07-01",
+          "title": "Proposed Contract with Security Assurance Management (\"SAM\")",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0225"
+        },
+        {
+          "number": "CA24-0353",
+          "introduced": "2021-12-20",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0353"
+        },
+        {
+          "number": "CA24-0446",
+          "introduced": "2022-03-29",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0446"
+        },
+        {
+          "number": "CA24-0725",
+          "introduced": "2022-11-04",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0725"
+        },
+        {
+          "number": "CA25-0085",
+          "introduced": "2023-03-15",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0085"
+        }
+      ]
+    },
+    {
+      "po": "PO654689-V2",
+      "date": "2022-04-27",
+      "vendor": "LIFE STRIDE, INC",
+      "agency": "DBH",
+      "amount": "999998.81",
+      "contract": "CW94365",
+      "catalog_filings": [
+        {
+          "number": "CA24-0651",
+          "introduced": "2022-09-15",
+          "title": "Proposed contract with Life Stride, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0651"
+        }
+      ]
+    },
+    {
+      "po": "PO651278-V2",
+      "date": "2022-05-10",
+      "vendor": "THE ROBERT BOBB GROUP LLC",
+      "agency": "DHCF",
+      "amount": "999000.00",
+      "contract": "C15299-V5",
+      "catalog_filings": [
+        {
+          "number": "CA24-0402",
+          "introduced": "2022-02-17",
+          "title": "Proposed contract with The Robert Bobb Group, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0402"
+        }
+      ]
+    },
+    {
+      "po": "PO665911",
+      "date": "2022-06-15",
+      "vendor": "HARRIS & HARRIS, LTD.",
+      "agency": "OCFO",
+      "amount": "999000.00",
+      "contract": "Settlement Agreement",
+      "catalog_filings": [
+        {
+          "number": "CA24-0452",
+          "introduced": "2022-04-04",
+          "title": "Proposed Contract with Harris and Harris, Ltd.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0452"
+        },
+        {
+          "number": "CA25-0144",
+          "introduced": "2023-04-24",
+          "title": "Proposed Contract with Harris and Harris",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0144"
+        }
+      ]
+    },
+    {
+      "po": "PO661581-V2",
+      "date": "2022-07-12",
+      "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+      "agency": "DGS",
+      "amount": "995000.00",
+      "contract": "DCAM-22-NC-COVID-0007D",
+      "catalog_filings": [
+        {
+          "number": "CA24-0225",
+          "introduced": "2021-07-01",
+          "title": "Proposed Contract with Security Assurance Management (\"SAM\")",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0225"
+        },
+        {
+          "number": "CA24-0353",
+          "introduced": "2021-12-20",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0353"
+        },
+        {
+          "number": "CA24-0446",
+          "introduced": "2022-03-29",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0446"
+        },
+        {
+          "number": "CA24-0725",
+          "introduced": "2022-11-04",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0725"
+        },
+        {
+          "number": "CA25-0085",
+          "introduced": "2023-03-15",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0085"
+        },
+        {
+          "number": "CA25-0321",
+          "introduced": "2023-07-03",
+          "title": "Proposed contract between Events DC and Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0321"
+        }
+      ]
+    },
+    {
+      "po": "PO667345",
+      "date": "2022-07-15",
+      "vendor": "GREAT AMERICAN CORP",
+      "agency": "DPR",
+      "amount": "996628.50",
+      "contract": "CW100751",
+      "catalog_filings": [
+        {
+          "number": "CA24-0672",
+          "introduced": "2022-09-28",
+          "title": "Proposed contract with Great American Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0672"
+        }
+      ]
+    },
+    {
+      "po": "PO658436-V2",
+      "date": "2022-07-18",
+      "vendor": "SPECTRUM MANAGEMENT, LLC",
+      "agency": "DGS",
+      "amount": "994280.71",
+      "contract": "DCAM-22-NC-COVID-0008B",
+      "catalog_filings": [
+        {
+          "number": "CA24-0342",
+          "introduced": "2021-12-13",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0342"
+        },
+        {
+          "number": "CA24-0427",
+          "introduced": "2022-03-14",
+          "title": "Proposed contact with Spectrum Management, LLC.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0427"
+        },
+        {
+          "number": "CA25-0007",
+          "introduced": "2023-01-10",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0007"
+        },
+        {
+          "number": "CA25-0206",
+          "introduced": "2023-05-23",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0206"
+        }
+      ]
+    },
+    {
+      "po": "PO668052",
+      "date": "2022-07-29",
+      "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+      "agency": "DGS",
+      "amount": "995000.00",
+      "contract": "DCAM-22-NC-COVID-0012D",
+      "catalog_filings": [
+        {
+          "number": "CA24-0225",
+          "introduced": "2021-07-01",
+          "title": "Proposed Contract with Security Assurance Management (\"SAM\")",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0225"
+        },
+        {
+          "number": "CA24-0353",
+          "introduced": "2021-12-20",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0353"
+        },
+        {
+          "number": "CA24-0446",
+          "introduced": "2022-03-29",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0446"
+        },
+        {
+          "number": "CA24-0725",
+          "introduced": "2022-11-04",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0725"
+        },
+        {
+          "number": "CA25-0085",
+          "introduced": "2023-03-15",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0085"
+        },
+        {
+          "number": "CA25-0321",
+          "introduced": "2023-07-03",
+          "title": "Proposed contract between Events DC and Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0321"
+        }
+      ]
+    },
+    {
+      "po": "PO653855-V2",
+      "date": "2022-08-15",
+      "vendor": "UNITED STATES POSTAL SERVICE",
+      "agency": "OCFO",
+      "amount": "990000.00",
+      "contract": "Annual OTr and OPRS Postage",
+      "catalog_filings": [
+        {
+          "number": "CA24-0713",
+          "introduced": "2022-10-31",
+          "title": "Proposed Contract with United States Postal Service",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0713"
+        }
+      ]
+    },
+    {
+      "po": "PO669051",
+      "date": "2022-08-15",
+      "vendor": "LYFT BIKES AND SCOOTERS, LLC",
+      "agency": "DDOT",
+      "amount": "990711.00",
+      "contract": "DCKA-2020-C-0064",
+      "catalog_filings": [
+        {
+          "number": "CA24-0359",
+          "introduced": "2021-12-21",
+          "title": "Proposed contract with Lyft Bikes and Scooters, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0359"
+        },
+        {
+          "number": "CA24-0433",
+          "introduced": "2022-03-18",
+          "title": "Proposed contract for Lyft Bikes and Scooters LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0433"
+        },
+        {
+          "number": "CA24-0668",
+          "introduced": "2022-09-20",
+          "title": "Proposed Contract with Lyft Bikes and Scooters, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0668"
+        },
+        {
+          "number": "CA25-0399",
+          "introduced": "2023-09-15",
+          "title": "Proposed contact with Lyft Bikes and Scooters, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0399"
+        }
+      ]
+    },
+    {
+      "po": "PO671737-V2",
+      "date": "2022-09-23",
+      "vendor": "G-Sida General Services LLC",
+      "agency": "DGS",
+      "amount": "990304.94",
+      "contract": "DCAM-22-NC-COVID-0019A",
+      "catalog_filings": [
+        {
+          "number": "CA24-0595",
+          "introduced": "2022-06-29",
+          "title": "Proposed contract with G-Sida General Services, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0595"
+        },
+        {
+          "number": "CA25-0176",
+          "introduced": "2023-05-18",
+          "title": "Proposed contract with G-Sida General Services, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0176"
+        }
+      ]
+    },
+    {
+      "po": "PO666841-V2",
+      "date": "2022-09-27",
+      "vendor": "THIHA INC",
+      "agency": "DGS",
+      "amount": "995000.00",
+      "contract": "DCAM-22-NC-EM-0067E",
+      "catalog_filings": [
+        {
+          "number": "CA24-0776",
+          "introduced": "2022-12-20",
+          "title": "Proposed Contract with Thiha, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0776"
+        },
+        {
+          "number": "CA25-0417",
+          "introduced": "2023-09-18",
+          "title": "Proposed contract with Thiha, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0417"
+        }
+      ]
+    },
+    {
+      "po": "PO672505",
+      "date": "2022-09-28",
+      "vendor": "SPECTRUM MANAGEMENT, LLC",
+      "agency": "DGS",
+      "amount": "998783.17",
+      "contract": "DCAM-22-NC-COVID-0019B",
+      "catalog_filings": [
+        {
+          "number": "CA24-0342",
+          "introduced": "2021-12-13",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0342"
+        },
+        {
+          "number": "CA24-0427",
+          "introduced": "2022-03-14",
+          "title": "Proposed contact with Spectrum Management, LLC.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0427"
+        },
+        {
+          "number": "CA25-0007",
+          "introduced": "2023-01-10",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0007"
+        },
+        {
+          "number": "CA25-0206",
+          "introduced": "2023-05-23",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0206"
+        },
+        {
+          "number": "CA25-0433",
+          "introduced": "2023-09-18",
+          "title": "Proposed contract with Spectrum Management, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0433"
+        },
+        {
+          "number": "CA25-0476",
+          "introduced": "2023-10-31",
+          "title": "Proposed contract with Spectrum Management LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0476"
+        }
+      ]
+    },
+    {
+      "po": "PO674668",
+      "date": "2022-10-14",
+      "vendor": "SOIL AND LAND USE TECHNOLOGY",
+      "agency": "DGS",
+      "amount": "994850.00",
+      "contract": "DCAM-22-NC-GSA-0003",
+      "catalog_filings": [
+        {
+          "number": "CA24-0457",
+          "introduced": "2022-04-06",
+          "title": "Proposed contact with Soil and Land Use Technology, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0457"
+        }
+      ]
+    },
+    {
+      "po": "PO676596",
+      "date": "2022-11-09",
+      "vendor": "SOIL AND LAND USE TECHNOLOGY",
+      "agency": "DGS",
+      "amount": "996170.00",
+      "contract": "DCAM-21-NC-GSA-0003",
+      "catalog_filings": [
+        {
+          "number": "CA24-0457",
+          "introduced": "2022-04-06",
+          "title": "Proposed contact with Soil and Land Use Technology, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0457"
+        }
+      ]
+    },
+    {
+      "po": "PO677764",
+      "date": "2022-11-23",
+      "vendor": "IDEACREW,INC",
+      "agency": "DBH",
+      "amount": "994550.00",
+      "contract": "CW103703",
+      "catalog_filings": [
+        {
+          "number": "CA24-0551",
+          "introduced": "2022-06-10",
+          "title": "Proposed contract with IdeaCrew, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0551"
+        },
+        {
+          "number": "CA25-0258",
+          "introduced": "2023-06-12",
+          "title": "Proposed Contract with IdeaCrew Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0258"
+        }
+      ]
+    },
+    {
+      "po": "PO678482-V2",
+      "date": "2023-01-17",
+      "vendor": "THE WASHINGTON HUMANE SOCIETY",
+      "agency": "DOH",
+      "amount": "990000.00",
+      "contract": "CW102565",
+      "catalog_filings": [
+        {
+          "number": "CA25-0055",
+          "introduced": "2023-02-28",
+          "title": "Proposed contract with Washington Humane Society dba Humane Rescue Alliance",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0055"
+        },
+        {
+          "number": "CA25-0403",
+          "introduced": "2023-09-15",
+          "title": "Proposed contact with Washington Humane Society dba Humane Rescue Alliance",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0403"
+        }
+      ]
+    },
+    {
+      "po": "PO684476",
+      "date": "2023-03-08",
+      "vendor": "HEALTH MANAGEMENT ASSOCIATES INC",
+      "agency": "DHCF",
+      "amount": "999000.00",
+      "contract": "",
+      "catalog_filings": [
+        {
+          "number": "CA24-0538",
+          "introduced": "2022-06-06",
+          "title": "Proposed contract with Health Management Associates, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0538"
+        },
+        {
+          "number": "CA25-0252",
+          "introduced": "2023-06-09",
+          "title": "Proposed contract with Health Management Associates, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0252"
+        }
+      ]
+    },
+    {
+      "po": "PO684601",
+      "date": "2023-03-13",
+      "vendor": "THE WASHINGTON HUMANE SOCIETY",
+      "agency": "DOH",
+      "amount": "990000.00",
+      "contract": "CW104822",
+      "catalog_filings": [
+        {
+          "number": "CA25-0055",
+          "introduced": "2023-02-28",
+          "title": "Proposed contract with Washington Humane Society dba Humane Rescue Alliance",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0055"
+        },
+        {
+          "number": "CA25-0403",
+          "introduced": "2023-09-15",
+          "title": "Proposed contact with Washington Humane Society dba Humane Rescue Alliance",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0403"
+        }
+      ]
+    },
+    {
+      "po": "PO678794-V4",
+      "date": "2023-06-12",
+      "vendor": "MICROSOFT CORPORATION",
+      "agency": "CFSA",
+      "amount": "998800.00",
+      "contract": "DCRL-2023-F-0014",
+      "catalog_filings": [
+        {
+          "number": "CA25-0112",
+          "introduced": "2023-03-22",
+          "title": "Proposed contract with Microsoft Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0112"
+        },
+        {
+          "number": "CA25-0462",
+          "introduced": "2023-10-17",
+          "title": "Proposed contract with Microsoft Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0462"
+        },
+        {
+          "number": "CA25-0698",
+          "introduced": "2024-04-22",
+          "title": "Proposed contract with Microsoft Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0698"
+        },
+        {
+          "number": "CA25-0740",
+          "introduced": "2024-05-24",
+          "title": "Proposed contract with Microsoft Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0740"
+        }
+      ]
+    },
+    {
+      "po": "PO691265",
+      "date": "2023-07-31",
+      "vendor": "WKM SOLUTIONS  LLC",
+      "agency": "DGS",
+      "amount": "995000.00",
+      "contract": "DCAM-23-CS-SS-0014",
+      "catalog_filings": [
+        {
+          "number": "CA25-0303",
+          "introduced": "2023-06-29",
+          "title": "Proposed Contract with WKM Solutions, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0303"
+        },
+        {
+          "number": "CA25-0423",
+          "introduced": "2023-09-18",
+          "title": "Proposed contract with WKM Solutions, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0423"
+        },
+        {
+          "number": "CA25-0810",
+          "introduced": "2024-06-07",
+          "title": "Proposed contract with WKM Solutions, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0810"
+        },
+        {
+          "number": "CA25-0862",
+          "introduced": "2024-06-17",
+          "title": "Proposed contract with WKM Solutions, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0862"
+        }
+      ]
+    },
+    {
+      "po": "PO694951",
+      "date": "2023-09-22",
+      "vendor": "LIBERTY HEALTHCARE CORP.",
+      "agency": "DHCF",
+      "amount": "995793.93",
+      "contract": "CW109132",
+      "catalog_filings": [
+        {
+          "number": "CA25-0558",
+          "introduced": "2023-12-13",
+          "title": "Proposed contract with Liberty Healthcare Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0558"
+        }
+      ]
+    },
+    {
+      "po": "PO691907-V2",
+      "date": "2023-09-27",
+      "vendor": "Merative US L.P",
+      "agency": "DHCF",
+      "amount": "999127.68",
+      "contract": "CW107413",
+      "catalog_filings": [
+        {
+          "number": "CA25-0564",
+          "introduced": "2023-12-15",
+          "title": "Proposed contract with Merative US L.P.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0564"
+        },
+        {
+          "number": "CA25-0832",
+          "introduced": "2024-06-12",
+          "title": "Proposed contract with Merative US L.P",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0832"
+        }
+      ]
+    },
+    {
+      "po": "PO695373",
+      "date": "2023-09-27",
+      "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+      "agency": "DGS",
+      "amount": "990216.00",
+      "contract": "DCAM-23-NC-EM-0050B",
+      "catalog_filings": [
+        {
+          "number": "CA24-0725",
+          "introduced": "2022-11-04",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA24-0725"
+        },
+        {
+          "number": "CA25-0085",
+          "introduced": "2023-03-15",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0085"
+        },
+        {
+          "number": "CA25-0321",
+          "introduced": "2023-07-03",
+          "title": "Proposed contract between Events DC and Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0321"
+        },
+        {
+          "number": "CA25-0413",
+          "introduced": "2023-09-18",
+          "title": "Proposed contract with Security Assurance Management Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0413"
+        },
+        {
+          "number": "CA25-0872",
+          "introduced": "2024-06-18",
+          "title": "Proposed contract with Security Assurance Management Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0872"
+        },
+        {
+          "number": "CA25-0887",
+          "introduced": "2024-06-24",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0887"
+        },
+        {
+          "number": "CA25-0895",
+          "introduced": "2024-06-25",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0895"
+        },
+        {
+          "number": "CA25-0990",
+          "introduced": "2024-09-12",
+          "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0990"
+        }
+      ]
+    },
+    {
+      "po": "PO698245",
+      "date": "2023-10-23",
+      "vendor": "GLOBE MANUFACTURING COMPANY",
+      "agency": "FEMS",
+      "amount": "999823.72",
+      "contract": "CW74033",
+      "catalog_filings": [
+        {
+          "number": "CA25-1082",
+          "introduced": "2024-11-04",
+          "title": "Proposed Multiyear with Globe Manufacturing Company, LLC to Contract No. CW117729",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1082"
+        },
+        {
+          "number": "CA25-1110",
+          "introduced": "2024-11-25",
+          "title": "Proposed Multiyear with Globe Manufacturing Company, LLC to Contract No. CW117729",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1110"
+        }
+      ]
+    },
+    {
+      "po": "PO703977",
+      "date": "2024-02-08",
+      "vendor": "EXCEL TREE EXPERT CO.INC.",
+      "agency": "DDOT",
+      "amount": "990000.00",
+      "contract": "DCKA-2019-C-0051-A01",
+      "catalog_filings": [
+        {
+          "number": "CA25-0642",
+          "introduced": "2024-03-18",
+          "title": "Proposed contract with Excel Tree Expert Company, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0642"
+        },
+        {
+          "number": "CA25-1114",
+          "introduced": "2024-12-02",
+          "title": "Proposed contract with Excel Tree Expert Co., Inc. to Contract No. DCKA-2024-C-0038",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1114"
+        }
+      ]
+    },
+    {
+      "po": "PO703978",
+      "date": "2024-02-08",
+      "vendor": "Tree Services, Inc.",
+      "agency": "DDOT",
+      "amount": "990000.00",
+      "contract": "DCKA-2019-B-0051-A03",
+      "catalog_filings": [
+        {
+          "number": "CA25-0632",
+          "introduced": "2024-03-05",
+          "title": "Proposed contract with Tree Services, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0632"
+        },
+        {
+          "number": "CA25-1118",
+          "introduced": "2024-12-03",
+          "title": "Proposed Contract with Tree Services, Inc. T/A Adirondack Tree Experts to Contract No. DCKA-2024-C-0025",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1118"
+        },
+        {
+          "number": "CA26-0020",
+          "introduced": "2025-01-23",
+          "title": "Proposed Contract with Tree Services, Inc. TIA Adirondack Tree Experts to Contract No. DCKA-2024-C-0114",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0020"
+        }
+      ]
+    },
+    {
+      "po": "PO705587",
+      "date": "2024-03-18",
+      "vendor": "CARAHSOFT TECHNOLOGY CORP",
+      "agency": "DHCF",
+      "amount": "995766.43",
+      "contract": "CW80632",
+      "catalog_filings": [
+        {
+          "number": "CA25-0110",
+          "introduced": "2023-03-22",
+          "title": "Proposed contract with Carahsoft Technology Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0110"
+        },
+        {
+          "number": "CA25-0329",
+          "introduced": "2023-07-03",
+          "title": "Proposed contract with Carahsoft Technology Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0329"
+        },
+        {
+          "number": "CA25-0840",
+          "introduced": "2024-06-13",
+          "title": "Proposed contract with Carahsoft Technology Corporation",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0840"
+        },
+        {
+          "number": "CA25-1100",
+          "introduced": "2024-11-14",
+          "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CWl17814",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1100"
+        },
+        {
+          "number": "CA26-0071",
+          "introduced": "2025-02-26",
+          "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW123208",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0071"
+        }
+      ]
+    },
+    {
+      "po": "PO707199",
+      "date": "2024-04-30",
+      "vendor": "First Choice Construction Inc.",
+      "agency": "DDOT",
+      "amount": "995000.00",
+      "contract": "DCKA-17-C-0047",
+      "catalog_filings": [
+        {
+          "number": "CA25-1109",
+          "introduced": "2024-11-22",
+          "title": "Proposed Contract with First Choice Construction, Inc. to Contract No. DCAM-22-CS-RFQ-0016D",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1109"
+        }
+      ]
+    },
+    {
+      "po": "PO701918-V2",
+      "date": "2024-05-13",
+      "vendor": "Vector Fleet Management, LLC",
+      "agency": "MPD",
+      "amount": "998924.51",
+      "contract": "CW113290",
+      "catalog_filings": [
+        {
+          "number": "CA25-1102",
+          "introduced": "2024-11-18",
+          "title": "Proposed Contract with Vector Fleet Management, LLC to Contract No. CW120680",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1102"
+        }
+      ]
+    },
+    {
+      "po": "PO702988-V2",
+      "date": "2024-09-02",
+      "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+      "agency": "DGS",
+      "amount": "992649.90",
+      "contract": "DCAM-24-NC-EM-0001A",
+      "catalog_filings": [
+        {
+          "number": "CA25-0413",
+          "introduced": "2023-09-18",
+          "title": "Proposed contract with Security Assurance Management Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0413"
+        },
+        {
+          "number": "CA25-0872",
+          "introduced": "2024-06-18",
+          "title": "Proposed contract with Security Assurance Management Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0872"
+        },
+        {
+          "number": "CA25-0887",
+          "introduced": "2024-06-24",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0887"
+        },
+        {
+          "number": "CA25-0895",
+          "introduced": "2024-06-25",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0895"
+        },
+        {
+          "number": "CA25-0990",
+          "introduced": "2024-09-12",
+          "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0990"
+        },
+        {
+          "number": "CA26-0248",
+          "introduced": "2025-06-11",
+          "title": "Proposed Contract with Security Assurance Management, Inc. to Contract No. GAGA-2022-C-0048",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0248"
+        },
+        {
+          "number": "CA26-0331",
+          "introduced": "2025-07-02",
+          "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0331"
+        }
+      ]
+    },
+    {
+      "po": "PO709385-V2",
+      "date": "2024-09-02",
+      "vendor": "U STREET PARKING, INC.",
+      "agency": "DGS",
+      "amount": "992296.76",
+      "contract": "DCAM-24-NC-EM-0040",
+      "catalog_filings": [
+        {
+          "number": "CA25-0640",
+          "introduced": "2024-03-18",
+          "title": "Proposed contract for U Street Parking, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0640"
+        },
+        {
+          "number": "CA25-0864",
+          "introduced": "2024-06-17",
+          "title": "Proposed contract with U Street Parking, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0864"
+        }
+      ]
+    },
+    {
+      "po": "PO706248-V2",
+      "date": "2024-09-15",
+      "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+      "agency": "DGS",
+      "amount": "990657.20",
+      "contract": "DCAM-24-NC-EM-0001E",
+      "catalog_filings": [
+        {
+          "number": "CA25-0413",
+          "introduced": "2023-09-18",
+          "title": "Proposed contract with Security Assurance Management Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0413"
+        },
+        {
+          "number": "CA25-0872",
+          "introduced": "2024-06-18",
+          "title": "Proposed contract with Security Assurance Management Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0872"
+        },
+        {
+          "number": "CA25-0887",
+          "introduced": "2024-06-24",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0887"
+        },
+        {
+          "number": "CA25-0895",
+          "introduced": "2024-06-25",
+          "title": "Proposed contract with Security Assurance Management, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0895"
+        },
+        {
+          "number": "CA25-0990",
+          "introduced": "2024-09-12",
+          "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0990"
+        },
+        {
+          "number": "CA26-0248",
+          "introduced": "2025-06-11",
+          "title": "Proposed Contract with Security Assurance Management, Inc. to Contract No. GAGA-2022-C-0048",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0248"
+        },
+        {
+          "number": "CA26-0331",
+          "introduced": "2025-07-02",
+          "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0331"
+        }
+      ]
+    },
+    {
+      "po": "PO704340-V5",
+      "date": "2024-09-27",
+      "vendor": "VTECH SOLUTION  INC.",
+      "agency": "DOH",
+      "amount": "991715.92",
+      "contract": "CW97594",
+      "catalog_filings": [
+        {
+          "number": "CA25-0679",
+          "introduced": "2024-04-08",
+          "title": "Proposed contract with vTech Solution, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0679"
+        },
+        {
+          "number": "CA25-0696",
+          "introduced": "2024-04-22",
+          "title": "Proposed contract with vTech Solution, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0696"
+        },
+        {
+          "number": "CA26-0164",
+          "introduced": "2025-05-07",
+          "title": "Proposed Contract with vTech Solution, Inc. to Contract No. CW100985",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0164"
+        },
+        {
+          "number": "CA26-0183",
+          "introduced": "2025-05-15",
+          "title": "Proposed Contract with vTech Solution, Inc. to Contract No. CW96215",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0183"
+        }
+      ]
+    },
+    {
+      "po": "PO692314-V2",
+      "date": "2024-10-08",
+      "vendor": "WINMAR, INC",
+      "agency": "DGS",
+      "amount": "990000.00",
+      "contract": "DCAM-22-CS-0009",
+      "catalog_filings": [
+        {
+          "number": "CA25-0571",
+          "introduced": "2023-12-21",
+          "title": "Proposed contract with Winmar, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0571"
+        },
+        {
+          "number": "CA25-0586",
+          "introduced": "2024-01-23",
+          "title": "Proposed contract with Winmar, Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0586"
+        },
+        {
+          "number": "CA26-0152",
+          "introduced": "2025-05-02",
+          "title": "Proposed Contract with Winmar, Inc. to Contract No. DCAM-24-CS-IFB-0014",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0152"
+        }
+      ]
+    },
+    {
+      "po": "PO720672",
+      "date": "2025-01-06",
+      "vendor": "Blue Skye Construction, LLC",
+      "agency": "DGS",
+      "amount": "999855.00",
+      "contract": "DCAM-20-CS.RFQ-0001S",
+      "catalog_filings": [
+        {
+          "number": "CA25-0827",
+          "introduced": "2024-06-11",
+          "title": "Proposed contract with Blue Skye Construction, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0827"
+        },
+        {
+          "number": "CA25-0933",
+          "introduced": "2024-07-01",
+          "title": "Proposed contract with Blue Skye Construction, LLC",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-0933"
+        },
+        {
+          "number": "CA25-1055",
+          "introduced": "2024-10-18",
+          "title": "Proposed contract Contract with Blue Skye Construction, LLC to Contract No. DCAM-20-CS-RFQ-0001S",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1055"
+        },
+        {
+          "number": "CA25-1089",
+          "introduced": "2024-11-12",
+          "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-22-CS-RFQ-0016S",
+          "url": "https://lims.dccouncil.gov/Legislation/CA25-1089"
+        },
+        {
+          "number": "CA26-0270",
+          "introduced": "2025-06-17",
+          "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-24-CS-RFP-0002",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0270"
+        },
+        {
+          "number": "CA26-0278",
+          "introduced": "2025-06-24",
+          "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-20-NC-RFP-0013-A4",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0278"
+        },
+        {
+          "number": "CA26-0497",
+          "introduced": "2025-11-13",
+          "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-22-CS-RFQ-0016S",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0497"
+        }
+      ]
+    },
+    {
+      "po": "PO716232-V2",
+      "date": "2025-05-29",
+      "vendor": "PURFOODS LLC DBA MOM'S MEALS",
+      "agency": "DACL",
+      "amount": "993333.33",
+      "contract": "CW121104",
+      "catalog_filings": [
+        {
+          "number": "CA26-0797",
+          "introduced": "2026-05-28",
+          "title": "Proposed Contract to Human Care Agreement No. CW121802 with PurFoods, LLC dba Mom’s Meals",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0797"
+        }
+      ]
+    },
+    {
+      "po": "PO735357",
+      "date": "2025-12-16",
+      "vendor": "ADVANCED NETWORK CONSULTING",
+      "agency": "OCTO",
+      "amount": "995415.66",
+      "contract": "C16679-V4",
+      "catalog_filings": [
+        {
+          "number": "CA26-0565",
+          "introduced": "2025-12-17",
+          "title": "Proposed Contract with Advanced Network Consulting, Inc. to Contract No. CW120023",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0565"
+        },
+        {
+          "number": "CA26-0600",
+          "introduced": "2026-02-19",
+          "title": "Proposed Contract with Advanced Network Consulting to Contract No. CW127666",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-0600"
+        },
+        {
+          "number": "CA26-1001",
+          "introduced": "2026-09-16",
+          "title": "Proposed Contract No. CW120023 with Advanced Network Consulting Inc.",
+          "url": "https://lims.dccouncil.gov/Legislation/CA26-1001"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "page_data": "docs/data/dc-million-line.json",
+    "council_catalog": "docs/data/dc-council-contract-history.json"
+  }
+}
