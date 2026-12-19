@@ -4242,6 +4242,34 @@
    }
   ]
  },
+ "odca_fy25": {
+  "source": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+  "dashboard": "https://dcauditor.org/data-dashboard/23303/",
+  "retrieved": "2026-12-19",
+  "note": "Purchase-card charges are settled with the card issuer, so card totals for these suppliers are not part of these figures and should not be added to them.",
+  "rows": [
+   {
+    "supplier": "ABC TECHNICAL SOLUTIONS INC",
+    "rank": 316,
+    "cleared_usd": 6578158
+   },
+   {
+    "supplier": "METROPOLITAN OFFICE PRODUCTS",
+    "rank": 588,
+    "cleared_usd": 2813236
+   },
+   {
+    "supplier": "PRECISION CAPITAL PARTNERS, LLC",
+    "rank": 934,
+    "cleared_usd": 1405007
+   }
+  ],
+  "abc": {
+   "supplier": "ABC TECHNICAL SOLUTIONS INC",
+   "rank": 316,
+   "cleared_usd": 6578158
+  }
+ },
  "outside_dcps_near": [
   {
    "merchant": "BOUND TREE MEDICAL LLC",
@@ -4432,6 +4460,7 @@
   ]
  },
  "limitations": [
+  "Two inputs are hand captures rather than query results: the contracts portal search for the company, and its fiscal 2025 payment total, copied from the DC Auditor's published CSV. Both are saved with their source addresses in the frozen inputs.",
   "The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.",
   "Buying up to an approved limit is normal; a charge near $5,000 does not by itself indicate a divided purchase.",
   "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
