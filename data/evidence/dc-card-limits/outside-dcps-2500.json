@@ -1,0 +1,20 @@
+{
+ "retrieved": "2026-12-19",
+ "window": "2022-01-01 to 2025-12-31",
+ "band_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query (group by amount band, 2300 <= amount < 2600, AGENCY <> or = 'District of Columbia Public Schools')",
+ "bands": {
+  "other_agencies": {"2300_2399": 558, "2400_2489": 813, "2490_2499": 207, "exactly_2500": 752, "2500_01_2599": 346},
+  "dcps": {"2300_2399": 301, "2400_2489": 417, "2490_2499": 116, "exactly_2500": 397, "2500_01_2599": 185}
+ },
+ "agencies_2490_2499_top": [["Fire & Emergency Medical Services", 17], ["Department of Parks & Recreation", 15], ["Department of Property Management", 12], ["DC Public Library", 10], ["District Department of the Environment", 10], ["Office of Contracting & Procurement", 10]],
+ "same_day_groups": {
+  "rule": "Agency, card merchant name and transaction date with three or more charges each from $2,000 to $2,500, outside DCPS, 2022-2025.",
+  "groups": 54,
+  "tenant_advocate_hotel_groups": 20,
+  "tenant_advocate_other_groups": 1,
+  "largest": "Office of the Attorney General, DISPUTE REBILL, 29 December 2023, 9 charges ($19,786.95): a card-dispute rebill entry, not a purchase.",
+  "others_note": "Most other groups are registrations, memberships or travel paid through PayPal, ZoomGrants, US Conference of Mayors, Project Lead the Way and hotels."
+ },
+ "ota_program_source": "https://ota.dc.gov/service/emergency-housing",
+ "ota_program_quote": "OTA provides emergency housing to tenants displaced by fires, floods, or government closures"
+}
