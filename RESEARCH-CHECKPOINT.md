@@ -101,6 +101,8 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   are thin too (`data/evidence/dc-card-limits/monthly-counts.json`). The
   missing December explains much of the FY2025 gap against OCP's 33,000. Any
   page that counts card charges by year should note these months.
+  The purchase-order layer shows no such hole: no month from January 2022 to
+  November 2026 has fewer than 800 rows (yearly rows 15,861 to 22,111).
 - OCP's FY2025 performance report still describes P-card single purchases as
   under $5,000 (section 5.5), which fits a limit change in fiscal 2026.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
