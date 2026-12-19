@@ -160,5 +160,14 @@
   ],
   "reproduce": [
     "python3 scripts/dc_history_troxler_curate.py"
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "DC purchase card transactions layer (DCGIS Public_Service_WebMercator MapServer layer 50)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=UPPER(AGENCY)+LIKE+%27%25UNIVERSITY%25%27&groupByFieldsForStatistics=AGENCY,EXTRACT(YEAR+FROM+TRANSACTION_DATE)&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&returnGeometry=false&f=pjson",
+      "finding": "The public card layer cannot test this 2022 purchase. Its University of the District of Columbia rows run only from 2009 to 2013 (412, 3,100, 4,815 and 253 rows; none for 2012). It has no vendor named Carbon Black and no charge of exactly $380.17 at any agency.",
+      "does_not_establish": "The settlement does not say how the purchase was paid, and the absence of a card row is expected given the coverage gap; it says nothing about whether the purchase happened."
+    }
   ]
 }
