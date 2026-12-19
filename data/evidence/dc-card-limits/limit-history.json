@@ -1,0 +1,282 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Groups absent from a response had zero rows.",
+ "bands": {
+  "b25": "$2,000 to $2,399.99",
+  "n25": "$2,400 to $2,499.99",
+  "b50": "$4,000 to $4,899.99",
+  "n50": "$4,900 to $4,999.99"
+ },
+ "year_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=(TRANSACTION_AMOUNT >= 2000 AND TRANSACTION_AMOUNT < 2500) OR (TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 5000)&groupByFieldsForStatistics=EXTRACT(YEAR FROM TRANSACTION_DATE),CASE WHEN TRANSACTION_AMOUNT < 2400 THEN 'b25' WHEN TRANSACTION_AMOUNT < 2500 THEN 'n25' WHEN TRANSACTION_AMOUNT < 4900 THEN 'b50' ELSE 'n50' END&outStatistics=[count OBJECTID as n]",
+ "by_year": [
+  {
+   "year": 2009,
+   "n25": 426,
+   "b50": 95,
+   "b25": 850,
+   "n50": 29
+  },
+  {
+   "year": 2010,
+   "n25": 477,
+   "b50": 52,
+   "n50": 9,
+   "b25": 888
+  },
+  {
+   "year": 2011,
+   "b25": 972,
+   "n25": 516,
+   "n50": 22,
+   "b50": 67
+  },
+  {
+   "year": 2012,
+   "b50": 68,
+   "n25": 457,
+   "b25": 995,
+   "n50": 28
+  },
+  {
+   "year": 2013,
+   "n50": 14,
+   "n25": 507,
+   "b25": 935,
+   "b50": 55
+  },
+  {
+   "year": 2014,
+   "b50": 168,
+   "n50": 36,
+   "n25": 493,
+   "b25": 931
+  },
+  {
+   "year": 2015,
+   "b50": 327,
+   "n25": 278,
+   "n50": 111,
+   "b25": 731
+  },
+  {
+   "year": 2016,
+   "b50": 587,
+   "n25": 385,
+   "b25": 1160,
+   "n50": 200
+  },
+  {
+   "year": 2017,
+   "n25": 330,
+   "b50": 554,
+   "b25": 1016,
+   "n50": 174
+  },
+  {
+   "year": 2018,
+   "b50": 486,
+   "n25": 223,
+   "b25": 880,
+   "n50": 154
+  },
+  {
+   "year": 2019,
+   "b50": 653,
+   "n25": 354,
+   "b25": 1089,
+   "n50": 294
+  },
+  {
+   "year": 2020,
+   "b50": 286,
+   "n50": 107,
+   "b25": 443,
+   "n25": 163
+  },
+  {
+   "year": 2021,
+   "b25": 776,
+   "b50": 508,
+   "n50": 228,
+   "n25": 303
+  },
+  {
+   "year": 2022,
+   "n25": 440,
+   "b25": 1029,
+   "b50": 772,
+   "n50": 338
+  },
+  {
+   "year": 2023,
+   "b25": 1161,
+   "n50": 385,
+   "n25": 409,
+   "b50": 772
+  },
+  {
+   "year": 2024,
+   "n25": 420,
+   "n50": 429,
+   "b25": 1092,
+   "b50": 769
+  },
+  {
+   "year": 2025,
+   "n25": 284,
+   "b50": 658,
+   "n50": 412,
+   "b25": 909
+  },
+  {
+   "year": 2026,
+   "b25": 984,
+   "b50": 647,
+   "n25": 306,
+   "n50": 340
+  }
+ ],
+ "month_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE in 2014-2015 AND same two ranges&groupByFieldsForStatistics=EXTRACT(YEAR),EXTRACT(MONTH),CASE WHEN TRANSACTION_AMOUNT >= 4000 THEN 'h' ELSE 'l' END",
+ "by_month": [
+  {
+   "year": 2014,
+   "month": 1,
+   "over4000": 5,
+   "from2000to2499": 104
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "over4000": 3,
+   "from2000to2499": 102
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "over4000": 8,
+   "from2000to2499": 109
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "over4000": 6,
+   "from2000to2499": 124
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "over4000": 4,
+   "from2000to2499": 132
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "over4000": 11,
+   "from2000to2499": 120
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "over4000": 7,
+   "from2000to2499": 142
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "over4000": 11,
+   "from2000to2499": 155
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "over4000": 60,
+   "from2000to2499": 167
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "over4000": 36,
+   "from2000to2499": 94
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "over4000": 26,
+   "from2000to2499": 98
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "over4000": 27,
+   "from2000to2499": 77
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "over4000": 35,
+   "from2000to2499": 85
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "over4000": 23,
+   "from2000to2499": 85
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "over4000": 34,
+   "from2000to2499": 98
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "over4000": 35,
+   "from2000to2499": 99
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "over4000": 35,
+   "from2000to2499": 74
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "over4000": 39,
+   "from2000to2499": 106
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "over4000": 66,
+   "from2000to2499": 141
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "over4000": 116,
+   "from2000to2499": 142
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "over4000": 23,
+   "from2000to2499": 73
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "over4000": 28,
+   "from2000to2499": 97
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "over4000": 4,
+   "from2000to2499": 9
+  }
+ ],
+ "note": "No rows in either range for July 2015; December 2015 has 13. Years before 2009 return no rows in these ranges."
+}
