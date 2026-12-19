@@ -73,6 +73,9 @@ QUERIES = {
     'abc_2026': dict(where=f"TRANSACTION_DATE >= DATE '2026-01-01' AND TRANSACTION_AMOUNT > 0 AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_DATE', 'last'))),
     'contract_c16077': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", groupByFieldsForStatistics='AGENCYCODE', outStatistics=json.dumps([{'statisticType': 'count', 'onStatisticField': 'PONUMBER', 'outStatisticFieldName': 'n'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'first'}, {'statisticType': 'max', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'last'}])),
     'contract_c16077_suppliers': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", outFields='SUPPLIER', returnDistinctValues='true', returnGeometry='false'),
+    'dcps_low_limit_categories': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND ((TRANSACTION_AMOUNT >= 2400 AND TRANSACTION_AMOUNT <= 2500) OR (TRANSACTION_AMOUNT >= 1900 AND TRANSACTION_AMOUNT <= 2000))",
+                                      groupByFieldsForStatistics="MCC_DESCRIPTION,CASE WHEN TRANSACTION_AMOUNT >= 2400 AND TRANSACTION_AMOUNT <= 2500 THEN 'near2500' WHEN TRANSACTION_AMOUNT >= 1900 AND TRANSACTION_AMOUNT <= 2000 THEN 'near2000' ELSE 'x' END",
+                                      outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 40', orderByFields='n DESC'),
     'abc_same_day': dict(where=YEARS + " AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics='AGENCY,TRANSACTION_DATE', outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_AMOUNT', 'mx')), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='TRANSACTION_DATE'),
 }
 
@@ -130,6 +133,7 @@ def fetch():
     old = load('contract-c16077.json')
     write(EVID / 'contract-c16077.json', dict(old, **common, layer=PASS_LAYER, suppliers=sorted({r['SUPPLIER'] for r in get('contract_c16077_suppliers')}),
           rows=[dict(agency_code=r['AGENCYCODE'], lines=r['N'], first_ms=r['FIRST'], last_ms=r['LAST']) for r in get('contract_c16077')]))
+    write(EVID / 'dcps-low-limit-categories.json', dict(common, query_id='dcps_low_limit_categories', rows=[dict(category=r['MCC_DESCRIPTION'], band=list(r.values())[1], count=r['N']) for r in get('dcps_low_limit_categories')]))
     write(EVID / 'abc-same-day.json', dict(common, query_id='abc_same_day', rows=[dict(agency=r['AGENCY'], transaction_date_ms=r['TRANSACTION_DATE'], count=r['N'], total=round(r['TOTAL'], 2), max_charge=r['MX']) for r in get('abc_same_day')]))
 
 
@@ -183,7 +187,7 @@ def ad_near_check(merch):
 def build():
     yb, bins, merch, abc, same = (load(n) for n in ['year-band.json', 'bins.json', 'near-limit-merchants.json', 'abc-by-agency-year.json', 'abc-same-day.json'])
     share, dyear, cat, apass, hist, sdays = (load(n) for n in ['dcps-merchant-share.json', 'dcps-year-near.json', 'abc-dcps-category-2500.json', 'abc-pass-dcps.json', 'card-audit-history.json', 'dcps-same-day-sellers.json'])
-    shift, a26, c160 = load('limit-shift.json'), load('abc-2026.json'), load('contract-c16077.json')
+    shift, a26, c160, lowcat = load('limit-shift.json'), load('abc-2026.json'), load('contract-c16077.json'), load('dcps-low-limit-categories.json')
     c_rows = c160['rows']
     c16077 = dict(suppliers=c160['suppliers'], lines=sum(r['lines'] for r in c_rows), dcps_lines=sum(r['lines'] for r in c_rows if r['agency_code'] == 'GA0'), agencies=len(c_rows),
                   first=day(min(r['first_ms'] for r in c_rows)).isoformat(), last=day(max(r['last_ms'] for r in c_rows)).isoformat(), rows=c_rows, dcss_listing=c160['dcss_listing'])
@@ -301,7 +305,7 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
-        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077,
+        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
             'The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.',
@@ -447,7 +451,7 @@ def page(d):
 <p class="category">DC spending · Government purchase cards</p>
 <h2>Why do so many school card charges stop just under $5,000?</h2>
 <p>DC Public Schools (DCPS) lets cardholders buy goods for up to $5,000 per purchase. In public card records for 2022–2025, charges from $4,900 to $4,999.99 are {hp['ratio']:.0f} times as common as a typical $100 range just below. One seller, ABC Technical Solution, has {ad['peak_range_charges']} of those {hp['peak_count']:,} charges at DCPS alone.</p>
-<figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-mobile.svg"><img src="assets/dc-card-limits.svg" alt="Bar chart of card charges in $100 ranges. Most ranges between $3,000 and $4,800 hold about 250 to 500 charges; $4,900 to $4,999.99 holds {hp['peak_count']:,}."></picture><figcaption>Smaller peaks at $2,000–$2,099 and $2,400–$2,599 sit at the DCPS limits for construction ($2,000) and services ($2,500). <a href="data/dc-card-limits.json">Counts</a> from the <a href="{LAYER}">city's card records</a>; limits from <a href="{DCPS_RULE}">DCPS</a>.</figcaption></figure>
+<figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-mobile.svg"><img src="assets/dc-card-limits.svg" alt="Bar chart of card charges in $100 ranges. Most ranges between $3,000 and $4,800 hold about 250 to 500 charges; $4,900 to $4,999.99 holds {hp['peak_count']:,}."></picture><figcaption>Smaller peaks at $2,000–$2,099 and $2,400–$2,599 sit at the DCPS limits for construction ($2,000) and services ($2,500); at DCPS, the merchant types most common from $2,400 to $2,500 are education and professional services. <a href="data/dc-card-limits.json">Counts</a> from the <a href="{LAYER}">city's card records</a>; limits from <a href="{DCPS_RULE}">DCPS</a>.</figcaption></figure>
 <p><strong>New check.</strong> Purchase-order records do not promise to cover purchases under $2,500, and {c['under_2500_share']:.0%} of the {c['charges']:,} card charges in these years are below that amount. A charge near a limit is normal when someone spends up to an approved amount. It does not establish a split purchase.</p>
 <h3>Does the pile-up follow the limit?</h3>
 <p>It appears to. City oversight material reportedly records a rise in the citywide card limit from $5,000 to $10,000 on October 29, 2025; we have not seen the signed policy, but the records change around then. In the year before, agencies other than DCPS made {ls['other_before']['over_9000']} charges between $9,000 and $9,999.99. In the 13 months after, they made {ls['other_after']['over_9000']}, with {ls['other_after']['near10']} just under $10,000, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. DCPS, which publishes its own $5,000 goods limit, made no charges above $9,000 after the change and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
