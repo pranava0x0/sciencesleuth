@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-18T18:58:50.931999-05:00",
+  "updated_at": "2026-12-18T19:03:19.773830-05:00",
   "timezone": "America/New_York",
   "status": "Automated text screen; flags are candidate language, not validated findings. No source excerpts published.",
   "counts": {
     "catalog_records_screened": 1649,
-    "catalog_records_with_flags": 645,
+    "catalog_records_with_flags": 647,
     "distinct_pdf_hashes_with_text": 1655,
-    "distinct_pdf_pages_with_text_screened": 34823,
+    "distinct_pdf_pages_with_text_screened": 34893,
     "category_catalog_records": {
       "agency_dispute": 225,
-      "questioned_or_improper_costs": 178,
-      "noncompetitive_selection": 143,
-      "recovery_request": 397,
-      "procurement_splitting": 38,
-      "undisclosed_relationship": 61
+      "questioned_or_improper_costs": 180,
+      "noncompetitive_selection": 144,
+      "recovery_request": 398,
+      "undisclosed_relationship": 61,
+      "procurement_splitting": 17
     },
     "category_distinct_pdf_pages": {
-      "agency_dispute": 789,
-      "questioned_or_improper_costs": 438,
-      "noncompetitive_selection": 397,
-      "recovery_request": 808,
-      "procurement_splitting": 50,
-      "undisclosed_relationship": 125
+      "questioned_or_improper_costs": 458,
+      "agency_dispute": 792,
+      "noncompetitive_selection": 403,
+      "recovery_request": 841,
+      "undisclosed_relationship": 125,
+      "procurement_splitting": 24
     },
     "individual_manual_reviews_asserted": 0
   },
@@ -35,7 +35,7 @@
   },
   "limitations": [
     "TOC dot-leader lines and identifiable contents pages are excluded; some headings, quoted legal rules or response allegations may remain.",
-    "OCR can omit spaces or misrecognize words; negative screening does not establish absence.",
+    "OCR can omit spaces or misrecognize words; negative screening does not establish absence. Some scanned bodies retain native headers; mixed-page OCR candidates are being processed separately.",
     "Native text is preferred when at least60 non-whitespace characters exist on a page; otherwise available OCR is used.",
     "Duplicate PDF hashes are screened once; evidence remains linked to every catalog entry that contains the document.",
     "Catalog dates can be migration dates and are not verified report issuance years.",
@@ -113,7 +113,8 @@
             {
               "pdf_page": 56,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_26-1-01MA.pdf#page=56",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -124,7 +125,8 @@
             {
               "pdf_page": 55,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_26-1-01MA.pdf#page=55",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -135,7 +137,8 @@
             {
               "pdf_page": 41,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_26-1-01MA.pdf#page=41",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -567,13 +570,14 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 25,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_24-1-06AT0_NTR.pdf#page=25",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 23,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_24-1-06AT0_NTR.pdf#page=23",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
+              "pdf_page": 25,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_24-1-06AT0_NTR.pdf#page=25",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
@@ -704,7 +708,8 @@
             {
               "pdf_page": 15,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf#page=15",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -873,7 +878,8 @@
             {
               "pdf_page": 6,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-09DC%28a%29_ACFR_OLG.pdf#page=6",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -915,8 +921,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 25,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-11BH_ACFR_UCF.pdf#page=25",
+              "pdf_page": 26,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-11BH_ACFR_UCF.pdf#page=26",
               "text_basis": "native"
             }
           ]
@@ -1537,17 +1543,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 16,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2024-1-07MA%28a%29%20-%20District%20of%20Columbia%20Government%20Management%20Recommendations%20for%20Fiscal%20Year%202024.pdf#page=16",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
@@ -2031,17 +2026,6 @@
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-1-05MA%28a%29%20-%20District%20of%20Columbia%20Management%20Recommendations%20FY%202023.pdf#page=19",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 19,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-1-05MA%28a%29%20-%20District%20of%20Columbia%20Management%20Recommendations%20FY%202023.pdf#page=19",
-              "text_basis": "native"
             }
           ]
         },
@@ -2546,14 +2530,15 @@
           "label": "Noncompetitive selection language",
           "page_anchors": [
             {
-              "pdf_page": 28,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Audit%20of%20the%20District%20of%20Columbia%20Agencies%20Overtime%20Usage.pdf#page=28",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 31,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/Audit%20of%20the%20District%20of%20Columbia%20Agencies%20Overtime%20Usage.pdf#page=31",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 28,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Audit%20of%20the%20District%20of%20Columbia%20Agencies%20Overtime%20Usage.pdf#page=28",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 30,
@@ -2788,12 +2773,14 @@
             {
               "pdf_page": 36,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/ARPA%20Program%20Risk%20Assessment%20Report%20%28Final%202-17-2023%29.pdf#page=36",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 38,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/ARPA%20Program%20Risk%20Assessment%20Report%20%28Final%202-17-2023%29.pdf#page=38",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -3321,29 +3308,14 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 13,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%20--%20FY%202022%20Procurement%20Risk%20Assessment.pdf#page=13",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 30,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%20--%20FY%202022%20Procurement%20Risk%20Assessment.pdf#page=30",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "undisclosed_relationship",
           "label": "Relationship / disclosure language",
           "page_anchors": [
             {
               "pdf_page": 33,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%20--%20FY%202022%20Procurement%20Risk%20Assessment.pdf#page=33",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -3443,12 +3415,14 @@
             {
               "pdf_page": 18,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%28b%29%20--%20COVID%2019%20Emergency%20Procurement%20Risk%20Assessment.pdf#page=18",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 17,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%28b%29%20--%20COVID%2019%20Emergency%20Procurement%20Risk%20Assessment.pdf#page=17",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -5160,7 +5134,8 @@
             {
               "pdf_page": 13,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%202019-1-003TO%20--%20Audit%20of%20the%20Pipeline%20Contract_0.pdf#page=13",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -5215,7 +5190,8 @@
             {
               "pdf_page": 13,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%202019-1-003TO%20--%20Audit%20of%20the%20Pipeline%20Contract.pdf#page=13",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -5307,14 +5283,15 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 19,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%2019-I-04GA%20--%20DCPS%20Internal%20Controls%20Need%20Improvement%28OGC%29%28OPS%29.pdf#page=19",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 3,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%2019-I-04GA%20--%20DCPS%20Internal%20Controls%20Need%20Improvement%28OGC%29%28OPS%29.pdf#page=3",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 19,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%2019-I-04GA%20--%20DCPS%20Internal%20Controls%20Need%20Improvement%28OGC%29%28OPS%29.pdf#page=19",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -5401,8 +5378,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 27,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Project%20No.%2018-1-02KA%20--%20DDOT%20Contract%20Practices%20for%20Transportation%20....pdf#page=27",
+              "pdf_page": 20,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Project%20No.%2018-1-02KA%20--%20DDOT%20Contract%20Practices%20for%20Transportation%20....pdf#page=20",
               "text_basis": "native"
             }
           ]
@@ -5590,13 +5567,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 16,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2017-1-15FB%20DC%20FEMS%20AMR%20Contract%20FINAL%20Report.pdf#page=16",
+              "pdf_page": 11,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2017-1-15FB%20DC%20FEMS%20AMR%20Contract%20FINAL%20Report.pdf#page=11",
               "text_basis": "native"
             },
             {
-              "pdf_page": 11,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2017-1-15FB%20DC%20FEMS%20AMR%20Contract%20FINAL%20Report.pdf#page=11",
+              "pdf_page": 3,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2017-1-15FB%20DC%20FEMS%20AMR%20Contract%20FINAL%20Report.pdf#page=3",
               "text_basis": "native"
             }
           ]
@@ -5931,7 +5908,8 @@
             {
               "pdf_page": 71,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/District_Procurement_Practices_Risk_Assessment.pdf#page=71",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -5948,29 +5926,20 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 39,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/District_Procurement_Practices_Risk_Assessment.pdf#page=39",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
             {
               "pdf_page": 11,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/District_Procurement_Practices_Risk_Assessment.pdf#page=11",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 25,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/District_Procurement_Practices_Risk_Assessment.pdf#page=25",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -5981,7 +5950,8 @@
             {
               "pdf_page": 31,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/District_Procurement_Practices_Risk_Assessment.pdf#page=31",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -6997,7 +6967,8 @@
             {
               "pdf_page": 22,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No14116TTTobacco%20Settlement%20FS%20for%20FYs2013and2012%20FINAL.pdf#page=22",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -8838,11 +8809,6 @@
           "label": "Agency disagreement language",
           "page_anchors": [
             {
-              "pdf_page": 3,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2022-I-01JA%20%20--%20Evaluation%20of%20DHS%20Family%20Re-Housing%20and%20Stabilization%20Program.pdf#page=3",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 22,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2022-I-01JA%20%20--%20Evaluation%20of%20DHS%20Family%20Re-Housing%20and%20Stabilization%20Program.pdf#page=22",
               "text_basis": "native"
@@ -8850,6 +8816,11 @@
             {
               "pdf_page": 12,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2022-I-01JA%20%20--%20Evaluation%20of%20DHS%20Family%20Re-Housing%20and%20Stabilization%20Program.pdf#page=12",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 20,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2022-I-01JA%20%20--%20Evaluation%20of%20DHS%20Family%20Re-Housing%20and%20Stabilization%20Program.pdf#page=20",
               "text_basis": "native"
             }
           ]
@@ -9068,11 +9039,6 @@
           "label": "Agency disagreement language",
           "page_anchors": [
             {
-              "pdf_page": 4,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20No.%2020-I-07JA%20--%20Final%20Report%20on%20the%20Evaluation%20of%20DHS%27%20Economic%20Security%20Administration.pdf#page=4",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 19,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20No.%2020-I-07JA%20--%20Final%20Report%20on%20the%20Evaluation%20of%20DHS%27%20Economic%20Security%20Administration.pdf#page=19",
               "text_basis": "native"
@@ -9080,6 +9046,11 @@
             {
               "pdf_page": 34,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20No.%2020-I-07JA%20--%20Final%20Report%20on%20the%20Evaluation%20of%20DHS%27%20Economic%20Security%20Administration.pdf#page=34",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 35,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20No.%2020-I-07JA%20--%20Final%20Report%20on%20the%20Evaluation%20of%20DHS%27%20Economic%20Security%20Administration.pdf#page=35",
               "text_basis": "native"
             }
           ]
@@ -9511,8 +9482,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 15,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2018-I-05KG0%20--%20Evaluation%20of%20the%20DC%20Sustainable%20Energy%20Utility%20Contract.pdf#page=15",
+              "pdf_page": 16,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2018-I-05KG0%20--%20Evaluation%20of%20the%20DC%20Sustainable%20Energy%20Utility%20Contract.pdf#page=16",
               "text_basis": "native"
             }
           ]
@@ -9524,7 +9495,8 @@
             {
               "pdf_page": 13,
               "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2018-I-05KG0%20--%20Evaluation%20of%20the%20DC%20Sustainable%20Energy%20Utility%20Contract.pdf#page=13",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -10549,13 +10521,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 29,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Annual%20Activities%20Report%20(Fiscal%20Year%202026)%20-%20signed.pdf#page=29",
+              "pdf_page": 21,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Annual%20Activities%20Report%20(Fiscal%20Year%202026)%20-%20signed.pdf#page=21",
               "text_basis": "native"
             },
             {
-              "pdf_page": 21,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Annual%20Activities%20Report%20(Fiscal%20Year%202026)%20-%20signed.pdf#page=21",
+              "pdf_page": 25,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Annual%20Activities%20Report%20(Fiscal%20Year%202026)%20-%20signed.pdf#page=25",
               "text_basis": "native"
             }
           ]
@@ -10820,18 +10792,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 19,
-              "url": "https://www.oig.dc.gov/sites/default/files/2024-08/FY2025%20Audit%20and%20Inspection%20Plan.pdf#page=19",
-              "text_basis": "native",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
@@ -11006,8 +10966,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 11,
-              "url": "https://www.oig.dc.gov/sites/default/files/2022-07/D.C.%20OIG's%20FY%202022%20Annual%20Report%20on%20Activities%20--%20Oversight%20in%20Action.pdf#page=11",
+              "pdf_page": 12,
+              "url": "https://www.oig.dc.gov/sites/default/files/2022-07/D.C.%20OIG's%20FY%202022%20Annual%20Report%20on%20Activities%20--%20Oversight%20in%20Action.pdf#page=12",
               "text_basis": "native"
             }
           ]
@@ -11036,26 +10996,9 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 21,
-              "url": "https://www.oig.dc.gov/sites/default/files/2022-07/OIG%20Fiscal%20Year%202023%20Audit%20and%20Inspection%20Plan.pdf#page=21",
-              "text_basis": "native",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
-            {
-              "pdf_page": 3,
-              "url": "https://www.oig.dc.gov/sites/default/files/2022-07/OIG%20Fiscal%20Year%202023%20Audit%20and%20Inspection%20Plan.pdf#page=3",
-              "text_basis": "native"
-            },
             {
               "pdf_page": 12,
               "url": "https://www.oig.dc.gov/sites/default/files/2022-07/OIG%20Fiscal%20Year%202023%20Audit%20and%20Inspection%20Plan.pdf#page=12",
@@ -11065,6 +11008,12 @@
               "pdf_page": 33,
               "url": "https://www.oig.dc.gov/sites/default/files/2022-07/OIG%20Fiscal%20Year%202023%20Audit%20and%20Inspection%20Plan.pdf#page=33",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 3,
+              "url": "https://www.oig.dc.gov/sites/default/files/2022-07/OIG%20Fiscal%20Year%202023%20Audit%20and%20Inspection%20Plan.pdf#page=3",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -11111,13 +11060,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 25,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%202021%20DC-OIG%20Report%20on%20Activities.pdf#page=25",
+              "pdf_page": 13,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY%202021%20DC-OIG%20Report%20on%20Activities.pdf#page=13",
               "text_basis": "native"
             },
             {
-              "pdf_page": 27,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%202021%20DC-OIG%20Report%20on%20Activities.pdf#page=27",
+              "pdf_page": 25,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY%202021%20DC-OIG%20Report%20on%20Activities.pdf#page=25",
               "text_basis": "native"
             }
           ]
@@ -11152,7 +11101,8 @@
             {
               "pdf_page": 10,
               "url": "https://www.oig.dc.gov/sites/default/files/2022-06/OIG%20FY%202022%20Audit%20and%20Inspection%20Plan.pdf#page=10",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -11210,6 +11160,11 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
+              "pdf_page": 11,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY-2020-DC-OIG Report-on-Activities.pdf#page=11",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 16,
               "url": "https://www.oig.dc.gov/sites/default/files/FY-2020-DC-OIG Report-on-Activities.pdf#page=16",
               "text_basis": "native"
@@ -11217,11 +11172,6 @@
             {
               "pdf_page": 24,
               "url": "https://www.oig.dc.gov/sites/default/files/FY-2020-DC-OIG Report-on-Activities.pdf#page=24",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 23,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY-2020-DC-OIG Report-on-Activities.pdf#page=23",
               "text_basis": "native"
             }
           ]
@@ -11295,18 +11245,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 12,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%2019%20Audit%20and%20Inspection%20Plan%20(Final).pdf#page=12",
-              "text_basis": "native",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            }
-          ]
-        },
-        {
           "category": "recovery_request",
           "label": "Recovery / credit language",
           "page_anchors": [
@@ -11361,15 +11299,14 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 15,
-              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=15",
+              "pdf_page": 9,
+              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=9",
               "text_basis": "native"
             },
             {
-              "pdf_page": 7,
-              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=7",
-              "text_basis": "native",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+              "pdf_page": 15,
+              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=15",
+              "text_basis": "native"
             }
           ]
         },
@@ -11378,6 +11315,11 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
+              "pdf_page": 9,
+              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=9",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 14,
               "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=14",
               "text_basis": "native"
@@ -11385,11 +11327,6 @@
             {
               "pdf_page": 6,
               "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=6",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 20,
-              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20FY%202018%20Report%20on%20Activities.pdf#page=20",
               "text_basis": "native"
             }
           ]
@@ -11413,17 +11350,6 @@
             {
               "pdf_page": 25,
               "url": "https://www.oig.dc.gov/sites/default/files/FY%2018%20Audit%20and%20Inspection%20Plan.pdf#page=25",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 11,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%2018%20Audit%20and%20Inspection%20Plan.pdf#page=11",
               "text_basis": "native"
             }
           ]
@@ -11550,18 +11476,18 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
+              "pdf_page": 7,
+              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20Report%20on%20Activities%20FY%202016.pdf#page=7",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 18,
               "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20Report%20on%20Activities%20FY%202016.pdf#page=18",
               "text_basis": "native"
             },
             {
-              "pdf_page": 20,
-              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20Report%20on%20Activities%20FY%202016.pdf#page=20",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 21,
-              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20Report%20on%20Activities%20FY%202016.pdf#page=21",
+              "pdf_page": 19,
+              "url": "https://www.oig.dc.gov/sites/default/files/Office%20of%20the%20Inspector%20General%20Report%20on%20Activities%20FY%202016.pdf#page=19",
               "text_basis": "native"
             }
           ]
@@ -11617,18 +11543,18 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
+              "pdf_page": 6,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY%202015%20DCOIG%20Report%20on%20Activities%20(signed)%20removed%20para%20and%20TOC%20correct.pdf#page=6",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 30,
               "url": "https://www.oig.dc.gov/sites/default/files/FY%202015%20DCOIG%20Report%20on%20Activities%20(signed)%20removed%20para%20and%20TOC%20correct.pdf#page=30",
               "text_basis": "native"
             },
             {
-              "pdf_page": 25,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%202015%20DCOIG%20Report%20on%20Activities%20(signed)%20removed%20para%20and%20TOC%20correct.pdf#page=25",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 26,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%202015%20DCOIG%20Report%20on%20Activities%20(signed)%20removed%20para%20and%20TOC%20correct.pdf#page=26",
+              "pdf_page": 31,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY%202015%20DCOIG%20Report%20on%20Activities%20(signed)%20removed%20para%20and%20TOC%20correct.pdf#page=31",
               "text_basis": "native"
             }
           ]
@@ -11695,18 +11621,18 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
+              "pdf_page": 46,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY%202014%20Annual%20Report%20%20-%20Electronic.pdf#page=46",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 50,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY%202014%20Annual%20Report%20%20-%20Electronic.pdf#page=50",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 47,
               "url": "https://www.oig.dc.gov/sites/default/files/FY%202014%20Annual%20Report%20%20-%20Electronic.pdf#page=47",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 13,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%202014%20Annual%20Report%20%20-%20Electronic.pdf#page=13",
-              "text_basis": "native"
-            },
-            {
-              "pdf_page": 14,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY%202014%20Annual%20Report%20%20-%20Electronic.pdf#page=14",
               "text_basis": "native"
             }
           ]
@@ -12246,13 +12172,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 15,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018.pdf#page=15",
+              "pdf_page": 16,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018.pdf#page=16",
               "text_basis": "native"
             },
             {
-              "pdf_page": 16,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018.pdf#page=16",
+              "pdf_page": 17,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018.pdf#page=17",
               "text_basis": "native"
             }
           ]
@@ -12279,13 +12205,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 15,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018_0.pdf#page=15",
+              "pdf_page": 16,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018_0.pdf#page=16",
               "text_basis": "native"
             },
             {
-              "pdf_page": 16,
-              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018_0.pdf#page=16",
+              "pdf_page": 17,
+              "url": "https://www.oig.dc.gov/sites/default/files/Reports/Significant%20Activity%20Report%20--%20OIG%20No.%202018-0933%20October%2011%202018_0.pdf#page=17",
               "text_basis": "native"
             }
           ]
@@ -14912,6 +14838,11 @@
           "label": "Questioned / improper cost language",
           "page_anchors": [
             {
+              "pdf_page": 4,
+              "url": "https://dcauditor.org/wp-content/uploads/2025/12/ANC.8C.Political.Activity.Report.12.16.25.pdf#page=4",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 33,
               "url": "https://dcauditor.org/wp-content/uploads/2025/12/ANC.8C.Political.Activity.Report.12.16.25.pdf#page=33",
               "text_basis": "native"
@@ -15343,6 +15274,11 @@
               "pdf_page": 251,
               "url": "https://dcauditor.org/wp-content/uploads/2025/05/JailUpdate_Print3.pdf#page=251",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 176,
+              "url": "https://dcauditor.org/wp-content/uploads/2025/05/JailUpdate_Print3.pdf#page=176",
+              "text_basis": "native"
             }
           ]
         }
@@ -15687,13 +15623,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 380,
-              "url": "https://dcauditor.org/wp-content/uploads/2024/09/MPD.Staffing.Report.MPD_.9.12.14.pdf#page=380",
+              "pdf_page": 383,
+              "url": "https://dcauditor.org/wp-content/uploads/2024/09/MPD.Staffing.Report.MPD_.9.12.14.pdf#page=383",
               "text_basis": "native"
             },
             {
-              "pdf_page": 209,
-              "url": "https://dcauditor.org/wp-content/uploads/2024/09/MPD.Staffing.Report.MPD_.9.12.14.pdf#page=209",
+              "pdf_page": 380,
+              "url": "https://dcauditor.org/wp-content/uploads/2024/09/MPD.Staffing.Report.MPD_.9.12.14.pdf#page=380",
               "text_basis": "native"
             }
           ]
@@ -15851,7 +15787,8 @@
             {
               "pdf_page": 26,
               "url": "https://dcauditor.org/wp-content/uploads/2024/02/2024.Recommendation.Compliance.Report.2.8.24-1.pdf#page=26",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -15885,7 +15822,8 @@
             {
               "pdf_page": 23,
               "url": "https://dcauditor.org/wp-content/uploads/2024/01/MAR.OCFO_.ACFR_.DCHA_.1.4.24-2.pdf#page=23",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -16330,11 +16268,6 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 23,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/FairElectionsProgram.Report.1.31.22-1.pdf#page=23",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 30,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/FairElectionsProgram.Report.1.31.22-1.pdf#page=30",
               "text_basis": "native"
@@ -16343,6 +16276,12 @@
               "pdf_page": 38,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/FairElectionsProgram.Report.1.31.22-1.pdf#page=38",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 23,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/FairElectionsProgram.Report.1.31.22-1.pdf#page=23",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -16884,7 +16823,7 @@
       "catalog_date": "2020-10-19",
       "publisher": "DC Auditor",
       "review_status": "Text screen; not yet individually reviewed by this index",
-      "text_pages_screened": 58,
+      "text_pages_screened": 61,
       "distinct_pdf_hashes_screened": 2,
       "flags": [
         {
@@ -16892,9 +16831,22 @@
           "label": "Agency disagreement language",
           "page_anchors": [
             {
+              "pdf_page": 28,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=28",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
               "pdf_page": 46,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=46",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
+              "pdf_page": 35,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=35",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -16903,8 +16855,26 @@
           "label": "Noncompetitive selection language",
           "page_anchors": [
             {
+              "pdf_page": 26,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=26",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
               "pdf_page": 46,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=46",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            }
+          ]
+        },
+        {
+          "category": "procurement_splitting",
+          "label": "Purchase splitting / threshold language",
+          "page_anchors": [
+            {
+              "pdf_page": 26,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=26",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
@@ -16941,13 +16911,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 49,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=49",
+              "pdf_page": 10,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=10",
               "text_basis": "native"
             },
             {
-              "pdf_page": 10,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=10",
+              "pdf_page": 11,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=11",
               "text_basis": "native"
             }
           ]
@@ -17667,6 +17637,11 @@
           "label": "Questioned / improper cost language",
           "page_anchors": [
             {
+              "pdf_page": 9,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Overtime.Report.FINAL_.5.22.18.pdf#page=9",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 30,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/Overtime.Report.FINAL_.5.22.18.pdf#page=30",
               "text_basis": "native"
@@ -17675,12 +17650,6 @@
               "pdf_page": 37,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/Overtime.Report.FINAL_.5.22.18.pdf#page=37",
               "text_basis": "native"
-            },
-            {
-              "pdf_page": 29,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Overtime.Report.FINAL_.5.22.18.pdf#page=29",
-              "text_basis": "native",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -18438,6 +18407,11 @@
             {
               "pdf_page": 15,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/Snow.Final_.Report.1.11.17.pdf#page=15",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 20,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Snow.Final_.Report.1.11.17.pdf#page=20",
               "text_basis": "native"
             }
           ]
@@ -19562,6 +19536,11 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
+              "pdf_page": 11,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Examination-of-the-Districts-Reserve-Fund-Policies-.pdf#page=11",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 6,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/Examination-of-the-Districts-Reserve-Fund-Policies-.pdf#page=6",
               "text_basis": "native"
@@ -20263,7 +20242,7 @@
             {
               "pdf_page": 23,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082014.pdf#page=23",
-              "text_basis": "native"
+              "text_basis": "native header; image body OCR pending"
             }
           ]
         }
@@ -20415,7 +20394,7 @@
             {
               "pdf_page": 7,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA022014.pdf#page=7",
-              "text_basis": "native",
+              "text_basis": "native header; image body OCR pending",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
@@ -20472,7 +20451,7 @@
             {
               "pdf_page": 27,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA092013.pdf#page=27",
-              "text_basis": "native"
+              "text_basis": "native header; image body OCR pending"
             }
           ]
         }
@@ -20695,17 +20674,6 @@
               "pdf_page": 24,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222013.pdf#page=24",
               "text_basis": "OCR"
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 17,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222013.pdf#page=17",
-              "text_basis": "native"
             }
           ]
         }
@@ -21055,7 +21023,40 @@
       "review_status": "Text screen; not yet individually reviewed by this index",
       "text_pages_screened": 71,
       "distinct_pdf_hashes_screened": 1,
-      "flags": []
+      "flags": [
+        {
+          "category": "questioned_or_improper_costs",
+          "label": "Questioned / improper cost language",
+          "page_anchors": [
+            {
+              "pdf_page": 22,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA242012.pdf#page=22",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 45,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA242012.pdf#page=45",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 68,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA242012.pdf#page=68",
+              "text_basis": "native"
+            }
+          ]
+        },
+        {
+          "category": "recovery_request",
+          "label": "Recovery / credit language",
+          "page_anchors": [
+            {
+              "pdf_page": 63,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA242012.pdf#page=63",
+              "text_basis": "native"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "triage-ee7b04728adb279b",
@@ -21077,13 +21078,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 39,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232012.pdf#page=39",
+              "pdf_page": 44,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232012.pdf#page=44",
               "text_basis": "native"
             },
             {
-              "pdf_page": 44,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232012.pdf#page=44",
+              "pdf_page": 33,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232012.pdf#page=33",
               "text_basis": "native"
             }
           ]
@@ -21200,7 +21201,7 @@
             {
               "pdf_page": 12,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA192012.pdf#page=12",
-              "text_basis": "native",
+              "text_basis": "native header; image body OCR pending",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
@@ -21518,7 +21519,8 @@
             {
               "pdf_page": 9,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA012012.pdf#page=9",
-              "text_basis": "native"
+              "text_basis": "native header; image body OCR pending",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -21541,7 +21543,7 @@
             {
               "pdf_page": 35,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA262011_0.pdf#page=35",
-              "text_basis": "native"
+              "text_basis": "native header; image body OCR pending"
             }
           ]
         }
@@ -21564,7 +21566,8 @@
             {
               "pdf_page": 16,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232011.pdf#page=16",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -21575,7 +21578,8 @@
             {
               "pdf_page": 9,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232011.pdf#page=9",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -21645,13 +21649,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 33,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA062011.pdf#page=33",
+              "pdf_page": 34,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA062011.pdf#page=34",
               "text_basis": "native"
             },
             {
-              "pdf_page": 34,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA062011.pdf#page=34",
+              "pdf_page": 35,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA062011.pdf#page=35",
               "text_basis": "native"
             }
           ]
@@ -21704,8 +21708,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 14,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA052011.pdf#page=14",
+              "pdf_page": 24,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA052011.pdf#page=24",
               "text_basis": "native"
             }
           ]
@@ -21943,7 +21947,8 @@
             {
               "pdf_page": 32,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA132011.pdf#page=32",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -22240,11 +22245,6 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 4,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252009.pdf#page=4",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 13,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252009.pdf#page=13",
               "text_basis": "native"
@@ -22253,6 +22253,11 @@
               "pdf_page": 20,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252009.pdf#page=20",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 4,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252009.pdf#page=4",
+              "text_basis": "native header; image body OCR pending"
             }
           ]
         }
@@ -22291,7 +22296,7 @@
             {
               "pdf_page": 7,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA232009.pdf#page=7",
-              "text_basis": "native",
+              "text_basis": "native header; image body OCR pending",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
@@ -22415,9 +22420,31 @@
       "catalog_date": "2009-08-25",
       "publisher": "DC Auditor",
       "review_status": "Text screen; not yet individually reviewed by this index",
-      "text_pages_screened": 0,
+      "text_pages_screened": 35,
       "distinct_pdf_hashes_screened": 1,
-      "flags": []
+      "flags": [
+        {
+          "category": "noncompetitive_selection",
+          "label": "Noncompetitive selection language",
+          "page_anchors": [
+            {
+              "pdf_page": 18,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA132009.pdf#page=18",
+              "text_basis": "OCR"
+            },
+            {
+              "pdf_page": 19,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA132009.pdf#page=19",
+              "text_basis": "OCR"
+            },
+            {
+              "pdf_page": 6,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA132009.pdf#page=6",
+              "text_basis": "OCR"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "triage-d1719fdd7cf096fe",
@@ -22533,11 +22560,6 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 3,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252008.pdf#page=3",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 8,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252008.pdf#page=8",
               "text_basis": "native"
@@ -22545,6 +22567,12 @@
             {
               "pdf_page": 7,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252008.pdf#page=7",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
+              "pdf_page": 3,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA252008.pdf#page=3",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
@@ -22581,7 +22609,8 @@
             {
               "pdf_page": 33,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA242008.pdf#page=33",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -22678,18 +22707,8 @@
           "label": "Purchase splitting / threshold language",
           "page_anchors": [
             {
-              "pdf_page": 31,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222008.pdf#page=31",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 50,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222008.pdf#page=50",
-              "text_basis": "OCR"
-            },
-            {
-              "pdf_page": 45,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222008.pdf#page=45",
               "text_basis": "OCR"
             }
           ]
@@ -22755,14 +22774,15 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 4,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA262008.pdf#page=4",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 10,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA262008.pdf#page=10",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 4,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA262008.pdf#page=4",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 8,
@@ -23050,6 +23070,11 @@
             {
               "pdf_page": 7,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA132007.pdf#page=7",
+              "text_basis": "OCR"
+            },
+            {
+              "pdf_page": 12,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA132007.pdf#page=12",
               "text_basis": "OCR"
             }
           ]
@@ -23669,11 +23694,6 @@
           "label": "Purchase splitting / threshold language",
           "page_anchors": [
             {
-              "pdf_page": 14,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1805.pdf#page=14",
-              "text_basis": "OCR"
-            },
-            {
               "pdf_page": 9,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1805.pdf#page=9",
               "text_basis": "OCR"
@@ -23803,7 +23823,8 @@
             {
               "pdf_page": 31,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=31",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -23939,7 +23960,8 @@
             {
               "pdf_page": 31,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=31",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -24201,17 +24223,6 @@
               "text_basis": "OCR"
             }
           ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 8,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA2504.pdf#page=8",
-              "text_basis": "OCR"
-            }
-          ]
         }
       ]
     },
@@ -24356,8 +24367,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 18,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1404.pdf#page=18",
+              "pdf_page": 20,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1404.pdf#page=20",
               "text_basis": "native"
             },
             {
@@ -24561,13 +24572,13 @@
           "label": "Purchase splitting / threshold language",
           "page_anchors": [
             {
-              "pdf_page": 42,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA0304.pdf#page=42",
+              "pdf_page": 3,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA0304.pdf#page=3",
               "text_basis": "native"
             },
             {
-              "pdf_page": 3,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA0304.pdf#page=3",
+              "pdf_page": 42,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA0304.pdf#page=42",
               "text_basis": "native"
             },
             {
@@ -25687,7 +25698,7 @@
       "catalog_date": "2001-06-05",
       "publisher": "DC Auditor",
       "review_status": "Text screen; not yet individually reviewed by this index",
-      "text_pages_screened": 0,
+      "text_pages_screened": 25,
       "distinct_pdf_hashes_screened": 1,
       "flags": []
     },
@@ -25841,7 +25852,7 @@
       "catalog_date": "2000-07-27",
       "publisher": "DC Auditor",
       "review_status": "Text screen; not yet individually reviewed by this index",
-      "text_pages_screened": 18,
+      "text_pages_screened": 25,
       "distinct_pdf_hashes_screened": 1,
       "flags": []
     },
@@ -26088,24 +26099,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 32,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA061999.pdf#page=32",
-              "text_basis": "OCR",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            },
-            {
-              "pdf_page": 3,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA061999.pdf#page=3",
-              "text_basis": "OCR",
-              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
@@ -26180,8 +26173,8 @@
               "text_basis": "OCR"
             },
             {
-              "pdf_page": 28,
-              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA031999.pdf#page=28",
+              "pdf_page": 36,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA031999.pdf#page=36",
               "text_basis": "OCR"
             }
           ]
@@ -26227,7 +26220,8 @@
             {
               "pdf_page": 15,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA131998.pdf#page=15",
-              "text_basis": "OCR"
+              "text_basis": "OCR",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -26392,11 +26386,6 @@
           "label": "Questioned / improper cost language",
           "page_anchors": [
             {
-              "pdf_page": 4,
-              "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=4",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 8,
               "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=8",
               "text_basis": "native"
@@ -26404,6 +26393,11 @@
             {
               "pdf_page": 10,
               "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=10",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 15,
+              "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=15",
               "text_basis": "native"
             }
           ]
@@ -26418,13 +26412,13 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 15,
-              "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=15",
+              "pdf_page": 11,
+              "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=11",
               "text_basis": "native"
             },
             {
-              "pdf_page": 20,
-              "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=20",
+              "pdf_page": 15,
+              "url": "https://www.oig.dc.gov/sites/default/files/DC-OIG FY 2019 Report on Activities_r.pdf#page=15",
               "text_basis": "native"
             }
           ]
@@ -26457,13 +26451,14 @@
           "label": "Questioned / improper cost language",
           "page_anchors": [
             {
-              "pdf_page": 18,
-              "url": "https://www.oig.dc.gov/sites/default/files/FY 20 Audit and Inspection Plan.pdf#page=18",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 3,
               "url": "https://www.oig.dc.gov/sites/default/files/FY 20 Audit and Inspection Plan.pdf#page=3",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
+              "pdf_page": 18,
+              "url": "https://www.oig.dc.gov/sites/default/files/FY 20 Audit and Inspection Plan.pdf#page=18",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
@@ -26813,7 +26808,8 @@
             {
               "pdf_page": 45,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/Lead.Based_.Paint_.Final_.Report.11.18.20-1.pdf#page=45",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -26986,6 +26982,17 @@
       "distinct_pdf_hashes_screened": 1,
       "flags": [
         {
+          "category": "questioned_or_improper_costs",
+          "label": "Questioned / improper cost language",
+          "page_anchors": [
+            {
+              "pdf_page": 121,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Special.Purpose.Revenue.Fund_.4.25.19.Digital.pdf#page=121",
+              "text_basis": "native"
+            }
+          ]
+        },
+        {
           "category": "recovery_request",
           "label": "Recovery / credit language",
           "page_anchors": [
@@ -26993,6 +27000,17 @@
               "pdf_page": 97,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/Special.Purpose.Revenue.Fund_.4.25.19.Digital.pdf#page=97",
               "text_basis": "native"
+            },
+            {
+              "pdf_page": 121,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Special.Purpose.Revenue.Fund_.4.25.19.Digital.pdf#page=121",
+              "text_basis": "native"
+            },
+            {
+              "pdf_page": 117,
+              "url": "https://dcauditor.org/wp-content/uploads/2023/08/Special.Purpose.Revenue.Fund_.4.25.19.Digital.pdf#page=117",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -27098,7 +27116,8 @@
             {
               "pdf_page": 73,
               "url": "https://dcauditor.org/wp-content/uploads/2023/08/First.Source.White_.Paper_.Final_.4.19.18.pdf#page=73",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 74,
@@ -28494,17 +28513,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 3,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20for%20FY2023%20Quarter%202--updated%2008-13-2024.pdf#page=3",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
@@ -28577,17 +28585,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 6,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20for%20FY2023%20Quarter%201--updated%2008-13-2024.pdf#page=6",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
@@ -28654,17 +28651,6 @@
             {
               "pdf_page": 1,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20for%20the%20Quarter%20ended%20September%2030%2C%202022%20-FINAL.pdf#page=1",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 6,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20for%20the%20Quarter%20ended%20September%2030%2C%202022%20-FINAL.pdf#page=6",
               "text_basis": "native"
             }
           ]
@@ -28746,17 +28732,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 8,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Quarterly%20Complaint%20Summary%20Report%20FY2022%20Third%20Quarter.Final_.pdf#page=8",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "questioned_or_improper_costs",
           "label": "Questioned / improper cost language",
           "page_anchors": [
@@ -28833,17 +28808,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 7,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Quarterly%20Complaint%20Summary%20Report%20FY2022%20Second%20Quarter%20FINAL.pdf#page=7",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "recovery_request",
           "label": "Recovery / credit language",
           "page_anchors": [
@@ -28889,17 +28853,6 @@
             {
               "pdf_page": 1,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Quarterly%20Summary%20Report%20FY2022%20Q1%20FINAL.pdf#page=1",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 6,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Quarterly%20Summary%20Report%20FY2022%20Q1%20FINAL.pdf#page=6",
               "text_basis": "native"
             }
           ]
@@ -28954,17 +28907,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 7,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Case%20Summary%20Quarterly%20Report%20FY2021%20Fourth%20Quarter%20Final.pdf#page=7",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "undisclosed_relationship",
           "label": "Relationship / disclosure language",
           "page_anchors": [
@@ -29014,17 +28956,6 @@
           ]
         },
         {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 8,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20FY21%20Quarter%20Three%20Final.pdf#page=8",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
           "category": "undisclosed_relationship",
           "label": "Relationship / disclosure language",
           "page_anchors": [
@@ -29069,17 +29000,6 @@
             {
               "pdf_page": 5,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Quarterly%20Summary%20Report%20for%20FY2021%20Quarter%20One%20FINAL.pdf#page=5",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 7,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Quarterly%20Summary%20Report%20for%20FY2021%20Quarter%20One%20FINAL.pdf#page=7",
               "text_basis": "native"
             }
           ]
@@ -29136,17 +29056,6 @@
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Complaint%20Quarterly%20Report%20for%20FY2021%20Quarter%20Two%20Final.pdf#page=2",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 7,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Complaint%20Quarterly%20Report%20for%20FY2021%20Quarter%20Two%20Final.pdf#page=7",
-              "text_basis": "native"
             }
           ]
         },
@@ -29211,17 +29120,6 @@
             {
               "pdf_page": 1,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Complaint%20Report%20October%201%2C%202019%20-%20December%2031%2C%202019.pdf#page=1",
-              "text_basis": "native"
-            }
-          ]
-        },
-        {
-          "category": "procurement_splitting",
-          "label": "Purchase splitting / threshold language",
-          "page_anchors": [
-            {
-              "pdf_page": 10,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Complaint%20Report%20October%201%2C%202019%20-%20December%2031%2C%202019.pdf#page=10",
               "text_basis": "native"
             }
           ]
@@ -29990,9 +29888,15 @@
           "label": "Agency disagreement language",
           "page_anchors": [
             {
+              "pdf_page": 2,
+              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/26-0004-F%20In%20re%20Cleo%20Subido%20Final%20Decision.pdf#page=2",
+              "text_basis": "native"
+            },
+            {
               "pdf_page": 5,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/26-0004-F%20In%20re%20Cleo%20Subido%20Final%20Decision.pdf#page=5",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         },
@@ -30468,8 +30372,8 @@
               "text_basis": "native"
             },
             {
-              "pdf_page": 6,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0010-F%20In%20re%20Marcellus%20Willis%20Final%20Decision%20signed.pdf#page=6",
+              "pdf_page": 13,
+              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0010-F%20In%20re%20Marcellus%20Willis%20Final%20Decision%20signed.pdf#page=13",
               "text_basis": "native"
             }
           ]
@@ -31837,14 +31741,15 @@
           "label": "Recovery / credit language",
           "page_anchors": [
             {
-              "pdf_page": 4,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0102-P%20-%20H%20Muhammad%20-%20Negotiated%20Disposition%20-%20signed_Redacted.pdf#page=4",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 6,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0102-P%20-%20H%20Muhammad%20-%20Negotiated%20Disposition%20-%20signed_Redacted.pdf#page=6",
-              "text_basis": "native"
+              "text_basis": "native header; image body OCR pending"
+            },
+            {
+              "pdf_page": 4,
+              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0102-P%20-%20H%20Muhammad%20-%20Negotiated%20Disposition%20-%20signed_Redacted.pdf#page=4",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -33307,13 +33212,14 @@
           "label": "Noncompetitive selection language",
           "page_anchors": [
             {
-              "pdf_page": 4,
-              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Advisory%20Opinion%20on%20OSA%20Providing%20Statehood%20Information%20at%20the%20Democratic%20National%20Convention%20w%20attachment.pdf#page=4",
-              "text_basis": "native"
-            },
-            {
               "pdf_page": 3,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Advisory%20Opinion%20on%20OSA%20Providing%20Statehood%20Information%20at%20the%20Democratic%20National%20Convention%20w%20attachment.pdf#page=3",
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
+            },
+            {
+              "pdf_page": 4,
+              "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Advisory%20Opinion%20on%20OSA%20Providing%20Statehood%20Information%20at%20the%20Democratic%20National%20Convention%20w%20attachment.pdf#page=4",
               "text_basis": "native",
               "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
@@ -33826,7 +33732,8 @@
             {
               "pdf_page": 2,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/1202-003_-_Nophlin_Advisory_Opinion_0.pdf#page=2",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -34225,7 +34132,8 @@
             {
               "pdf_page": 3,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Advisory_Opinion_001-13.pdf#page=3",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
@@ -34259,7 +34167,8 @@
             {
               "pdf_page": 3,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Advisory_Opinion_005-12.pdf#page=3",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             },
             {
               "pdf_page": 2,
@@ -34276,7 +34185,8 @@
             {
               "pdf_page": 3,
               "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Advisory_Opinion_005-12.pdf#page=3",
-              "text_basis": "native"
+              "text_basis": "native",
+              "context_warning": "May describe a legal requirement, risk or hypothetical; individual reading required."
             }
           ]
         }
