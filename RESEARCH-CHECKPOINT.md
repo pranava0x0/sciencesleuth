@@ -71,7 +71,7 @@ Not yet reconciled, and worth doing before publishing more from this branch:
   $1 million page's note on letter contracts; link it there if it is published.
 - The FEMS 2004 card-splitting case was not added to the card page because the
   only copy found is an archived PDF that could not be reopened on 19 December.
-- The $1 million page's mobile chart cuts off its dashed-line note at 500 px.
+- The $1 million page's mobile chart cut off its dashed-line note at 500 px; fixed here by wrapping it onto two lines (not yet live).
 - The Council catalog confirms the $1 million page's CA25-0055 (28 February 2023) for the Humane Rescue Alliance and adds CA25-0403 (15 September 2023), four days before the $3.1m CW104540 order. The page does not mention CA25-0403 yet.
 - The card page now cites the OCP contracts portal (26 ABC contracts, none at DCPS, no C16077) and an empty Council catalog search for the company.
 
@@ -104,6 +104,8 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   `scripts/dc_million_catalog_crosscheck.py`). These are candidates, not
   matches. The page's own caveat already says a filing may exist under a
   name its search missed; a later edit could mark these rows.
+  The catalog has no title naming SAMU or migrant services at all, which agrees
+  with the page's SAMU finding.
 
 ## Local evidence locations
 
