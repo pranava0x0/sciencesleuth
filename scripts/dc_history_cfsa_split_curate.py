@@ -16,5 +16,7 @@ def main():
    for a,b in [('The2008','The 2008'),('over$1million','over $1 million'),('a12-month','a 12-month'),('the2008','the 2008'),('FY2006','FY 2006'),('within120days','within 120 days'),('for30youth','for 30 youth'),('April2008','April 2008'),('March24,2008','March 24,2008'),('December31,2008','December 31,2008'),('the2004','the 2004'),('prints$','prints $'),('use$','use $'),('a$600','a $600'),('June13,2003','June 13,2003'),('are2008','are 2008'),('two2006','two 2006'),('separate$','separate $')]:x=x.replace(a,b)
    return x
   return x
+ _prev=ROOT/'docs/data/dc-cfsa-letter-contract-history.json'
+ if _prev.exists() and 'independent_checks' in json.loads(_prev.read_text()): out['independent_checks']=json.loads(_prev.read_text())['independent_checks']  # keep hand-recorded checks
  write(ROOT/'docs/data/dc-cfsa-letter-contract-history.json',annotate('dc-cfsa-letter-contract-history.json',readable(out)));print('CFSA letter-contract finding paired with response, later proposal and narrow court outcome')
 if __name__=='__main__':main()
