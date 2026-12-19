@@ -279,6 +279,15 @@ def long_date(s):
 
 
 def page(d):
+    cx_path = DOCS / 'data/dc-million-council-catalog-crosscheck.json'
+    catalog_note = ''
+    if cx_path.exists():
+        cx = json.loads(cx_path.read_text())
+        found = [r for r in cx['rows'] if r.get('matched_filings')]
+        if 'finding' in cx and len(found) == 2:
+            catalog_note = (f"For {cx['orders_with_candidate_filing']} of the orders with no match, the Council's contract list has a filing naming the same vendor within about 13 months. "
+                            f"We read each of those filings: only two cover the order itself, Blue Skye Construction's on-call repair contract (<a href='{LIMS}CA25-1055'>CA25-1055</a>) and a $990,000 Winmar letter contract that reached the Council inside a larger roof contract (<a href='{LIMS}CA25-0571'>CA25-0571</a>). "
+                            f"The rest are other contracts with the same vendor (<a href=\"data/dc-million-council-catalog-crosscheck.json\">details</a>).")
     hp, s, cs = d['heaping'], d['samu'], d['council_search']
     f24, f25, big = s['fiscal_years']['2024'], s['fiscal_years']['2025'], s['cw119312']
     m = lambda x: money(x, 0)
@@ -315,7 +324,7 @@ def page(d):
 <p>The Council approved one SAMU contract, after the fact. An emergency act in September 2023 ({lims('B25-0458')}) approved contract CW103879 and payment of up to $2,964,514.56 for services from 6 March to 30 September 2023. Our search of Council records found no filing that names SAMU or any of its {s['contract_numbers_searched']} contract numbers after that.</p>
 <p><strong>What this does not show.</strong> We have not read the contracts, so we do not know why each month was bought separately or whether the purchases were emergency procurements. A Council filing may exist under a number or name our search missed. No audit or official finding about these contracts was located.</p>
 <details><summary>All SAMU migrant-services orders, fiscal years 2024–2025</summary>{samu_all}<p class="small">Paid amounts are from the city's <a href="{PAYMENTS}">payment search</a>. The contract field is typed by hand; “TBD” and “CW11932” are as entered. Fiscal year 2024 orders were paid {money(f24['paid'])}; fiscal year 2025 orders, {money(f25['paid'])}.</p></details>
-<details><summary>Council records for the other orders</summary><p>The {hp['near_count']} orders cite {cs['contract_numbers']} usable contract numbers. A search of Council records found a filing that contains {cs['with_record']} of them and none for the other {cs['without_record']}. The search reads titles and filed text, so a missing match is a question, not a finding.</p><p>Largest buyers: {agencies}. Vendors with three or more orders in this range:</p>{repeat}</details>
+<details><summary>Council records for the other orders</summary><p>The {hp['near_count']} orders cite {cs['contract_numbers']} usable contract numbers. A search of Council records found a filing that contains {cs['with_record']} of them and none for the other {cs['without_record']}. The search reads titles and filed text, so a missing match is a question, not a finding. {catalog_note}</p><p>Largest buyers: {agencies}. Vendors with three or more orders in this range:</p>{repeat}</details>
 <details><summary>Two $990,000 emergency contracts for the animal shelter</summary><p>The Humane Rescue Alliance runs DC's animal shelter for DC Health. In early 2023 it received two orders of exactly $990,000 under two contract numbers, one titled “2nd Emergency Contract”. A proposed contract with the alliance was sent to the Council on {long_date(hum_ca['introduced'])} ({lims('CA25-0055')}), between the two orders. The inspector general later <a href="dc-review.html#reports">questioned shelter costs outside the contract</a>; that audit is a separate matter.</p>{hum_rows}</details>
 <details><summary>All {hp['near_count']} orders from $990,000 to $999,999.99</summary>{all_rows}<p class="small">“None found” means the Council search returned no record containing that contract number. “—” means the contract field holds no usable number.</p></details>
 <details><summary>Records that would settle the question</summary><ul>{''.join(f'<li>{e(x)}</li>' for x in d['next_records'])}</ul></details>
