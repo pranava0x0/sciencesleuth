@@ -34,3 +34,9 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - SAMU First Response: four monthly migrant-services contracts at $992,874.51 each (January–April 2024), all paid in full; 19 fiscal-2024 orders, $13.5m, under 17 contract entries; 12 orders, $6.3m, citing CW119312. The only Council record found is the September 2023 emergency act for CW103879. Contracts and procurement determinations not read. Unresolved.
 - LIMS document search found 101 of 188 contract numbers; 87 not found. The search cannot read every filed scan, and the purchase-order contract field is typed by hand. A missing match is not a finding.
 - LIMS PDF downloads returned 406; the 2023 act text is the excerpt returned by the search API.
+
+## Purchase orders at or just under $100,000, 2026-12-19
+- 633 orders at exactly $100,000 (inside the small-purchase limit), 315 from $99,000 to $99,999.99, 61 in the $1,000 above. 506 of the 633 cite a contract number; a round cap under an existing contract is the ordinary explanation.
+- The contract field is typed by hand. A cited number was not checked against contract records.
+- Open leads, not findings: the state education office and CitySchools Collaborative (two $99,900 training orders on consecutive days, no contract named, both paid). The 911 office and APCO pair fits 13 seats at $7,690 each; that is our reading of the payments.
+- Not checked: quotations, sole-source findings, requisitions, and the other four repeat groups beyond payments.
