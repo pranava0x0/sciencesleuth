@@ -15,6 +15,8 @@ def main():
   if isinstance(x,str):
    for a,b in [('The2016','The 2016'),('FY2014','FY 2014'),('D.C.General','D.C. General'),('The2018','The 2018'),('September2016','September 2016'),('the2017','the 2017'),('and2018','and 2018')]:x=x.replace(a,b)
   return x
+ _prev=ROOT/'docs/data/dc-tcp-history-followup.json'
+ if _prev.exists() and 'independent_checks' in json.loads(_prev.read_text()): out['independent_checks']=json.loads(_prev.read_text())['independent_checks']  # keep hand-recorded checks
  write(ROOT/'docs/data/dc-tcp-history-followup.json',annotate('dc-tcp-history-followup.json',readable(out)))
  dates=[{'official_url':s['official_url'],'title':s['title'],'catalog_date':s['catalog_date'],'verified_cover_date':s['verified_cover_date'],'source_url':s['url']+'#page=1','raw_file':s['raw_file'],'sha256':s['sha256'],'verification':'Cover text read from PDF; catalog date retained without substitution.'} for s in sources if s['catalog_date']!=s['verified_cover_date']]
  write(ROOT/'docs/data/dc-history-date-checks.json',{'updated_at':now(),'timezone':'America/New_York','scope':'Individually observed catalog/cover-date differences; not an exhaustive date audit.','records':dates});print('TCP follow-up curated; cover-date discrepancies separately recorded')
