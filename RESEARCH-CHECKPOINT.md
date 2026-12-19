@@ -40,6 +40,39 @@ research scripts and data, not another deployment.
    These are benchmark results, not a newly reconstructed historical document.
    Preserve terminal-stage scoring rather than selecting a better earlier stage.
 
+## Update after PR 1 merged (19 December 2026)
+
+PR 1 is merged and live: `dc-card-limits.html` (card charges just under
+$5,000, ABC Technical Solutions at DCPS and DDOT) and `dc-million-line.html`
+(purchase orders just under $1 million). This branch now includes `main`.
+Settled overlaps:
+
+- `scripts/dc_million_fetch.py` existed in both pull requests. The copy from
+  `main`, which builds the published $1 million page, replaced this branch's
+  earlier copy.
+- The 2003 DC Auditor DCPS splitting finding starts on printed page 11 (PDF
+  page 19), after the page-10 footer; the $2,500 limit footnote is on page 10.
+  `dc-dcps-card-splitting-history.json` now matches the published page.
+- The card page's audit list now includes the 2005 follow-up from this case
+  (cards closed July 2003; recovery not pursued), checked against DCA1405.pdf.
+- The citywide card-limit increase to $10,000 is now sourced to OCP's FY2026
+  Performance Plan (section 5.6, page 12). The October 29, 2025 effective date
+  from the oversight attachment is still unconfirmed.
+- The Bayne order group is not repeated on the card page; the Bayne case file
+  here stays the place for that work.
+
+Not yet reconciled, and worth doing before publishing more from this branch:
+
+- `dc-council-contract-history.json` (full Council contract catalog) and the
+  $1 million page's own Council searches in `data/evidence/dc-million-line/`
+  use the same source differently. Prefer one catalog and rerun the $1 million
+  match against it.
+- `dc-cfsa-letter-contract-history.json` is the historical case behind the
+  $1 million page's note on letter contracts; link it there if it is published.
+- The FEMS 2004 card-splitting case was not added to the card page because the
+  only copy found is an archived PDF that could not be reopened on 19 December.
+- The $1 million page's mobile chart cuts off its dashed-line note at 500 px.
+
 ## Local evidence locations
 
 Raw files remain in this workspace and are excluded from Git. Do not delete or
