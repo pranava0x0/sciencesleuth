@@ -1,0 +1,897 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed to this compact form; the sandbox shell could not reach the host. `python3 scripts/dc_card_limits.py --fetch` rebuilds this file from live responses.",
+ "query_id": "abc_same_day",
+ "rows": [
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1641945600000,
+   "count": 2,
+   "total": 6844.3,
+   "max_charge": 4987.62
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1642032000000,
+   "count": 3,
+   "total": 7043.72,
+   "max_charge": 2643.06
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1642118400000,
+   "count": 2,
+   "total": 5756.21,
+   "max_charge": 4992.98
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1698192000000,
+   "count": 9,
+   "total": 28782.8,
+   "max_charge": 4985.48
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1698278400000,
+   "count": 3,
+   "total": 6990.74,
+   "max_charge": 2501.06
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1698624000000,
+   "count": 4,
+   "total": 14374.76,
+   "max_charge": 4850.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1698710400000,
+   "count": 4,
+   "total": 8927.8,
+   "max_charge": 4194.16
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1698796800000,
+   "count": 3,
+   "total": 10864.64,
+   "max_charge": 4983.86
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1698883200000,
+   "count": 2,
+   "total": 9937.32,
+   "max_charge": 4979.26
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1699315200000,
+   "count": 2,
+   "total": 9454.54,
+   "max_charge": 4996.14
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1699833600000,
+   "count": 2,
+   "total": 5645.22,
+   "max_charge": 3147.4
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1699920000000,
+   "count": 2,
+   "total": 7387.22,
+   "max_charge": 4897.12
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1700179200000,
+   "count": 4,
+   "total": 5415.24,
+   "max_charge": 2010.38
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1701388800000,
+   "count": 2,
+   "total": 6867.62,
+   "max_charge": 4865.18
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1701993600000,
+   "count": 3,
+   "total": 8847.24,
+   "max_charge": 4991.08
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1702425600000,
+   "count": 3,
+   "total": 13717.06,
+   "max_charge": 4980.96
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1705017600000,
+   "count": 2,
+   "total": 6639.15,
+   "max_charge": 4992.29
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1705536000000,
+   "count": 3,
+   "total": 12371.66,
+   "max_charge": 4991.6
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1706140800000,
+   "count": 3,
+   "total": 7939.56,
+   "max_charge": 2879.48
+  },
+  {
+   "agency": "Board of Elections & Ethics",
+   "transaction_date_ms": 1707091200000,
+   "count": 2,
+   "total": 5307.28,
+   "max_charge": 4792.58
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1707091200000,
+   "count": 3,
+   "total": 7257.76,
+   "max_charge": 4985.48
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1707782400000,
+   "count": 5,
+   "total": 7380.28,
+   "max_charge": 4319.64
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1709596800000,
+   "count": 4,
+   "total": 10044.84,
+   "max_charge": 4996.8
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1710806400000,
+   "count": 3,
+   "total": 9123.38,
+   "max_charge": 4996.94
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1712102400000,
+   "count": 3,
+   "total": 11799.94,
+   "max_charge": 4958.38
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1712707200000,
+   "count": 4,
+   "total": 6627.27,
+   "max_charge": 4959.46
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1715299200000,
+   "count": 4,
+   "total": 6121.14,
+   "max_charge": 3877.68
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1716163200000,
+   "count": 2,
+   "total": 8328.62,
+   "max_charge": 4994.7
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1716422400000,
+   "count": 6,
+   "total": 17814.67,
+   "max_charge": 4681.11
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1716854400000,
+   "count": 2,
+   "total": 5663.12,
+   "max_charge": 3990.12
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1717113600000,
+   "count": 2,
+   "total": 5059.74,
+   "max_charge": 4998.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1717977600000,
+   "count": 3,
+   "total": 12789.94,
+   "max_charge": 4984.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1719360000000,
+   "count": 4,
+   "total": 11871.77,
+   "max_charge": 4993.75
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1719532800000,
+   "count": 3,
+   "total": 10866.58,
+   "max_charge": 4995.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1720569600000,
+   "count": 4,
+   "total": 8601.99,
+   "max_charge": 3316.5
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1721088000000,
+   "count": 4,
+   "total": 9253.75,
+   "max_charge": 4908.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1721174400000,
+   "count": 2,
+   "total": 5743.8,
+   "max_charge": 4992.36
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1721260800000,
+   "count": 3,
+   "total": 7772.18,
+   "max_charge": 4990.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1721952000000,
+   "count": 2,
+   "total": 6391.56,
+   "max_charge": 4898.8
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1722384000000,
+   "count": 3,
+   "total": 8085.25,
+   "max_charge": 4974.21
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1722470400000,
+   "count": 4,
+   "total": 12826.06,
+   "max_charge": 4980.44
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1722902400000,
+   "count": 3,
+   "total": 10379.98,
+   "max_charge": 4979.52
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1723075200000,
+   "count": 2,
+   "total": 8539.06,
+   "max_charge": 4981.02
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1723593600000,
+   "count": 3,
+   "total": 6755.5,
+   "max_charge": 4620.9
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1723680000000,
+   "count": 2,
+   "total": 7605.92,
+   "max_charge": 4624.04
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1724198400000,
+   "count": 2,
+   "total": 6410.95,
+   "max_charge": 4994.77
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1724284800000,
+   "count": 3,
+   "total": 8382.74,
+   "max_charge": 4936.1
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1724889600000,
+   "count": 5,
+   "total": 11590.81,
+   "max_charge": 4997.15
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1726185600000,
+   "count": 4,
+   "total": 9478.67,
+   "max_charge": 4949.71
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1726617600000,
+   "count": 6,
+   "total": 20210.43,
+   "max_charge": 4999.82
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1726704000000,
+   "count": 5,
+   "total": 10925.22,
+   "max_charge": 4996.15
+  },
+  {
+   "agency": "District Department of Transportation",
+   "transaction_date_ms": 1726790400000,
+   "count": 2,
+   "total": 7726.88,
+   "max_charge": 4975.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1729555200000,
+   "count": 4,
+   "total": 13588.03,
+   "max_charge": 4967.85
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1729728000000,
+   "count": 3,
+   "total": 7701.53,
+   "max_charge": 3847.27
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1730073600000,
+   "count": 2,
+   "total": 6122.75,
+   "max_charge": 4410.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1730246400000,
+   "count": 4,
+   "total": 17312.96,
+   "max_charge": 4942.6
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1730937600000,
+   "count": 2,
+   "total": 9098.02,
+   "max_charge": 4839.32
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1731456000000,
+   "count": 3,
+   "total": 7665.9,
+   "max_charge": 4997.18
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1731542400000,
+   "count": 2,
+   "total": 6275.84,
+   "max_charge": 4987.24
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1731974400000,
+   "count": 2,
+   "total": 9183.2,
+   "max_charge": 4799.96
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1732060800000,
+   "count": 3,
+   "total": 5367.02,
+   "max_charge": 4501.1
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1732579200000,
+   "count": 2,
+   "total": 5484.39,
+   "max_charge": 2748.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1735776000000,
+   "count": 3,
+   "total": 9538.39,
+   "max_charge": 4909.48
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1735862400000,
+   "count": 2,
+   "total": 9584.73,
+   "max_charge": 4812.59
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1736294400000,
+   "count": 2,
+   "total": 8424.58,
+   "max_charge": 4990.42
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1736899200000,
+   "count": 4,
+   "total": 12821.09,
+   "max_charge": 4911.02
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1738540800000,
+   "count": 2,
+   "total": 7294.32,
+   "max_charge": 4814.32
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1738800000000,
+   "count": 4,
+   "total": 9303.62,
+   "max_charge": 4986.32
+  },
+  {
+   "agency": "Unknown New Agency",
+   "transaction_date_ms": 1739232000000,
+   "count": 2,
+   "total": 6431.38,
+   "max_charge": 4125.3
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1739836800000,
+   "count": 2,
+   "total": 7150.24,
+   "max_charge": 3773.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1740614400000,
+   "count": 3,
+   "total": 9598.14,
+   "max_charge": 4590.62
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1741046400000,
+   "count": 2,
+   "total": 5229.18,
+   "max_charge": 4990.52
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1741564800000,
+   "count": 2,
+   "total": 5439.72,
+   "max_charge": 4909.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1741910400000,
+   "count": 2,
+   "total": 5675.5,
+   "max_charge": 4838.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1742169600000,
+   "count": 2,
+   "total": 5989.66,
+   "max_charge": 4965.74
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1742947200000,
+   "count": 2,
+   "total": 6726.3,
+   "max_charge": 4954.22
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1743465600000,
+   "count": 3,
+   "total": 6036.84,
+   "max_charge": 4863.84
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1743552000000,
+   "count": 2,
+   "total": 9277.38,
+   "max_charge": 4966.14
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1744243200000,
+   "count": 2,
+   "total": 5502.45,
+   "max_charge": 4922.93
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1746057600000,
+   "count": 8,
+   "total": 22476.45,
+   "max_charge": 4950.3
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1746144000000,
+   "count": 3,
+   "total": 6330.33,
+   "max_charge": 4998.76
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1746489600000,
+   "count": 2,
+   "total": 7648.15,
+   "max_charge": 4680.34
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1746748800000,
+   "count": 2,
+   "total": 7142.48,
+   "max_charge": 4943.48
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1747094400000,
+   "count": 2,
+   "total": 5389.86,
+   "max_charge": 4991.86
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1747267200000,
+   "count": 4,
+   "total": 6808.36,
+   "max_charge": 4420.16
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1747612800000,
+   "count": 3,
+   "total": 7799.16,
+   "max_charge": 4972.89
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1748390400000,
+   "count": 2,
+   "total": 5613.26,
+   "max_charge": 4098.76
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1748822400000,
+   "count": 4,
+   "total": 17008.41,
+   "max_charge": 4999.92
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1749081600000,
+   "count": 3,
+   "total": 6836.53,
+   "max_charge": 4979.86
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1749513600000,
+   "count": 3,
+   "total": 6314.14,
+   "max_charge": 4977.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1749686400000,
+   "count": 3,
+   "total": 7942.06,
+   "max_charge": 4995.7
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1750723200000,
+   "count": 2,
+   "total": 5093.28,
+   "max_charge": 4986.42
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1750809600000,
+   "count": 3,
+   "total": 9485.47,
+   "max_charge": 4388.68
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1751328000000,
+   "count": 2,
+   "total": 7838.16,
+   "max_charge": 4949.98
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1752105600000,
+   "count": 2,
+   "total": 6905.32,
+   "max_charge": 4986.32
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1752451200000,
+   "count": 3,
+   "total": 6019.7,
+   "max_charge": 4972.9
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1752624000000,
+   "count": 2,
+   "total": 9894.77,
+   "max_charge": 4972.9
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1753315200000,
+   "count": 4,
+   "total": 16694.79,
+   "max_charge": 4995.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1754352000000,
+   "count": 4,
+   "total": 9724.83,
+   "max_charge": 4888.83
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1754956800000,
+   "count": 5,
+   "total": 8773.34,
+   "max_charge": 4582.02
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1755648000000,
+   "count": 4,
+   "total": 8619.48,
+   "max_charge": 3101.0
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1755734400000,
+   "count": 3,
+   "total": 12588.87,
+   "max_charge": 4989.5
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1756080000000,
+   "count": 2,
+   "total": 9233.37,
+   "max_charge": 4963.64
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1756252800000,
+   "count": 3,
+   "total": 11518.24,
+   "max_charge": 4997.8
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1756771200000,
+   "count": 7,
+   "total": 23987.16,
+   "max_charge": 4999.2
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1756857600000,
+   "count": 3,
+   "total": 11410.02,
+   "max_charge": 4995.3
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1757289600000,
+   "count": 3,
+   "total": 5095.14,
+   "max_charge": 3947.08
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1757376000000,
+   "count": 3,
+   "total": 10183.72,
+   "max_charge": 4990.34
+  },
+  {
+   "agency": "Office of the State Superintendent of Education",
+   "transaction_date_ms": 1757980800000,
+   "count": 2,
+   "total": 5404.42,
+   "max_charge": 3766.46
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1761004800000,
+   "count": 2,
+   "total": 9770.42,
+   "max_charge": 4965.92
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1761091200000,
+   "count": 7,
+   "total": 29088.68,
+   "max_charge": 4999.68
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1761177600000,
+   "count": 4,
+   "total": 14525.12,
+   "max_charge": 4995.76
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1761264000000,
+   "count": 3,
+   "total": 10540.64,
+   "max_charge": 4572.86
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1761609600000,
+   "count": 3,
+   "total": 10767.62,
+   "max_charge": 4999.62
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1761782400000,
+   "count": 2,
+   "total": 7251.56,
+   "max_charge": 3825.2
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1762128000000,
+   "count": 4,
+   "total": 15024.06,
+   "max_charge": 4988.1
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1762214400000,
+   "count": 5,
+   "total": 13274.1,
+   "max_charge": 4953.52
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1762473600000,
+   "count": 4,
+   "total": 12807.22,
+   "max_charge": 4971.04
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1762905600000,
+   "count": 3,
+   "total": 6857.68,
+   "max_charge": 4995.7
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1762992000000,
+   "count": 2,
+   "total": 7203.6,
+   "max_charge": 4210.28
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1763596800000,
+   "count": 4,
+   "total": 11751.92,
+   "max_charge": 4984.18
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1764633600000,
+   "count": 2,
+   "total": 5536.5,
+   "max_charge": 4950.5
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1764720000000,
+   "count": 5,
+   "total": 11979.22,
+   "max_charge": 3921.46
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1765152000000,
+   "count": 3,
+   "total": 11718.64,
+   "max_charge": 4972.32
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1765497600000,
+   "count": 2,
+   "total": 9371.42,
+   "max_charge": 4875.64
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1766016000000,
+   "count": 4,
+   "total": 13808.56,
+   "max_charge": 4959.22
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "transaction_date_ms": 1766102400000,
+   "count": 2,
+   "total": 5558.9,
+   "max_charge": 4994.46
+  }
+ ]
+}

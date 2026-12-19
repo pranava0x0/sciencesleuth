@@ -1,0 +1,4333 @@
+{
+ "retrieved": "2026-12-19",
+ "title": "Why do 215 purchase orders stop just under $1 million?",
+ "status": "New check of public records. No finding that Council review was avoided.",
+ "sources": {
+  "purchase_orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "law": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51",
+  "review_criteria": "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02",
+  "payments": "https://contracts.ocp.dc.gov/payments/search",
+  "council_records": "https://lims.dccouncil.gov/"
+ },
+ "population": {
+  "distinct_orders": 71588,
+  "counted_orders": 69476
+ },
+ "heaping": {
+  "bins": [
+   {
+    "floor": 800000,
+    "count": 55
+   },
+   {
+    "floor": 810000,
+    "count": 46
+   },
+   {
+    "floor": 820000,
+    "count": 37
+   },
+   {
+    "floor": 830000,
+    "count": 22
+   },
+   {
+    "floor": 840000,
+    "count": 23
+   },
+   {
+    "floor": 850000,
+    "count": 26
+   },
+   {
+    "floor": 860000,
+    "count": 33
+   },
+   {
+    "floor": 870000,
+    "count": 40
+   },
+   {
+    "floor": 880000,
+    "count": 40
+   },
+   {
+    "floor": 890000,
+    "count": 28
+   },
+   {
+    "floor": 900000,
+    "count": 70
+   },
+   {
+    "floor": 910000,
+    "count": 29
+   },
+   {
+    "floor": 920000,
+    "count": 37
+   },
+   {
+    "floor": 930000,
+    "count": 39
+   },
+   {
+    "floor": 940000,
+    "count": 32
+   },
+   {
+    "floor": 950000,
+    "count": 74
+   },
+   {
+    "floor": 960000,
+    "count": 37
+   },
+   {
+    "floor": 970000,
+    "count": 37
+   },
+   {
+    "floor": 980000,
+    "count": 59
+   },
+   {
+    "floor": 990000,
+    "count": 215
+   },
+   {
+    "floor": 1000000,
+    "count": 51
+   },
+   {
+    "floor": 1010000,
+    "count": 6
+   },
+   {
+    "floor": 1020000,
+    "count": 14
+   },
+   {
+    "floor": 1030000,
+    "count": 4
+   },
+   {
+    "floor": 1040000,
+    "count": 14
+   },
+   {
+    "floor": 1050000,
+    "count": 10
+   },
+   {
+    "floor": 1060000,
+    "count": 11
+   },
+   {
+    "floor": 1070000,
+    "count": 15
+   },
+   {
+    "floor": 1080000,
+    "count": 9
+   },
+   {
+    "floor": 1090000,
+    "count": 15
+   },
+   {
+    "floor": 1100000,
+    "count": 14
+   },
+   {
+    "floor": 1110000,
+    "count": 16
+   },
+   {
+    "floor": 1120000,
+    "count": 9
+   },
+   {
+    "floor": 1130000,
+    "count": 5
+   },
+   {
+    "floor": 1140000,
+    "count": 8
+   },
+   {
+    "floor": 1150000,
+    "count": 12
+   },
+   {
+    "floor": 1160000,
+    "count": 9
+   },
+   {
+    "floor": 1170000,
+    "count": 11
+   },
+   {
+    "floor": 1180000,
+    "count": 4
+   },
+   {
+    "floor": 1190000,
+    "count": 14
+   }
+  ],
+  "bin_width": 10000,
+  "near_count": 215,
+  "exactly_1m": 42,
+  "just_above_count": 9,
+  "baseline_mean": 37.1,
+  "baseline_rule": "Average of the fifteen $10,000 ranges from $800,000 to $949,999.99",
+  "ratio": 5.8,
+  "near_total": "214071670.39",
+  "common_amounts": [
+   {
+    "amount": "995000.00",
+    "orders": 46
+   },
+   {
+    "amount": "990000.00",
+    "orders": 25
+   },
+   {
+    "amount": "999999.00",
+    "orders": 11
+   },
+   {
+    "amount": "999000.00",
+    "orders": 10
+   }
+  ],
+  "by_agency": [
+   {
+    "agency": "Department of General Services",
+    "orders": 74
+   },
+   {
+    "agency": "District Department of Transportation",
+    "orders": 30
+   },
+   {
+    "agency": "Department of Human Services",
+    "orders": 17
+   },
+   {
+    "agency": "Fire and Emergency Medical Services",
+    "orders": 12
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "orders": 11
+   },
+   {
+    "agency": "Office of the Chief Technology Officer",
+    "orders": 9
+   }
+  ],
+  "by_year": {
+   "2022": 64,
+   "2023": 57,
+   "2024": 52,
+   "2025": 42
+  },
+  "letter_contract_titles": 32,
+  "revised_orders": 61
+ },
+ "council_search": {
+  "contract_numbers": 188,
+  "with_record": 101,
+  "without_record": 87,
+  "orders_without_usable_number": 5,
+  "rule": "Document search for each quoted contract number. A record counts only when its title or returned text excerpt contains the exact number."
+ },
+ "repeat_vendors": [
+  {
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "Department of General Services",
+   "orders": 8,
+   "total": "7959484.65",
+   "contract_numbers": 8,
+   "letter_contract_titles": 6
+  },
+  {
+   "vendor": "MCN BUILD  INC.",
+   "agency": "Department of General Services",
+   "orders": 8,
+   "total": "7955000.00",
+   "contract_numbers": 8,
+   "letter_contract_titles": 6
+  },
+  {
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "Department of General Services",
+   "orders": 8,
+   "total": "7956675.00",
+   "contract_numbers": 3,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "Department of General Services",
+   "orders": 6,
+   "total": "5958523.10",
+   "contract_numbers": 6,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "GCS INC.",
+   "agency": "Department of General Services",
+   "orders": 4,
+   "total": "3974000.00",
+   "contract_numbers": 4,
+   "letter_contract_titles": 2
+  },
+  {
+   "vendor": "SAMU Foundation (dba SAMU First Response",
+   "agency": "Department of Human Services",
+   "orders": 4,
+   "total": "3971498.04",
+   "contract_numbers": 4,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "COMMUNITY OF HOPE INC",
+   "agency": "Department of Human Services",
+   "orders": 3,
+   "total": "2990382.98",
+   "contract_numbers": 2,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "EASTERN SALT COMPANY INC.",
+   "agency": "Department of Public Works",
+   "orders": 3,
+   "total": "2990391.45",
+   "contract_numbers": 3,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "MCANDREW COMPANY INC.",
+   "agency": "District Department of Transportation",
+   "orders": 3,
+   "total": "2985000.00",
+   "contract_numbers": 1,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "MILLSAPPS, BALLINGER & ASSOCIA",
+   "agency": "Department of General Services",
+   "orders": 3,
+   "total": "2999393.02",
+   "contract_numbers": 1,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "Tetra Tech Inc.",
+   "agency": "Department of Energy and Environment",
+   "orders": 3,
+   "total": "2989000.00",
+   "contract_numbers": 1,
+   "letter_contract_titles": 0
+  },
+  {
+   "vendor": "VANASSE HANGEN BRUSTLIN INC.",
+   "agency": "District Department of Transportation",
+   "orders": 3,
+   "total": "2998654.00",
+   "contract_numbers": 2,
+   "letter_contract_titles": 0
+  }
+ ],
+ "samu": {
+  "vendor": "SAMU Foundation (dba SAMU First Response)",
+  "agency": "Department of Human Services",
+  "monthly_orders": [
+   {
+    "po": "PO705529",
+    "date": "2024-03-19",
+    "title": "FY24_SAMU_Jan_Migrant Services",
+    "contract": "CW115239",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO705528",
+    "date": "2024-03-23",
+    "title": "FY24_SAMU_Feb_Migrant Services",
+    "contract": "CW115321",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO707631",
+    "date": "2024-05-12",
+    "title": "FY24_SAMU_OMS_ April",
+    "contract": "CW116146",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO707648",
+    "date": "2024-05-12",
+    "title": "FY24_SAMU_OMS_March",
+    "contract": "CW116144",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   }
+  ],
+  "fiscal_years": {
+   "2024": {
+    "orders": 19,
+    "ordered": "13499160.08",
+    "contract_entries": 17,
+    "paid": "13449160.08"
+   },
+   "2025": {
+    "orders": 17,
+    "ordered": "8456270.34",
+    "contract_entries": 6,
+    "paid": "8440742.80"
+   }
+  },
+  "cw119312": {
+   "orders": 12,
+   "ordered": "6338740.04",
+   "first": "2024-09-20",
+   "last": "2025-09-18",
+   "paid": "6336170.19"
+  },
+  "contract_numbers_searched": 21,
+  "council_records_by_name": [
+   {
+    "search": "samu-foundation",
+    "number": "B25-0458",
+    "introduced": "2023-09-18",
+    "act": "A25-0219",
+    "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "search": "samu-foundation",
+    "number": "PR25-0378",
+    "introduced": "2023-09-18",
+    "act": null,
+    "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   }
+  ],
+  "act_2023": {
+   "number": "B25-0458",
+   "act": "A25-0219",
+   "introduced": "2023-09-18",
+   "enrolled_excerpt": "ENROLLED ORIGINAL 1 AN ACT __________ IN THE COUNCIL OF THE DISTRICT OF COLUMBIA __________________ To approve, on an emergency basis, Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response to manage migrant service intake centers and temporary lodging sites for the Department of Human Services, and to authorize payment for the goods and services received and to be received under the contract. BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this act may be cited as the Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of 2023 . Sec. 2. Pursuant to section 451 of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 803; D.C. Official Code § 1-204.51), and notwithstanding the requirements of section 202 of the Procurement Practices Reform Act of 2010, effective April 8, 2011 (D.C. Law 18-371; D.C. Official Code § 2-352.02), the Council approves Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response to manage migrant service intake centers and temporary lodging sites for the Department of Human Services and authorizes payment in the not-to-exceed amount of $2,964,514.56 for the goods and services received and to be received from March 6, 2023, through September 30, 2023. Sec. 3. Fiscal impact statement. The Council adopts the fiscal impact statement of the Chief Financial Officer as the fiscal impact statement required by"
+  },
+  "orders": [
+   {
+    "po": "PO705529",
+    "date": "2024-03-19",
+    "fiscal_year": "2024",
+    "title": "FY24_SAMU_Jan_Migrant Services",
+    "contract": "CW115239",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO705528",
+    "date": "2024-03-23",
+    "fiscal_year": "2024",
+    "title": "FY24_SAMU_Feb_Migrant Services",
+    "contract": "CW115321",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO707631",
+    "date": "2024-05-12",
+    "fiscal_year": "2024",
+    "title": "FY24_SAMU_OMS_ April",
+    "contract": "CW116146",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO707632",
+    "date": "2024-05-12",
+    "fiscal_year": "2024",
+    "title": "FY24_SAMU_OMS_March-April Staffing & Gen Services",
+    "contract": "CW116149",
+    "amount": "852993.50",
+    "paid": "802993.50"
+   },
+   {
+    "po": "PO707648",
+    "date": "2024-05-12",
+    "fiscal_year": "2024",
+    "title": "FY24_SAMU_OMS_March",
+    "contract": "CW116144",
+    "amount": "992874.51",
+    "paid": "992874.51"
+   },
+   {
+    "po": "PO703007-V2",
+    "date": "2024-05-15",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_Temp Shelter_FY24_ Nov",
+    "contract": "CW103897",
+    "amount": "616650.81",
+    "paid": "616650.81"
+   },
+   {
+    "po": "PO701234-V2",
+    "date": "2024-05-22",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_ Temp Shelter_FY24 1 month",
+    "contract": "CW103897",
+    "amount": "627573.64",
+    "paid": "627573.64"
+   },
+   {
+    "po": "PO706190-V2",
+    "date": "2024-05-23",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_FY24_JAN-FEB_Reimbursable for general services",
+    "contract": "CW115323",
+    "amount": "831583.49",
+    "paid": "831583.49"
+   },
+   {
+    "po": "PO703006-V2",
+    "date": "2024-06-06",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_Temp Shelter_FY24_ Dec",
+    "contract": "CW103897",
+    "amount": "608868.35",
+    "paid": "608868.35"
+   },
+   {
+    "po": "PO711263",
+    "date": "2024-07-30",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_June Operations_FY24",
+    "contract": "CW117791",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO711264",
+    "date": "2024-07-30",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_May Operations_FY24",
+    "contract": "CW117789",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO711265",
+    "date": "2024-07-30",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_May Staffing_FY24",
+    "contract": "CW117794",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO711644",
+    "date": "2024-08-08",
+    "fiscal_year": "2024",
+    "title": "SAMU_OMS_June Staffing_FY24",
+    "contract": "CW117796",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO712907",
+    "date": "2024-09-05",
+    "fiscal_year": "2024",
+    "title": "SAMU_Migrant Services July Operations_FY24",
+    "contract": "CW119259",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO713310",
+    "date": "2024-09-13",
+    "fiscal_year": "2024",
+    "title": "SAMU_Harbor Lights Respite and Reception Center_fy24",
+    "contract": "CW119257",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO713678",
+    "date": "2024-09-20",
+    "fiscal_year": "2024",
+    "title": "SAMU_Migrant Services August Operations_FY24",
+    "contract": "CW119312",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO713783",
+    "date": "2024-09-24",
+    "fiscal_year": "2024",
+    "title": "SAMU_Migrant Services September Staffing Services",
+    "contract": "CW120881",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO713784",
+    "date": "2024-09-24",
+    "fiscal_year": "2024",
+    "title": "SAMU_Migrant Services_September Operations_FY24",
+    "contract": "CW120834",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO713877",
+    "date": "2024-09-25",
+    "fiscal_year": "2024",
+    "title": "SAMU_Migrant Services August Staffing_FY24",
+    "contract": "CW119390",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO719042",
+    "date": "2024-12-05",
+    "fiscal_year": "2025",
+    "title": "SAMU--Operations for the Migrant Services Program in November--FY25",
+    "contract": "CW119312",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO719059",
+    "date": "2024-12-06",
+    "fiscal_year": "2025",
+    "title": "SAMU_FY25_Migrant Services_October Staffing",
+    "contract": "TBD",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO719061",
+    "date": "2024-12-06",
+    "fiscal_year": "2025",
+    "title": "SAMU_ FY25_ Migrant Services_Operations (October)",
+    "contract": "CW119312",
+    "amount": "677000.00",
+    "paid": "677000.00"
+   },
+   {
+    "po": "PO719062",
+    "date": "2024-12-06",
+    "fiscal_year": "2025",
+    "title": "SAMU _FY25_Migrant Services (November)",
+    "contract": "CW119312",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO719871",
+    "date": "2024-12-19",
+    "fiscal_year": "2025",
+    "title": "SAMU--Staffing for Migrant Program Sites in December--FY25",
+    "contract": "CW119312",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO721604",
+    "date": "2025-01-30",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_FY25",
+    "contract": "CW119312",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO723920",
+    "date": "2025-03-24",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_FEB_FY25",
+    "contract": "CW11932",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO723923",
+    "date": "2025-03-24",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_MARCH_FY25",
+    "contract": "CW119312",
+    "amount": "520998.45",
+    "paid": "520998.45"
+   },
+   {
+    "po": "PO724655",
+    "date": "2025-04-11",
+    "fiscal_year": "2025",
+    "title": "FY25_SAMU_OMS_Apr Staffing",
+    "contract": "CW119312",
+    "amount": "345000.00",
+    "paid": "345000.00"
+   },
+   {
+    "po": "PO721602-V3",
+    "date": "2025-04-23",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_FY25",
+    "contract": "CW119312",
+    "amount": "495286.94",
+    "paid": "495286.94"
+   },
+   {
+    "po": "PO723239-V2",
+    "date": "2025-04-28",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_FY25_FEB",
+    "contract": "CW124933",
+    "amount": "483592.20",
+    "paid": "483592.20"
+   },
+   {
+    "po": "PO719872-V2",
+    "date": "2025-05-01",
+    "fiscal_year": "2025",
+    "title": "SAMU--Operations for the Migrant Services Program in December--FY25",
+    "contract": "CW119312",
+    "amount": "471702.51",
+    "paid": "471702.51"
+   },
+   {
+    "po": "PO725968",
+    "date": "2025-05-30",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_MayFY25",
+    "contract": "CW126234",
+    "amount": "214401.55",
+    "paid": "214401.55"
+   },
+   {
+    "po": "PO727640",
+    "date": "2025-07-17",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_JuneFY25",
+    "contract": "CW126234",
+    "amount": "231121.80",
+    "paid": "231121.80"
+   },
+   {
+    "po": "PO723922-V2",
+    "date": "2025-09-08",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_MARCH_FY25",
+    "contract": "CW119312",
+    "amount": "425135.15",
+    "paid": "425135.15"
+   },
+   {
+    "po": "PO724454-V2",
+    "date": "2025-09-18",
+    "fiscal_year": "2025",
+    "title": "FY25_SAMU_OMS_April Operations",
+    "contract": "CW119312",
+    "amount": "486621.64",
+    "paid": "484051.79"
+   },
+   {
+    "po": "PO726044-V3",
+    "date": "2025-09-18",
+    "fiscal_year": "2025",
+    "title": "SAMU_Migrant Services_MAY-JULYFY25",
+    "contract": "CW126232",
+    "amount": "823417.85",
+    "paid": "810460.16"
+   }
+  ]
+ },
+ "humane_2023": {
+  "vendor": "The Washington Humane Society (Humane Rescue Alliance)",
+  "agency": "DC Health",
+  "orders": [
+   {
+    "po": "PO678482-V2",
+    "date": "2023-01-17",
+    "title": "DOH FY23 - HRLA-Humane Rescue Alliance - Animal Shelter and Animal Control Services (Emergency)",
+    "contract": "CW102565",
+    "amount": "990000.00"
+   },
+   {
+    "po": "PO680598-V2",
+    "date": "2023-01-17",
+    "title": "FY23 - HRLA - Animal Control and Annual Prevention Services",
+    "contract": "CW57576",
+    "amount": "450000.00"
+   },
+   {
+    "po": "PO683665",
+    "date": "2023-02-17",
+    "title": "FY23 - HRLA- Humane Rescue Alliance",
+    "contract": "CW57576",
+    "amount": "83137.17"
+   },
+   {
+    "po": "PO684601",
+    "date": "2023-03-13",
+    "title": "FY23 - HRLA- Humane Rescue Alliance 2nd Emergency Contract V2",
+    "contract": "CW104822",
+    "amount": "990000.00"
+   },
+   {
+    "po": "PO687072-V2",
+    "date": "2023-09-19",
+    "title": "DOH FY23 - HRLA - Humane Rescue Alliance",
+    "contract": "CW104540",
+    "amount": "3112724.00"
+   }
+  ],
+  "council_records": [
+   {
+    "search": "humane-rescue-alliance",
+    "number": "B25-0961",
+    "introduced": "2024-09-25",
+    "act": "A25-0576",
+    "title": "Modification Nos. 4 and 5 to Contract No. CW104540 with the Washington Humane Society d/b/a Humane Rescue Alliance Approval and Payment Authorization Emergency Act of 2024"
+   },
+   {
+    "search": "humane-rescue-alliance",
+    "number": "PR25-0968",
+    "introduced": "2024-09-25",
+    "act": null,
+    "title": "Modification Nos. 4 and 5 to Contract No. CW104540 with the Washington Humane Society d/b/a Humane Rescue Alliance Approval and Payment Authorization Emergency Declaration Resolution of 2024"
+   },
+   {
+    "search": "humane-rescue-alliance",
+    "number": "CA25-0729",
+    "introduced": "2024-05-22",
+    "act": null,
+    "title": "Proposed contract with Humane Rescue Alliance (HRA)"
+   },
+   {
+    "search": "humane-rescue-alliance",
+    "number": "CA25-0403",
+    "introduced": "2023-09-15",
+    "act": null,
+    "title": "Proposed contact with Washington Humane Society dba Humane Rescue Alliance"
+   },
+   {
+    "search": "humane-rescue-alliance",
+    "number": "CA25-0055",
+    "introduced": "2023-02-28",
+    "act": null,
+    "title": "Proposed contract with Washington Humane Society dba Humane Rescue Alliance"
+   }
+  ]
+ },
+ "near_orders": [
+  {
+   "po": "PO658167-V2",
+   "date": "2022-01-24",
+   "fiscal_year": "2022",
+   "vendor": "MAXIM HEALTHCARE SVCS",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "999895.00",
+   "contract": "CW83468",
+   "title": "COVID FY22 CPPE Contractual Services - Maxim",
+   "status": "Ordered",
+   "council_records": []
+  },
+  {
+   "po": "PO653349-V2",
+   "date": "2022-01-25",
+   "fiscal_year": "2022",
+   "vendor": "CDW GOVERNMENT LLC",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "993744.23",
+   "contract": "GAGA-2020-T-0125",
+   "title": "FY22_ODSS_Microsoft_License_Renewal_Ensure_Excellent_Schools",
+   "status": "Received",
+   "council_records": [
+    "PR25-0258",
+    "B25-0313"
+   ]
+  },
+  {
+   "po": "PO658964",
+   "date": "2022-01-26",
+   "fiscal_year": "2022",
+   "vendor": "Parkinson Construction Company",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-21-CS-RFP-0009",
+   "title": "CCD CAPITAL- DPR-000025-NEWC - Walter Reed Pool - Letter Contract - Design-Build (DPR) - REPLACES RK",
+   "status": "Receiving",
+   "council_records": [
+    "CA24-0581",
+    "CA24-0582"
+   ]
+  },
+  {
+   "po": "PO659528",
+   "date": "2022-02-03",
+   "fiscal_year": "2022",
+   "vendor": "PC Net Inc. DBA PCN Strategies",
+   "agency": "OUC",
+   "agency_name": "Office of Unified Communications",
+   "amount": "997583.34",
+   "contract": "CW90336 - Letter Contract",
+   "title": "FY22 - OUC - Technology - MDC Replacement Letter Contract - UC302C",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO658142",
+   "date": "2022-02-14",
+   "fiscal_year": "2022",
+   "vendor": "GCS|SIGAL-Grunley Joint Venture",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-21-CS-RFP-0010",
+   "title": "CCD CAPITAL -DCPS-005865-RENO - Dorothy Height Elementary School - Modernization - Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "CA26-0560",
+    "CA26-0553",
+    "CA26-0554",
+    "CA26-0335",
+    "CA26-0297",
+    "CA26-0255",
+    "CA25-1126",
+    "CA25-0647",
+    "CA25-0295",
+    "B25-0301",
+    "CA24-0702",
+    "CA24-0537"
+   ]
+  },
+  {
+   "po": "PO660555",
+   "date": "2022-03-01",
+   "fiscal_year": "2022",
+   "vendor": "MAXIM HEALTHCARE SVCS",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999998.00",
+   "contract": "GAGA-2022-E-0059",
+   "title": "OSIS_FY22_DCPS COVID Contact Tracing Services_EnsureExcellentSchools",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO661015",
+   "date": "2022-03-09",
+   "fiscal_year": "2022",
+   "vendor": "Tetra Tech Inc.",
+   "agency": "DOEE",
+   "agency_name": "Department of Energy and Environment",
+   "amount": "995000.00",
+   "contract": "CW66162",
+   "title": "KGO FY2022 CW66162 Tetra Tech Inc. Anacostia River Project Mod 2",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0126",
+    "B25-0105",
+    "PR25-0102"
+   ]
+  },
+  {
+   "po": "PO661146",
+   "date": "2022-03-21",
+   "fiscal_year": "2022",
+   "vendor": "DECCA",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "996420.00",
+   "contract": "DCAM-22-NC-EM-0031G",
+   "title": "FY22 ENM DCPS HVAC ITM - Zone 7 - DECCA (120 Day Base)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO661863",
+   "date": "2022-03-29",
+   "fiscal_year": "2022",
+   "vendor": "LYFT BIKES AND SCOOTERS, LLC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "998783.00",
+   "contract": "DCKA-2022-C-0010",
+   "title": "KA0 Capital Bikeshare ebike purchase FY22 $998,783.00",
+   "status": "Received",
+   "council_records": [
+    "PR25-0347",
+    "B25-0402",
+    "CA24-0433"
+   ]
+  },
+  {
+   "po": "PO656228-V2",
+   "date": "2022-04-04",
+   "fiscal_year": "2022",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "SCAM-22-NC-EM-0004",
+   "title": "FY22 PSD \tBase level security services Sector2 - 10/27/2021 through 12/31/2021",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO662068",
+   "date": "2022-04-04",
+   "fiscal_year": "2022",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-21-CS-RFP-0019",
+   "title": "DCPS-000052-MODRN - Francis/Stevens Educational Campus - Modernization/Renovation-Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "AU26-0042",
+    "CA26-0366",
+    "CA26-0362",
+    "CA26-0105",
+    "CA25-0924",
+    "CA25-0886",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709",
+    "CA25-0633",
+    "CA25-0267",
+    "CA24-0721",
+    "CA24-0543"
+   ]
+  },
+  {
+   "po": "PO655946-V2",
+   "date": "2022-04-05",
+   "fiscal_year": "2022",
+   "vendor": "INTERNATIONAL BUSINESS MACHINE",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "991618.22",
+   "contract": "CW55833",
+   "title": "Modification - Option 4-  FY22 - OCTO - IBM IPA MLC Software License  Maintenance -  Local/IntraDist",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO658780",
+   "date": "2022-04-07",
+   "fiscal_year": "2022",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-21-CS-RFP-0013",
+   "title": "CCD-CAPITAL - DCPS-005866-RENO - Garfield Elementary School - Modernization - Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "AU26-0042",
+    "CA26-0366",
+    "CA26-0362",
+    "CA26-0105",
+    "CA25-0924",
+    "CA25-0886",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709",
+    "CA25-0633",
+    "CA25-0266",
+    "CA24-0745",
+    "CA24-0581"
+   ]
+  },
+  {
+   "po": "PO661560",
+   "date": "2022-04-07",
+   "fiscal_year": "2022",
+   "vendor": "R. MCGHEE & ASSOCIATES",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999000.00",
+   "contract": "DCAM-22-CS-SS-0006",
+   "title": "CCD CAPITAL - DPR-000111-RENO - Congress Heights Recreation Center Major Renovation(AE Services Only",
+   "status": "Receiving",
+   "council_records": [
+    "CA24-0580"
+   ]
+  },
+  {
+   "po": "PO662573",
+   "date": "2022-04-12",
+   "fiscal_year": "2022",
+   "vendor": "GILBANE BUILDING CO.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-21-CS-RFP-0017",
+   "title": "DCPS-000046-MODRN - Aiton Elementary School Modernization Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0209",
+    "CA24-0728",
+    "CA24-0585"
+   ]
+  },
+  {
+   "po": "PO654689-V2",
+   "date": "2022-04-27",
+   "fiscal_year": "2022",
+   "vendor": "LIFE STRIDE, INC",
+   "agency": "DBH",
+   "agency_name": "Department of Behavioral Health",
+   "amount": "999998.81",
+   "contract": "CW94365",
+   "title": "FY2022 - Modification - ATYS - Housing Services - SRR - Life Stride/Base Year/DOA to 02-21-2022/Bran",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO659569-V3",
+   "date": "2022-05-05",
+   "fiscal_year": "2022",
+   "vendor": "PROVEN OPTICS LLC",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "998565.00",
+   "contract": "CW96958",
+   "title": "Modification - FY22 - OCTO - IT Service Management Services - Capital",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO663599",
+   "date": "2022-05-06",
+   "fiscal_year": "2022",
+   "vendor": "CAPITOL PAVING OF DC INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999051.60",
+   "contract": "DCKA-2021-C-0061",
+   "title": "KA0/FOB/Citywide Roadway Sign & Maintenance Backlog",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0202",
+    "CA26-0156",
+    "CA25-0736",
+    "CA25-0222",
+    "B24-1120",
+    "PR24-1085",
+    "CA24-0428"
+   ]
+  },
+  {
+   "po": "PO651278-V2",
+   "date": "2022-05-10",
+   "fiscal_year": "2022",
+   "vendor": "THE ROBERT BOBB GROUP LLC",
+   "agency": "DHCF",
+   "agency_name": "Department of Health Care Finance",
+   "amount": "999000.00",
+   "contract": "C15299-V5",
+   "title": "FY22/COO/Support Service/DC General Project/Robert Bobb",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO663843",
+   "date": "2022-05-11",
+   "fiscal_year": "2022",
+   "vendor": "MCANDREW COMPANY INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "995000.00",
+   "contract": "DCKA-2020-C-0023",
+   "title": "KA0/PDA/Continuation of Safety Campaigns FY2022-23",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO664657",
+   "date": "2022-05-26",
+   "fiscal_year": "2022",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0004",
+   "title": "DCPS-005962-RENO Amidon Bowen Child Development Center - Design-Build Letter Contract (schools)",
+   "status": "Received",
+   "council_records": [
+    "CA26-0074",
+    "CA25-0604",
+    "CA25-0210",
+    "CA24-0775"
+   ]
+  },
+  {
+   "po": "PO659131",
+   "date": "2022-06-08",
+   "fiscal_year": "2022",
+   "vendor": "QUINN EVANS ARCHITECTS INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995913.23",
+   "contract": "DCAM-22-AE-0001",
+   "title": "CCD Capital - DPR-000047-RENO - Additional Design Services @ Fort Dupont Ice Rink Renovation - MOD t",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO665911",
+   "date": "2022-06-15",
+   "fiscal_year": "2022",
+   "vendor": "HARRIS & HARRIS, LTD.",
+   "agency": "OCFO",
+   "agency_name": "Office of the Chief Financial Officer",
+   "amount": "999000.00",
+   "contract": "Settlement Agreement",
+   "title": "OFT-FY22-HARRIS & HARRIS (CCU Settlement)",
+   "status": "Received",
+   "council_records": null
+  },
+  {
+   "po": "PO656619-V2",
+   "date": "2022-06-24",
+   "fiscal_year": "2022",
+   "vendor": "OCTANE LLC",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "998000.00",
+   "contract": "CW64376",
+   "title": "HAHSTA FY22 FEDERAL PAYMENT OCTANE EXERCISE OPTION YR 3 CW64376 Social Marketing",
+   "status": "Received",
+   "council_records": [
+    "CA25-0876",
+    "RC24-0015"
+   ]
+  },
+  {
+   "po": "PO663924-V2",
+   "date": "2022-07-01",
+   "fiscal_year": "2022",
+   "vendor": "MCKINSEY AND COMPANY INC. DC",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "999600.00",
+   "contract": "NCPA 11-30/CW97773",
+   "title": "Modification - FY22 - OCTO - Budget & Performance Management Support - ARPA",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO661581-V2",
+   "date": "2022-07-12",
+   "fiscal_year": "2022",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-NC-COVID-0007D",
+   "title": "FY22 PSD COVID Security Services - Holiday Inn/Quality Inn",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO667345",
+   "date": "2022-07-15",
+   "fiscal_year": "2022",
+   "vendor": "GREAT AMERICAN CORP",
+   "agency": "DPR",
+   "agency_name": "Department of Parks and Recreation",
+   "amount": "996628.50",
+   "contract": "CW100751",
+   "title": "(CV) FY22 SUMMER FEEDING EMERGENCY CONTRACT (DUTCHMILL)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO658436-V2",
+   "date": "2022-07-18",
+   "fiscal_year": "2022",
+   "vendor": "SPECTRUM MANAGEMENT, LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "994280.71",
+   "contract": "DCAM-22-NC-COVID-0008B",
+   "title": "FY22 FMD COVID-19 Enhanced Cleaning-Spectrum 1/8/22 -4/30/22 @ DOC_Operating",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO660827-V3",
+   "date": "2022-07-25",
+   "fiscal_year": "2022",
+   "vendor": "THE GENERAL SHIP REPAIR CORP",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "995000.00",
+   "contract": "CW95951",
+   "title": "FY22 FB0 AD Dry Dock John Glenn",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO668052",
+   "date": "2022-07-29",
+   "fiscal_year": "2022",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-NC-COVID-0012D",
+   "title": "Copy of FY22 PSD COVID Security Services DCAM-22-NC-COVID - 0007D Holiday Inn 3/5 through 5/7/2022 [",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO653855-V2",
+   "date": "2022-08-15",
+   "fiscal_year": "2022",
+   "vendor": "UNITED STATES POSTAL SERVICE",
+   "agency": "OCFO",
+   "agency_name": "Office of the Chief Financial Officer",
+   "amount": "990000.00",
+   "contract": "Annual OTr and OPRS Postage",
+   "title": "FY22 OTR - Postage- US Postal Service",
+   "status": "Receiving",
+   "council_records": null
+  },
+  {
+   "po": "PO669051",
+   "date": "2022-08-15",
+   "fiscal_year": "2022",
+   "vendor": "LYFT BIKES AND SCOOTERS, LLC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "990711.00",
+   "contract": "DCKA-2020-C-0064",
+   "title": "Bikeshare Equipment DCKA-2020-C-0064",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO669087",
+   "date": "2022-08-16",
+   "fiscal_year": "2022",
+   "vendor": "DC CENTRAL KITCHEN INC",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999998.65",
+   "contract": "GAGA-2022-C-0260",
+   "title": "OCOO_FY22_DCCK_7/1/22--9/30/22_Ensure Excellent Schools",
+   "status": "Receiving",
+   "council_records": [
+    "B25-0265",
+    "PR25-0061",
+    "B25-0053",
+    "PR24-1125",
+    "B24-1157"
+   ]
+  },
+  {
+   "po": "PO652826-V2",
+   "date": "2022-08-31",
+   "fiscal_year": "2022",
+   "vendor": "OPEN ARMS HOUSING  INC.",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "999999.00",
+   "contract": "CW47430",
+   "title": "Open Arms_PHS_FY22",
+   "status": "Receiving",
+   "council_records": [
+    "CA23-0689"
+   ]
+  },
+  {
+   "po": "PO670552",
+   "date": "2022-09-01",
+   "fiscal_year": "2022",
+   "vendor": "CURRICULUM ASSOCIATES LLC",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "996253.55",
+   "contract": "GAGA-2021-C-0074",
+   "title": "OTL_FY23_Advanced_ContentCurriculum_Local_iReady ELA and Math_EducateTheWholeChild",
+   "status": "Received",
+   "council_records": [
+    "CA26-0213",
+    "CA25-0905",
+    "CA25-0338",
+    "PR25-0050",
+    "B25-0008",
+    "PR24-1117",
+    "B24-1153",
+    "CA24-0228"
+   ]
+  },
+  {
+   "po": "PO659754-V5",
+   "date": "2022-09-02",
+   "fiscal_year": "2022",
+   "vendor": "Comcast Cable Commiunications Managemen,",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "999900.00",
+   "contract": "CW86212",
+   "title": "Modification - FY22 - OCTO - Comcast Low Cost Internet Service (GEER) - Grant Fund",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO670768",
+   "date": "2022-09-06",
+   "fiscal_year": "2022",
+   "vendor": "DLR GROUP OF DC  P.C",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-22-AE-RFP-0002",
+   "title": "CCD CAPITAL - DPR-000100-RENO - JELLEFF RECREATION CENTER - RENOVATION - A/E Services - CMAR",
+   "status": "Received",
+   "council_records": [
+    "B26-0293",
+    "CA25-0320"
+   ]
+  },
+  {
+   "po": "PO661447-V2",
+   "date": "2022-09-08",
+   "fiscal_year": "2022",
+   "vendor": "BELL ARCHITECTS, PC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "997222.00",
+   "contract": "DCAM-22-AE-0007",
+   "title": "DOES-000004-RENO DCIA Renovation - AE Services",
+   "status": "Received",
+   "council_records": [
+    "B25-0238",
+    "PR25-0190"
+   ]
+  },
+  {
+   "po": "PO671500",
+   "date": "2022-09-15",
+   "fiscal_year": "2022",
+   "vendor": "Stantec Consulting Services Inc.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999973.98",
+   "contract": "DCKA-2017-T-0102",
+   "title": "Drainage and Stormwater Improvements Design IDIQ",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO656257-V2",
+   "date": "2022-09-19",
+   "fiscal_year": "2022",
+   "vendor": "McGraw Bagnoli Architects, PLLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999800.00",
+   "contract": "DCAM-21-AE-0006",
+   "title": "FEMS-004943-NEWC / New HQ and Engine Company 7 - A/E",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0542",
+    "PR24-0853",
+    "CA24-0589"
+   ]
+  },
+  {
+   "po": "PO662023-V2",
+   "date": "2022-09-20",
+   "fiscal_year": "2022",
+   "vendor": "CAPITOL BRIDGE LLC",
+   "agency": "DOES",
+   "agency_name": "Department of Employment Services",
+   "amount": "992070.63",
+   "contract": "CW98261",
+   "title": "DEOBLIGATION FY22 UI Call Center and Support Staff",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO671737-V2",
+   "date": "2022-09-23",
+   "fiscal_year": "2022",
+   "vendor": "G-Sida General Services LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990304.94",
+   "contract": "DCAM-22-NC-COVID-0019A",
+   "title": "FY22 FMD COVID-19 Enhanced Cleaning-G-SIDA-5/1/22-8/25/22 @ DOC_Operating [DCAM-22-NC-COVID-0019A]",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO657050-V3",
+   "date": "2022-09-27",
+   "fiscal_year": "2022",
+   "vendor": "COMMUNITY OF HOPE INC",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "999999.00",
+   "contract": "CW56285",
+   "title": "Community of Hope FY22 PSH OY4",
+   "status": "Receiving",
+   "council_records": [
+    "B24-0212",
+    "PR24-0202"
+   ]
+  },
+  {
+   "po": "PO666841-V2",
+   "date": "2022-09-27",
+   "fiscal_year": "2022",
+   "vendor": "THIHA INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-NC-EM-0067E",
+   "title": "FY22 ENM DCPS HVAC Preventative Maintenance ? Group 5 - School Readiness Work Order Allowance [DCAM-",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO672337",
+   "date": "2022-09-27",
+   "fiscal_year": "2022",
+   "vendor": "Prime Therapeutics State Government Solu",
+   "agency": "DHCF",
+   "agency_name": "Department of Health Care Finance",
+   "amount": "992038.32",
+   "contract": "CW97894",
+   "title": "FY22 DHCF HCOA Pharmacy Benefit Management 07/20/2022-09/30/2022",
+   "status": "Received",
+   "council_records": [
+    "CA26-1044",
+    "CA26-0882",
+    "CA26-0181",
+    "CA25-0752",
+    "CA25-0239",
+    "CA24-0648"
+   ]
+  },
+  {
+   "po": "PO672505",
+   "date": "2022-09-28",
+   "fiscal_year": "2022",
+   "vendor": "SPECTRUM MANAGEMENT, LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "998783.17",
+   "contract": "DCAM-22-NC-COVID-0019B",
+   "title": "FY22 FMD COVID-19 Enhanced Cleaning-Spectrum 5/1/22 - 8/25/22 @ DOC_Operating [DCAM-22-NC-COVID-0019",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO674668",
+   "date": "2022-10-14",
+   "fiscal_year": "2023",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "994850.00",
+   "contract": "DCAM-22-NC-GSA-0003",
+   "title": "FY23 FMD Replace Drinking Water Fountain Filters 10/1/22-9/30/23 @ DCPS & DPR-Operating",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO674737",
+   "date": "2022-10-17",
+   "fiscal_year": "2023",
+   "vendor": "GLOBE MANUFACTURING COMPANY",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "999818.86",
+   "contract": "CW74033",
+   "title": "FY2023 - FB0 Logistics - Structural Firefighting Gear (PPE)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO675389",
+   "date": "2022-10-25",
+   "fiscal_year": "2023",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0009",
+   "title": "DCPS-006445-RENO Stoddert Elementary Addition - Design-Build Letter Contract (schools)",
+   "status": "Received",
+   "council_records": [
+    "CA26-0903",
+    "CA26-0754",
+    "CA26-0688",
+    "CA26-0126",
+    "CA26-0107",
+    "CA26-0074",
+    "CA26-0025",
+    "CA25-0883",
+    "CA25-0837",
+    "CA25-0604",
+    "CA25-0148"
+   ]
+  },
+  {
+   "po": "PO675478",
+   "date": "2022-10-26",
+   "fiscal_year": "2023",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0008",
+   "title": "DCPS-006436-RENO Old Miner Early Childhood Education - Design-Build Letter Contract (schools)",
+   "status": "Received",
+   "council_records": [
+    "CA26-0353",
+    "CA26-0126",
+    "CA26-0074",
+    "CA25-0911",
+    "CA25-0883",
+    "CA25-0837",
+    "CA25-0643",
+    "CA25-0604",
+    "CA25-0147"
+   ]
+  },
+  {
+   "po": "PO676222",
+   "date": "2022-11-03",
+   "fiscal_year": "2023",
+   "vendor": "HI-TECH SOLUTION  INC.",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999660.00",
+   "contract": "GAGA-2021-C-0157",
+   "title": "ODT_FY23_Capital_Need by 10/14/22_SMART Interactive Boards Phase3 OY1_EnsureExcellentSchools",
+   "status": "Receiving",
+   "council_records": [
+    "PR25-0259",
+    "B25-0314"
+   ]
+  },
+  {
+   "po": "PO676596",
+   "date": "2022-11-09",
+   "fiscal_year": "2023",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "996170.00",
+   "contract": "DCAM-21-NC-GSA-0003",
+   "title": "FY23 FMD Medium Flow Sink Filter Replacement @ DCPS, DPR 10/1/22-9/30/23-Operating",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO677285",
+   "date": "2022-11-17",
+   "fiscal_year": "2023",
+   "vendor": "Grow Up Grow Out LLC",
+   "agency": "DYRS",
+   "agency_name": "Department of Youth Rehabilitation Services",
+   "amount": "995508.20",
+   "contract": "",
+   "title": "DYRS - FY23 - CPI Grant - Credible Messenger - Grow Up Grow Out",
+   "status": "Receiving",
+   "council_records": null
+  },
+  {
+   "po": "PO677356",
+   "date": "2022-11-18",
+   "fiscal_year": "2023",
+   "vendor": "Echelon Community Services",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "993433.00",
+   "contract": "CW101628",
+   "title": "Echelon Community Services_Family Rehousing and Stabilization Program_FY23-3 Months",
+   "status": "Received",
+   "council_records": [
+    "CA26-0982",
+    "CA26-0391",
+    "CA25-1000",
+    "CA25-0378",
+    "CA25-0193"
+   ]
+  },
+  {
+   "po": "PO677358",
+   "date": "2022-11-18",
+   "fiscal_year": "2023",
+   "vendor": "NORTH CAPITOL COLLABORATIVE",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "996267.69",
+   "contract": "CW101622",
+   "title": "North Capitol Family Strengthening Collaborative_Family Rehousing and Stabilization Program_FY23",
+   "status": "Received",
+   "council_records": [
+    "CA25-1026",
+    "CA25-0384",
+    "CA25-0189"
+   ]
+  },
+  {
+   "po": "PO677367",
+   "date": "2022-11-18",
+   "fiscal_year": "2023",
+   "vendor": "TRANSITIONAL HOUSING CORP",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "990518.68",
+   "contract": "CW101640",
+   "title": "Housing Up_FY23_FRSP",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-1006",
+    "CA25-0396",
+    "CA25-0378",
+    "CA25-0191",
+    "CA25-0184"
+   ]
+  },
+  {
+   "po": "PO677582",
+   "date": "2022-11-22",
+   "fiscal_year": "2023",
+   "vendor": "EAST RIVER FAMILY STRENGTHENG",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "991707.52",
+   "contract": "CW101556",
+   "title": "East River Family Strengthening Collaborative_FRSP_FY23",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1000",
+    "CA26-0392",
+    "CA25-0998",
+    "CA25-0395",
+    "CA25-0191"
+   ]
+  },
+  {
+   "po": "PO677764",
+   "date": "2022-11-23",
+   "fiscal_year": "2023",
+   "vendor": "IDEACREW,INC",
+   "agency": "DBH",
+   "agency_name": "Department of Behavioral Health",
+   "amount": "994550.00",
+   "contract": "CW103703",
+   "title": "FY2023/DBH/IdeaCrew, Inc/Integrated Technology Project-Consulting/Imran Chaudhry",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO677951",
+   "date": "2022-11-29",
+   "fiscal_year": "2023",
+   "vendor": "CAPITAL AREA ASSET BUILDING",
+   "agency": "DISB",
+   "agency_name": "Department of Insurance Securities and Banking",
+   "amount": "995000.00",
+   "contract": "CW64488",
+   "title": "DISB: FY23 Opportunity Accounts",
+   "status": "Received",
+   "council_records": [
+    "PR25-0147",
+    "B25-0201",
+    "PR24-0826",
+    "B24-0872",
+    "B24-0255",
+    "PR24-0256"
+   ]
+  },
+  {
+   "po": "PO678491",
+   "date": "2022-12-05",
+   "fiscal_year": "2023",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0010",
+   "title": "DCPS-006444-RENO - Deal Middle School Modernization - Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "CA26-0353",
+    "CA25-0911",
+    "CA25-0578",
+    "CA25-0169"
+   ]
+  },
+  {
+   "po": "PO677580-V2",
+   "date": "2022-12-13",
+   "fiscal_year": "2023",
+   "vendor": "COMMUNITY OF HOPE INC",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "994991.99",
+   "contract": "CW101638",
+   "title": "Community of Hope_Family Rehousing and Stabilization Program_FY23-3 Months",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0964",
+    "B26-0508",
+    "CA26-0401",
+    "CA25-0979",
+    "CA25-0375",
+    "CA25-0190",
+    "CA25-0192"
+   ]
+  },
+  {
+   "po": "PO679437",
+   "date": "2022-12-19",
+   "fiscal_year": "2023",
+   "vendor": "TAMAH  LLC",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999999.00",
+   "contract": "GAGA-2022-C-0186",
+   "title": "FY23 OTL_DSI_AP_TAMAH_13213",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0355",
+    "PR25-0206",
+    "B25-0263"
+   ]
+  },
+  {
+   "po": "PO679679",
+   "date": "2022-12-22",
+   "fiscal_year": "2023",
+   "vendor": "MARY'S HOUSE ANACOSTIA ROAD OW",
+   "agency": "DHCD",
+   "agency_name": "Department of Housing and Community Development",
+   "amount": "995000.00",
+   "contract": "",
+   "title": "FY23 -22-HPTF-MHFOA-5 Marys House for Older Adults -2022-HPTF-MHFOA-F",
+   "status": "Received",
+   "council_records": null
+  },
+  {
+   "po": "PO679865",
+   "date": "2022-12-28",
+   "fiscal_year": "2023",
+   "vendor": "MILESTONE THERAPEUTIC SERVICES Inc.",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999999.00",
+   "contract": "GAGA-2020-C-0014",
+   "title": "FY23 OTL_DSI_Related Services_Milestone Therapeutic Services_13165",
+   "status": "Receiving",
+   "council_records": [
+    "B25-0288"
+   ]
+  },
+  {
+   "po": "PO681419",
+   "date": "2023-01-13",
+   "fiscal_year": "2023",
+   "vendor": "MAXIM HEALTHCARE SVCS",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999000.00",
+   "contract": "GAGA-2022-C-0142",
+   "title": "OSIS_FY23_HealthServices_Esser3_NeedBy10/1_MaximCOVIDTempSupport_OptionYR1_EnsureExcellentSchools",
+   "status": "Receiving",
+   "council_records": [
+    "PR25-0209",
+    "B25-0266"
+   ]
+  },
+  {
+   "po": "PO678482-V2",
+   "date": "2023-01-17",
+   "fiscal_year": "2023",
+   "vendor": "THE WASHINGTON HUMANE SOCIETY",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "990000.00",
+   "contract": "CW102565",
+   "title": "DOH FY23 - HRLA-Humane Rescue Alliance - Animal Shelter and Animal Control Services (Emergency)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO681943",
+   "date": "2023-01-25",
+   "fiscal_year": "2023",
+   "vendor": "CONDUENT STATE AND LOCAL SOLUTIO",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999999.00",
+   "contract": "DCKA-2021-C-0014",
+   "title": "KA0/OA/Parking/Parking Meter Operating Funds (current contract)",
+   "status": "Receiving",
+   "council_records": [
+    "PR24-1070",
+    "B24-1108",
+    "PR24-0821",
+    "B24-0867",
+    "B24-0678",
+    "PR24-0593",
+    "CA24-0148"
+   ]
+  },
+  {
+   "po": "PO681969",
+   "date": "2023-01-25",
+   "fiscal_year": "2023",
+   "vendor": "PARKMOBILE LLC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999000.00",
+   "contract": "DCKA-2021-C-0062",
+   "title": "KA0/OA/Parking/Cellular Phone Payment Method: Digital Parking Meters (10/01/22 to 10/31/23)",
+   "status": "Received",
+   "council_records": [
+    "CA26-0739",
+    "CA26-0308",
+    "CA25-0899",
+    "PR24-1087",
+    "B24-1122"
+   ]
+  },
+  {
+   "po": "PO682125",
+   "date": "2023-02-22",
+   "fiscal_year": "2023",
+   "vendor": "BOUNDTREE MEDICAL LLC",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "990000.00",
+   "contract": "CW103730",
+   "title": "FY2023 - FB0 Logistics - Emergency Medical Supplies",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0673",
+    "B26-0290",
+    "PR26-0241"
+   ]
+  },
+  {
+   "po": "PO684476",
+   "date": "2023-03-08",
+   "fiscal_year": "2023",
+   "vendor": "HEALTH MANAGEMENT ASSOCIATES INC",
+   "agency": "DHCF",
+   "agency_name": "Department of Health Care Finance",
+   "amount": "999000.00",
+   "contract": "",
+   "title": "FY23 Business Transformation Grant 204903",
+   "status": "Receiving",
+   "council_records": null
+  },
+  {
+   "po": "PO684601",
+   "date": "2023-03-13",
+   "fiscal_year": "2023",
+   "vendor": "THE WASHINGTON HUMANE SOCIETY",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "990000.00",
+   "contract": "CW104822",
+   "title": "FY23 - HRLA- Humane Rescue Alliance 2nd Emergency Contract V2",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO684876",
+   "date": "2023-03-17",
+   "fiscal_year": "2023",
+   "vendor": "Tetra Tech Inc.",
+   "agency": "DOEE",
+   "agency_name": "Department of Energy and Environment",
+   "amount": "995000.00",
+   "contract": "CW66162",
+   "title": "KG0 FY2023 CW66126  OY1 Anacostia River Remediation OY1",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0126",
+    "B25-0105",
+    "PR25-0102"
+   ]
+  },
+  {
+   "po": "PO685317",
+   "date": "2023-03-28",
+   "fiscal_year": "2023",
+   "vendor": "Consigli Keystone-Adams EC Joint Venture",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0015",
+   "title": "DCPS-008163-RENO - DCPS - Adams Education Campus Modernization - (Letter Contract)",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0291",
+    "CA26-0219",
+    "CA26-0108",
+    "CA26-0069",
+    "CA26-0034",
+    "CA25-1084",
+    "CA25-0873",
+    "CA25-0857",
+    "CA25-0841",
+    "CA25-0579",
+    "CA25-0469",
+    "CA25-0255"
+   ]
+  },
+  {
+   "po": "PO685594",
+   "date": "2023-04-03",
+   "fiscal_year": "2023",
+   "vendor": "VANASSE HANGEN BRUSTLIN INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999251.00",
+   "contract": "DCKA-2017-T-0122",
+   "title": "KAO/PSD Bicycle and Pedestrian Facilities Design and Traffic Analysis OY1",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO685637",
+   "date": "2023-04-04",
+   "fiscal_year": "2023",
+   "vendor": "SORG AND ASSOC., P.C.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-22-AE-RFP-0004",
+   "title": "CCD CAPITAL - DPR-006030-RENO - New Community Center @ Crummell School - Crummell Community Center -",
+   "status": "Received",
+   "council_records": [
+    "CA25-0647",
+    "CA25-0588"
+   ]
+  },
+  {
+   "po": "PO686113",
+   "date": "2023-04-12",
+   "fiscal_year": "2023",
+   "vendor": "BSC-CWC TRUESDELL JV LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0012",
+   "title": "DCPS-008047-RENO - Truesdell Elementary Modernization -Design Build Letter Contract (Fees Only)",
+   "status": "Received",
+   "council_records": [
+    "CA26-0270",
+    "CA26-0250",
+    "CA25-0734",
+    "CA25-0495",
+    "CA25-0171"
+   ]
+  },
+  {
+   "po": "PO686236",
+   "date": "2023-04-18",
+   "fiscal_year": "2023",
+   "vendor": "MTFA Design & Preservation PLLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-22-AE-RFP-0005",
+   "title": "CCD CAPITAL - DPR-006064-RENO - Southeast Tennis and Learning Center Expansion - AE services (Letter",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0459"
+   ]
+  },
+  {
+   "po": "PO686390",
+   "date": "2023-04-19",
+   "fiscal_year": "2023",
+   "vendor": "CAPITAL AREA ASSET BUILDING",
+   "agency": "DISB",
+   "agency_name": "Department of Insurance Securities and Banking",
+   "amount": "995000.00",
+   "contract": "CW64488",
+   "title": "DISB: FY23 Opportunity Account Program - ARPA",
+   "status": "Received",
+   "council_records": [
+    "PR25-0147",
+    "B25-0201",
+    "PR24-0826",
+    "B24-0872",
+    "B24-0255",
+    "PR24-0256"
+   ]
+  },
+  {
+   "po": "PO686434",
+   "date": "2023-04-20",
+   "fiscal_year": "2023",
+   "vendor": "NORTH CAPITOL COLLABORATIVE",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "996267.69",
+   "contract": "CW101622",
+   "title": "North Capitol Family Strengthening Collaborative_Family Rehousing and Stabilization Program_FY23",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-1026",
+    "CA25-0384",
+    "CA25-0189"
+   ]
+  },
+  {
+   "po": "PO674086-V2",
+   "date": "2023-04-26",
+   "fiscal_year": "2023",
+   "vendor": "COLLABORATIVE SOLUTIONS F",
+   "agency": "CFSA",
+   "agency_name": "Child and Family Services Agency",
+   "amount": "999792.98",
+   "contract": "DCRL-2020-C-0101",
+   "title": "CSC - Community Based Child Welfare Services - FY 23",
+   "status": "Receiving",
+   "council_records": [
+    "B24-0725",
+    "PR24-0653",
+    "RC24-0009",
+    "CA23-0660",
+    "CA23-0657",
+    "CA23-0628"
+   ]
+  },
+  {
+   "po": "PO686874",
+   "date": "2023-04-27",
+   "fiscal_year": "2023",
+   "vendor": "COMMUNITY OF HOPE INC",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "995391.99",
+   "contract": "CW101638",
+   "title": "Community of Hope_Family Rehousing and Stabilization Program_FY23",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0964",
+    "B26-0508",
+    "CA26-0401",
+    "CA25-0979",
+    "CA25-0375",
+    "CA25-0190",
+    "CA25-0192"
+   ]
+  },
+  {
+   "po": "PO677361-V2",
+   "date": "2023-05-05",
+   "fiscal_year": "2023",
+   "vendor": "MY SISTER S PLACE",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "993800.00",
+   "contract": "CW101233",
+   "title": "My Sister's Place_Family Rehousing and Stabilization Program_FY23",
+   "status": "Received",
+   "council_records": [
+    "PR26-0127",
+    "B26-0171",
+    "CA25-0372",
+    "CA25-0188"
+   ]
+  },
+  {
+   "po": "PO688204",
+   "date": "2023-05-24",
+   "fiscal_year": "2023",
+   "vendor": "MCANDREW COMPANY INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "995000.00",
+   "contract": "DCKA-2020-C-0023",
+   "title": "KA0/PDA/FY23 OY3 NHTSA Communications Contract",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO688245",
+   "date": "2023-05-25",
+   "fiscal_year": "2023",
+   "vendor": "GCS INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999000.00",
+   "contract": "DCAM-23-CS-RFP-0004",
+   "title": "CCD CAPITAL - DPR-000111-RENO - Congress Heights Recreation Center - Major Renovation - CMAR - Lette",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1062",
+    "CA26-0830",
+    "CA26-0677",
+    "CA26-0560",
+    "CA26-0553",
+    "CA26-0554",
+    "CA26-0335",
+    "CA26-0261",
+    "CA26-0255",
+    "CA25-1126",
+    "B25-0886",
+    "CA25-0647"
+   ]
+  },
+  {
+   "po": "PO688878",
+   "date": "2023-06-08",
+   "fiscal_year": "2023",
+   "vendor": "Arts for Learning Maryland",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "999901.00",
+   "contract": "GAGA-2023-C-0137",
+   "title": "OSEAD_FY23_Acceleration_ESSER 3_Summer Arts Integrated Acceleration_Educate the Whole Child",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO678794-V4",
+   "date": "2023-06-12",
+   "fiscal_year": "2023",
+   "vendor": "MICROSOFT CORPORATION",
+   "agency": "CFSA",
+   "agency_name": "Child and Family Services Agency",
+   "amount": "998800.00",
+   "contract": "DCRL-2023-F-0014",
+   "title": "FY23 - VITA - Software Engineering - MSC Global Delivery (GD) Consulting (Off/Onshore) Sftware Confi",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO681964-V2",
+   "date": "2023-06-16",
+   "fiscal_year": "2023",
+   "vendor": "MILLSAPPS, BALLINGER & ASSOCIA",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999982.88",
+   "contract": "DCAM-21-NC-GSA-0015",
+   "title": "FY23 FMD Salesforce Licenses & Tech Support 11/30/22-9/30/23-Operating - [DCAM-21-NC-GSA-0015 M05]",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO689227",
+   "date": "2023-06-16",
+   "fiscal_year": "2023",
+   "vendor": "INFRASTRUCTURE SOLUTIONS GROUP",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "998887.92",
+   "contract": "CW108672",
+   "title": "FY23/KT0/FMA/ Capital Leaf vac machines for SWMA (8)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO690227",
+   "date": "2023-07-10",
+   "fiscal_year": "2023",
+   "vendor": "Whitsons Food Service (Bronx) LLC",
+   "agency": "DPR",
+   "agency_name": "Department of Parks and Recreation",
+   "amount": "997182.83",
+   "contract": "CW108696",
+   "title": "READY FOR APPROVAL (CV) FY23 SUMMER & AFTER SCHOOL MEALS PROGRAM (FOOD & NUTRITION)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO690237",
+   "date": "2023-07-11",
+   "fiscal_year": "2023",
+   "vendor": "KCI ASSOCIATES OF DC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "990166.80",
+   "contract": "DCKA-2019-C-0021",
+   "title": "KAO/OA/FY22/ Asset Man./CM Federal Aid Paving Restoration STBG/TO 8",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO690725",
+   "date": "2023-07-21",
+   "fiscal_year": "2023",
+   "vendor": "OFFICE DEPOT",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "990000.00",
+   "contract": "GAGA-2023-T-0158",
+   "title": "FY23_ORS_Employee Services_ Teacher Supply Cards_ Empower the People",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO690838",
+   "date": "2023-07-25",
+   "fiscal_year": "2023",
+   "vendor": "Fehr & Peers DC LLP",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "996709.90",
+   "contract": "DCKA-2017-T-0139",
+   "title": "KA0(Exercise Phase 3 Option for MBT Blair to Piney Branch Design)",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0731",
+    "CA26-0265"
+   ]
+  },
+  {
+   "po": "PO685505-V4",
+   "date": "2023-07-27",
+   "fiscal_year": "2023",
+   "vendor": "PREEMINENT PROTECTIVE SERVICES",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "993713.64",
+   "contract": "DCAM-23-NC-EM-0030B",
+   "title": "FY23 PSD DHS ASR Migrant Services Days Inn Services -Sector B Preeminent - [DCAM-23-NC-EM-0030B] 3.1",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO674686-V3",
+   "date": "2023-07-28",
+   "fiscal_year": "2023",
+   "vendor": "UNITED RENTALS  INC.",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "999044.17",
+   "contract": "CW101484",
+   "title": "FY23/KTO/SNOW - United Rental Inc. - (CW101484)",
+   "status": "Received",
+   "council_records": [
+    "CA25-0062",
+    "CA25-0053"
+   ]
+  },
+  {
+   "po": "PO691265",
+   "date": "2023-07-31",
+   "fiscal_year": "2023",
+   "vendor": "WKM SOLUTIONS  LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-SS-0014",
+   "title": "DCPS-006004-RENO - MacArthur Boulevard School - Modernization - WKM Part 1 Scope $995,000",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO676903-V4",
+   "date": "2023-08-03",
+   "fiscal_year": "2023",
+   "vendor": "MARYLAND FIRE EQPMNT CORPORATI",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "998542.49",
+   "contract": "CW93388",
+   "title": "FY2023 - FB0 Logistics - Structural Firefighting Gear (PPE)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO691936",
+   "date": "2023-08-07",
+   "fiscal_year": "2023",
+   "vendor": "CSG ADVISORS INC",
+   "agency": "ORE",
+   "agency_name": "Office of Racial Equity",
+   "amount": "995000.00",
+   "contract": "CW107371",
+   "title": "FY23 AE0 Administrative Management and Consulting Services HUD Phase Two (04/13/2023-8/11/2023)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO692110",
+   "date": "2023-08-09",
+   "fiscal_year": "2023",
+   "vendor": "CTR FOR EMPLOYMENT SECURITY",
+   "agency": "DOES",
+   "agency_name": "Department of Employment Services",
+   "amount": "999127.20",
+   "contract": "CW109045",
+   "title": "READY FOR APPROVAL BY CO-FY23 DOES UIBS Advisory Assistance- Part 2- Capital",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO692485",
+   "date": "2023-08-15",
+   "fiscal_year": "2023",
+   "vendor": "Stantec Consulting Services Inc.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999905.00",
+   "contract": "DCKA-2017-T-0102",
+   "title": "KA0/AWI/Drainage and Stormwater Improvements Designs-DCKA-2017-T-0102",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO683956-V2",
+   "date": "2023-08-16",
+   "fiscal_year": "2023",
+   "vendor": "Equifax Workforce Solutions, LLC",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "996536.10",
+   "contract": "CW103950",
+   "title": "Employment Verification Services",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO682164-V4",
+   "date": "2023-08-25",
+   "fiscal_year": "2023",
+   "vendor": "MCKINSEY AND COMPANY INC. DC",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "999600.00",
+   "contract": "CW105084",
+   "title": "Modification - FY23 - EOM - Build Back Better Infrastructure Task Force (BBBITF) Phase II - Capital",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO676715-V2",
+   "date": "2023-08-30",
+   "fiscal_year": "2023",
+   "vendor": "CHANGE AND INNOVATION AGENCY",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "993120.00",
+   "contract": "CW94766",
+   "title": "FY 2023 - BPR Contract (SaaS)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO693639",
+   "date": "2023-08-31",
+   "fiscal_year": "2023",
+   "vendor": "ATMOS SOLUTIONS INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995456.00",
+   "contract": "DCAM-22-CS-RFQ-0016B",
+   "title": "DMPED-005405-RENO Saint Elizabeth's - Motor Pool Building Demolition and Infrastructure Close Out Mo",
+   "status": "Received",
+   "council_records": [
+    "CA26-1047",
+    "CA26-0895",
+    "CA26-0908",
+    "CA26-0880",
+    "CA26-0791",
+    "CA26-0760",
+    "CA26-0759",
+    "CA26-0723",
+    "CA26-0561",
+    "CA26-0547",
+    "CA26-0549",
+    "CA26-0465",
+    "CA26-0259",
+    "CA26-0219",
+    "CA26-0161",
+    "CA25-1061",
+    "CA25-0882",
+    "CA25-0808"
+   ]
+  },
+  {
+   "po": "PO690521-V2",
+   "date": "2023-09-06",
+   "fiscal_year": "2023",
+   "vendor": "CAPITAL AREA BUSINESS SOLUTIONS GROUP LLCC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990198.87",
+   "contract": "DCAM-23-NC-RFP-0009F",
+   "title": "FY23 FMD CW Janitorial Base 5/1/23-9/30/23-CABS-Operating [DCAM-23-NC-RFP-0009F]",
+   "status": "Received",
+   "council_records": [
+    "CA25-0973",
+    "CA25-0438"
+   ]
+  },
+  {
+   "po": "PO694102",
+   "date": "2023-09-08",
+   "fiscal_year": "2023",
+   "vendor": "STChealth, LLC",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "995000.00",
+   "contract": "CW83615",
+   "title": "FY23 - STC - Immunization Program - OY3",
+   "status": "Receiving",
+   "council_records": [
+    "RC24-0015"
+   ]
+  },
+  {
+   "po": "PO694951",
+   "date": "2023-09-22",
+   "fiscal_year": "2023",
+   "vendor": "LIBERTY HEALTHCARE CORP.",
+   "agency": "DHCF",
+   "agency_name": "Department of Health Care Finance",
+   "amount": "995793.93",
+   "contract": "CW109132",
+   "title": "FY23 DHCF LTCA Liberty Healthcare (07/31/2023 - 09/16/2023)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO695167",
+   "date": "2023-09-26",
+   "fiscal_year": "2023",
+   "vendor": "GCS INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0005",
+   "title": "DCPS-008452-RENO - Green Elementary School - Modernization - FY24 Funded ? Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "CA26-1062",
+    "CA26-0830",
+    "CA26-0677",
+    "CA26-0560",
+    "CA26-0553",
+    "CA26-0335",
+    "CA26-0255",
+    "CA25-1126",
+    "CA25-1088",
+    "CA25-1085",
+    "B25-0886",
+    "CA25-0647"
+   ]
+  },
+  {
+   "po": "PO691907-V2",
+   "date": "2023-09-27",
+   "fiscal_year": "2023",
+   "vendor": "Merative US L.P",
+   "agency": "DHCF",
+   "agency_name": "Department of Health Care Finance",
+   "amount": "999127.68",
+   "contract": "CW107413",
+   "title": "FY23 - DHCF - DCAS - Merative",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO695288",
+   "date": "2023-09-27",
+   "fiscal_year": "2023",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0017",
+   "title": "DCPS-009234-RENO - MacArthur High School - Phase II Modernization- Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1033",
+    "CA26-0902",
+    "CA26-0692",
+    "CA26-0604",
+    "CA26-0605",
+    "CA26-0598",
+    "CA26-0559",
+    "CA26-0362",
+    "CA26-0361",
+    "CA26-0290",
+    "CA26-0271",
+    "CA26-0197",
+    "CA26-0105",
+    "CA25-1149",
+    "CA25-0844",
+    "CA25-0633"
+   ]
+  },
+  {
+   "po": "PO695373",
+   "date": "2023-09-27",
+   "fiscal_year": "2023",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990216.00",
+   "contract": "DCAM-23-NC-EM-0050B",
+   "title": "FY23 PSD DHS COVID Security Skyline July6-Sept11 - DCAM-23-NC-EM-0050B",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO695418",
+   "date": "2023-09-27",
+   "fiscal_year": "2023",
+   "vendor": "WINMAR, INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-23-CS-IFB-0003",
+   "title": "DYRS-000001-Roof New Beginnings Roof Replcmt&Upgrds- Bldgs A,B & C",
+   "status": "Received",
+   "council_records": [
+    "CA26-0152",
+    "CA25-0586"
+   ]
+  },
+  {
+   "po": "PO696316",
+   "date": "2023-10-02",
+   "fiscal_year": "2024",
+   "vendor": "KEYSTONE PLUS CONSTRUCTION COR",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0006",
+   "title": "DCPS-008595-RENO - Leckie Education Campus - Addition - FY24 Funding - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0929",
+    "CA26-0928",
+    "CA26-0877",
+    "CA26-0499",
+    "CA26-0108",
+    "CA26-0069",
+    "CA26-0034",
+    "CA25-1084",
+    "CA25-0873",
+    "CA25-0857",
+    "CA25-0579"
+   ]
+  },
+  {
+   "po": "PO696847",
+   "date": "2023-10-06",
+   "fiscal_year": "2024",
+   "vendor": "MILES AWAY CHARTER  LLC",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "amount": "993025.00",
+   "contract": "GAGA-2022-C-0294",
+   "title": "OCOO_FY24_StrategicSchoolOperations__Local_Grants_Swing Trans.-Whitlock-Garfield-SWW&Franci_ Strateg",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0879"
+   ]
+  },
+  {
+   "po": "PO697915",
+   "date": "2023-10-19",
+   "fiscal_year": "2024",
+   "vendor": "EASTBANC TECHNOLOGIES  LL",
+   "agency": "DOB",
+   "agency_name": "Department of Buildings",
+   "amount": "999703.52",
+   "contract": "CW106369",
+   "title": "FY24 DOB - Data Architecture Implementation - Capital Funding (Exercising OY1 10/1/23-9/30/24)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO698164",
+   "date": "2023-10-20",
+   "fiscal_year": "2024",
+   "vendor": "MBI HEALTH SERVICES, LLC",
+   "agency": "DBH",
+   "agency_name": "Department of Behavioral Health",
+   "amount": "999999.00",
+   "contract": "CW104624",
+   "title": "OAPT38897_13/FY24/DBH/PROVIDER RELATIONS/MHRS/MBI/ Base Year/ POP 10/01/23 thru 12/27/23",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0541",
+    "CA25-1131",
+    "CA25-0526",
+    "CA25-0094"
+   ]
+  },
+  {
+   "po": "PO698245",
+   "date": "2023-10-23",
+   "fiscal_year": "2024",
+   "vendor": "GLOBE MANUFACTURING COMPANY",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "999823.72",
+   "contract": "CW74033",
+   "title": "FY2024 - FB0 LOGISTICS- STRUCTURAL FIREFIGHTING PPE",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO698525",
+   "date": "2023-10-27",
+   "fiscal_year": "2024",
+   "vendor": "INTERGRAPH CORPORATION",
+   "agency": "OUC",
+   "agency_name": "Office of Unified Communications",
+   "amount": "999000.00",
+   "contract": "CW111483",
+   "title": "FY24 - OUC - Technology - (Letter Contract) CAD Maintenance, RSAs and Ancillary Services - SPR",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO700559",
+   "date": "2023-12-01",
+   "fiscal_year": "2024",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-NC-GSA-0003",
+   "title": "FY24 FMD Drinking Water Fountain Filter Replacement @ DCPS & DPR - Operating - DCAM-22-NC-GSA-0003",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO700864",
+   "date": "2023-12-06",
+   "fiscal_year": "2024",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-24-NC-GSA-0017 TO1",
+   "title": "FY24 FMD Sink Filtration Program (Medium Flow)11/1/23-9/30/24 @ DCPS & DPR-Operating [DCAM-24-NC-GSA",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO700985",
+   "date": "2023-12-08",
+   "fiscal_year": "2024",
+   "vendor": "KEYSTONE PLUS CONSTRUCTION COR",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0025",
+   "title": "DCPS-009846-RENO - Ludlow Taylor Elementary School - Addition - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0929",
+    "CA26-0928",
+    "CA26-0877",
+    "CA26-0846",
+    "CA26-0686",
+    "CA26-0499",
+    "CA26-0219",
+    "CA26-0108",
+    "CA26-0069",
+    "CA26-0034",
+    "CA25-1084",
+    "CA25-0873",
+    "CA25-0857",
+    "CA25-0579"
+   ]
+  },
+  {
+   "po": "PO699222",
+   "date": "2023-12-15",
+   "fiscal_year": "2024",
+   "vendor": "Chiaramonte-Davis a Joint Venture",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0009",
+   "title": "DCPS-008496-RENO - JO Wilson Elementary School - Modernization- FY24 Funding - Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "CA26-0814",
+    "CA26-0688",
+    "CA26-0356",
+    "CA26-0126",
+    "CA26-0107",
+    "CA26-0025",
+    "CA25-0900"
+   ]
+  },
+  {
+   "po": "PO702525",
+   "date": "2024-01-09",
+   "fiscal_year": "2024",
+   "vendor": "Gilbane Building Company Corenic A Joint",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0020",
+   "title": "CCD CAPITAL - DCPS-009260-RENO - Drew ES Modernization - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1024",
+    "CA26-0863",
+    "CA26-0672",
+    "CA26-0550",
+    "CA26-0323",
+    "CA26-0191"
+   ]
+  },
+  {
+   "po": "PO702821",
+   "date": "2024-01-12",
+   "fiscal_year": "2024",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-23-CS-RFP-0014",
+   "title": "DPR-000018-MISC Hillcrest Recreation Center Pool - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0833",
+    "CA26-0754",
+    "CA26-0688",
+    "CA26-0204",
+    "CA26-0126",
+    "CA26-0107",
+    "CA26-0025"
+   ]
+  },
+  {
+   "po": "PO702826",
+   "date": "2024-01-12",
+   "fiscal_year": "2024",
+   "vendor": "SHINBERG LEVINAS ARCHITECTURAL",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-22-AE-RFP-0001",
+   "title": "MPD-006216-NEWC 7DHQ A & E Services",
+   "status": "Received",
+   "council_records": [
+    "CA26-0262",
+    "CA26-0031"
+   ]
+  },
+  {
+   "po": "PO703374",
+   "date": "2024-01-25",
+   "fiscal_year": "2024",
+   "vendor": "BLACKWOOD ASSOCIATES, INC.",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "990678.38",
+   "contract": "CW80333",
+   "title": "Option 4 - FY23 - OCTO - Annual Splunk Enterprise License Renewal - Local/InterAgency",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO703397",
+   "date": "2024-01-26",
+   "fiscal_year": "2024",
+   "vendor": "Tree Services, Inc.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999999.00",
+   "contract": "DCKA-2024-C-0025",
+   "title": "KAO/OA/UFD/FY24/ROUTINE TREE REMOVAL/ADIRONDACK/BASEYEAR",
+   "status": "Received",
+   "council_records": [
+    "CA26-0956",
+    "CA26-0520",
+    "CA25-1118",
+    "CA25-0632"
+   ]
+  },
+  {
+   "po": "PO703821",
+   "date": "2024-02-05",
+   "fiscal_year": "2024",
+   "vendor": "TREEMAN INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999999.00",
+   "contract": "DCKA-2024-C-0039",
+   "title": "KAO/OA/UFD/FY24/ROUTINE REMOVAL/TREEMAN/BASE YEAR",
+   "status": "Received",
+   "council_records": [
+    "CA26-0954",
+    "CA26-0513",
+    "CA25-1116",
+    "CA25-0644"
+   ]
+  },
+  {
+   "po": "PO703834",
+   "date": "2024-02-05",
+   "fiscal_year": "2024",
+   "vendor": "EXCEL TREE EXPERT CO.INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999999.00",
+   "contract": "DCKA-2024-C-0038",
+   "title": "KAO/UFD/FY24/ROUTINE TREE REMOVAL/EXCEL/BASE YEAR",
+   "status": "Received",
+   "council_records": [
+    "CA26-0953",
+    "CA26-0539",
+    "CA25-1114",
+    "CA25-0642"
+   ]
+  },
+  {
+   "po": "PO703977",
+   "date": "2024-02-08",
+   "fiscal_year": "2024",
+   "vendor": "EXCEL TREE EXPERT CO.INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "990000.00",
+   "contract": "DCKA-2019-C-0051-A01",
+   "title": "KAO/OA/UFD/FY24/ROUTINE PRUNING/EXCEL/OY4",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO703978",
+   "date": "2024-02-08",
+   "fiscal_year": "2024",
+   "vendor": "Tree Services, Inc.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "990000.00",
+   "contract": "DCKA-2019-B-0051-A03",
+   "title": "KAO/OA/UFD/FY24/ROUTINE PRUNING/ADIRONDACK/OY4",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO704166",
+   "date": "2024-02-13",
+   "fiscal_year": "2024",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "DLCP",
+   "agency_name": "Department of Licensing and Consumer Protection",
+   "amount": "998923.48",
+   "contract": "CW114812",
+   "title": "FY24 CR0 Technical and Management Support of Accela, and SaaS Migration",
+   "status": "Received",
+   "council_records": [
+    "CA26-0163",
+    "CA25-1100"
+   ]
+  },
+  {
+   "po": "PO704227",
+   "date": "2024-02-14",
+   "fiscal_year": "2024",
+   "vendor": "EASTERN SALT COMPANY INC.",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "999831.45",
+   "contract": "CW114149",
+   "title": "FY24/KTO/SNOW - Eastern Salt (CW114149)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO705525",
+   "date": "2024-03-15",
+   "fiscal_year": "2024",
+   "vendor": "IEM International Inc.",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "999403.00",
+   "contract": "CW113581",
+   "title": "Office of Migrant Services--Consulting--Innovative Emergency Management (IEM)--FY24-January",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO705587",
+   "date": "2024-03-18",
+   "fiscal_year": "2024",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "DHCF",
+   "agency_name": "Department of Health Care Finance",
+   "amount": "995766.43",
+   "contract": "CW80632",
+   "title": "FY24 - DHCF DCAS - Carahsoft Tech Corp - Salesforce Service Cloud User Licenses - OY4",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO705529",
+   "date": "2024-03-19",
+   "fiscal_year": "2024",
+   "vendor": "SAMU Foundation (dba SAMU First Response",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "992874.51",
+   "contract": "CW115239",
+   "title": "FY24_SAMU_Jan_Migrant Services",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO705528",
+   "date": "2024-03-23",
+   "fiscal_year": "2024",
+   "vendor": "SAMU Foundation (dba SAMU First Response",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "992874.51",
+   "contract": "CW115321",
+   "title": "FY24_SAMU_Feb_Migrant Services",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO706589",
+   "date": "2024-04-12",
+   "fiscal_year": "2024",
+   "vendor": "Tetra Tech Inc.",
+   "agency": "DOEE",
+   "agency_name": "Department of Energy and Environment",
+   "amount": "999000.00",
+   "contract": "CW66162",
+   "title": "KGO FY2024 Anacostiac CW66162 Tetra Tech. Inc. OY2-Bridge",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0126",
+    "B25-0105",
+    "PR25-0102"
+   ]
+  },
+  {
+   "po": "PO706851",
+   "date": "2024-04-22",
+   "fiscal_year": "2024",
+   "vendor": "GILBANE BUILDING CO.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-24-CS-RFP-0006",
+   "title": "DCPS-010474-RENO - Burroughs Elementary School - Modernization - Fees and Allowances",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0699",
+    "CA26-0672",
+    "CA26-0362",
+    "CA26-0237",
+    "CA26-0105",
+    "CA25-0912",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709"
+   ]
+  },
+  {
+   "po": "PO706951",
+   "date": "2024-04-24",
+   "fiscal_year": "2024",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-23-CS-RFP-0035",
+   "title": "CCD - CAPITAL - DPR-006242-NEWC - Douglass Community Center - Letter Contract (REPLACES RK222759)",
+   "status": "Received",
+   "council_records": [
+    "CA26-1033",
+    "CA26-0902",
+    "CA26-0692",
+    "CA26-0604",
+    "CA26-0605",
+    "CA26-0598",
+    "CA26-0559",
+    "CA26-0562",
+    "CA26-0366",
+    "CA26-0362",
+    "CA26-0361",
+    "CA26-0290",
+    "CA26-0271",
+    "CA26-0105",
+    "CA26-0011",
+    "CA25-1149",
+    "CA25-0886",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709",
+    "CA25-0647",
+    "CA25-0633"
+   ]
+  },
+  {
+   "po": "PO707199",
+   "date": "2024-04-30",
+   "fiscal_year": "2024",
+   "vendor": "First Choice Construction Inc.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "995000.00",
+   "contract": "DCKA-17-C-0047",
+   "title": "TO #13 for Bike/Ped construction contract DCKA-17-C-0047",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO707500",
+   "date": "2024-05-07",
+   "fiscal_year": "2024",
+   "vendor": "CH2M HILL DC PC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "998893.00",
+   "contract": "DCKA-2024-C-0014",
+   "title": "KA0/IPMA/South Capitol Street Trail Engineering Services During Procurement and Construction, TO No.",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO707631",
+   "date": "2024-05-12",
+   "fiscal_year": "2024",
+   "vendor": "SAMU Foundation (dba SAMU First Response",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "992874.51",
+   "contract": "CW116146",
+   "title": "FY24_SAMU_OMS_ April",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO707648",
+   "date": "2024-05-12",
+   "fiscal_year": "2024",
+   "vendor": "SAMU Foundation (dba SAMU First Response",
+   "agency": "DHS",
+   "agency_name": "Department of Human Services",
+   "amount": "992874.51",
+   "contract": "CW116144",
+   "title": "FY24_SAMU_OMS_March",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO700560-V2",
+   "date": "2024-05-13",
+   "fiscal_year": "2024",
+   "vendor": "MILLSAPPS, BALLINGER & ASSOCIA",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999705.13",
+   "contract": "DCAM-21-NC-GSA-0015",
+   "title": "FY24-FMD_OY3 SALESFORCE LICENSES & TECH SUPPORT 11/30/23-9/30/24_OPERATING [DCAM-21-NC-GSA-0015 TO1 ",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO701918-V2",
+   "date": "2024-05-13",
+   "fiscal_year": "2024",
+   "vendor": "Vector Fleet Management, LLC",
+   "agency": "MPD",
+   "agency_name": "Metropolitan Police Department",
+   "amount": "998924.51",
+   "contract": "CW113290",
+   "title": "FY24 Fleet Maintenance   Spend Plan 070B.0409.1  CW113290",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO707780",
+   "date": "2024-05-14",
+   "fiscal_year": "2024",
+   "vendor": "GCS INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-24-CS-RFP-0003",
+   "title": "CCD - CAPITAL - DPR-006064-RENO - Southeast Tennis and Learning Center Expansion - CMAR - Letter Con",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0677",
+    "CA26-0292",
+    "CA25-1098",
+    "B25-0886",
+    "CA25-0647"
+   ]
+  },
+  {
+   "po": "PO709213",
+   "date": "2024-06-17",
+   "fiscal_year": "2024",
+   "vendor": "PRECISION SYSTEMS INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "993584.63",
+   "contract": "DCKA-2022-T-0023",
+   "title": "KA0/IPMA/Team4/Wheeler Road Multimodal Safety and Access",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0169"
+   ]
+  },
+  {
+   "po": "PO709407",
+   "date": "2024-06-20",
+   "fiscal_year": "2024",
+   "vendor": "MCANDREW COMPANY INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "995000.00",
+   "contract": "DCKA-2020-C-0023",
+   "title": "FY25-KA0 Media Services Contract HSO",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO686019-V3",
+   "date": "2024-06-24",
+   "fiscal_year": "2024",
+   "vendor": "EASTBANC TECHNOLOGIES  LL",
+   "agency": "DOB",
+   "agency_name": "Department of Buildings",
+   "amount": "999703.52",
+   "contract": "CW106369",
+   "title": "FY23 - DOB - New Data Environment-Modification",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO710345",
+   "date": "2024-07-12",
+   "fiscal_year": "2024",
+   "vendor": "VANASSE HANGEN BRUSTLIN INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999638.00",
+   "contract": "DCKA-2022-T-0031",
+   "title": "KAO/PSD Bicycle and Pedestrian Facilities Design and Traffic Analysis",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO698775-V2",
+   "date": "2024-07-31",
+   "fiscal_year": "2024",
+   "vendor": "LIMBIC SYSTEMS INC",
+   "agency": "DOB",
+   "agency_name": "Department of Buildings",
+   "amount": "994989.64",
+   "contract": "CW81676",
+   "title": "FY24 DOB- Limbic Support Services (Sri Annapureddy & Vamshi Mamidi) OY4 (10/1/23 - 9/30/24) CW81676",
+   "status": "Received",
+   "council_records": [
+    "RC24-0015"
+   ]
+  },
+  {
+   "po": "PO710725-V2",
+   "date": "2024-08-05",
+   "fiscal_year": "2024",
+   "vendor": "Iron Bow Technologies, LLC",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "999775.04",
+   "contract": "CW119135",
+   "title": "Modification - FY24 - OCTO - Cisco ASR Licenses - O'Type",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO711581",
+   "date": "2024-08-06",
+   "fiscal_year": "2024",
+   "vendor": "Blue Skye Construction, LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-24-CS-RFP-0002",
+   "title": "DCPS-009746-HVAC - Kenilworth Elementary - HVAC Upgrade ? Fees and Allowances Only.",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1066",
+    "CA26-0497",
+    "CA26-0270",
+    "CA25-0883",
+    "CA25-0837"
+   ]
+  },
+  {
+   "po": "PO698482-V2",
+   "date": "2024-08-16",
+   "fiscal_year": "2024",
+   "vendor": "MARYLAND FIRE EQPMNT CORPORATI",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "998801.55",
+   "contract": "CW93388",
+   "title": "FY2024 - FB0 LOGISTICS- STRUCTURAL FIREFIGHTING (PPE)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO705382-V2",
+   "date": "2024-08-16",
+   "fiscal_year": "2024",
+   "vendor": "MORGAN'S, INC",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "991547.90",
+   "contract": "CW102708",
+   "title": "FY2024- FB0 - LOGISTICS - Fire Resistive Uniforms and Accessories",
+   "status": "Received",
+   "council_records": [
+    "CA25-1135"
+   ]
+  },
+  {
+   "po": "PO702988-V2",
+   "date": "2024-09-02",
+   "fiscal_year": "2024",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "992649.90",
+   "contract": "DCAM-24-NC-EM-0001A",
+   "title": "De-ob FY24 PSD Hampton Inn Migrant Shelter 10/1/23 - 12/24/23 DCAM-24-NC-EM-0001A",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO705241-V2",
+   "date": "2024-09-02",
+   "fiscal_year": "2024",
+   "vendor": "COMMUNITY BRIDGE INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "993579.50",
+   "contract": "DCAM-21-NC-RFQ-0002AF",
+   "title": "FY24_FMD_(DE-OB) CW SNOW AND ICE PRE-TREATMENT & REMOVAL SVCS W3-8-CBI_OPERATING [DCAM-21-NC-RFQ-000",
+   "status": "Received",
+   "council_records": [
+    "B26-0594",
+    "CA26-0355",
+    "CA25-0995"
+   ]
+  },
+  {
+   "po": "PO709385-V2",
+   "date": "2024-09-02",
+   "fiscal_year": "2024",
+   "vendor": "U STREET PARKING, INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "992296.76",
+   "contract": "DCAM-24-NC-EM-0040",
+   "title": "FY24 PSD Basic Services - POP April 20, 2024 - Aug 1, 2024 - U Street Parking - [DCAM-24-NC-EM-0040]",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO702140-V2",
+   "date": "2024-09-04",
+   "fiscal_year": "2024",
+   "vendor": "GENUINE PARTS COMPANY NAPA",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "999000.00",
+   "contract": "CW93185",
+   "title": "FB0 FEMS Fleet FY24 NAPA number 2",
+   "status": "Received",
+   "council_records": [
+    "PR25-1060",
+    "B25-1025",
+    "CA25-0273",
+    "PR25-0100",
+    "B25-0103",
+    "CA24-0405"
+   ]
+  },
+  {
+   "po": "PO709325-V2",
+   "date": "2024-09-10",
+   "fiscal_year": "2024",
+   "vendor": "Whitsons Food Service (Bronx) LLC",
+   "agency": "DPR",
+   "agency_name": "Department of Parks and Recreation",
+   "amount": "997072.50",
+   "contract": "CW113404",
+   "title": "MODIFICATION (CV) FY24 SUMMER FEEDING FOOD SERVICES PROGRAM (FOOD & NUTRITION): SPA #: 400637-PO-16",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO706248-V2",
+   "date": "2024-09-15",
+   "fiscal_year": "2024",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990657.20",
+   "contract": "DCAM-24-NC-EM-0001E",
+   "title": "FY24 PSD Hampton Inn Migrant Shelter 12/25/23 - 3/18/24 DCAM-24-NC-EM-0001E",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO704340-V5",
+   "date": "2024-09-27",
+   "fiscal_year": "2024",
+   "vendor": "VTECH SOLUTION  INC.",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "991715.92",
+   "contract": "CW97594",
+   "title": "FY24 - OD - Extended IT Support Services (August 26, 2024 thru September 30, 2024)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO703994-V2",
+   "date": "2024-10-03",
+   "fiscal_year": "2025",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "995000.00",
+   "contract": "CW80465",
+   "title": "FY24 - AWS Consumption Services thru September 30, 2024",
+   "status": "Received",
+   "council_records": [
+    "CA26-0163",
+    "RC24-0015"
+   ]
+  },
+  {
+   "po": "PO715379",
+   "date": "2024-10-04",
+   "fiscal_year": "2025",
+   "vendor": "SAGITEC SOLUTIONS  LLC",
+   "agency": "DOES",
+   "agency_name": "Department of Employment Services",
+   "amount": "993818.96",
+   "contract": "CW120616",
+   "title": "READY FOR CO APPROVAL-FY2025 Sagitec Maintenance and Support ESSP UI Tax",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0986"
+   ]
+  },
+  {
+   "po": "PO692314-V2",
+   "date": "2024-10-08",
+   "fiscal_year": "2025",
+   "vendor": "WINMAR, INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-22-CS-0009",
+   "title": "DYRS-006121-ROOF-Construction Services for YSC Roof Replacement",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO716044",
+   "date": "2024-10-11",
+   "fiscal_year": "2025",
+   "vendor": "BSC-CWC NEW FORT DAVIS JV LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-23-CS-RFP-0037",
+   "title": "CCD - CAPITAL - DPR-008533-NEWC - Fort Davis Recreation Center - New Facility - Letter Contract - RE",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0856",
+    "CA26-0727",
+    "CA26-0497",
+    "CA26-0366",
+    "CA26-0362",
+    "CA26-0254",
+    "CA26-0105",
+    "CA25-0924",
+    "CA25-0886",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709",
+    "CA25-0647",
+    "CA25-0633"
+   ]
+  },
+  {
+   "po": "PO705808-V2",
+   "date": "2024-10-15",
+   "fiscal_year": "2025",
+   "vendor": "JOULE CASE INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "996712.00",
+   "contract": "DCKA-2024-C-0013",
+   "title": "FY24/KA0/TDD AND DDOT FLEET MGMT. - JOULE CASE CHARGERS",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO716431",
+   "date": "2024-10-16",
+   "fiscal_year": "2025",
+   "vendor": "MBI HEALTH SERVICES, LLC",
+   "agency": "DBH",
+   "agency_name": "Department of Behavioral Health",
+   "amount": "999999.00",
+   "contract": "CW104624",
+   "title": "OAPT44200_15/FY25/DBH/PROVIDER RELATIONS/MHRS/MBI/ option Yr. 1/ POP 10/01/24 thru 12/27/24",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0541",
+    "CA25-1131",
+    "CA25-0526",
+    "CA25-0094"
+   ]
+  },
+  {
+   "po": "PO719282",
+   "date": "2024-12-09",
+   "fiscal_year": "2025",
+   "vendor": "MILLSAPPS, BALLINGER & ASSOCIA",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999705.01",
+   "contract": "DCAM-21-NC-GSA-0015 M08",
+   "title": "FY25-FMD_SALESFORCE LICENSES & TECH SUPPORT OY4 11/30/24-9/30/25_OPERATING [DCAM-21-NC-GSA-0015 TO1 ",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO719408",
+   "date": "2024-12-11",
+   "fiscal_year": "2025",
+   "vendor": "SUPERIOR SERVICE & ASSOC. INC",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "999920.00",
+   "contract": "DCAM-23-NC-RFP-0002",
+   "title": "FB0 FY25 Facilities Services Routine & Supplemental Janitorial Services OY2 [DCAM-23-NC-RFP-0002 M01",
+   "status": "Received",
+   "council_records": [
+    "CA26-1007",
+    "CA26-0485",
+    "CA26-0349",
+    "CA25-0959"
+   ]
+  },
+  {
+   "po": "PO719959",
+   "date": "2024-12-19",
+   "fiscal_year": "2025",
+   "vendor": "EXP U.S. SERVICES INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "997770.90",
+   "contract": "DCKA-2022-T-0046",
+   "title": "KA0/FY-24 Roadway Condition Assessment",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-1031"
+   ]
+  },
+  {
+   "po": "PO720316",
+   "date": "2024-12-28",
+   "fiscal_year": "2025",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990655.00",
+   "contract": "DCAM-22-NC-GSA-0003",
+   "title": "FY25-FMD_DRINKING WATER FOUNTAIN FILTER REPLACEMENT @ DCPS & DPR_OPERATING [DCAM-22-NC-GSA-0003]",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO720317",
+   "date": "2024-12-28",
+   "fiscal_year": "2025",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-24-NC-GSA-0017 TO2",
+   "title": "FY25-FMD_SINK FILTRATION PROGRAM (MEDIUM FLOW) 11/1/24-9/30/25 @ DCPS & DPR_OPERATING [DCAM-24-NC-GS",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO720672",
+   "date": "2025-01-06",
+   "fiscal_year": "2025",
+   "vendor": "Blue Skye Construction, LLC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "999855.00",
+   "contract": "DCAM-20-CS.RFQ-0001S",
+   "title": "PR-009251-MISC - DPR - Emery Athletic Field",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO720675",
+   "date": "2025-01-06",
+   "fiscal_year": "2025",
+   "vendor": "EASTERN SALT COMPANY INC.",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "995280.00",
+   "contract": "CW123260",
+   "title": "FY25/KT0/SNOW - Eastern Salt",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO721381",
+   "date": "2025-01-23",
+   "fiscal_year": "2025",
+   "vendor": "SCIENCE APPLICATIONS INTERNATI",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "993856.94",
+   "contract": "CW82657",
+   "title": "Option 4 - OCTO - MAN Based Telephony and Data Services (SCRUM) - Capital",
+   "status": "Received",
+   "council_records": [
+    "CA26-0281",
+    "CA25-0811",
+    "CA25-0245",
+    "CA24-0586",
+    "CA24-0144",
+    "CA23-0633"
+   ]
+  },
+  {
+   "po": "PO722405",
+   "date": "2025-02-13",
+   "fiscal_year": "2025",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-24-CS-RFP-0029",
+   "title": "DCPS-013014-RENO - Hart Middle School - Modernization - Swing Space (on site)",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1033",
+    "CA26-0902",
+    "CA26-0692",
+    "CA26-0604",
+    "CA26-0605",
+    "CA26-0598",
+    "CA26-0559",
+    "CA26-0361",
+    "CA26-0290",
+    "CA26-0271",
+    "CA26-0197",
+    "CA25-1149"
+   ]
+  },
+  {
+   "po": "PO723214",
+   "date": "2025-03-10",
+   "fiscal_year": "2025",
+   "vendor": "CAPITOL PAVING OF DC INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "990000.00",
+   "contract": "DCKA-2024-C-0045",
+   "title": "KA0/FY25/MOA/PMD/RMB/LocalPaving/Letter",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1049",
+    "CA26-0156"
+   ]
+  },
+  {
+   "po": "PO724175",
+   "date": "2025-04-01",
+   "fiscal_year": "2025",
+   "vendor": "AECOM SERVICES OF DC PC",
+   "agency": "DOEE",
+   "agency_name": "Department of Energy and Environment",
+   "amount": "999953.23",
+   "contract": "CW95511",
+   "title": "KG0-RRD_FY25_New_Aecom_Integrated Flood Model OY2",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0756",
+    "PR24-0872",
+    "B24-0927"
+   ]
+  },
+  {
+   "po": "PO724188",
+   "date": "2025-04-01",
+   "fiscal_year": "2025",
+   "vendor": "Ernst & Young LLP",
+   "agency": "CJCC",
+   "agency_name": "Criminal Justice Coordinating Council",
+   "amount": "997675.15",
+   "contract": "CW122944",
+   "title": "FJ0 - FY25 JUSTIS Modernization Project",
+   "status": "Received",
+   "council_records": [
+    "RC26-0277",
+    "CA26-0650",
+    "RC26-0124"
+   ]
+  },
+  {
+   "po": "PO724290",
+   "date": "2025-04-02",
+   "fiscal_year": "2025",
+   "vendor": "PACIFICO FORD INC",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "999887.00",
+   "contract": "CW125434",
+   "title": "FY25/KT0/FMA/Capital -(7) Beavertail trucks /SWMA",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO724471",
+   "date": "2025-04-07",
+   "fiscal_year": "2025",
+   "vendor": "SAFEWARE INC",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "995000.00",
+   "contract": "CW113639",
+   "title": "FY2025 - FB0 LOGISTICS - TOOLS, FIREFIGHTING PPE AND SPECIALIZED PPE",
+   "status": "Receiving",
+   "council_records": [
+    "PR26-0740",
+    "B26-0701"
+   ]
+  },
+  {
+   "po": "PO690755-V2",
+   "date": "2025-04-08",
+   "fiscal_year": "2025",
+   "vendor": "K. NEAL INTERNATIONAL TRUCK I",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "995596.47",
+   "contract": "CW125408",
+   "title": "KAO/DDOT/PERFORMANCE/ Fleet/ 10 2024 International CV515 chassis Trucks",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO724646",
+   "date": "2025-04-11",
+   "fiscal_year": "2025",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-24-CS-RFP-0032",
+   "title": "DCPS-013268-RENO - Chisholm Elementary School - Modernization- Fees & Allowances",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1033",
+    "CA26-0902",
+    "CA26-0692",
+    "CA26-0604",
+    "CA26-0598",
+    "CA26-0559",
+    "CA26-0361",
+    "CA26-0290",
+    "CA26-0271",
+    "CA26-0197"
+   ]
+  },
+  {
+   "po": "PO725172",
+   "date": "2025-05-05",
+   "fiscal_year": "2025",
+   "vendor": "HR&A Advisors, Inc.",
+   "agency": "DMPED",
+   "agency_name": "Office of the Deputy Mayor for Planning and Economic Development",
+   "amount": "990000.00",
+   "contract": "DCEB-2025-C-2006",
+   "title": "FY25-DMPED-RE-POPLAR PT-HRA",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO725404",
+   "date": "2025-05-21",
+   "fiscal_year": "2025",
+   "vendor": "Grunley Construction Co., Inc.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-24-CS-RFP-0019",
+   "title": "FEMS-000004-NEWC - Fleet Maintenance Facility Construction - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0297"
+   ]
+  },
+  {
+   "po": "PO716232-V2",
+   "date": "2025-05-29",
+   "fiscal_year": "2025",
+   "vendor": "PURFOODS LLC DBA MOM'S MEALS",
+   "agency": "DACL",
+   "agency_name": "Department of Aging and Community Living",
+   "amount": "993333.33",
+   "contract": "CW121104",
+   "title": "DACL - FY 2025 - Purfoods DBA - Mom's Meal",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO726211",
+   "date": "2025-06-04",
+   "fiscal_year": "2025",
+   "vendor": "GCS INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "990000.00",
+   "contract": "DCAM-24-CS-RFP-0014",
+   "title": "CCD - CAPITAL - DPR-010096-NEWC Langdon Community Center - Modernization - Design-Build (REPLACES RK",
+   "status": "Received",
+   "council_records": [
+    "CA26-1062",
+    "CA26-0830",
+    "CA26-0692",
+    "CA26-0677",
+    "CA26-0604",
+    "CA26-0605",
+    "CA26-0560",
+    "CA26-0553",
+    "CA26-0554",
+    "CA26-0335",
+    "CA26-0255",
+    "CA26-0126",
+    "CA26-0124",
+    "CA26-0107",
+    "CA26-0025",
+    "CA26-0011",
+    "CA25-1126",
+    "B25-0886",
+    "CA25-0919"
+   ]
+  },
+  {
+   "po": "PO727151",
+   "date": "2025-07-01",
+   "fiscal_year": "2025",
+   "vendor": "CIVIL CONSTRUCTION LLC, LLC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "997845.91",
+   "contract": "DCKA-2020-C-0007",
+   "title": "KA0/IPMA/Team4/Southern Ave from South Capitol St to Wheeler Rd SE Bus Priority Settlement Agreement",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO727347",
+   "date": "2025-07-09",
+   "fiscal_year": "2025",
+   "vendor": "BENNETT GROUP INC",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "994296.80",
+   "contract": "DCAM-20-CS-RFQ-0001I",
+   "title": "CCD - CAPITAL - DPR-000134-RENO - Cobb Park Renovation - Phase I - Capital portion $994,296.80 of $9",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-1045",
+    "CA25-0532",
+    "CA24-0707",
+    "PR24-0815",
+    "B24-0862",
+    "CA23-0794",
+    "CA23-0785",
+    "CA23-0779"
+   ]
+  },
+  {
+   "po": "PO719133-V2",
+   "date": "2025-07-10",
+   "fiscal_year": "2025",
+   "vendor": "OCEANPRO INDUSTRIES  LTD",
+   "agency": "DACL",
+   "agency_name": "Department of Aging and Community Living",
+   "amount": "996969.00",
+   "contract": "CW116571",
+   "title": "DACL FY2025 - Oceanpro Industries LTD - Meals Production and Delivery",
+   "status": "Receiving",
+   "council_records": [
+    "CA25-0951"
+   ]
+  },
+  {
+   "po": "PO716385-V2",
+   "date": "2025-07-23",
+   "fiscal_year": "2025",
+   "vendor": "CAPITOL PAVING OF DC INC",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "999974.66",
+   "contract": "CW101398",
+   "title": "FY25/KTO/SNOW - National Highway Service",
+   "status": "Received",
+   "council_records": [
+    "CA25-0062"
+   ]
+  },
+  {
+   "po": "PO728279",
+   "date": "2025-08-04",
+   "fiscal_year": "2025",
+   "vendor": "MEAD AND HUNT INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999160.89",
+   "contract": "DCKA-2023-C-0056",
+   "title": "FY25/KA0/TSED/Traffic Signal Optimization OY1 TO#2",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO728361",
+   "date": "2025-08-05",
+   "fiscal_year": "2025",
+   "vendor": "EASTERN SALT COMPANY INC.",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "995280.00",
+   "contract": "CW123756",
+   "title": "FY25/KT0/SNOW - Eastern Salt (CW123756)",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO728570",
+   "date": "2025-08-12",
+   "fiscal_year": "2025",
+   "vendor": "VANASSE HANGEN BRUSTLIN INC.",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999765.00",
+   "contract": "DCKA-2022-T-0031",
+   "title": "FY25/KA0/CPD Bicycle and Pedestrian Facilities Design and Traffic Analysis - Option Year 1",
+   "status": "Receiving",
+   "council_records": []
+  },
+  {
+   "po": "PO727768",
+   "date": "2025-09-03",
+   "fiscal_year": "2025",
+   "vendor": "LDV INC.",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "993160.00",
+   "contract": "CW126747",
+   "title": "FY25 FB0 Apparatus Div CAPITAL - New LDV Command Unit (1)",
+   "status": "Ordered",
+   "council_records": []
+  },
+  {
+   "po": "PO729322",
+   "date": "2025-09-08",
+   "fiscal_year": "2025",
+   "vendor": "JOULE CASE INC",
+   "agency": "DDOT",
+   "agency_name": "District Department of Transportation",
+   "amount": "999999.00",
+   "contract": "DCKA-2024-C-0113",
+   "title": "KAO/ Perfomance/ Fleet/ DDOT /Joule batteries option year 1",
+   "status": "Received",
+   "council_records": [
+    "CA26-0987",
+    "CA26-0522",
+    "CA26-0022"
+   ]
+  },
+  {
+   "po": "PO725978-V2",
+   "date": "2025-09-11",
+   "fiscal_year": "2025",
+   "vendor": "MANSFIELD OIL COMPANY",
+   "agency": "DPW",
+   "agency_name": "Department of Public Works",
+   "amount": "998420.53",
+   "contract": "CW88823",
+   "title": "FY25/KT0/FMA/Fuel/Mansfield - DPW Bulk Fuel - V4 (CW88823)",
+   "status": "Received",
+   "council_records": [
+    "PR26-0188",
+    "B26-0238",
+    "CA25-0493",
+    "CA25-0341",
+    "CA24-0693",
+    "CA24-0323"
+   ]
+  },
+  {
+   "po": "PO729782",
+   "date": "2025-09-22",
+   "fiscal_year": "2025",
+   "vendor": "LIMBIC SYSTEMS INC",
+   "agency": "DLCP",
+   "agency_name": "Department of Licensing and Consumer Protection",
+   "amount": "994000.00",
+   "contract": "CW129605",
+   "title": "NEW - FY25 - DLCP - Enhancement of Business Enterprise Portal (Biz Portal)",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO729808",
+   "date": "2025-09-22",
+   "fiscal_year": "2025",
+   "vendor": "ELECTION SYSTEMS & SOFTWARELLC",
+   "agency": "BOE",
+   "agency_name": "Board of Elections",
+   "amount": "999660.00",
+   "contract": "CW127489",
+   "title": "Title: FY25 DL0 BOE - ES&S DS300 Poll Place Scanners and Tabulators- Voting Equipment (DBJ)",
+   "status": "Received",
+   "council_records": [
+    "CA26-0942"
+   ]
+  },
+  {
+   "po": "PO729922",
+   "date": "2025-09-24",
+   "fiscal_year": "2025",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "998000.00",
+   "contract": "DCAM-25-CS-RFP-0009",
+   "title": "CCD - CAPITAL - DPR-008349-NEWC - Parkview Recreation Center - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0723",
+    "CA26-0561",
+    "CA26-0547",
+    "CA26-0549",
+    "CA26-0503",
+    "CA26-0293",
+    "CA26-0259",
+    "CA26-0175"
+   ]
+  },
+  {
+   "po": "PO730209",
+   "date": "2025-10-01",
+   "fiscal_year": "2026",
+   "vendor": "SAGITEC SOLUTIONS  LLC",
+   "agency": "DOES",
+   "agency_name": "Department of Employment Services",
+   "amount": "998759.91",
+   "contract": "CW120616",
+   "title": "FY-2026 Sagitec ESSP Maintenance and Support UI Tax CW120616 - OP1",
+   "status": "Received",
+   "council_records": [
+    "CA26-0986"
+   ]
+  },
+  {
+   "po": "PO731145",
+   "date": "2025-10-03",
+   "fiscal_year": "2026",
+   "vendor": "LIMBIC SYSTEMS INC",
+   "agency": "DLCP",
+   "agency_name": "Department of Licensing and Consumer Protection",
+   "amount": "990000.00",
+   "contract": "CW114700",
+   "title": "Continuation - FY26 - DLCP - OY2 - DC Business Portal Maintenance & Support - Local Funding (CW11470",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO731164",
+   "date": "2025-10-03",
+   "fiscal_year": "2026",
+   "vendor": "AVID SYSTEMS  LLC",
+   "agency": "MPD",
+   "agency_name": "Metropolitan Police Department",
+   "amount": "993974.30",
+   "contract": "CW128527",
+   "title": "FY26 - MPD - CCTV Surv Cameras - Letter Contract CW128527 - Base Year - CAPITAL FUNDED",
+   "status": "Received",
+   "council_records": [
+    "CA26-0941",
+    "CA26-0630"
+   ]
+  },
+  {
+   "po": "PO731249",
+   "date": "2025-10-06",
+   "fiscal_year": "2026",
+   "vendor": "MOTOROLA SOLUTIONS INC.",
+   "agency": "OUC",
+   "agency_name": "Office of Unified Communications",
+   "amount": "993856.81",
+   "contract": "CW90443",
+   "title": "FY26 - OUC - Technology - Motorola Radio Communication Equipment and Accessories Allowance - CW90443",
+   "status": "Receiving",
+   "council_records": [
+    "RC26-0277",
+    "RC26-0124",
+    "CA25-0645",
+    "CA25-0331",
+    "RC24-0243",
+    "CA24-0346",
+    "PR24-0516",
+    "PR24-0517"
+   ]
+  },
+  {
+   "po": "PO681397-V2",
+   "date": "2025-10-07",
+   "fiscal_year": "2026",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-CS-RFP-0018",
+   "title": "DCPS-006659-RENO - Browne Education Campus Modernization - Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "CA26-0366",
+    "CA26-0362",
+    "CA26-0271",
+    "CA26-0105",
+    "CA26-0011",
+    "CA25-1149",
+    "CA25-0924",
+    "CA25-0886",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709",
+    "CA25-0633",
+    "CA25-0301",
+    "CA25-0227"
+   ]
+  },
+  {
+   "po": "PO700998-V2",
+   "date": "2025-10-07",
+   "fiscal_year": "2026",
+   "vendor": "Smoot Construction Company of Washington",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0016",
+   "title": "DCPS-009216-RENO - Brent Elementary School - Modernization - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1123",
+    "CA26-0741",
+    "B26-0528",
+    "CA26-0516",
+    "B26-0293",
+    "CA26-0039",
+    "CA26-0030",
+    "CA25-1150",
+    "CA25-0692",
+    "CA25-0659"
+   ]
+  },
+  {
+   "po": "PO702633-V2",
+   "date": "2025-10-07",
+   "fiscal_year": "2026",
+   "vendor": "MCN BUILD  INC.",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-23-CS-RFP-0018",
+   "title": "DCPS-008682-MISC - Nalle Elementary School Swing Space Trailers - Letter Contract",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0366",
+    "CA26-0362",
+    "CA26-0105",
+    "CA25-0924",
+    "CA25-0886",
+    "CA25-0844",
+    "CA25-0759",
+    "CA25-0709",
+    "CA25-0633"
+   ]
+  },
+  {
+   "po": "PO731448",
+   "date": "2025-10-09",
+   "fiscal_year": "2026",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "996484.65",
+   "contract": "DCAM-22-CS-RFQ-0001C TO20",
+   "title": "DGS-010972-MISC Oak Hill Campus - Infrastructure Upgrades Phase II",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0754",
+    "CA26-0688",
+    "CA26-0353",
+    "CA26-0107",
+    "CA25-0911",
+    "CA25-0671",
+    "CA25-0064",
+    "CA24-0467"
+   ]
+  },
+  {
+   "po": "PO732347",
+   "date": "2025-10-23",
+   "fiscal_year": "2026",
+   "vendor": "Ernst & Young LLP",
+   "agency": "CJCC",
+   "agency_name": "Criminal Justice Coordinating Council",
+   "amount": "999402.67",
+   "contract": "CW129167",
+   "title": "CW129167 - JUSTIS Cloud Migration - Letter Contract",
+   "status": "Received",
+   "council_records": [
+    "CA26-0650"
+   ]
+  },
+  {
+   "po": "PO732855",
+   "date": "2025-10-29",
+   "fiscal_year": "2026",
+   "vendor": "SUPERIOR SERVICE & ASSOC. INC",
+   "agency": "FEMS",
+   "agency_name": "Fire and Emergency Medical Services",
+   "amount": "999920.00",
+   "contract": "DCAM-23-NC-RFP-0002",
+   "title": "FB0 FY26 Facilities Services Routine & Supplemental Janitorial Services (DCAM-23-NC-RFP-0002 M02) OY",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-1007",
+    "CA26-0485",
+    "CA26-0349",
+    "CA25-0959"
+   ]
+  },
+  {
+   "po": "PO733014",
+   "date": "2025-10-31",
+   "fiscal_year": "2026",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-24-NC-GSA-0017 TO3",
+   "title": "FY26-FMD_SINK FILTRATION PROGRAM (MEDIUM FLOW) 11/1/25-9/30/26 @ DCPS & DPR_OPERATING [DCAM-24-NC-GS",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO733104",
+   "date": "2025-11-03",
+   "fiscal_year": "2026",
+   "vendor": "SOIL AND LAND USE TECHNOLOGY",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-22-NC-GSA-0003",
+   "title": "FY26-FMD_DRINKING WATER FOUNTAIN FILTER REPLACEMENT @ DCPS & DPR_OPERATING [DCAM-22-NC-GSA-0003]",
+   "status": "Received",
+   "council_records": []
+  },
+  {
+   "po": "PO725488-V2",
+   "date": "2025-12-10",
+   "fiscal_year": "2026",
+   "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+   "agency": "DGS",
+   "agency_name": "Department of General Services",
+   "amount": "995000.00",
+   "contract": "DCAM-25-CS-RFP-0024",
+   "title": "DCPS-013622-RENO - Ketcham Elementary School - Modernization - Fees and Allowances",
+   "status": "Receiving",
+   "council_records": [
+    "CA26-0677",
+    "CA26-0672"
+   ]
+  },
+  {
+   "po": "PO735357",
+   "date": "2025-12-16",
+   "fiscal_year": "2026",
+   "vendor": "ADVANCED NETWORK CONSULTING",
+   "agency": "OCTO",
+   "agency_name": "Office of the Chief Technology Officer",
+   "amount": "995415.66",
+   "contract": "C16679-V4",
+   "title": "Option 3 - FY26 - OCTO - Enterprise Hardware Support and Maintenance - Local/InterAgency",
+   "status": "Received",
+   "council_records": []
+  }
+ ],
+ "limitations": [
+  "An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.",
+  "The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract.",
+  "The contract field in purchase-order records is typed by hand. It includes entries such as “TBD” and misspelled numbers.",
+  "The Council search is a text search of titles and filed documents. A missing match can mean the filing used another number or scanned text that the search cannot read.",
+  "This is the current snapshot of the purchase-order file. A revised order can show its revision date and amount instead of the original.",
+  "Paid totals come from the city’s public payment search by order number. Cancelled and zero-amount orders are excluded from counts."
+ ],
+ "next_records": [
+  "The contract files for CW115239, CW115321, CW116144 and CW116146, including the reason each month was a separate contract",
+  "Any Council transmittal or approval covering CW119312 and the other 2024–2025 migrant-services contract numbers",
+  "The emergency or sole-source determinations behind the monthly contracts",
+  "For other vendors: the definitized contract and Council filing that followed each letter contract"
+ ],
+ "reproduce": "python3 scripts/dc_million_line.py"
+}

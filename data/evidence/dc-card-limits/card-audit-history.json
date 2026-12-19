@@ -1,0 +1,53 @@
+{
+ "retrieved": "2026-12-19",
+ "capture": "Read through a web reader on 2026-12-19; the sandbox shell could not download these hosts. Quotes are short excerpts; page numbers are the documents' printed pages.",
+ "items": [
+  {
+   "id": "dca-2003-dcps",
+   "date": "2003-06-16",
+   "publisher": "DC Auditor",
+   "title": "Mismanagement, Noncompliance, and Ineffective Internal Controls Exposed School System Funds to a Significant Risk of Fraud, Waste, and Abuse",
+   "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf",
+   "scope": "DCPS, fiscal year 2001, extended to 2002 where appropriate (printed page 1)",
+   "limit_then": "$2,500 single purchase limit (printed pages 3 and 11)",
+   "finding": "DCPS cardholders circumvented the single purchase limit by splitting purchases (printed page 11). Examples: one cardholder's same-day, same-vendor classroom-supply purchases of $3,620.83 split into four transactions; another cardholder's four same-day plumbing-supply purchases totaling $4,346.85.",
+   "relevance": "Documented precedent: same-day, same-vendor charges that together exceed the limit were the pattern auditors found at DCPS."
+  },
+  {
+   "id": "oig-fy2023-ml",
+   "date": "2024",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 23-1-05MA(a) - District of Columbia Management Recommendations FY 2023",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-1-05MA%28a%29%20-%20District%20of%20Columbia%20Management%20Recommendations%20FY%202023.pdf",
+   "finding": "Findings 2023-003 (DHS, page 5) and 2023-008 (OCP, page 13): one of 40 sampled emergency purchase-card transactions in each lacked properly dated or signed receipt documentation.",
+   "relevance": "Documentation findings on emergency card use; not about splitting or DCPS."
+  },
+  {
+   "id": "oig-fy2024-ml",
+   "date": "2025-01-31",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 24-1-07MA(a) - District of Columbia Government Management Recommendations for Fiscal Year 2024",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20No.%2024-1-07MA%28a%29%20-%20District%20of%20Columbia%20Government%20Management%20Recommendations%20for%20Fiscal%20Year%202024.pdf",
+   "finding": "Finding 2024-001 (pages 3-4): controls over emergency and regular purchase-card disbursements were not operating effectively. 7 of 35 regular and 3 of 45 emergency transactions were not posted to the correct accounts; $4,207,121 remained in the card clearing account as of 18 October 2024. Cause cited: expense reports not submitted and approvals not timely. Management concurred and said a new process from 1 September 2024 resolves it.",
+   "relevance": "Citywide card review and approval weakness in the same period as the near-limit pattern; no splitting finding."
+  },
+  {
+   "id": "oig-fy2025-ml",
+   "date": "2026-01-30",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 25-1-01MA(a) - District of Columbia Government Management Recommendations for Fiscal Year 2025",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf",
+   "finding": "No purchase-card finding. Its table of prior-year findings (page 14) lists only two earlier findings and does not list the 2024 card finding.",
+   "relevance": "The letter does not say whether the 2024 card finding was closed; checked against the PDF text on 2026-12-19."
+  },
+  {
+   "id": "odca-fy26-pcard-audit",
+   "date": "2026-02-18",
+   "publisher": "OCP answers to the DC Council",
+   "title": "OCP FY25-26 Performance Oversight Pre-Hearing Questions and responses, question 23",
+   "url": "https://dccouncil.gov/wp-content/uploads/2026/02/OCP-FY25-26-Performance-Oversight-Pre-Hearing-Questions.pdf",
+   "finding": "Lists a fiscal 2026 DC Auditor audit of OCP's purchase card program as ongoing (page 15).",
+   "relevance": "A current audit of the citywide card program; whether it covers DCPS cards is not stated."
+  }
+ ]
+}
