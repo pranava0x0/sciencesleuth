@@ -389,5 +389,13 @@
     "Public fields omit cardholder, invoice, actual item, requirement and waiver. Merchant categories do not establish the legal goods/service classification.",
     "Amounts are transaction scope, not loss. No new group is labeled misconduct solely from repeated amounts.",
     "No cardholder names or individual beneficiary/support details are exported."
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "DC purchase card transactions layer, queried live by OBJECTID",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=OBJECTID+IN+(578829,578830,578831,593613,593614,597242,597243,591183,591184,591185,591186,585096,585098,585099,585100)&outFields=OBJECTID,VENDOR_NAME,AGENCY,TRANSACTION_DATE,TRANSACTION_AMOUNT&orderByFields=OBJECTID&returnGeometry=false&f=pjson",
+      "confirms": "All 15 public rows cited in the four checks are still in the layer with the same merchant, agency, amount and New York calendar date."
+    }
   ]
 }
