@@ -2738,7 +2738,7 @@
  ],
  "limit_shift": {
   "split_date": "2025-10-29",
-  "split_reason": "Date of a reported citywide card-limit change from $5,000 to $10,000 cited in other research notes from OCP oversight material; not independently confirmed.",
+  "split_reason": "OCP's FY2026 Performance Plan (section 5.6, page 12, https://oca.dc.gov/sites/default/files/dc/sites/oca/FY26%20Plan%20-%20OCP.pdf) lists raising the single-purchase threshold from $5,000 to $10,000 and the monthly cycle limit from $20,000 to $40,000. The 2025-10-29 effective date comes from an OCP oversight attachment cited in docs/data/dc-purchase-card-coverage.json; the signed policy has not been seen.",
   "periods": {
    "before": [
     "2024-10-29",
@@ -4226,7 +4226,7 @@
   "DCPS purchase-card reviews or exception approvals for these merchants",
   "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is",
   "Receipts showing whether the card charges above $2,500 bought goods or services",
-  "The signed OCP policy that changed citywide card limits in October 2025, and the scope of the DC Auditor's current card audit"
+  "The signed OCP policy that raised citywide card limits (its plan lists the change; the effective date is not confirmed), and the scope of the DC Auditor's current card audit"
  ],
  "reproduce": "python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)"
 }
