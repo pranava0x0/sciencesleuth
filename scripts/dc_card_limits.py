@@ -77,6 +77,7 @@ QUERIES = {
                                  outStatistics=stats(COUNT), orderByFields='AGENCY'),
     'abc_pass_ddot': dict(layer=PASS_LAYER, where="SUPPLIER LIKE 'ABC TECHNICAL%' AND AGENCYCODE = 'KA0' AND ORDEREDDATE >= TIMESTAMP '2022-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 00:00:00'", groupByFieldsForStatistics='PONUMBER,CONTRACTNUMBER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'ordered'}]), orderByFields='ordered'),
     'ddot_near10k_suppliers': dict(layer=PASS_LAYER, where="AGENCYCODE = 'KA0' AND POTOTAL >= 9500 AND POTOTAL < 10000 AND ORDEREDDATE >= TIMESTAMP '2022-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 00:00:00'", groupByFieldsForStatistics='PONUMBER,SUPPLIER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}]), orderByFields='SUPPLIER'),
+    'outside_dcps_near_pairs': dict(where=YEARS + f" AND AGENCY <> '{DCPS}' AND TRANSACTION_AMOUNT >= 4900 AND TRANSACTION_AMOUNT < 5000", groupByFieldsForStatistics='VENDOR_NAME,AGENCY', outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 7', orderByFields='n DESC'),
     'abc_2026': dict(where=f"TRANSACTION_DATE >= DATE '2026-01-01' AND TRANSACTION_AMOUNT > 0 AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_DATE', 'last'))),
     'contract_c16077': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", groupByFieldsForStatistics='AGENCYCODE', outStatistics=json.dumps([{'statisticType': 'count', 'onStatisticField': 'PONUMBER', 'outStatisticFieldName': 'n'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'first'}, {'statisticType': 'max', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'last'}])),
     'contract_c16077_suppliers': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", outFields='SUPPLIER', returnDistinctValues='true', returnGeometry='false'),
@@ -146,6 +147,17 @@ def fetch():
         tally[name] = tally.get(name, 0) + 1
     old = load('ddot-near10k-suppliers.json')
     write(EVID / 'ddot-near10k-suppliers.json', dict(old, **dict(common, layer=PASS_LAYER), rows=[dict(supplier=k, orders=v) for k, v in sorted(tally.items(), key=lambda kv: -kv[1])]))
+    pairs = get('outside_dcps_near_pairs')
+    out_rows = []
+    for pr in pairs:
+        name, ag = pr['VENDOR_NAME'].replace("'", "''"), pr['AGENCY'].replace("'", "''")
+        q = dict(where=YEARS + f" AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME = '{name}' AND AGENCY = '{ag}'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL), f='json')
+        with urllib.request.urlopen(LAYER + '/query?' + urllib.parse.urlencode(q), timeout=120) as r:
+            for f in json.load(r)['features']:
+                a = f['attributes']
+                out_rows.append(dict(merchant=pr['VENDOR_NAME'], agency=pr['AGENCY'], near=list(a.values())[0] == 'near', count=a['N'], total=round(a['TOTAL'], 2)))
+    old = load('outside-dcps-near.json')
+    write(EVID / 'outside-dcps-near.json', dict(old, **common, rows=out_rows))
     a26 = get('abc_2026')
     write(EVID / 'abc-2026.json', dict(common, query_id='abc_2026', rows=[dict(agency=DCPS, near=list(r.values())[0] == 'near', count=r['N'], total=round(r['TOTAL'], 2)) for r in a26], last_transaction_ms=max(r['LAST'] for r in a26)))
     old = load('contract-c16077.json')
@@ -207,6 +219,15 @@ def build():
     share, dyear, cat, apass, hist, sdays = (load(n) for n in ['dcps-merchant-share.json', 'dcps-year-near.json', 'abc-dcps-category-2500.json', 'abc-pass-dcps.json', 'card-audit-history.json', 'dcps-same-day-sellers.json'])
     shift_ag = load('limit-shift-agencies.json')
     dd, dsup = load('abc-pass-ddot.json'), load('ddot-near10k-suppliers.json')
+    od = {}
+    for r in load('outside-dcps-near.json')['rows']:
+        x = od.setdefault((r['merchant'], r['agency']), dict(merchant=r['merchant'], agency=r['agency'], near=0, charges=0))
+        x['charges'] += r['count']
+        if r['near']:
+            x['near'] += r['count']
+    outside = sorted(od.values(), key=lambda x: -x['near'])
+    for x in outside:
+        x['near_share'] = round(x['near'] / x['charges'], 3)
     blank = {'', 'PO', 'PO ISSUE', 'PO ISSUED', 'N/A', 'CW'}
     dd_rows = dd['rows']
     assert len({r['po'] for r in dd_rows}) == len(dd_rows)
@@ -349,7 +370,7 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
-        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, dcps_low_limit_categories=lowcat['rows'],
+        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
             'The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.',
@@ -488,6 +509,9 @@ def page(d):
     ls, a26, cc = d['limit_shift'], d['abc_dcps_2026'], d['contract_c16077']
     lsa = ls['by_agency_9000_9999']
     dt = d['abc_purchase_orders_ddot']
+    od_top = d['outside_dcps_near'][0]
+    od_abc = next(x for x in d['outside_dcps_near'] if x['merchant'].startswith('ABC TECHNICAL'))
+    od_name = 'Bound Tree Medical' if od_top['merchant'].startswith('BOUND TREE') else od_top['merchant'].title()
     sup_name = lambda n: {'TOTAL OFFICE PRODUCTS INC': 'Total Office Products', 'HBP Marketing LLC': 'HBP Marketing'}.get(n, re.sub(r',? (INC|LLC)\.?$', '', n, flags=re.I).title())
     nice = {'Office of the Mayor': 'the Mayor\'s office', 'Fire & Emergency Medical Services': 'Fire and EMS', 'Department of Health': 'the Health Department', 'Unknown New Agency': 'an agency the data calls "Unknown New Agency"', 'Board of Elections & Ethics': 'the Board of Elections'}
     tops = [f"{nice.get(t['agency'], t['agency'])} ({t['after']})" for t in lsa['top'][:4]]
@@ -515,6 +539,7 @@ def page(d):
 <p>The same company appears in purchase-order records as ABC Technical Solutions Inc, where the site already flagged {len(a['purchase_order_groups'])} pairs or trios of orders each just under $10,000, the amount up to which <a href="dc.html">DC rules let buyers skip competing quotes</a>: {len(ddot_po)} at the District Department of Transportation and {len(dcps_po)} at DCPS. Several other DCPS office sellers show order groups near $10,000 too (listed under Other sellers below); on cards, ABC stands out.</p>
 <p>What does it sell to schools? Its {apo['orders']} DCPS purchase orders in 2022–2025 ({millions(apo['total'])}) cite contract C16077 in {apo['contract_c16077_orders']} cases. That number appears in the order records only with this company: {cc['lines']} order lines from {long_date(datetime.fromisoformat(cc['first']).date())} on, {cc['dcps_lines']} of them at DCPS. We have not found its terms. It is not one of the company's <a href="{e(cc['dcss_listing']['url'])}">DC Supply Schedule</a> contracts, which in July 2022 covered industrial supplies and apparel (CW62372) and IT equipment and software (CW59406); the same list marks the company as a certified business enterprise, a DC local-business certification. {apo['supply_schedule_orders'] or 'None'} of the DCPS orders cite a schedule number, and {apo['no_contract_orders']} list no contract. The 2022–2023 order titles we read mostly describe custodial or cleaning supplies for individual schools, with some IT equipment. {apo['near_10k_orders']} of the {apo['orders']} orders fall between $9,800 and $9,999.99.</p>
 <p>The transportation department (DDOT) buys from the company by purchase order. Its {dt['orders']} orders in 2022–2025 total {millions(dt['total'])}. {dt['near_10k']} of them fall between $9,500 and $9,999.99, more than any other DDOT supplier ({dt['near_10k']} of DDOT's {dt['ddot_near_10k_all']} orders in that range; next are {e(sup_name(dt['next_suppliers'][0]['supplier']))} with {dt['next_suppliers'][0]['orders']} and {e(sup_name(dt['next_suppliers'][1]['supplier']))} with {dt['next_suppliers'][1]['orders']}). {dt['no_contract']} of the {dt['orders']} give no contract number, only entries such as "PO" or "N/A". The titles we read are mostly computers, printer supplies and software licences for its IT office, but a {long_date(datetime.fromisoformat(dt['jacket']['date']).date())} order for North Face soft-shell jackets ({money(dt['jacket']['amount'], True)}) cites C16077, and a 2026 order for fleece jackets printed with DDOT's name cites the contract number DDOT uses with the company for printer maintenance.</p>
+<p>Outside DCPS the card pattern is small. No seller has more than {od_top['near']} charges from $4,900 to $4,999.99 with any one agency; the most belong to {e(od_name)} at {e({'Fire & Emergency Medical Services': 'Fire and EMS'}.get(od_top['agency'], od_top['agency']))} ({od_top['near']} of its {od_top['charges']} charges). ABC Technical Solution itself has {od_abc['near']} of its {od_abc['charges']} card charges at DDOT in that range.</p>
 <p>The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied, and whether any charge bought computers, which <a href="{DCPS_RULE}">DCPS's card rules</a> restrict or require prior approval for.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder or school, so charges on one day may come from different schools buying separately. We have not seen an invoice or approval for any of these charges.</p>
 <details><summary>Largest same-day groups and purchase orders</summary><div class="connection"><table><thead><tr><th>Date</th><th>Charges</th><th>Total</th><th>Largest</th></tr></thead><tbody>{day_rows}</tbody></table></div><p class="small">All {sd['days']} days are listed in the <a href="data/dc-card-limits.json">data file</a>. Outside DCPS, the seller had {a['all_agencies']['charges'] - ad['charges']} card charges with {a['all_agencies']['agencies'] - 1} other agencies.</p><div class="connection"><table><thead><tr><th>Order date</th><th>Agency</th><th>Purchase orders</th></tr></thead><tbody>{po_rows}</tbody></table></div><p class="small"><a href="dc-review.html#purchases">Order groups and payment checks</a></p></details>
