@@ -119,6 +119,8 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   Four of the five OIG dates are exactly one day early; `parse_oig` keeps the
   date part of the listing's datetime attribute, which may be UTC (unconfirmed).
   The records search now labels these as listing dates.
+  A second sample of 30 OIG entries: 17 same day, 11 one day early (10 of
+  them from 2013 to 2021), 2 later; every entry from 2024 on matches.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a
