@@ -1,0 +1,181 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side response (purchase orders grouped by number and supplier) read in a browser on 2026-12-19 and tallied by supplier by hand. Payees who are individuals are combined and not named. Rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "ddot_near10k_suppliers",
+ "rule": "DDOT (KA0) purchase orders ordered 2022-2025 with a total from $9,500 to $9,999.99",
+ "rows": [
+  {
+   "supplier": "ABC TECHNICAL SOLUTIONS INC",
+   "orders": 45
+  },
+  {
+   "supplier": "TOTAL OFFICE PRODUCTS INC",
+   "orders": 11
+  },
+  {
+   "supplier": "HBP Marketing LLC",
+   "orders": 10
+  },
+  {
+   "supplier": "JENKS INC DBA WS JENKS & SONS",
+   "orders": 5
+  },
+  {
+   "supplier": "FORESTED, LLC",
+   "orders": 4
+  },
+  {
+   "supplier": "PROFESSIONAL LAWN CARE GROUP",
+   "orders": 4
+  },
+  {
+   "supplier": "Individuals (names withheld)",
+   "orders": 4
+  },
+  {
+   "supplier": "4IMPRINT INC.",
+   "orders": 3
+  },
+  {
+   "supplier": "BLUEBAY OFFICE INC",
+   "orders": 3
+  },
+  {
+   "supplier": "MILLENNIUM POOL AND SPA LLC",
+   "orders": 3
+  },
+  {
+   "supplier": "SHERRY MATTHEWS INC",
+   "orders": 3
+  },
+  {
+   "supplier": "FORMAGRID INC",
+   "orders": 2
+  },
+  {
+   "supplier": "Ideal Electrical Supply Corporation",
+   "orders": 2
+  },
+  {
+   "supplier": "MDM OFFICE SYSTEMS INC",
+   "orders": 2
+  },
+  {
+   "supplier": "Toucan Printing and Promotional Products",
+   "orders": 2
+  },
+  {
+   "supplier": "TraffiQure LLC",
+   "orders": 2
+  },
+  {
+   "supplier": "ANNIE'S HARDWARE LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "C&E Services Inc of Washington",
+   "orders": 1
+  },
+  {
+   "supplier": "CALVIN PRICE GROUP LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "COMPASS GROUP USA, INC",
+   "orders": 1
+  },
+  {
+   "supplier": "COMPUTER AID, INC",
+   "orders": 1
+  },
+  {
+   "supplier": "CORPORATE SYSTEMS RESOURCES INC",
+   "orders": 1
+  },
+  {
+   "supplier": "CYCLOMEDIA TECHNOLOGY INC",
+   "orders": 1
+  },
+  {
+   "supplier": "Chozen Consulting, LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "District of Columbia Green Spa",
+   "orders": 1
+  },
+  {
+   "supplier": "G Michelle Consulting, LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "GEORGE WASHINGTON UNIV DBA",
+   "orders": 1
+  },
+  {
+   "supplier": "GRACELAND COLLEGE CENTER",
+   "orders": 1
+  },
+  {
+   "supplier": "GRANTANALYST.COM LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "Influential Drones LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "MODULAR GENIUS, INC",
+   "orders": 1
+  },
+  {
+   "supplier": "Mobility Solutions Inc dba Ontra Mobilit",
+   "orders": 1
+  },
+  {
+   "supplier": "PRIME SOURCE TECHNOLOGIES LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "RUMMEL KLEPPER AND KAHL LLP",
+   "orders": 1
+  },
+  {
+   "supplier": "SENODA INC.",
+   "orders": 1
+  },
+  {
+   "supplier": "STAPLES",
+   "orders": 1
+  },
+  {
+   "supplier": "STATE OF MARYLAND",
+   "orders": 1
+  },
+  {
+   "supplier": "Saris Equipment, LLC",
+   "orders": 1
+  },
+  {
+   "supplier": "Star Office Products, Inc.",
+   "orders": 1
+  },
+  {
+   "supplier": "T.Y. LIN INTERNATIONAL",
+   "orders": 1
+  },
+  {
+   "supplier": "THIHA INC",
+   "orders": 1
+  },
+  {
+   "supplier": "TROXLER ELECTRONIC LABS",
+   "orders": 1
+  },
+  {
+   "supplier": "ULINE, INC.",
+   "orders": 1
+  }
+ ]
+}
