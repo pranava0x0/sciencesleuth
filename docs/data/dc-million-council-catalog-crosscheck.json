@@ -2,7 +2,7 @@
   "checked_on": "2026-12-19",
   "title": "Near-$1 million orders with no Council record by contract number: same-vendor filings in the Council catalog",
   "method": "For each order on the $1 million page listed with no Council record, the vendor name (legal suffixes removed) was matched as a whole phrase against the titles of the 8,013 Council contract filings in dc-council-contract-history.json, within 400 days of the order date.",
-  "caution": "A same-vendor filing near the order date is a candidate link, not proof that the order was reviewed: the filing can cover a different contract with the same vendor, and an order can fall under a filing outside the 400-day window. Vendor spellings that differ between the two sources are missed.",
+  "caution": "A same-vendor filing near the order date is a candidate link, not proof that the order was reviewed: the filing can cover a different contract with the same vendor, and an order can fall under a filing outside the 400-day window. Vendor spellings that differ between the two sources are missed. The filing reads were done by eye from scanned PDFs; recheck any contract number before relying on it.",
   "orders_without_record": 106,
   "orders_with_candidate_filing": 38,
   "vendors": 30,
@@ -51,7 +51,67 @@
           "title": "Proposed contract with Security Assurance Management, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0085"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0060",
+          "contract_numbers": [
+            "DCAM-17-NC-0007"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $36,906,690.48 (guaranteed minimum $250) for Option Year Three",
+          "period_start": "2021-04-11",
+          "period_end": "2022-04-10",
+          "purpose": "Modification No. 11 to exercise Option Year Three of IDIQ contract for City Wide Security Guard Services in Sectors 1 and 3 (Security Assurance Management, Inc.)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/46772/Introduction/CA24-0060-Introduction.pdf?Id=119215",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter"
+        },
+        {
+          "number": "CA24-0225",
+          "contract_numbers": [
+            "SO-17-013-0001552"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $1,312,845.87 for Option Year Four",
+          "period_start": "2021-10-01",
+          "period_end": "2022-09-30",
+          "purpose": "Exercise of Option Year Four for Security Assurance Management, Inc. to provide security services at the Walter E. Washington Convention Center and Carnegie Library",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/47583/Introduction/CA24-0225-Introduction.pdf?Id=124734",
+          "pdf_page": 1,
+          "note": "From Events DC transmittal letter (Gregory O Dell)"
+        },
+        {
+          "number": "CA24-0353",
+          "contract_numbers": [
+            "DCAM-22-NC-SS-0002"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $5,000,000.00",
+          "period_start": "2022-01-01",
+          "period_end": "2022-04-10",
+          "purpose": "Sole source IDIQ contract for Sector 2 armed/unarmed security guard and special police officer services at District leased or owned facilities (Security Assurance Management, Inc.)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48477/Introduction/CA24-0353-Introduction.pdf?Id=131315",
+          "pdf_page": 2,
+          "note": "Start given as on or around January 1, 2022 (letter) / date of award (summary)"
+        },
+        {
+          "number": "CA24-0446",
+          "contract_numbers": [
+            "DCAM-17-NC-0007"
+          ],
+          "agency": "Department of General Services (DGS), Protective Services Division",
+          "amount": "NTE $50,000,000 for Option Year Four (guaranteed minimum $250)",
+          "period_start": "2022-04-11",
+          "period_end": "2023-04-10",
+          "purpose": "Modification No. 13 to exercise Option Year Four of IDIQ contract for Security Assurance Management, Inc. to continue security guard services in Sectors 1 and 3 (armed/unarmed special police officers, security officers and supervisors at District-owned and leased facilities)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49173/Introduction/CA24-0446-Introduction.pdf?Id=136096",
+          "pdf_page": 1,
+          "note": "Same contract as CA24-0060 (Option Year Three, $36.9M NTE)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO654689-V2",
@@ -67,7 +127,10 @@
           "title": "Proposed contract with Life Stride, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA24-0651"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO651278-V2",
@@ -83,7 +146,25 @@
           "title": "Proposed contract with The Robert Bobb Group, LLC",
           "url": "https://lims.dccouncil.gov/Legislation/CA24-0402"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0402",
+          "contract_numbers": [
+            "CW56402"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP)",
+          "amount": "Option Year Four: minimum $10, maximum (NTE) $10,000,000",
+          "period_start": "2022-03-12",
+          "period_end": "2023-03-11",
+          "purpose": "Modification No. M0009 to exercise Option Year Four of IDIQ contract for The Robert Bobb Group, LLC to continue providing mission oriented business integrated services",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48804/Introduction/CA24-0402-Introduction.pdf?Id=133991",
+          "pdf_page": 2,
+          "note": "Prior Council filings for this contract: CA22-0414 (base), CA23-0024, CA23-0450, CA24-0025 (options 1-3), each max $10,000,000; using agency not named on pages read"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO665911",
@@ -105,7 +186,25 @@
           "title": "Proposed Contract with Harris and Harris",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0144"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0452",
+          "contract_numbers": [
+            "CFOPD-19-C-003"
+          ],
+          "agency": "Office of the Chief Financial Officer (OCFO), for the Office of Finance and Treasury",
+          "amount": "NTE $6,791,671.31 for Option Year Three",
+          "period_start": "2022-05-21",
+          "period_end": "2023-05-20",
+          "purpose": "Modification No. 8 to exercise Option Year Three; Harris & Harris, Ltd. to continue providing a turnkey secondary collection services and accounts receivable system for delinquent non-tax debts owed to the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49272/Introduction/CA24-0452-Introduction.pdf?Id=136659",
+          "pdf_page": 1,
+          "note": "From OCFO transmittal letter (Acting CFO Fitzroy Lee)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO661581-V2",
@@ -151,7 +250,53 @@
           "title": "Proposed contract between Events DC and Security Assurance Management, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0321"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0225",
+          "contract_numbers": [
+            "SO-17-013-0001552"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $1,312,845.87 for Option Year Four",
+          "period_start": "2021-10-01",
+          "period_end": "2022-09-30",
+          "purpose": "Exercise of Option Year Four for Security Assurance Management, Inc. to provide security services at the Walter E. Washington Convention Center and Carnegie Library",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/47583/Introduction/CA24-0225-Introduction.pdf?Id=124734",
+          "pdf_page": 1,
+          "note": "From Events DC transmittal letter (Gregory O Dell)"
+        },
+        {
+          "number": "CA24-0353",
+          "contract_numbers": [
+            "DCAM-22-NC-SS-0002"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $5,000,000.00",
+          "period_start": "2022-01-01",
+          "period_end": "2022-04-10",
+          "purpose": "Sole source IDIQ contract for Sector 2 armed/unarmed security guard and special police officer services at District leased or owned facilities (Security Assurance Management, Inc.)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48477/Introduction/CA24-0353-Introduction.pdf?Id=131315",
+          "pdf_page": 2,
+          "note": "Start given as on or around January 1, 2022 (letter) / date of award (summary)"
+        },
+        {
+          "number": "CA24-0446",
+          "contract_numbers": [
+            "DCAM-17-NC-0007"
+          ],
+          "agency": "Department of General Services (DGS), Protective Services Division",
+          "amount": "NTE $50,000,000 for Option Year Four (guaranteed minimum $250)",
+          "period_start": "2022-04-11",
+          "period_end": "2023-04-10",
+          "purpose": "Modification No. 13 to exercise Option Year Four of IDIQ contract for Security Assurance Management, Inc. to continue security guard services in Sectors 1 and 3 (armed/unarmed special police officers, security officers and supervisors at District-owned and leased facilities)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49173/Introduction/CA24-0446-Introduction.pdf?Id=136096",
+          "pdf_page": 1,
+          "note": "Same contract as CA24-0060 (Option Year Three, $36.9M NTE)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO667345",
@@ -167,7 +312,10 @@
           "title": "Proposed contract with Great American Corporation",
           "url": "https://lims.dccouncil.gov/Legislation/CA24-0672"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO658436-V2",
@@ -201,7 +349,39 @@
           "title": "Proposed contract with Spectrum Management, LLC",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0206"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0342",
+          "contract_numbers": [
+            "DCAM-21-NC-RFP-0015"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $2,983,821.54 base period (inclusive of letter contract amount); Option Year 1 proposed NTE $3,303,270.51",
+          "period_start": "2021-11-01",
+          "period_end": "2022-09-30",
+          "purpose": "Consolidated maintenance services at the Marion S. Barry, Jr. Building, 441 4th Street NW (Spectrum Management, LLC); base term plus up to four one-year options",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48410/Introduction/CA24-0342-Introduction.pdf?Id=130833",
+          "pdf_page": 2,
+          "note": "Letter contract amount printed as $565,240.28 in cover letter and base-period table but $565,204.28 in the summary Contract Amount line"
+        },
+        {
+          "number": "CA24-0427",
+          "contract_numbers": [
+            "DCAM-20-CS-RFQ-0002H"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $10,000,000 per base and option year (guaranteed minimum $50)",
+          "period_start": "date of execution (BOA)",
+          "period_end": "1 year after execution (base year); four one-year options",
+          "purpose": "IDIQ basic ordering agreement for Spectrum Management, LLC to provide HVAC systems maintenance, replacement and installation services via task orders at DGS facilities (schools, parks, recreation, municipal buildings, fire and police stations, short-term family housing, pools, etc.)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49043/Introduction/CA24-0427-Introduction.pdf?Id=135482",
+          "pdf_page": 2,
+          "note": "No calendar dates for term; runs from execution"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO668052",
@@ -247,7 +427,53 @@
           "title": "Proposed contract between Events DC and Security Assurance Management, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0321"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0225",
+          "contract_numbers": [
+            "SO-17-013-0001552"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $1,312,845.87 for Option Year Four",
+          "period_start": "2021-10-01",
+          "period_end": "2022-09-30",
+          "purpose": "Exercise of Option Year Four for Security Assurance Management, Inc. to provide security services at the Walter E. Washington Convention Center and Carnegie Library",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/47583/Introduction/CA24-0225-Introduction.pdf?Id=124734",
+          "pdf_page": 1,
+          "note": "From Events DC transmittal letter (Gregory O Dell)"
+        },
+        {
+          "number": "CA24-0353",
+          "contract_numbers": [
+            "DCAM-22-NC-SS-0002"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $5,000,000.00",
+          "period_start": "2022-01-01",
+          "period_end": "2022-04-10",
+          "purpose": "Sole source IDIQ contract for Sector 2 armed/unarmed security guard and special police officer services at District leased or owned facilities (Security Assurance Management, Inc.)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48477/Introduction/CA24-0353-Introduction.pdf?Id=131315",
+          "pdf_page": 2,
+          "note": "Start given as on or around January 1, 2022 (letter) / date of award (summary)"
+        },
+        {
+          "number": "CA24-0446",
+          "contract_numbers": [
+            "DCAM-17-NC-0007"
+          ],
+          "agency": "Department of General Services (DGS), Protective Services Division",
+          "amount": "NTE $50,000,000 for Option Year Four (guaranteed minimum $250)",
+          "period_start": "2022-04-11",
+          "period_end": "2023-04-10",
+          "purpose": "Modification No. 13 to exercise Option Year Four of IDIQ contract for Security Assurance Management, Inc. to continue security guard services in Sectors 1 and 3 (armed/unarmed special police officers, security officers and supervisors at District-owned and leased facilities)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49173/Introduction/CA24-0446-Introduction.pdf?Id=136096",
+          "pdf_page": 1,
+          "note": "Same contract as CA24-0060 (Option Year Three, $36.9M NTE)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO653855-V2",
@@ -263,7 +489,10 @@
           "title": "Proposed Contract with United States Postal Service",
           "url": "https://lims.dccouncil.gov/Legislation/CA24-0713"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO669051",
@@ -297,7 +526,53 @@
           "title": "Proposed contact with Lyft Bikes and Scooters, LLC",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0399"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0359",
+          "contract_numbers": [
+            "DCKA-2021-C-0082"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) on behalf of District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $11,102,786.60 base period (Option Years 1-3 NTE $11,563,346.60, $12,203,098.60, $12,911,318.32)",
+          "period_start": "date of award",
+          "period_end": "one year from date of award",
+          "purpose": "Letter contract (cooperative procurement agreement) for Lyft Bikes and Scooters, LLC to provide operation, maintenance, marketing, and expansion services for the Capital Bikeshare system",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48483/Introduction/CA24-0359-Introduction.pdf?Id=131358",
+          "pdf_page": 2,
+          "note": "Summary issued by OCP; DDOT inferred from DCKA prefix, not printed on pages read"
+        },
+        {
+          "number": "CA24-0433",
+          "contract_numbers": [
+            "DCKA-2022-C-0010"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) for District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $6,421,464.00",
+          "period_start": "2021-12-06",
+          "period_end": "2022-12-05",
+          "purpose": "Lyft Bikes and Scooters, LLC to provide bicycle stations and bicycle station equipment for the Capital Bikeshare system",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49093/Introduction/CA24-0433-Introduction.pdf?Id=135720",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; agency inferred from DCKA prefix and OCP contact; period started before submission (retroactive)"
+        },
+        {
+          "number": "CA24-0668",
+          "contract_numbers": [
+            "DCKA-2021-C-0082"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) for District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $11,563,346.60 for Option Year One",
+          "period_start": "2022-10-01",
+          "period_end": "2023-09-30",
+          "purpose": "Modification No. 3 to exercise Option Year One; Lyft Bikes and Scooters, LLC to provide operation, maintenance, marketing, and expansion services for the Capital Bikeshare system",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/51276/Introduction/CA24-0668-Introduction.pdf?Id=145748",
+          "pdf_page": 1,
+          "note": "Same contract as CA24-0359 (base); agency inferred from DCKA prefix"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO671737-V2",
@@ -319,7 +594,25 @@
           "title": "Proposed contract with G-Sida General Services, LLC",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0176"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0595",
+          "contract_numbers": [
+            "DCAM-20-NC-RFP-0001C"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $1,673,522.15 for Option Year Two",
+          "period_start": "2022-06-01",
+          "period_end": "2023-05-31",
+          "purpose": "Modification No. M06 to fully exercise Option Year Two; G-Sida General Services, LLC to continue comprehensive city-wide landscaping maintenance and supplemental landscaping services for Group C (all Ward 5 and 6 properties)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49902/Introduction/CA24-0595-Introduction.pdf?Id=141663",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; period began before submission"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO666841-V2",
@@ -341,7 +634,10 @@
           "title": "Proposed contract with Thiha, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0417"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO672505",
@@ -387,7 +683,39 @@
           "title": "Proposed contract with Spectrum Management LLC",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0476"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0342",
+          "contract_numbers": [
+            "DCAM-21-NC-RFP-0015"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $2,983,821.54 base period (inclusive of letter contract amount); Option Year 1 proposed NTE $3,303,270.51",
+          "period_start": "2021-11-01",
+          "period_end": "2022-09-30",
+          "purpose": "Consolidated maintenance services at the Marion S. Barry, Jr. Building, 441 4th Street NW (Spectrum Management, LLC); base term plus up to four one-year options",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/48410/Introduction/CA24-0342-Introduction.pdf?Id=130833",
+          "pdf_page": 2,
+          "note": "Letter contract amount printed as $565,240.28 in cover letter and base-period table but $565,204.28 in the summary Contract Amount line"
+        },
+        {
+          "number": "CA24-0427",
+          "contract_numbers": [
+            "DCAM-20-CS-RFQ-0002H"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $10,000,000 per base and option year (guaranteed minimum $50)",
+          "period_start": "date of execution (BOA)",
+          "period_end": "1 year after execution (base year); four one-year options",
+          "purpose": "IDIQ basic ordering agreement for Spectrum Management, LLC to provide HVAC systems maintenance, replacement and installation services via task orders at DGS facilities (schools, parks, recreation, municipal buildings, fire and police stations, short-term family housing, pools, etc.)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49043/Introduction/CA24-0427-Introduction.pdf?Id=135482",
+          "pdf_page": 2,
+          "note": "No calendar dates for term; runs from execution"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO674668",
@@ -403,7 +731,25 @@
           "title": "Proposed contact with Soil and Land Use Technology, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA24-0457"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0457",
+          "contract_numbers": [
+            "DCKA-2019-C-0042"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) for District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $5,000,000 for Option Year One",
+          "period_start": "2022-05-07",
+          "period_end": "2023-05-06",
+          "purpose": "Modification No. M002 to exercise Option Year One; Soil and Land Use Technology, Inc. (SaLUT) to continue engineering design and technical services for the DC power line undergrounding program (DC PLUG) electrical feeders",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49279/Introduction/CA24-0457-Introduction.pdf?Id=136817",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; agency inferred from DCKA prefix"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO676596",
@@ -419,7 +765,25 @@
           "title": "Proposed contact with Soil and Land Use Technology, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA24-0457"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0457",
+          "contract_numbers": [
+            "DCKA-2019-C-0042"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) for District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $5,000,000 for Option Year One",
+          "period_start": "2022-05-07",
+          "period_end": "2023-05-06",
+          "purpose": "Modification No. M002 to exercise Option Year One; Soil and Land Use Technology, Inc. (SaLUT) to continue engineering design and technical services for the DC power line undergrounding program (DC PLUG) electrical feeders",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49279/Introduction/CA24-0457-Introduction.pdf?Id=136817",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; agency inferred from DCKA prefix"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO677764",
@@ -441,7 +805,25 @@
           "title": "Proposed Contract with IdeaCrew Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0258"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0551",
+          "contract_numbers": [
+            "DCHBX-2020-C-0002"
+          ],
+          "agency": "DC Health Benefit Exchange Authority (HBX)",
+          "amount": "Option Year Three: minimum $500.00, maximum (NTE) $10,800,000.00",
+          "period_start": "2022-10-01",
+          "period_end": "2023-09-30",
+          "purpose": "Option Year Three of IDIQ contract for IdeaCrew, Inc. to provide IT services (customizations, enhancements, new functionality and specialized IT staffing) for DC Health Link, the District health insurance marketplace",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49734/Introduction/CA24-0551-Introduction.pdf?Id=140308",
+          "pdf_page": 2,
+          "note": "Prior Council filings: CA23-0364 (base), CA23-0623 (OY1), CA24-0177 (OY2)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO678482-V2",
@@ -463,7 +845,25 @@
           "title": "Proposed contact with Washington Humane Society dba Humane Rescue Alliance",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0403"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0055",
+          "contract_numbers": [
+            "CW104540"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP); animal care/control services (DC Health program, not named on page read)",
+          "amount": "$3,441,342",
+          "period_start": "2023-04-01",
+          "period_end": "2023-09-30",
+          "purpose": "Sole source contract for Washington Humane Society dba Humane Rescue Alliance to continue operating the District animal care facility and provide comprehensive animal control and animal disease prevention services",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/52391/Introduction/CA25-0055-Introduction.pdf?Id=156722",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not printed on page 1"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO684476",
@@ -485,7 +885,25 @@
           "title": "Proposed contract with Health Management Associates, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0252"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0538",
+          "contract_numbers": [
+            "CW84998"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP); Medicaid program work (likely Department of Health Care Finance, not named on page read)",
+          "amount": "NTE $1,488,784 for Option Year Two",
+          "period_start": "2022-08-14",
+          "period_end": "2023-08-13",
+          "purpose": "Modification No. M0009 to exercise Option Year Two; Health Management Associates, Inc. to continue individualized technical assistance and training/coaching for Medicaid providers on integrating physical and behavioral health (whole person care)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/49703/Introduction/CA24-0538-Introduction.pdf?Id=139982",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not printed on page 1"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO684601",
@@ -507,7 +925,25 @@
           "title": "Proposed contact with Washington Humane Society dba Humane Rescue Alliance",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0403"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0055",
+          "contract_numbers": [
+            "CW104540"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP); animal care/control services (DC Health program, not named on page read)",
+          "amount": "$3,441,342",
+          "period_start": "2023-04-01",
+          "period_end": "2023-09-30",
+          "purpose": "Sole source contract for Washington Humane Society dba Humane Rescue Alliance to continue operating the District animal care facility and provide comprehensive animal control and animal disease prevention services",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/52391/Introduction/CA25-0055-Introduction.pdf?Id=156722",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not printed on page 1"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO678794-V4",
@@ -541,7 +977,25 @@
           "title": "Proposed contract with Microsoft Corporation",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0740"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0112",
+          "contract_numbers": [
+            "CW97670"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP)",
+          "amount": "NTE $10,000,000 for Option Year One",
+          "period_start": "2023-05-03",
+          "period_end": "2024-05-02",
+          "purpose": "Modification No. M0003 to exercise Option Year One; Microsoft Corporation to continue providing professional services supporting Microsoft platforms",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/52603/Introduction/CA25-0112-Introduction.pdf?Id=158391",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not named on page 1"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO691265",
@@ -575,7 +1029,39 @@
           "title": "Proposed contract with WKM Solutions, LLC",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0862"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0303",
+          "contract_numbers": [
+            "DCAM-22-CS-RFQ-0016(H)"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "Aggregate NTE $10,000,000 for the base year and each option year",
+          "period_start": "not stated (one base year)",
+          "period_end": "not stated; one base year plus four one-year options",
+          "purpose": "IDIQ contract for WKM Solutions, Inc. to provide maintenance and repair services projects for DC Public Schools and Department of Parks and Recreation facilities via task orders at District government facilities",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53399/Introduction/CA25-0303-Introduction.pdf?Id=164983",
+          "pdf_page": 1,
+          "note": "PDF internal title reads CFSA ($50,000) F1.pdf (apparently a reused file name); letter says Department of Recreation facilities"
+        },
+        {
+          "number": "CA25-0423",
+          "contract_numbers": [
+            "DCAM-21-NC-RFQ-0002H"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $5,000,000 for Option Year Two",
+          "period_start": "2023-10-01",
+          "period_end": "2024-09-30",
+          "purpose": "Modification No. M02 to exercise Option Year Two; WKM Solutions, LLC to continue interior and exterior general maintenance and repair services for concentrated work order reduction efforts (emergency response, routine, preventive maintenance and project-driven work)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53814/Introduction/CA25-0423-Introduction.pdf?Id=175160",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO694951",
@@ -591,7 +1077,10 @@
           "title": "Proposed contract with Liberty Healthcare Corporation",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0558"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO691907-V2",
@@ -613,7 +1102,10 @@
           "title": "Proposed contract with Merative US L.P",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0832"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO695373",
@@ -671,7 +1163,68 @@
           "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0990"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA24-0725",
+          "contract_numbers": [
+            "AGR-22-30000009"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $2,300,000",
+          "period_start": "date of award",
+          "period_end": "2023-09-30",
+          "purpose": "New contract for Security Assurance Management, Inc. to provide professional security services at the Walter E. Washington Convention Center daily and at Carnegie Library as needed for special events",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/51632/Introduction/CA24-0725-Introduction.pdf?Id=149384",
+          "pdf_page": 1,
+          "note": "From Events DC transmittal letter (Interim CEO Samuel R. Thomas, Jr.)"
+        },
+        {
+          "number": "CA25-0085",
+          "contract_numbers": [
+            "DCAM-17-NC-0007"
+          ],
+          "agency": "Department of General Services (DGS), Protective Services Division",
+          "amount": "NTE $50,000,000 for Option Year Five",
+          "period_start": "2023-04-11",
+          "period_end": "2024-04-10",
+          "purpose": "Modification No. 15 to exercise Option Year Five; Security Assurance Management, Inc. to continue armed and unarmed security guard services at Sector 1 and 3 District owned and leased facilities",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/52511/Introduction/CA25-0085-Introduction.pdf?Id=157795",
+          "pdf_page": 1,
+          "note": "Same contract as CA24-0060 and CA24-0446"
+        },
+        {
+          "number": "CA25-0321",
+          "contract_numbers": [
+            "AGR-22-30000044",
+            "AGR-22-30000009"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $2,400,000.00 for Option Year One",
+          "period_start": "2023-10-01",
+          "period_end": "2024-09-30",
+          "purpose": "Option Year One of Security Assurance Management, Inc. security services contract for Events DC (underlying contract AGR-22-30000009 approved as CA24-0725)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53440/Introduction/CA25-0321-Introduction.pdf?Id=165361",
+          "pdf_page": 2,
+          "note": "ANOMALY: page 1 cover letter (Angie M. Gates, July 3, 2023) is for a different contract: AGR-190110001916 with Siemens Industry, Inc., Option Year Four, switchgear maintenance at Convention Center and Entertainment and Sports Arena, NTE $1,385,800, 10/1/2023-9/30/2024. Page 2 summary is for SAM: contract number printed AGR-22-30000044 while section (B) cites underlying AGR-22-30000009 (CA24-0725)."
+        },
+        {
+          "number": "CA25-0413",
+          "contract_numbers": [
+            "GAGA-2022-C-0048"
+          ],
+          "agency": "District of Columbia Public Schools (DCPS)",
+          "amount": "NTE $28,817,851.09 for Option Year Two",
+          "period_start": "2023-10-01",
+          "period_end": "2024-09-30",
+          "purpose": "Modification No. 06 to exercise Option Year Two; Security Assurance Management Inc. to continue providing security services to DC Public Schools",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53804/Introduction/CA25-0413-Introduction.pdf?Id=175130",
+          "pdf_page": 1,
+          "note": "Letter dated September 15, 2023; DCPS procurement contact named"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO698245",
@@ -693,7 +1246,10 @@
           "title": "Proposed Multiyear with Globe Manufacturing Company, LLC to Contract No. CW117729",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-1110"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO703977",
@@ -715,7 +1271,25 @@
           "title": "Proposed contract with Excel Tree Expert Co., Inc. to Contract No. DCKA-2024-C-0038",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-1114"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0642",
+          "contract_numbers": [
+            "DCKA-2024-C-0038"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) for District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $3,114,242.50",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-28",
+          "purpose": "Definitive contract for Excel Tree Expert Company, Inc. to provide tree removal services in the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/54991/Introduction/CA25-0642-Introduction.pdf?Id=186917",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; agency inferred from DCKA prefix; period started before submission"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO703978",
@@ -743,7 +1317,25 @@
           "title": "Proposed Contract with Tree Services, Inc. TIA Adirondack Tree Experts to Contract No. DCKA-2024-C-0114",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0020"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0632",
+          "contract_numbers": [
+            "DCKA-2024-C-0025"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP) for District Department of Transportation (DCKA prefix = DDOT)",
+          "amount": "NTE $3,086,000",
+          "period_start": "2024-01-23",
+          "period_end": "2025-01-22",
+          "purpose": "Definitive contract for Tree Services, Inc. to provide tree removal services at various sites throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/54951/Introduction/CA25-0632-Introduction.pdf?Id=186388",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; agency inferred from DCKA prefix; period started before submission"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO705587",
@@ -783,7 +1375,39 @@
           "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW123208",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0071"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0110",
+          "contract_numbers": [
+            "CW99488"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP)",
+          "amount": "Option Year One: minimum $1,000,000, maximum $7,500,000",
+          "period_start": "2023-05-16",
+          "period_end": "2024-05-15",
+          "purpose": "Modification No. M0002 to exercise Option Year One; Carahsoft Technology Corporation to continue providing SAP cloud configuration services and cloud software licenses",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/52601/Introduction/CA25-0110-Introduction.pdf?Id=158385",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not named on page 1"
+        },
+        {
+          "number": "CA25-0329",
+          "contract_numbers": [
+            "CW83888"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP); health licensing/disease surveillance uses suggest DC Health (not named on page read)",
+          "amount": "NTE $1,602,000 for Option Year Three",
+          "period_start": "2023-07-09",
+          "period_end": "2024-07-08",
+          "purpose": "Modification No. M0014 to exercise Option Year Three; Carahsoft Technology Corporation to continue providing Salesforce licenses for a cloud CRM and application platform supporting healthcare professional licensing, disease surveillance, restaurant and food truck licensing, and grant management",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53449/Introduction/CA25-0329-Introduction.pdf?Id=165436",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; referred to Committee on Health; using agency not printed on page 1"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO707199",
@@ -799,7 +1423,10 @@
           "title": "Proposed Contract with First Choice Construction, Inc. to Contract No. DCAM-22-CS-RFQ-0016D",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-1109"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO701918-V2",
@@ -815,7 +1442,10 @@
           "title": "Proposed Contract with Vector Fleet Management, LLC to Contract No. CW120680",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-1102"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO702988-V2",
@@ -867,7 +1497,81 @@
           "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0331"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0413",
+          "contract_numbers": [
+            "GAGA-2022-C-0048"
+          ],
+          "agency": "District of Columbia Public Schools (DCPS)",
+          "amount": "NTE $28,817,851.09 for Option Year Two",
+          "period_start": "2023-10-01",
+          "period_end": "2024-09-30",
+          "purpose": "Modification No. 06 to exercise Option Year Two; Security Assurance Management Inc. to continue providing security services to DC Public Schools",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53804/Introduction/CA25-0413-Introduction.pdf?Id=175130",
+          "pdf_page": 1,
+          "note": "Letter dated September 15, 2023; DCPS procurement contact named"
+        },
+        {
+          "number": "CA25-0872",
+          "contract_numbers": [
+            "GAGA-2022-C-0048"
+          ],
+          "agency": "District of Columbia Public Schools (DCPS)",
+          "amount": "$26,316,256.86 for Option Year Three",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Modification No. 07 to exercise Option Year Three; Security Assurance Management Inc. to continue providing security services to DC Public Schools",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55743/Introduction/CA25-0872-Introduction.pdf?Id=193191",
+          "pdf_page": 1,
+          "note": "Same contract as CA25-0413 (Option Year Two, $28,817,851.09)"
+        },
+        {
+          "number": "CA25-0887",
+          "contract_numbers": [
+            "DCAM-24-NC-SS-0004"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $25,000,000.00",
+          "period_start": "2024-07-15",
+          "period_end": "2025-07-14",
+          "purpose": "Contract (SS = sole source per number) for Security Assurance Management, Inc. to provide security guard services at Asset Classes C (Public Safety and Justice), D (Human Support Services) and E (Government Operations) facilities throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55813/Introduction/CA25-0887-Introduction.pdf?Id=193850",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; sole-source status inferred from SS in contract number, not stated on page 1"
+        },
+        {
+          "number": "CA25-0895",
+          "contract_numbers": [
+            "DCAM-24-NC-RFP-0023D"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $50,000,000",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Contract for Security Assurance Management, Inc. to provide security guard services at Asset Class D (Human Support Services) facilities throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55821/Introduction/CA25-0895-Introduction.pdf?Id=193933",
+          "pdf_page": 1,
+          "note": "Follows sole-source DCAM-24-NC-SS-0004 (CA25-0887) which also covered Asset Class D through 7/14/2025; periods overlap 10/1/2024-7/14/2025"
+        },
+        {
+          "number": "CA25-0990",
+          "contract_numbers": [
+            "AGR-23-30000044"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $3,042,700.00 for Option Year Two",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Exercise of Option Year Two; Security Assurance Management, Inc. to provide security services daily at the Walter E. Washington Convention Center and as needed at Carnegie Library for special events",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/56081/Introduction/CA25-0990-Introduction.pdf?Id=196696",
+          "pdf_page": 1,
+          "note": "Contract number here is AGR-23-30000044; CA25-0321 summary printed AGR-22-30000044 and CA24-0725 base was AGR-22-30000009 for the same SAM/Events DC services, so numbering is inconsistent across filings"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO709385-V2",
@@ -889,7 +1593,39 @@
           "title": "Proposed contract with U Street Parking, Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA25-0864"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0640",
+          "contract_numbers": [
+            "DCAM-23-NC-RFP-0005B"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $10,000,000",
+          "period_start": "2024-04-01",
+          "period_end": "2024-09-30",
+          "purpose": "Contract for U Street Parking, Inc. to provide security guard services (management, tools, supplies, equipment, storage, vehicles and labor) at Public Education facilities throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/54989/Introduction/CA25-0640-Introduction.pdf?Id=186911",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; 302-page filing"
+        },
+        {
+          "number": "CA25-0864",
+          "contract_numbers": [
+            "DCAM-23-NC-RFP-0005B"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $10,000,000 for Option Year One",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Modification No. M01 to exercise Option Year One; U Street Parking, Inc. to continue security guard services at public education facilities throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55732/Introduction/CA25-0864-Introduction.pdf?Id=193078",
+          "pdf_page": 1,
+          "note": "Same contract as CA25-0640 (base period 4/1/2024-9/30/2024, $10M)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO706248-V2",
@@ -941,7 +1677,81 @@
           "title": "Proposed contract with Events DC and Security Assurance Management, Inc. for contract AGR-23-30000044",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0331"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0413",
+          "contract_numbers": [
+            "GAGA-2022-C-0048"
+          ],
+          "agency": "District of Columbia Public Schools (DCPS)",
+          "amount": "NTE $28,817,851.09 for Option Year Two",
+          "period_start": "2023-10-01",
+          "period_end": "2024-09-30",
+          "purpose": "Modification No. 06 to exercise Option Year Two; Security Assurance Management Inc. to continue providing security services to DC Public Schools",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/53804/Introduction/CA25-0413-Introduction.pdf?Id=175130",
+          "pdf_page": 1,
+          "note": "Letter dated September 15, 2023; DCPS procurement contact named"
+        },
+        {
+          "number": "CA25-0872",
+          "contract_numbers": [
+            "GAGA-2022-C-0048"
+          ],
+          "agency": "District of Columbia Public Schools (DCPS)",
+          "amount": "$26,316,256.86 for Option Year Three",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Modification No. 07 to exercise Option Year Three; Security Assurance Management Inc. to continue providing security services to DC Public Schools",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55743/Introduction/CA25-0872-Introduction.pdf?Id=193191",
+          "pdf_page": 1,
+          "note": "Same contract as CA25-0413 (Option Year Two, $28,817,851.09)"
+        },
+        {
+          "number": "CA25-0887",
+          "contract_numbers": [
+            "DCAM-24-NC-SS-0004"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $25,000,000.00",
+          "period_start": "2024-07-15",
+          "period_end": "2025-07-14",
+          "purpose": "Contract (SS = sole source per number) for Security Assurance Management, Inc. to provide security guard services at Asset Classes C (Public Safety and Justice), D (Human Support Services) and E (Government Operations) facilities throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55813/Introduction/CA25-0887-Introduction.pdf?Id=193850",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; sole-source status inferred from SS in contract number, not stated on page 1"
+        },
+        {
+          "number": "CA25-0895",
+          "contract_numbers": [
+            "DCAM-24-NC-RFP-0023D"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $50,000,000",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Contract for Security Assurance Management, Inc. to provide security guard services at Asset Class D (Human Support Services) facilities throughout the District",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55821/Introduction/CA25-0895-Introduction.pdf?Id=193933",
+          "pdf_page": 1,
+          "note": "Follows sole-source DCAM-24-NC-SS-0004 (CA25-0887) which also covered Asset Class D through 7/14/2025; periods overlap 10/1/2024-7/14/2025"
+        },
+        {
+          "number": "CA25-0990",
+          "contract_numbers": [
+            "AGR-23-30000044"
+          ],
+          "agency": "Events DC (Washington Convention and Sports Authority)",
+          "amount": "NTE $3,042,700.00 for Option Year Two",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Exercise of Option Year Two; Security Assurance Management, Inc. to provide security services daily at the Walter E. Washington Convention Center and as needed at Carnegie Library for special events",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/56081/Introduction/CA25-0990-Introduction.pdf?Id=196696",
+          "pdf_page": 1,
+          "note": "Contract number here is AGR-23-30000044; CA25-0321 summary printed AGR-22-30000044 and CA24-0725 base was AGR-22-30000009 for the same SAM/Events DC services, so numbering is inconsistent across filings"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO704340-V5",
@@ -975,7 +1785,39 @@
           "title": "Proposed Contract with vTech Solution, Inc. to Contract No. CW96215",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0183"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA25-0679",
+          "contract_numbers": [
+            "CW100985"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP)",
+          "amount": "NTE $10,000,000 for Option Year One",
+          "period_start": "2024-05-31",
+          "period_end": "2025-05-30",
+          "purpose": "Modification No. M0003 to exercise Option Year One; vTech Solution, Inc. to continue providing temporary support services",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55177/Introduction/CA25-0679-Introduction.pdf?Id=188433",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not named on page 1"
+        },
+        {
+          "number": "CA25-0696",
+          "contract_numbers": [
+            "CW96215"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP)",
+          "amount": "NTE $10,000,000 for Option Year Two",
+          "period_start": "2024-06-21",
+          "period_end": "2025-06-20",
+          "purpose": "Modification No. M0006 to exercise Option Year Two; vTech Solution, Inc. to continue providing information technology equipment and software",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55232/Introduction/CA25-0696-Introduction.pdf?Id=188906",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; different vTech contract from CA25-0679 (CW100985)"
+        }
+      ],
+      "matched_filings": []
     },
     {
       "po": "PO692314-V2",
@@ -1003,7 +1845,42 @@
           "title": "Proposed Contract with Winmar, Inc. to Contract No. DCAM-24-CS-IFB-0014",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0152"
         }
-      ]
+      ],
+      "verdict": "same contract: the filing folds in the $990,000 letter contract",
+      "filings_read": [
+        {
+          "number": "CA25-0571",
+          "contract_numbers": [
+            "DCAM-22-CS-IFB-0009"
+          ],
+          "agency": "Department of General Services (DGS), for Department of Youth Rehabilitation Services (DYRS)",
+          "amount": "NTE $1,151,040 (including existing letter contract amount of $990,000)",
+          "period_start": "2023-08-09",
+          "period_end": "2024-06-28",
+          "purpose": "Definitized contract for Winmar, Inc. to replace the roof and provide other upgrades at the DYRS Youth Services Center",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/54502/Introduction/CA25-0571-Introduction.pdf?Id=182431",
+          "pdf_page": 1,
+          "note": "Work began under a $990,000 letter contract before Council submission"
+        },
+        {
+          "number": "CA25-0586",
+          "contract_numbers": [
+            "DCAM-23-CS-IFB-0003"
+          ],
+          "agency": "Department of General Services (DGS), for Department of Youth Rehabilitation Services (DYRS)",
+          "amount": "$1,471,553.00 aggregate ($990,000 letter contract plus $481,553 proposed increase)",
+          "period_start": "2023-09-07",
+          "period_end": "2024-06-28",
+          "purpose": "Definitized fixed-price construction contract for Winmar, Inc. to replace flat roof areas and provide other upgrades to Buildings A, B and C of the DYRS New Beginnings facility",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/54645/Introduction/CA25-0586-Introduction.pdf?Id=183821",
+          "pdf_page": 2,
+          "note": "End date is substantial completion; final completion due within 90 days after"
+        }
+      ],
+      "matched_filings": [
+        "CA25-0571"
+      ],
+      "verdict_note": "CA25-0571 (introduced 21 December 2023) covers DCAM-22-CS-IFB-0009 for the DYRS Youth Services Center roof, NTE $1,151,040 including the existing $990,000 letter contract. The order's date of 8 October 2024 is its version-2 date; the order's amount equals that letter contract."
     },
     {
       "po": "PO720672",
@@ -1055,6 +1932,68 @@
           "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-22-CS-RFQ-0016S",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0497"
         }
+      ],
+      "verdict": "same contract number",
+      "filings_read": [
+        {
+          "number": "CA25-0827",
+          "contract_numbers": [
+            "DCAM-20-NC-RFP-0013-A4"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $14,000,000 for Option Year Four",
+          "period_start": "2024-06-26",
+          "period_end": "2025-06-25",
+          "purpose": "Modification No. 07 to exercise Option Year Four; Blue Skye Construction, LLC to continue HVAC system repairs and general maintenance and repair services for project-driven work (emergency response, routine and preventive maintenance)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55679/Introduction/CA25-0827-Introduction.pdf?Id=192587",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter"
+        },
+        {
+          "number": "CA25-0933",
+          "contract_numbers": [
+            "DCAM-21-NC-RFQ-0002R"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $5,000,000 for Option Year Three",
+          "period_start": "2024-10-01",
+          "period_end": "2025-09-30",
+          "purpose": "Modification No. M03 to exercise Option Year Three; Blue Skye Construction to continue interior and exterior general maintenance and repair services for concentrated work order reduction efforts (emergency, routine, preventive, project-driven)",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/55875/Introduction/CA25-0933-Introduction.pdf?Id=194641",
+          "pdf_page": 1,
+          "note": "Same base solicitation (DCAM-21-NC-RFQ-0002) as WKM Solutions award DCAM-21-NC-RFQ-0002H (CA25-0423); letter calls vendor Blue Skye Construction, Inc"
+        },
+        {
+          "number": "CA25-1055",
+          "contract_numbers": [
+            "DCAM-20-CS-RFQ-0001S"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $5,000,000 for Option Year Four",
+          "period_start": "2024-12-21",
+          "period_end": "2025-12-20",
+          "purpose": "Modification No. 5 to exercise Option Year Four; Blue Skye Construction, LLC to continue on-call construction, repair and replacement services at schools, parks, recreation facilities, municipal buildings, fire and police stations, short-term family housing units and other public locations",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/56402/Introduction/CA25-1055-Introduction.pdf?Id=199649",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter"
+        },
+        {
+          "number": "CA25-1089",
+          "contract_numbers": [
+            "DCAM-22-CS-RFQ-0016S"
+          ],
+          "agency": "Department of General Services (DGS)",
+          "amount": "NTE $10,000,000 for Option Year One",
+          "period_start": "2024-12-12",
+          "period_end": "2025-12-11",
+          "purpose": "Modification No. 1 to exercise Option Year One; Blue Skye Construction, LLC to continue Maintenance & Repairs of Government Facilities (MRGF) services at schools, parks, recreation facilities, municipal buildings, fire and police stations, short-term family housing units and other public locations",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/56545/Introduction/CA25-1089-Introduction.pdf?Id=201107",
+          "pdf_page": 1,
+          "note": "Same solicitation (DCAM-22-CS-RFQ-0016) as WKM Solutions award DCAM-22-CS-RFQ-0016(H) (CA25-0303)"
+        }
+      ],
+      "matched_filings": [
+        "CA25-1055"
       ]
     },
     {
@@ -1071,7 +2010,10 @@
           "title": "Proposed Contract to Human Care Agreement No. CW121802 with PurFoods, LLC dba Mom’s Meals",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-0797"
         }
-      ]
+      ],
+      "verdict": "no same-vendor filing between 400 days before and 60 days after the order",
+      "filings_read": [],
+      "matched_filings": []
     },
     {
       "po": "PO735357",
@@ -1099,11 +2041,43 @@
           "title": "Proposed Contract No. CW120023 with Advanced Network Consulting Inc.",
           "url": "https://lims.dccouncil.gov/Legislation/CA26-1001"
         }
-      ]
+      ],
+      "verdict": "different contract with the same vendor",
+      "filings_read": [
+        {
+          "number": "CA26-0565",
+          "contract_numbers": [
+            "CW120023"
+          ],
+          "agency": "Office of Contracting and Procurement (OCP)",
+          "amount": "NTE $10,000,000 for Option Year One",
+          "period_start": "2026-01-13",
+          "period_end": "2027-01-12",
+          "purpose": "Modification No. M0003 to exercise Option Year One; Advanced Network Consulting, Inc. to continue providing information technology equipment and software",
+          "source_url": "https://lims.dccouncil.gov/downloads/LIMS/61011/Introduction/CA26-0565-Introduction.pdf?Id=229774",
+          "pdf_page": 1,
+          "note": "From Mayor transmittal letter; using agency not named on page 1"
+        }
+      ],
+      "matched_filings": []
     }
   ],
   "sources": {
     "page_data": "docs/data/dc-million-line.json",
     "council_catalog": "docs/data/dc-council-contract-history.json"
-  }
+  },
+  "filing_read_method": "On 2026-12-19 the contract summary in each candidate filing's Introduction PDF (transmittal letter or summary page) was read in a browser for every same-vendor filing introduced between 400 days before and 60 days after the order: 42 filings. Contract numbers were copied as printed. Where the page does not name the using agency, the agency field is left as printed or marked as inferred in the note.",
+  "verdict_counts": {
+    "different contract with the same vendor": 26,
+    "no same-vendor filing between 400 days before and 60 days after the order": 10,
+    "same contract: the filing folds in the $990,000 letter contract": 1,
+    "same contract number": 1
+  },
+  "finding": "Reading the filings settles most of the candidate links the other way. Of the 38 orders, two match a Council filing: Blue Skye Construction (PO720672) cites DCAM-20-CS-RFQ-0001S, whose option year went to the Council as CA25-1055; and Winmar (PO692314-V2, $990,000) was a letter contract that CA25-0571 later folded into a $1,151,040 definitized contract for the DYRS Youth Services Center roof, the route the $1 million page describes. For 26 orders the same-vendor filings cover other contracts, and 10 have none in the window. So the same-vendor filings mostly do not change the page's 'no record found' result.",
+  "anomalies": [
+    "CA25-0321: page 1 of the Introduction PDF is a cover letter for a different contract (Siemens Industry, AGR-190110001916, switchgear maintenance, $1,385,800); page 2 is the Security Assurance Management summary (AGR-22-30000044, option year 1, $2.4m, 1 October 2023 to 30 September 2024).",
+    "Security Assurance Management's Events DC contract is numbered AGR-22-30000009 in CA24-0725, AGR-22-30000044 (citing base AGR-22-30000009) in CA25-0321, and AGR-23-30000044 in CA25-0990.",
+    "CA24-0342 prints the letter-contract amount as $565,240.28 in the letter and table and $565,204.28 in the summary line.",
+    "CA25-0887 and CA25-0895 both cover Security Assurance Management guards at human-support-services facilities and overlap from 1 October 2024 to 14 July 2025, with a combined not-to-exceed of $75m."
+  ]
 }
