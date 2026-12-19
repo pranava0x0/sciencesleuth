@@ -18,6 +18,9 @@
   "dcps_year_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
   "abc_dcps_category_2500": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E+2500+THEN+%27over2500%27+ELSE+%27upto2500%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
   "abc_pass_dcps": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27GA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
+  "dcps_same_day_sellers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=VENDOR_NAME&f=json",
+  "limit_shift": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-29%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+10000&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_DATE+%3C+DATE+%272025-10-29%27+THEN+%27before%27+ELSE+%27after%27+END%2CCASE+WHEN+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+THEN+%27dcps%27+ELSE+%27other%27+END%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+4800+THEN+%27base5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9000+AND+TRANSACTION_AMOUNT+%3C+9800+THEN+%27base10%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9900+AND+TRANSACTION_AMOUNT+%3C+10000+THEN+%27near10%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+  "abc_2026": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
   "abc_same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=AGENCY%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22mx%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=TRANSACTION_DATE&f=json"
  },
  "citywide": {
@@ -1548,8 +1551,72 @@
    "near": 147,
    "near_share": 0.234,
    "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
-   "flagged_purchase_order_groups": 7
+   "flagged_purchase_order_groups": 7,
+   "same_day_days": 123,
+   "same_day_per_100_charges": 19.6
   },
+  "same_day_by_seller": [
+   {
+    "seller": "Metropolitan (3 card names)",
+    "days": 196,
+    "charges": 1646,
+    "per_100": 11.9
+   },
+   {
+    "seller": "Precision Capital",
+    "days": 132,
+    "charges": 1141,
+    "per_100": 11.6
+   },
+   {
+    "seller": "ABC Technical Solution…",
+    "days": 123,
+    "charges": 629,
+    "per_100": 19.6
+   },
+   {
+    "seller": "Total Office Products (2)",
+    "days": 95,
+    "charges": 902,
+    "per_100": 10.5
+   },
+   {
+    "seller": "U.S. Office Solutions",
+    "days": 86,
+    "charges": 975,
+    "per_100": 8.8
+   },
+   {
+    "seller": "ABC Supply",
+    "days": 60,
+    "charges": 359,
+    "per_100": 16.7
+   },
+   {
+    "seller": "Bluebay Office",
+    "days": 58,
+    "charges": 676,
+    "per_100": 8.6
+   },
+   {
+    "seller": "General Merchandis…",
+    "days": 35,
+    "charges": 383,
+    "per_100": 9.1
+   },
+   {
+    "seller": "Laser Art",
+    "days": 28,
+    "charges": 456,
+    "per_100": 6.1
+   },
+   {
+    "seller": "Briscoe & Woods Se…",
+    "days": 4,
+    "charges": 151,
+    "per_100": 2.6
+   }
+  ],
   "others_min": 0.032,
   "others_max": 0.103,
   "rows": [
@@ -1560,7 +1627,9 @@
     "near": 147,
     "near_share": 0.234,
     "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
-    "flagged_purchase_order_groups": 7
+    "flagged_purchase_order_groups": 7,
+    "same_day_days": 123,
+    "same_day_per_100_charges": 19.6
    },
    {
     "merchant": "ABC SUPPLY",
@@ -1569,7 +1638,9 @@
     "near": 37,
     "near_share": 0.103,
     "purchase_order_name": null,
-    "flagged_purchase_order_groups": 0
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 60,
+    "same_day_per_100_charges": 16.7
    },
    {
     "merchant": "IN *BRISCOE & WOODS SE",
@@ -1578,7 +1649,9 @@
     "near": 15,
     "near_share": 0.099,
     "purchase_order_name": null,
-    "flagged_purchase_order_groups": 0
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 4,
+    "same_day_per_100_charges": 2.6
    },
    {
     "merchant": "TOTAL OFFICE PRODUCTS",
@@ -1587,7 +1660,9 @@
     "near": 12,
     "near_share": 0.083,
     "purchase_order_name": "TOTAL OFFICE PRODUCTS INC",
-    "flagged_purchase_order_groups": 3
+    "flagged_purchase_order_groups": 3,
+    "same_day_days": 17,
+    "same_day_per_100_charges": 11.8
    },
    {
     "merchant": "METROPOLITAN OFFICE PR",
@@ -1596,7 +1671,9 @@
     "near": 3,
     "near_share": 0.073,
     "purchase_order_name": "METROPOLITAN OFFICE PRODUCTS",
-    "flagged_purchase_order_groups": 12
+    "flagged_purchase_order_groups": 12,
+    "same_day_days": 7,
+    "same_day_per_100_charges": 17.1
    },
    {
     "merchant": "IN *PRECISION CAPITAL",
@@ -1605,7 +1682,9 @@
     "near": 74,
     "near_share": 0.065,
     "purchase_order_name": "PRECISION CAPITAL PARTNERS, LLC",
-    "flagged_purchase_order_groups": 1
+    "flagged_purchase_order_groups": 1,
+    "same_day_days": 132,
+    "same_day_per_100_charges": 11.6
    },
    {
     "merchant": "BLUEBAY OFFICE INC",
@@ -1614,7 +1693,9 @@
     "near": 42,
     "near_share": 0.062,
     "purchase_order_name": "BLUEBAY OFFICE INC",
-    "flagged_purchase_order_groups": 1
+    "flagged_purchase_order_groups": 1,
+    "same_day_days": 58,
+    "same_day_per_100_charges": 8.6
    },
    {
     "merchant": "LASER ART INC",
@@ -1623,7 +1704,9 @@
     "near": 25,
     "near_share": 0.055,
     "purchase_order_name": "LASER ART INC",
-    "flagged_purchase_order_groups": 5
+    "flagged_purchase_order_groups": 5,
+    "same_day_days": 28,
+    "same_day_per_100_charges": 6.1
    },
    {
     "merchant": "IN *GENERAL MERCHANDIS",
@@ -1632,7 +1715,9 @@
     "near": 19,
     "near_share": 0.05,
     "purchase_order_name": null,
-    "flagged_purchase_order_groups": 0
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 35,
+    "same_day_per_100_charges": 9.1
    },
    {
     "merchant": "U.S. OFFICE SOLUTIONS",
@@ -1641,7 +1726,9 @@
     "near": 47,
     "near_share": 0.048,
     "purchase_order_name": "SKY LLC DBA/US OFFICE SOLUTIONS",
-    "flagged_purchase_order_groups": 6
+    "flagged_purchase_order_groups": 6,
+    "same_day_days": 86,
+    "same_day_per_100_charges": 8.8
    },
    {
     "merchant": "METROPOLITAN",
@@ -1650,7 +1737,9 @@
     "near": 51,
     "near_share": 0.046,
     "purchase_order_name": null,
-    "flagged_purchase_order_groups": 0
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 135,
+    "same_day_per_100_charges": 12.3
    },
    {
     "merchant": "TOTAL OFFICE PRODUCTS,",
@@ -1659,7 +1748,9 @@
     "near": 30,
     "near_share": 0.04,
     "purchase_order_name": "TOTAL OFFICE PRODUCTS INC",
-    "flagged_purchase_order_groups": 3
+    "flagged_purchase_order_groups": 3,
+    "same_day_days": 78,
+    "same_day_per_100_charges": 10.3
    },
    {
     "merchant": "METROPOLITAN OFFICE",
@@ -1668,7 +1759,9 @@
     "near": 16,
     "near_share": 0.032,
     "purchase_order_name": "METROPOLITAN OFFICE PRODUCTS",
-    "flagged_purchase_order_groups": 12
+    "flagged_purchase_order_groups": 12,
+    "same_day_days": 54,
+    "same_day_per_100_charges": 10.7
    }
   ],
   "by_year": [
@@ -2615,8 +2708,162 @@
    "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf",
    "finding": "No purchase-card finding was reported in the web reader's text, and its status table of prior findings did not list finding 2024-001.",
    "relevance": "Whether the 2024 card finding was closed is not stated in the text we could read; confirm against the PDF."
+  },
+  {
+   "id": "odca-fy26-pcard-audit",
+   "date": "2026-02-18",
+   "publisher": "OCP answers to the DC Council",
+   "title": "OCP FY25-26 Performance Oversight Pre-Hearing Questions and responses, question 23",
+   "url": "https://dccouncil.gov/wp-content/uploads/2026/02/OCP-FY25-26-Performance-Oversight-Pre-Hearing-Questions.pdf",
+   "finding": "Lists a fiscal 2026 DC Auditor audit of OCP's purchase card program as ongoing (page 15).",
+   "relevance": "A current audit of the citywide card program; whether it covers DCPS cards is not stated."
   }
  ],
+ "limit_shift": {
+  "split_date": "2025-10-29",
+  "split_reason": "Date of a reported citywide card-limit change from $5,000 to $10,000 cited in other research notes from OCP oversight material; not independently confirmed.",
+  "periods": {
+   "before": [
+    "2024-10-29",
+    "2025-10-28"
+   ],
+   "after": [
+    "2025-10-29",
+    "2026-11-30"
+   ]
+  },
+  "bands": {
+   "base5": "$4,000-$4,799.99 (eight $100 ranges)",
+   "near5": "$4,900-$4,999.99",
+   "base10": "$9,000-$9,799.99 (eight $100 ranges)",
+   "near10": "$9,900-$9,999.99"
+  },
+  "rows": [
+   {
+    "period": "before",
+    "group": "other",
+    "band": "base5",
+    "count": 317
+   },
+   {
+    "period": "before",
+    "group": "other",
+    "band": "near5",
+    "count": 156
+   },
+   {
+    "period": "before",
+    "group": "other",
+    "band": "base10",
+    "count": 10
+   },
+   {
+    "period": "before",
+    "group": "other",
+    "band": "near10",
+    "count": 12
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "base5",
+    "count": 200
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "near5",
+    "count": 231
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "base10",
+    "count": 3
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "near10",
+    "count": 0
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "base5",
+    "count": 385
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "near5",
+    "count": 124
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "base10",
+    "count": 101
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "near10",
+    "count": 65
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "base5",
+    "count": 233
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "near5",
+    "count": 271
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "base10",
+    "count": 0
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "near10",
+    "count": 0
+   }
+  ],
+  "other_before": {
+   "near5_ratio": 3.9,
+   "near10": 12,
+   "over_9000": 22
+  },
+  "dcps_before": {
+   "near5_ratio": 9.2,
+   "near10": 0,
+   "over_9000": 3
+  },
+  "other_after": {
+   "near5_ratio": 2.6,
+   "near10": 65,
+   "over_9000": 166
+  },
+  "dcps_after": {
+   "near5_ratio": 9.3,
+   "near10": 0,
+   "over_9000": 0
+  }
+ },
+ "abc_dcps_2026": {
+  "charges": 251,
+  "total": 706073.08,
+  "near": 63,
+  "near_share": 0.251,
+  "last_date": "2026-11-23"
+ },
  "other_vendors": {
   "card_names_with_no_rows": [
    "%BAYNE%",
@@ -2686,6 +2933,7 @@
   "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
   "Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.",
   "Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.",
+  "Same-day counts per seller were tallied from a grouped server response; ABC Technical Solution's tally matches a separate query.",
   "Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.",
   "Dates are the layer's transaction dates. The layer is refreshed monthly and may revise earlier rows."
  ],
@@ -2694,7 +2942,8 @@
   "Invoices or quotes showing whether each group was one requirement",
   "DCPS purchase-card reviews or exception approvals for these merchants",
   "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is",
-  "Receipts showing whether the card charges above $2,500 bought goods or services"
+  "Receipts showing whether the card charges above $2,500 bought goods or services",
+  "The signed OCP policy that changed citywide card limits in October 2025, and the scope of the DC Auditor's current card audit"
  ],
  "reproduce": "python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)"
 }

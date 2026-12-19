@@ -53,6 +53,8 @@ COMPARE = {
     'IN *BRISCOE & WOODS SE': None,
 }
 COMPARE_NAMES = list(COMPARE)
+LIMIT_BANDS = ("CASE WHEN TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 4800 THEN 'base5' WHEN TRANSACTION_AMOUNT >= 4900 AND TRANSACTION_AMOUNT < 5000 THEN 'near5' "
+               "WHEN TRANSACTION_AMOUNT >= 9000 AND TRANSACTION_AMOUNT < 9800 THEN 'base10' WHEN TRANSACTION_AMOUNT >= 9900 AND TRANSACTION_AMOUNT < 10000 THEN 'near10' ELSE 'x' END")
 COUNT = ('count', 'OBJECTID', 'n')
 TOTAL = ('sum', 'TRANSACTION_AMOUNT', 'total')
 QUERIES = {
@@ -65,6 +67,10 @@ QUERIES = {
     'dcps_year_near': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0", groupByFieldsForStatistics='EXTRACT(YEAR FROM TRANSACTION_DATE),' + NEAR, outStatistics=stats(COUNT, TOTAL)),
     'abc_dcps_category_2500': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics="MCC_DESCRIPTION,CASE WHEN TRANSACTION_AMOUNT > 2500 THEN 'over2500' ELSE 'upto2500' END", outStatistics=stats(COUNT, TOTAL)),
     'abc_pass_dcps': dict(layer=PASS_LAYER, where="SUPPLIER LIKE 'ABC TECHNICAL%' AND AGENCYCODE = 'GA0' AND ORDEREDDATE >= TIMESTAMP '2022-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 00:00:00'", groupByFieldsForStatistics='PONUMBER,CONTRACTNUMBER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'ordered'}]), orderByFields='ordered'),
+    'dcps_same_day_sellers': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME IN (" + ','.join("'" + n.replace("'", "''") + "'" for n in COMPARE_NAMES) + ')', groupByFieldsForStatistics='VENDOR_NAME,TRANSACTION_DATE', outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='VENDOR_NAME'),
+    'limit_shift': dict(where="TRANSACTION_DATE >= DATE '2024-10-29' AND TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 10000",
+                        groupByFieldsForStatistics="CASE WHEN TRANSACTION_DATE < DATE '2025-10-29' THEN 'before' ELSE 'after' END," + f"CASE WHEN AGENCY = '{DCPS}' THEN 'dcps' ELSE 'other' END," + LIMIT_BANDS, outStatistics=stats(COUNT)),
+    'abc_2026': dict(where=f"TRANSACTION_DATE >= DATE '2026-01-01' AND TRANSACTION_AMOUNT > 0 AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_DATE', 'last'))),
     'abc_same_day': dict(where=YEARS + " AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics='AGENCY,TRANSACTION_DATE', outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_AMOUNT', 'mx')), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='TRANSACTION_DATE'),
 }
 
@@ -110,6 +116,15 @@ def fetch():
     write(EVID / 'dcps-year-near.json', dict(common, query_id='dcps_year_near', rows=year_near(get('dcps_year_near'))))
     write(EVID / 'abc-dcps-category-2500.json', dict(common, query_id='abc_dcps_category_2500', rows=[dict(category=vals(r)[0], over_2500=vals(r)[1] == 'over2500', count=r['N'], total=round(r['TOTAL'], 2)) for r in get('abc_dcps_category_2500')]))
     write(EVID / 'abc-pass-dcps.json', dict(common, layer=PASS_LAYER, query_id='abc_pass_dcps', rows=[dict(po=r['PONUMBER'], contract=r['CONTRACTNUMBER'], amount=r['AMT'], ordered_ms=r['ORDERED']) for r in get('abc_pass_dcps')]))
+    tally = {n: 0 for n in COMPARE_NAMES}
+    for r in get('dcps_same_day_sellers'):
+        tally[r['VENDOR_NAME']] += 1
+    write(EVID / 'dcps-same-day-sellers.json', dict(common, query_id='dcps_same_day_sellers', rule='Positive DCPS charges, 2022-2025: two or more charges with one seller on one day, each at or below $5,000, together above $5,000', rows=[dict(merchant=n, days=v) for n, v in tally.items()]))
+    got = {tuple(list(r.values())[:3]): r['N'] for r in get('limit_shift')}
+    old = load('limit-shift.json')
+    write(EVID / 'limit-shift.json', dict(old, **common, rows=[dict(period=p, group=g, band=b, count=got.get((p, g, b), 0)) for p in ('before', 'after') for g in ('other', 'dcps') for b in ('base5', 'near5', 'base10', 'near10')]))
+    a26 = get('abc_2026')
+    write(EVID / 'abc-2026.json', dict(common, query_id='abc_2026', rows=[dict(agency=DCPS, near=list(r.values())[0] == 'near', count=r['N'], total=round(r['TOTAL'], 2)) for r in a26], last_transaction_ms=max(r['LAST'] for r in a26)))
     write(EVID / 'abc-same-day.json', dict(common, query_id='abc_same_day', rows=[dict(agency=r['AGENCY'], transaction_date_ms=r['TRANSACTION_DATE'], count=r['N'], total=round(r['TOTAL'], 2), max_charge=r['MX']) for r in get('abc_same_day')]))
 
 
@@ -162,8 +177,18 @@ def ad_near_check(merch):
 
 def build():
     yb, bins, merch, abc, same = (load(n) for n in ['year-band.json', 'bins.json', 'near-limit-merchants.json', 'abc-by-agency-year.json', 'abc-same-day.json'])
-    share, dyear, cat, apass, hist = (load(n) for n in ['dcps-merchant-share.json', 'dcps-year-near.json', 'abc-dcps-category-2500.json', 'abc-pass-dcps.json', 'card-audit-history.json'])
-    retrieved = max(x['retrieved'] for x in (yb, bins, merch, abc, same, share, dyear, cat, apass, hist))
+    share, dyear, cat, apass, hist, sdays = (load(n) for n in ['dcps-merchant-share.json', 'dcps-year-near.json', 'abc-dcps-category-2500.json', 'abc-pass-dcps.json', 'card-audit-history.json', 'dcps-same-day-sellers.json'])
+    shift, a26 = load('limit-shift.json'), load('abc-2026.json')
+    retrieved = max(x['retrieved'] for x in (yb, bins, merch, abc, same, share, dyear, cat, apass, hist, sdays, shift, a26))
+    sh = {(r['period'], r['group'], r['band']): r['count'] for r in shift['rows']}
+    shift_out = dict(split_date=shift['split_date'], split_reason=shift['split_reason'], periods=shift['periods'], bands=shift['bands'], rows=shift['rows'])
+    for per in ('before', 'after'):
+        for grp in ('other', 'dcps'):
+            b5, b10 = sh[(per, grp, 'base5')] / 8, sh[(per, grp, 'base10')] / 8
+            shift_out[f'{grp}_{per}'] = dict(near5_ratio=round(sh[(per, grp, 'near5')] / b5, 1) if b5 else None, near10=sh[(per, grp, 'near10')],
+                                            over_9000=sh[(per, grp, 'base10')] + sh[(per, grp, 'near10')])
+    a26_near = sum(r['count'] for r in a26['rows'] if r['near']); a26_n = sum(r['count'] for r in a26['rows'])
+    abc_2026 = dict(charges=a26_n, total=round(sum(r['total'] for r in a26['rows']), 2), near=a26_near, near_share=round(a26_near / a26_n, 3), last_date=day(a26['last_transaction_ms']).isoformat())
 
     # Citywide context: how much card spending falls below PASS's stated $2,500 floor.
     by_year = {r['year']: r for r in yb['year_totals']}
@@ -214,19 +239,30 @@ def build():
     abc_pass = [g for g in pass_groups if g['vendor'] == 'ABC Technical Solutions']
 
     # DCPS sellers compared: share of each seller's DCPS charges that fall at $4,900-$4,999.99.
+    seller_days = {r['merchant']: r['days'] for r in sdays['rows']}
     comparison = []
     for r in share['rows']:
         n = r['near'] + r['other']
         po_name = COMPARE.get(r['merchant'])
         groups = [g for g in four['groups'] if po_name and g['vendor'] == po_name]
         comparison.append(dict(merchant=r['merchant'], charges=n, total=round(r['near_total'] + r['other_total'], 2), near=r['near'],
-                               near_share=round(r['near'] / n, 3), purchase_order_name=po_name, flagged_purchase_order_groups=len(groups)))
+                               near_share=round(r['near'] / n, 3), purchase_order_name=po_name, flagged_purchase_order_groups=len(groups),
+                               same_day_days=seller_days[r['merchant']], same_day_per_100_charges=round(100 * seller_days[r['merchant']] / n, 1)))
     comparison.sort(key=lambda r: -r['near_share'])
     abc_row = next(r for r in comparison if r['merchant'] == 'ABC TECHNICAL SOLUTION')
     others = [r for r in comparison if r['merchant'] != 'ABC TECHNICAL SOLUTION' and r['charges'] >= 150]
     dcps_near = sum(r['near'] for r in dyear['rows'])
     dcps_charges = sum(r['near'] + r['other'] for r in dyear['rows'])
     assert abc_row['near'] == ad_near_check(merch)
+    assert abc_row['same_day_days'] == days_n, 'seller tally and ABC same-day query disagree'
+    # One company can appear under several descriptors; combine the obvious ones for the same-day comparison.
+    families = {'Metropolitan (3 card names)': ['METROPOLITAN', 'METROPOLITAN OFFICE', 'METROPOLITAN OFFICE PR'], 'Total Office Products (2)': ['TOTAL OFFICE PRODUCTS,', 'TOTAL OFFICE PRODUCTS']}
+    by_name = {r['merchant']: r for r in comparison}
+    grouped = [dict(seller=k, days=sum(by_name[n]['same_day_days'] for n in v), charges=sum(by_name[n]['charges'] for n in v)) for k, v in families.items()]
+    grouped += [dict(seller=display_name(r['merchant']), days=r['same_day_days'], charges=r['charges']) for r in comparison if not any(r['merchant'] in v for v in families.values())]
+    for g in grouped:
+        g['per_100'] = round(100 * g['days'] / g['charges'], 1)
+    grouped.sort(key=lambda g: -g['days'])
 
     # What the same company sells to DCPS through purchase orders.
     po = apass['rows']
@@ -250,13 +286,14 @@ def build():
                  purchase_order_groups=abc_pass),
         dcps_comparison=dict(note='Share of each seller descriptor\'s positive DCPS charges, 2022-2025, from $4,900 to $4,999.99. Purchase-order names are matched by name only.',
                              dcps_near_limit_charges=dcps_near, dcps_charges=dcps_charges, dcps_share_of_citywide_near=round(dcps_near / peak['count'], 3),
-                             abc=abc_row, others_min=min(r['near_share'] for r in others), others_max=max(r['near_share'] for r in others), rows=comparison, by_year=dyear['rows']),
+                             abc=abc_row, same_day_by_seller=grouped, others_min=min(r['near_share'] for r in others), others_max=max(r['near_share'] for r in others), rows=comparison, by_year=dyear['rows']),
         abc_purchase_orders_dcps=dict(orders=len(po), total=round(po_total, 2), near_10k_orders=len(po_band), near_10k_total=round(sum(r['amount'] for r in po_band), 2),
                                       contract_c16077_orders=po_contract, rows=po,
                                       what_titles_describe='The 2022-2023 order titles read in the purchase-order layer mostly describe custodial and cleaning supplies for individual schools, with some IT equipment; the contract field most often reads C16077, which we have not identified.'),
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
+        limit_shift=shift_out, abc_dcps_2026=abc_2026,
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
             'The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.',
@@ -264,6 +301,7 @@ def build():
             'DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.',
             'Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.',
             'Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.',
+            'Same-day counts per seller were tallied from a grouped server response; ABC Technical Solution\'s tally matches a separate query.',
             'Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.',
             'Dates are the layer\'s transaction dates. The layer is refreshed monthly and may revise earlier rows.',
         ],
@@ -273,6 +311,7 @@ def build():
             'DCPS purchase-card reviews or exception approvals for these merchants',
             'Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is',
             'Receipts showing whether the card charges above $2,500 bought goods or services',
+            'The signed OCP policy that changed citywide card limits in October 2025, and the scope of the DC Auditor\'s current card audit',
         ],
         reproduce='python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)',
     )
@@ -386,6 +425,11 @@ def page(d):
     checked = long_date(datetime.fromisoformat(d['retrieved']).date())
     cmp_, apo, acat = d['dcps_comparison'], d['abc_purchase_orders_dcps'], d['abc_card_category']
     both_rows = ''.join(f'<tr><td>{e(r["merchant"])}</td><td>{r["near_share"]:.0%}</td><td>{e(r["purchase_order_name"] or "No confident match")}</td><td>{r["flagged_purchase_order_groups"] if r["purchase_order_name"] else "–"}</td></tr>' for r in cmp_['rows'])
+    sd_rows = ''.join(f'<tr><td>{e(g["seller"])}</td><td>{g["days"]}</td><td>{g["per_100"]:.0f}</td></tr>' for g in cmp_['same_day_by_seller'] if g['charges'] >= 150)
+    sd_top = cmp_['same_day_by_seller'][0]
+    sd_abc = next(g for g in cmp_['same_day_by_seller'] if g['seller'].startswith('ABC Technical'))
+    sd_rest = [g for g in cmp_['same_day_by_seller'] if g is not sd_abc and g['charges'] >= 150]
+    ls, a26 = d['limit_shift'], d['abc_dcps_2026']
     hist_items = ''.join(f'<li><a href="{e(h["url"])}">{e(h["publisher"])}, {e(h["date"][:4])}</a>: {e(h["finding"])}</li>' for h in d['audit_history'])
     dcps_po = [g for g in a['purchase_order_groups'] if g['agency'] == DCPS]
     ddot_po = [g for g in a['purchase_order_groups'] if g['agency'] != DCPS]
@@ -397,8 +441,11 @@ def page(d):
 <p>DC Public Schools (DCPS) lets cardholders buy goods for up to $5,000 per purchase. In public card records for 2022–2025, charges from $4,900 to $4,999.99 are {hp['ratio']:.0f} times as common as a typical $100 range just below. One seller, ABC Technical Solution, has {ad['peak_range_charges']} of those {hp['peak_count']:,} charges at DCPS alone.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-mobile.svg"><img src="assets/dc-card-limits.svg" alt="Bar chart of card charges in $100 ranges. Most ranges between $3,000 and $4,800 hold about 250 to 500 charges; $4,900 to $4,999.99 holds {hp['peak_count']:,}."></picture><figcaption>Smaller peaks at $2,000–$2,099 and $2,400–$2,599 sit at the DCPS limits for construction ($2,000) and services ($2,500). <a href="data/dc-card-limits.json">Counts</a> from the <a href="{LAYER}">city's card records</a>; limits from <a href="{DCPS_RULE}">DCPS</a>.</figcaption></figure>
 <p><strong>New check.</strong> Purchase-order records do not promise to cover purchases under $2,500, and {c['under_2500_share']:.0%} of the {c['charges']:,} card charges in these years are below that amount. A charge near a limit is normal when someone spends up to an approved amount. It does not establish a split purchase.</p>
+<h3>Does the pile-up follow the limit?</h3>
+<p>It appears to. City oversight material reportedly records a rise in the citywide card limit from $5,000 to $10,000 on October 29, 2025; we have not seen the signed policy, but the records change around then. In the year before, agencies other than DCPS made {ls['other_before']['over_9000']} charges between $9,000 and $9,999.99. In the 13 months after, they made {ls['other_after']['over_9000']}, with {ls['other_after']['near10']} just under $10,000, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. DCPS, which publishes its own $5,000 goods limit, made no charges above $9,000 after the change and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
+<p class="small">Periods: {ls['periods']['before'][0]} to {ls['periods']['before'][1]} and {ls['periods']['after'][0]} to {ls['periods']['after'][1]}. <a href="data/dc-card-limits.json">Counts</a>.</p>
 <h3>ABC Technical Solution at DCPS</h3>
-<p>DCPS card spending with this seller grew from {money(first['total'])} in {first['year']} to {money(last['total'])} in {last['year']}. On {sd['days']} days, DCPS made two or more charges with it that together passed $5,000 while each stayed at or below the limit: {sd['charges']} charges, {millions(sd['total'])}, or {sd['share_of_dcps_total']:.0%} of its DCPS card total.</p>
+<p>DCPS card spending with this seller grew from {money(first['total'])} in {first['year']} to {money(last['total'])} in {last['year']}, and reached {money(a26['total'])} in 2026 through {long_date(datetime.fromisoformat(a26['last_date']).date())}, with {a26['near']} of {a26['charges']} charges just under $5,000. On {sd['days']} days, DCPS made two or more charges with it that together passed $5,000 while each stayed at or below the limit: {sd['charges']} charges, {millions(sd['total'])}, or {sd['share_of_dcps_total']:.0%} of its DCPS card total. That pattern is common with school office suppliers, though: {e(sd_top['seller'].split(' (')[0])} had {sd_top['days']} such days. Relative to its number of charges, ABC has more ({sd_abc['per_100']:.0f} per 100 charges, against {min(g['per_100'] for g in sd_rest):.0f} to {max(g['per_100'] for g in sd_rest):.0f} for the others), but what sets it apart is how many single charges sit just under $5,000.</p>
 <div class="connection"><table><thead><tr><th>Year</th><th>Charges</th><th>Total</th><th>$4,900–$5,000</th></tr></thead><tbody>{year_rows}</tbody></table></div>
 <p>Other large DCPS office and supply sellers have {cmp_['others_min']:.0%} to {cmp_['others_max']:.0%} of their DCPS card charges in that range. ABC Technical Solution has {cmp_['abc']['near_share']:.0%}. Across all DCPS cards the share is {cmp_['dcps_near_limit_charges'] / cmp_['dcps_charges']:.1%}.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-sellers-mobile.svg"><img src="assets/dc-card-limits-sellers.svg" alt="Horizontal bars: ABC Technical Solution {cmp_['abc']['near_share']:.0%}; {len([r for r in cmp_['rows'] if r['charges'] >= 150]) - 1} other DCPS sellers between {cmp_['others_min']:.0%} and {cmp_['others_max']:.0%}."></picture><figcaption>Card merchant names as the bank reports them. <a href="data/dc-card-limits.json">Counts by seller</a>.</figcaption></figure>
@@ -406,11 +453,12 @@ def page(d):
 <p>What does it sell to schools? Its {apo['orders']} DCPS purchase orders in 2022–2025 ({millions(apo['total'])}) cite contract C16077 in {apo['contract_c16077_orders']} cases. The 2022–2023 order titles we read mostly describe custodial or cleaning supplies for individual schools, with some IT equipment. {apo['near_10k_orders']} of them fall between $9,800 and $9,999.99. The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder or school, so charges on one day may come from different schools buying separately. We have not seen an invoice or approval for any of these charges.</p>
 <details><summary>Largest same-day groups and purchase orders</summary><div class="connection"><table><thead><tr><th>Date</th><th>Charges</th><th>Total</th><th>Largest</th></tr></thead><tbody>{day_rows}</tbody></table></div><p class="small">All {sd['days']} days are listed in the <a href="data/dc-card-limits.json">data file</a>. Outside DCPS, the seller had {a['all_agencies']['charges'] - ad['charges']} card charges with {a['all_agencies']['agencies'] - 1} other agencies.</p><div class="connection"><table><thead><tr><th>Order date</th><th>Agency</th><th>Purchase orders</th></tr></thead><tbody>{po_rows}</tbody></table></div><p class="small"><a href="dc-review.html#purchases">Order groups and payment checks</a></p></details>
+<details><summary>Same-day groups at other DCPS sellers</summary><p>Days in 2022–2025 with two or more charges from one seller, each at or below $5,000, together above $5,000. Sellers with at least 150 DCPS charges; obvious variants of one name are combined.</p><div class="connection"><table><thead><tr><th>Seller</th><th>Days</th><th>Per 100 charges</th></tr></thead><tbody>{sd_rows}</tbody></table></div><p class="small">Schools buying from the same supplier on the same day would also produce these groups.</p></details>
 <details><summary>Other sellers with many charges just under $5,000</summary><p>Merchant and agency pairs with at least 15 charges from $4,900 to $4,999.99. Laser Art Inc is the seller in the <a href="dc.html">ten-order, $99,997 example</a>.</p><div class="connection"><table><thead><tr><th>Card merchant name</th><th>Agency</th><th>Charges</th><th>Total</th></tr></thead><tbody>{merch_rows}</tbody></table></div><p>Several of these sellers also have purchase-order groups just under $10,000 that the <a href="dc-review.html#purchases">order screen</a> flagged. Names are matched by text only.</p><div class="connection"><table><thead><tr><th>Card merchant name</th><th>DCPS share near $5,000</th><th>Purchase-order name</th><th>Flagged order groups</th></tr></thead><tbody>{both_rows}</tbody></table></div><p class="small">{cmp_['dcps_share_of_citywide_near']:.0%} of all city card charges from $4,900 to $4,999.99 were made by DCPS.</p></details>
 <details><summary>Bayne and MDM Office Systems</summary><p>Neither name appears in card records for 2022–2025. Their purchase-order groups:</p><ul>{other}</ul><p>The next useful records for both are invoices and the ordering authority for each order.</p></details>
-<details><summary>Have auditors found card splitting before?</summary><p>Yes, at DCPS, more than twenty years ago, when the limit was $2,500. Recent citywide audits flagged card review and approval, not splitting.</p><ul>{hist_items}</ul><p class="small">These reports were read through a web reader; page numbers are the documents' printed pages.</p></details>
+<details><summary>Have auditors found card splitting before?</summary><p>Yes, at DCPS, more than twenty years ago, when the limit was $2,500. Recent citywide audits flagged card review and approval, not splitting, and the DC Auditor has a card audit under way.</p><ul>{hist_items}</ul><p class="small">These reports were read through a web reader; page numbers are the documents' printed pages.</p></details>
 <details><summary>Records that would settle the question</summary><ul>{nxt}</ul></details>
-<details><summary>Method, limits and sources</summary><p>All counts and sums were computed by the city's own map server from the <a href="{LAYER}">purchase card transactions layer</a>, which the Office of Contracting and Procurement publishes and refreshes monthly. No rows were downloaded one by one. The $5,000 goods limit is from <a href="{DCPS_RULE}">the DCPS purchase card page</a>. The baseline is the average of the eight $100 ranges from $4,000 to $4,799.99 ({hp['baseline_mean']:.0f} charges).</p><ul>{lim}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen query results, not typed by hand.</p><p>Exact queries:</p><ul class="small">{qs}</ul><p><a href="data/dc-card-limits.json">Results file</a> · <a href="{d['sources']['frozen_inputs']}">Frozen query results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_limits.py">Reproduction code</a></p></details>
+<details><summary>Method, limits and sources</summary><p>All counts and sums were computed by the city's own map server from the <a href="{LAYER}">purchase card transactions layer</a>, which the Office of Contracting and Procurement publishes and refreshes monthly. No rows were downloaded one by one. The $5,000 goods limit is from <a href="{DCPS_RULE}">the DCPS purchase card page</a>. The baseline is the average of the eight $100 ranges from $4,000 to $4,799.99 ({hp['baseline_mean']:.0f} charges).</p><ul>{lim}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from saved query results. Because this environment could not reach the city's server directly, those results were read from the server's responses in a browser and transcribed; running the script with --fetch replaces them with a live pull.</p><p>Exact queries:</p><ul class="small">{qs}</ul><p><a href="data/dc-card-limits.json">Results file</a> · <a href="{d['sources']['frozen_inputs']}">Frozen query results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_limits.py">Reproduction code</a></p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
 </main><footer><a href="./">Science Sleuth</a><span>Data checked {checked}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
