@@ -281,9 +281,9 @@ def build():
     assert len({r['po'] for r in po}) == len(po)
     po_total = sum(r['amount'] for r in po)
     po_band = [r for r in po if 9800 <= r['amount'] < 10000]
-    po_contract = sum(1 for r in po if r['contract'].upper() == 'C16077')
-    po_cw = sum(1 for r in po if r['contract'].upper().startswith('CW'))
-    po_none = sum(1 for r in po if r['contract'].upper() in ('N/A', ''))
+    po_contract = sum(1 for r in po if (r['contract'] or '').upper() == 'C16077')
+    po_cw = sum(1 for r in po if (r['contract'] or '').upper().startswith('CW'))
+    po_none = sum(1 for r in po if (r['contract'] or '').upper() in ('N/A', ''))
     over = [r for r in cat['rows'] if r['over_2500']]
     
     out = dict(
