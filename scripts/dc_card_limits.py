@@ -389,6 +389,8 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
+        policy_history=hist.get('policy_history', []),
+        limit_history=load('limit-history.json'),
         limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, abc_po_near10k_agencies=abc10, repeat_agencies=rep_out, outside_dcps_2500=o25_out, monthly_counts=dict(months=mon, low_months_2019_2023=mon_all['low_months_2019_2023']), odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
@@ -542,6 +544,24 @@ def page(d):
     tops = [f"{nice.get(t['agency'], t['agency'])} ({t['after']})" for t in lsa['top'][:4]]
     top_ag = ', '.join(tops[:-1]) + ' and ' + tops[-1]
     hist_items = ''.join(f'<li><a href="{e(h["url"])}">{e(h["publisher"])}, {e(h["date"][:4])}</a>: {e(h["finding"])}</li>' for h in d['audit_history'])
+    pol = d.get('policy_history') or []
+    pol_p = ''.join(f'<p>The <a href="{e(x["url"])}">Child and Family Services Agency\'s purchase card policy</a>, effective May 4, 2010, still set a $2,500 single purchase limit and told cardholders and approvers to avoid split purchases. We have not found when the citywide goods limit rose to $5,000; the next section looks for the change in the records.</p>' for x in pol if x['id'] == 'cfsa-2010-pcard-policy')
+    lh = d['limit_history']
+    ly = {r['year']: r for r in lh['by_year']}
+    pile25 = lambda yr: ly[yr]['n25'] / (ly[yr]['b25'] / 4)
+    lm = lh['by_month']
+    pct = lambda r: 100 * r['over4000'] / (r['over4000'] + r['from2000to2499'])
+    pre = [r for r in lm if r['year'] == 2014 and r['month'] <= 8]
+    post = [r for r in lm if (r['year'] == 2014 and r['month'] >= 10) or (r['year'] == 2015 and r['month'] <= 6)]
+    over4k = lambda yr: ly[yr]['b50'] + ly[yr]['n50']
+    lh_html = (f'<details><summary>When did charges over $4,000 become common?</summary>'
+      f'<p>In late 2014. From January to August 2014, charges from $4,000 to $4,999.99 were {min(r["over4000"] for r in pre)} to {max(r["over4000"] for r in pre)} a month, '
+      f'{min(pct(r) for r in pre):.0f} to {max(pct(r) for r in pre):.0f} percent of the charges in that range and the $2,000 to $2,499.99 range combined. '
+      f'September 2014 had {next(r["over4000"] for r in lm if r["year"] == 2014 and r["month"] == 9)}, and from October 2014 to June 2015 the monthly share stayed between '
+      f'{min(pct(r) for r in post):.0f} and {max(pct(r) for r in post):.0f} percent. By year, charges from $4,000 to $4,999.99 went from {over4k(2013)} in 2013 to {over4k(2014)} in 2014, {over4k(2015)} in 2015 and {over4k(2016)} in 2016. '
+      f'Over the same years the pile-up just under $2,500 shrank, from {pile25(2013):.1f} times a typical $100 range in 2013 to {pile25(2016):.1f} times in 2016.</p>'
+      f'<p>This fits a higher single-purchase limit starting around October 2014, the start of fiscal year 2015. We have not found the policy that set it, so the date is our reading of the records, not a documented fact. '
+      f'The records have no charges in either range for July 2015 and only 13 for December 2015.</p></details>')
     dcps_po = [g for g in a['purchase_order_groups'] if g['agency'] == DCPS]
     ddot_po = [g for g in a['purchase_order_groups'] if g['agency'] != DCPS]
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Why do so many school card charges stop just under $5,000? — Science Sleuth</title><meta name="description" content="Public DC purchase-card records show charges piling up just below the $5,000 limit for goods, and one office-technology seller accounts for many of them."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
@@ -579,7 +599,7 @@ def page(d):
 <details><summary>Same-day groups by DCPS seller</summary><p>Days in 2022–2025 with two or more charges from one seller, each at or below $5,000, together above $5,000. Sellers with at least 150 DCPS charges; obvious variants of one name are combined.</p><div class="connection"><table><thead><tr><th>Seller</th><th>Days</th><th>Per 100 charges</th></tr></thead><tbody>{sd_rows}</tbody></table></div><p class="small">Schools buying from the same supplier on the same day would also produce these groups.</p></details>
 <details><summary>Other sellers with many charges just under $5,000</summary><p>Merchant and agency pairs with at least 15 charges from $4,900 to $4,999.99. Laser Art Inc is the seller in the <a href="dc.html">ten-order, $99,997 example</a>.</p><div class="connection"><table><thead><tr><th>Card merchant name</th><th>Agency</th><th>Charges</th><th>Total</th></tr></thead><tbody>{merch_rows}</tbody></table></div><p>Several of these sellers also have purchase-order groups just under $10,000 that the <a href="dc-review.html#purchases">order screen</a> flagged. Names are matched by text only.</p><div class="connection"><table><thead><tr><th>Card merchant name</th><th>DCPS share near $5,000</th><th>Purchase-order name</th><th>Flagged order groups</th></tr></thead><tbody>{both_rows}</tbody></table></div><p class="small">{cmp_['dcps_share_of_citywide_near']:.0%} of all city card charges from $4,900 to $4,999.99 were made by DCPS.</p></details>
 <details><summary>Bayne and MDM Office Systems</summary><p>Both companies are flagged for purchase-order groups in the <a href="dc-review.html#purchases">order screen</a>. Neither name appears in card records for 2022–2025, so this page adds nothing more on them.</p></details>
-<details><summary>Have auditors found card splitting before?</summary><p>Yes, at DCPS, more than twenty years ago, when the limit was $2,500. Recent citywide audits flagged card review and approval, not splitting, and the DC Auditor has a card audit under way.</p><ul>{hist_items}</ul><p class="small">These reports were read through a web reader; page numbers are the documents' printed pages.</p></details>
+<details><summary>Have auditors found card splitting before?</summary><p>Yes, at DCPS, more than twenty years ago, when the limit was $2,500. Recent citywide audits flagged card review and approval, not splitting, and the DC Auditor has a card audit under way.</p><ul>{hist_items}</ul>{pol_p}<p class="small">These reports were read through a web reader; page numbers are the documents' printed pages.</p></details>{lh_html}
 <details><summary>Records that would settle the question</summary><ul>{nxt}</ul></details>
 <details><summary>Method, limits and sources</summary><p>All counts and sums were computed by the city's own map server from the <a href="{LAYER}">purchase card transactions layer</a>, which the Office of Contracting and Procurement publishes and refreshes monthly. No rows were downloaded one by one. The $5,000 goods limit is from <a href="{DCPS_RULE}">the DCPS purchase card page</a>. The baseline is the average of the eight $100 ranges from $4,000 to $4,799.99 ({hp['baseline_mean']:.0f} charges).</p><ul>{lim}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from saved query results. Because this environment could not reach the city's server directly, those results were read from the server's responses in a browser and transcribed; running the script with --fetch replaces them with a live pull.</p><p>Exact queries:</p><ul class="small">{qs}</ul><p><a href="data/dc-card-limits.json">Results file</a> · <a href="{d['sources']['frozen_inputs']}">Frozen query results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_limits.py">Reproduction code</a></p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
