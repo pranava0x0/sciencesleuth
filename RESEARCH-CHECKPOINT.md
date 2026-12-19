@@ -110,9 +110,12 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   page lists with no Council record by contract number, 38 (30 vendors) have a
   Council contract filing naming the same vendor within 400 days of the order
   (`docs/data/dc-million-council-catalog-crosscheck.json`, built by
-  `scripts/dc_million_catalog_crosscheck.py`). These are candidates, not
-  matches. The page's own caveat already says a filing may exist under a
-  name its search missed; a later edit could mark these rows.
+  `scripts/dc_million_catalog_crosscheck.py`). Reading the 42 filings' contract
+  summaries showed only two real matches: Blue Skye (PO720672, CA25-1055) and
+  Winmar (PO692314-V2, a $990,000 letter contract folded into CA25-0571). The
+  other 26 filings cover different contracts with the same vendor, and 10
+  orders have none in the window, so the page's 'no record' result mostly
+  stands. Two rows on the page could be marked as found.
   The catalog has no title naming SAMU or migrant services at all, which agrees
   with the page's SAMU finding.
 
