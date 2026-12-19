@@ -209,5 +209,21 @@
       "agency_response_date": "2022-01-04"
     }
   ],
-  "reproduce": "python3 scripts/dc_history_eliot_hine_curate.py"
+  "reproduce": "python3 scripts/dc_history_eliot_hine_curate.py",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: ODCA/RSM 2020 interim and 2022 closeout construction audits.",
+    "our_new_check": "We reconciled the earlier credit request with the later reported project credit and narrowed insurance interpretation; separate recovery requests remain unverified receipts.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "ODCA": "Office of the District of Columbia Auditor, the District\u2019s independent auditing office.",
+    "DGS": "Department of General Services, which manages District facilities and construction.",
+    "DCPS": "District of Columbia Public Schools.",
+    "SDI": "Subcontractor default insurance.",
+    "CM": "Construction manager.",
+    "GC": "General conditions, construction-management and site-support costs.",
+    "GMP": "Guaranteed maximum price."
+  }
 }

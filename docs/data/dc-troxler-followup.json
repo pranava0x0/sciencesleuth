@@ -1,0 +1,164 @@
+{
+  "updated_at": "2026-12-18T20:03:52.907389-05:00",
+  "timezone": "America/New_York",
+  "case_number": "23-0012-P",
+  "title": "UDC employee purchase from undisclosed own company",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "BEGA settlement approved March 2, 2023.",
+    "our_new_check": "Read the five-page settlement and order, checked the approval-date discrepancy against the signed order, and compared subsequent quarterly statuses.",
+    "new_independent_finding_of_misconduct": false
+  },
+  "agency_and_acronym_guide": {
+    "BEGA": "Board of Ethics and Government Accountability",
+    "OGE": "Office of Government Ethics within BEGA",
+    "UDC": "University of the District of Columbia",
+    "CAUSES": "UDC College of Agriculture, Urban Sustainability and Environmental Sciences",
+    "P-Card": "Government purchase card"
+  },
+  "prior_official_findings": [
+    {
+      "fact": "C. Troxler, a UDC/CAUSES marketing assistant, recommended her company Carbon Black DC LLC without disclosing ownership, then purchased $380.17 of backpack seals on August 23, 2022.",
+      "source_id": "settlement",
+      "pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The signed settlement admits financial-interest and government-property violations.",
+      "source_id": "settlement",
+      "pdf_page": 2
+    }
+  ],
+  "response_and_limits": [
+    {
+      "fact": "The seals were supplied. Other vendors could not meet the small, urgent request; Troxler reported no prior ethics training and cooperated.",
+      "source_id": "settlement",
+      "pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The $380.17 is a purchase amount, not an established public-loss amount.",
+      "source_id": "settlement",
+      "pdf_page": 1
+    }
+  ],
+  "sanctions": {
+    "unpaid_suspension_days": 3,
+    "fine_usd": 500,
+    "payroll_installment_usd": 50,
+    "installments_begin": "2023-03-01",
+    "fine_maturity": "2023-12-01",
+    "source_id": "settlement",
+    "pdf_pages": [
+      2,
+      3,
+      5
+    ],
+    "actual_fine_received_usd": null
+  },
+  "later_reported_statuses": [
+    {
+      "as_of": "2024-06-30",
+      "status": "Closed - Pending Collection",
+      "source_id": "quarter-2024-q3",
+      "pdf_page": 1
+    },
+    {
+      "as_of": "2024-09-30",
+      "status": "Closed FINAL",
+      "source_id": "quarter-2024-q4",
+      "pdf_page": 4
+    }
+  ],
+  "collection_interpretation": "The status changed, but the reviewed case row does not expressly state a receipt amount or payment date. No current unpaid balance is asserted.",
+  "methods_and_source_issues": [
+    "All five settlement/order pages were read; signature/order pages 4\u20135 and the two later case rows were visually checked.",
+    "Settlement page 4 prints approval date March 2, 2020. The final signed order on page 5 and official publication identify March 2, 2023.",
+    "Training deadlines differ within the settlement: three months on page 2 and six months on page 3; no completion claim is made.",
+    "This small purchase-card transaction is not assumed to be represented in the PASS purchase-order layer.",
+    "Only this named public case is summarized; broad complainant or personnel lists are not published."
+  ],
+  "sources": [
+    {
+      "id": "settlement",
+      "title": "23-0012-P C. Troxler Negotiated Disposition",
+      "catalog_date": "2023-03-03",
+      "official_url": "https://www.bega.dc.gov/publication/23-0012-p-c-troxler-negotiated-disposition",
+      "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf",
+      "raw_file": "data/raw/new/history/bega/document-5cca560e6bf01c03.pdf",
+      "sha256": "d272025830d9527eac79b575a7e5651ec72b1a414c176aaa52f00387390efc96",
+      "pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf#page=2"
+        },
+        {
+          "pdf_page": 3,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf#page=3"
+        },
+        {
+          "pdf_page": 4,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf#page=4"
+        },
+        {
+          "pdf_page": 5,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "quarter-2024-q3",
+      "title": "BEGA Complaint Quarterly Summary Report FY 24 Quarter 3",
+      "catalog_date": "2024-08-09",
+      "official_url": "https://www.bega.dc.gov/publication/bega-complaint-quarterly-summary-report-fy-24-quarter-3",
+      "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20for%20FY2024%20Quarter%203--updated%2008-13-2024.pdf",
+      "raw_file": "data/raw/new/dc-report-0b830d454da029c1.pdf",
+      "sha256": "c2632719f4c5ca07df92d38fc79493031b5082b2b1ad4820026dfdf0312d3ae0",
+      "pdf_pages": [
+        1
+      ],
+      "anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/BEGA%20Complaint%20Quarterly%20Summary%20Report%20for%20FY2024%20Quarter%203--updated%2008-13-2024.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "quarter-2024-q4",
+      "title": "BEGA Complaint Quarterly Summary Report FY 24 Quarter 4",
+      "catalog_date": "2024-11-12",
+      "official_url": "https://www.bega.dc.gov/publication/bega-complaint-quarterly-summary-report-fy-24-quarter-4",
+      "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/FY2024%20Q4%20Complaint%20Summary%20Report--.pdf",
+      "raw_file": "data/raw/new/dc-report-450122e74c684592.pdf",
+      "sha256": "9b48aa0f6befccdbc3d107ab78cc1d3dcb9a8c4b5b81ddcf3c4618c94b60751b",
+      "pdf_pages": [
+        4
+      ],
+      "anchors": [
+        {
+          "pdf_page": 4,
+          "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/FY2024%20Q4%20Complaint%20Summary%20Report--.pdf#page=4"
+        }
+      ]
+    }
+  ],
+  "reproduce": [
+    "python3 scripts/dc_history_troxler_curate.py"
+  ]
+}

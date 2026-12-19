@@ -344,5 +344,21 @@
       ]
     }
   ],
-  "reproduce": "python3 scripts/dc_history_construction_followup.py"
+  "reproduce": "python3 scripts/dc_history_construction_followup.py",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Prior investigation supplies the question: ODCA/RSM\u2019s Eliot-Hine audits. The two later school contracts are this project\u2019s selected follow-through check.",
+    "our_new_check": "We read two later executed agreements and selected proposal/recordkeeping attachments to compare promised controls with contract language. This does not establish agencywide implementation or actual billing compliance.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "ODCA": "Office of the District of Columbia Auditor, the District\u2019s independent auditing office.",
+    "DGS": "Department of General Services, which manages District facilities and construction.",
+    "DCPS": "District of Columbia Public Schools.",
+    "SDI": "Subcontractor default insurance.",
+    "GC": "General conditions, construction-management and site-support costs.",
+    "GMP": "Guaranteed maximum price.",
+    "NTE": "Not-to-exceed amount, a spending ceiling rather than proof of payment or loss."
+  }
 }
