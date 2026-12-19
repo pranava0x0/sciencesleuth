@@ -340,10 +340,19 @@
       "note": "Agency table original and actual totals match contract and two vouchers; its ongoing status and June1 beginning do not replace signed June2 base contract."
     }
   ],
-  "review_scope": "Council formation narrative pp1\u201311 and relevant executed pricing/scope/ordering/control clauses read. Executed signature/pricing pages, Council bid-count page and approval letter visually checked. Not an audit or review of every performance record.",
+  "review_scope": "Council formation narrative pp1–11 and relevant executed pricing/scope/ordering/control clauses read. Executed signature/pricing pages, Council bid-count page and approval letter visually checked. Not an audit or review of every performance record.",
   "reproduce": [
     "python3 scripts/dc_history_teacher_cards_sources.py",
     "python3 scripts/dc_history_teacher_cards_records.py",
     "python3 scripts/dc_history_teacher_cards_curate.py"
+  ],
+  "independent_checks": [
+    {
+      "date": "2026-12-19",
+      "source_id": "CA26-0184-00",
+      "pdf_page": 2,
+      "checked": "Council contract summary: invitation for bids advertised in the Washington Post on 23 March 2025 and posted on the DCPS website with two amendments; closed 3 April 2025; DCPS received one bid; MVS's $1,465,141.70 offer deemed acceptable; no protests pending (page 3). Matches procurement_process.",
+      "method": "Read in a browser from the LIMS PDF."
+    }
   ]
 }
