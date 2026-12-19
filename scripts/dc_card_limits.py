@@ -131,7 +131,7 @@ def fetch():
     a26 = get('abc_2026')
     write(EVID / 'abc-2026.json', dict(common, query_id='abc_2026', rows=[dict(agency=DCPS, near=list(r.values())[0] == 'near', count=r['N'], total=round(r['TOTAL'], 2)) for r in a26], last_transaction_ms=max(r['LAST'] for r in a26)))
     old = load('contract-c16077.json')
-    write(EVID / 'contract-c16077.json', dict(old, **common, layer=PASS_LAYER, suppliers=sorted({r['SUPPLIER'] for r in get('contract_c16077_suppliers')}),
+    write(EVID / 'contract-c16077.json', dict(old, **dict(common, layer=PASS_LAYER), suppliers=sorted({r['SUPPLIER'] for r in get('contract_c16077_suppliers')}),
           rows=[dict(agency_code=r['AGENCYCODE'], lines=r['N'], first_ms=r['FIRST'], last_ms=r['LAST']) for r in get('contract_c16077')]))
     write(EVID / 'dcps-low-limit-categories.json', dict(common, query_id='dcps_low_limit_categories', rows=[dict(category=r['MCC_DESCRIPTION'], band=list(r.values())[1], count=r['N']) for r in get('dcps_low_limit_categories')]))
     write(EVID / 'abc-same-day.json', dict(common, query_id='abc_same_day', rows=[dict(agency=r['AGENCY'], transaction_date_ms=r['TRANSACTION_DATE'], count=r['N'], total=round(r['TOTAL'], 2), max_charge=r['MX']) for r in get('abc_same_day')]))
