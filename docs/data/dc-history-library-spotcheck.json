@@ -1,0 +1,239 @@
+{
+  "checked_on": "2026-12-19",
+  "title": "Spot check of 25 randomly chosen catalog entries (seed 20261219)",
+  "method": "15 entries from dc-history-library.json and 10 from dc-bega-history-library.json were opened at their official URLs; title and date were compared with the page or the document cover.",
+  "results": {
+    "exists": 25,
+    "title_ok": 25,
+    "date_ok": 19,
+    "checked": 25
+  },
+  "finding": "All 25 pages exist and all titles match. Six dates differ: all five OIG entries in the sample are one or two days off the date on the letter itself, and one DC Auditor entry (Comparative Analysis of Cash Collections, Q3 FY2006) is listed as 2007-12-05 though the page and cover say February 20, 2007. Catalog dates should not be cited as report dates without checking the document, and the OIG date source is worth rechecking. The library already labels these dates by basis ('OIG catalog date', 'WordPress publication timestamp'), so the entries are accurate to their stated basis; the gap is between catalog and document dates.",
+  "entries": [
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-bf85419218a1f914",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2000-05-25",
+      "note": "Page: Published May 25, 2000"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-00928a8048f39f33",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2015-02-20",
+      "note": "Scanned letter dated February 20, 2015 (Re: Significant Activity Report, T. Taylor plea/sentencing); catalog 2015-02-19. Title is descriptive, content matches"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-fdb9a254344c4e41",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "1999-09-29",
+      "note": "Page: Published September 29, 1999"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-77c198bf0c5bdb29",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2006-03-24",
+      "note": "Page: Published March 24, 2006"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-016f0a44eb7e52f8",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2007-02-20",
+      "note": "Page says Published February 20, 2007; catalog 2007-12-05. Scanned PDF cover also reads February 20, 2007 (Letter Report)"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-9d9fc440d55966ca",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2016-03-04",
+      "note": "Scanned letter dated March 4, 2016 re Audit of DGS Award and Administration of the City-Wide Security Contract (OIG No. 14-1-01PO/AM); catalog 2016-03-03"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-928d2296a8baf211",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2004-09-30",
+      "note": "Page: Published September 30, 2004"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-f9f15471368aab6d",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2021-08-09",
+      "note": "Page: Published August 9, 2021"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-64bafcf94cbf8f4c",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2021-01-29",
+      "note": "Transmittal letter dated January 29, 2021 (auditors' report Jan 6, 2021); catalog 2021-01-31"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-def7e24be9466751",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2020-01-31",
+      "note": "Transmittal letter dated January 31, 2020 (auditors' report Dec 26, 2019); catalog 2020-01-30. Title FY2019 and 2018 matches doc; URL filename says 2020"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-a6e178bbe4782d0b",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2014-07-11",
+      "note": "Transmittal letter dated July 11, 2014; catalog 2014-07-10"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-c0ffaf7141ee3160",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2011-04-14",
+      "note": "Page: Published April 14, 2011"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-07be5f56af8b4138",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2012-07-12",
+      "note": "Page: Published July 12, 2012"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-590e0e6799116cd2",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2008-09-30",
+      "note": "Page: Published September 30, 2008"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-feda10e156b81955",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2003-05-15",
+      "note": "Page: Published May 15, 2003"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-1aa4de8822ba8a87",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2015-05-06",
+      "note": "Page: Wednesday, May 6, 2015"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-d271325add0a439d",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2025-03-11",
+      "note": "Page: Tuesday, March 11, 2025 (attachment filename says 24-0064-V)"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-95292c38f869c93f",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2021-02-01",
+      "note": "Page: Monday, February 1, 2021"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-cf249e0843c9d0b9",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2016-11-28",
+      "note": "Page date Monday, November 28, 2016; page also lists Issued Date November 22, 2016"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-2305ee4d3f97ac1c",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2024-03-08",
+      "note": "Page: Friday, March 8, 2024"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-8922be2a0b041d9b",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2013-02-11",
+      "note": "Page: Monday, February 11, 2013"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-1540e5562098f046",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2019-06-05",
+      "note": "Page: Wednesday, June 5, 2019 (attachment is .xlsx)"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-9fccde44d0d4b148",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2022-09-08",
+      "note": "Page: Thursday, September 8, 2022"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-ed0151f2a6ab51b1",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2023-07-13",
+      "note": "Page: Thursday, July 13, 2023"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-d4b62ce1ddbdcd85",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2017-09-07",
+      "note": "Page: Thursday, September 7, 2017"
+    }
+  ]
+}
