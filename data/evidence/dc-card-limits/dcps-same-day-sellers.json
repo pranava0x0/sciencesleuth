@@ -1,0 +1,22 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Two server-side grouped responses (seller and day, with the same-day rule as a HAVING clause) read in a browser on 2026-12-19; days were tallied per seller by hand from the listed groups. ABC Technical Solution's tally (123) matches the separate abc_same_day query. Rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "dcps_same_day_sellers",
+ "rule": "Positive DCPS charges, 2022-2025: two or more charges with one seller on one day, each at or below $5,000, together above $5,000",
+ "rows": [
+  {"merchant": "ABC TECHNICAL SOLUTION", "days": 123},
+  {"merchant": "IN *PRECISION CAPITAL", "days": 132},
+  {"merchant": "METROPOLITAN", "days": 135},
+  {"merchant": "METROPOLITAN OFFICE", "days": 54},
+  {"merchant": "METROPOLITAN OFFICE PR", "days": 7},
+  {"merchant": "U.S. OFFICE SOLUTIONS", "days": 86},
+  {"merchant": "BLUEBAY OFFICE INC", "days": 58},
+  {"merchant": "ABC SUPPLY", "days": 60},
+  {"merchant": "TOTAL OFFICE PRODUCTS,", "days": 78},
+  {"merchant": "TOTAL OFFICE PRODUCTS", "days": 17},
+  {"merchant": "LASER ART INC", "days": 28},
+  {"merchant": "IN *GENERAL MERCHANDIS", "days": 35},
+  {"merchant": "IN *BRISCOE & WOODS SE", "days": 4}
+ ]
+}

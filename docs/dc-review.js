@@ -62,3 +62,4 @@ viewTabs.forEach((tab,i)=>{
  });
 });
 window.addEventListener('hashchange',viewFromHash);viewFromHash();
+fetch('data/dc-card-limits.json').then(r=>r.ok?r.json():null).then(d=>{if(!d?.retrieved)return;const t=new Date(d.retrieved+'T12:00:00Z');$('checked-date').textContent='Data checked '+t.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}).catch(()=>{});

@@ -1,0 +1,4223 @@
+{
+ "retrieved": "2026-12-19",
+ "title": "DC purchase-card charges just under $5,000, 2022–2025",
+ "status": "New check. Server-side aggregates of public card records; no split purchase, loss or misconduct established.",
+ "sources": {
+  "card_layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "dcps_card_rules": "https://dcps.dc.gov/node/1320606",
+  "purchase_orders": "data/dc-four-years.json",
+  "frozen_inputs": "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-card-limits"
+ },
+ "queries": {
+  "year_band": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3C+2500+THEN+%27a%27+WHEN+TRANSACTION_AMOUNT+%3C%3D+5000+THEN+%27b%27+ELSE+%27c%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "layer_totals": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22first%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
+  "bins": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+2000+AND+TRANSACTION_AMOUNT+%3C+5500&groupByFieldsForStatistics=FLOOR%28TRANSACTION_AMOUNT%2F100%29&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "near_limit_merchants": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=VENDOR_NAME%2CAGENCY&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+15&orderByFields=n+DESC&f=json",
+  "abc_by_agency_year": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+%28VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27+OR+VENDOR_NAME+LIKE+%27%25BAYNE%25%27+OR+VENDOR_NAME+LIKE+%27MDM%25%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CAGENCY%2CEXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C%3D+5000+THEN+%27near5k%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "dcps_merchant_share": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "dcps_year_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "abc_dcps_category_2500": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E+2500+THEN+%27over2500%27+ELSE+%27upto2500%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "abc_pass_dcps": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27GA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
+  "dcps_same_day_sellers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=VENDOR_NAME&f=json",
+  "limit_shift": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-29%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+10000&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_DATE+%3C+DATE+%272025-10-29%27+THEN+%27before%27+ELSE+%27after%27+END%2CCASE+WHEN+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+THEN+%27dcps%27+ELSE+%27other%27+END%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+4800+THEN+%27base5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9000+AND+TRANSACTION_AMOUNT+%3C+9800+THEN+%27base10%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9900+AND+TRANSACTION_AMOUNT+%3C+10000+THEN+%27near10%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+  "limit_shift_agencies": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-29%27+AND+TRANSACTION_AMOUNT+%3E%3D+9000+AND+TRANSACTION_AMOUNT+%3C+10000&groupByFieldsForStatistics=AGENCY%2CCASE+WHEN+TRANSACTION_DATE+%3C+DATE+%272025-10-29%27+THEN+%27before%27+ELSE+%27after%27+END%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+9900+THEN+%27near10%27+ELSE+%27base10%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&orderByFields=AGENCY&f=json",
+  "abc_pass_ddot": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27KA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
+  "ddot_near10k_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=AGENCYCODE+%3D+%27KA0%27+AND+POTOTAL+%3E%3D+9500+AND+POTOTAL+%3C+10000+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CSUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%5D&orderByFields=SUPPLIER&f=json",
+  "abc_2026": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
+  "contract_c16077": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&groupByFieldsForStatistics=AGENCYCODE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22PONUMBER%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22first%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
+  "contract_c16077_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=json",
+  "dcps_low_limit_categories": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+%28%28TRANSACTION_AMOUNT+%3E%3D+2400+AND+TRANSACTION_AMOUNT+%3C%3D+2500%29+OR+%28TRANSACTION_AMOUNT+%3E%3D+1900+AND+TRANSACTION_AMOUNT+%3C%3D+2000%29%29&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+2400+AND+TRANSACTION_AMOUNT+%3C%3D+2500+THEN+%27near2500%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+1900+AND+TRANSACTION_AMOUNT+%3C%3D+2000+THEN+%27near2000%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+40&orderByFields=n+DESC&f=json",
+  "abc_same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=AGENCY%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22mx%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=TRANSACTION_DATE&f=json"
+ },
+ "citywide": {
+  "charges": 154031,
+  "total": 123678388.57,
+  "under_2500_charges": 140476,
+  "under_2500_share": 0.912,
+  "by_year": [
+   {
+    "year": 2022,
+    "count": 41337,
+    "total": 30491005.21
+   },
+   {
+    "year": 2023,
+    "count": 42221,
+    "total": 33489425.06
+   },
+   {
+    "year": 2024,
+    "count": 41407,
+    "total": 33226285.94
+   },
+   {
+    "year": 2025,
+    "count": 29066,
+    "total": 26471672.36
+   }
+  ],
+  "layer": {
+   "count": 651612,
+   "total": 452420749.84,
+   "first_date": "2000-08-06",
+   "last_date": "2026-11-30"
+  }
+ },
+ "heaping": {
+  "bins": [
+   {
+    "floor_hundreds": 20,
+    "count": 1385,
+    "total": 2819172.97
+   },
+   {
+    "floor_hundreds": 21,
+    "count": 969,
+    "total": 2081424.85
+   },
+   {
+    "floor_hundreds": 22,
+    "count": 978,
+    "total": 2198968.88
+   },
+   {
+    "floor_hundreds": 23,
+    "count": 859,
+    "total": 2016251.83
+   },
+   {
+    "floor_hundreds": 24,
+    "count": 1553,
+    "total": 3812301.5
+   },
+   {
+    "floor_hundreds": 25,
+    "count": 1680,
+    "total": 4228316.64
+   },
+   {
+    "floor_hundreds": 26,
+    "count": 878,
+    "total": 2323944.47
+   },
+   {
+    "floor_hundreds": 27,
+    "count": 522,
+    "total": 1433883.48
+   },
+   {
+    "floor_hundreds": 28,
+    "count": 462,
+    "total": 1315815.51
+   },
+   {
+    "floor_hundreds": 29,
+    "count": 572,
+    "total": 1691001.35
+   },
+   {
+    "floor_hundreds": 30,
+    "count": 519,
+    "total": 1575714.22
+   },
+   {
+    "floor_hundreds": 31,
+    "count": 381,
+    "total": 1200435.81
+   },
+   {
+    "floor_hundreds": 32,
+    "count": 442,
+    "total": 1432321.27
+   },
+   {
+    "floor_hundreds": 33,
+    "count": 362,
+    "total": 1211315.3
+   },
+   {
+    "floor_hundreds": 34,
+    "count": 365,
+    "total": 1258963.82
+   },
+   {
+    "floor_hundreds": 35,
+    "count": 491,
+    "total": 1738030.38
+   },
+   {
+    "floor_hundreds": 36,
+    "count": 309,
+    "total": 1125047.59
+   },
+   {
+    "floor_hundreds": 37,
+    "count": 329,
+    "total": 1232430.77
+   },
+   {
+    "floor_hundreds": 38,
+    "count": 286,
+    "total": 1101283.98
+   },
+   {
+    "floor_hundreds": 39,
+    "count": 373,
+    "total": 1474766.05
+   },
+   {
+    "floor_hundreds": 40,
+    "count": 345,
+    "total": 1393983.12
+   },
+   {
+    "floor_hundreds": 41,
+    "count": 303,
+    "total": 1257189.23
+   },
+   {
+    "floor_hundreds": 42,
+    "count": 321,
+    "total": 1363419.53
+   },
+   {
+    "floor_hundreds": 43,
+    "count": 259,
+    "total": 1125362.0
+   },
+   {
+    "floor_hundreds": 44,
+    "count": 345,
+    "total": 1536071.11
+   },
+   {
+    "floor_hundreds": 45,
+    "count": 338,
+    "total": 1534682.86
+   },
+   {
+    "floor_hundreds": 46,
+    "count": 292,
+    "total": 1357331.78
+   },
+   {
+    "floor_hundreds": 47,
+    "count": 312,
+    "total": 1483626.95
+   },
+   {
+    "floor_hundreds": 48,
+    "count": 456,
+    "total": 2211373.59
+   },
+   {
+    "floor_hundreds": 49,
+    "count": 1564,
+    "total": 7776633.53
+   },
+   {
+    "floor_hundreds": 50,
+    "count": 463,
+    "total": 2315554.47
+   },
+   {
+    "floor_hundreds": 51,
+    "count": 22,
+    "total": 113218.79
+   },
+   {
+    "floor_hundreds": 52,
+    "count": 12,
+    "total": 63043.35
+   },
+   {
+    "floor_hundreds": 53,
+    "count": 13,
+    "total": 69516.65
+   },
+   {
+    "floor_hundreds": 54,
+    "count": 8,
+    "total": 43622.94
+   }
+  ],
+  "baseline_range": "$4,000–$4,799.99 ($100 bins)",
+  "baseline_mean": 314.4,
+  "peak_range": "$4,900–$4,999.99",
+  "peak_count": 1564,
+  "peak_total": 7776633.53,
+  "ratio": 5.0
+ },
+ "near_limit_merchants": [
+  {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "agency": "District of Columbia Public Schools",
+   "count": 147,
+   "total": 731139.94
+  },
+  {
+   "merchant": "IN *PRECISION CAPITAL",
+   "agency": "District of Columbia Public Schools",
+   "count": 74,
+   "total": 368231.0
+  },
+  {
+   "merchant": "METROPOLITAN",
+   "agency": "District of Columbia Public Schools",
+   "count": 51,
+   "total": 253781.36
+  },
+  {
+   "merchant": "U.S. OFFICE SOLUTIONS",
+   "agency": "District of Columbia Public Schools",
+   "count": 47,
+   "total": 233751.81
+  },
+  {
+   "merchant": "BLUEBAY OFFICE INC",
+   "agency": "District of Columbia Public Schools",
+   "count": 42,
+   "total": 208852.13
+  },
+  {
+   "merchant": "ABC SUPPLY",
+   "agency": "District of Columbia Public Schools",
+   "count": 37,
+   "total": 183996.32
+  },
+  {
+   "merchant": "TOTAL OFFICE PRODUCTS,",
+   "agency": "District of Columbia Public Schools",
+   "count": 30,
+   "total": 149404.77
+  },
+  {
+   "merchant": "LASER ART INC",
+   "agency": "District of Columbia Public Schools",
+   "count": 25,
+   "total": 124896.84
+  },
+  {
+   "merchant": "BOUND TREE MEDICAL LLC",
+   "agency": "Fire & Emergency Medical Services",
+   "count": 25,
+   "total": 124049.21
+  },
+  {
+   "merchant": "IN *GENERAL MERCHANDIS",
+   "agency": "District of Columbia Public Schools",
+   "count": 19,
+   "total": 94631.79
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Department of Parks & Recreation",
+   "count": 19,
+   "total": 94396.32
+  },
+  {
+   "merchant": "METROPOLITAN OFFICE",
+   "agency": "District of Columbia Public Schools",
+   "count": 16,
+   "total": 79695.88
+  },
+  {
+   "merchant": "IN *BRISCOE & WOODS SE",
+   "agency": "District of Columbia Public Schools",
+   "count": 15,
+   "total": 74708.95
+  }
+ ],
+ "abc": {
+  "card_name": "ABC TECHNICAL SOLUTION",
+  "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
+  "all_agencies": {
+   "charges": 796,
+   "total": 2068313.27,
+   "agencies": 25
+  },
+  "dcps": {
+   "charges": 639,
+   "total": 1708917.78,
+   "by_year": [
+    {
+     "year": 2022,
+     "count": 11,
+     "total": 30213.45,
+     "near_count": 2,
+     "near_total": 9980.6,
+     "near_share": 0.182
+    },
+    {
+     "year": 2023,
+     "count": 74,
+     "total": 179371.88,
+     "near_count": 11,
+     "near_total": 54701.14,
+     "near_share": 0.149
+    },
+    {
+     "year": 2024,
+     "count": 240,
+     "total": 642425.67,
+     "near_count": 54,
+     "near_total": 268902.6,
+     "near_share": 0.225
+    },
+    {
+     "year": 2025,
+     "count": 314,
+     "total": 856906.78,
+     "near_count": 82,
+     "near_total": 407555.6,
+     "near_share": 0.261
+    }
+   ],
+   "peak_range_charges": 147,
+   "peak_share_citywide": 0.094
+  },
+  "dcps_same_day": {
+   "rule": "Two or more charges on one day, each at or below $5,000, together above $5,000",
+   "days": 123,
+   "charges": 384,
+   "total": 1172112.21,
+   "share_of_dcps_total": 0.686,
+   "largest": [
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761091200000,
+     "count": 7,
+     "total": 29088.68,
+     "max_charge": 4999.68,
+     "date": "2025-10-22"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698192000000,
+     "count": 9,
+     "total": 28782.8,
+     "max_charge": 4985.48,
+     "date": "2023-10-25"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1756771200000,
+     "count": 7,
+     "total": 23987.16,
+     "max_charge": 4999.2,
+     "date": "2025-09-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1746057600000,
+     "count": 8,
+     "total": 22476.45,
+     "max_charge": 4950.3,
+     "date": "2025-05-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1726617600000,
+     "count": 6,
+     "total": 20210.43,
+     "max_charge": 4999.82,
+     "date": "2024-09-18"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1716422400000,
+     "count": 6,
+     "total": 17814.67,
+     "max_charge": 4681.11,
+     "date": "2024-05-23"
+    }
+   ],
+   "all_days": [
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1641945600000,
+     "count": 2,
+     "total": 6844.3,
+     "max_charge": 4987.62,
+     "date": "2022-01-12"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1642032000000,
+     "count": 3,
+     "total": 7043.72,
+     "max_charge": 2643.06,
+     "date": "2022-01-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1642118400000,
+     "count": 2,
+     "total": 5756.21,
+     "max_charge": 4992.98,
+     "date": "2022-01-14"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698192000000,
+     "count": 9,
+     "total": 28782.8,
+     "max_charge": 4985.48,
+     "date": "2023-10-25"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698278400000,
+     "count": 3,
+     "total": 6990.74,
+     "max_charge": 2501.06,
+     "date": "2023-10-26"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698624000000,
+     "count": 4,
+     "total": 14374.76,
+     "max_charge": 4850.0,
+     "date": "2023-10-30"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698710400000,
+     "count": 4,
+     "total": 8927.8,
+     "max_charge": 4194.16,
+     "date": "2023-10-31"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698796800000,
+     "count": 3,
+     "total": 10864.64,
+     "max_charge": 4983.86,
+     "date": "2023-11-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1698883200000,
+     "count": 2,
+     "total": 9937.32,
+     "max_charge": 4979.26,
+     "date": "2023-11-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1699315200000,
+     "count": 2,
+     "total": 9454.54,
+     "max_charge": 4996.14,
+     "date": "2023-11-07"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1699833600000,
+     "count": 2,
+     "total": 5645.22,
+     "max_charge": 3147.4,
+     "date": "2023-11-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1699920000000,
+     "count": 2,
+     "total": 7387.22,
+     "max_charge": 4897.12,
+     "date": "2023-11-14"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1700179200000,
+     "count": 4,
+     "total": 5415.24,
+     "max_charge": 2010.38,
+     "date": "2023-11-17"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1701388800000,
+     "count": 2,
+     "total": 6867.62,
+     "max_charge": 4865.18,
+     "date": "2023-12-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1701993600000,
+     "count": 3,
+     "total": 8847.24,
+     "max_charge": 4991.08,
+     "date": "2023-12-08"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1702425600000,
+     "count": 3,
+     "total": 13717.06,
+     "max_charge": 4980.96,
+     "date": "2023-12-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1705017600000,
+     "count": 2,
+     "total": 6639.15,
+     "max_charge": 4992.29,
+     "date": "2024-01-12"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1705536000000,
+     "count": 3,
+     "total": 12371.66,
+     "max_charge": 4991.6,
+     "date": "2024-01-18"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1706140800000,
+     "count": 3,
+     "total": 7939.56,
+     "max_charge": 2879.48,
+     "date": "2024-01-25"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1707091200000,
+     "count": 3,
+     "total": 7257.76,
+     "max_charge": 4985.48,
+     "date": "2024-02-05"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1707782400000,
+     "count": 5,
+     "total": 7380.28,
+     "max_charge": 4319.64,
+     "date": "2024-02-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1709596800000,
+     "count": 4,
+     "total": 10044.84,
+     "max_charge": 4996.8,
+     "date": "2024-03-05"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1710806400000,
+     "count": 3,
+     "total": 9123.38,
+     "max_charge": 4996.94,
+     "date": "2024-03-19"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1712102400000,
+     "count": 3,
+     "total": 11799.94,
+     "max_charge": 4958.38,
+     "date": "2024-04-03"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1712707200000,
+     "count": 4,
+     "total": 6627.27,
+     "max_charge": 4959.46,
+     "date": "2024-04-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1715299200000,
+     "count": 4,
+     "total": 6121.14,
+     "max_charge": 3877.68,
+     "date": "2024-05-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1716163200000,
+     "count": 2,
+     "total": 8328.62,
+     "max_charge": 4994.7,
+     "date": "2024-05-20"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1716422400000,
+     "count": 6,
+     "total": 17814.67,
+     "max_charge": 4681.11,
+     "date": "2024-05-23"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1716854400000,
+     "count": 2,
+     "total": 5663.12,
+     "max_charge": 3990.12,
+     "date": "2024-05-28"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1717113600000,
+     "count": 2,
+     "total": 5059.74,
+     "max_charge": 4998.0,
+     "date": "2024-05-31"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1717977600000,
+     "count": 3,
+     "total": 12789.94,
+     "max_charge": 4984.0,
+     "date": "2024-06-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1719360000000,
+     "count": 4,
+     "total": 11871.77,
+     "max_charge": 4993.75,
+     "date": "2024-06-26"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1719532800000,
+     "count": 3,
+     "total": 10866.58,
+     "max_charge": 4995.0,
+     "date": "2024-06-28"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1720569600000,
+     "count": 4,
+     "total": 8601.99,
+     "max_charge": 3316.5,
+     "date": "2024-07-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1721088000000,
+     "count": 4,
+     "total": 9253.75,
+     "max_charge": 4908.0,
+     "date": "2024-07-16"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1721174400000,
+     "count": 2,
+     "total": 5743.8,
+     "max_charge": 4992.36,
+     "date": "2024-07-17"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1721260800000,
+     "count": 3,
+     "total": 7772.18,
+     "max_charge": 4990.0,
+     "date": "2024-07-18"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1721952000000,
+     "count": 2,
+     "total": 6391.56,
+     "max_charge": 4898.8,
+     "date": "2024-07-26"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1722384000000,
+     "count": 3,
+     "total": 8085.25,
+     "max_charge": 4974.21,
+     "date": "2024-07-31"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1722470400000,
+     "count": 4,
+     "total": 12826.06,
+     "max_charge": 4980.44,
+     "date": "2024-08-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1722902400000,
+     "count": 3,
+     "total": 10379.98,
+     "max_charge": 4979.52,
+     "date": "2024-08-06"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1723075200000,
+     "count": 2,
+     "total": 8539.06,
+     "max_charge": 4981.02,
+     "date": "2024-08-08"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1723593600000,
+     "count": 3,
+     "total": 6755.5,
+     "max_charge": 4620.9,
+     "date": "2024-08-14"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1723680000000,
+     "count": 2,
+     "total": 7605.92,
+     "max_charge": 4624.04,
+     "date": "2024-08-15"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1724198400000,
+     "count": 2,
+     "total": 6410.95,
+     "max_charge": 4994.77,
+     "date": "2024-08-21"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1724284800000,
+     "count": 3,
+     "total": 8382.74,
+     "max_charge": 4936.1,
+     "date": "2024-08-22"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1724889600000,
+     "count": 5,
+     "total": 11590.81,
+     "max_charge": 4997.15,
+     "date": "2024-08-29"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1726185600000,
+     "count": 4,
+     "total": 9478.67,
+     "max_charge": 4949.71,
+     "date": "2024-09-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1726617600000,
+     "count": 6,
+     "total": 20210.43,
+     "max_charge": 4999.82,
+     "date": "2024-09-18"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1726704000000,
+     "count": 5,
+     "total": 10925.22,
+     "max_charge": 4996.15,
+     "date": "2024-09-19"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1729555200000,
+     "count": 4,
+     "total": 13588.03,
+     "max_charge": 4967.85,
+     "date": "2024-10-22"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1729728000000,
+     "count": 3,
+     "total": 7701.53,
+     "max_charge": 3847.27,
+     "date": "2024-10-24"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1730073600000,
+     "count": 2,
+     "total": 6122.75,
+     "max_charge": 4410.0,
+     "date": "2024-10-28"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1730246400000,
+     "count": 4,
+     "total": 17312.96,
+     "max_charge": 4942.6,
+     "date": "2024-10-30"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1730937600000,
+     "count": 2,
+     "total": 9098.02,
+     "max_charge": 4839.32,
+     "date": "2024-11-07"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1731456000000,
+     "count": 3,
+     "total": 7665.9,
+     "max_charge": 4997.18,
+     "date": "2024-11-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1731542400000,
+     "count": 2,
+     "total": 6275.84,
+     "max_charge": 4987.24,
+     "date": "2024-11-14"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1731974400000,
+     "count": 2,
+     "total": 9183.2,
+     "max_charge": 4799.96,
+     "date": "2024-11-19"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1732060800000,
+     "count": 3,
+     "total": 5367.02,
+     "max_charge": 4501.1,
+     "date": "2024-11-20"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1732579200000,
+     "count": 2,
+     "total": 5484.39,
+     "max_charge": 2748.0,
+     "date": "2024-11-26"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1735776000000,
+     "count": 3,
+     "total": 9538.39,
+     "max_charge": 4909.48,
+     "date": "2025-01-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1735862400000,
+     "count": 2,
+     "total": 9584.73,
+     "max_charge": 4812.59,
+     "date": "2025-01-03"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1736294400000,
+     "count": 2,
+     "total": 8424.58,
+     "max_charge": 4990.42,
+     "date": "2025-01-08"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1736899200000,
+     "count": 4,
+     "total": 12821.09,
+     "max_charge": 4911.02,
+     "date": "2025-01-15"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1738540800000,
+     "count": 2,
+     "total": 7294.32,
+     "max_charge": 4814.32,
+     "date": "2025-02-03"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1738800000000,
+     "count": 4,
+     "total": 9303.62,
+     "max_charge": 4986.32,
+     "date": "2025-02-06"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1739836800000,
+     "count": 2,
+     "total": 7150.24,
+     "max_charge": 3773.0,
+     "date": "2025-02-18"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1740614400000,
+     "count": 3,
+     "total": 9598.14,
+     "max_charge": 4590.62,
+     "date": "2025-02-27"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1741046400000,
+     "count": 2,
+     "total": 5229.18,
+     "max_charge": 4990.52,
+     "date": "2025-03-04"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1741564800000,
+     "count": 2,
+     "total": 5439.72,
+     "max_charge": 4909.0,
+     "date": "2025-03-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1741910400000,
+     "count": 2,
+     "total": 5675.5,
+     "max_charge": 4838.0,
+     "date": "2025-03-14"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1742169600000,
+     "count": 2,
+     "total": 5989.66,
+     "max_charge": 4965.74,
+     "date": "2025-03-17"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1742947200000,
+     "count": 2,
+     "total": 6726.3,
+     "max_charge": 4954.22,
+     "date": "2025-03-26"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1743465600000,
+     "count": 3,
+     "total": 6036.84,
+     "max_charge": 4863.84,
+     "date": "2025-04-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1743552000000,
+     "count": 2,
+     "total": 9277.38,
+     "max_charge": 4966.14,
+     "date": "2025-04-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1744243200000,
+     "count": 2,
+     "total": 5502.45,
+     "max_charge": 4922.93,
+     "date": "2025-04-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1746057600000,
+     "count": 8,
+     "total": 22476.45,
+     "max_charge": 4950.3,
+     "date": "2025-05-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1746144000000,
+     "count": 3,
+     "total": 6330.33,
+     "max_charge": 4998.76,
+     "date": "2025-05-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1746489600000,
+     "count": 2,
+     "total": 7648.15,
+     "max_charge": 4680.34,
+     "date": "2025-05-06"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1746748800000,
+     "count": 2,
+     "total": 7142.48,
+     "max_charge": 4943.48,
+     "date": "2025-05-09"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1747094400000,
+     "count": 2,
+     "total": 5389.86,
+     "max_charge": 4991.86,
+     "date": "2025-05-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1747267200000,
+     "count": 4,
+     "total": 6808.36,
+     "max_charge": 4420.16,
+     "date": "2025-05-15"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1747612800000,
+     "count": 3,
+     "total": 7799.16,
+     "max_charge": 4972.89,
+     "date": "2025-05-19"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1748390400000,
+     "count": 2,
+     "total": 5613.26,
+     "max_charge": 4098.76,
+     "date": "2025-05-28"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1748822400000,
+     "count": 4,
+     "total": 17008.41,
+     "max_charge": 4999.92,
+     "date": "2025-06-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1749081600000,
+     "count": 3,
+     "total": 6836.53,
+     "max_charge": 4979.86,
+     "date": "2025-06-05"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1749513600000,
+     "count": 3,
+     "total": 6314.14,
+     "max_charge": 4977.0,
+     "date": "2025-06-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1749686400000,
+     "count": 3,
+     "total": 7942.06,
+     "max_charge": 4995.7,
+     "date": "2025-06-12"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1750723200000,
+     "count": 2,
+     "total": 5093.28,
+     "max_charge": 4986.42,
+     "date": "2025-06-24"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1750809600000,
+     "count": 3,
+     "total": 9485.47,
+     "max_charge": 4388.68,
+     "date": "2025-06-25"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1751328000000,
+     "count": 2,
+     "total": 7838.16,
+     "max_charge": 4949.98,
+     "date": "2025-07-01"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1752105600000,
+     "count": 2,
+     "total": 6905.32,
+     "max_charge": 4986.32,
+     "date": "2025-07-10"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1752451200000,
+     "count": 3,
+     "total": 6019.7,
+     "max_charge": 4972.9,
+     "date": "2025-07-14"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1752624000000,
+     "count": 2,
+     "total": 9894.77,
+     "max_charge": 4972.9,
+     "date": "2025-07-16"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1753315200000,
+     "count": 4,
+     "total": 16694.79,
+     "max_charge": 4995.0,
+     "date": "2025-07-24"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1754352000000,
+     "count": 4,
+     "total": 9724.83,
+     "max_charge": 4888.83,
+     "date": "2025-08-05"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1754956800000,
+     "count": 5,
+     "total": 8773.34,
+     "max_charge": 4582.02,
+     "date": "2025-08-12"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1755648000000,
+     "count": 4,
+     "total": 8619.48,
+     "max_charge": 3101.0,
+     "date": "2025-08-20"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1755734400000,
+     "count": 3,
+     "total": 12588.87,
+     "max_charge": 4989.5,
+     "date": "2025-08-21"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1756080000000,
+     "count": 2,
+     "total": 9233.37,
+     "max_charge": 4963.64,
+     "date": "2025-08-25"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1756252800000,
+     "count": 3,
+     "total": 11518.24,
+     "max_charge": 4997.8,
+     "date": "2025-08-27"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1756771200000,
+     "count": 7,
+     "total": 23987.16,
+     "max_charge": 4999.2,
+     "date": "2025-09-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1756857600000,
+     "count": 3,
+     "total": 11410.02,
+     "max_charge": 4995.3,
+     "date": "2025-09-03"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1757289600000,
+     "count": 3,
+     "total": 5095.14,
+     "max_charge": 3947.08,
+     "date": "2025-09-08"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1757376000000,
+     "count": 3,
+     "total": 10183.72,
+     "max_charge": 4990.34,
+     "date": "2025-09-09"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761004800000,
+     "count": 2,
+     "total": 9770.42,
+     "max_charge": 4965.92,
+     "date": "2025-10-21"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761091200000,
+     "count": 7,
+     "total": 29088.68,
+     "max_charge": 4999.68,
+     "date": "2025-10-22"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761177600000,
+     "count": 4,
+     "total": 14525.12,
+     "max_charge": 4995.76,
+     "date": "2025-10-23"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761264000000,
+     "count": 3,
+     "total": 10540.64,
+     "max_charge": 4572.86,
+     "date": "2025-10-24"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761609600000,
+     "count": 3,
+     "total": 10767.62,
+     "max_charge": 4999.62,
+     "date": "2025-10-28"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1761782400000,
+     "count": 2,
+     "total": 7251.56,
+     "max_charge": 3825.2,
+     "date": "2025-10-30"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1762128000000,
+     "count": 4,
+     "total": 15024.06,
+     "max_charge": 4988.1,
+     "date": "2025-11-03"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1762214400000,
+     "count": 5,
+     "total": 13274.1,
+     "max_charge": 4953.52,
+     "date": "2025-11-04"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1762473600000,
+     "count": 4,
+     "total": 12807.22,
+     "max_charge": 4971.04,
+     "date": "2025-11-07"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1762905600000,
+     "count": 3,
+     "total": 6857.68,
+     "max_charge": 4995.7,
+     "date": "2025-11-12"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1762992000000,
+     "count": 2,
+     "total": 7203.6,
+     "max_charge": 4210.28,
+     "date": "2025-11-13"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1763596800000,
+     "count": 4,
+     "total": 11751.92,
+     "max_charge": 4984.18,
+     "date": "2025-11-20"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1764633600000,
+     "count": 2,
+     "total": 5536.5,
+     "max_charge": 4950.5,
+     "date": "2025-12-02"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1764720000000,
+     "count": 5,
+     "total": 11979.22,
+     "max_charge": 3921.46,
+     "date": "2025-12-03"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1765152000000,
+     "count": 3,
+     "total": 11718.64,
+     "max_charge": 4972.32,
+     "date": "2025-12-08"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1765497600000,
+     "count": 2,
+     "total": 9371.42,
+     "max_charge": 4875.64,
+     "date": "2025-12-12"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1766016000000,
+     "count": 4,
+     "total": 13808.56,
+     "max_charge": 4959.22,
+     "date": "2025-12-18"
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "transaction_date_ms": 1766102400000,
+     "count": 2,
+     "total": 5558.9,
+     "max_charge": 4994.46,
+     "date": "2025-12-19"
+    }
+   ]
+  },
+  "purchase_order_groups": [
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District Department of Transportation",
+    "date": "2023-08-28",
+    "reason": "Repeated amounts near $10,000",
+    "total": 29886.19,
+    "orders": [
+     {
+      "po": "PO693241",
+      "amount": 9956.69
+     },
+     {
+      "po": "PO693270",
+      "amount": 9954.5
+     },
+     {
+      "po": "PO693303",
+      "amount": 9975.0
+     }
+    ]
+   },
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District Department of Transportation",
+    "date": "2022-09-15",
+    "reason": "Repeated amounts near $10,000",
+    "total": 19992.67,
+    "orders": [
+     {
+      "po": "PO671483",
+      "amount": 9998.12
+     },
+     {
+      "po": "PO671484",
+      "amount": 9994.55
+     }
+    ]
+   },
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District Department of Transportation",
+    "date": "2022-09-21",
+    "reason": "Repeated amounts near $10,000",
+    "total": 19980.28,
+    "orders": [
+     {
+      "po": "PO671967",
+      "amount": 9983.68
+     },
+     {
+      "po": "PO671968",
+      "amount": 9996.6
+     }
+    ]
+   },
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District Department of Transportation",
+    "date": "2023-01-30",
+    "reason": "Repeated amounts near $10,000",
+    "total": 19925.15,
+    "orders": [
+     {
+      "po": "PO682234",
+      "amount": 9932.94
+     },
+     {
+      "po": "PO682235",
+      "amount": 9992.21
+     }
+    ]
+   },
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District Department of Transportation",
+    "date": "2023-07-26",
+    "reason": "Repeated amounts near $10,000",
+    "total": 19719.57,
+    "orders": [
+     {
+      "po": "PO690942",
+      "amount": 9758.48
+     },
+     {
+      "po": "PO690949",
+      "amount": 9961.09
+     }
+    ]
+   },
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District of Columbia Public Schools",
+    "date": "2024-06-21",
+    "reason": "Repeated amounts near $10,000",
+    "total": 19676.63,
+    "orders": [
+     {
+      "po": "PO709460",
+      "amount": 9720.63
+     },
+     {
+      "po": "PO709462",
+      "amount": 9956.0
+     }
+    ]
+   },
+   {
+    "vendor": "ABC Technical Solutions",
+    "agency": "District Department of Transportation",
+    "date": "2025-09-15",
+    "reason": "Repeated amounts near $10,000",
+    "total": 19883.45,
+    "orders": [
+     {
+      "po": "PO729552",
+      "amount": 9917.85
+     },
+     {
+      "po": "PO729573",
+      "amount": 9965.6
+     }
+    ]
+   }
+  ]
+ },
+ "dcps_comparison": {
+  "note": "Share of each seller descriptor's positive DCPS charges, 2022-2025, from $4,900 to $4,999.99. Purchase-order names are matched by name only.",
+  "dcps_near_limit_charges": 735,
+  "dcps_charges": 44943,
+  "dcps_share_of_citywide_near": 0.47,
+  "abc": {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "charges": 629,
+   "total": 1729433.1,
+   "near": 147,
+   "near_share": 0.234,
+   "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
+   "flagged_purchase_order_groups": 7,
+   "same_day_days": 123,
+   "same_day_per_100_charges": 19.6
+  },
+  "same_day_by_seller": [
+   {
+    "seller": "Metropolitan (3 card names)",
+    "days": 196,
+    "charges": 1646,
+    "per_100": 11.9
+   },
+   {
+    "seller": "Precision Capital",
+    "days": 132,
+    "charges": 1141,
+    "per_100": 11.6
+   },
+   {
+    "seller": "ABC Technical Solution…",
+    "days": 123,
+    "charges": 629,
+    "per_100": 19.6
+   },
+   {
+    "seller": "Total Office Products (2)",
+    "days": 95,
+    "charges": 902,
+    "per_100": 10.5
+   },
+   {
+    "seller": "U.S. Office Solutions",
+    "days": 86,
+    "charges": 975,
+    "per_100": 8.8
+   },
+   {
+    "seller": "ABC Supply",
+    "days": 60,
+    "charges": 359,
+    "per_100": 16.7
+   },
+   {
+    "seller": "Bluebay Office",
+    "days": 58,
+    "charges": 676,
+    "per_100": 8.6
+   },
+   {
+    "seller": "General Merchandis…",
+    "days": 35,
+    "charges": 383,
+    "per_100": 9.1
+   },
+   {
+    "seller": "Laser Art",
+    "days": 28,
+    "charges": 456,
+    "per_100": 6.1
+   },
+   {
+    "seller": "Briscoe & Woods Se…",
+    "days": 4,
+    "charges": 151,
+    "per_100": 2.6
+   }
+  ],
+  "others_min": 0.032,
+  "others_max": 0.103,
+  "rows": [
+   {
+    "merchant": "ABC TECHNICAL SOLUTION",
+    "charges": 629,
+    "total": 1729433.1,
+    "near": 147,
+    "near_share": 0.234,
+    "purchase_order_name": "ABC TECHNICAL SOLUTIONS INC",
+    "flagged_purchase_order_groups": 7,
+    "same_day_days": 123,
+    "same_day_per_100_charges": 19.6
+   },
+   {
+    "merchant": "ABC SUPPLY",
+    "charges": 359,
+    "total": 842482.14,
+    "near": 37,
+    "near_share": 0.103,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 60,
+    "same_day_per_100_charges": 16.7
+   },
+   {
+    "merchant": "IN *BRISCOE & WOODS SE",
+    "charges": 151,
+    "total": 303335.19,
+    "near": 15,
+    "near_share": 0.099,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 4,
+    "same_day_per_100_charges": 2.6
+   },
+   {
+    "merchant": "TOTAL OFFICE PRODUCTS",
+    "charges": 144,
+    "total": 252563.27,
+    "near": 12,
+    "near_share": 0.083,
+    "purchase_order_name": "TOTAL OFFICE PRODUCTS INC",
+    "flagged_purchase_order_groups": 3,
+    "same_day_days": 17,
+    "same_day_per_100_charges": 11.8
+   },
+   {
+    "merchant": "METROPOLITAN OFFICE PR",
+    "charges": 41,
+    "total": 84212.93,
+    "near": 3,
+    "near_share": 0.073,
+    "purchase_order_name": "METROPOLITAN OFFICE PRODUCTS",
+    "flagged_purchase_order_groups": 12,
+    "same_day_days": 7,
+    "same_day_per_100_charges": 17.1
+   },
+   {
+    "merchant": "IN *PRECISION CAPITAL",
+    "charges": 1141,
+    "total": 1970807.58,
+    "near": 74,
+    "near_share": 0.065,
+    "purchase_order_name": "PRECISION CAPITAL PARTNERS, LLC",
+    "flagged_purchase_order_groups": 1,
+    "same_day_days": 132,
+    "same_day_per_100_charges": 11.6
+   },
+   {
+    "merchant": "BLUEBAY OFFICE INC",
+    "charges": 676,
+    "total": 1100572.96,
+    "near": 42,
+    "near_share": 0.062,
+    "purchase_order_name": "BLUEBAY OFFICE INC",
+    "flagged_purchase_order_groups": 1,
+    "same_day_days": 58,
+    "same_day_per_100_charges": 8.6
+   },
+   {
+    "merchant": "LASER ART INC",
+    "charges": 456,
+    "total": 746934.51,
+    "near": 25,
+    "near_share": 0.055,
+    "purchase_order_name": "LASER ART INC",
+    "flagged_purchase_order_groups": 5,
+    "same_day_days": 28,
+    "same_day_per_100_charges": 6.1
+   },
+   {
+    "merchant": "IN *GENERAL MERCHANDIS",
+    "charges": 383,
+    "total": 532391.58,
+    "near": 19,
+    "near_share": 0.05,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 35,
+    "same_day_per_100_charges": 9.1
+   },
+   {
+    "merchant": "U.S. OFFICE SOLUTIONS",
+    "charges": 975,
+    "total": 1525315.12,
+    "near": 47,
+    "near_share": 0.048,
+    "purchase_order_name": "SKY LLC DBA/US OFFICE SOLUTIONS",
+    "flagged_purchase_order_groups": 6,
+    "same_day_days": 86,
+    "same_day_per_100_charges": 8.8
+   },
+   {
+    "merchant": "METROPOLITAN",
+    "charges": 1102,
+    "total": 1821156.99,
+    "near": 51,
+    "near_share": 0.046,
+    "purchase_order_name": null,
+    "flagged_purchase_order_groups": 0,
+    "same_day_days": 135,
+    "same_day_per_100_charges": 12.3
+   },
+   {
+    "merchant": "TOTAL OFFICE PRODUCTS,",
+    "charges": 758,
+    "total": 1046805.78,
+    "near": 30,
+    "near_share": 0.04,
+    "purchase_order_name": "TOTAL OFFICE PRODUCTS INC",
+    "flagged_purchase_order_groups": 3,
+    "same_day_days": 78,
+    "same_day_per_100_charges": 10.3
+   },
+   {
+    "merchant": "METROPOLITAN OFFICE",
+    "charges": 503,
+    "total": 688331.38,
+    "near": 16,
+    "near_share": 0.032,
+    "purchase_order_name": "METROPOLITAN OFFICE PRODUCTS",
+    "flagged_purchase_order_groups": 12,
+    "same_day_days": 54,
+    "same_day_per_100_charges": 10.7
+   }
+  ],
+  "by_year": [
+   {
+    "year": 2022,
+    "near": 124,
+    "near_total": 616515.47,
+    "other": 11678,
+    "other_total": 7942558.57
+   },
+   {
+    "year": 2023,
+    "near": 163,
+    "near_total": 811220.88,
+    "other": 12736,
+    "other_total": 9739986.25
+   },
+   {
+    "year": 2024,
+    "near": 200,
+    "near_total": 995706.27,
+    "other": 11415,
+    "other_total": 9637051.23
+   },
+   {
+    "year": 2025,
+    "near": 248,
+    "near_total": 1233594.08,
+    "other": 8379,
+    "other_total": 8396386.91
+   }
+  ]
+ },
+ "abc_purchase_orders_dcps": {
+  "orders": 139,
+  "total": 866132.12,
+  "near_10k_orders": 26,
+  "near_10k_total": 258422.04,
+  "contract_c16077_orders": 108,
+  "supply_schedule_orders": 0,
+  "no_contract_orders": 27,
+  "rows": [
+   {
+    "po": "PO662672",
+    "contract": "C16077",
+    "amount": 4973.62,
+    "ordered_ms": 1649950640000
+   },
+   {
+    "po": "PO663346",
+    "contract": "C16077",
+    "amount": 4472.42,
+    "ordered_ms": 1651498228000
+   },
+   {
+    "po": "PO663530",
+    "contract": "C16077",
+    "amount": 6986.68,
+    "ordered_ms": 1651752089000
+   },
+   {
+    "po": "PO663531",
+    "contract": "C16077",
+    "amount": 4945.14,
+    "ordered_ms": 1651752091000
+   },
+   {
+    "po": "PO665480",
+    "contract": "C16077",
+    "amount": 2322.0,
+    "ordered_ms": 1654776058000
+   },
+   {
+    "po": "PO666467",
+    "contract": "C16077",
+    "amount": 1257.2,
+    "ordered_ms": 1656105276000
+   },
+   {
+    "po": "PO666610",
+    "contract": "C16077",
+    "amount": 4997.41,
+    "ordered_ms": 1656502305000
+   },
+   {
+    "po": "PO667854",
+    "contract": "C16077",
+    "amount": 500.0,
+    "ordered_ms": 1658942301000
+   },
+   {
+    "po": "PO668113",
+    "contract": "C16077",
+    "amount": 8883.88,
+    "ordered_ms": 1659361963000
+   },
+   {
+    "po": "PO668539",
+    "contract": "C16077",
+    "amount": 6485.88,
+    "ordered_ms": 1659699992000
+   },
+   {
+    "po": "PO669059",
+    "contract": "C16077",
+    "amount": 7265.6,
+    "ordered_ms": 1660585635000
+   },
+   {
+    "po": "PO669235",
+    "contract": "C16077",
+    "amount": 9916.5,
+    "ordered_ms": 1660763365000
+   },
+   {
+    "po": "PO669236",
+    "contract": "C16077",
+    "amount": 7428.4,
+    "ordered_ms": 1660764261000
+   },
+   {
+    "po": "PO669238",
+    "contract": "C16077",
+    "amount": 2871.96,
+    "ordered_ms": 1660764528000
+   },
+   {
+    "po": "PO669281",
+    "contract": "C16077",
+    "amount": 2741.6,
+    "ordered_ms": 1660765554000
+   },
+   {
+    "po": "PO669282",
+    "contract": "C16077",
+    "amount": 17342.52,
+    "ordered_ms": 1660765575000
+   },
+   {
+    "po": "PO669941",
+    "contract": "C16077",
+    "amount": 4827.0,
+    "ordered_ms": 1661561727000
+   },
+   {
+    "po": "PO669913",
+    "contract": "C15346-V6",
+    "amount": 6103.5,
+    "ordered_ms": 1661561952000
+   },
+   {
+    "po": "PO670214",
+    "contract": "C16077",
+    "amount": 12761.8,
+    "ordered_ms": 1661813872000
+   },
+   {
+    "po": "PO670321",
+    "contract": "C16077",
+    "amount": 5398.6,
+    "ordered_ms": 1661898499000
+   },
+   {
+    "po": "PO670546",
+    "contract": "C16077",
+    "amount": 18438.16,
+    "ordered_ms": 1662072475000
+   },
+   {
+    "po": "PO671121",
+    "contract": "C16077",
+    "amount": 6103.5,
+    "ordered_ms": 1662983504000
+   },
+   {
+    "po": "PO671143",
+    "contract": "n/a",
+    "amount": 14223.84,
+    "ordered_ms": 1662999749000
+   },
+   {
+    "po": "PO671461",
+    "contract": "C16077",
+    "amount": 1840.9,
+    "ordered_ms": 1663199110000
+   },
+   {
+    "po": "PO671537",
+    "contract": "C16077",
+    "amount": 2853.64,
+    "ordered_ms": 1663279173000
+   },
+   {
+    "po": "PO671685",
+    "contract": "C16077",
+    "amount": 4100.0,
+    "ordered_ms": 1663351384000
+   },
+   {
+    "po": "PO671990",
+    "contract": "C16077",
+    "amount": 9119.08,
+    "ordered_ms": 1663801058000
+   },
+   {
+    "po": "PO674927",
+    "contract": "C16077",
+    "amount": 1896.08,
+    "ordered_ms": 1666200055000
+   },
+   {
+    "po": "PO675166",
+    "contract": "C16077",
+    "amount": 3582.52,
+    "ordered_ms": 1666378468000
+   },
+   {
+    "po": "PO675605",
+    "contract": "C16077",
+    "amount": 1994.46,
+    "ordered_ms": 1666879559000
+   },
+   {
+    "po": "PO675620",
+    "contract": "C16077",
+    "amount": 4981.8,
+    "ordered_ms": 1666880799000
+   },
+   {
+    "po": "PO675974",
+    "contract": "C16077",
+    "amount": 1319.14,
+    "ordered_ms": 1667347118000
+   },
+   {
+    "po": "PO676209",
+    "contract": "C16077",
+    "amount": 1903.02,
+    "ordered_ms": 1667495528000
+   },
+   {
+    "po": "PO677183",
+    "contract": "C16077",
+    "amount": 1769.62,
+    "ordered_ms": 1668633437000
+   },
+   {
+    "po": "PO677829",
+    "contract": "C16077",
+    "amount": 1340.88,
+    "ordered_ms": 1669656307000
+   },
+   {
+    "po": "PO678842",
+    "contract": "C16077",
+    "amount": 9861.8,
+    "ordered_ms": 1670639267000
+   },
+   {
+    "po": "PO679814",
+    "contract": "C16077",
+    "amount": 2083.34,
+    "ordered_ms": 1671844057000
+   },
+   {
+    "po": "PO681708",
+    "contract": "C16077",
+    "amount": 5055.0,
+    "ordered_ms": 1674094667000
+   },
+   {
+    "po": "PO683113",
+    "contract": "C16077",
+    "amount": 1210.16,
+    "ordered_ms": 1675958954000
+   },
+   {
+    "po": "PO683384",
+    "contract": "C16077",
+    "amount": 1102.02,
+    "ordered_ms": 1676333970000
+   },
+   {
+    "po": "PO685357",
+    "contract": "C16077",
+    "amount": 24963.5,
+    "ordered_ms": 1680032903000
+   },
+   {
+    "po": "PO686686",
+    "contract": "C16077",
+    "amount": 3459.3,
+    "ordered_ms": 1682440281000
+   },
+   {
+    "po": "PO688713",
+    "contract": "N/A",
+    "amount": 20284.02,
+    "ordered_ms": 1685996191000
+   },
+   {
+    "po": "PO689421",
+    "contract": "C16077",
+    "amount": 6001.8,
+    "ordered_ms": 1687451366000
+   },
+   {
+    "po": "PO689737",
+    "contract": "C16077",
+    "amount": 9387.74,
+    "ordered_ms": 1687966594000
+   },
+   {
+    "po": "PO689967",
+    "contract": "C16077",
+    "amount": 5000.1,
+    "ordered_ms": 1688408685000
+   },
+   {
+    "po": "PO693259",
+    "contract": "C16077",
+    "amount": 7376.32,
+    "ordered_ms": 1693230250000
+   },
+   {
+    "po": "PO693515",
+    "contract": "N/A",
+    "amount": 6999.0,
+    "ordered_ms": 1693418438000
+   },
+   {
+    "po": "PO698014",
+    "contract": "C16077",
+    "amount": 2076.18,
+    "ordered_ms": 1697754176000
+   },
+   {
+    "po": "PO698523",
+    "contract": "C16077",
+    "amount": 4383.1,
+    "ordered_ms": 1698423050000
+   },
+   {
+    "po": "PO701017",
+    "contract": "C16077",
+    "amount": 4190.38,
+    "ordered_ms": 1702300695000
+   },
+   {
+    "po": "PO701115",
+    "contract": "C16077",
+    "amount": 1140.56,
+    "ordered_ms": 1702395559000
+   },
+   {
+    "po": "PO701717",
+    "contract": "C16077",
+    "amount": 2343.84,
+    "ordered_ms": 1703166678000
+   },
+   {
+    "po": "PO703339",
+    "contract": "C16077",
+    "amount": 9915.0,
+    "ordered_ms": 1706194127000
+   },
+   {
+    "po": "PO704210",
+    "contract": "C16077",
+    "amount": 9900.0,
+    "ordered_ms": 1707918738000
+   },
+   {
+    "po": "PO704780",
+    "contract": "C16077",
+    "amount": 4848.0,
+    "ordered_ms": 1709212037000
+   },
+   {
+    "po": "PO704934",
+    "contract": "C16077",
+    "amount": 2052.68,
+    "ordered_ms": 1709566788000
+   },
+   {
+    "po": "PO704940",
+    "contract": "C16077",
+    "amount": 3609.58,
+    "ordered_ms": 1709568648000
+   },
+   {
+    "po": "PO705067",
+    "contract": "C16077",
+    "amount": 3373.7,
+    "ordered_ms": 1709665093000
+   },
+   {
+    "po": "PO705135",
+    "contract": "C16077",
+    "amount": 1998.32,
+    "ordered_ms": 1709753940000
+   },
+   {
+    "po": "PO705339",
+    "contract": "C16077",
+    "amount": 2857.9,
+    "ordered_ms": 1710248543000
+   },
+   {
+    "po": "PO705684",
+    "contract": "C16077",
+    "amount": 9998.1,
+    "ordered_ms": 1710952601000
+   },
+   {
+    "po": "PO705838",
+    "contract": "C16077",
+    "amount": 369.11,
+    "ordered_ms": 1711382146000
+   },
+   {
+    "po": "PO706374",
+    "contract": "N/A",
+    "amount": 4950.0,
+    "ordered_ms": 1712591619000
+   },
+   {
+    "po": "PO706421",
+    "contract": "N/A",
+    "amount": 3462.5,
+    "ordered_ms": 1712669651000
+   },
+   {
+    "po": "PO707126",
+    "contract": "C16077",
+    "amount": 1365.82,
+    "ordered_ms": 1714393821000
+   },
+   {
+    "po": "PO707332",
+    "contract": "C16077",
+    "amount": 1498.4,
+    "ordered_ms": 1714663807000
+   },
+   {
+    "po": "PO707554",
+    "contract": "C16077",
+    "amount": 2869.6,
+    "ordered_ms": 1715257136000
+   },
+   {
+    "po": "PO707555",
+    "contract": "C16077",
+    "amount": 9990.0,
+    "ordered_ms": 1715258502000
+   },
+   {
+    "po": "PO707899",
+    "contract": "C16077",
+    "amount": 1398.25,
+    "ordered_ms": 1715966663000
+   },
+   {
+    "po": "PO707936",
+    "contract": "N/A",
+    "amount": 7503.12,
+    "ordered_ms": 1716174864000
+   },
+   {
+    "po": "PO708085",
+    "contract": "C16077",
+    "amount": 9961.0,
+    "ordered_ms": 1716393158000
+   },
+   {
+    "po": "PO708610",
+    "contract": "C16077",
+    "amount": 9914.23,
+    "ordered_ms": 1717515736000
+   },
+   {
+    "po": "PO708835",
+    "contract": "C16077",
+    "amount": 7000.0,
+    "ordered_ms": 1718126183000
+   },
+   {
+    "po": "PO708876",
+    "contract": "C16077",
+    "amount": 1400.12,
+    "ordered_ms": 1718126234000
+   },
+   {
+    "po": "PO708878",
+    "contract": "C16077",
+    "amount": 9950.0,
+    "ordered_ms": 1718126252000
+   },
+   {
+    "po": "PO708992",
+    "contract": "C16077",
+    "amount": 9954.89,
+    "ordered_ms": 1718205534000
+   },
+   {
+    "po": "PO709250",
+    "contract": "C16077",
+    "amount": 511.6,
+    "ordered_ms": 1718645281000
+   },
+   {
+    "po": "PO709264",
+    "contract": "C16077",
+    "amount": 9990.0,
+    "ordered_ms": 1718648919000
+   },
+   {
+    "po": "PO709345",
+    "contract": "C16077",
+    "amount": 9869.7,
+    "ordered_ms": 1718733007000
+   },
+   {
+    "po": "PO709462",
+    "contract": "N/A",
+    "amount": 9956.0,
+    "ordered_ms": 1718975622000
+   },
+   {
+    "po": "PO709460",
+    "contract": "N/A",
+    "amount": 9720.63,
+    "ordered_ms": 1718976513000
+   },
+   {
+    "po": "PO709467",
+    "contract": "C16077",
+    "amount": 2519.18,
+    "ordered_ms": 1718977388000
+   },
+   {
+    "po": "PO709583",
+    "contract": "C16077",
+    "amount": 9927.64,
+    "ordered_ms": 1719326719000
+   },
+   {
+    "po": "PO709616",
+    "contract": "C16077",
+    "amount": 9286.62,
+    "ordered_ms": 1719406792000
+   },
+   {
+    "po": "PO709710",
+    "contract": "C16077",
+    "amount": 9990.68,
+    "ordered_ms": 1719503423000
+   },
+   {
+    "po": "PO709883",
+    "contract": "C16077",
+    "amount": 6493.42,
+    "ordered_ms": 1719947929000
+   },
+   {
+    "po": "PO709907",
+    "contract": "C16077",
+    "amount": 3134.88,
+    "ordered_ms": 1720013708000
+   },
+   {
+    "po": "PO710226",
+    "contract": "C16077",
+    "amount": 9966.15,
+    "ordered_ms": 1720632190000
+   },
+   {
+    "po": "PO710240",
+    "contract": "C16077",
+    "amount": 4358.46,
+    "ordered_ms": 1720636183000
+   },
+   {
+    "po": "PO710252",
+    "contract": "C16077",
+    "amount": 4995.0,
+    "ordered_ms": 1720636333000
+   },
+   {
+    "po": "PO710242",
+    "contract": "C16077",
+    "amount": 1379.4,
+    "ordered_ms": 1720636357000
+   },
+   {
+    "po": "PO710298",
+    "contract": "N/A",
+    "amount": 5836.4,
+    "ordered_ms": 1720715656000
+   },
+   {
+    "po": "PO710563",
+    "contract": "n/a",
+    "amount": 2171.9,
+    "ordered_ms": 1721235317000
+   },
+   {
+    "po": "PO710578",
+    "contract": "N/A",
+    "amount": 778.44,
+    "ordered_ms": 1721238772000
+   },
+   {
+    "po": "PO710611",
+    "contract": "N/A",
+    "amount": 1650.0,
+    "ordered_ms": 1721311628000
+   },
+   {
+    "po": "PO710649",
+    "contract": "C16077",
+    "amount": 945.25,
+    "ordered_ms": 1721322057000
+   },
+   {
+    "po": "PO710797",
+    "contract": "C16077",
+    "amount": 4995.0,
+    "ordered_ms": 1721663506000
+   },
+   {
+    "po": "PO710857",
+    "contract": "C16077",
+    "amount": 9953.56,
+    "ordered_ms": 1721738465000
+   },
+   {
+    "po": "PO710855",
+    "contract": "N/A",
+    "amount": 1600.0,
+    "ordered_ms": 1721739244000
+   },
+   {
+    "po": "PO710875",
+    "contract": "N/A",
+    "amount": 2586.68,
+    "ordered_ms": 1721744451000
+   },
+   {
+    "po": "PO711327",
+    "contract": "C16077",
+    "amount": 7992.22,
+    "ordered_ms": 1722439844000
+   },
+   {
+    "po": "PO711659",
+    "contract": "C16077",
+    "amount": 3215.0,
+    "ordered_ms": 1723048886000
+   },
+   {
+    "po": "PO711729",
+    "contract": "N/A",
+    "amount": 5977.4,
+    "ordered_ms": 1723129338000
+   },
+   {
+    "po": "PO712217",
+    "contract": "N/A",
+    "amount": 1621.0,
+    "ordered_ms": 1724074004000
+   },
+   {
+    "po": "PO718045",
+    "contract": "C16077",
+    "amount": 3421.0,
+    "ordered_ms": 1731524753000
+   },
+   {
+    "po": "PO718679",
+    "contract": "N/A",
+    "amount": 1837.44,
+    "ordered_ms": 1732561541000
+   },
+   {
+    "po": "PO719080",
+    "contract": "N/A",
+    "amount": 6550.0,
+    "ordered_ms": 1733403705000
+   },
+   {
+    "po": "PO719786",
+    "contract": "N/A",
+    "amount": 6894.4,
+    "ordered_ms": 1734440741000
+   },
+   {
+    "po": "PO719826",
+    "contract": "N/A",
+    "amount": 4866.56,
+    "ordered_ms": 1734460099000
+   },
+   {
+    "po": "PO720771",
+    "contract": "N/A",
+    "amount": 1910.26,
+    "ordered_ms": 1736423123000
+   },
+   {
+    "po": "PO722048",
+    "contract": "N/A",
+    "amount": 9828.06,
+    "ordered_ms": 1738843540000
+   },
+   {
+    "po": "PO723086",
+    "contract": "N/A",
+    "amount": 5938.34,
+    "ordered_ms": 1741175943000
+   },
+   {
+    "po": "PO723636",
+    "contract": "C16077",
+    "amount": 9993.28,
+    "ordered_ms": 1742386991000
+   },
+   {
+    "po": "PO724421",
+    "contract": "C16077",
+    "amount": 6674.46,
+    "ordered_ms": 1744023906000
+   },
+   {
+    "po": "PO724598",
+    "contract": "C1650-V4",
+    "amount": 2748.06,
+    "ordered_ms": 1744285216000
+   },
+   {
+    "po": "PO725010",
+    "contract": "C16077",
+    "amount": 9958.08,
+    "ordered_ms": 1745860494000
+   },
+   {
+    "po": "PO725012",
+    "contract": "C16077",
+    "amount": 2783.2,
+    "ordered_ms": 1745860573000
+   },
+   {
+    "po": "PO725139",
+    "contract": "C16077",
+    "amount": 3950.0,
+    "ordered_ms": 1746193580000
+   },
+   {
+    "po": "PO725249",
+    "contract": "C16077",
+    "amount": 2083.35,
+    "ordered_ms": 1746624892000
+   },
+   {
+    "po": "PO725256",
+    "contract": "C16077",
+    "amount": 9960.0,
+    "ordered_ms": 1746625930000
+   },
+   {
+    "po": "PO725248",
+    "contract": "C16077",
+    "amount": 1878.0,
+    "ordered_ms": 1746626195000
+   },
+   {
+    "po": "PO725676",
+    "contract": "C16077",
+    "amount": 9884.4,
+    "ordered_ms": 1747742302000
+   },
+   {
+    "po": "PO725773",
+    "contract": "C16077",
+    "amount": 9879.7,
+    "ordered_ms": 1747919665000
+   },
+   {
+    "po": "PO725929",
+    "contract": "C15346-V6",
+    "amount": 9995.88,
+    "ordered_ms": 1748439389000
+   },
+   {
+    "po": "PO726311",
+    "contract": "C15346-V6",
+    "amount": 2163.31,
+    "ordered_ms": 1749222540000
+   },
+   {
+    "po": "PO726340",
+    "contract": "C16077",
+    "amount": 25752.4,
+    "ordered_ms": 1749471362000
+   },
+   {
+    "po": "PO726422",
+    "contract": "C16077",
+    "amount": 4982.2,
+    "ordered_ms": 1749642890000
+   },
+   {
+    "po": "PO726660",
+    "contract": "C16077",
+    "amount": 3990.66,
+    "ordered_ms": 1750175676000
+   },
+   {
+    "po": "PO727369",
+    "contract": "C16077",
+    "amount": 1876.0,
+    "ordered_ms": 1752149299000
+   },
+   {
+    "po": "PO727380",
+    "contract": "N/A",
+    "amount": 9948.89,
+    "ordered_ms": 1752156696000
+   },
+   {
+    "po": "PO727593",
+    "contract": "N/A",
+    "amount": 55120.0,
+    "ordered_ms": 1752667784000
+   },
+   {
+    "po": "PO727777",
+    "contract": "N/A",
+    "amount": 3580.5,
+    "ordered_ms": 1753097940000
+   },
+   {
+    "po": "PO727865",
+    "contract": "C16077",
+    "amount": 8401.58,
+    "ordered_ms": 1753195090000
+   },
+   {
+    "po": "PO728051",
+    "contract": "C16077",
+    "amount": 1500.45,
+    "ordered_ms": 1753702586000
+   },
+   {
+    "po": "PO732584",
+    "contract": "N/A",
+    "amount": 9734.48,
+    "ordered_ms": 1761582198000
+   },
+   {
+    "po": "PO732864",
+    "contract": "C16077",
+    "amount": 9958.5,
+    "ordered_ms": 1761741973000
+   },
+   {
+    "po": "PO735016",
+    "contract": "C16077",
+    "amount": 2060.52,
+    "ordered_ms": 1765290980000
+   },
+   {
+    "po": "PO735019",
+    "contract": "C16077",
+    "amount": 9599.12,
+    "ordered_ms": 1765291391000
+   }
+  ],
+  "what_titles_describe": "The 2022-2023 order titles read in the purchase-order layer mostly describe custodial and cleaning supplies for individual schools, with some IT equipment; the contract field most often reads C16077, which we have not identified."
+ },
+ "abc_card_category": {
+  "rows": [
+   {
+    "category": "COMPUTER MAIN.-REPAIR-SERVICES NOT ELSEWHERE CLASS",
+    "over_2500": false,
+    "count": 310,
+    "total": 362747.53
+   },
+   {
+    "category": "COMPUTER MAIN.-REPAIR-SERVICES NOT ELSEWHERE CLASS",
+    "over_2500": true,
+    "count": 308,
+    "total": 1336472.12
+   },
+   {
+    "category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED",
+    "over_2500": false,
+    "count": 6,
+    "total": 10584.03
+   },
+   {
+    "category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED",
+    "over_2500": true,
+    "count": 5,
+    "total": 19629.42
+   }
+  ],
+  "over_2500_charges": 313,
+  "over_2500_total": 1356101.54,
+  "note": "Merchant category describes the seller as registered with the card network, not the item bought."
+ },
+ "audit_history": [
+  {
+   "id": "dca-2003-dcps",
+   "date": "2003-06-16",
+   "publisher": "DC Auditor",
+   "title": "Mismanagement, Noncompliance, and Ineffective Internal Controls Exposed School System Funds to a Significant Risk of Fraud, Waste, and Abuse",
+   "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf",
+   "scope": "DCPS, fiscal year 2001, extended to 2002 where appropriate (printed page 1)",
+   "limit_then": "$2,500 single purchase limit (printed pages 3 and 11)",
+   "finding": "DCPS cardholders circumvented the single purchase limit by splitting purchases (printed page 11). Examples: one cardholder's same-day, same-vendor classroom-supply purchases of $3,620.83 split into four transactions; another cardholder's four same-day plumbing-supply purchases totaling $4,346.85.",
+   "relevance": "Documented precedent: same-day, same-vendor charges that together exceed the limit were the pattern auditors found at DCPS."
+  },
+  {
+   "id": "oig-fy2023-ml",
+   "date": "2024",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 23-1-05MA(a) - District of Columbia Management Recommendations FY 2023",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-1-05MA%28a%29%20-%20District%20of%20Columbia%20Management%20Recommendations%20FY%202023.pdf",
+   "finding": "Findings 2023-003 (DHS, page 5) and 2023-008 (OCP, page 13): one of 40 sampled emergency purchase-card transactions in each lacked properly dated or signed receipt documentation.",
+   "relevance": "Documentation findings on emergency card use; not about splitting or DCPS."
+  },
+  {
+   "id": "oig-fy2024-ml",
+   "date": "2025-01-31",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 24-1-07MA(a) - District of Columbia Government Management Recommendations for Fiscal Year 2024",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20No.%2024-1-07MA%28a%29%20-%20District%20of%20Columbia%20Government%20Management%20Recommendations%20for%20Fiscal%20Year%202024.pdf",
+   "finding": "Finding 2024-001 (pages 3-4): controls over emergency and regular purchase-card disbursements were not operating effectively. 7 of 35 regular and 3 of 45 emergency transactions were not posted to the correct accounts; $4,207,121 remained in the card clearing account as of 18 October 2024. Cause cited: expense reports not submitted and approvals not timely. Management concurred and said a new process from 1 September 2024 resolves it.",
+   "relevance": "Citywide card review and approval weakness in the same period as the near-limit pattern; no splitting finding."
+  },
+  {
+   "id": "oig-fy2025-ml",
+   "date": "2026-01-30",
+   "publisher": "OIG (independent auditor's management letter)",
+   "title": "OIG No. 25-1-01MA(a) - District of Columbia Government Management Recommendations for Fiscal Year 2025",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf",
+   "finding": "No purchase-card finding. Its table of prior-year findings (page 14) lists only two earlier findings and does not list the 2024 card finding.",
+   "relevance": "The letter does not say whether the 2024 card finding was closed; checked against the PDF text on 2026-12-19."
+  },
+  {
+   "id": "odca-fy26-pcard-audit",
+   "date": "2026-02-18",
+   "publisher": "OCP answers to the DC Council",
+   "title": "OCP FY25-26 Performance Oversight Pre-Hearing Questions and responses, question 23",
+   "url": "https://dccouncil.gov/wp-content/uploads/2026/02/OCP-FY25-26-Performance-Oversight-Pre-Hearing-Questions.pdf",
+   "finding": "Lists a fiscal 2026 DC Auditor audit of OCP's purchase card program as ongoing (page 15).",
+   "relevance": "A current audit of the citywide card program; whether it covers DCPS cards is not stated."
+  }
+ ],
+ "limit_shift": {
+  "split_date": "2025-10-29",
+  "split_reason": "Date of a reported citywide card-limit change from $5,000 to $10,000 cited in other research notes from OCP oversight material; not independently confirmed.",
+  "periods": {
+   "before": [
+    "2024-10-29",
+    "2025-10-28"
+   ],
+   "after": [
+    "2025-10-29",
+    "2026-11-30"
+   ]
+  },
+  "bands": {
+   "base5": "$4,000-$4,799.99 (eight $100 ranges)",
+   "near5": "$4,900-$4,999.99",
+   "base10": "$9,000-$9,799.99 (eight $100 ranges)",
+   "near10": "$9,900-$9,999.99"
+  },
+  "rows": [
+   {
+    "period": "before",
+    "group": "other",
+    "band": "base5",
+    "count": 317
+   },
+   {
+    "period": "before",
+    "group": "other",
+    "band": "near5",
+    "count": 156
+   },
+   {
+    "period": "before",
+    "group": "other",
+    "band": "base10",
+    "count": 10
+   },
+   {
+    "period": "before",
+    "group": "other",
+    "band": "near10",
+    "count": 12
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "base5",
+    "count": 200
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "near5",
+    "count": 231
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "base10",
+    "count": 3
+   },
+   {
+    "period": "before",
+    "group": "dcps",
+    "band": "near10",
+    "count": 0
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "base5",
+    "count": 385
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "near5",
+    "count": 124
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "base10",
+    "count": 101
+   },
+   {
+    "period": "after",
+    "group": "other",
+    "band": "near10",
+    "count": 65
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "base5",
+    "count": 233
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "near5",
+    "count": 271
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "base10",
+    "count": 0
+   },
+   {
+    "period": "after",
+    "group": "dcps",
+    "band": "near10",
+    "count": 0
+   }
+  ],
+  "other_before": {
+   "near5_ratio": 3.9,
+   "near10": 12,
+   "over_9000": 22
+  },
+  "dcps_before": {
+   "near5_ratio": 9.2,
+   "near10": 0,
+   "over_9000": 3
+  },
+  "other_after": {
+   "near5_ratio": 2.6,
+   "near10": 65,
+   "over_9000": 166
+  },
+  "dcps_after": {
+   "near5_ratio": 9.3,
+   "near10": 0,
+   "over_9000": 0
+  },
+  "by_agency_9000_9999": {
+   "rows": [
+    {
+     "agency": "Office of the Mayor",
+     "before": 2,
+     "after": 21,
+     "after_near10": 10
+    },
+    {
+     "agency": "Fire & Emergency Medical Services",
+     "before": 0,
+     "after": 18,
+     "after_near10": 5
+    },
+    {
+     "agency": "Department of Health",
+     "before": 1,
+     "after": 17,
+     "after_near10": 5
+    },
+    {
+     "agency": "Unknown New Agency",
+     "before": 6,
+     "after": 14,
+     "after_near10": 3
+    },
+    {
+     "agency": "Board of Elections & Ethics",
+     "before": 0,
+     "after": 10,
+     "after_near10": 2
+    },
+    {
+     "agency": "Department of Youth Rehabilitation Services",
+     "before": 1,
+     "after": 9,
+     "after_near10": 1
+    },
+    {
+     "agency": "Department of Motor Vehicles",
+     "before": 0,
+     "after": 9,
+     "after_near10": 3
+    },
+    {
+     "agency": "Department of Parks & Recreation",
+     "before": 0,
+     "after": 8,
+     "after_near10": 6
+    },
+    {
+     "agency": "DC Public Library",
+     "before": 0,
+     "after": 7,
+     "after_near10": 3
+    },
+    {
+     "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+     "before": 0,
+     "after": 6,
+     "after_near10": 3
+    },
+    {
+     "agency": "Department of Public Works",
+     "before": 2,
+     "after": 6,
+     "after_near10": 5
+    },
+    {
+     "agency": "Homeland Security/Emergency Management",
+     "before": 0,
+     "after": 6,
+     "after_near10": 2
+    },
+    {
+     "agency": "Commission on Arts & Humanities",
+     "before": 0,
+     "after": 5,
+     "after_near10": 0
+    },
+    {
+     "agency": "DC Department of Human Resources",
+     "before": 0,
+     "after": 4,
+     "after_near10": 0
+    },
+    {
+     "agency": "District Department of the Environment",
+     "before": 0,
+     "after": 4,
+     "after_near10": 2
+    },
+    {
+     "agency": "Office of Unified Communications",
+     "before": 0,
+     "after": 4,
+     "after_near10": 2
+    },
+    {
+     "agency": "Office of the State Superintendent of Education",
+     "before": 0,
+     "after": 4,
+     "after_near10": 0
+    },
+    {
+     "agency": "Office on Aging",
+     "before": 0,
+     "after": 4,
+     "after_near10": 1
+    },
+    {
+     "agency": "Department of Employment Services",
+     "before": 0,
+     "after": 3,
+     "after_near10": 2
+    },
+    {
+     "agency": "District Department of Transportation",
+     "before": 0,
+     "after": 3,
+     "after_near10": 0
+    },
+    {
+     "agency": "Office of the Chief Technology Officer",
+     "before": 0,
+     "after": 3,
+     "after_near10": 2
+    },
+    {
+     "agency": "Office of the Secretary",
+     "before": 2,
+     "after": 3,
+     "after_near10": 1
+    },
+    {
+     "agency": "Department of Mental Health",
+     "before": 0,
+     "after": 2,
+     "after_near10": 1
+    },
+    {
+     "agency": "Metropolitan Police Department",
+     "before": 0,
+     "after": 2,
+     "after_near10": 1
+    },
+    {
+     "agency": "Office of the Chief Medical Examiner",
+     "before": 0,
+     "after": 2,
+     "after_near10": 0
+    },
+    {
+     "agency": "City Administrator/Deputy Mayor",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "DC Lottery & Charitable Games Control Board",
+     "before": 1,
+     "after": 1,
+     "after_near10": 1
+    },
+    {
+     "agency": "DC Taxicab Commission",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "Department of Housing & Community Development",
+     "before": 1,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "Department of Human Services",
+     "before": 0,
+     "after": 1,
+     "after_near10": 1
+    },
+    {
+     "agency": "Department of Property Management",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "Department on Disability Services",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "District of Columbia Public Schools",
+     "before": 3,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "Office of Contracting & Procurement",
+     "before": 8,
+     "after": 1,
+     "after_near10": 1
+    },
+    {
+     "agency": "Office of Disability Rights",
+     "before": 0,
+     "after": 1,
+     "after_near10": 1
+    },
+    {
+     "agency": "Office of Finance & Resource Management",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "Office of Justice Grants Administration",
+     "before": 0,
+     "after": 1,
+     "after_near10": 1
+    },
+    {
+     "agency": "Office of the Chief Financial Officer",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    },
+    {
+     "agency": "Office of the Inspector General",
+     "before": 0,
+     "after": 1,
+     "after_near10": 0
+    }
+   ],
+   "other_before": 24,
+   "other_after": 188,
+   "other_agencies_after": 39,
+   "dcps_before": 3,
+   "dcps_after": 1,
+   "top": [
+    {
+     "agency": "Office of the Mayor",
+     "before": 2,
+     "after": 21,
+     "after_near10": 10
+    },
+    {
+     "agency": "Fire & Emergency Medical Services",
+     "before": 0,
+     "after": 18,
+     "after_near10": 5
+    },
+    {
+     "agency": "Department of Health",
+     "before": 1,
+     "after": 17,
+     "after_near10": 5
+    },
+    {
+     "agency": "Unknown New Agency",
+     "before": 6,
+     "after": 14,
+     "after_near10": 3
+    },
+    {
+     "agency": "Board of Elections & Ethics",
+     "before": 0,
+     "after": 10,
+     "after_near10": 2
+    }
+   ]
+  }
+ },
+ "abc_dcps_2026": {
+  "charges": 251,
+  "total": 706073.08,
+  "near": 63,
+  "near_share": 0.251,
+  "last_date": "2026-11-23"
+ },
+ "contract_c16077": {
+  "suppliers": [
+   "ABC TECHNICAL SOLUTIONS INC"
+  ],
+  "lines": 157,
+  "dcps_lines": 143,
+  "agencies": 10,
+  "first": "2019-08-12",
+  "last": "2026-11-12",
+  "rows": [
+   {
+    "agency_code": "GA0",
+    "lines": 143,
+    "first_ms": 1565616183000,
+    "last_ms": 1794516803000
+   },
+   {
+    "agency_code": "HC0",
+    "lines": 3,
+    "first_ms": 1657569153000,
+    "last_ms": 1782500991000
+   },
+   {
+    "agency_code": "BA0",
+    "lines": 3,
+    "first_ms": 1662066570000,
+    "last_ms": 1662755899000
+   },
+   {
+    "agency_code": "JZ0",
+    "lines": 2,
+    "first_ms": 1619472338000,
+    "last_ms": 1619472338000
+   },
+   {
+    "agency_code": "SR0",
+    "lines": 1,
+    "first_ms": 1637339532000,
+    "last_ms": 1637339532000
+   },
+   {
+    "agency_code": "KA0",
+    "lines": 1,
+    "first_ms": 1695658998000,
+    "last_ms": 1695658998000
+   },
+   {
+    "agency_code": "NS0",
+    "lines": 1,
+    "first_ms": 1632750194000,
+    "last_ms": 1632750194000
+   },
+   {
+    "agency_code": "AM0",
+    "lines": 1,
+    "first_ms": 1754964009000,
+    "last_ms": 1754964009000
+   },
+   {
+    "agency_code": "UC0",
+    "lines": 1,
+    "first_ms": 1723822143000,
+    "last_ms": 1723822143000
+   },
+   {
+    "agency_code": "AK0",
+    "lines": 1,
+    "first_ms": 1693588397000,
+    "last_ms": 1693588397000
+   }
+  ],
+  "dcss_listing": {
+   "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/page_content/attachments/DCSS%20Supply%20Schedule%20AWARDED%207-25-22%20.pdf",
+   "date": "2022-07-25",
+   "note": "OCP's DC Supply Schedule awarded-contracts list of 25 July 2022 shows ABC Technical Solutions, Inc. twice: Industrial Supplies & Apparel, CW62372, 9/10/21-9/9/22; IT Equipment & Software, CW59406, 4/4/22-4/3/23; each row lists a certified business enterprise expiration of 11/5/22. Schedule contracts use the CW##### form. Read through a web reader.",
+   "earlier": "The 31 July 2018 list shows CW59406 (IT Equipment & Software) ending 4/3/2019."
+  }
+ },
+ "abc_purchase_orders_ddot": {
+  "orders": 109,
+  "total": 2989362.12,
+  "near_10k": 45,
+  "near_10k_total": 447054.01,
+  "ddot_near_10k_all": 132,
+  "next_suppliers": [
+   {
+    "supplier": "TOTAL OFFICE PRODUCTS INC",
+    "orders": 11
+   },
+   {
+    "supplier": "HBP Marketing LLC",
+    "orders": 10
+   }
+  ],
+  "no_contract": 58,
+  "titles_read": {
+   "PO695103": "KAO/OCIO/The North Face Ridgewall Soft Shell Ja",
+   "PO744890": "KAO/ITD/ FLEECE JACKET WITH IMPRINTED DDOT"
+  },
+  "titles_note": "Titles read from the purchase-order layer's distinct PONUMBER/POTITLE/CONTRACTNUMBER response for ABC at DDOT on 2026-12-19. PO744890 (contract C15346-V6) was ordered after 2025 and is not in rows.",
+  "jacket": {
+   "po": "PO695103",
+   "contract": "C16077",
+   "amount": 9996.28,
+   "ordered_ms": 1695658998000,
+   "date": "2023-09-25"
+  },
+  "suppliers": [
+   {
+    "supplier": "ABC TECHNICAL SOLUTIONS INC",
+    "orders": 45
+   },
+   {
+    "supplier": "TOTAL OFFICE PRODUCTS INC",
+    "orders": 11
+   },
+   {
+    "supplier": "HBP Marketing LLC",
+    "orders": 10
+   },
+   {
+    "supplier": "JENKS INC DBA WS JENKS & SONS",
+    "orders": 5
+   },
+   {
+    "supplier": "FORESTED, LLC",
+    "orders": 4
+   },
+   {
+    "supplier": "PROFESSIONAL LAWN CARE GROUP",
+    "orders": 4
+   },
+   {
+    "supplier": "Individuals (names withheld)",
+    "orders": 4
+   },
+   {
+    "supplier": "4IMPRINT INC.",
+    "orders": 3
+   },
+   {
+    "supplier": "BLUEBAY OFFICE INC",
+    "orders": 3
+   },
+   {
+    "supplier": "MILLENNIUM POOL AND SPA LLC",
+    "orders": 3
+   },
+   {
+    "supplier": "SHERRY MATTHEWS INC",
+    "orders": 3
+   },
+   {
+    "supplier": "FORMAGRID INC",
+    "orders": 2
+   },
+   {
+    "supplier": "Ideal Electrical Supply Corporation",
+    "orders": 2
+   },
+   {
+    "supplier": "MDM OFFICE SYSTEMS INC",
+    "orders": 2
+   },
+   {
+    "supplier": "Toucan Printing and Promotional Products",
+    "orders": 2
+   },
+   {
+    "supplier": "TraffiQure LLC",
+    "orders": 2
+   },
+   {
+    "supplier": "ANNIE'S HARDWARE LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "C&E Services Inc of Washington",
+    "orders": 1
+   },
+   {
+    "supplier": "CALVIN PRICE GROUP LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "COMPASS GROUP USA, INC",
+    "orders": 1
+   },
+   {
+    "supplier": "COMPUTER AID, INC",
+    "orders": 1
+   },
+   {
+    "supplier": "CORPORATE SYSTEMS RESOURCES INC",
+    "orders": 1
+   },
+   {
+    "supplier": "CYCLOMEDIA TECHNOLOGY INC",
+    "orders": 1
+   },
+   {
+    "supplier": "Chozen Consulting, LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "District of Columbia Green Spa",
+    "orders": 1
+   },
+   {
+    "supplier": "G Michelle Consulting, LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "GEORGE WASHINGTON UNIV DBA",
+    "orders": 1
+   },
+   {
+    "supplier": "GRACELAND COLLEGE CENTER",
+    "orders": 1
+   },
+   {
+    "supplier": "GRANTANALYST.COM LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "Influential Drones LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "MODULAR GENIUS, INC",
+    "orders": 1
+   },
+   {
+    "supplier": "Mobility Solutions Inc dba Ontra Mobilit",
+    "orders": 1
+   },
+   {
+    "supplier": "PRIME SOURCE TECHNOLOGIES LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "RUMMEL KLEPPER AND KAHL LLP",
+    "orders": 1
+   },
+   {
+    "supplier": "SENODA INC.",
+    "orders": 1
+   },
+   {
+    "supplier": "STAPLES",
+    "orders": 1
+   },
+   {
+    "supplier": "STATE OF MARYLAND",
+    "orders": 1
+   },
+   {
+    "supplier": "Saris Equipment, LLC",
+    "orders": 1
+   },
+   {
+    "supplier": "Star Office Products, Inc.",
+    "orders": 1
+   },
+   {
+    "supplier": "T.Y. LIN INTERNATIONAL",
+    "orders": 1
+   },
+   {
+    "supplier": "THIHA INC",
+    "orders": 1
+   },
+   {
+    "supplier": "TROXLER ELECTRONIC LABS",
+    "orders": 1
+   },
+   {
+    "supplier": "ULINE, INC.",
+    "orders": 1
+   }
+  ],
+  "rows": [
+   {
+    "po": "PO659750",
+    "contract": "n/a",
+    "amount": 9981.5,
+    "ordered_ms": 1644435229000
+   },
+   {
+    "po": "PO660713",
+    "contract": "CW93976",
+    "amount": 26650.0,
+    "ordered_ms": 1646247643000
+   },
+   {
+    "po": "PO663548",
+    "contract": "PO",
+    "amount": 9038.34,
+    "ordered_ms": 1651761362000
+   },
+   {
+    "po": "PO664268",
+    "contract": "CW",
+    "amount": 211731.0,
+    "ordered_ms": 1653050519000
+   },
+   {
+    "po": "PO664397",
+    "contract": "PO",
+    "amount": 9953.54,
+    "ordered_ms": 1653405545000
+   },
+   {
+    "po": "PO664695",
+    "contract": "CW99519",
+    "amount": 211731.0,
+    "ordered_ms": 1653665812000
+   },
+   {
+    "po": "PO667064",
+    "contract": "PO",
+    "amount": 9897.19,
+    "ordered_ms": 1657557114000
+   },
+   {
+    "po": "PO667310",
+    "contract": "C15346-V6",
+    "amount": 51648.0,
+    "ordered_ms": 1657894779000
+   },
+   {
+    "po": "PO667872",
+    "contract": "Doc618570",
+    "amount": 18675.74,
+    "ordered_ms": 1658944021000
+   },
+   {
+    "po": "PO668430",
+    "contract": "PO Issue",
+    "amount": 9994.72,
+    "ordered_ms": 1659541958000
+   },
+   {
+    "po": "PO668745",
+    "contract": "Doc618570",
+    "amount": 9986.42,
+    "ordered_ms": 1660059937000
+   },
+   {
+    "po": "PO670122",
+    "contract": "PO Issue",
+    "amount": 8975.98,
+    "ordered_ms": 1661788029000
+   },
+   {
+    "po": "PO670377",
+    "contract": "PO Issue",
+    "amount": 9784.0,
+    "ordered_ms": 1661965688000
+   },
+   {
+    "po": "PO670594",
+    "contract": "N/A",
+    "amount": 8776.58,
+    "ordered_ms": 1662135343000
+   },
+   {
+    "po": "PO670692",
+    "contract": "PO Issue",
+    "amount": 9818.66,
+    "ordered_ms": 1662475714000
+   },
+   {
+    "po": "PO671266",
+    "contract": "PO Issued",
+    "amount": 8701.65,
+    "ordered_ms": 1663073953000
+   },
+   {
+    "po": "PO671267",
+    "contract": "PO Issue",
+    "amount": 9994.55,
+    "ordered_ms": 1663073960000
+   },
+   {
+    "po": "PO671484",
+    "contract": "PO",
+    "amount": 9994.55,
+    "ordered_ms": 1663249109000
+   },
+   {
+    "po": "PO671483",
+    "contract": "PO",
+    "amount": 9998.12,
+    "ordered_ms": 1663249860000
+   },
+   {
+    "po": "PO671486",
+    "contract": "PO",
+    "amount": 8318.36,
+    "ordered_ms": 1663250938000
+   },
+   {
+    "po": "PO669550-V2",
+    "contract": "CW",
+    "amount": 155074.5,
+    "ordered_ms": 1663595378000
+   },
+   {
+    "po": "PO671966",
+    "contract": "PO Issue",
+    "amount": 7639.0,
+    "ordered_ms": 1663787137000
+   },
+   {
+    "po": "PO671967",
+    "contract": "PO",
+    "amount": 9983.68,
+    "ordered_ms": 1663787176000
+   },
+   {
+    "po": "PO670259-V2",
+    "contract": "PO",
+    "amount": 35606.4,
+    "ordered_ms": 1663787218000
+   },
+   {
+    "po": "PO671968",
+    "contract": "PO Issue",
+    "amount": 9996.6,
+    "ordered_ms": 1663788093000
+   },
+   {
+    "po": "PO681068",
+    "contract": "n/a",
+    "amount": 9976.0,
+    "ordered_ms": 1673450925000
+   },
+   {
+    "po": "PO682234",
+    "contract": "PO",
+    "amount": 9932.94,
+    "ordered_ms": 1675094037000
+   },
+   {
+    "po": "PO682235",
+    "contract": "PO",
+    "amount": 9992.21,
+    "ordered_ms": 1675094998000
+   },
+   {
+    "po": "PO684453",
+    "contract": "PO",
+    "amount": 9997.85,
+    "ordered_ms": 1678298259000
+   },
+   {
+    "po": "PO685459",
+    "contract": "Doc645402",
+    "amount": 23496.74,
+    "ordered_ms": 1680189233000
+   },
+   {
+    "po": "PO686038",
+    "contract": "Doc653227",
+    "amount": 57871.88,
+    "ordered_ms": 1681237693000
+   },
+   {
+    "po": "PO687797",
+    "contract": "N/A",
+    "amount": 9961.09,
+    "ordered_ms": 1684234384000
+   },
+   {
+    "po": "PO690199",
+    "contract": "N/A",
+    "amount": 9955.88,
+    "ordered_ms": 1689004196000
+   },
+   {
+    "po": "PO690942",
+    "contract": "C15346-V6",
+    "amount": 9758.48,
+    "ordered_ms": 1690394628000
+   },
+   {
+    "po": "PO690949",
+    "contract": "C15346-V6",
+    "amount": 9961.09,
+    "ordered_ms": 1690396295000
+   },
+   {
+    "po": "PO691266",
+    "contract": "N/A",
+    "amount": 9989.65,
+    "ordered_ms": 1690835603000
+   },
+   {
+    "po": "PO693241",
+    "contract": "N/A",
+    "amount": 9956.69,
+    "ordered_ms": 1693228109000
+   },
+   {
+    "po": "PO693260",
+    "contract": "n/a",
+    "amount": 28777.35,
+    "ordered_ms": 1693230296000
+   },
+   {
+    "po": "PO693270",
+    "contract": "N/A",
+    "amount": 9954.5,
+    "ordered_ms": 1693236647000
+   },
+   {
+    "po": "PO693303",
+    "contract": "N/A",
+    "amount": 9975.0,
+    "ordered_ms": 1693253118000
+   },
+   {
+    "po": "PO693547",
+    "contract": "N/A",
+    "amount": 8768.62,
+    "ordered_ms": 1693428013000
+   },
+   {
+    "po": "PO693606",
+    "contract": "N/A",
+    "amount": 7776.78,
+    "ordered_ms": 1693491321000
+   },
+   {
+    "po": "PO693939",
+    "contract": "N/A",
+    "amount": 6444.18,
+    "ordered_ms": 1694035766000
+   },
+   {
+    "po": "PO694630",
+    "contract": "C18770",
+    "amount": 9959.38,
+    "ordered_ms": 1695055912000
+   },
+   {
+    "po": "PO694872",
+    "contract": "C18770",
+    "amount": 210168.0,
+    "ordered_ms": 1695298713000
+   },
+   {
+    "po": "PO695102",
+    "contract": "C15346-V6",
+    "amount": 39180.0,
+    "ordered_ms": 1695657985000
+   },
+   {
+    "po": "PO695103",
+    "contract": "C16077",
+    "amount": 9996.28,
+    "ordered_ms": 1695658998000
+   },
+   {
+    "po": "PO695520",
+    "contract": "C18339-V2",
+    "amount": 3705.86,
+    "ordered_ms": 1695858593000
+   },
+   {
+    "po": "PO695521",
+    "contract": "C15708",
+    "amount": 8708.4,
+    "ordered_ms": 1695858819000
+   },
+   {
+    "po": "PO702616",
+    "contract": "C15346-V6",
+    "amount": 9989.0,
+    "ordered_ms": 1704820071000
+   },
+   {
+    "po": "PO702695",
+    "contract": "PO Issue",
+    "amount": 6311.12,
+    "ordered_ms": 1704918945000
+   },
+   {
+    "po": "PO704063",
+    "contract": "PO Issue",
+    "amount": 9828.0,
+    "ordered_ms": 1707747415000
+   },
+   {
+    "po": "PO704098",
+    "contract": "N/A",
+    "amount": 8650.23,
+    "ordered_ms": 1707771978000
+   },
+   {
+    "po": "PO704442",
+    "contract": "C15708",
+    "amount": 9992.21,
+    "ordered_ms": 1708529580000
+   },
+   {
+    "po": "PO704535",
+    "contract": "C18339-V2",
+    "amount": 9970.0,
+    "ordered_ms": 1708707354000
+   },
+   {
+    "po": "PO707774",
+    "contract": "C15708",
+    "amount": 9025.28,
+    "ordered_ms": 1715709615000
+   },
+   {
+    "po": "PO708631",
+    "contract": "C18339-V2",
+    "amount": 9474.4,
+    "ordered_ms": 1717527779000
+   },
+   {
+    "po": "PO708856",
+    "contract": "C18339-V2",
+    "amount": 7586.2,
+    "ordered_ms": 1718036739000
+   },
+   {
+    "po": "PO709124",
+    "contract": "DOC707018",
+    "amount": 41000.0,
+    "ordered_ms": 1718310792000
+   },
+   {
+    "po": "PO709876",
+    "contract": "PO Issued",
+    "amount": 7801.25,
+    "ordered_ms": 1719937821000
+   },
+   {
+    "po": "PO710014",
+    "contract": "C18339-V2",
+    "amount": 9673.0,
+    "ordered_ms": 1720286550000
+   },
+   {
+    "po": "PO710338",
+    "contract": "Doc727369",
+    "amount": 43452.0,
+    "ordered_ms": 1720790717000
+   },
+   {
+    "po": "PO711455",
+    "contract": "C15346-V6",
+    "amount": 9994.98,
+    "ordered_ms": 1722607530000
+   },
+   {
+    "po": "PO711844",
+    "contract": "Doc732171",
+    "amount": 99991.5,
+    "ordered_ms": 1723229945000
+   },
+   {
+    "po": "PO712435",
+    "contract": "Doc730201",
+    "amount": 19431.8,
+    "ordered_ms": 1724350989000
+   },
+   {
+    "po": "PO712581",
+    "contract": "PO Issued",
+    "amount": 9935.0,
+    "ordered_ms": 1724785155000
+   },
+   {
+    "po": "PO712918",
+    "contract": "Doc736274",
+    "amount": 21726.0,
+    "ordered_ms": 1725540764000
+   },
+   {
+    "po": "PO712919",
+    "contract": "PO Issue",
+    "amount": 8673.77,
+    "ordered_ms": 1725541066000
+   },
+   {
+    "po": "PO712920",
+    "contract": "PO Issue",
+    "amount": 9682.5,
+    "ordered_ms": 1725542619000
+   },
+   {
+    "po": "PO712922",
+    "contract": "Doc735723",
+    "amount": 67500.0,
+    "ordered_ms": 1725542995000
+   },
+   {
+    "po": "PO713351",
+    "contract": "Doc737226",
+    "amount": 20594.95,
+    "ordered_ms": 1726244458000
+   },
+   {
+    "po": "PO713526",
+    "contract": "Doc737956",
+    "amount": 73760.72,
+    "ordered_ms": 1726591019000
+   },
+   {
+    "po": "PO713637",
+    "contract": "Doc738201",
+    "amount": 80454.72,
+    "ordered_ms": 1726756542000
+   },
+   {
+    "po": "PO713684",
+    "contract": "PO Issued",
+    "amount": 9985.2,
+    "ordered_ms": 1726781365000
+   },
+   {
+    "po": "PO713712",
+    "contract": "PO Issued",
+    "amount": 6070.77,
+    "ordered_ms": 1726854865000
+   },
+   {
+    "po": "PO713714",
+    "contract": "PO Issued",
+    "amount": 6747.75,
+    "ordered_ms": 1726858052000
+   },
+   {
+    "po": "PO713769",
+    "contract": "Doc739303",
+    "amount": 94500.0,
+    "ordered_ms": 1727116934000
+   },
+   {
+    "po": "PO713832",
+    "contract": "PO Issued",
+    "amount": 7776.67,
+    "ordered_ms": 1727191443000
+   },
+   {
+    "po": "PO713868",
+    "contract": "Doc738544",
+    "amount": 94146.8,
+    "ordered_ms": 1727207082000
+   },
+   {
+    "po": "PO714044",
+    "contract": "PO Issued",
+    "amount": 9164.49,
+    "ordered_ms": 1727398171000
+   },
+   {
+    "po": "PO719861",
+    "contract": "C15708",
+    "amount": 9992.21,
+    "ordered_ms": 1734537146000
+   },
+   {
+    "po": "PO719866",
+    "contract": "C15346-V6",
+    "amount": 8219.78,
+    "ordered_ms": 1734539420000
+   },
+   {
+    "po": "PO720219",
+    "contract": "C15346-V6",
+    "amount": 9989.0,
+    "ordered_ms": 1735065107000
+   },
+   {
+    "po": "PO723451",
+    "contract": "Doc735723",
+    "amount": 9988.44,
+    "ordered_ms": 1741882895000
+   },
+   {
+    "po": "PO724721",
+    "contract": "Doc738201",
+    "amount": 9896.84,
+    "ordered_ms": 1744644416000
+   },
+   {
+    "po": "PO725055",
+    "contract": "CW126167",
+    "amount": 118850.86,
+    "ordered_ms": 1745930956000
+   },
+   {
+    "po": "PO725932",
+    "contract": "C15336-V6",
+    "amount": 23952.62,
+    "ordered_ms": 1748444201000
+   },
+   {
+    "po": "PO725972",
+    "contract": "C18339-V2",
+    "amount": 7764.8,
+    "ordered_ms": 1748525939000
+   },
+   {
+    "po": "PO726539",
+    "contract": "C18770-V3",
+    "amount": 132633.45,
+    "ordered_ms": 1749760080000
+   },
+   {
+    "po": "PO727332",
+    "contract": "C15336-V6",
+    "amount": 9642.4,
+    "ordered_ms": 1752077475000
+   },
+   {
+    "po": "PO727621",
+    "contract": "C18770-V3",
+    "amount": 99759.23,
+    "ordered_ms": 1752684416000
+   },
+   {
+    "po": "PO727620",
+    "contract": "C18770-V3",
+    "amount": 19741.96,
+    "ordered_ms": 1752685794000
+   },
+   {
+    "po": "PO728371",
+    "contract": "PO",
+    "amount": 8137.92,
+    "ordered_ms": 1754416775000
+   },
+   {
+    "po": "PO728531",
+    "contract": "PO Issued",
+    "amount": 6894.25,
+    "ordered_ms": 1754922828000
+   },
+   {
+    "po": "PO728849",
+    "contract": "C18770-V3",
+    "amount": 7220.4,
+    "ordered_ms": 1755699654000
+   },
+   {
+    "po": "PO729552",
+    "contract": "PO",
+    "amount": 9917.85,
+    "ordered_ms": 1757949416000
+   },
+   {
+    "po": "PO729572",
+    "contract": "PO Issued",
+    "amount": 8748.75,
+    "ordered_ms": 1757962007000
+   },
+   {
+    "po": "PO729573",
+    "contract": "Doc737226",
+    "amount": 9965.6,
+    "ordered_ms": 1757964014000
+   },
+   {
+    "po": "PO729804",
+    "contract": "Doc791604",
+    "amount": 32023.67,
+    "ordered_ms": 1758567648000
+   },
+   {
+    "po": "PO729820",
+    "contract": "PO Issue",
+    "amount": 9880.0,
+    "ordered_ms": 1758631495000
+   },
+   {
+    "po": "PO729818",
+    "contract": "PO Issue",
+    "amount": 9294.12,
+    "ordered_ms": 1758631585000
+   },
+   {
+    "po": "PO729819",
+    "contract": "PO",
+    "amount": 9124.1,
+    "ordered_ms": 1758632378000
+   },
+   {
+    "po": "PO730008",
+    "contract": "Doc792264",
+    "amount": 29848.0,
+    "ordered_ms": 1758896053000
+   },
+   {
+    "po": "PO730024",
+    "contract": "Doc792158",
+    "amount": 104322.6,
+    "ordered_ms": 1758904506000
+   },
+   {
+    "po": "PO734740",
+    "contract": "PO Issue",
+    "amount": 8456.0,
+    "ordered_ms": 1764790211000
+   },
+   {
+    "po": "PO734949",
+    "contract": "PO Issued",
+    "amount": 9989.0,
+    "ordered_ms": 1765203756000
+   },
+   {
+    "po": "PO735282",
+    "contract": "PO",
+    "amount": 9992.21,
+    "ordered_ms": 1765808930000
+   },
+   {
+    "po": "PO735609",
+    "contract": "PO Issue",
+    "amount": 3521.59,
+    "ordered_ms": 1766419511000
+   },
+   {
+    "po": "PO735646",
+    "contract": "PO",
+    "amount": 2489.23,
+    "ordered_ms": 1766496717000
+   }
+  ]
+ },
+ "dcps_low_limit_categories": [
+  {
+   "category": "SCHOOLS + EDUCATIONAL SVC-NOT ELSEWHERE CLASSIFIED",
+   "band": "near2500",
+   "count": 106
+  },
+  {
+   "category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED",
+   "band": "near2500",
+   "count": 106
+  },
+  {
+   "category": "ORGANIZATIONS CHARITABLE AND SOCIAL SERVICES",
+   "band": "near2500",
+   "count": 69
+  },
+  {
+   "category": "STATIONERY-OFFICE SUPPLIES-PRINTING + WRITING PAP.",
+   "band": "near2500",
+   "count": 65
+  },
+  {
+   "category": "COMMERCIAL EQUIPMENT NOT ELSEWHERE CLASSIFIED",
+   "band": "near2000",
+   "count": 64
+  },
+  {
+   "category": "COMMERCIAL EQUIPMENT NOT ELSEWHERE CLASSIFIED",
+   "band": "near2500",
+   "count": 61
+  },
+  {
+   "category": "CONSULTING MANAGEMENT AND PUBLIC RELATIONS SVCS",
+   "band": "near2500",
+   "count": 60
+  },
+  {
+   "category": "TRANSPORTATION SERVICES NOT ELSEWHERE CLASSIFIED",
+   "band": "near2000",
+   "count": 57
+  },
+  {
+   "category": "STATIONERY-OFFICE SUPPLIES-PRINTING + WRITING PAP.",
+   "band": "near2000",
+   "count": 52
+  }
+ ],
+ "other_vendors": {
+  "card_names_with_no_rows": [
+   "%BAYNE%",
+   "MDM%"
+  ],
+  "purchase_order_groups": [
+   {
+    "vendor": "Bayne",
+    "agency": "District of Columbia Public Schools",
+    "date": "2025-02-18",
+    "reason": "Same order title",
+    "total": 25000.0,
+    "orders": [
+     {
+      "po": "PO722484",
+      "amount": 10000.0
+     },
+     {
+      "po": "PO722485",
+      "amount": 6800.0
+     },
+     {
+      "po": "PO722492",
+      "amount": 8200.0
+     }
+    ]
+   },
+   {
+    "vendor": "MDM Office Systems",
+    "agency": "District of Columbia Public Schools",
+    "date": "2024-06-17",
+    "reason": "Shared requisition",
+    "total": 13332.02,
+    "orders": [
+     {
+      "po": "PO709220",
+      "amount": 3550.24
+     },
+     {
+      "po": "PO709221",
+      "amount": 9781.78
+     }
+    ]
+   },
+   {
+    "vendor": "MDM Office Systems",
+    "agency": "Department of Public Works",
+    "date": "2023-06-13",
+    "reason": "Repeated amounts near $10,000",
+    "total": 20000.0,
+    "orders": [
+     {
+      "po": "PO689082",
+      "amount": 10000.0
+     },
+     {
+      "po": "PO689083",
+      "amount": 10000.0
+     }
+    ]
+   }
+  ]
+ },
+ "limitations": [
+  "The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.",
+  "Buying up to an approved limit is normal; a charge near $5,000 does not by itself indicate a divided purchase.",
+  "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
+  "Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.",
+  "Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.",
+  "Same-day counts per seller were tallied from a grouped server response; ABC Technical Solution's tally matches a separate query.",
+  "Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.",
+  "Dates are the layer's transaction dates. The layer is refreshed monthly and may revise earlier rows."
+ ],
+ "next_records": [
+  "Card statements with cardholder and school for the largest same-day ABC groups",
+  "Invoices or quotes showing whether each group was one requirement",
+  "DCPS purchase-card reviews or exception approvals for these merchants",
+  "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is",
+  "Receipts showing whether the card charges above $2,500 bought goods or services",
+  "The signed OCP policy that changed citywide card limits in October 2025, and the scope of the DC Auditor's current card audit"
+ ],
+ "reproduce": "python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)"
+}
