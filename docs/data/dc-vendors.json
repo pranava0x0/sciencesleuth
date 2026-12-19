@@ -1,4 +1,21 @@
 {
+ "standard_office_supply_card": {
+  "retrieved": "2026-12-19",
+  "pattern": "VENDOR_NAME LIKE 'STANDARD OFFICE%'",
+  "window": "2022-2025",
+  "dcps": {
+   "charges": 454,
+   "total": 486966.86,
+   "near_4900_4999": 10
+  },
+  "other_agencies": {
+   "charges": 1812,
+   "total": 1244352.74,
+   "near_4900_4999": 6
+  },
+  "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+VENDOR_NAME+LIKE+%27STANDARD+OFFICE%25%27 (grouped by DCPS vs other and $4,900-$4,999.99 band)",
+  "link_note": "Council titles CA18-0131 and CA18-0208 (2009) name MDM Office Systems doing business as Standard Office Supply; the card data does not link the two."
+ },
  "retrieved": "2026-12-19",
  "title": "Four vendors in purchase orders, card charges, payments and Council filings",
  "vendors": [
