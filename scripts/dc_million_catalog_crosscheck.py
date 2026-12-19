@@ -39,6 +39,18 @@ def main():
         caution='A same-vendor filing near the order date is a candidate link, not proof that the order was reviewed: the filing can cover a different contract with the same vendor, and an order can fall under a filing outside the 400-day window. Vendor spellings that differ between the two sources are missed.',
         orders_without_record=len(none), orders_with_candidate_filing=len(rows), vendors=len({r['vendor'] for r in rows}), rows=rows,
         sources=dict(page_data='docs/data/dc-million-line.json', council_catalog='docs/data/dc-council-contract-history.json'))
+    prev_path = ROOT / 'docs/data/dc-million-council-catalog-crosscheck.json'
+    if prev_path.exists():  # keep the hand-read filing results and verdicts across rebuilds
+        prev = json.loads(prev_path.read_text())
+        by_po = {r['po']: r for r in prev.get('rows', [])}
+        for r in rows:
+            for k in ('verdict', 'verdict_note', 'filings_read', 'matched_filings'):
+                if k in by_po.get(r['po'], {}):
+                    r[k] = by_po[r['po']][k]
+        for k in ('filing_read_method', 'verdict_counts', 'finding', 'anomalies'):
+            if k in prev:
+                out[k] = prev[k]
+        out['caution'] = prev.get('caution', out['caution'])
     (ROOT / 'docs/data/dc-million-council-catalog-crosscheck.json').write_text(json.dumps(out, indent=2, ensure_ascii=False) + '\n')
     print(len(none), 'orders without record;', len(rows), 'with a same-vendor catalog filing;', out['vendors'], 'vendors')
 
