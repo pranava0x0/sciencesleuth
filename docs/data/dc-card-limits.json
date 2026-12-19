@@ -4252,6 +4252,30 @@
   "ocp_quote": "OCP processed 33,000 P-Card transactions and issued more than 15,000 purchase orders.",
   "ocp_context": "Chief Procurement Officer's performance oversight testimony to the Council, 18 February 2026, FY2025 highlights."
  },
+ "abc_po_near10k_agencies": {
+  "retrieved": "2026-12-19",
+  "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27+AND+AGENCY_ACRONYM+IS+NOT+NULL&groupByFieldsForStatistics=AGENCY_ACRONYM,CASE+WHEN+POTOTAL%3E%3D9500+AND+POTOTAL%3C10000+THEN+%27near10k%27+ELSE+%27other%27+END&havingClause=COUNT(OBJECT_ID)+%3E%3D+5",
+  "rule": "Order rows from $9,500 to $9,999.99 versus all other rows, per agency, 2022-2025; groups with fewer than five rows are not returned.",
+  "near_rows": {
+   "DDOT": [
+    45,
+    109
+   ],
+   "DCPS": [
+    29,
+    139
+   ],
+   "PSC": [
+    9,
+    36
+   ],
+   "DOES": [
+    7,
+    82
+   ]
+  },
+  "note": "Each pair is [rows from $9,500 to $9,999.99, all rows]. No other agency has five or more ABC order rows in that range."
+ },
  "repeat_agencies": {
   "retrieved": "2026-12-19",
   "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+5000+AND+AGENCY+IN+(...)&groupByFieldsForStatistics=AGENCY,CASE+WHEN+TRANSACTION_AMOUNT%3E%3D4900+THEN+%27near%27+WHEN+TRANSACTION_AMOUNT%3C4800+THEN+%27base%27+ELSE+%27mid%27+END",
