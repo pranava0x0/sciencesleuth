@@ -23,5 +23,15 @@
       "sha256": "164515f57af4ce360e4203b30caca8f38dc1c26e6e08274a6a62917cdecd952d",
       "verification": "Cover text read from PDF; catalog date retained without substitution."
     }
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "confirms": "Both cover dates match the published PDFs: 'Implementation of District of Columbia Auditor Recommendations' dated January 13, 2017 and February 9, 2018.",
+      "source_urls": [
+        "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf#page=1",
+        "https://dcauditor.org/wp-content/uploads/2018/09/ODCA.2018.Compliance.Report.2.9.18.pdf#page=1"
+      ]
+    }
   ]
 }
