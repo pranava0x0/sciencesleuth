@@ -26,6 +26,11 @@ SHORT = {'ABC Technical Solutions': 'ABC Technical Solutions', 'Bayne LLC': 'Bay
          'SAMU First Response / SAMU Foundation': 'SAMU First Response'}
 
 
+def long_date(iso):
+    y, m, dd = iso.split('-')
+    return f"{int(dd)} {['January','February','March','April','May','June','July','August','September','October','November','December'][int(m) - 1]} {y}"
+
+
 def money(x):
     return f'${x / 1e6:.1f}m' if x >= 1e6 else f'${x:,.0f}'
 
@@ -92,9 +97,9 @@ def page(d):
 <p><strong>Bayne</strong> has {bay['orders']} orders across {bay['agencies']} agencies and no card charges in these years. The Council received one proposed Bayne contract a year from 2020 to 2024: {filings(bay)}.</p>
 <p><strong>MDM Office Systems</strong> has {mdm['orders']} orders and no card charges under its own name. Its Council filings are all from 2006 to 2009: {filings(mdm)}. Two of those titles describe it as doing business as Standard Office Supply; the card data has 2,266 charges ($1.7m) under Standard Office Supply names in 2022–2025, but nothing in the card data links them to MDM, so they are not counted here.</p>
 <p><strong>What this does not show.</strong> None of these figures is a finding of wrongdoing. Totals are commitments or payments, not losses, and we have not read the contracts behind them.</p>
-<details><summary>Method, limits and sources</summary><p>Orders and card charges were grouped by agency and year on the city's map server and read in a browser on {e(d['retrieved'])}, then saved as <a href="{d['sources']['frozen']}">frozen inputs</a>. Supplier names were matched by pattern and checked by hand; names that belong to other companies were dropped. The order records repeat every Youth Rehabilitation Services order with a blank agency name; rows with no agency name ({abc['blank_rows']} for ABC, {mdm['blank_rows']} for MDM) are left out. Revised orders carry their own numbers, so order rows can count one purchase more than once. Auditor payment rows were copied from the published CSV. Council filings are titles in the Council's contract list that name the vendor; audit and ethics report titles were also searched and none names these vendors, but report text was not searched.</p><ul class="small">{sources}</ul><p><a href="data/dc-vendors.json">Results file</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_vendors.py">Reproduction code</a></p><p>This page was drafted with an AI assistant (Claude).</p></details>
+<details><summary>Method, limits and sources</summary><p>Orders and card charges were grouped by agency and year on the city's map server and read in a browser on {long_date(d['retrieved'])}, then saved as <a href="{d['sources']['frozen']}">frozen inputs</a>. Supplier names were matched by pattern and checked by hand; names that belong to other companies were dropped. The order records repeat every Youth Rehabilitation Services order with a blank agency name; rows with no agency name ({abc['blank_rows']} for ABC, {mdm['blank_rows']} for MDM) are left out. Revised orders carry their own numbers, so order rows can count one purchase more than once. Auditor payment rows were copied from the published CSV. Council filings are titles in the Council's contract list that name the vendor; audit and ethics report titles were also searched and none names these vendors, but report text was not searched.</p><ul class="small">{sources}</ul><p><a href="data/dc-vendors.json">Results file</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_vendors.py">Reproduction code</a></p><p>This page was drafted with an AI assistant (Claude).</p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
-</main><footer><a href="./">Science Sleuth</a><span>Data checked {e(d['retrieved'])}</span></footer><script src="navigation.js?v=1"></script></body></html>
+</main><footer><a href="./">Science Sleuth</a><span>Data checked {long_date(d['retrieved'])}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
 
 
