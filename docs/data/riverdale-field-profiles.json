@@ -1,0 +1,1405 @@
+{
+  "field_profiles": {
+    "method": "Nearest approved continuous observation within five minutes; literal fixed EST reported sample times; no interpolation.",
+    "secondary_clock_shift_hours": 0,
+    "summer_dates": [
+      "2024-06-04",
+      "2024-07-31"
+    ],
+    "both_summer_profiles_pass": false,
+    "summary": [
+      {
+        "date": "2024-02-12",
+        "characteristic": "Dissolved oxygen (DO)",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 11.3,
+        "sample_range": [
+          11.3,
+          11.3
+        ],
+        "continuous_median": 11.4,
+        "continuous_range": [
+          11.4,
+          11.4
+        ],
+        "median_difference": -0.09999999999999964,
+        "median_absolute_difference": 0.09999999999999964,
+        "fraction_within_1": 1.0,
+        "descriptive_close_agreement_gate": true
+      },
+      {
+        "date": "2024-02-12",
+        "characteristic": "Specific conductance",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 514.0,
+        "sample_range": [
+          513.0,
+          521.0
+        ],
+        "continuous_median": 516.0,
+        "continuous_range": [
+          516.0,
+          516.0
+        ],
+        "median_difference": -2.0,
+        "median_absolute_difference": 2.0,
+        "fraction_within_1": 0.25
+      },
+      {
+        "date": "2024-02-12",
+        "characteristic": "Temperature, water",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 9.0,
+        "sample_range": [
+          9.0,
+          9.0
+        ],
+        "continuous_median": 9.0,
+        "continuous_range": [
+          9.0,
+          9.0
+        ],
+        "median_difference": 0.0,
+        "median_absolute_difference": 0.0,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-02-12",
+        "characteristic": "pH",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 7.4,
+        "sample_range": [
+          5.4,
+          7.5
+        ],
+        "continuous_median": 7.5,
+        "continuous_range": [
+          7.5,
+          7.5
+        ],
+        "median_difference": -0.09999999999999964,
+        "median_absolute_difference": 0.09999999999999964,
+        "fraction_within_1": 0.875
+      },
+      {
+        "date": "2024-04-02",
+        "characteristic": "Dissolved oxygen (DO)",
+        "observations": 10,
+        "matched": 10,
+        "sample_median": 10.4,
+        "sample_range": [
+          10.3,
+          10.4
+        ],
+        "continuous_median": 10.4,
+        "continuous_range": [
+          10.3,
+          10.4
+        ],
+        "median_difference": 0.0,
+        "median_absolute_difference": 0.0,
+        "fraction_within_1": 1.0,
+        "descriptive_close_agreement_gate": true
+      },
+      {
+        "date": "2024-04-02",
+        "characteristic": "Specific conductance",
+        "observations": 10,
+        "matched": 10,
+        "sample_median": 299.0,
+        "sample_range": [
+          297.0,
+          302.0
+        ],
+        "continuous_median": 295.0,
+        "continuous_range": [
+          295.0,
+          296.0
+        ],
+        "median_difference": 4.0,
+        "median_absolute_difference": 4.0,
+        "fraction_within_1": 0.0
+      },
+      {
+        "date": "2024-04-02",
+        "characteristic": "Temperature, water",
+        "observations": 10,
+        "matched": 10,
+        "sample_median": 11.3,
+        "sample_range": [
+          11.3,
+          11.3
+        ],
+        "continuous_median": 11.4,
+        "continuous_range": [
+          11.4,
+          11.4
+        ],
+        "median_difference": -0.09999999999999964,
+        "median_absolute_difference": 0.09999999999999964,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-04-02",
+        "characteristic": "pH",
+        "observations": 10,
+        "matched": 10,
+        "sample_median": 7.05,
+        "sample_range": [
+          7.0,
+          7.1
+        ],
+        "continuous_median": 7.5,
+        "continuous_range": [
+          7.5,
+          7.5
+        ],
+        "median_difference": -0.4500000000000002,
+        "median_absolute_difference": 0.4500000000000002,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-06-04",
+        "characteristic": "Dissolved oxygen (DO)",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 9.1,
+        "sample_range": [
+          8.9,
+          10.0
+        ],
+        "continuous_median": 7.7,
+        "continuous_range": [
+          7.7,
+          7.7
+        ],
+        "median_difference": 1.3999999999999995,
+        "median_absolute_difference": 1.3999999999999995,
+        "fraction_within_1": 0.0,
+        "descriptive_close_agreement_gate": false
+      },
+      {
+        "date": "2024-06-04",
+        "characteristic": "Specific conductance",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 428.5,
+        "sample_range": [
+          426.0,
+          444.0
+        ],
+        "continuous_median": 440.0,
+        "continuous_range": [
+          440.0,
+          441.0
+        ],
+        "median_difference": -11.5,
+        "median_absolute_difference": 11.5,
+        "fraction_within_1": 0.125
+      },
+      {
+        "date": "2024-06-04",
+        "characteristic": "Temperature, water",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 22.3,
+        "sample_range": [
+          22.3,
+          24.8
+        ],
+        "continuous_median": 23.1,
+        "continuous_range": [
+          23.0,
+          23.2
+        ],
+        "median_difference": -0.8000000000000007,
+        "median_absolute_difference": 0.8000000000000007,
+        "fraction_within_1": 0.75
+      },
+      {
+        "date": "2024-06-04",
+        "characteristic": "pH",
+        "observations": 8,
+        "matched": 8,
+        "sample_median": 7.7,
+        "sample_range": [
+          7.6,
+          8.2
+        ],
+        "continuous_median": 7.5,
+        "continuous_range": [
+          7.5,
+          7.6
+        ],
+        "median_difference": 0.20000000000000018,
+        "median_absolute_difference": 0.20000000000000018,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-07-31",
+        "characteristic": "Dissolved oxygen (DO)",
+        "observations": 7,
+        "matched": 7,
+        "sample_median": 7.7,
+        "sample_range": [
+          7.6,
+          8.8
+        ],
+        "continuous_median": 8.7,
+        "continuous_range": [
+          8.7,
+          8.8
+        ],
+        "median_difference": -0.9999999999999991,
+        "median_absolute_difference": 0.9999999999999991,
+        "fraction_within_1": 0.5714285714285714,
+        "descriptive_close_agreement_gate": false
+      },
+      {
+        "date": "2024-07-31",
+        "characteristic": "Specific conductance",
+        "observations": 7,
+        "matched": 7,
+        "sample_median": 416.0,
+        "sample_range": [
+          409.0,
+          418.0
+        ],
+        "continuous_median": 389.0,
+        "continuous_range": [
+          389.0,
+          390.0
+        ],
+        "median_difference": 27.0,
+        "median_absolute_difference": 27.0,
+        "fraction_within_1": 0.0
+      },
+      {
+        "date": "2024-07-31",
+        "characteristic": "Temperature, water",
+        "observations": 7,
+        "matched": 7,
+        "sample_median": 25.2,
+        "sample_range": [
+          25.0,
+          26.2
+        ],
+        "continuous_median": 28.1,
+        "continuous_range": [
+          28.0,
+          28.1
+        ],
+        "median_difference": -2.900000000000002,
+        "median_absolute_difference": 2.900000000000002,
+        "fraction_within_1": 0.0
+      },
+      {
+        "date": "2024-07-31",
+        "characteristic": "pH",
+        "observations": 7,
+        "matched": 7,
+        "sample_median": 7.5,
+        "sample_range": [
+          7.4,
+          7.8
+        ],
+        "continuous_median": 7.8,
+        "continuous_range": [
+          7.8,
+          7.8
+        ],
+        "median_difference": -0.2999999999999998,
+        "median_absolute_difference": 0.2999999999999998,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-10-01",
+        "characteristic": "Dissolved oxygen (DO)",
+        "observations": 11,
+        "matched": 11,
+        "sample_median": 8.7,
+        "sample_range": [
+          8.6,
+          8.8
+        ],
+        "continuous_median": 8.5,
+        "continuous_range": [
+          8.5,
+          8.6
+        ],
+        "median_difference": 0.09999999999999964,
+        "median_absolute_difference": 0.09999999999999964,
+        "fraction_within_1": 1.0,
+        "descriptive_close_agreement_gate": true
+      },
+      {
+        "date": "2024-10-01",
+        "characteristic": "Specific conductance",
+        "observations": 11,
+        "matched": 11,
+        "sample_median": 335.0,
+        "sample_range": [
+          317.0,
+          342.0
+        ],
+        "continuous_median": 302.0,
+        "continuous_range": [
+          297.0,
+          304.0
+        ],
+        "median_difference": 31.0,
+        "median_absolute_difference": 31.0,
+        "fraction_within_1": 0.0
+      },
+      {
+        "date": "2024-10-01",
+        "characteristic": "Temperature, water",
+        "observations": 11,
+        "matched": 11,
+        "sample_median": 19.9,
+        "sample_range": [
+          19.9,
+          20.6
+        ],
+        "continuous_median": 20.0,
+        "continuous_range": [
+          20.0,
+          20.0
+        ],
+        "median_difference": -0.10000000000000142,
+        "median_absolute_difference": 0.10000000000000142,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-10-01",
+        "characteristic": "pH",
+        "observations": 11,
+        "matched": 11,
+        "sample_median": 7.6,
+        "sample_range": [
+          7.6,
+          7.7
+        ],
+        "continuous_median": 7.7,
+        "continuous_range": [
+          7.7,
+          7.7
+        ],
+        "median_difference": -0.10000000000000053,
+        "median_absolute_difference": 0.10000000000000053,
+        "fraction_within_1": 1.0
+      },
+      {
+        "date": "2024-12-05",
+        "characteristic": "Dissolved oxygen (DO)",
+        "observations": 10,
+        "matched": 0,
+        "sample_median": 13.0,
+        "sample_range": [
+          13.0,
+          13.1
+        ],
+        "descriptive_close_agreement_gate": false
+      },
+      {
+        "date": "2024-12-05",
+        "characteristic": "Specific conductance",
+        "observations": 10,
+        "matched": 0,
+        "sample_median": 419.0,
+        "sample_range": [
+          408.0,
+          430.0
+        ]
+      },
+      {
+        "date": "2024-12-05",
+        "characteristic": "Temperature, water",
+        "observations": 10,
+        "matched": 0,
+        "sample_median": 4.05,
+        "sample_range": [
+          3.6,
+          4.4
+        ]
+      },
+      {
+        "date": "2024-12-05",
+        "characteristic": "pH",
+        "observations": 10,
+        "matched": 0,
+        "sample_median": 7.6,
+        "sample_range": [
+          7.5,
+          7.6
+        ]
+      }
+    ],
+    "caveat": "Horizontal-profile metadata identifies separate sampling geometry, not a unique instrument serial number. No overnight profile; no physical probe independence or sensor-fault conclusion established."
+  },
+  "field_profile_timing_sensitivities": [
+    {
+      "method": "Nearest approved continuous observation within five minutes; literal fixed EST reported sample times; no interpolation.",
+      "secondary_clock_shift_hours": -1,
+      "summer_dates": [
+        "2024-06-04",
+        "2024-07-31"
+      ],
+      "both_summer_profiles_pass": false,
+      "summary": [
+        {
+          "date": "2024-02-12",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 11.3,
+          "sample_range": [
+            11.3,
+            11.3
+          ],
+          "continuous_median": 11.3,
+          "continuous_range": [
+            11.3,
+            11.3
+          ],
+          "median_difference": 0.0,
+          "median_absolute_difference": 0.0,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-02-12",
+          "characteristic": "Specific conductance",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 514.0,
+          "sample_range": [
+            513.0,
+            521.0
+          ],
+          "continuous_median": 518.0,
+          "continuous_range": [
+            518.0,
+            518.0
+          ],
+          "median_difference": -4.0,
+          "median_absolute_difference": 4.0,
+          "fraction_within_1": 0.125
+        },
+        {
+          "date": "2024-02-12",
+          "characteristic": "Temperature, water",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 9.0,
+          "sample_range": [
+            9.0,
+            9.0
+          ],
+          "continuous_median": 9.0,
+          "continuous_range": [
+            9.0,
+            9.0
+          ],
+          "median_difference": 0.0,
+          "median_absolute_difference": 0.0,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-02-12",
+          "characteristic": "pH",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 7.4,
+          "sample_range": [
+            5.4,
+            7.5
+          ],
+          "continuous_median": 7.5,
+          "continuous_range": [
+            7.5,
+            7.5
+          ],
+          "median_difference": -0.09999999999999964,
+          "median_absolute_difference": 0.09999999999999964,
+          "fraction_within_1": 0.875
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 10.4,
+          "sample_range": [
+            10.3,
+            10.4
+          ],
+          "continuous_median": 10.2,
+          "continuous_range": [
+            10.2,
+            10.2
+          ],
+          "median_difference": 0.20000000000000107,
+          "median_absolute_difference": 0.20000000000000107,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "Specific conductance",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 299.0,
+          "sample_range": [
+            297.0,
+            302.0
+          ],
+          "continuous_median": 296.0,
+          "continuous_range": [
+            296.0,
+            296.0
+          ],
+          "median_difference": 3.0,
+          "median_absolute_difference": 3.0,
+          "fraction_within_1": 0.1
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "Temperature, water",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 11.3,
+          "sample_range": [
+            11.3,
+            11.3
+          ],
+          "continuous_median": 11.4,
+          "continuous_range": [
+            11.4,
+            11.4
+          ],
+          "median_difference": -0.09999999999999964,
+          "median_absolute_difference": 0.09999999999999964,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "pH",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 7.05,
+          "sample_range": [
+            7.0,
+            7.1
+          ],
+          "continuous_median": 7.5,
+          "continuous_range": [
+            7.5,
+            7.5
+          ],
+          "median_difference": -0.4500000000000002,
+          "median_absolute_difference": 0.4500000000000002,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 9.1,
+          "sample_range": [
+            8.9,
+            10.0
+          ],
+          "continuous_median": 6.5,
+          "continuous_range": [
+            6.5,
+            7.3
+          ],
+          "median_difference": 2.5999999999999996,
+          "median_absolute_difference": 2.5999999999999996,
+          "fraction_within_1": 0.0,
+          "descriptive_close_agreement_gate": false
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "Specific conductance",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 428.5,
+          "sample_range": [
+            426.0,
+            444.0
+          ],
+          "continuous_median": 438.0,
+          "continuous_range": [
+            438.0,
+            439.0
+          ],
+          "median_difference": -9.5,
+          "median_absolute_difference": 9.5,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "Temperature, water",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 22.3,
+          "sample_range": [
+            22.3,
+            24.8
+          ],
+          "continuous_median": 22.1,
+          "continuous_range": [
+            22.1,
+            22.2
+          ],
+          "median_difference": 0.1999999999999993,
+          "median_absolute_difference": 0.1999999999999993,
+          "fraction_within_1": 0.75
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "pH",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 7.7,
+          "sample_range": [
+            7.6,
+            8.2
+          ],
+          "continuous_median": 7.4,
+          "continuous_range": [
+            7.4,
+            7.5
+          ],
+          "median_difference": 0.2999999999999998,
+          "median_absolute_difference": 0.2999999999999998,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 7.7,
+          "sample_range": [
+            7.6,
+            8.8
+          ],
+          "continuous_median": 7.8,
+          "continuous_range": [
+            7.8,
+            7.8
+          ],
+          "median_difference": -0.09999999999999964,
+          "median_absolute_difference": 0.20000000000000018,
+          "fraction_within_1": 0.8571428571428571,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "Specific conductance",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 416.0,
+          "sample_range": [
+            409.0,
+            418.0
+          ],
+          "continuous_median": 386.0,
+          "continuous_range": [
+            386.0,
+            386.0
+          ],
+          "median_difference": 30.0,
+          "median_absolute_difference": 30.0,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "Temperature, water",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 25.2,
+          "sample_range": [
+            25.0,
+            26.2
+          ],
+          "continuous_median": 27.1,
+          "continuous_range": [
+            27.0,
+            27.1
+          ],
+          "median_difference": -1.9000000000000021,
+          "median_absolute_difference": 1.9000000000000021,
+          "fraction_within_1": 0.14285714285714285
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "pH",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 7.5,
+          "sample_range": [
+            7.4,
+            7.8
+          ],
+          "continuous_median": 7.6,
+          "continuous_range": [
+            7.6,
+            7.6
+          ],
+          "median_difference": -0.09999999999999964,
+          "median_absolute_difference": 0.1999999999999993,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 8.7,
+          "sample_range": [
+            8.6,
+            8.8
+          ],
+          "continuous_median": 8.4,
+          "continuous_range": [
+            8.3,
+            8.5
+          ],
+          "median_difference": 0.29999999999999893,
+          "median_absolute_difference": 0.29999999999999893,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "Specific conductance",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 335.0,
+          "sample_range": [
+            317.0,
+            342.0
+          ],
+          "continuous_median": 307.0,
+          "continuous_range": [
+            304.0,
+            311.0
+          ],
+          "median_difference": 27.0,
+          "median_absolute_difference": 27.0,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "Temperature, water",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 19.9,
+          "sample_range": [
+            19.9,
+            20.6
+          ],
+          "continuous_median": 19.9,
+          "continuous_range": [
+            19.9,
+            19.9
+          ],
+          "median_difference": 0.0,
+          "median_absolute_difference": 0.0,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "pH",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 7.6,
+          "sample_range": [
+            7.6,
+            7.7
+          ],
+          "continuous_median": 7.7,
+          "continuous_range": [
+            7.7,
+            7.7
+          ],
+          "median_difference": -0.10000000000000053,
+          "median_absolute_difference": 0.10000000000000053,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 13.0,
+          "sample_range": [
+            13.0,
+            13.1
+          ],
+          "continuous_median": 12.350000000000001,
+          "continuous_range": [
+            12.3,
+            12.4
+          ],
+          "median_difference": 0.6999999999999993,
+          "median_absolute_difference": 0.6999999999999993,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "Specific conductance",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 419.0,
+          "sample_range": [
+            408.0,
+            430.0
+          ],
+          "continuous_median": 400.5,
+          "continuous_range": [
+            400.0,
+            401.0
+          ],
+          "median_difference": 18.5,
+          "median_absolute_difference": 18.5,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "Temperature, water",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 4.05,
+          "sample_range": [
+            3.6,
+            4.4
+          ],
+          "continuous_median": 4.4,
+          "continuous_range": [
+            4.4,
+            4.4
+          ],
+          "median_difference": -0.35000000000000053,
+          "median_absolute_difference": 0.35000000000000053,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "pH",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 7.6,
+          "sample_range": [
+            7.5,
+            7.6
+          ],
+          "continuous_median": 7.6,
+          "continuous_range": [
+            7.6,
+            7.6
+          ],
+          "median_difference": 0.0,
+          "median_absolute_difference": 0.0,
+          "fraction_within_1": 1.0
+        }
+      ],
+      "caveat": "Horizontal-profile metadata identifies separate sampling geometry, not a unique instrument serial number. No overnight profile; no physical probe independence or sensor-fault conclusion established."
+    },
+    {
+      "method": "Nearest approved continuous observation within five minutes; literal fixed EST reported sample times; no interpolation.",
+      "secondary_clock_shift_hours": 1,
+      "summer_dates": [
+        "2024-06-04",
+        "2024-07-31"
+      ],
+      "both_summer_profiles_pass": false,
+      "summary": [
+        {
+          "date": "2024-02-12",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 8,
+          "matched": 0,
+          "sample_median": 11.3,
+          "sample_range": [
+            11.3,
+            11.3
+          ],
+          "descriptive_close_agreement_gate": false
+        },
+        {
+          "date": "2024-02-12",
+          "characteristic": "Specific conductance",
+          "observations": 8,
+          "matched": 0,
+          "sample_median": 514.0,
+          "sample_range": [
+            513.0,
+            521.0
+          ]
+        },
+        {
+          "date": "2024-02-12",
+          "characteristic": "Temperature, water",
+          "observations": 8,
+          "matched": 0,
+          "sample_median": 9.0,
+          "sample_range": [
+            9.0,
+            9.0
+          ]
+        },
+        {
+          "date": "2024-02-12",
+          "characteristic": "pH",
+          "observations": 8,
+          "matched": 0,
+          "sample_median": 7.4,
+          "sample_range": [
+            5.4,
+            7.5
+          ]
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 10.4,
+          "sample_range": [
+            10.3,
+            10.4
+          ],
+          "continuous_median": 10.6,
+          "continuous_range": [
+            10.6,
+            10.6
+          ],
+          "median_difference": -0.1999999999999993,
+          "median_absolute_difference": 0.1999999999999993,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "Specific conductance",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 299.0,
+          "sample_range": [
+            297.0,
+            302.0
+          ],
+          "continuous_median": 295.0,
+          "continuous_range": [
+            294.0,
+            295.0
+          ],
+          "median_difference": 4.5,
+          "median_absolute_difference": 4.5,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "Temperature, water",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 11.3,
+          "sample_range": [
+            11.3,
+            11.3
+          ],
+          "continuous_median": 11.4,
+          "continuous_range": [
+            11.4,
+            11.4
+          ],
+          "median_difference": -0.09999999999999964,
+          "median_absolute_difference": 0.09999999999999964,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-04-02",
+          "characteristic": "pH",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 7.05,
+          "sample_range": [
+            7.0,
+            7.1
+          ],
+          "continuous_median": 7.5,
+          "continuous_range": [
+            7.5,
+            7.5
+          ],
+          "median_difference": -0.4500000000000002,
+          "median_absolute_difference": 0.4500000000000002,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 9.1,
+          "sample_range": [
+            8.9,
+            10.0
+          ],
+          "continuous_median": 9.6,
+          "continuous_range": [
+            8.9,
+            9.9
+          ],
+          "median_difference": -0.5,
+          "median_absolute_difference": 0.6499999999999995,
+          "fraction_within_1": 0.875,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "Specific conductance",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 428.5,
+          "sample_range": [
+            426.0,
+            444.0
+          ],
+          "continuous_median": 437.0,
+          "continuous_range": [
+            437.0,
+            440.0
+          ],
+          "median_difference": -8.5,
+          "median_absolute_difference": 8.5,
+          "fraction_within_1": 0.125
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "Temperature, water",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 22.3,
+          "sample_range": [
+            22.3,
+            24.8
+          ],
+          "continuous_median": 24.5,
+          "continuous_range": [
+            24.3,
+            24.5
+          ],
+          "median_difference": -2.1999999999999993,
+          "median_absolute_difference": 2.1999999999999993,
+          "fraction_within_1": 0.25
+        },
+        {
+          "date": "2024-06-04",
+          "characteristic": "pH",
+          "observations": 8,
+          "matched": 8,
+          "sample_median": 7.7,
+          "sample_range": [
+            7.6,
+            8.2
+          ],
+          "continuous_median": 7.8,
+          "continuous_range": [
+            7.7,
+            7.9
+          ],
+          "median_difference": -0.09999999999999964,
+          "median_absolute_difference": 0.20000000000000018,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 7.7,
+          "sample_range": [
+            7.6,
+            8.8
+          ],
+          "continuous_median": 8.9,
+          "continuous_range": [
+            8.8,
+            8.9
+          ],
+          "median_difference": -1.2000000000000002,
+          "median_absolute_difference": 1.2000000000000002,
+          "fraction_within_1": 0.42857142857142855,
+          "descriptive_close_agreement_gate": false
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "Specific conductance",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 416.0,
+          "sample_range": [
+            409.0,
+            418.0
+          ],
+          "continuous_median": 413.0,
+          "continuous_range": [
+            409.0,
+            413.0
+          ],
+          "median_difference": 4.0,
+          "median_absolute_difference": 4.0,
+          "fraction_within_1": 0.14285714285714285
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "Temperature, water",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 25.2,
+          "sample_range": [
+            25.0,
+            26.2
+          ],
+          "continuous_median": 28.5,
+          "continuous_range": [
+            28.5,
+            28.6
+          ],
+          "median_difference": -3.3000000000000007,
+          "median_absolute_difference": 3.3000000000000007,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-07-31",
+          "characteristic": "pH",
+          "observations": 7,
+          "matched": 7,
+          "sample_median": 7.5,
+          "sample_range": [
+            7.4,
+            7.8
+          ],
+          "continuous_median": 8.0,
+          "continuous_range": [
+            8.0,
+            8.0
+          ],
+          "median_difference": -0.5,
+          "median_absolute_difference": 0.5,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 8.7,
+          "sample_range": [
+            8.6,
+            8.8
+          ],
+          "continuous_median": 8.7,
+          "continuous_range": [
+            8.7,
+            8.7
+          ],
+          "median_difference": 0.0,
+          "median_absolute_difference": 0.09999999999999964,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "Specific conductance",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 335.0,
+          "sample_range": [
+            317.0,
+            342.0
+          ],
+          "continuous_median": 310.0,
+          "continuous_range": [
+            309.0,
+            310.0
+          ],
+          "median_difference": 25.0,
+          "median_absolute_difference": 25.0,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "Temperature, water",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 19.9,
+          "sample_range": [
+            19.9,
+            20.6
+          ],
+          "continuous_median": 20.0,
+          "continuous_range": [
+            20.0,
+            20.0
+          ],
+          "median_difference": -0.10000000000000142,
+          "median_absolute_difference": 0.10000000000000142,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-10-01",
+          "characteristic": "pH",
+          "observations": 11,
+          "matched": 11,
+          "sample_median": 7.6,
+          "sample_range": [
+            7.6,
+            7.7
+          ],
+          "continuous_median": 7.7,
+          "continuous_range": [
+            7.7,
+            7.7
+          ],
+          "median_difference": -0.10000000000000053,
+          "median_absolute_difference": 0.10000000000000053,
+          "fraction_within_1": 1.0
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "Dissolved oxygen (DO)",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 13.0,
+          "sample_range": [
+            13.0,
+            13.1
+          ],
+          "continuous_median": 12.6,
+          "continuous_range": [
+            12.6,
+            12.6
+          ],
+          "median_difference": 0.40000000000000036,
+          "median_absolute_difference": 0.40000000000000036,
+          "fraction_within_1": 1.0,
+          "descriptive_close_agreement_gate": true
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "Specific conductance",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 419.0,
+          "sample_range": [
+            408.0,
+            430.0
+          ],
+          "continuous_median": 400.5,
+          "continuous_range": [
+            400.0,
+            401.0
+          ],
+          "median_difference": 18.5,
+          "median_absolute_difference": 18.5,
+          "fraction_within_1": 0.0
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "Temperature, water",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 4.05,
+          "sample_range": [
+            3.6,
+            4.4
+          ],
+          "continuous_median": 4.7,
+          "continuous_range": [
+            4.7,
+            4.7
+          ],
+          "median_difference": -0.6500000000000004,
+          "median_absolute_difference": 0.6500000000000004,
+          "fraction_within_1": 0.8
+        },
+        {
+          "date": "2024-12-05",
+          "characteristic": "pH",
+          "observations": 10,
+          "matched": 10,
+          "sample_median": 7.6,
+          "sample_range": [
+            7.5,
+            7.6
+          ],
+          "continuous_median": 7.75,
+          "continuous_range": [
+            7.7,
+            7.8
+          ],
+          "median_difference": -0.15000000000000036,
+          "median_absolute_difference": 0.15000000000000036,
+          "fraction_within_1": 1.0
+        }
+      ],
+      "caveat": "Horizontal-profile metadata identifies separate sampling geometry, not a unique instrument serial number. No overnight profile; no physical probe independence or sensor-fault conclusion established."
+    }
+  ],
+  "profile_validation": {
+    "pairs_independently_checked": 216,
+    "timedelta_pairing_matches_integer_nanosecond_implementation": true,
+    "profile_metadata": {
+      "ActivityLocation_Latitude": {
+        "nonmissing": 0,
+        "distinct": 0
+      },
+      "ActivityLocation_Longitude": {
+        "nonmissing": 0,
+        "distinct": 0
+      },
+      "ResultDepthHeight_SamplingPointName": {
+        "nonmissing": 0,
+        "distinct": 0
+      },
+      "ResultDepthHeight_SamplingPointComment": {
+        "nonmissing": 0,
+        "distinct": 0
+      },
+      "ActivityAttachment_FileDownload": {
+        "nonmissing": 0,
+        "distinct": 0
+      },
+      "ResultAttachment_FileDownload": {
+        "nonmissing": 0,
+        "distinct": 0
+      }
+    },
+    "conductance_temperature_basis": [
+      "25 Deg C"
+    ]
+  },
+  "caveat_for_existing_page": "The fixed-sensor record does not establish conditions across the entire stream. Two summer 2024 daytime profiles differed from simultaneous monitor readings, and neither measured the overnight minimum.",
+  "primary_sources": [
+    {
+      "file": "wqx3-riverdale-2024.csv",
+      "url": "https://www.waterqualitydata.us/wqx3/Result/search?siteid=USGS-01649500&startDateLo=01-01-2024&startDateHi=12-31-2024&mimeType=csv&zip=no&dataProfile=fullPhysChem",
+      "request_body": null,
+      "bytes": 1635240,
+      "sha256": "b50be7554ea9171bead73dc58d28fd888b7fd9b4af260601340a2e7e514244ba"
+    }
+  ]
+}
