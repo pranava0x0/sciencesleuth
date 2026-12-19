@@ -224,6 +224,8 @@ def build():
     odca = load('odca-fy25-payments.json')
     fy25n = load('fy25-transaction-count.json')
     o25 = load('outside-dcps-2500.json')
+    rep = load('repeat-agencies.json')
+    rep_out = dict(rep, rows=[dict(r, ratio=round(r['near'] / (r['base'] / 8), 1)) for r in rep['rows']])
     def ratio(b):
         return b['2490_2499'] / (b['2300_2399'] / 10)
     o25_out = dict(o25, ratio_other=round(ratio(o25['bands']['other_agencies']), 1), ratio_dcps=round(ratio(o25['bands']['dcps']), 1))
@@ -386,7 +388,7 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
-        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, outside_dcps_2500=o25_out, monthly_counts=dict(months=mon, low_months_2019_2023=mon_all['low_months_2019_2023']), odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
+        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, repeat_agencies=rep_out, outside_dcps_2500=o25_out, monthly_counts=dict(months=mon, low_months_2019_2023=mon_all['low_months_2019_2023']), odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
             f"The public layer does not hold every card charge. It has only {mon['202412']} charges dated December 2024, against {mon_others[0]:,} to {mon_others[-1]:,} in every other month from October 2023 on, and only {feb23} dated February 2023. Those months are mostly missing, and several months in 2019 to 2021 are thin in the same way. The December gap lowers the counts for the year before the limit change by roughly a twelfth and does not change the comparison. The city purchasing office told the Council it processed {fy25n['ocp_stated_count']:,} card transactions in fiscal 2025; the layer has {fy25n['layer_count']:,} for the same 12 months.",
@@ -529,6 +531,8 @@ def page(d):
     dt = d['abc_purchase_orders_ddot']
     pt = d['ocp_portal_abc']
     o2 = d['outside_dcps_2500']
+    rp = d['repeat_agencies']
+    rp_rows = ''.join(f"<tr><td>{e(r['short'])}</td><td>{e(r['finding'])}{'' if r['verified_here'] else ' (not reopened here)'}</td><td>{r['near']}</td><td>{r['ratio']:.1f}</td></tr>" for r in rp['rows'])
     od_top = d['outside_dcps_near'][0]
     od_abc = next(x for x in d['outside_dcps_near'] if x['merchant'].startswith('ABC TECHNICAL'))
     od_name = 'Bound Tree Medical' if od_top['merchant'].startswith('BOUND TREE') else od_top['merchant'].title()
@@ -563,6 +567,10 @@ def page(d):
 <p>Outside DCPS the card pattern is small. No seller has more than {od_top['near']} charges from $4,900 to $4,999.99 with any one agency; the most belong to {e(od_name)} at {e({'Fire & Emergency Medical Services': 'Fire and EMS'}.get(od_top['agency'], od_top['agency']))} ({od_top['near']} of its {od_top['charges']} charges). ABC Technical Solution itself has {od_abc['near']} of its {od_abc['charges']} card charges at DDOT in that range.</p>
 <p>The card network files the company under computer maintenance and repair services. DCPS's card limit for services is $2,500, and {acat['over_2500_charges']} of these charges ({millions(acat['over_2500_total'])}) are above it. A merchant category describes the seller, not the item, so the order titles suggest goods; only receipts can show which limit applied, and whether any charge bought computers, which <a href="{DCPS_RULE}">DCPS's card rules</a> restrict or require prior approval for.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder or school, so charges on one day may come from different schools buying separately. We have not seen an invoice or approval for any of these charges.</p>
+<h3>Do agencies with earlier splitting findings still pile up under $5,000?</h3>
+<p>Two of them do. Fire and EMS, where a 2004 inspector general audit described split card purchases, has {rp['rows'][1]['near']} charges from $4,900 to $4,999.99 in 2022–2025, {rp['rows'][1]['ratio']:.1f} times a typical $100 range just below, more than DCPS's {rp['rows'][0]['ratio']:.1f}; {od_top['near']} of them are with {e(od_name)}. The others have few charges in that range. A pile-up repeats the pattern, not the finding: it does not show that any of these charges was split.</p>
+<div class="connection"><table><thead><tr><th>Agency</th><th>Earlier finding</th><th>$4,900–$4,999.99</th><th>Times typical</th></tr></thead><tbody>{rp_rows}</tbody></table></div>
+<p class="small">Typical is the average of the eight $100 ranges from $4,000 to $4,799.99 for that agency. Youth Rehabilitation Services, where an agency table says the purchasing office approved dividing one electrical payment into four charges, has no charges from $4,000 to $4,999.99 in these years. Citywide the figure is {hp['ratio']:.1f}.</p>
 <h3>Do other agencies pile up under $2,500?</h3>
 <p>Yes, about as much as DCPS. Outside DCPS, charges from $2,490 to $2,499.99 are {o2['ratio_other']:.1f} times as common as a typical $10 range in the $2,300s ({o2['bands']['other_agencies']['2490_2499']} charges); at DCPS the figure is {o2['ratio_dcps']:.1f}. Another {o2['bands']['other_agencies']['exactly_2500']} charges outside DCPS are exactly $2,500. No agency stands out: the most in that $10 range are at Fire and EMS ({o2['agencies_2490_2499_top'][0][1]}).</p>
 <p>Outside DCPS, an agency made three or more charges of $2,000 to $2,500 with one seller on the same day {o2['same_day_groups']['groups']} times in 2022–2025. {o2['same_day_groups']['tenant_advocate_hotel_groups']} of those are hotel charges on the Office of the Tenant Advocate's cards; the office <a href="{e(o2['ota_program_source'])}">provides emergency housing</a> to tenants displaced by fires, floods or government closures. Most of the rest are registrations, memberships and travel. The largest, nine charges at the Attorney General's office, is a card-dispute rebill, not a purchase.</p>
