@@ -218,3 +218,13 @@ These checks do not independently validate every scientific result or make the
 raw-data-dependent pipelines runnable from a clean clone. Full research review,
 source reconciliation and any new mobile-page review remain prerequisites to
 publication. No merge is authorized by this checkpoint.
+
+## Sixth round: automated checks (19 Dec 2026)
+
+- `scripts/detectors/` holds one module per testable category: card_bunching, card_splits, card_over_limit, card_identical, card_merchant_categories, weekend_holiday, repeat_findings, order_revisions, order_labels, vendor_share. Each lists its thresholds in `PARAMS`.
+- `python3 scripts/run_detectors.py` reads `data/evidence/detectors/` and writes `docs/data/detectors/<date>/`; `--fetch` refreshes inputs from the ArcGIS layers (not run here: the sandbox cannot reach the host; inputs were read in a browser). `--only`, `--list` also work.
+- `python3 scripts/test_detectors.py`: 18 tests (synthetic rules plus frozen figures).
+- Page `docs/dc-detectors.html` built by `scripts/dc_detectors_page.py`; linked from `dc-review.html`.
+- Order layer facts found here: its id field is OBJECT_ID (OBJECTID errors 400); 1,911 orders in 2022-2025 have a zero total (left out); `AGENCY_ACRONYM <> ''` in a where clause returns nothing, so the universe uses `IS NOT NULL`.
+- Year-end and approval-line categories stay with `dc_year_end.py`, `dc_100k_line.py` and `dc_million_line.py`.
+- Open: run `--fetch` from a machine that can reach maps2.dcgis.dc.gov to confirm each saved input matches the code's query; first versions of heavily revised orders need a records request.
