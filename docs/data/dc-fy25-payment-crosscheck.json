@@ -198,5 +198,15 @@
     "These are gross government payment totals, not vendor profit, public loss, or proof of an undisclosed relationship.",
     "The dashboard excludes payroll and taxpayer refunds and excludes approximately $1.9 million of employee reimbursements/advances. It includes certain payroll-related withholdings, taxes and contributions.",
     "Recipient names are preserved as published; spelling, legal-entity and aggregation ambiguities remain. Smaller recipients are not individually visible in this export."
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "ODCA FY2025 payment dashboard download, read directly from the published CSV",
+      "url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+      "confirms": "All eight recipient totals above match the published file exactly. Ranks in the file: MCN Build 15, MVS 57, Whiting-Turner 145, Bayne 550, Turner 734, Stockbridge 853, HDR 1,384, Robert Bobb Group 2,166.",
+      "adds": "Three suppliers from the purchase-card review also appear: ABC Technical Solutions Inc $6,578,158 (rank 316), Metropolitan Office Products $2,813,236 (rank 588) and Precision Capital Partners, LLC $1,405,007 (rank 934).",
+      "limits": "These are payments cleared to the named supplier. Purchase-card charges are settled with the card issuer, so card totals for the same supplier should not be added to or netted against these figures."
+    }
   ]
 }
