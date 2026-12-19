@@ -47,7 +47,7 @@ def main():
             for k in ('verdict', 'verdict_note', 'filings_read', 'matched_filings'):
                 if k in by_po.get(r['po'], {}):
                     r[k] = by_po[r['po']][k]
-        for k in ('filing_read_method', 'verdict_counts', 'finding', 'anomalies'):
+        for k in ('filing_read_method', 'verdict_counts', 'finding', 'anomalies', 'contract_label_observation'):
             if k in prev:
                 out[k] = prev[k]
         out['caution'] = prev.get('caution', out['caution'])
