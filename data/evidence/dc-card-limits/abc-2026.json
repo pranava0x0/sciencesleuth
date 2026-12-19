@@ -1,0 +1,11 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed (DCPS rows only); rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "abc_2026",
+ "rows": [
+  {"agency": "District of Columbia Public Schools", "near": true, "count": 63, "total": 312768.54},
+  {"agency": "District of Columbia Public Schools", "near": false, "count": 188, "total": 393304.54}
+ ],
+ "last_transaction_ms": 1795392000000
+}
