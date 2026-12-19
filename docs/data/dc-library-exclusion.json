@@ -1,0 +1,231 @@
+{
+  "updated_utc": "2026-12-19T00:10:32.451026+00:00",
+  "title": "DCPL renewal approval after a vendor suspension, followed by termination",
+  "contract": "DCPL-2020-C-0013",
+  "vendor": "Motir Services, Inc.",
+  "po": "PO632067",
+  "council_contract": "CA23-0673",
+  "category": "DC spending / Excluded vendors",
+  "chronology": [
+    {
+      "date": "2020-09-03",
+      "event": "OCP reports suspending Motir as an affiliate of its principal pending a final CPO decision.",
+      "source_id": "ocp-suspension"
+    },
+    {
+      "date": "2020-09-11",
+      "event": "DCPL submits a proposed option-year renewal for October 1, 2020\u2013September 30, 2021.",
+      "source_id": "renewal",
+      "amount_usd": "1437342.60"
+    },
+    {
+      "date": "2020-09-24",
+      "event": "Council deems the renewal approved after its review period; an October 19 letter confirms the approval date.",
+      "source_id": "approval-letter"
+    },
+    {
+      "date": "2020-11-27",
+      "event": "First of three matched FY2021-PO vouchers paid; the other two are dated January 7 and 8, 2021.",
+      "source_id": "payment-details"
+    },
+    {
+      "date": "2022-02-09",
+      "event": "DCPL oversight response says the contract was terminated because the vendor appeared on the excluded list dated September 8, 2020. This is the report date, not the unreported termination date.",
+      "source_id": "termination"
+    }
+  ],
+  "amounts": {
+    "council_renewal_usd": "1437342.60",
+    "agency_initial_budget_usd": "1437342.70",
+    "agency_negative_modifications_usd": "1343205.54",
+    "agency_revised_commitment_usd": "94137.16",
+    "agency_actual_spent_usd": "88351.20",
+    "matched_vouchers_usd": "88351.20",
+    "agency_remaining_commitment_usd": "5785.96",
+    "amount_discrepancy": "Council packet and agency budget differ by $0.10; each source figure is retained. A reduced commitment is not a refund."
+  },
+  "vouchers": [
+    {
+      "voucherNumber": "VOJ00613",
+      "poNumber": "PO632067",
+      "paymentDate": "1/8/2021",
+      "voucherAmount": "$4,809.39"
+    },
+    {
+      "voucherNumber": "VOJ09829",
+      "poNumber": "PO632067",
+      "paymentDate": "1/7/2021",
+      "voucherAmount": "$15,583.32"
+    },
+    {
+      "voucherNumber": "VOJ00049",
+      "poNumber": "PO632067",
+      "paymentDate": "11/27/2020",
+      "voucherAmount": "$67,958.49"
+    }
+  ],
+  "payment_details": [
+    {
+      "voucher": "VOJ00613",
+      "url": "https://contracts.ocp.dc.gov/api/payments/details?id=UE82MzIwNjfCpjIwRENQTDEwMDI%3D",
+      "sha256": "eccf98105eb4faa77cf4d62941846742438c2e47b115ee31d1351ea04677c6c9",
+      "data": {
+        "paymentType": "DIRECT DEPOSIT - CTX",
+        "estimatedPaymentDate": "1/11/2021",
+        "invoiceDate": "11/5/2020",
+        "id": "UE82MzIwNjfCpjIwRENQTDEwMDI=",
+        "agencyName": "Public Library (DCPL)",
+        "contractNumber": null,
+        "vendorName": null,
+        "poNumber": "PO632067",
+        "voucherNumber": "VOJ00613",
+        "paymentDate": "1/8/2021",
+        "paymentAmount": "$4,809.39",
+        "voucherAmount": "$4,809.39",
+        "paymentNumber": "XXXXX7154"
+      }
+    },
+    {
+      "voucher": "VOJ09829",
+      "url": "https://contracts.ocp.dc.gov/api/payments/details?id=UE82MzIwNjfCpjIwRENQTDExMDEtVjI%3D",
+      "sha256": "07825d06ce3216401cc051f90f80a9f120c7144ad8ab7cefc5ba78fdd77bd0dd",
+      "data": {
+        "paymentType": "DIRECT DEPOSIT - CTX",
+        "estimatedPaymentDate": "1/8/2021",
+        "invoiceDate": "12/15/2020",
+        "id": "UE82MzIwNjfCpjIwRENQTDExMDEtVjI=",
+        "agencyName": "Public Library (DCPL)",
+        "contractNumber": null,
+        "vendorName": null,
+        "poNumber": "PO632067",
+        "voucherNumber": "VOJ09829",
+        "paymentDate": "1/7/2021",
+        "paymentAmount": "$15,583.32",
+        "voucherAmount": "$15,583.32",
+        "paymentNumber": "XXXXX7108"
+      }
+    },
+    {
+      "voucher": "VOJ00049",
+      "url": "https://contracts.ocp.dc.gov/api/payments/details?id=UE82MzIwNjfCpjIwRENQTDEwMDE%3D",
+      "sha256": "0cedb939581e2d9b557dc0f987a8d4d8f99a84824e763638d791b89da2f89872",
+      "data": {
+        "paymentType": "FIRST CLASS MAIL",
+        "estimatedPaymentDate": "11/27/2020",
+        "invoiceDate": "11/3/2020",
+        "id": "UE82MzIwNjfCpjIwRENQTDEwMDE=",
+        "agencyName": "Public Library (DCPL)",
+        "contractNumber": null,
+        "vendorName": null,
+        "poNumber": "PO632067",
+        "voucherNumber": "VOJ00049",
+        "paymentDate": "11/27/2020",
+        "paymentAmount": "$67,958.49",
+        "voucherAmount": "$67,958.49",
+        "paymentNumber": "XXXXX7148"
+      }
+    }
+  ],
+  "replacement": {
+    "contract": "DCPL-2021-C-0019",
+    "vendor": "Community Bridge, Inc.",
+    "term": "June 1, 2021\u2013May 31, 2022",
+    "price_usd": "1347186.54",
+    "selection": "Council packet describes six proposals, a two-firm competitive range and best-and-final offers. It is a different contract, despite a later budget table reusing the old number.",
+    "source_id": "replacement"
+  },
+  "what_is_new_here": "Cross-source chronology and exact reconciliation of three portal vouchers to the agency\u2019s reported expenditure. The underlying records and suspension were already public.",
+  "open_questions": [
+    "Actual signature/effective date of the option exercise, termination date and scope of any authorized transition work.",
+    "Whether the CPO issued a written exception for this renewal; none was established from the reviewed packet and oversight records.",
+    "Service periods and deliverable acceptance behind the three invoices. Invoice and payment dates alone do not answer these."
+  ],
+  "limits": [
+    "Council approval does not establish the procurement met every other requirement. The submitted modification was unsigned.",
+    "Existing contracts may continue under 27 DCMR2212.6; options/extensions require written approval based on compelling reasons under2212.7. No violation is declared without the governing decision and exception records.",
+    "The agency explicitly reports termination, so this is not evidence the full renewal continued or the $1.44million was paid.",
+    "Neither the matched payments nor the remaining commitment is characterized as a loss, improper payment or a vendor debt.",
+    "Later PASS revision dates do not establish original award dates; the current record is PO632067-V5.",
+    "No personal connection to a contracting official is inferred."
+  ],
+  "sources": [
+    {
+      "id": "ocp-suspension",
+      "url": "https://dccouncil.gov/wp-content/uploads/2021/02/2.19.2021-Pre-Hearing-Responses-OCP.pdf",
+      "sha256": "be5809e35516bfd678d0523678435a216b773f4aa8bd91b4b38c04b556b89071",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "id": "renewal",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/45577/Introduction/CA23-0673-Introduction.pdf?Id=111050",
+      "sha256": "3a71cad09a001d0ce53a79afb1ef00a99f8e6c0d974a569b96497f1bb7a97c38",
+      "pdf_pages": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "termination",
+      "url": "https://www.dclibrary.org/sites/default/files/files/2023-11/DCPL%20FY21%20and%20FY22%20YTD%20Performance%20Oversight%20Hearing%20Book%20-%20February%209,%202022.pdf",
+      "sha256": "b34669b7868b2b7bb3d641b021aac64875cb82164d971fce7f2401b0e3c68a86",
+      "pdf_pages": [
+        263,
+        276
+      ]
+    },
+    {
+      "id": "prior-status",
+      "url": "https://www.dclibrary.org/sites/default/files/files/2023-11/DCPL%20FY2020%20and%20FY2021%20YTD%20Performance%20Oversight%20Hearing%20Book%20-%20March%2017%2C%202021.pdf",
+      "sha256": "019b48a70bf85acd4c18314a9f8a872ed0452151a1728e07db9c0bf50f41dccb",
+      "pdf_pages": [
+        280,
+        285,
+        292
+      ]
+    },
+    {
+      "id": "replacement",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/47211/Introduction/CA24-0125-Introduction.pdf?Id=122101",
+      "sha256": "ae43be5edebb53190f28ca11e5020e1b40511d171e6becff09644a70a074f963",
+      "pdf_pages": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "approval-letter",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/45577/Other/CA23-0673-CA23-673001.pdf?Id=112558",
+      "sha256": "d5e4ca131a29676be1c43a2a7650fba2ee7aec49b63a74385fd7978f0aa6837c",
+      "pdf_pages": [
+        1
+      ]
+    },
+    {
+      "id": "council-memo",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/45577/Memo/CA23-0673_Memorandum.pdf?Id=111051",
+      "sha256": "82f377ae4d79fac16a250b361af753bf0dd3989aef3f1504cc62c8ec23752ca0",
+      "pdf_pages": [
+        1
+      ]
+    },
+    {
+      "id": "exclusion-rule",
+      "url": "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?DownloadFile=%7B5BEB9144-16DC-4D05-B654-E7952B630FC6%7D",
+      "sha256": "d21e8b51ebb9e746276a5652d7270703e61aace36d92253e0756c6c5ada4f077",
+      "sections": [
+        "2212.6",
+        "2212.7"
+      ],
+      "effective_date": "2019-11-01"
+    }
+  ],
+  "reproduce": [
+    "python3 scripts/dc_library_exclusion_curate.py"
+  ]
+}
