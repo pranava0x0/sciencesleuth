@@ -138,6 +138,12 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
     delivery-date test (it is our next step); the $100,000 page says "over
     $10,000 and up to $100,000", drops every status starting "Cancel", and
     notes that several same-vendor groups are plainly separate purchases.
+  - Card page: charges from $4,000 to $4,999.99 went from 3-11 a month
+    (Jan-Aug 2014) to a 21-32% share from October 2014, which fits a higher
+    single-purchase limit around the start of fiscal 2015. The FY2014 OCP
+    budget chapter still says "under $2,500"; the FY2015 chapter drops the
+    figure; OCP's March 2015 testimony mentions "new limits". No policy found.
+    CFSA's 2010 card policy set a $2,500 single purchase limit.
   - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
     the Public Works committee's FY27 budget report do not give it.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).

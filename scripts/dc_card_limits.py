@@ -550,6 +550,7 @@ def page(d):
     ly = {r['year']: r for r in lh['by_year']}
     pile25 = lambda yr: ly[yr]['n25'] / (ly[yr]['b25'] / 4)
     lm = lh['by_month']
+    lh_docs = {x['id']: x for x in lh.get('documents', [])}
     pct = lambda r: 100 * r['over4000'] / (r['over4000'] + r['from2000to2499'])
     pre = [r for r in lm if r['year'] == 2014 and r['month'] <= 8]
     post = [r for r in lm if (r['year'] == 2014 and r['month'] >= 10) or (r['year'] == 2015 and r['month'] <= 6)]
@@ -560,7 +561,7 @@ def page(d):
       f'September 2014 had {next(r["over4000"] for r in lm if r["year"] == 2014 and r["month"] == 9)}, and from October 2014 to June 2015 the monthly share stayed between '
       f'{min(pct(r) for r in post):.0f} and {max(pct(r) for r in post):.0f} percent. By year, charges from $4,000 to $4,999.99 went from {over4k(2013)} in 2013 to {over4k(2014)} in 2014, {over4k(2015)} in 2015 and {over4k(2016)} in 2016. '
       f'Over the same years the pile-up just under $2,500 shrank, from {pile25(2013):.1f} times a typical $100 range in 2013 to {pile25(2016):.1f} times in 2016.</p>'
-      f'<p>This fits a higher single-purchase limit starting around October 2014, the start of fiscal year 2015. We have not found the policy that set it, so the date is our reading of the records, not a documented fact. '
+      f'<p>This fits a higher single-purchase limit starting around October 2014, the start of fiscal year 2015. We have not found the policy that set it, so the date is our reading of the records, not a documented fact. Two documents fit that reading: OCP\'s chapter of the <a href="{e(lh_docs["ocp-budget-fy2014"]["url"])}">fiscal 2014 budget</a> describes the card as for purchases under $2,500, while the <a href="{e(lh_docs["ocp-budget-fy2015"]["url"])}">fiscal 2015 chapter</a> drops the figure, and OCP told the Council in <a href="{e(lh_docs["ocp-testimony-2015-03-18"]["url"])}">March 2015</a> that it had updated card policies "to reflect new limits" since 2009, without giving the new amounts. '
       f'The records have no charges in either range for July 2015 and only 13 for December 2015.</p></details>')
     dcps_po = [g for g in a['purchase_order_groups'] if g['agency'] == DCPS]
     ddot_po = [g for g in a['purchase_order_groups'] if g['agency'] != DCPS]
