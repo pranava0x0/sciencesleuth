@@ -223,7 +223,9 @@ def build():
     portal = load('ocp-portal-abc.json')
     odca = load('odca-fy25-payments.json')
     fy25n = load('fy25-transaction-count.json')
-    mon = load('monthly-counts.json')['months']
+    mon_all = load('monthly-counts.json')
+    mon = mon_all['months']
+    feb23 = mon_all['low_months_2019_2023']['202302']
     mon_others = sorted(v for k, v in mon.items() if k != '202412')
     assert sum(v for k, v in mon.items() if '202410' <= k <= '202509') == fy25n['layer_count']
     odca_abc = next(r for r in odca['rows'] if r['supplier'].startswith('ABC TECHNICAL'))
@@ -380,10 +382,10 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
-        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, monthly_counts=mon, odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
+        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, monthly_counts=dict(months=mon, low_months_2019_2023=mon_all['low_months_2019_2023']), odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
-            f"The public layer does not hold every card charge. It has only {mon['202412']} charges dated December 2024, against {mon_others[0]:,} to {mon_others[-1]:,} in every other month since October 2023, so that month is mostly missing. That lowers the counts for the year before the limit change by roughly a twelfth and does not change the comparison. The city purchasing office told the Council it processed {fy25n['ocp_stated_count']:,} card transactions in fiscal 2025; the layer has {fy25n['layer_count']:,} for the same 12 months.",
+            f"The public layer does not hold every card charge. It has only {mon['202412']} charges dated December 2024, against {mon_others[0]:,} to {mon_others[-1]:,} in every other month from October 2023 on, and only {feb23} dated February 2023. Those months are mostly missing, and several months in 2019 to 2021 are thin in the same way. The December gap lowers the counts for the year before the limit change by roughly a twelfth and does not change the comparison. The city purchasing office told the Council it processed {fy25n['ocp_stated_count']:,} card transactions in fiscal 2025; the layer has {fy25n['layer_count']:,} for the same 12 months.",
             'Three inputs are hand captures rather than query results: the contracts portal search for the company, its fiscal 2025 payment total copied from the DC Auditor\'s published CSV, and the purchasing office\'s stated fiscal 2025 transaction count. Both are saved with their source addresses in the frozen inputs.',
             'The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.',
             'Buying up to an approved limit is normal; a charge near $5,000 does not by itself indicate a divided purchase.',
