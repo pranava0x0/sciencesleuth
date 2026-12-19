@@ -507,5 +507,19 @@
     "2025 table omits recommendations1,7,8; no current repayment or closure conclusion follows from omission.",
     "2024 status-as-of date is report publication date where item-level review date is not stated."
   ],
-  "reproduce": "python3 scripts/dc_history_streetcar_followup.py && python3 scripts/dc_history_streetcar_curate.py"
+  "reproduce": "python3 scripts/dc_history_streetcar_followup.py && python3 scripts/dc_history_streetcar_curate.py",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: OIG 2020 streetcar consulting audit.",
+    "our_new_check": "We reconciled the original agency response with 2024\u201325 recommendation status and procurement/payment records; actual recovered cash remains unverified.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "OIG": "District of Columbia Office of the Inspector General, the District\u2019s independent inspector general.",
+    "DDOT": "District Department of Transportation.",
+    "PASS": "Procurement Automated Support System, whose public data contains purchase-order headers.",
+    "PO": "Purchase order; its value is a commitment or order value, not necessarily a payment.",
+    "NTE": "Not-to-exceed amount, a spending ceiling rather than proof of payment or loss."
+  }
 }

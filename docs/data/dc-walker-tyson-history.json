@@ -331,5 +331,20 @@
     "overall_project_budget_usd": 2300000,
     "amount_scope": "DGS describes actual budget for the entire 36000-square-foot buildout; not TPM subcontract amount or public loss.",
     "contract_number": null
+  },
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: BEGA 2014 Walker/Tyson ethics matters and later administrative litigation.",
+    "our_new_check": "We separated signed admissions, charging allegations, fine schedules and reported closure; checked later court treatment and official project records. Fine cash receipts and the original 2011 prime-contract approval remain unverified.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "BEGA": "Board of Ethics and Government Accountability, including its Office of Government Ethics (OGE).",
+    "OAH": "Office of Administrative Hearings.",
+    "DGS": "Department of General Services, which manages District facilities and construction.",
+    "OCP": "Office of Contracting and Procurement, the District procurement office.",
+    "PASS": "Procurement Automated Support System, whose public data contains purchase-order headers.",
+    "PO": "Purchase order; its value is a commitment or order value, not necessarily a payment."
   }
 }

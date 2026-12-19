@@ -236,5 +236,21 @@
   ],
   "reproduce": [
     "python3 scripts/dc_history_snow_curate.py"
-  ]
+  ],
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: OIG 2011 warning and ODCA 2013 snow procurement audit.",
+    "our_new_check": "We paired the later procurement finding with the agency response and 2014 recommendation follow-up, separating task-order ceilings from payments.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "OIG": "District of Columbia Office of the Inspector General, the District\u2019s independent inspector general.",
+    "ODCA": "Office of the District of Columbia Auditor, the District\u2019s independent auditing office.",
+    "DGS": "Department of General Services, which manages District facilities and construction.",
+    "DDOT": "District Department of Transportation.",
+    "OCP": "Office of Contracting and Procurement, the District procurement office.",
+    "DCSS": "DC Supply Schedule, a standing procurement arrangement.",
+    "NTE": "Not-to-exceed amount, a spending ceiling rather than proof of payment or loss."
+  }
 }

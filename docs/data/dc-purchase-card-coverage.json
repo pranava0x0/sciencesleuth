@@ -1,0 +1,169 @@
+{
+  "updated_at": "2026-12-18T20:47:24.464802-05:00",
+  "timezone": "America/New_York",
+  "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "source_snapshot_finished_utc": "2026-12-19T01:17:36.538456+00:00",
+  "counts": {
+    "source_rows": 651612,
+    "distinct_source_objectids": 651612,
+    "negative_amount_rows": 29475,
+    "zero_amount_rows": 1,
+    "missing_transaction_dates": 0,
+    "non_midnight_america_new_york_timestamps": 0,
+    "source_amounts_with_more_than_two_decimal_precision": 0,
+    "candidate_agency_merchant_days": 12434,
+    "candidate_groups_by_year": {
+      "2009": 307,
+      "2010": 271,
+      "2011": 283,
+      "2012": 263,
+      "2013": 232,
+      "2014": 253,
+      "2015": 352,
+      "2016": 757,
+      "2017": 783,
+      "2018": 767,
+      "2019": 1136,
+      "2020": 367,
+      "2021": 796,
+      "2022": 1195,
+      "2023": 1284,
+      "2024": 1260,
+      "2025": 1033,
+      "2026": 1095
+    },
+    "generic_processor_candidate_groups": 743
+  },
+  "year_coverage": [
+    {
+      "year": 2000,
+      "rows": 1,
+      "earliest_ny_date": "2000-08-06",
+      "latest_ny_date": "2000-08-06"
+    },
+    {
+      "year": 2009,
+      "rows": 28235,
+      "earliest_ny_date": "2009-01-02",
+      "latest_ny_date": "2009-12-31"
+    },
+    {
+      "year": 2010,
+      "rows": 33030,
+      "earliest_ny_date": "2010-01-01",
+      "latest_ny_date": "2010-12-31"
+    },
+    {
+      "year": 2011,
+      "rows": 34320,
+      "earliest_ny_date": "2011-01-01",
+      "latest_ny_date": "2011-12-31"
+    },
+    {
+      "year": 2012,
+      "rows": 32463,
+      "earliest_ny_date": "2012-01-01",
+      "latest_ny_date": "2012-12-31"
+    },
+    {
+      "year": 2013,
+      "rows": 30829,
+      "earliest_ny_date": "2013-01-01",
+      "latest_ny_date": "2013-12-31"
+    },
+    {
+      "year": 2014,
+      "rows": 34914,
+      "earliest_ny_date": "2014-01-01",
+      "latest_ny_date": "2014-12-31"
+    },
+    {
+      "year": 2015,
+      "rows": 31644,
+      "earliest_ny_date": "2015-01-05",
+      "latest_ny_date": "2015-12-31"
+    },
+    {
+      "year": 2016,
+      "rows": 49691,
+      "earliest_ny_date": "2016-01-05",
+      "latest_ny_date": "2016-12-31"
+    },
+    {
+      "year": 2017,
+      "rows": 45004,
+      "earliest_ny_date": "2017-02-01",
+      "latest_ny_date": "2017-12-31"
+    },
+    {
+      "year": 2018,
+      "rows": 39128,
+      "earliest_ny_date": "2018-01-01",
+      "latest_ny_date": "2018-12-31"
+    },
+    {
+      "year": 2019,
+      "rows": 54548,
+      "earliest_ny_date": "2019-01-01",
+      "latest_ny_date": "2019-12-31"
+    },
+    {
+      "year": 2020,
+      "rows": 21330,
+      "earliest_ny_date": "2020-01-01",
+      "latest_ny_date": "2020-12-31"
+    },
+    {
+      "year": 2021,
+      "rows": 30145,
+      "earliest_ny_date": "2021-01-01",
+      "latest_ny_date": "2021-12-31"
+    },
+    {
+      "year": 2022,
+      "rows": 41337,
+      "earliest_ny_date": "2022-01-01",
+      "latest_ny_date": "2022-12-31"
+    },
+    {
+      "year": 2023,
+      "rows": 42221,
+      "earliest_ny_date": "2023-01-01",
+      "latest_ny_date": "2023-12-31"
+    },
+    {
+      "year": 2024,
+      "rows": 41407,
+      "earliest_ny_date": "2024-01-01",
+      "latest_ny_date": "2024-12-31"
+    },
+    {
+      "year": 2025,
+      "rows": 29066,
+      "earliest_ny_date": "2025-01-01",
+      "latest_ny_date": "2025-12-31"
+    },
+    {
+      "year": 2026,
+      "rows": 32299,
+      "earliest_ny_date": "2026-01-01",
+      "latest_ny_date": "2026-11-30"
+    }
+  ],
+  "limitations": [
+    "One isolated source row is dated2000; the regular annual series starts2009, with no2001\u201308rows. The outlier does not establish historical coverage for those missing years.",
+    "Reference screens of $2,500/$5,000 are descriptive, not automatic legal limits for all years, cardholders or purchases. Historical policies and written delegations/waivers require independent checking.",
+    "The layer does not contain cardholder, item/purpose, invoice, post date or requirement identifiers. Same agency/merchant/day does not establish the same buyer, supplier behind a payment processor, or a split requirement.",
+    "Identical visible rows with distinct OBJECTIDs are retained. The known Sandy Dang case contains two otherwise-identical $5,000 charges that must not be deduplicated by visible fields.",
+    "Generic PAYPAL can combine unrelated recipients; original agency documentation is needed. Merchant category is not a reliable substitute for the actual goods/service determination.",
+    "Credits are retained as context. Equal amount and nearby date do not prove a reversal, refund or reissue of a particular positive charge.",
+    "An agency may have obtained a written temporary limit increase or prohibited-item waiver; absence from this dataset is not absence of approval.",
+    "No flagged-dollar total, fraud probability or public-loss estimate is computed. A public new lead requires additional documentary context.",
+    "OCP\u2019s FY2026 oversight attachment page 252 reports a later policy change effective October 29, 2025 ($5,000 to $10,000 stated single-purchase threshold; $20,000 to $40,000 monthly cycle). The actual revised signed policy and separate services/construction treatment are unverified, and the row also contains a conflicting anticipated-end year. The live indexed policy URL retains a 2023 cover date with a $40,000 body figure, so it is not treated as an immutable historical version. Reference screens are not legal-limit determinations."
+  ],
+  "status": "Complete retrieved source snapshot and machine screening; no new misconduct finding.",
+  "reproduce": [
+    "python3 scripts/dc_purchase_cards_fetch.py",
+    "python3 scripts/dc_history_pcard_screen.py"
+  ]
+}

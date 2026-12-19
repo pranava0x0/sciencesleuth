@@ -1,0 +1,393 @@
+{
+  "updated_at": "2026-12-18T20:32:25.549761-05:00",
+  "timezone": "America/New_York",
+  "title": "Purchase-card source checks: earlier findings and new counterexamples",
+  "scope": "Selected original agency tables, workbook cells and committee draft portions individually checked; not an audit of all purchase-card transactions.",
+  "acronyms": {
+    "MOAPIA": "Mayor's Office on Asian and Pacific Islander Affairs",
+    "MOLA": "Mayor's Office on Latino Affairs",
+    "OCP": "Office of Contracting and Procurement",
+    "CPO": "Chief Procurement Officer"
+  },
+  "public_transaction_source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "hearing_url": "https://lims.dccouncil.gov/Hearings/hearings/704",
+  "committee_document_status": "Circulation draft, June2025; final/adopted version not yet verified.",
+  "sources": [
+    {
+      "id": "mola-original-workbook",
+      "url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+      "raw_file": "data/raw/new/history/pcard-context/hearing704-7018FFBA-3971-4F88-9BA5-C316269448AD.xlsx",
+      "sha256": "4fc1f579343d4a804edcce679844a81bff445eceb5a08a01e9013b023ae24d45",
+      "pdf_page_anchors": []
+    },
+    {
+      "id": "moapia-explained-transactions",
+      "url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/0DC2E452-168D-448B-ADA7-6DD047A27E22",
+      "raw_file": "data/raw/new/history/pcard-context/hearing704-0DC2E452-168D-448B-ADA7-6DD047A27E22.pdf",
+      "sha256": "4596603df9879ebbfc98e1ff3e38da3be6ce3ad613e88935d72d4c008327526d",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/0DC2E452-168D-448B-ADA7-6DD047A27E22#page=1"
+        },
+        {
+          "pdf_page": 3,
+          "url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/0DC2E452-168D-448B-ADA7-6DD047A27E22#page=3"
+        }
+      ]
+    },
+    {
+      "id": "committee-budget-circulation-draft",
+      "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf",
+      "raw_file": "data/raw/new/purchase-cards/human-services-budget-2026-draft.pdf",
+      "sha256": "256b012d29c63fda58624026e450f487bf6402a400b216095b1b51f4f7a6d0a8",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf#page=2"
+        },
+        {
+          "pdf_page": 21,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf#page=21"
+        },
+        {
+          "pdf_page": 22,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf#page=22"
+        },
+        {
+          "pdf_page": 23,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf#page=23"
+        },
+        {
+          "pdf_page": 24,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FY2026-CHS-Budget-Recommendations-and-Report-Circulation-Draft.pdf#page=24"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "moapia-paypal-2024-07-26",
+      "title": "PAYPAL alias combines the prior training case with another vendor",
+      "provenance": "Previously examined by the Council committee; our new check joins original transaction notes to the public merchant alias.",
+      "status": "Prior committee finding; source identity check",
+      "public_rows": [
+        {
+          "object_id": 578829,
+          "agency": "Office on Asian/Pacific Affairs",
+          "merchant": "PAYPAL",
+          "transaction_date_ny": "2024-07-26",
+          "amount": 5000.0,
+          "merchant_category": "CONSULTING  MANAGEMENT  AND PUBLIC RELATIONS SVCS"
+        },
+        {
+          "object_id": 578830,
+          "agency": "Office on Asian/Pacific Affairs",
+          "merchant": "PAYPAL",
+          "transaction_date_ny": "2024-07-26",
+          "amount": 5000.0,
+          "merchant_category": "CONSULTING  MANAGEMENT  AND PUBLIC RELATIONS SVCS"
+        },
+        {
+          "object_id": 578831,
+          "agency": "Office on Asian/Pacific Affairs",
+          "merchant": "PAYPAL",
+          "transaction_date_ny": "2024-07-26",
+          "amount": 2500.0,
+          "merchant_category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED"
+        }
+      ],
+      "new_check": "The two $5,000 rows correspond to course design and training from 11 Plus Philanthropy. The $2,500 row is decorations from a different recipient. The public layer calls all three PAYPAL.",
+      "prior_official_position": "The circulation draft treats the two $5,000 payments as splitting a $10,000 requirement. It expressly reports no evidence of fraud or intentional withholding and recognizes agency cooperation.",
+      "original_agency_context": [
+        {
+          "pdf_page": 1,
+          "transaction_ids": [
+            "4570384422001",
+            "4570384423001"
+          ],
+          "scope": "Course design and training; $10,000 combined"
+        },
+        {
+          "pdf_page": 1,
+          "transaction_ids": [
+            "4570384424001"
+          ],
+          "scope": "Separate decoration recipient; $2,500"
+        }
+      ],
+      "limit": "The $12,500 same-day processor group is not one verified vendor or requirement. The signed waiver and complete approval chain were not recovered.",
+      "source_ids": [
+        "moapia-explained-transactions",
+        "committee-budget-circulation-draft"
+      ],
+      "public_group_total": 12500.0
+    },
+    {
+      "id": "moapia-stockbridge-2024-09-25",
+      "title": "Stockbridge: prior committee grouping exceeds original note detail",
+      "provenance": "Previously examined by the Council committee; our new check verifies the original table and limits its purpose evidence.",
+      "status": "Prior committee finding; original-note qualification",
+      "public_rows": [
+        {
+          "object_id": 593613,
+          "agency": "Office on Asian/Pacific Affairs",
+          "merchant": "STOCKBRIDGE CONSULTING",
+          "transaction_date_ny": "2024-09-25",
+          "amount": 2050.0,
+          "merchant_category": "ELECTRONIC SALES"
+        },
+        {
+          "object_id": 593614,
+          "agency": "Office on Asian/Pacific Affairs",
+          "merchant": "STOCKBRIDGE CONSULTING",
+          "transaction_date_ny": "2024-09-25",
+          "amount": 4140.0,
+          "merchant_category": "ELECTRONIC SALES"
+        }
+      ],
+      "prior_official_position": "The circulation draft groups $2,050 and $4,140 as a $6,190 printer-maintenance requirement split into two purchases.",
+      "original_agency_context": [
+        {
+          "pdf_page": 3,
+          "transaction_id": "4655684245001",
+          "amount": 2050,
+          "purpose_note": "Blank in the original table"
+        },
+        {
+          "pdf_page": 3,
+          "transaction_id": "4655684246001",
+          "amount": 4140,
+          "purpose_note": "Canon printer maintenance for the office"
+        }
+      ],
+      "limit": "Only the $4,140 original row independently supplies a maintenance description. The committee supplies the two-row requirement characterization. No vendor wrongdoing or recovered/unrecovered loss is inferred.",
+      "source_ids": [
+        "moapia-explained-transactions",
+        "committee-budget-circulation-draft"
+      ],
+      "public_group_total": 6190.0
+    },
+    {
+      "id": "mola-washington-digital-2024-09",
+      "title": "Washington Digital: source describes several events behind repeated amounts",
+      "provenance": "Our new source check of a machine-screened group. No prior finding about this group was established in the reviewed committee portions.",
+      "status": "New check; different-purpose counterevidence and date conflicts",
+      "public_rows": [
+        {
+          "object_id": 597242,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *WASHINGTON DIGITAL",
+          "transaction_date_ny": "2024-09-25",
+          "amount": 2350.0,
+          "merchant_category": "MOTION PICTURE-VIDEO TAPE PRODUCTION-DISTRIBUTION"
+        },
+        {
+          "object_id": 597243,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *WASHINGTON DIGITAL",
+          "transaction_date_ny": "2024-09-25",
+          "amount": 2400.0,
+          "merchant_category": "MOTION PICTURE-VIDEO TAPE PRODUCTION-DISTRIBUTION"
+        },
+        {
+          "object_id": 591183,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *WASHINGTON DIGITAL",
+          "transaction_date_ny": "2024-09-28",
+          "amount": 2500.0,
+          "merchant_category": "MOTION PICTURE-VIDEO TAPE PRODUCTION-DISTRIBUTION"
+        },
+        {
+          "object_id": 591184,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *WASHINGTON DIGITAL",
+          "transaction_date_ny": "2024-09-28",
+          "amount": 2500.0,
+          "merchant_category": "MOTION PICTURE-VIDEO TAPE PRODUCTION-DISTRIBUTION"
+        },
+        {
+          "object_id": 591185,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *WASHINGTON DIGITAL",
+          "transaction_date_ny": "2024-09-28",
+          "amount": 2500.0,
+          "merchant_category": "MOTION PICTURE-VIDEO TAPE PRODUCTION-DISTRIBUTION"
+        },
+        {
+          "object_id": 591186,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *WASHINGTON DIGITAL",
+          "transaction_date_ny": "2024-09-28",
+          "amount": 2500.0,
+          "merchant_category": "MOTION PICTURE-VIDEO TAPE PRODUCTION-DISTRIBUTION"
+        }
+      ],
+      "original_agency_context": [
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 148,
+          "cells": "A148:E148",
+          "amount": 2500.0,
+          "agency_transaction_date": "2024-09-25",
+          "agency_purpose_summary": "Afro Latino Festival event arrangements",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+          "agency_delivery_date_or_text": "2024-08-31"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 165,
+          "cells": "A165:E165",
+          "amount": 2350.0,
+          "agency_transaction_date": "2024-09-25",
+          "agency_purpose_summary": "Community event arrangements",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+          "agency_delivery_date_or_text": "2025-09-14 as written in FY24 worksheet"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 168,
+          "cells": "A168:E168",
+          "amount": 2400.0,
+          "agency_transaction_date": "2024-09-25",
+          "agency_purpose_summary": "Pupusa Hopping event arrangements",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+          "agency_delivery_date_or_text": "2025-09-01 as written in FY24 worksheet"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 174,
+          "cells": "A174:E174",
+          "amount": 2500.0,
+          "agency_transaction_date": "2024-09-28",
+          "agency_purpose_summary": "Peque\u00f1o El Salvador event arrangements",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+          "agency_delivery_date_or_text": "2024-09-15"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 182,
+          "cells": "A182:E182",
+          "amount": 2500.0,
+          "agency_transaction_date": "2025-09-28",
+          "agency_purpose_summary": "Fiesta DC Festival event arrangements",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+          "agency_delivery_date_or_text": "2024-09-28"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 183,
+          "cells": "A183:E183",
+          "amount": 2500.0,
+          "agency_transaction_date": "2025-09-28",
+          "agency_purpose_summary": "Fiesta DC Parade event arrangements",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD",
+          "agency_delivery_date_or_text": "2024-09-29"
+        }
+      ],
+      "new_check": "The six named agency worksheet rows and six public September rows share the amount multiset ($14,750 total), but their dates do not consistently agree. The four identical $2,500 public rows cannot be individually assigned to events from these fields.",
+      "agency_approval_position": "Four worksheet comments say the agency conducted a market survey and sought quotes before selecting a vendor able to meet its timing and spending limits. Actual quotes or signed approvals are not attached to those cells.",
+      "limit": "Different named events and delivery dates are counterevidence to treating one payment day as one requirement. Date conflicts are preserved rather than corrected by assumption. No compliance or splitting conclusion follows.",
+      "source_ids": [
+        "mola-original-workbook"
+      ],
+      "public_group_total": 14750.0
+    },
+    {
+      "id": "mola-calpro-2024-08-28",
+      "title": "Calpro: the agency describes interpretation, logistics and different programs",
+      "provenance": "Our new source check of a machine-screened group. No prior finding about this group was established in the reviewed committee portions.",
+      "status": "New check; different-purpose counterevidence",
+      "public_rows": [
+        {
+          "object_id": 585096,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *THE CALPRO GROUP,",
+          "transaction_date_ny": "2024-08-28",
+          "amount": 2500.0,
+          "merchant_category": "EMPLOYMENT AGENCIES  TEMPORARY HELP SERVICES"
+        },
+        {
+          "object_id": 585098,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *THE CALPRO GROUP,",
+          "transaction_date_ny": "2024-08-28",
+          "amount": 1500.0,
+          "merchant_category": "EMPLOYMENT AGENCIES  TEMPORARY HELP SERVICES"
+        },
+        {
+          "object_id": 585099,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *THE CALPRO GROUP,",
+          "transaction_date_ny": "2024-08-28",
+          "amount": 2500.0,
+          "merchant_category": "EMPLOYMENT AGENCIES  TEMPORARY HELP SERVICES"
+        },
+        {
+          "object_id": 585100,
+          "agency": "Office of Latino Affairs",
+          "merchant": "IN *THE CALPRO GROUP,",
+          "transaction_date_ny": "2024-08-28",
+          "amount": 600.0,
+          "merchant_category": "EMPLOYMENT AGENCIES  TEMPORARY HELP SERVICES"
+        }
+      ],
+      "original_agency_context": [
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 133,
+          "cells": "A133:E133",
+          "amount": 2500.0,
+          "agency_transaction_date": "2024-07-14",
+          "agency_purpose_summary": "Spanish-English interpretation for summer youth employment trainings",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 134,
+          "cells": "A134:E134",
+          "amount": 1500.0,
+          "agency_transaction_date": "2024-07-31",
+          "agency_purpose_summary": "Spanish-English interpretation for a homeless-shelter effort",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 136,
+          "cells": "A136:E136",
+          "amount": 600.0,
+          "agency_transaction_date": "2024-08-06",
+          "agency_purpose_summary": "Transportation of equipment and materials for a community event",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD"
+        },
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "row": 178,
+          "cells": "A178:E178",
+          "amount": 2500.0,
+          "agency_transaction_date": "2024-07-30",
+          "agency_purpose_summary": "Spanish-English interpretation for a community event",
+          "source_url": "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/7018FFBA-3971-4F88-9BA5-C316269448AD"
+        }
+      ],
+      "new_check": "Four worksheet rows share the public group amount multiset ($7,100), while describing different programs or services on different agency transaction dates. The two identical $2,500 public amounts cannot be individually assigned to the worksheet rows.",
+      "agency_approval_position": "The two $2,500 worksheet rows claim a market survey and quote requests. The underlying signed approvals and quotes remain unverified.",
+      "limit": "The matching amount multiset supports a candidate set correspondence, not a unique invoice-level join or proof of one requirement. No loss or violation is established.",
+      "source_ids": [
+        "mola-original-workbook"
+      ],
+      "public_group_total": 7100.0
+    }
+  ],
+  "methods": [
+    "Calendar dates for public transactions use America/New_York, the layer timezone. Excel dates use the workbook1900date system.",
+    "All distinct OBJECTIDs are retained, including rows with identical visible fields. No same-cardholder assumption is made.",
+    "Public fields omit cardholder, invoice, actual item, requirement and waiver. Merchant categories do not establish the legal goods/service classification.",
+    "Amounts are transaction scope, not loss. No new group is labeled misconduct solely from repeated amounts.",
+    "No cardholder names or individual beneficiary/support details are exported."
+  ]
+}
