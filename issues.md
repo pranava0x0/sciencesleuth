@@ -22,3 +22,15 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - PPP: matching names/addresses plus forgiveness do not establish the same EIN or fraud. Recovery and repayment ledgers are not public in this file.
 - V630 Cas: repeated 1982 plate detections remain an outburst candidate; second epoch is near the detection limit, same telescope, unresolved neighbors possible, and first jacket records later water damage.
 - Shreds: reference-assisted placement recovered 28 strips, but the edge-only neighbor baseline failed 0/27. No unknown historical evidence recovered. Do not relabel this as a successful blind reconstruction.
+
+## Purchase cards near $5,000, 2026-12-19
+- Charges from $4,900 to $4,999.99 are 5.0 times the $4,000–$4,799.99 average. Heaping at a limit is expected when buyers spend up to approved amounts; it does not establish splitting.
+- ABC Technical Solution: 639 DCPS card charges, $1.71m, in 2022–2025; 123 same-day groups above $5,000 with each charge at or below it. The public layer has no cardholder or school, so these may be separate schools. No invoice, approval or audit finding has been located.
+- Bayne and MDM Office Systems have no card rows under those names. Their PASS order groups remain unresolved.
+- maps2.dcgis.dc.gov was unreachable from the sandbox shell; statistics were captured in a browser and transcribed. Rerun `--fetch` on a machine with direct access to confirm.
+
+## Purchase orders just under $1 million, 2026-12-19
+- 215 orders from $990,000 to $999,999.99; 42 at exactly $1 million; 9 in the $10,000 above. 32 titles say "letter contract", which the law lets the Council approve later with the final contract. The pile-up alone does not show that review was avoided.
+- SAMU First Response: four monthly migrant-services contracts at $992,874.51 each (January–April 2024), all paid in full; 19 fiscal-2024 orders, $13.5m, under 17 contract entries; 12 orders, $6.3m, citing CW119312. The only Council record found is the September 2023 emergency act for CW103879. Contracts and procurement determinations not read. Unresolved.
+- LIMS document search found 101 of 188 contract numbers; 87 not found. The search cannot read every filed scan, and the purchase-order contract field is typed by hand. A missing match is not a finding.
+- LIMS PDF downloads returned 406; the 2023 act text is the excerpt returned by the search API.
