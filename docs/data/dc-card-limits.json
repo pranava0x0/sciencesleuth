@@ -4242,6 +4242,16 @@
    }
   ]
  },
+ "fy25_count": {
+  "retrieved": "2026-12-19",
+  "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272025-10-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&returnGeometry=false&f=pjson",
+  "layer_count": 28554,
+  "layer_total_usd": 25244400.82,
+  "ocp_stated_count": 33000,
+  "ocp_source": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/release_content/attachments/Testimony-OCP%20POH%20FY25-26_Final.pdf",
+  "ocp_quote": "OCP processed 33,000 P-Card transactions and issued more than 15,000 purchase orders.",
+  "ocp_context": "Chief Procurement Officer's performance oversight testimony to the Council, 18 February 2026, FY2025 highlights."
+ },
  "odca_fy25": {
   "source": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
   "dashboard": "https://dcauditor.org/data-dashboard/23303/",
@@ -4460,7 +4470,8 @@
   ]
  },
  "limitations": [
-  "Two inputs are hand captures rather than query results: the contracts portal search for the company, and its fiscal 2025 payment total, copied from the DC Auditor's published CSV. Both are saved with their source addresses in the frozen inputs.",
+  "The public layer may not hold every card charge. The city purchasing office told the Council it processed 33,000 card transactions in fiscal 2025; the layer has 28,554 for the same 12 months. We do not know what accounts for the gap.",
+  "Three inputs are hand captures rather than query results: the contracts portal search for the company, its fiscal 2025 payment total copied from the DC Auditor's published CSV, and the purchasing office's stated fiscal 2025 transaction count. Both are saved with their source addresses in the frozen inputs.",
   "The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.",
   "Buying up to an approved limit is normal; a charge near $5,000 does not by itself indicate a divided purchase.",
   "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
