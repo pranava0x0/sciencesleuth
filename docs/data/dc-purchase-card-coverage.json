@@ -151,7 +151,7 @@
     }
   ],
   "limitations": [
-    "One isolated source row is dated2000; the regular annual series starts2009, with no2001\u201308rows. The outlier does not establish historical coverage for those missing years.",
+    "One isolated source row is dated2000; the regular annual series starts2009, with no2001–08rows. The outlier does not establish historical coverage for those missing years.",
     "Reference screens of $2,500/$5,000 are descriptive, not automatic legal limits for all years, cardholders or purchases. Historical policies and written delegations/waivers require independent checking.",
     "The layer does not contain cardholder, item/purpose, invoice, post date or requirement identifiers. Same agency/merchant/day does not establish the same buyer, supplier behind a payment processor, or a split requirement.",
     "Identical visible rows with distinct OBJECTIDs are retained. The known Sandy Dang case contains two otherwise-identical $5,000 charges that must not be deduplicated by visible fields.",
@@ -159,7 +159,8 @@
     "Credits are retained as context. Equal amount and nearby date do not prove a reversal, refund or reissue of a particular positive charge.",
     "An agency may have obtained a written temporary limit increase or prohibited-item waiver; absence from this dataset is not absence of approval.",
     "No flagged-dollar total, fraud probability or public-loss estimate is computed. A public new lead requires additional documentary context.",
-    "OCP\u2019s FY2026 oversight attachment page 252 reports a later policy change effective October 29, 2025 ($5,000 to $10,000 stated single-purchase threshold; $20,000 to $40,000 monthly cycle). The actual revised signed policy and separate services/construction treatment are unverified, and the row also contains a conflicting anticipated-end year. The live indexed policy URL retains a 2023 cover date with a $40,000 body figure, so it is not treated as an immutable historical version. Reference screens are not legal-limit determinations."
+    "OCP’s FY2026 oversight attachment page 252 reports a later policy change effective October 29, 2025 ($5,000 to $10,000 stated single-purchase threshold; $20,000 to $40,000 monthly cycle). The actual revised signed policy and separate services/construction treatment are unverified, and the row also contains a conflicting anticipated-end year. The live indexed policy URL retains a 2023 cover date with a $40,000 body figure, so it is not treated as an immutable historical version. Reference screens are not legal-limit determinations.",
+    "OCP's FY2026 Performance Plan (section 5.6, page 12) independently lists the planned threshold increase from $5,000 to $10,000 and the monthly cycle limit from $20,000 to $40,000, as an FY26 project due by September 30, 2026; it gives no effective date. Checked 2026-12-19: https://oca.dc.gov/sites/default/files/dc/sites/oca/FY26%20Plan%20-%20OCP.pdf"
   ],
   "status": "Complete retrieved source snapshot and machine screening; no new misconduct finding.",
   "reproduce": [

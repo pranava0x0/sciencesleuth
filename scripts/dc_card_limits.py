@@ -25,6 +25,7 @@ EVID = ROOT / 'data/evidence/dc-card-limits'
 DOCS = ROOT / 'docs'
 LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50'
 DCPS_RULE = 'https://dcps.dc.gov/node/1320606'
+OCP_PLAN = 'https://oca.dc.gov/sites/default/files/dc/sites/oca/FY26%20Plan%20-%20OCP.pdf'
 YEARS = "TRANSACTION_DATE >= DATE '2022-01-01' AND TRANSACTION_DATE < DATE '2026-01-01'"
 DCPS = 'District of Columbia Public Schools'
 PASS_NAMES = {'ABC TECHNICAL SOLUTIONS INC': 'ABC Technical Solutions', 'BAYNE LLC': 'Bayne', 'MDM OFFICE SYSTEMS INC': 'MDM Office Systems'}
@@ -366,7 +367,7 @@ def build():
             'DCPS purchase-card reviews or exception approvals for these merchants',
             'Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is',
             'Receipts showing whether the card charges above $2,500 bought goods or services',
-            'The signed OCP policy that changed citywide card limits in October 2025, and the scope of the DC Auditor\'s current card audit',
+            'The signed OCP policy that raised citywide card limits (its plan lists the change; the effective date is not confirmed), and the scope of the DC Auditor\'s current card audit',
         ],
         reproduce='python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)',
     )
@@ -503,7 +504,7 @@ def page(d):
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-mobile.svg"><img src="assets/dc-card-limits.svg" alt="Bar chart of card charges in $100 ranges. Most ranges between $3,000 and $4,800 hold about 250 to 500 charges; $4,900 to $4,999.99 holds {hp['peak_count']:,}."></picture><figcaption>Smaller peaks at $2,000–$2,099 and $2,400–$2,599 sit at the DCPS limits for construction ($2,000) and services ($2,500); at DCPS, the merchant types most common from $2,400 to $2,500 are education and professional services. <a href="data/dc-card-limits.json">Counts</a> from the <a href="{LAYER}">city's card records</a>; limits from <a href="{DCPS_RULE}">DCPS</a>.</figcaption></figure>
 <p><strong>New check.</strong> Purchase-order records do not promise to cover purchases under $2,500, and {c['under_2500_share']:.0%} of the {c['charges']:,} card charges in these years are below that amount. A charge near a limit is normal when someone spends up to an approved amount. It does not establish a split purchase.</p>
 <h3>Does the pile-up follow the limit?</h3>
-<p>It appears to. City oversight material reportedly records a rise in the citywide card limit from $5,000 to $10,000 on October 29, 2025; we have not seen the signed policy, but the records change around then. In the year before, agencies other than DCPS made {lsa['other_before']} charges between $9,000 and $9,999.99. In the 13 months after, {lsa['other_agencies_after']} agencies made {lsa['other_after']}, {ls['other_after']['near10']} of them from $9,900 to $9,999.99, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. No single agency drives the change; the most were at {top_ag}. DCPS, which publishes its own $5,000 goods limit, made {lsa['dcps_before']} charges between $9,000 and $9,999.99 before and {lsa['dcps_after']} after, and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
+<p>It appears to. The city purchasing office's <a href="{OCP_PLAN}">fiscal 2026 performance plan</a> lists raising the citywide single-purchase card limit from $5,000 to $10,000 (page 12). Council oversight material reportedly gives October 29, 2025 as the date it took effect; we have not seen the signed policy, but the records change around then. In the year before, agencies other than DCPS made {lsa['other_before']} charges between $9,000 and $9,999.99. In the 13 months after, {lsa['other_agencies_after']} agencies made {lsa['other_after']}, {ls['other_after']['near10']} of them from $9,900 to $9,999.99, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. No single agency drives the change; the most were at {top_ag}. DCPS, which publishes its own $5,000 goods limit, made {lsa['dcps_before']} charges between $9,000 and $9,999.99 before and {lsa['dcps_after']} after, and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
 <p class="small">Periods: {ls['periods']['before'][0]} to {ls['periods']['before'][1]} and {ls['periods']['after'][0]} to {ls['periods']['after'][1]}. <a href="data/dc-card-limits.json">Counts</a>.</p>
 <h3>ABC Technical Solution at DCPS</h3>
 <p>DCPS card spending with this seller grew from {money(first['total'])} in {first['year']} to {money(last['total'])} in {last['year']}. Its positive charges in 2026 came to {money(a26['total'])} through {long_date(datetime.fromisoformat(a26['last_date']).date())}, with {a26['near']} of {a26['charges']} charges just under $5,000.</p>
