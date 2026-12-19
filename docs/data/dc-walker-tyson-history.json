@@ -346,5 +346,60 @@
     "OCP": "Office of Contracting and Procurement, the District procurement office.",
     "PASS": "Procurement Automated Support System, whose public data contains purchase-order headers.",
     "PO": "Purchase order; its value is a commitment or order value, not necessarily a payment."
-  }
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "method": "Key claims rechecked against the cited sources, by page view in a browser for scanned or Council PDFs and by PDF text otherwise.",
+      "results": {
+        "confirmed": 6,
+        "unverifiable": 1
+      },
+      "claims": [
+        {
+          "claim": "Walker Chief ALJ Jan 2010-May 2014; private financial relationship with subordinate General Counsel at least through August 2012; MKM Ventures; TPM Group owned by Lincoln Tyson; nondisclosure to DGS (PDF p1-2)",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/1060-001_-_M._Walker_-_Disposition.pdf",
+          "pdf_page_checked": "text (OCR layer), pp.1-2",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Walker fine $20,000 due 2014-07-29; Board approval 2014-07-22 (PDF p3-4)",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/1060-001_-_M._Walker_-_Disposition.pdf",
+          "pdf_page_checked": "4 (visual); 3 (text)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Tyson fine $12,000: $2,000 by 2014-07-15, then $2,000 each on Aug 15, Oct 15, Dec 15 2014, Feb 16 and Apr 15 2015; Board approval 2014-07-10 (PDF p3-4)",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/1060-001_-_K__Tyson_-_Negotiated_Disposition.pdf",
+          "pdf_page_checked": "3, 4 (visual)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Amended notice: District billed through Consys $36,122 for TPM relocation plus $3,612 overhead and $3,612 profit; DGS approved invoices 2011-07-21 (PDF p5-6)",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/1060-001_-_Amended_NOV_-_5.29.14_0.pdf",
+          "pdf_page_checked": "5, 6 (visual, scanned)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "DC Court of Appeals 2024-02-29, Nos. 21-CV-0275/0276, affirmed removal; reached only ALJ business-ethics/MKM ground; OEA rejected office-conflict ground (p7)",
+          "source_url": "https://www.dccourts.gov/sites/default/files/2024-02/Walker%20v.%20D.C.%20DOES%2021-CV-0275.pdf",
+          "pdf_page_checked": "text (pp.2, 7, 9-11, 22)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "DGS project page: Consys general contractor, summer 2011, Phase II late July 2011, 36,000 sq ft, actual budget $2,300,000",
+          "source_url": "https://dgs.dc.gov/page/office-administrative-hearings-build-out-project",
+          "pdf_page_checked": "web page",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Quarterly complaint log reports investigations closed 2014-07-30 (Walker) and 2014-07-31 (Tyson), cell G9",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/FY_14_Complaint_Report_-_7_1_14_-_9_30_14.xlsx",
+          "pdf_page_checked": "n/a (xlsx)",
+          "result": "unverifiable"
+        }
+      ],
+      "notes": "The closure dates from the BEGA quarterly spreadsheet (cell G9) could not be reopened here."
+    }
+  ]
 }

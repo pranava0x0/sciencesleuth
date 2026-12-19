@@ -225,5 +225,53 @@
     "CM": "Construction manager.",
     "GC": "General conditions, construction-management and site-support costs.",
     "GMP": "Guaranteed maximum price."
-  }
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "method": "Key claims rechecked against the cited sources, by page view in a browser for scanned or Council PDFs and by PDF text otherwise.",
+      "results": {
+        "confirmed": 6
+      },
+      "claims": [
+        {
+          "claim": "Interim 2020 report requested a $14,919 credit for training costs",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf",
+          "pdf_page_checked": "text (printed p.6)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Interim report: conditional $70,070 SDI credit if Turner Logistics costs were in the SDI calculation",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf",
+          "pdf_page_checked": "text (printed p.5)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Closeout: $14,919 credited in pay application 30; no further recovery action needed",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf",
+          "pdf_page_checked": "16 (printed p.11)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Closeout: Turner billed SDI per the agreement (1.5% of Direct Work); $196,511 non-recoverable exposure",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf",
+          "pdf_page_checked": "21 (printed p.16)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Closeout: $49,032 requested ($44,982 labor + $4,050 change order); deduct from final payment or deductive change order; DGS acknowledged $41,472 labor overbilling",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf",
+          "pdf_page_checked": "7, 13, 14, DGS letter (text)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "$424,210 fringe illustration from judgmental sampling not for extrapolation (p24)",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf",
+          "pdf_page_checked": "24 (printed p.19)",
+          "result": "confirmed"
+        }
+      ],
+      "notes": "The closeout report's summary says to take the $49,032 from Turner's final payment, while its observation pages (13 to 14) say to take it from retention. This file follows the summary."
+    }
+  ]
 }

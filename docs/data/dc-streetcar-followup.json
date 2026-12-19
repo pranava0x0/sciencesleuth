@@ -521,5 +521,46 @@
     "PASS": "Procurement Automated Support System, whose public data contains purchase-order headers.",
     "PO": "Purchase order; its value is a commitment or order value, not necessarily a payment.",
     "NTE": "Not-to-exceed amount, a spending ceiling rather than proof of payment or loss."
-  }
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "method": "Key claims rechecked against the cited sources, by page view in a browser for scanned or Council PDFs and by PDF text otherwise.",
+      "results": {
+        "confirmed": 5
+      },
+      "claims": [
+        {
+          "claim": "Original 2020 audit (DCKA-2010-C-0145, transmitted 2020-09-23): $5,232,349 improper payments; ten recommendation amounts; recs 5 and 7 disagreed/open-unresolved, others agreed/open-resolved",
+          "source_url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2019-2-22KA%20--%20Final%20Report%20on%20the%20Audit%20of%20the%20Streetcar%20Program%20....pdf",
+          "pdf_page_checked": "text (printed pp.1, 9, 13)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "DDOT response names HDR; HDR received final payment before draft audit; OCP pursuing reimbursement; rec 3 services believed received (PDF p24)",
+          "source_url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2019-2-22KA%20--%20Final%20Report%20on%20the%20Audit%20of%20the%20Streetcar%20Program%20....pdf",
+          "pdf_page_checked": "24 (printed p.16, scanned)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "FY2021 follow-up: all ten recommendations Agree / Open (PDF p23)",
+          "source_url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20Final%20Report%20--%20FY%202021%20Recommendation%20Follow-up%20Report.pdf",
+          "pdf_page_checked": "23 (printed p.15)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "FY2024 follow-up (2024-10-24): rec 1 Disagreed / Closed-Unresolved, recs 2-10 Agreed / Open-Resolved (PDF p80); rec 1 administratively closed, unresolved (PDF p98)",
+          "source_url": "https://www.oig.dc.gov/sites/default/files/Reports/FY%202024%20OIG%20Recommendation%20Follow-up%20Report%20%28OIG%20No.%2024-2-05MA%29.pdf",
+          "pdf_page_checked": "80 (printed p.74), 98 (printed p.92)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "FY2025 follow-up (2025-11-19): recs 2, 3, 4, 5 (PDF p65) and 6, 9, 10 (PDF p66) Open; recs 1, 7, 8 not listed; six open fixed recs sum to $2,208,312",
+          "source_url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf",
+          "pdf_page_checked": "65 (printed p.66), 66 (printed p.67)",
+          "result": "confirmed"
+        }
+      ]
+    }
+  ]
 }
