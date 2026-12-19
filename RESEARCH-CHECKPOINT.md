@@ -116,6 +116,9 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   entries all exist with matching titles; 6 dates differ from the document
   (five OIG catalog dates off by one or two days, one Auditor WordPress date
   off by ten months). Cite document dates, not catalog dates.
+  Four of the five OIG dates are exactly one day early; `parse_oig` keeps the
+  date part of the listing's datetime attribute, which may be UTC (unconfirmed).
+  The records search now labels these as listing dates.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a

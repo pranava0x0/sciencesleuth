@@ -235,5 +235,6 @@
       "source_date": "2017-09-07",
       "note": "Page: Thursday, September 7, 2017"
     }
-  ]
+  ],
+  "possible_cause": "In four of the five OIG mismatches the catalog date is exactly one day before the letter date. scripts/dc_history_acquire.py (parse_oig) takes the first ten characters of the listing's <time datetime> attribute; if that attribute is a UTC timestamp, the date can shift by a day. Not confirmed: the listing HTML was not reread here."
 }
