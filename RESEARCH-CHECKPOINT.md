@@ -75,6 +75,29 @@ Not yet reconciled, and worth doing before publishing more from this branch:
 - The Council catalog confirms the $1 million page's CA25-0055 (28 February 2023) for the Humane Rescue Alliance and adds CA25-0403 (15 September 2023), four days before the $3.1m CW104540 order. The page does not mention CA25-0403 yet.
 - The card page now cites the OCP contracts portal (26 ABC contracts, none at DCPS, no C16077) and an empty Council catalog search for the company.
 
+### Independent checks added later on 19 December
+
+Each is stored as `independent_checks` in the file named; the rebuild scripts
+for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
+
+- Bayne/Kramer: all three February 2025 orders cite contract N/A in PASS and
+  were entered within 24 minutes. CW96185 is background, not the cited contract.
+- FY2025 Auditor payments: all eight recipient totals match the CSV. ABC
+  Technical Solutions Inc received $6,578,158 (rank 316); the card page now
+  carries that figure as a hand capture.
+- DHS OIG 21-00708: figures and the PDF page 34 anchor confirmed.
+- CFSA: Auditor Table II matches; Table I adds two no-ceiling memoranda
+  ($847,857.74 paid), kept separate from the letter contracts.
+- Housing trust fund recommendation 10: closed and unresolved. The viewer
+  shows the row on PDF page 43, not the recorded 44.
+- TCP homeless services: duplicate-payment categories and the LRSP recovery
+  confirmed; "not competitively bid" for the ten self-managed services is a
+  paraphrase of "without written agreements".
+- Card coverage: UDC card rows stop in 2013 (so the 2022 BEGA purchase cannot
+  be checked there), and the layer holds 28,554 FY2025 charges against OCP's
+  stated 33,000 transactions.
+- Still unverified: the 2004 FEMS audit (web.archive.org copy only).
+
 ## Local evidence locations
 
 Raw files remain in this workspace and are excluded from Git. Do not delete or
