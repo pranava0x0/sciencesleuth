@@ -121,6 +121,20 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   The records search now labels these as listing dates.
   A second sample of 30 OIG entries: 17 same day, 11 one day early (10 of
   them from 2013 to 2021), 2 later; every entry from 2024 on matches.
+- Third round (after "keep going"):
+  - Carried forward from the PR 1 branch: the $100,000 page (d593452) and
+    the fiscal-year-end page (e05a9be), pushed there after PR 1 merged and
+    never on main. Their tests pass in this branch.
+  - Card page: other agencies pile up under $2,500 about as much as DCPS
+    (3.7 vs 3.9 times); their same-day groups are mostly Tenant Advocate
+    hotel stays and registrations. Agencies with earlier splitting findings:
+    Fire and EMS 7.2 times under $5,000, DCPS 6.9, Human Services 4.0.
+  - New page `dc-vendors.html` (ABC Technical, Bayne, MDM, SAMU) from
+    `data/evidence/dc-vendors/profiles.json`.
+  - Purchase-order layer repeats every DYRS order with a blank agency (660
+    rows, $118.2m twice). The published builds keep one row per PO number.
+  - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
+    the Public Works committee's FY27 budget report do not give it.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a
