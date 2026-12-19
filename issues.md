@@ -40,3 +40,9 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - The contract field is typed by hand. A cited number was not checked against contract records.
 - Open leads, not findings: the state education office and CitySchools Collaborative (two $99,900 training orders on consecutive days, no contract named, both paid). The 911 office and APCO pair fits 13 seats at $7,690 each; that is our reading of the payments.
 - Not checked: quotations, sole-source findings, requisitions, and the other four repeat groups beyond payments.
+
+## Year-end order timing, 2026-12-19
+- Revised orders carry their revision date, and 77.5% of final-14-day dollars are revisions. Any "placed at year end" count must use first orders. The citywide September dollar shares (13.9%, 15.8%, 14.9%) mix both.
+- Fire and EMS, General Services and the Chief Technology Officer tie within 0.2 points and none is steady across years. Do not describe any agency as a consistent year-end buyer.
+- 31 of 326 General Services year-end orders have no payment under their own number, against 6 of 326 other orders. A lead that needs receiving records, not a finding.
+- Fire and EMS PO713764 ("URGENT FY24 YEAR END", $84,408) has no payment; the same amount was paid under PO721366 on 20 February 2025. Whether one replaced the other is unknown. Delivery dates are not public.
