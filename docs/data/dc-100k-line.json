@@ -1,0 +1,3506 @@
+{
+ "retrieved": "2026-12-19",
+ "title": "Why do 948 purchase orders stop at or just under $100,000?",
+ "status": "New check of public records. No finding that any rule was avoided.",
+ "sources": {
+  "purchase_orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "small_purchase_law": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07",
+  "bidding_law": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.02",
+  "small_purchase_rules": "https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=27-1800",
+  "payments": "https://contracts.ocp.dc.gov/payments/search",
+  "contracts": "https://contracts.ocp.dc.gov/contracts/search"
+ },
+ "rules": {
+  "retrieved": "2026-12-19",
+  "dc_code_2_354_07": {
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07",
+   "a": "(a) The CPO may establish a streamlined process for entering into contracts for goods and services not exceeding $100,000. The process shall set forth: (1) Requirements for basic competition, including solicitation of contracts or orders from multiple vendors; (2) A noncompetitive process for entering into contracts under a dollar threshold established by the CPO not to exceed $10,000; and (3) Requirements that purchases be made transparent.",
+   "b": "(b) Procurement requirements shall not be parceled, split, divided, or purchased over a period of time to avoid the $100,000 limitation of subsection (a) of this section or the $40,000 limitation of subsection (a-1) of this section."
+  },
+  "dc_code_2_354_02": {
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.02",
+   "a": "(a) Contracts exceeding $100,000 shall be awarded by competitive sealed bidding unless the CPO issues a determination and findings that use of competitive sealed bidding is not practicable or not in the best interests of the District."
+  },
+  "dcmr_27_1800": {
+   "url": "https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=27-1800",
+   "effective": "2013-06-28",
+   "s1800_1": "The Director may use small purchase procedures for goods or services being procured if the total amount of the procurement does not exceed one hundred thousand dollars ($100,000).",
+   "s1800_2": "Requirements procured under this chapter shall not be parceled, split, divided, or purchased over a period of time in order not to exceed the small purchase limit.",
+   "s1800_4": "For each procurement in an amount over ten thousand dollars ($10,000) but less than or equal to one hundred thousand dollars ($100,000), a contracting officer shall obtain at least three (3) written quotations."
+  }
+ },
+ "population": {
+  "distinct_orders": 71588,
+  "counted_orders": 69476
+ },
+ "heaping": {
+  "bins": [
+   {
+    "lo": 90000,
+    "hi": 91000,
+    "kind": "below",
+    "count": 240
+   },
+   {
+    "lo": 91000,
+    "hi": 92000,
+    "kind": "below",
+    "count": 108
+   },
+   {
+    "lo": 92000,
+    "hi": 93000,
+    "kind": "below",
+    "count": 111
+   },
+   {
+    "lo": 93000,
+    "hi": 94000,
+    "kind": "below",
+    "count": 89
+   },
+   {
+    "lo": 94000,
+    "hi": 95000,
+    "kind": "below",
+    "count": 116
+   },
+   {
+    "lo": 95000,
+    "hi": 96000,
+    "kind": "below",
+    "count": 168
+   },
+   {
+    "lo": 96000,
+    "hi": 97000,
+    "kind": "below",
+    "count": 113
+   },
+   {
+    "lo": 97000,
+    "hi": 98000,
+    "kind": "below",
+    "count": 111
+   },
+   {
+    "lo": 98000,
+    "hi": 99000,
+    "kind": "below",
+    "count": 167
+   },
+   {
+    "lo": 99000,
+    "hi": 100000,
+    "kind": "below",
+    "count": 315
+   },
+   {
+    "lo": 100000,
+    "hi": 100000,
+    "kind": "exact",
+    "count": 633
+   },
+   {
+    "lo": 100000,
+    "hi": 101000,
+    "kind": "above",
+    "count": 61
+   },
+   {
+    "lo": 101000,
+    "hi": 102000,
+    "kind": "above",
+    "count": 69
+   },
+   {
+    "lo": 102000,
+    "hi": 103000,
+    "kind": "above",
+    "count": 62
+   },
+   {
+    "lo": 103000,
+    "hi": 104000,
+    "kind": "above",
+    "count": 67
+   },
+   {
+    "lo": 104000,
+    "hi": 105000,
+    "kind": "above",
+    "count": 80
+   },
+   {
+    "lo": 105000,
+    "hi": 106000,
+    "kind": "above",
+    "count": 80
+   },
+   {
+    "lo": 106000,
+    "hi": 107000,
+    "kind": "above",
+    "count": 74
+   },
+   {
+    "lo": 107000,
+    "hi": 108000,
+    "kind": "above",
+    "count": 68
+   },
+   {
+    "lo": 108000,
+    "hi": 109000,
+    "kind": "above",
+    "count": 75
+   },
+   {
+    "lo": 109000,
+    "hi": 110000,
+    "kind": "above",
+    "count": 106
+   }
+  ],
+  "near_count": 315,
+  "exact_count": 633,
+  "above_count": 61,
+  "baseline_mean": 135.9,
+  "baseline_rule": "Average of the nine $1,000 ranges from $90,000 to $98,999.99",
+  "ratio_near": 2.3,
+  "above_mean": 75.7,
+  "near_total": "31363610.91",
+  "common_amounts": [
+   {
+    "amount": "99000.00",
+    "orders": 50
+   },
+   {
+    "amount": "99500.00",
+    "orders": 12
+   },
+   {
+    "amount": "99999.00",
+    "orders": 11
+   },
+   {
+    "amount": "99900.00",
+    "orders": 7
+   }
+  ],
+  "by_year": {
+   "2022": 70,
+   "2023": 101,
+   "2024": 71,
+   "2025": 73
+  }
+ },
+ "contract_field": {
+  "near": {
+   "number": 201,
+   "none": 110,
+   "text": 4
+  },
+  "exact": {
+   "number": 506,
+   "none": 111,
+   "text": 16
+  }
+ },
+ "who": {
+  "agencies": 43,
+  "vendors": 192,
+  "top_agencies": [
+   {
+    "agency": "District of Columbia Public Schools",
+    "orders": 57,
+    "no_contract": 29
+   },
+   {
+    "agency": "Office of the State Superintendent of Education",
+    "orders": 27,
+    "no_contract": 17
+   },
+   {
+    "agency": "District Department of Transportation",
+    "orders": 18,
+    "no_contract": 1
+   },
+   {
+    "agency": "Office of the Chief Financial Officer",
+    "orders": 17,
+    "no_contract": 9
+   },
+   {
+    "agency": "Department of Youth Rehabilitation Services",
+    "orders": 16,
+    "no_contract": 6
+   },
+   {
+    "agency": "Department of General Services",
+    "orders": 15,
+    "no_contract": 0
+   },
+   {
+    "agency": "DC Health",
+    "orders": 13,
+    "no_contract": 1
+   },
+   {
+    "agency": "Department of Corrections",
+    "orders": 12,
+    "no_contract": 5
+   }
+  ],
+  "top_vendors": [
+   {
+    "vendor": "CONTEXT GLOBAL INC.",
+    "orders": 15,
+    "cites_number": 14
+   },
+   {
+    "vendor": "COMPUTER AID, INC",
+    "orders": 13,
+    "cites_number": 13
+   },
+   {
+    "vendor": "MVS INC",
+    "orders": 8,
+    "cites_number": 4
+   },
+   {
+    "vendor": "ABC TECHNICAL SOLUTIONS INC",
+    "orders": 8,
+    "cites_number": 6
+   },
+   {
+    "vendor": "MDM OFFICE SYSTEMS INC",
+    "orders": 6,
+    "cites_number": 4
+   },
+   {
+    "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+    "orders": 6,
+    "cites_number": 6
+   },
+   {
+    "vendor": "INK SYSTEMS  LLC",
+    "orders": 4,
+    "cites_number": 4
+   },
+   {
+    "vendor": "CARAHSOFT TECHNOLOGY CORP",
+    "orders": 4,
+    "cites_number": 3
+   }
+  ],
+  "top5_vendor_orders": 50,
+  "exact_top_agencies": [
+   {
+    "agency": "Department of General Services",
+    "orders": 163
+   },
+   {
+    "agency": "Fire and Emergency Medical Services",
+    "orders": 95
+   },
+   {
+    "agency": "Office of the State Superintendent of Education",
+    "orders": 38
+   },
+   {
+    "agency": "Department of Behavioral Health",
+    "orders": 29
+   }
+  ],
+  "exact_agencies": 49
+ },
+ "repeat": {
+  "rule": "Same supplier, same agency, same fiscal year; two or more orders from $99,000 to $99,999.99; contract field empty, N/A, TBD or similar; combined amount over $100,000.",
+  "groups": [
+   {
+    "vendor": "SASC LLC dba Activate Learning",
+    "agency": "District of Columbia Public Schools",
+    "fiscal_year": "2023",
+    "orders": [
+     {
+      "po": "PO691693",
+      "date": "2023-08-03",
+      "title": "OTL_FY23_Content Curriculum_ESSER 3_Physics Licenses_EducateTheWholeChild",
+      "amount": "99888.86",
+      "contract": "n/a",
+      "vouchers": 1,
+      "paid": "99888.86",
+      "payment_names": [
+       "SASC LLC dba Activate Learning"
+      ]
+     },
+     {
+      "po": "PO692880",
+      "date": "2023-08-23",
+      "title": "OTL_FY23_Content Curriculum_ESSER 3_Chemistry Licenses_EducateTheWholeChild",
+      "amount": "99975.41",
+      "contract": "N/A",
+      "vouchers": 1,
+      "paid": "99975.41",
+      "payment_names": [
+       "SASC LLC dba Activate Learning"
+      ]
+     },
+     {
+      "po": "PO693162",
+      "date": "2023-08-28",
+      "title": "DIFS Correction_OTL_FY23_C&C_ESSER 3_Physics & Chemistry Services & PD_EducateTheWholeChild",
+      "amount": "99520.69",
+      "contract": "n/a",
+      "vouchers": 3,
+      "paid": "99520.69",
+      "payment_names": [
+       "SASC LLC dba Activate Learning"
+      ]
+     }
+    ],
+    "total": "299384.96",
+    "days_between_first_and_last": 25
+   },
+   {
+    "vendor": "OLIVE TREE INC.",
+    "agency": "DC Public Library",
+    "fiscal_year": "2023",
+    "orders": [
+     {
+      "po": "PO687937-V2",
+      "date": "2023-06-20",
+      "title": "FY23 GoGo AV Production Services_Olive Tree",
+      "amount": "99900.00",
+      "contract": "none",
+      "vouchers": 2,
+      "paid": "99900.00",
+      "payment_names": [
+       "OLIVE TREE INC."
+      ]
+     },
+     {
+      "po": "PO685599-V2",
+      "date": "2023-07-11",
+      "title": "FY23 Go-Go Events: Drummers Circle & Making of a Go-Go Band and More_Olive Tree",
+      "amount": "99500.00",
+      "contract": "none",
+      "vouchers": 3,
+      "paid": "99500.00",
+      "payment_names": [
+       "OLIVE TREE INC."
+      ]
+     },
+     {
+      "po": "PO692195-V2",
+      "date": "2023-08-30",
+      "title": "Gear Up for Fall Brainfuse",
+      "amount": "99600.00",
+      "contract": "none",
+      "vouchers": 2,
+      "paid": "99600.00",
+      "payment_names": [
+       "OLIVE TREE INC."
+      ]
+     }
+    ],
+    "total": "299000.00",
+    "days_between_first_and_last": 71
+   },
+   {
+    "vendor": "MDM OFFICE SYSTEMS INC",
+    "agency": "Department of Youth Rehabilitation Services",
+    "fiscal_year": "2023",
+    "orders": [
+     {
+      "po": "PO676032",
+      "date": "2022-11-02",
+      "title": "DYRS - FY23 Clothing & Linen (Warehouse Inventory)",
+      "amount": "99999.00",
+      "contract": "N/A",
+      "vouchers": 38,
+      "paid": "99972.01",
+      "payment_names": [
+       "MDM OFFICE SYSTEMS INC"
+      ]
+     },
+     {
+      "po": "PO690528",
+      "date": "2023-07-17",
+      "title": "DYRS -FY23- Warehouse Culinary, Cleaning, Clothing and linen Supplies",
+      "amount": "99999.00",
+      "contract": "N/A",
+      "vouchers": 25,
+      "paid": "98510.89",
+      "payment_names": [
+       "MDM OFFICE SYSTEMS INC"
+      ]
+     }
+    ],
+    "total": "199998.00",
+    "days_between_first_and_last": 257
+   },
+   {
+    "vendor": "ASSOCIATION OF PUBLIC SAFETY",
+    "agency": "Office of Unified Communications",
+    "fiscal_year": "2025",
+    "orders": [
+     {
+      "po": "PO725378",
+      "date": "2025-05-14",
+      "title": "FY25 - OUC - APCO Fundamentals of Tactical Dispatch Training - HSO Grant",
+      "amount": "99970.00",
+      "contract": "TBD",
+      "vouchers": 13,
+      "paid": "99970.00",
+      "payment_names": [
+       "ASSOCIATION OF PUBLIC SAFETY"
+      ]
+     },
+     {
+      "po": "PO725379",
+      "date": "2025-05-15",
+      "title": "FY25 - OUC - APCO Fundamentals of Next Generation 9-1-1 Training - HSO Grant",
+      "amount": "99970.00",
+      "contract": "N/A",
+      "vouchers": 12,
+      "paid": "92280.00",
+      "payment_names": [
+       "ASSOCIATION OF PUBLIC SAFETY"
+      ]
+     }
+    ],
+    "total": "199940.00",
+    "days_between_first_and_last": 1
+   },
+   {
+    "vendor": "CitySchools Collaborative",
+    "agency": "Office of the State Superintendent of Education",
+    "fiscal_year": "2024",
+    "orders": [
+     {
+      "po": "PO712808",
+      "date": "2024-09-03",
+      "title": "FY24 OSSE TAL - PD on Design Sprint Framework for LEA/Schools",
+      "amount": "99900.00",
+      "contract": "N/A",
+      "vouchers": 1,
+      "paid": "99900.00",
+      "payment_names": [
+       "CITYBRIDGE EDUCATION"
+      ]
+     },
+     {
+      "po": "PO712860",
+      "date": "2024-09-04",
+      "title": "FY24 OSSE TAL- PD on Design Sprints for OSSE-LEA Staff",
+      "amount": "99900.00",
+      "contract": "N/A",
+      "vouchers": 1,
+      "paid": "99900.00",
+      "payment_names": [
+       "CITYBRIDGE EDUCATION"
+      ]
+     }
+    ],
+    "total": "199800.00",
+    "days_between_first_and_last": 1
+   },
+   {
+    "vendor": "RELAY GRADUATE SCHOOL OF EDU",
+    "agency": "Office of the State Superintendent of Education",
+    "fiscal_year": "2024",
+    "orders": [
+     {
+      "po": "PO702480",
+      "date": "2024-01-05",
+      "title": "FY24 OSSE TAL Inclusive Leadership Cohort SPDG Federal Funds",
+      "amount": "99999.00",
+      "contract": "N/A",
+      "vouchers": 1,
+      "paid": "99999.00",
+      "payment_names": [
+       "RELAY GRADUATE SCHOOL OF EDU"
+      ]
+     },
+     {
+      "po": "PO705182",
+      "date": "2024-03-07",
+      "title": "FY24 OSSE TAL Inclusive Leadership Program Evaluation SPDG Federal",
+      "amount": "99441.00",
+      "contract": "N/A",
+      "vouchers": 2,
+      "paid": "99441.00",
+      "payment_names": [
+       "RELAY GRADUATE SCHOOL OF EDU"
+      ]
+     }
+    ],
+    "total": "199440.00",
+    "days_between_first_and_last": 62
+   }
+  ],
+  "group_count": 6,
+  "order_count": 14,
+  "combined": "1397562.96"
+ },
+ "examples": {
+  "cityschools": {
+   "vendor": "CitySchools Collaborative",
+   "agency": "Office of the State Superintendent of Education",
+   "orders": [
+    {
+     "po": "PO712808",
+     "date": "2024-09-03",
+     "title": "FY24 OSSE TAL - PD on Design Sprint Framework for LEA/Schools",
+     "amount": "99900.00",
+     "contract": "N/A",
+     "commodity": "9243559 : TRAINING, PROFESSIONAL DEVELOPMENT",
+     "vouchers": 1,
+     "paid": "99900.00",
+     "voucher_amounts": [
+      "$99,900.00"
+     ],
+     "last_payment": "2024-10-22",
+     "first_payment": "2024-10-22",
+     "payment_vendor": [
+      "CITYBRIDGE EDUCATION"
+     ]
+    },
+    {
+     "po": "PO712860",
+     "date": "2024-09-04",
+     "title": "FY24 OSSE TAL- PD on Design Sprints for OSSE-LEA Staff",
+     "amount": "99900.00",
+     "contract": "N/A",
+     "commodity": "9243559 : TRAINING, PROFESSIONAL DEVELOPMENT",
+     "vouchers": 1,
+     "paid": "99900.00",
+     "voucher_amounts": [
+      "$99,900.00"
+     ],
+     "last_payment": "2024-10-22",
+     "first_payment": "2024-10-22",
+     "payment_vendor": [
+      "CITYBRIDGE EDUCATION"
+     ]
+    }
+   ],
+   "combined": "199800.00",
+   "payment_vendor_name": "CITYBRIDGE EDUCATION",
+   "other_po_under_both_names": [
+    "PO722945"
+   ],
+   "contracts_under_order_name": 0,
+   "contracts_under_payment_name": [
+    {
+     "vendor": "CityBridge Education",
+     "number": "CW120067",
+     "title": "High-Impact Tutoring Professional Development Services",
+     "award": "2024-09-26",
+     "amount": "$997,132.00"
+    }
+   ]
+  },
+  "apco": {
+   "vendor": "Association of Public-Safety Communications Officials (APCO)",
+   "record_name": "ASSOCIATION OF PUBLIC SAFETY",
+   "agency": "Office of Unified Communications",
+   "orders": [
+    {
+     "po": "PO725378",
+     "date": "2025-05-14",
+     "title": "FY25 - OUC - APCO Fundamentals of Tactical Dispatch Training - HSO Grant",
+     "amount": "99970.00",
+     "contract": "TBD",
+     "commodity": "9183822 : EDUCATIONAL TRAINING CONSULTANT SERVICES",
+     "vouchers": 13,
+     "paid": "99970.00",
+     "voucher_amounts": [
+      "$7,690.00"
+     ],
+     "last_payment": "2025-09-24",
+     "first_payment": "2025-07-16",
+     "payment_vendor": [
+      "ASSOCIATION OF PUBLIC SAFETY"
+     ]
+    },
+    {
+     "po": "PO725379",
+     "date": "2025-05-15",
+     "title": "FY25 - OUC - APCO Fundamentals of Next Generation 9-1-1 Training - HSO Grant",
+     "amount": "99970.00",
+     "contract": "N/A",
+     "commodity": "9183822 : EDUCATIONAL TRAINING CONSULTANT SERVICES",
+     "vouchers": 12,
+     "paid": "92280.00",
+     "voucher_amounts": [
+      "$7,690.00"
+     ],
+     "last_payment": "2025-10-08",
+     "first_payment": "2025-07-10",
+     "payment_vendor": [
+      "ASSOCIATION OF PUBLIC SAFETY"
+     ]
+    }
+   ],
+   "combined": "199940.00",
+   "unit": "7690.00",
+   "seats": 13,
+   "contracts_under_name": 0,
+   "unpaid": "7690.00"
+  }
+ },
+ "limitations": [
+  "An amount near a limit is common when an agency sets a round cap, when a price is a unit fee times a count, or when several different needs are bought from one vendor. It does not show that a rule was avoided.",
+  "An order that cites a contract number may be a release under a contract or schedule that was competed earlier. The contract field is typed by hand, so we did not check each number against the contract record.",
+  "The law counts one procurement requirement, not one order. Two orders for different needs can each be a valid small purchase. The records show amounts, dates and titles, not the requirement behind them.",
+  "Orders are the current snapshot of the purchase-order file. A revised order (a PO number ending in a version such as -V2) shows its latest amount and date.",
+  "Payment totals come from the city public payment search by order number and may lag. Purchases paid for with grants or by other agencies may follow other rules."
+ ],
+ "next_records": [
+  "The three written quotations, or the sole-source finding, for each order in the examples",
+  "The requisitions that led to each pair of orders and the date each need was identified",
+  "For OSSE: why the two September 2024 orders were not one purchase, and how they relate to contract CW120067",
+  "For the Office of Unified Communications: the course invoices that show the number of seats on each order"
+ ],
+ "near_orders": [
+  {
+   "po": "PO657939",
+   "date": "2022-01-07",
+   "vendor": "THE LEARNING TREE",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99980.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO659191",
+   "date": "2022-01-31",
+   "vendor": "MIDTOWN PERSONNEL, INC.",
+   "agency": "Department of Human Resources",
+   "amount": "99975.00",
+   "contract": "C14784-V4",
+   "kind": "number"
+  },
+  {
+   "po": "PO659412",
+   "date": "2022-02-02",
+   "vendor": "TRICORE SYSTEMS  LLC",
+   "agency": "Department of Behavioral Health",
+   "amount": "99730.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO659611",
+   "date": "2022-02-07",
+   "vendor": "Dance Place",
+   "agency": "Office of the Deputy Mayor for Education",
+   "amount": "99910.00",
+   "contract": "",
+   "kind": "none"
+  },
+  {
+   "po": "PO660428",
+   "date": "2022-02-25",
+   "vendor": "TELEFLEX LLC",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99591.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO656358-V2",
+   "date": "2022-02-28",
+   "vendor": "GREAT MONDAY LLC",
+   "agency": "DC Public Library",
+   "amount": "99980.00",
+   "contract": "DCPL-2021-A-0023",
+   "kind": "number"
+  },
+  {
+   "po": "PO660609",
+   "date": "2022-03-01",
+   "vendor": "EXPERTS IN FRAMING  LLC",
+   "agency": "Commission on the Arts and Humanities",
+   "amount": "99922.38",
+   "contract": "BPA-22-0003",
+   "kind": "number"
+  },
+  {
+   "po": "PO660491",
+   "date": "2022-03-04",
+   "vendor": "TILDORA SYSTEMS  LLC",
+   "agency": "Department of General Services",
+   "amount": "99200.00",
+   "contract": "DCAM-22-NC-SP-0032G",
+   "kind": "number"
+  },
+  {
+   "po": "PO661276",
+   "date": "2022-03-15",
+   "vendor": "TECHFLAIRS INC",
+   "agency": "Department of Buildings",
+   "amount": "99600.00",
+   "contract": "CW95885",
+   "kind": "number"
+  },
+  {
+   "po": "PO659252-V2",
+   "date": "2022-03-22",
+   "vendor": "SIVIC SOLUTIONS GROUP LLC",
+   "agency": null,
+   "amount": "99884.00",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO661555",
+   "date": "2022-03-23",
+   "vendor": "911 AUTHORITY, LLC",
+   "agency": "Office of Unified Communications",
+   "amount": "99864.00",
+   "contract": "CW80929",
+   "kind": "number"
+  },
+  {
+   "po": "PO662522",
+   "date": "2022-04-12",
+   "vendor": "VRS COMPANY INC.",
+   "agency": "Board of Elections",
+   "amount": "99382.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO658166-V5",
+   "date": "2022-04-13",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Department of Energy and Environment",
+   "amount": "99472.10",
+   "contract": "CW91684",
+   "kind": "number"
+  },
+  {
+   "po": "PO662864",
+   "date": "2022-04-21",
+   "vendor": "DRAMATIC SOLUTIONS, INC.",
+   "agency": "Department of Employment Services",
+   "amount": "99600.00",
+   "contract": "CW73009",
+   "kind": "number"
+  },
+  {
+   "po": "PO656141-V2",
+   "date": "2022-04-27",
+   "vendor": "CAPITOL SERVICES MANAGEMENT IN",
+   "agency": "Department of General Services",
+   "amount": "99036.65",
+   "contract": "DCAM-21-NC-EM-0049G",
+   "kind": "number"
+  },
+  {
+   "po": "PO663695",
+   "date": "2022-05-09",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO651312-V2",
+   "date": "2022-05-13",
+   "vendor": "DANTECH CORPORATION  INC",
+   "agency": "Department of Employment Services",
+   "amount": "99983.52",
+   "contract": "CW66132",
+   "kind": "number"
+  },
+  {
+   "po": "PO663807",
+   "date": "2022-05-13",
+   "vendor": "WKM SOLUTIONS  LLC",
+   "agency": "Department of General Services",
+   "amount": "99225.00",
+   "contract": "DCAM-20-NC-RFP-0013 C10",
+   "kind": "number"
+  },
+  {
+   "po": "PO664436",
+   "date": "2022-05-24",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Department of Employment Services",
+   "amount": "99953.00",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO665141",
+   "date": "2022-06-04",
+   "vendor": "MTI ENGINEERING AND TESTING",
+   "agency": "Department of General Services",
+   "amount": "99637.00",
+   "contract": "DCAM-20-NC-RFP-0007F",
+   "kind": "number"
+  },
+  {
+   "po": "PO665186",
+   "date": "2022-06-06",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Department of Health Care Finance",
+   "amount": "99656.96",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO665669",
+   "date": "2022-06-10",
+   "vendor": "BROUGHTON CONSTRUCTION CO LLC",
+   "agency": "Department of General Services",
+   "amount": "99990.32",
+   "contract": "DCAM-22-NC-SP-0088",
+   "kind": "number"
+  },
+  {
+   "po": "PO657416-V3",
+   "date": "2022-06-23",
+   "vendor": "INNOVATION HORIZONS INC.",
+   "agency": "DC Health",
+   "amount": "99996.09",
+   "contract": "CW77592",
+   "kind": "number"
+  },
+  {
+   "po": "PO666277",
+   "date": "2022-06-23",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99456.80",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO666630",
+   "date": "2022-06-29",
+   "vendor": "Kaari Hughs",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99857.90",
+   "contract": "CW100265-002",
+   "kind": "number"
+  },
+  {
+   "po": "PO651289-V2",
+   "date": "2022-06-30",
+   "vendor": "MILLER MENDEL INC",
+   "agency": "Metropolitan Police Department",
+   "amount": "99177.06",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO656046-V2",
+   "date": "2022-07-07",
+   "vendor": "Nexstar Media Inc",
+   "agency": "Metropolitan Police Department",
+   "amount": "99497.92",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO666027-V2",
+   "date": "2022-07-11",
+   "vendor": "APPRISE INCORPORATED",
+   "agency": "Department of Energy and Environment",
+   "amount": "99779.00",
+   "contract": "RK209013",
+   "kind": "number"
+  },
+  {
+   "po": "PO667206",
+   "date": "2022-07-13",
+   "vendor": "SIVIC SOLUTIONS GROUP LLC",
+   "agency": "Department of Health Care Finance",
+   "amount": "99739.00",
+   "contract": "CFOPD-22-C-005",
+   "kind": "number"
+  },
+  {
+   "po": "PO667414",
+   "date": "2022-07-18",
+   "vendor": "EDUCATION PIONEERS",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99600.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO667730",
+   "date": "2022-07-25",
+   "vendor": "Toucan Printing and Promotional Products",
+   "agency": "Department of Energy and Environment",
+   "amount": "99000.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO667785",
+   "date": "2022-07-26",
+   "vendor": "Kaari Hughs",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99019.04",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO667871",
+   "date": "2022-07-27",
+   "vendor": "Abbott Rapid DX North America, LLC",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99456.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO668347",
+   "date": "2022-08-02",
+   "vendor": "METROPOLITAN OFFICE PRODUCTS",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "C12770-V3",
+   "kind": "number"
+  },
+  {
+   "po": "PO666604-V3",
+   "date": "2022-08-03",
+   "vendor": "AD BOX AGENCY GROUP LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99000.00",
+   "contract": "CW100664-001",
+   "kind": "number"
+  },
+  {
+   "po": "PO668743",
+   "date": "2022-08-09",
+   "vendor": "J L Terrell Construction, LLC",
+   "agency": "Department of General Services",
+   "amount": "99871.31",
+   "contract": "DCAM-22-NC-EM-0079",
+   "kind": "number"
+  },
+  {
+   "po": "PO652208-V2",
+   "date": "2022-08-15",
+   "vendor": "CAPITAL SERVICES AND SUPPLIES",
+   "agency": "DC Public Library",
+   "amount": "99795.00",
+   "contract": "DCPL-2018-A-0010",
+   "kind": "number"
+  },
+  {
+   "po": "PO668995",
+   "date": "2022-08-15",
+   "vendor": "THE LITERACY ARCHITECTS LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99400.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO669711",
+   "date": "2022-08-25",
+   "vendor": "MVS INC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99973.50",
+   "contract": "C12265-V7",
+   "kind": "number"
+  },
+  {
+   "po": "PO652416-V4",
+   "date": "2022-08-29",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99115.86",
+   "contract": "CW91684",
+   "kind": "number"
+  },
+  {
+   "po": "PO667376-V2",
+   "date": "2022-08-29",
+   "vendor": "BLUE COURAGE, LLC",
+   "agency": "Metropolitan Police Department",
+   "amount": "99882.20",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO655331-V4",
+   "date": "2022-09-02",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Department of Employment Services",
+   "amount": "99123.60",
+   "contract": "CW91684",
+   "kind": "number"
+  },
+  {
+   "po": "PO661017-V2",
+   "date": "2022-09-02",
+   "vendor": "Audacity Communications LLC",
+   "agency": "DC Public Library",
+   "amount": "99500.00",
+   "contract": "None",
+   "kind": "none"
+  },
+  {
+   "po": "PO670433",
+   "date": "2022-09-06",
+   "vendor": "SANOFI PASTEUR INC",
+   "agency": "DC Health",
+   "amount": "99946.40",
+   "contract": "FSS# 36F79722D0104",
+   "kind": "number"
+  },
+  {
+   "po": "PO670765",
+   "date": "2022-09-06",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO671428",
+   "date": "2022-09-14",
+   "vendor": "LEICA MICROSYSTEMS, INC.",
+   "agency": "Office of the Chief Medical Examiner",
+   "amount": "99669.79",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO671828",
+   "date": "2022-09-19",
+   "vendor": "MVS INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99849.75",
+   "contract": "C15706",
+   "kind": "number"
+  },
+  {
+   "po": "PO672060",
+   "date": "2022-09-23",
+   "vendor": "VIRTRA INC.",
+   "agency": "Department of Corrections",
+   "amount": "99606.90",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO672066",
+   "date": "2022-09-23",
+   "vendor": "Think Italian LLC",
+   "agency": "Office of the Deputy Mayor for Planning and Economic Development",
+   "amount": "99800.00",
+   "contract": "LMM-22-5117",
+   "kind": "number"
+  },
+  {
+   "po": "PO658935-V2",
+   "date": "2022-09-26",
+   "vendor": "CHAD O'L PUBLIC RELATIONS",
+   "agency": "DC Health",
+   "amount": "99893.00",
+   "contract": "C16973-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO670504",
+   "date": "2022-09-27",
+   "vendor": "KONSTRUCTURE LLC",
+   "agency": "Department of General Services",
+   "amount": "99500.00",
+   "contract": "DCAM-20-CS-RFQ-0001AB",
+   "kind": "number"
+  },
+  {
+   "po": "PO672694",
+   "date": "2022-10-01",
+   "vendor": "IBG CONSULTING GRP",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99200.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO673938",
+   "date": "2022-10-06",
+   "vendor": "INK SYSTEMS  LLC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99999.00",
+   "contract": "BPA-22-0034",
+   "kind": "number"
+  },
+  {
+   "po": "PO674060",
+   "date": "2022-10-11",
+   "vendor": "THIRD SECTOR NEW ENGLAND, INC",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99090.96",
+   "contract": "CW95743",
+   "kind": "number"
+  },
+  {
+   "po": "PO674471",
+   "date": "2022-10-13",
+   "vendor": "DRAMATIC SOLUTIONS, INC.",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99800.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO674781",
+   "date": "2022-10-18",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO674839",
+   "date": "2022-10-18",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99975.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO654050-V2",
+   "date": "2022-10-28",
+   "vendor": "MARU SOLUTIONS INCORPORATED",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99528.00",
+   "contract": "C16859-V4",
+   "kind": "number"
+  },
+  {
+   "po": "PO676032",
+   "date": "2022-11-02",
+   "vendor": "MDM OFFICE SYSTEMS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99999.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO676665",
+   "date": "2022-11-09",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99975.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO676510",
+   "date": "2022-11-10",
+   "vendor": "Palmer Staffing Services Inc.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99910.00",
+   "contract": "GAGA-2022-C-0452",
+   "kind": "number"
+  },
+  {
+   "po": "PO676815",
+   "date": "2022-11-14",
+   "vendor": "BOUNDTREE MEDICAL LLC",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99325.38",
+   "contract": "CW88846",
+   "kind": "number"
+  },
+  {
+   "po": "PO676976",
+   "date": "2022-11-16",
+   "vendor": "BRISCOE & WOODS SERVICES LLC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99000.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO677331",
+   "date": "2022-11-17",
+   "vendor": "TRICORE SYSTEMS  LLC",
+   "agency": "Department of Behavioral Health",
+   "amount": "99730.00",
+   "contract": "RK229874",
+   "kind": "number"
+  },
+  {
+   "po": "PO678097",
+   "date": "2022-11-30",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99975.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO678388",
+   "date": "2022-12-05",
+   "vendor": "100REPORTERS",
+   "agency": "Commission on the Arts and Humanities",
+   "amount": "99888.00",
+   "contract": "",
+   "kind": "none"
+  },
+  {
+   "po": "PO674380-V2",
+   "date": "2022-12-06",
+   "vendor": "IBG CONSULTING GRP",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99655.00",
+   "contract": "C17776-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO678905",
+   "date": "2022-12-14",
+   "vendor": "CONSTITUENT SERVICES WORLDWIDE",
+   "agency": "Department of Employment Services",
+   "amount": "99930.60",
+   "contract": "CW63204",
+   "kind": "number"
+  },
+  {
+   "po": "PO679416",
+   "date": "2022-12-19",
+   "vendor": "Lexia Voyager Sopris Inc.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99940.50",
+   "contract": "n/s",
+   "kind": "none"
+  },
+  {
+   "po": "PO679880",
+   "date": "2022-12-28",
+   "vendor": "ACSI ENTERPRISES  LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO681189",
+   "date": "2023-01-12",
+   "vendor": "BRICK & STORY LLC",
+   "agency": "Department of Energy and Environment",
+   "amount": "99000.00",
+   "contract": "C16208-V4",
+   "kind": "number"
+  },
+  {
+   "po": "PO674259-V2",
+   "date": "2023-01-19",
+   "vendor": "TAMAH  LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99575.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO681735",
+   "date": "2023-01-19",
+   "vendor": "CITI CONCEPTS  INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "NTP",
+   "kind": "none"
+  },
+  {
+   "po": "PO681982",
+   "date": "2023-01-26",
+   "vendor": "GREAT MONDAY LLC",
+   "agency": "DC Public Library",
+   "amount": "99995.00",
+   "contract": "DCPL-2021-A-0023",
+   "kind": "number"
+  },
+  {
+   "po": "PO682128",
+   "date": "2023-01-26",
+   "vendor": "Tree Services, Inc.",
+   "agency": "District Department of Transportation",
+   "amount": "99000.00",
+   "contract": "DCKA-2018-C-0011-A03",
+   "kind": "number"
+  },
+  {
+   "po": "PO682624",
+   "date": "2023-02-04",
+   "vendor": "GIRLS ROCK DC INC.",
+   "agency": "Commission on the Arts and Humanities",
+   "amount": "99846.00",
+   "contract": "",
+   "kind": "none"
+  },
+  {
+   "po": "PO674381-V4",
+   "date": "2023-02-06",
+   "vendor": "IBG CONSULTING GRP",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99770.00",
+   "contract": "C17776-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO682052-V2",
+   "date": "2023-02-07",
+   "vendor": "INNOVATION HORIZONS INC.",
+   "agency": "DC Health",
+   "amount": "99996.09",
+   "contract": "CW77952",
+   "kind": "number"
+  },
+  {
+   "po": "PO674720-V2",
+   "date": "2023-02-09",
+   "vendor": "RizeUp Technology Training, LLC",
+   "agency": "Department of Energy and Environment",
+   "amount": "99000.00",
+   "contract": "C14008-V8",
+   "kind": "number"
+  },
+  {
+   "po": "PO683310",
+   "date": "2023-02-14",
+   "vendor": "Indigov Corporation",
+   "agency": "Mayor's Office on African Affairs",
+   "amount": "99000.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO683613",
+   "date": "2023-02-16",
+   "vendor": "ARCHER WESTERN CONSTRUCTION LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99921.70",
+   "contract": "DCKA-2017-C-0755",
+   "kind": "number"
+  },
+  {
+   "po": "PO676714-V3",
+   "date": "2023-02-23",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "Office of Disability Rights",
+   "amount": "99000.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO684035",
+   "date": "2023-02-28",
+   "vendor": "MORGAN'S, INC",
+   "agency": "Department of Buildings",
+   "amount": "99495.00",
+   "contract": "CW105833",
+   "kind": "number"
+  },
+  {
+   "po": "PO684343",
+   "date": "2023-03-07",
+   "vendor": "Marybeth Senkewicz",
+   "agency": "Health Benefit Exchange Authority",
+   "amount": "99840.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO684438",
+   "date": "2023-03-08",
+   "vendor": "SPECTRUM MANAGEMENT, LLC",
+   "agency": "Department of General Services",
+   "amount": "99878.20",
+   "contract": "DCAM-21-NC-RFP-0015",
+   "kind": "number"
+  },
+  {
+   "po": "PO685218",
+   "date": "2023-03-24",
+   "vendor": "ADVANCED NETWORK CONSULTING",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99090.00",
+   "contract": "C16679-V4",
+   "kind": "number"
+  },
+  {
+   "po": "PO685242",
+   "date": "2023-03-27",
+   "vendor": "FORRESTER RESEARCH INC.",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99374.91",
+   "contract": "CFOPD-21-C-018",
+   "kind": "number"
+  },
+  {
+   "po": "PO685423",
+   "date": "2023-03-29",
+   "vendor": "ADVANCED NETWORK CONSULTING",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99090.00",
+   "contract": "C16679-V4",
+   "kind": "number"
+  },
+  {
+   "po": "PO685814",
+   "date": "2023-04-07",
+   "vendor": "SCHOOL OUTFITTERS LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99983.02",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO685903",
+   "date": "2023-04-07",
+   "vendor": "AMERICAN INSTITUTES RESEARCH",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99576.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO687155",
+   "date": "2023-05-03",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO687224",
+   "date": "2023-05-04",
+   "vendor": "PROFESSIONAL LAWN CARE GROUP",
+   "agency": "District Department of Transportation",
+   "amount": "99000.00",
+   "contract": "DCKA-2019-C-0025 A02",
+   "kind": "number"
+  },
+  {
+   "po": "PO687317",
+   "date": "2023-05-08",
+   "vendor": "PROSPECTUS ENTERPRISES INC.",
+   "agency": "District Department of Transportation",
+   "amount": "99425.00",
+   "contract": "DCKA-2021-C-0035",
+   "kind": "number"
+  },
+  {
+   "po": "PO687722",
+   "date": "2023-05-15",
+   "vendor": "MVS INC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99613.60",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO688337",
+   "date": "2023-05-30",
+   "vendor": "SYNERGETIC INFORMATION SYSTEMS",
+   "agency": "DC Health",
+   "amount": "99983.36",
+   "contract": "CW68580",
+   "kind": "number"
+  },
+  {
+   "po": "PO672882-V2",
+   "date": "2023-06-02",
+   "vendor": "TELECOMMUNICATIONS DEV CO",
+   "agency": "Health Benefit Exchange Authority",
+   "amount": "99000.00",
+   "contract": "C12238-V3",
+   "kind": "number"
+  },
+  {
+   "po": "PO679476-V2",
+   "date": "2023-06-08",
+   "vendor": "ARNIDA B. LAMONT",
+   "agency": "Department of Behavioral Health",
+   "amount": "99887.15",
+   "contract": "CW96497",
+   "kind": "number"
+  },
+  {
+   "po": "PO689197",
+   "date": "2023-06-15",
+   "vendor": "RELAY GRADUATE SCHOOL OF EDU",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99750.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO687937-V2",
+   "date": "2023-06-20",
+   "vendor": "OLIVE TREE INC.",
+   "agency": "DC Public Library",
+   "amount": "99900.00",
+   "contract": "none",
+   "kind": "none"
+  },
+  {
+   "po": "PO674888-V2",
+   "date": "2023-06-22",
+   "vendor": "KISHAN PUTTA",
+   "agency": "Health Benefit Exchange Authority",
+   "amount": "99000.00",
+   "contract": "DCHBX-2022-B-0005",
+   "kind": "number"
+  },
+  {
+   "po": "PO673008-V2",
+   "date": "2023-06-26",
+   "vendor": "VRS COMPANY INC.",
+   "agency": "Board of Elections",
+   "amount": "99194.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO675724-V3",
+   "date": "2023-06-30",
+   "vendor": "GEORGETOWN UNIVERSITY",
+   "agency": "DC Health",
+   "amount": "99999.95",
+   "contract": "",
+   "kind": "none"
+  },
+  {
+   "po": "PO677731-V2",
+   "date": "2023-07-07",
+   "vendor": "MIDTOWN PERSONNEL, INC.",
+   "agency": "DC Health",
+   "amount": "99470.00",
+   "contract": "CW88817",
+   "kind": "number"
+  },
+  {
+   "po": "PO690116",
+   "date": "2023-07-07",
+   "vendor": "NETWORKING FOR FUTURE INC",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99340.09",
+   "contract": "SMALL PURCHASE",
+   "kind": "none"
+  },
+  {
+   "po": "PO685599-V2",
+   "date": "2023-07-11",
+   "vendor": "OLIVE TREE INC.",
+   "agency": "DC Public Library",
+   "amount": "99500.00",
+   "contract": "none",
+   "kind": "none"
+  },
+  {
+   "po": "PO688194-V3",
+   "date": "2023-07-12",
+   "vendor": "HD Supply Facilities Maintenan",
+   "agency": "Department of Corrections",
+   "amount": "99000.00",
+   "contract": "Doc617871",
+   "kind": "number"
+  },
+  {
+   "po": "PO690528",
+   "date": "2023-07-17",
+   "vendor": "MDM OFFICE SYSTEMS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99999.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO690134-V2",
+   "date": "2023-07-24",
+   "vendor": "BATTLE'S TRANSPORTATION",
+   "agency": "Department of Human Services",
+   "amount": "99034.98",
+   "contract": "DHS_FSA_Transportation_FY23BPA.2",
+   "kind": "text"
+  },
+  {
+   "po": "PO690735",
+   "date": "2023-07-25",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "DC Health",
+   "amount": "99868.00",
+   "contract": "CW100641",
+   "kind": "number"
+  },
+  {
+   "po": "PO691140",
+   "date": "2023-07-28",
+   "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99055.00",
+   "contract": "CW109489",
+   "kind": "number"
+  },
+  {
+   "po": "PO691141",
+   "date": "2023-07-28",
+   "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99055.00",
+   "contract": "CW109681",
+   "kind": "number"
+  },
+  {
+   "po": "PO691264",
+   "date": "2023-07-31",
+   "vendor": "CRADLE SYSTEMS  LLC",
+   "agency": "Office of the Inspector General",
+   "amount": "99242.26",
+   "contract": "C15505-V7",
+   "kind": "number"
+  },
+  {
+   "po": "PO691274",
+   "date": "2023-07-31",
+   "vendor": "BOCALJE SERVICES INC.",
+   "agency": "District Department of Transportation",
+   "amount": "99991.51",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO691276",
+   "date": "2023-07-31",
+   "vendor": "Lordstown EV Sales LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99120.00",
+   "contract": "CW93894",
+   "kind": "number"
+  },
+  {
+   "po": "PO685200-V2",
+   "date": "2023-08-02",
+   "vendor": "THE COLES GROUP, LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO691693",
+   "date": "2023-08-03",
+   "vendor": "SASC LLC dba Activate Learning",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99888.86",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO684509-V2",
+   "date": "2023-08-04",
+   "vendor": "NEDIAM CONSULTANTS, LLC",
+   "agency": "Department of Insurance Securities and Banking",
+   "amount": "99000.00",
+   "contract": "C18203-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO686290-V2",
+   "date": "2023-08-10",
+   "vendor": "E-LOGIC INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99999.40",
+   "contract": "GAGA-2023-P-0102",
+   "kind": "number"
+  },
+  {
+   "po": "PO690449-V2",
+   "date": "2023-08-11",
+   "vendor": "KONSTRUCTURE LLC",
+   "agency": "Department of Buildings",
+   "amount": "99719.22",
+   "contract": "CW99762",
+   "kind": "number"
+  },
+  {
+   "po": "PO692363",
+   "date": "2023-08-14",
+   "vendor": "Tyson Project Management Group, LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99800.40",
+   "contract": "GAGA-2022-0023-A",
+   "kind": "number"
+  },
+  {
+   "po": "PO675885-V2",
+   "date": "2023-08-15",
+   "vendor": "AMERICAN SUPPLY COMPANY",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99988.00",
+   "contract": "BPA-21-0039",
+   "kind": "number"
+  },
+  {
+   "po": "PO675274-V2",
+   "date": "2023-08-18",
+   "vendor": "Samantha Weinstein",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99987.60",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO674692-V4",
+   "date": "2023-08-23",
+   "vendor": "STORMWATER MAINTENANCE LLC",
+   "agency": "DC Public Library",
+   "amount": "99243.64",
+   "contract": "none",
+   "kind": "none"
+  },
+  {
+   "po": "PO688193-V2",
+   "date": "2023-08-23",
+   "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
+   "agency": "Department of Corrections",
+   "amount": "99000.00",
+   "contract": "Doc539868R-2",
+   "kind": "number"
+  },
+  {
+   "po": "PO692880",
+   "date": "2023-08-23",
+   "vendor": "SASC LLC dba Activate Learning",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99975.41",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO693162",
+   "date": "2023-08-28",
+   "vendor": "SASC LLC dba Activate Learning",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99520.69",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO693373",
+   "date": "2023-08-29",
+   "vendor": "THE HAMILTON GROUP",
+   "agency": "Department of Corrections",
+   "amount": "99000.00",
+   "contract": "Doc539868R-1",
+   "kind": "number"
+  },
+  {
+   "po": "PO692195-V2",
+   "date": "2023-08-30",
+   "vendor": "OLIVE TREE INC.",
+   "agency": "DC Public Library",
+   "amount": "99600.00",
+   "contract": "none",
+   "kind": "none"
+  },
+  {
+   "po": "PO693446",
+   "date": "2023-08-30",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2016-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO693693",
+   "date": "2023-09-01",
+   "vendor": "MVS INC",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99996.00",
+   "contract": "SMALL PURCHASE",
+   "kind": "none"
+  },
+  {
+   "po": "PO684304-V3",
+   "date": "2023-09-06",
+   "vendor": "HOLDER ENTERPRISES, INC.",
+   "agency": "Department of Behavioral Health",
+   "amount": "99577.27",
+   "contract": "CW79430",
+   "kind": "number"
+  },
+  {
+   "po": "PO693893",
+   "date": "2023-09-06",
+   "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
+   "agency": "Department of Corrections",
+   "amount": "99000.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO694265",
+   "date": "2023-09-12",
+   "vendor": "OMEGA SUPPLY SERVICES, INC",
+   "agency": "Office of Neighborhood Safety and Engagement",
+   "amount": "99000.00",
+   "contract": "C17797",
+   "kind": "number"
+  },
+  {
+   "po": "PO694449",
+   "date": "2023-09-14",
+   "vendor": "DataNet Systems Corporation",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99500.00",
+   "contract": "BPA23FB00003",
+   "kind": "number"
+  },
+  {
+   "po": "PO688491-V2",
+   "date": "2023-09-20",
+   "vendor": "MURPHY'S AUTO BODY SERVICE",
+   "agency": "Department of Public Works",
+   "amount": "99997.50",
+   "contract": "CW61693",
+   "kind": "number"
+  },
+  {
+   "po": "PO694886",
+   "date": "2023-09-21",
+   "vendor": "DIGI DOCS INC DOCUMENT MGERS",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99743.05",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO683116-V2",
+   "date": "2023-09-27",
+   "vendor": "Hologic Sales and Service LLC",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99600.00",
+   "contract": "Quote dated 1-23-2023 Aptima SARS CoV2",
+   "kind": "number"
+  },
+  {
+   "po": "PO695680",
+   "date": "2023-10-02",
+   "vendor": "MVS INC",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99023.40",
+   "contract": "C18863",
+   "kind": "number"
+  },
+  {
+   "po": "PO695796",
+   "date": "2023-10-02",
+   "vendor": "Andean Consulting Solutions Internationa",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0128",
+   "kind": "number"
+  },
+  {
+   "po": "PO695900",
+   "date": "2023-10-02",
+   "vendor": "CAPITAL BUSINESS SOLUTIONS",
+   "agency": "Health Benefit Exchange Authority",
+   "amount": "99816.36",
+   "contract": "DCHBX-2023-C-0003",
+   "kind": "number"
+  },
+  {
+   "po": "PO695989",
+   "date": "2023-10-02",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO696142",
+   "date": "2023-10-02",
+   "vendor": "FRONTLINE TECH GROUP  LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99700.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO696160",
+   "date": "2023-10-02",
+   "vendor": "KISHAN PUTTA",
+   "agency": "Health Benefit Exchange Authority",
+   "amount": "99000.00",
+   "contract": "DCHBX-2022-B-0005",
+   "kind": "number"
+  },
+  {
+   "po": "PO696288",
+   "date": "2023-10-02",
+   "vendor": "Transperfect International LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0129",
+   "kind": "number"
+  },
+  {
+   "po": "PO696312",
+   "date": "2023-10-02",
+   "vendor": "Ascensus Global, Inc.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0130",
+   "kind": "number"
+  },
+  {
+   "po": "PO696346",
+   "date": "2023-10-03",
+   "vendor": "INTL NETWORK FOR PUBLIC SCHOOL",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99700.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO696353",
+   "date": "2023-10-03",
+   "vendor": "WALTON AND GREEN CONSULTANTS",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99991.50",
+   "contract": "WS463845-E",
+   "kind": "number"
+  },
+  {
+   "po": "PO696998",
+   "date": "2023-10-11",
+   "vendor": "DRAMATIC SOLUTIONS, INC.",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99800.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO697119",
+   "date": "2023-10-12",
+   "vendor": "HD Supply Facilities Maintenan",
+   "agency": "Department of Corrections",
+   "amount": "99000.00",
+   "contract": "Doc617871",
+   "kind": "number"
+  },
+  {
+   "po": "PO697165",
+   "date": "2023-10-12",
+   "vendor": "DATAPILLARS INC.",
+   "agency": "Department of Behavioral Health",
+   "amount": "99987.80",
+   "contract": "CW98371",
+   "kind": "number"
+  },
+  {
+   "po": "PO673117-V2",
+   "date": "2023-10-16",
+   "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
+   "agency": "Board of Elections",
+   "amount": "99980.08",
+   "contract": "BPA-22-0020",
+   "kind": "number"
+  },
+  {
+   "po": "PO697460",
+   "date": "2023-10-17",
+   "vendor": "THIRD SECTOR NEW ENGLAND, INC",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99999.98",
+   "contract": "CW106550",
+   "kind": "number"
+  },
+  {
+   "po": "PO697892",
+   "date": "2023-10-19",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99798.47",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO697130-V2",
+   "date": "2023-10-20",
+   "vendor": "NETWORKING FOR FUTURE INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99543.84",
+   "contract": "C17204-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO698036",
+   "date": "2023-10-20",
+   "vendor": "SHERYL J FRANK PHD",
+   "agency": "Department of Behavioral Health",
+   "amount": "99540.00",
+   "contract": "CW86298",
+   "kind": "number"
+  },
+  {
+   "po": "PO698218",
+   "date": "2023-10-23",
+   "vendor": "Blueprint Schools Network, Inc",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99999.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO698561",
+   "date": "2023-10-27",
+   "vendor": "PUBLIC PERFORMANCE MANAGEMENT",
+   "agency": "Department of Health Care Finance",
+   "amount": "99800.00",
+   "contract": "C18967",
+   "kind": "number"
+  },
+  {
+   "po": "PO698565",
+   "date": "2023-10-27",
+   "vendor": "MDM OFFICE SYSTEMS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99998.53",
+   "contract": "BPA-23-0023",
+   "kind": "number"
+  },
+  {
+   "po": "PO698969",
+   "date": "2023-11-02",
+   "vendor": "METROPOLITAN OFFICE PRODUCTS",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99999.00",
+   "contract": "C14210",
+   "kind": "number"
+  },
+  {
+   "po": "PO699629",
+   "date": "2023-11-14",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99999.00",
+   "contract": "BPA-24-0002",
+   "kind": "number"
+  },
+  {
+   "po": "PO699837",
+   "date": "2023-11-16",
+   "vendor": "GREAT AMERICAN CORP",
+   "agency": "Office of Neighborhood Safety and Engagement",
+   "amount": "99000.00",
+   "contract": "BPA w/3 option years",
+   "kind": "text"
+  },
+  {
+   "po": "PO700378",
+   "date": "2023-11-29",
+   "vendor": "OMEGA SUPPLY SERVICES, INC",
+   "agency": "Office of Neighborhood Safety and Engagement",
+   "amount": "99000.00",
+   "contract": "C17797",
+   "kind": "number"
+  },
+  {
+   "po": "PO700449",
+   "date": "2023-11-30",
+   "vendor": "THE LITERACY ARCHITECTS LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99500.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO700535",
+   "date": "2023-11-30",
+   "vendor": "NATIONAL TESTING NETWORK INC.",
+   "agency": "Metropolitan Police Department",
+   "amount": "99900.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO700541",
+   "date": "2023-11-30",
+   "vendor": "DANTECH CORPORATION  INC",
+   "agency": "Department of Employment Services",
+   "amount": "99985.60",
+   "contract": "CW111597",
+   "kind": "number"
+  },
+  {
+   "po": "PO701391",
+   "date": "2023-12-18",
+   "vendor": "MDM OFFICE SYSTEMS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99998.53",
+   "contract": "BPA-23-0023",
+   "kind": "number"
+  },
+  {
+   "po": "PO701665",
+   "date": "2023-12-20",
+   "vendor": "Joseph Associates, Inc.",
+   "agency": "Department of Energy and Environment",
+   "amount": "99999.00",
+   "contract": "RK267448",
+   "kind": "number"
+  },
+  {
+   "po": "PO701658",
+   "date": "2023-12-21",
+   "vendor": "CAPITAL CITY RESTAURANT GROUP",
+   "agency": "Office of Neighborhood Safety and Engagement",
+   "amount": "99000.00",
+   "contract": "BPA - 3 option periods",
+   "kind": "text"
+  },
+  {
+   "po": "PO701721",
+   "date": "2023-12-21",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO701853",
+   "date": "2023-12-22",
+   "vendor": "E-RATE ELITE SERVICES INC.",
+   "agency": "DC Public Library",
+   "amount": "99457.20",
+   "contract": "21SC-006",
+   "kind": "number"
+  },
+  {
+   "po": "PO699119-V2",
+   "date": "2023-12-27",
+   "vendor": "ASI GOVERNMENT",
+   "agency": "Office of Neighborhood Safety and Engagement",
+   "amount": "99936.00",
+   "contract": "C18974",
+   "kind": "number"
+  },
+  {
+   "po": "PO702480",
+   "date": "2024-01-05",
+   "vendor": "RELAY GRADUATE SCHOOL OF EDU",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99999.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO702650",
+   "date": "2024-01-10",
+   "vendor": "STORMWATER MAINTENANCE LLC",
+   "agency": "Department of Energy and Environment",
+   "amount": "99000.00",
+   "contract": "CW108950",
+   "kind": "number"
+  },
+  {
+   "po": "PO703428",
+   "date": "2024-01-26",
+   "vendor": "ILLUMINA INC.",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99999.61",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO702496-V2",
+   "date": "2024-02-08",
+   "vendor": "UNITED PLANNING ORGANIZATION",
+   "agency": "Department of Behavioral Health",
+   "amount": "99000.00",
+   "contract": "CW108867",
+   "kind": "number"
+  },
+  {
+   "po": "PO704361",
+   "date": "2024-02-20",
+   "vendor": "PUBLIC PERFORMANCE MANAGEMENT",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99141.39",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO704752",
+   "date": "2024-02-29",
+   "vendor": "ANNIE'S HARDWARE  LLC",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99950.00",
+   "contract": "CW110259",
+   "kind": "number"
+  },
+  {
+   "po": "PO705182",
+   "date": "2024-03-07",
+   "vendor": "RELAY GRADUATE SCHOOL OF EDU",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99441.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO705419",
+   "date": "2024-03-13",
+   "vendor": "INK SYSTEMS  LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99967.50",
+   "contract": "CW111936",
+   "kind": "number"
+  },
+  {
+   "po": "PO705451",
+   "date": "2024-03-14",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO705615",
+   "date": "2024-03-19",
+   "vendor": "RSC ELECTRICAL AND MECHANIC",
+   "agency": "Department of General Services",
+   "amount": "99320.00",
+   "contract": "DCAM-20-CS-RFQ-0002E TO30",
+   "kind": "number"
+  },
+  {
+   "po": "PO702259-V3",
+   "date": "2024-03-28",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99680.00",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO706118",
+   "date": "2024-04-01",
+   "vendor": "FORRESTER RESEARCH INC.",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99374.91",
+   "contract": "CFOPD-21-C-018",
+   "kind": "number"
+  },
+  {
+   "po": "PO706142",
+   "date": "2024-04-01",
+   "vendor": "C JONEZ NUTRITION CONSULTING, LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99309.98",
+   "contract": "GAGA-2024-C-0020",
+   "kind": "number"
+  },
+  {
+   "po": "PO697372-V2",
+   "date": "2024-04-23",
+   "vendor": "S&S WORLDWIDE INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99920.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO704405-V2",
+   "date": "2024-04-30",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99615.51",
+   "contract": "C18770",
+   "kind": "number"
+  },
+  {
+   "po": "PO707260",
+   "date": "2024-05-01",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO707787",
+   "date": "2024-05-15",
+   "vendor": "OCLC, Inc.",
+   "agency": "DC Public Library",
+   "amount": "99971.11",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO698429-V2",
+   "date": "2024-05-20",
+   "vendor": "INFINITY SOLUTIONS  INC.",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99760.57",
+   "contract": "CW102317",
+   "kind": "number"
+  },
+  {
+   "po": "PO707944",
+   "date": "2024-05-20",
+   "vendor": "OutFront Media Inc",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99765.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO708256",
+   "date": "2024-05-28",
+   "vendor": "STOCKBRIDGE CONSULTING LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99863.46",
+   "contract": "C15336-V6",
+   "kind": "number"
+  },
+  {
+   "po": "PO708776",
+   "date": "2024-06-07",
+   "vendor": "NETWORKING FOR FUTURE INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99302.50",
+   "contract": "CW101783",
+   "kind": "number"
+  },
+  {
+   "po": "PO702912-V2",
+   "date": "2024-06-11",
+   "vendor": "INNOVATION HORIZONS INC.",
+   "agency": "DC Health",
+   "amount": "99996.09",
+   "contract": "CW77952",
+   "kind": "number"
+  },
+  {
+   "po": "PO709152",
+   "date": "2024-06-17",
+   "vendor": "THE URBAN INSTITUTE",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99986.00",
+   "contract": "CFOPD-23-C-014",
+   "kind": "number"
+  },
+  {
+   "po": "PO709380",
+   "date": "2024-06-20",
+   "vendor": "MDM OFFICE SYSTEMS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99954.25",
+   "contract": "BPA-23-0023",
+   "kind": "number"
+  },
+  {
+   "po": "PO709425",
+   "date": "2024-06-20",
+   "vendor": "BRAILSFORD & DUNLAVEY INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99990.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO709513",
+   "date": "2024-06-24",
+   "vendor": "PFM GROUP CONSULTING LLC",
+   "agency": null,
+   "amount": "99500.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO708661-V2",
+   "date": "2024-07-03",
+   "vendor": "MAXIM HEALTHCARE SVCS",
+   "agency": "DC Health",
+   "amount": "99680.00",
+   "contract": "CW108689",
+   "kind": "number"
+  },
+  {
+   "po": "PO709915",
+   "date": "2024-07-03",
+   "vendor": "INTERCONTINENTAL BUILD, LLC",
+   "agency": "Department of Housing and Community Development",
+   "amount": "99522.50",
+   "contract": "CW108606",
+   "kind": "number"
+  },
+  {
+   "po": "PO688064-V2",
+   "date": "2024-07-09",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "District Department of Transportation",
+   "amount": "99594.88",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO705180-V3",
+   "date": "2024-07-09",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99058.08",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO701509-V2",
+   "date": "2024-07-10",
+   "vendor": "I S ENTERPRISES INC",
+   "agency": "Department of Housing and Community Development",
+   "amount": "99920.50",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO710504",
+   "date": "2024-07-16",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "DC Health",
+   "amount": "99728.00",
+   "contract": "CW118712",
+   "kind": "number"
+  },
+  {
+   "po": "PO710593",
+   "date": "2024-07-25",
+   "vendor": "CAPITAL CITY RESTAURANT GROUP",
+   "agency": "Office of Neighborhood Safety and Engagement",
+   "amount": "99000.00",
+   "contract": "BPA - 3 option periods",
+   "kind": "text"
+  },
+  {
+   "po": "PO710990",
+   "date": "2024-07-25",
+   "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99055.00",
+   "contract": "CW109681",
+   "kind": "number"
+  },
+  {
+   "po": "PO710991",
+   "date": "2024-07-25",
+   "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99055.00",
+   "contract": "CW109489",
+   "kind": "number"
+  },
+  {
+   "po": "PO711070",
+   "date": "2024-07-25",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "DC Health",
+   "amount": "99868.00",
+   "contract": "CW100641",
+   "kind": "number"
+  },
+  {
+   "po": "PO705114-V2",
+   "date": "2024-07-30",
+   "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
+   "agency": "Department of Corrections",
+   "amount": "99200.00",
+   "contract": "BPA-Ps-24-0020",
+   "kind": "number"
+  },
+  {
+   "po": "PO710529-V2",
+   "date": "2024-08-05",
+   "vendor": "MVS INC",
+   "agency": "Office of the People?s Counsel for the District of Columbia",
+   "amount": "99050.22",
+   "contract": "C15336-V6",
+   "kind": "number"
+  },
+  {
+   "po": "PO711844",
+   "date": "2024-08-09",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "District Department of Transportation",
+   "amount": "99991.50",
+   "contract": "Doc732171",
+   "kind": "number"
+  },
+  {
+   "po": "PO712201",
+   "date": "2024-08-16",
+   "vendor": "SPECTRUM MANAGEMENT, LLC",
+   "agency": "Department of General Services",
+   "amount": "99737.29",
+   "contract": "DCAM-24-NC-EM-0036",
+   "kind": "number"
+  },
+  {
+   "po": "PO705022-V2",
+   "date": "2024-08-21",
+   "vendor": "MP SERVICES LLC",
+   "agency": "District of Columbia National Guard",
+   "amount": "99286.00",
+   "contract": "Estimate #E240228199",
+   "kind": "number"
+  },
+  {
+   "po": "PO712547",
+   "date": "2024-08-27",
+   "vendor": "OPEN ARMS HOUSING  INC.",
+   "agency": "Department of Human Services",
+   "amount": "99623.80",
+   "contract": "CW100311",
+   "kind": "number"
+  },
+  {
+   "po": "PO695731-V3",
+   "date": "2024-08-28",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99250.00",
+   "contract": "GAGA-2020-P-0131",
+   "kind": "number"
+  },
+  {
+   "po": "PO712808",
+   "date": "2024-09-03",
+   "vendor": "CitySchools Collaborative",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99900.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO712860",
+   "date": "2024-09-04",
+   "vendor": "CitySchools Collaborative",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99900.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO695665-V2",
+   "date": "2024-09-05",
+   "vendor": "PENN PARKING, INC.",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99645.00",
+   "contract": "BPA-23-FR0-003",
+   "kind": "number"
+  },
+  {
+   "po": "PO713209",
+   "date": "2024-09-11",
+   "vendor": "Teletrac Navman US Ltd",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99900.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO713362",
+   "date": "2024-09-13",
+   "vendor": "VISION SECURITY SOLUTIONS LLC",
+   "agency": "Department of Corrections",
+   "amount": "99886.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO702347-V2",
+   "date": "2024-09-18",
+   "vendor": "BLUEBAY OFFICE INC",
+   "agency": "Board of Elections",
+   "amount": "99978.62",
+   "contract": "C16749",
+   "kind": "number"
+  },
+  {
+   "po": "PO704454-V2",
+   "date": "2024-09-18",
+   "vendor": "SYDAR OF DC  LLC",
+   "agency": "Board of Elections",
+   "amount": "99440.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO712570-V2",
+   "date": "2024-09-24",
+   "vendor": "DMV Medical Trans Inc.",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99000.00",
+   "contract": "WS496142-01",
+   "kind": "number"
+  },
+  {
+   "po": "PO712519-V2",
+   "date": "2024-09-26",
+   "vendor": "HEP CONSTRUCTION",
+   "agency": "Office of the Inspector General",
+   "amount": "99061.80",
+   "contract": "C14566-V7",
+   "kind": "number"
+  },
+  {
+   "po": "PO695875-V3",
+   "date": "2024-09-27",
+   "vendor": "Alternatives Renewable Solutions, LLC",
+   "agency": "Department on Disability Services",
+   "amount": "99388.68",
+   "contract": "C14625-V6",
+   "kind": "number"
+  },
+  {
+   "po": "PO707149-V6",
+   "date": "2024-09-27",
+   "vendor": "MTB ENTERPRISES LLC",
+   "agency": "Office of the People?s Counsel for the District of Columbia",
+   "amount": "99785.90",
+   "contract": "OPC-FY24-2024-1",
+   "kind": "number"
+  },
+  {
+   "po": "PO714874",
+   "date": "2024-10-01",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2025-P-0013",
+   "kind": "number"
+  },
+  {
+   "po": "PO714970",
+   "date": "2024-10-01",
+   "vendor": "SOLUTION TREE, INC.",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99632.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO715005",
+   "date": "2024-10-02",
+   "vendor": "Andean Consulting Solutions Internationa",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2025-P-0015",
+   "kind": "number"
+  },
+  {
+   "po": "PO715047",
+   "date": "2024-10-02",
+   "vendor": "WILLIAM WENDT CENTER FOR",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99500.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO715254",
+   "date": "2024-10-04",
+   "vendor": "Active Internet Technologies LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99852.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO715419",
+   "date": "2024-10-04",
+   "vendor": "Ascensus Global, Inc.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO715296",
+   "date": "2024-10-08",
+   "vendor": "AgileVRMS, LLC",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99391.05",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO716853",
+   "date": "2024-10-22",
+   "vendor": "PFM GROUP CONSULTING LLC",
+   "agency": null,
+   "amount": "99500.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO717064",
+   "date": "2024-10-25",
+   "vendor": "AECOM TECHNICAL SERVICES",
+   "agency": "Office of Planning",
+   "amount": "99745.19",
+   "contract": "CW114965",
+   "kind": "number"
+  },
+  {
+   "po": "PO717545",
+   "date": "2024-11-04",
+   "vendor": "PUBLIC PERFORMANCE MANAGEMENT",
+   "agency": "Department of Health Care Finance",
+   "amount": "99800.00",
+   "contract": "C15401-V6",
+   "kind": "number"
+  },
+  {
+   "po": "PO718287",
+   "date": "2024-11-20",
+   "vendor": "BOWMAN CONSULTING GROUP LTD",
+   "agency": "Department of General Services",
+   "amount": "99500.00",
+   "contract": "DCAM-20-NC-RFP-0007-1F",
+   "kind": "number"
+  },
+  {
+   "po": "PO718968",
+   "date": "2024-12-03",
+   "vendor": "ILLUMINA INC.",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99779.41",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO719210",
+   "date": "2024-12-06",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99989.02",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO719285",
+   "date": "2024-12-09",
+   "vendor": "BLUEBAY OFFICE INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99999.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO719683",
+   "date": "2024-12-16",
+   "vendor": "JTM Solutions LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99952.50",
+   "contract": "CW113522",
+   "kind": "number"
+  },
+  {
+   "po": "PO720302",
+   "date": "2024-12-27",
+   "vendor": "FEDERAL MANAGEMENT SYSTEMS",
+   "agency": "Department of General Services",
+   "amount": "99921.60",
+   "contract": "DCAM-24-NC-RFP-0020C TO2",
+   "kind": "number"
+  },
+  {
+   "po": "PO720346",
+   "date": "2024-12-30",
+   "vendor": "INK SYSTEMS  LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99967.50",
+   "contract": "CW111936",
+   "kind": "number"
+  },
+  {
+   "po": "PO718563-V2",
+   "date": "2025-01-24",
+   "vendor": "CENTER FOR INNOVATION RESEARC",
+   "agency": "Department of Employment Services",
+   "amount": "99200.00",
+   "contract": "CW111255",
+   "kind": "number"
+  },
+  {
+   "po": "PO721448",
+   "date": "2025-01-26",
+   "vendor": "DATAPILLARS INC.",
+   "agency": "Department of Behavioral Health",
+   "amount": "99987.80",
+   "contract": "CW98371",
+   "kind": "number"
+  },
+  {
+   "po": "PO721698",
+   "date": "2025-01-30",
+   "vendor": "WILLIAMS SCOTSMAN, INC",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99144.00",
+   "contract": "CW102711",
+   "kind": "number"
+  },
+  {
+   "po": "PO722233",
+   "date": "2025-02-10",
+   "vendor": "EVENFLO",
+   "agency": "District Department of Transportation",
+   "amount": "99833.65",
+   "contract": "CW109582",
+   "kind": "number"
+  },
+  {
+   "po": "PO685893-V2",
+   "date": "2025-02-15",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "District Department of Transportation",
+   "amount": "99191.70",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO717140-V3",
+   "date": "2025-02-18",
+   "vendor": "MANSFIELD OIL COMPANY",
+   "agency": "Department of Public Works",
+   "amount": "99097.02",
+   "contract": "CW88823",
+   "kind": "number"
+  },
+  {
+   "po": "PO717907-V2",
+   "date": "2025-02-24",
+   "vendor": "Foundation for Cognitive Therapy and Res",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99950.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO722934",
+   "date": "2025-02-28",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99710.42",
+   "contract": "BPA-PS-24-0017",
+   "kind": "number"
+  },
+  {
+   "po": "PO723005",
+   "date": "2025-03-03",
+   "vendor": "PROSPECTUS ENTERPRISES INC.",
+   "agency": "Department of Corrections",
+   "amount": "99998.00",
+   "contract": "BPA-PS-24-0005-2",
+   "kind": "number"
+  },
+  {
+   "po": "PO717820-V2",
+   "date": "2025-03-04",
+   "vendor": "Sabra Starnes dba Next Place Therapy Se",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99247.20",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO723145",
+   "date": "2025-03-06",
+   "vendor": "PUBLIC PERFORMANCE MANAGEMENT",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99895.83",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO723175",
+   "date": "2025-03-06",
+   "vendor": "CITADEL DEVELOPEMENT LLC",
+   "agency": "Department of General Services",
+   "amount": "99036.67",
+   "contract": "DCAM-22-CS-RFQ-0016W",
+   "kind": "number"
+  },
+  {
+   "po": "PO720580-V2",
+   "date": "2025-03-07",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99120.00",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO723392",
+   "date": "2025-03-12",
+   "vendor": "FORRESTER RESEARCH INC.",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99374.91",
+   "contract": "CFOPD-21-C-018",
+   "kind": "number"
+  },
+  {
+   "po": "PO723397",
+   "date": "2025-03-12",
+   "vendor": "CAPITAL BUSINESS SOLUTIONS",
+   "agency": "Fire and Emergency Medical Services",
+   "amount": "99500.00",
+   "contract": "DCAM-21-NC-RFQ-0002T TO2",
+   "kind": "number"
+  },
+  {
+   "po": "PO724170",
+   "date": "2025-03-31",
+   "vendor": "ED CONNECTIVE INC",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99450.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO724898",
+   "date": "2025-04-18",
+   "vendor": "Bowtrans",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99997.50",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO725125",
+   "date": "2025-05-02",
+   "vendor": "MTFA Design & Preservation PLLC",
+   "agency": "Department of General Services",
+   "amount": "99110.00",
+   "contract": "DCAM-22-AE-RFP-0005",
+   "kind": "number"
+  },
+  {
+   "po": "PO717038-V2",
+   "date": "2025-05-14",
+   "vendor": "STAR ENTERPRISES INC",
+   "agency": "DC Public Library",
+   "amount": "99858.26",
+   "contract": "DCPL-2024-C-0003",
+   "kind": "number"
+  },
+  {
+   "po": "PO720878-V2",
+   "date": "2025-05-14",
+   "vendor": "AMERICAN UNIVERSITY",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99592.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO725378",
+   "date": "2025-05-14",
+   "vendor": "ASSOCIATION OF PUBLIC SAFETY",
+   "agency": "Office of Unified Communications",
+   "amount": "99970.00",
+   "contract": "TBD",
+   "kind": "none"
+  },
+  {
+   "po": "PO725379",
+   "date": "2025-05-15",
+   "vendor": "ASSOCIATION OF PUBLIC SAFETY",
+   "agency": "Office of Unified Communications",
+   "amount": "99970.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO725669",
+   "date": "2025-05-19",
+   "vendor": "RV POLITO AUCTIONS, INC.",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99999.00",
+   "contract": "CFOPD-20-BPA-002",
+   "kind": "number"
+  },
+  {
+   "po": "PO720267-V2",
+   "date": "2025-05-20",
+   "vendor": "GEORGE WASHINGTON UNIV DBA",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99897.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO725824",
+   "date": "2025-05-23",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Department of Health Care Finance",
+   "amount": "99190.00",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO720537-V2",
+   "date": "2025-06-03",
+   "vendor": "DMV Medical Trans Inc.",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99900.00",
+   "contract": "CW121102",
+   "kind": "number"
+  },
+  {
+   "po": "PO726244",
+   "date": "2025-06-05",
+   "vendor": "TECHFLAIRS INC",
+   "agency": "Criminal Justice Coordinating Council",
+   "amount": "99736.00",
+   "contract": "CW116966",
+   "kind": "number"
+  },
+  {
+   "po": "PO720249-V2",
+   "date": "2025-06-09",
+   "vendor": "JTM Solutions LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99960.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO717249-V3",
+   "date": "2025-06-11",
+   "vendor": "KONSTRUCTURE LLC",
+   "agency": "Department of Buildings",
+   "amount": "99024.70",
+   "contract": "CW99762",
+   "kind": "number"
+  },
+  {
+   "po": "PO723279-V2",
+   "date": "2025-06-20",
+   "vendor": "LIFE SUCCESS CENTER FOR CHILDR",
+   "agency": "Department of Employment Services",
+   "amount": "99400.00",
+   "contract": "CW83353",
+   "kind": "number"
+  },
+  {
+   "po": "PO726981",
+   "date": "2025-06-26",
+   "vendor": "Splash Business Intelligence, Inc",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99187.33",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO727172",
+   "date": "2025-07-02",
+   "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99055.00",
+   "contract": "CW109489",
+   "kind": "number"
+  },
+  {
+   "po": "PO727621",
+   "date": "2025-07-16",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "District Department of Transportation",
+   "amount": "99759.23",
+   "contract": "C18770-V3",
+   "kind": "number"
+  },
+  {
+   "po": "PO727686",
+   "date": "2025-07-17",
+   "vendor": "PMGL  LLC",
+   "agency": "Department of Buildings",
+   "amount": "99958.77",
+   "contract": "CW99695",
+   "kind": "number"
+  },
+  {
+   "po": "PO727689",
+   "date": "2025-07-17",
+   "vendor": "CARAHSOFT TECHNOLOGY CORP",
+   "agency": "DC Health",
+   "amount": "99868.00",
+   "contract": "CW100641",
+   "kind": "number"
+  },
+  {
+   "po": "PO717682-V2",
+   "date": "2025-07-21",
+   "vendor": "PATHWAYS TO HOUSING DC, INC.",
+   "agency": "Department of Behavioral Health",
+   "amount": "99036.08",
+   "contract": "CW113571",
+   "kind": "number"
+  },
+  {
+   "po": "PO727800",
+   "date": "2025-07-21",
+   "vendor": "MVS INC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99080.90",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO715775-V4",
+   "date": "2025-07-22",
+   "vendor": "Graham Inc.",
+   "agency": "Office for the Deaf, DeafBlind, and Hard of Hearing",
+   "amount": "99992.50",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO719127-V2",
+   "date": "2025-07-24",
+   "vendor": "KPMG LLP",
+   "agency": "Department of Human Resources",
+   "amount": "99067.34",
+   "contract": "CW84512",
+   "kind": "number"
+  },
+  {
+   "po": "PO728068",
+   "date": "2025-07-28",
+   "vendor": "ROCK HILL LAWN & LANDSCAPE LLC",
+   "agency": "District Department of Transportation",
+   "amount": "99055.00",
+   "contract": "CW109681",
+   "kind": "number"
+  },
+  {
+   "po": "PO715908-V2",
+   "date": "2025-07-29",
+   "vendor": "PENN PARKING, INC.",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99905.00",
+   "contract": "OY2 BPA - BPA-23-FRO-003",
+   "kind": "number"
+  },
+  {
+   "po": "PO728479",
+   "date": "2025-08-08",
+   "vendor": "MVS INC",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99989.90",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO728588",
+   "date": "2025-08-12",
+   "vendor": "JACOBS ENGINEERING GROUP INC.",
+   "agency": "District Department of Transportation",
+   "amount": "99909.00",
+   "contract": "DCKA-2022-C-0029",
+   "kind": "number"
+  },
+  {
+   "po": "PO728771",
+   "date": "2025-08-18",
+   "vendor": "DATAPILLARS INC.",
+   "agency": "Department of Behavioral Health",
+   "amount": "99987.80",
+   "contract": "CW98371",
+   "kind": "number"
+  },
+  {
+   "po": "PO728782",
+   "date": "2025-08-19",
+   "vendor": "Data Center Solutions Commercial Service",
+   "agency": "Office of Unified Communications",
+   "amount": "99862.00",
+   "contract": "DCAM-25-CS-SS-0004",
+   "kind": "number"
+  },
+  {
+   "po": "PO728892",
+   "date": "2025-08-21",
+   "vendor": "JTM Solutions LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99960.00",
+   "contract": "CW108958",
+   "kind": "number"
+  },
+  {
+   "po": "PO728938",
+   "date": "2025-08-22",
+   "vendor": "Pitney Bowes, Inc.",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99995.00",
+   "contract": "SMALL PURCHASE",
+   "kind": "none"
+  },
+  {
+   "po": "PO729014",
+   "date": "2025-08-26",
+   "vendor": "CloudAI Technologies",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99998.85",
+   "contract": "C19758-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO723928-V3",
+   "date": "2025-08-28",
+   "vendor": "COMPUTER AID, INC",
+   "agency": "Office of the Chief Technology Officer",
+   "amount": "99317.40",
+   "contract": "CW95481",
+   "kind": "number"
+  },
+  {
+   "po": "PO716759-V3",
+   "date": "2025-09-02",
+   "vendor": "ROLLINS INC",
+   "agency": "Department of Corrections",
+   "amount": "99998.00",
+   "contract": "CW111727",
+   "kind": "number"
+  },
+  {
+   "po": "PO722919-V5",
+   "date": "2025-09-03",
+   "vendor": "Graham Inc.",
+   "agency": "Office for the Deaf, DeafBlind, and Hard of Hearing",
+   "amount": "99962.50",
+   "contract": "bpa23-0029",
+   "kind": "number"
+  },
+  {
+   "po": "PO729348",
+   "date": "2025-09-09",
+   "vendor": "MONA ELECTRIC GROUPINC.",
+   "agency": "Department of Corrections",
+   "amount": "99475.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO715802-V3",
+   "date": "2025-09-10",
+   "vendor": "Joyful Signing, LLC",
+   "agency": "Office for the Deaf, DeafBlind, and Hard of Hearing",
+   "amount": "99901.25",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO722312-V2",
+   "date": "2025-09-15",
+   "vendor": "AMERICA WORKS OF WASH. DC",
+   "agency": "Office of the Deputy Mayor for Education",
+   "amount": "99500.00",
+   "contract": "n/a",
+   "kind": "none"
+  },
+  {
+   "po": "PO729910",
+   "date": "2025-09-24",
+   "vendor": "Placer Labs, Inc.",
+   "agency": "Office of the Deputy Mayor for Planning and Economic Development",
+   "amount": "99999.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO720209-V2",
+   "date": "2025-09-27",
+   "vendor": "TILDORA SYSTEMS  LLC",
+   "agency": "Department of General Services",
+   "amount": "99260.00",
+   "contract": "DCAM-21-NC-RFQ-0002Z TO3",
+   "kind": "number"
+  },
+  {
+   "po": "PO730287",
+   "date": "2025-10-01",
+   "vendor": "FRONTLINE TECH GROUP  LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99500.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO730431",
+   "date": "2025-10-01",
+   "vendor": "NxtGen Presents LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99600.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO730454",
+   "date": "2025-10-01",
+   "vendor": "Andean Consulting Solutions Internationa",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "BPA GAGA -2026-P-0015",
+   "kind": "number"
+  },
+  {
+   "po": "PO730463",
+   "date": "2025-10-01",
+   "vendor": "Ascensus Global, Inc.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "BPA GAGA -2026-P-0014",
+   "kind": "number"
+  },
+  {
+   "po": "PO731265",
+   "date": "2025-10-06",
+   "vendor": "MONA ELECTRIC GROUPINC.",
+   "agency": "Department of Corrections",
+   "amount": "99475.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO731521",
+   "date": "2025-10-09",
+   "vendor": "Vision Government Solutions Inc.",
+   "agency": "Office of the Chief Financial Officer",
+   "amount": "99780.00",
+   "contract": "Small Purchase",
+   "kind": "none"
+  },
+  {
+   "po": "PO731567",
+   "date": "2025-10-10",
+   "vendor": "Active Internet Technologies LLC",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99900.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO731971",
+   "date": "2025-10-17",
+   "vendor": "WEST PUBLISHING CORP",
+   "agency": "Office of the Attorney General",
+   "amount": "99901.08",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO732068",
+   "date": "2025-10-20",
+   "vendor": "ILLUMINA INC.",
+   "agency": "Department of Forensic Sciences",
+   "amount": "99907.66",
+   "contract": "quote ref -        Quotation Number: 4742242",
+   "kind": "number"
+  },
+  {
+   "po": "PO733118",
+   "date": "2025-11-03",
+   "vendor": "HOLDER ENTERPRISES, INC.",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99000.00",
+   "contract": "BPA-24-0003",
+   "kind": "number"
+  },
+  {
+   "po": "PO733343",
+   "date": "2025-11-05",
+   "vendor": "Luncheras Di Si, LLC",
+   "agency": "Office of the State Superintendent of Education",
+   "amount": "99970.40",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO733549",
+   "date": "2025-11-10",
+   "vendor": "INK SYSTEMS  LLC",
+   "agency": "Department of Parks and Recreation",
+   "amount": "99967.50",
+   "contract": "CW111936",
+   "kind": "number"
+  },
+  {
+   "po": "PO732292-V2",
+   "date": "2025-11-14",
+   "vendor": "P17 SOLUTIONS LLC",
+   "agency": "Department of Public Works",
+   "amount": "99950.00",
+   "contract": "N/A",
+   "kind": "none"
+  },
+  {
+   "po": "PO733944",
+   "date": "2025-11-17",
+   "vendor": "MDM OFFICE SYSTEMS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99000.00",
+   "contract": "BPA-26-0002",
+   "kind": "number"
+  },
+  {
+   "po": "PO734501",
+   "date": "2025-11-25",
+   "vendor": "THE TRIAGE GROUP  LLC",
+   "agency": null,
+   "amount": "99000.00",
+   "contract": "C19194-V2",
+   "kind": "number"
+  },
+  {
+   "po": "PO735177",
+   "date": "2025-12-10",
+   "vendor": "BLUEBAY OFFICE INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99944.00",
+   "contract": "BPA-25-0013",
+   "kind": "number"
+  },
+  {
+   "po": "PO735451",
+   "date": "2025-12-17",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agency": "Department of Youth Rehabilitation Services",
+   "amount": "99998.20",
+   "contract": "N/A",
+   "kind": "none"
+  }
+ ],
+ "reproduce": "python3 scripts/dc_100k_line.py"
+}
