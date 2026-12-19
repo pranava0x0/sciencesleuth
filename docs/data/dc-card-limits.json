@@ -4225,7 +4225,7 @@
   "Invoices or quotes showing whether each group was one requirement",
   "DCPS purchase-card reviews or exception approvals for these merchants",
   "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is",
-  "Receipts showing whether the card charges above $2,500 bought goods or services",
+  "Receipts showing whether the card charges above $2,500 bought goods or services, and whether any bought computers, which DCPS restricts on cards",
   "The signed OCP policy that raised citywide card limits (its plan lists the change; the effective date is not confirmed), and the scope of the DC Auditor's current card audit"
  ],
  "reproduce": "python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)"
