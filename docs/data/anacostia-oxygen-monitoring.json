@@ -1,0 +1,1466 @@
+{
+  "title": "When a noon observation misses low oxygen at Riverdale",
+  "site": {
+    "id": "USGS-01649500",
+    "name": "Northeast Branch Anacostia River at Riverdale, Maryland",
+    "latitude": 38.96025,
+    "longitude": -76.9259722222,
+    "position": "Upstream tributary, not the tidal Anacostia mainstem in Washington, DC"
+  },
+  "status": "Replicated descriptive monitoring test; not a new discovery of daily oxygen cycles",
+  "primary": [
+    {
+      "interval": "early",
+      "eligible_days": 1002,
+      "event_days": 20,
+      "event_years": 5,
+      "missed_days": 20,
+      "missed_fraction": 1.0,
+      "year_bootstrap_95": [
+        1.0,
+        1.0
+      ],
+      "minimum_passed": true,
+      "material_blind_spot_passed": true
+    },
+    {
+      "interval": "late",
+      "eligible_days": 976,
+      "event_days": 87,
+      "event_years": 5,
+      "missed_days": 75,
+      "missed_fraction": 0.8620689655172413,
+      "year_bootstrap_95": [
+        0.49295774647887325,
+        1.0
+      ],
+      "minimum_passed": true,
+      "material_blind_spot_passed": true
+    }
+  ],
+  "yearly": [
+    {
+      "interval": "early",
+      "year": 2008,
+      "eligible": 112,
+      "events": 1,
+      "missed": 1
+    },
+    {
+      "interval": "early",
+      "year": 2009,
+      "eligible": 113,
+      "events": 3,
+      "missed": 3
+    },
+    {
+      "interval": "early",
+      "year": 2010,
+      "eligible": 110,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "early",
+      "year": 2011,
+      "eligible": 113,
+      "events": 6,
+      "missed": 6
+    },
+    {
+      "interval": "early",
+      "year": 2012,
+      "eligible": 114,
+      "events": 7,
+      "missed": 7
+    },
+    {
+      "interval": "early",
+      "year": 2013,
+      "eligible": 109,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "early",
+      "year": 2014,
+      "eligible": 104,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "early",
+      "year": 2015,
+      "eligible": 112,
+      "events": 3,
+      "missed": 3
+    },
+    {
+      "interval": "early",
+      "year": 2016,
+      "eligible": 115,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "late",
+      "year": 2017,
+      "eligible": 110,
+      "events": 3,
+      "missed": 3
+    },
+    {
+      "interval": "late",
+      "year": 2018,
+      "eligible": 121,
+      "events": 1,
+      "missed": 1
+    },
+    {
+      "interval": "late",
+      "year": 2019,
+      "eligible": 110,
+      "events": 22,
+      "missed": 10
+    },
+    {
+      "interval": "late",
+      "year": 2020,
+      "eligible": 116,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "late",
+      "year": 2021,
+      "eligible": 117,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "late",
+      "year": 2022,
+      "eligible": 84,
+      "events": 0,
+      "missed": 0
+    },
+    {
+      "interval": "late",
+      "year": 2023,
+      "eligible": 102,
+      "events": 16,
+      "missed": 16
+    },
+    {
+      "interval": "late",
+      "year": 2024,
+      "eligible": 118,
+      "events": 45,
+      "missed": 45
+    },
+    {
+      "interval": "late",
+      "year": 2025,
+      "eligible": 98,
+      "events": 0,
+      "missed": 0
+    }
+  ],
+  "methods": {
+    "season": "June 1 through September 30, 2008\u20132025",
+    "exclusion_2026": "The frozen continuous Parquet file ends July 21, 2026 at 06:35 UTC. Summer 2026 is incomplete in this acquired file, despite the December 2026 research date.",
+    "early": "2008\u20132016",
+    "held_out": "2017\u20132025",
+    "observations": "Only USGS Approved, unqualified numeric readings; no interpolation.",
+    "hourly": "Median of at least 75% of the expected samples. Summer modal cadence by year: four/hour in 2008\u20132011 and twelve/hour from 2012 onward for oxygen.",
+    "day": "All 24 hourly oxygen bins must be available; temperature and discharge each need at least 18 hourly bins.",
+    "event": "At least two consecutive hourly medians strictly below 5 mg/L within one civil calendar day. This does not require every instantaneous reading to stay below 5 for two full hours.",
+    "simulated_observation": "Median of readings from 12:00 through 12:59 local civil time; all study dates use EDT (UTC\u22124). A miss means this median is at least 5 mg/L on an event day.",
+    "threshold": "5 mg/L is a descriptive analysis threshold, not a finding of a regulatory violation.",
+    "uncertainty": "Resample whole years within each interval, 10,000 replicates. The 100\u2013100% early empirical bootstrap interval is degenerate because every observed event was missed; it is not certainty about future monitoring.",
+    "gate": "At least 20 event days in at least three years in each interval; both intervals pass. No temperature/flow stratum reaches the separate preset ten-event minimum in both intervals."
+  },
+  "validation": {
+    "independent_grouping": "Python standard-library grouping/median independently reproduced all primary counts.",
+    "official_daily": {
+      "days": 1978,
+      "exact_matches": 1978,
+      "maximum_absolute_difference": 0.0,
+      "interpretation": "Empirical window reconciliation; does not change the primary civil EDT day/noon definition."
+    },
+    "official_event_confirmation": {
+      "days": 107,
+      "approved_daily_min_below5": 107
+    },
+    "API_check": {
+      "points": 2017,
+      "maximum_absolute_difference": 0.0
+    },
+    "equal_cadence": [
+      {
+        "interval": "early",
+        "eligible_days": 996,
+        "event_days": 20,
+        "missed_days": 20
+      },
+      {
+        "interval": "late",
+        "eligible_days": 976,
+        "event_days": 88,
+        "missed_days": 75
+      }
+    ],
+    "parent_raw_recomputation": {
+      "source_sha256": "2fb25791c6eb96fc32b0752c196b0267b2ae118d87196154136f01b1c31ed375",
+      "result": {
+        "early": {
+          "eligible": 1002,
+          "events": 20,
+          "misses": 20
+        },
+        "late": {
+          "eligible": 976,
+          "events": 87,
+          "misses": 75
+        }
+      },
+      "event_date_match": true,
+      "same_raw_data": true
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "interval": "early",
+      "eligible_days": 1002,
+      "thresholds": {
+        "4": {
+          "events": 2,
+          "missed": 2,
+          "missed_fraction": 1.0
+        },
+        "5": {
+          "events": 20,
+          "missed": 20,
+          "missed_fraction": 1.0
+        },
+        "6": {
+          "events": 198,
+          "missed": 197,
+          "missed_fraction": 0.9949494949494949
+        }
+      }
+    },
+    {
+      "interval": "late",
+      "eligible_days": 976,
+      "thresholds": {
+        "4": {
+          "events": 28,
+          "missed": 20,
+          "missed_fraction": 0.7142857142857143
+        },
+        "5": {
+          "events": 87,
+          "missed": 75,
+          "missed_fraction": 0.8620689655172413
+        },
+        "6": {
+          "events": 186,
+          "missed": 163,
+          "missed_fraction": 0.8763440860215054
+        }
+      }
+    }
+  ],
+  "sensitivity_timing": [
+    {
+      "threshold_mg_l": 5,
+      "hour": 10,
+      "required_hours": 24,
+      "results": [
+        {
+          "interval": "early",
+          "eligible_days": 1002,
+          "event_days": 20,
+          "event_years": 5,
+          "missed_days": 19,
+          "missed_fraction": 0.95,
+          "year_bootstrap_95": [
+            0.8666666666666667,
+            1.0
+          ],
+          "minimum_passed": true,
+          "material_blind_spot_passed": true
+        },
+        {
+          "interval": "late",
+          "eligible_days": 976,
+          "event_days": 87,
+          "event_years": 5,
+          "missed_days": 74,
+          "missed_fraction": 0.8505747126436781,
+          "year_bootstrap_95": [
+            0.4507042253521127,
+            1.0
+          ],
+          "minimum_passed": true,
+          "material_blind_spot_passed": true
+        }
+      ]
+    },
+    {
+      "threshold_mg_l": 5,
+      "hour": 14,
+      "required_hours": 24,
+      "results": [
+        {
+          "interval": "early",
+          "eligible_days": 1002,
+          "event_days": 20,
+          "event_years": 5,
+          "missed_days": 20,
+          "missed_fraction": 1.0,
+          "year_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "minimum_passed": true,
+          "material_blind_spot_passed": true
+        },
+        {
+          "interval": "late",
+          "eligible_days": 976,
+          "event_days": 87,
+          "event_years": 5,
+          "missed_days": 76,
+          "missed_fraction": 0.8735632183908046,
+          "year_bootstrap_95": [
+            0.5352112676056338,
+            1.0
+          ],
+          "minimum_passed": true,
+          "material_blind_spot_passed": true
+        }
+      ]
+    },
+    {
+      "threshold_mg_l": 5,
+      "hour": 12,
+      "required_hours": 22,
+      "results": [
+        {
+          "interval": "early",
+          "eligible_days": 1055,
+          "event_days": 21,
+          "event_years": 5,
+          "missed_days": 21,
+          "missed_fraction": 1.0,
+          "year_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "minimum_passed": true,
+          "material_blind_spot_passed": true
+        },
+        {
+          "interval": "late",
+          "eligible_days": 999,
+          "event_days": 88,
+          "event_years": 5,
+          "missed_days": 76,
+          "missed_fraction": 0.8636363636363636,
+          "year_bootstrap_95": [
+            0.49295774647887325,
+            1.0
+          ],
+          "minimum_passed": true,
+          "material_blind_spot_passed": true
+        }
+      ]
+    },
+    {
+      "threshold_mg_l": 2,
+      "hour": 12,
+      "required_hours": 24,
+      "results": [
+        {
+          "interval": "early",
+          "eligible_days": 1002,
+          "event_days": 0,
+          "event_years": 0,
+          "missed_days": 0,
+          "missed_fraction": null,
+          "year_bootstrap_95": [
+            null,
+            null
+          ],
+          "minimum_passed": false,
+          "material_blind_spot_passed": false
+        },
+        {
+          "interval": "late",
+          "eligible_days": 976,
+          "event_days": 7,
+          "event_years": 1,
+          "missed_days": 6,
+          "missed_fraction": 0.8571428571428571,
+          "year_bootstrap_95": [
+            0.8571428571428571,
+            0.8571428571428571
+          ],
+          "minimum_passed": false,
+          "material_blind_spot_passed": false
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "This compares observations on the same days. It does not estimate the tunnel effect, an adjusted ecological trend, or the prevalence of low oxygen on all days.",
+    "No temperature/discharge stratum meets the frozen event-count requirement in both periods. The increase in raw counts must not be described as controlled worsening.",
+    "USGS metadata lists suppression below 3.5 mg/L from October 2016 to November 2018, changed to below zero afterward; a suppression threshold above 18 mg/L is also listed. Complete-case selection can omit days with extremes.",
+    "USGS station history describes a January 2012 gage-location change. Detailed sensor-replacement history is unresolved.",
+    "The simulated hourly observation is not an actual grab sample. Native longest continuous below-threshold runs are shorter than two hours on 15 of the 107 selected days.",
+    "The official daily minimum uses an empirically reconciled fixed-EST, inclusive-endpoint window; the primary monitoring calculation intentionally uses civil EDT days and noon.",
+    "Thresholds 4 and 6 mg/L and equal 15-minute subsampling were specified after the primary results as descriptive validation checks.",
+    "These are multiple representations of the same USGS sensor record, not independent instruments."
+  ],
+  "novelty": {
+    "prior_work": "Kevin Mei, Diurnal variations in urban stream chemistry, University of Maryland GEOL394 thesis, April 26, 2018, already describes diel oxygen behavior at this station.",
+    "source": "https://www.geol.umd.edu/undergraduate/paper/mei.pdf",
+    "scope": "The result here quantifies the monitoring consequence over eighteen summers. The literature check is bounded and does not establish priority."
+  },
+  "sources": [
+    {
+      "file": "daily-official.parquet",
+      "url": "https://api.waterdata.usgs.gov/stac-files/daily/USGS-01649500/USGS-01649500.parquet",
+      "bytes": 604412,
+      "sha256": "4a62aaf5ed29ecb3d6c509a421f49e870f371b6e59db52f6beff15b065bb0210"
+    },
+    {
+      "file": "mei-diurnal-study.pdf",
+      "url": "https://www.geol.umd.edu/undergraduate/paper/mei.pdf",
+      "bytes": 3441300,
+      "sha256": "40b7a75caaec95d4e43feef56adb09e7785e96aff84cbaec930d6ec5b0771845"
+    },
+    {
+      "file": "tunnel-opening.html",
+      "url": "https://www.dcwater.com/whats-going-on/news/dc-water-delivers-cleaner-anacostia-river-opening-first-leg-massive-tunnel",
+      "bytes": 162611,
+      "sha256": "dc660f0af5bc6a2742a89ba88b61c46ebd6fcf79c868519ba2188e5979aececa"
+    },
+    {
+      "file": "usgs-stac-documentation.html",
+      "url": "https://api.waterdata.usgs.gov/docs/stac/",
+      "bytes": 73688,
+      "sha256": "3d5a5909cf25c8a41686e2f64a7342867e8f76257d6e7cddf306fc98b99d6d44"
+    },
+    {
+      "file": "continuous-probe-2024.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01649500&parameter_code=00300&time=2024-06-01T00%3A00%3A00Z%2F2024-06-08T00%3A00%3A00Z&limit=10000",
+      "bytes": 984117,
+      "sha256": "2ff26b51547265681fced7faf6677e3c3dba022869d84f5201c08d101eb345c0"
+    },
+    {
+      "file": "oxygen-metadata.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/time-series-metadata/items?f=json&monitoring_location_id=USGS-01649500&parameter_code=00300&limit=100",
+      "bytes": 5429,
+      "sha256": "d77bc750dc9411842f2cef3c86a7952f3328e0481044d995e66ba82ed32c569c"
+    },
+    {
+      "file": "rawdata/raw/new/environment/anacostia/01649500.parquet",
+      "url": "https://api.waterdata.usgs.gov/stac-files/continuous/USGS-01649500/USGS-01649500.parquet",
+      "bytes": 34961493,
+      "sha256": "2fb25791c6eb96fc32b0752c196b0267b2ae118d87196154136f01b1c31ed375",
+      "note": "Previously acquired frozen file; do not silently replace."
+    }
+  ],
+  "source_pages": [
+    "https://waterdata.usgs.gov/monitoring-location/USGS-01649500/",
+    "https://waterdata.usgs.gov/nwis/annual/?format=sites_selection_links&referred_module=sw&site_no=01649500",
+    "https://www.usgs.gov/centers/md-de-dc-water/news/flow-usgs-md-de-dc-water-science-center-newsletter-summer-2023"
+  ],
+  "evidence_files": {
+    "raw_directory": "rawdata/raw/new/environment/anacostia-longterm",
+    "primary": "result.json",
+    "validation": "validation-result.json",
+    "events": "native-event-validation.csv",
+    "daily": "daily.csv",
+    "hourly": "hourly.csv",
+    "clock_plot": "docs/assets/anacostia-oxygen-monitoring.png"
+  },
+  "scripts": [
+    "scripts/environment_oxygen_parent_verify.py",
+    "scripts/environment_oxygen_site_figure.py",
+    "scripts/environment_anacostia_longterm_fetch.py",
+    "scripts/environment_anacostia_longterm.py",
+    "scripts/environment_anacostia_longterm_validate.py",
+    "scripts/environment_anacostia_longterm_plot.py",
+    "scripts/environment_anacostia_longterm_package.py"
+  ],
+  "plan_sha256": "b9d7f13b82f8d9a5387ade99c6fa1dfc968ace4500551e1b8f16d5571bd3477b",
+  "events": [
+    {
+      "date": "2008-08-05",
+      "interval": "early",
+      "noon": 7.7,
+      "raw_min": 4.5,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 135.0
+    },
+    {
+      "date": "2009-07-28",
+      "interval": "early",
+      "noon": 7.35,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 90.0
+    },
+    {
+      "date": "2009-08-12",
+      "interval": "early",
+      "noon": 8.7,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 225.0
+    },
+    {
+      "date": "2009-08-21",
+      "interval": "early",
+      "noon": 7.55,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 450.0
+    },
+    {
+      "date": "2011-06-01",
+      "interval": "early",
+      "noon": 9.2,
+      "raw_min": 3.8,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 165.0
+    },
+    {
+      "date": "2011-06-02",
+      "interval": "early",
+      "noon": 7.55,
+      "raw_min": 3.6,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 510.0
+    },
+    {
+      "date": "2011-06-10",
+      "interval": "early",
+      "noon": 5.6,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 255.0
+    },
+    {
+      "date": "2011-06-11",
+      "interval": "early",
+      "noon": 6.800000000000001,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 2,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 75.0
+    },
+    {
+      "date": "2011-06-12",
+      "interval": "early",
+      "noon": 7.35,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 525.0
+    },
+    {
+      "date": "2011-06-13",
+      "interval": "early",
+      "noon": 8.4,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 15.0,
+      "native_longest_low_first_to_last_minutes": 450.0
+    },
+    {
+      "date": "2012-07-01",
+      "interval": "early",
+      "noon": 7.0,
+      "raw_min": 2.3,
+      "max_consecutive_low_hourly_bins": 10,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 260.0
+    },
+    {
+      "date": "2012-07-02",
+      "interval": "early",
+      "noon": 7.2,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 190.0
+    },
+    {
+      "date": "2012-07-07",
+      "interval": "early",
+      "noon": 9.15,
+      "raw_min": 4.8,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 165.0
+    },
+    {
+      "date": "2012-07-08",
+      "interval": "early",
+      "noon": 9.45,
+      "raw_min": 4.7,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 140.0
+    },
+    {
+      "date": "2012-07-18",
+      "interval": "early",
+      "noon": 8.7,
+      "raw_min": 3.5,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 125.0
+    },
+    {
+      "date": "2012-08-02",
+      "interval": "early",
+      "noon": 8.55,
+      "raw_min": 4.3,
+      "max_consecutive_low_hourly_bins": 2,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 85.0
+    },
+    {
+      "date": "2012-08-03",
+      "interval": "early",
+      "noon": 6.8,
+      "raw_min": 4.0,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 495.0
+    },
+    {
+      "date": "2015-09-10",
+      "interval": "early",
+      "noon": 8.0,
+      "raw_min": 2.0,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 270.0
+    },
+    {
+      "date": "2015-09-11",
+      "interval": "early",
+      "noon": 8.3,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 505.0
+    },
+    {
+      "date": "2015-09-12",
+      "interval": "early",
+      "noon": 6.6,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 145.0
+    },
+    {
+      "date": "2017-07-14",
+      "interval": "late",
+      "noon": 10.4,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 145.0
+    },
+    {
+      "date": "2017-07-15",
+      "interval": "late",
+      "noon": 7.6,
+      "raw_min": 4.3,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 260.0
+    },
+    {
+      "date": "2017-07-22",
+      "interval": "late",
+      "noon": 9.1,
+      "raw_min": 4.8,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 50.0
+    },
+    {
+      "date": "2018-07-21",
+      "interval": "late",
+      "noon": 7.0,
+      "raw_min": 4.5,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 250.0
+    },
+    {
+      "date": "2019-07-09",
+      "interval": "late",
+      "noon": 2.6,
+      "raw_min": 1.4,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 460.0
+    },
+    {
+      "date": "2019-07-10",
+      "interval": "late",
+      "noon": 2.9,
+      "raw_min": 0.3,
+      "max_consecutive_low_hourly_bins": 15,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 915.0
+    },
+    {
+      "date": "2019-07-11",
+      "interval": "late",
+      "noon": 4.1,
+      "raw_min": 0.2,
+      "max_consecutive_low_hourly_bins": 16,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 970.0
+    },
+    {
+      "date": "2019-07-12",
+      "interval": "late",
+      "noon": 3.2,
+      "raw_min": 1.5,
+      "max_consecutive_low_hourly_bins": 13,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 430.0
+    },
+    {
+      "date": "2019-07-13",
+      "interval": "late",
+      "noon": 2.6500000000000004,
+      "raw_min": 0.3,
+      "max_consecutive_low_hourly_bins": 15,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 900.0
+    },
+    {
+      "date": "2019-07-14",
+      "interval": "late",
+      "noon": 3.6,
+      "raw_min": 0.3,
+      "max_consecutive_low_hourly_bins": 24,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 1435.0
+    },
+    {
+      "date": "2019-07-15",
+      "interval": "late",
+      "noon": 5.0,
+      "raw_min": 0.8,
+      "max_consecutive_low_hourly_bins": 12,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 745.0
+    },
+    {
+      "date": "2019-07-16",
+      "interval": "late",
+      "noon": 6.7,
+      "raw_min": 0.7,
+      "max_consecutive_low_hourly_bins": 11,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 670.0
+    },
+    {
+      "date": "2019-07-17",
+      "interval": "late",
+      "noon": 2.2,
+      "raw_min": 1.7,
+      "max_consecutive_low_hourly_bins": 13,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 430.0
+    },
+    {
+      "date": "2019-07-18",
+      "interval": "late",
+      "noon": 5.45,
+      "raw_min": 3.0,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 180.0
+    },
+    {
+      "date": "2019-07-19",
+      "interval": "late",
+      "noon": 1.4,
+      "raw_min": 0.5,
+      "max_consecutive_low_hourly_bins": 18,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 1010.0
+    },
+    {
+      "date": "2019-07-20",
+      "interval": "late",
+      "noon": 2.9,
+      "raw_min": 2.5,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 450.0
+    },
+    {
+      "date": "2019-07-21",
+      "interval": "late",
+      "noon": 4.1,
+      "raw_min": 3.7,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 405.0
+    },
+    {
+      "date": "2019-07-23",
+      "interval": "late",
+      "noon": 5.3,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 2,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 55.0
+    },
+    {
+      "date": "2019-07-29",
+      "interval": "late",
+      "noon": 5.6,
+      "raw_min": 3.2,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 260.0
+    },
+    {
+      "date": "2019-07-30",
+      "interval": "late",
+      "noon": 4.6,
+      "raw_min": 3.3,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 145.0
+    },
+    {
+      "date": "2019-07-31",
+      "interval": "late",
+      "noon": 7.9,
+      "raw_min": 4.3,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 440.0
+    },
+    {
+      "date": "2019-08-01",
+      "interval": "late",
+      "noon": 5.75,
+      "raw_min": 4.7,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 220.0
+    },
+    {
+      "date": "2019-08-02",
+      "interval": "late",
+      "noon": 5.9,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 375.0
+    },
+    {
+      "date": "2019-08-03",
+      "interval": "late",
+      "noon": 6.05,
+      "raw_min": 2.9,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 245.0
+    },
+    {
+      "date": "2019-08-04",
+      "interval": "late",
+      "noon": 5.9,
+      "raw_min": 2.9,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 330.0
+    },
+    {
+      "date": "2019-08-05",
+      "interval": "late",
+      "noon": 4.5,
+      "raw_min": 3.1,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 555.0
+    },
+    {
+      "date": "2023-06-16",
+      "interval": "late",
+      "noon": 8.2,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 115.0
+    },
+    {
+      "date": "2023-06-17",
+      "interval": "late",
+      "noon": 9.6,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 215.0
+    },
+    {
+      "date": "2023-06-18",
+      "interval": "late",
+      "noon": 9.35,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 100.0
+    },
+    {
+      "date": "2023-06-19",
+      "interval": "late",
+      "noon": 8.75,
+      "raw_min": 3.8,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 340.0
+    },
+    {
+      "date": "2023-06-20",
+      "interval": "late",
+      "noon": 8.6,
+      "raw_min": 2.9,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 455.0
+    },
+    {
+      "date": "2023-06-21",
+      "interval": "late",
+      "noon": 6.7,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 2,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 85.0
+    },
+    {
+      "date": "2023-06-26",
+      "interval": "late",
+      "noon": 5.9,
+      "raw_min": 3.2,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 315.0
+    },
+    {
+      "date": "2023-06-27",
+      "interval": "late",
+      "noon": 5.85,
+      "raw_min": 3.6,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 95.0
+    },
+    {
+      "date": "2023-07-06",
+      "interval": "late",
+      "noon": 7.8,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 85.0
+    },
+    {
+      "date": "2023-07-14",
+      "interval": "late",
+      "noon": 13.6,
+      "raw_min": 3.4,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 185.0
+    },
+    {
+      "date": "2023-08-26",
+      "interval": "late",
+      "noon": 6.05,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 175.0
+    },
+    {
+      "date": "2023-08-27",
+      "interval": "late",
+      "noon": 8.3,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 215.0
+    },
+    {
+      "date": "2023-09-05",
+      "interval": "late",
+      "noon": 9.25,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 70.0
+    },
+    {
+      "date": "2023-09-06",
+      "interval": "late",
+      "noon": 8.649999999999999,
+      "raw_min": 4.5,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 115.0
+    },
+    {
+      "date": "2023-09-07",
+      "interval": "late",
+      "noon": 8.350000000000001,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 175.0
+    },
+    {
+      "date": "2023-09-08",
+      "interval": "late",
+      "noon": 7.75,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 210.0
+    },
+    {
+      "date": "2024-06-01",
+      "interval": "late",
+      "noon": 7.85,
+      "raw_min": 4.0,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 155.0
+    },
+    {
+      "date": "2024-06-02",
+      "interval": "late",
+      "noon": 10.55,
+      "raw_min": 3.3,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 495.0
+    },
+    {
+      "date": "2024-06-03",
+      "interval": "late",
+      "noon": 10.15,
+      "raw_min": 2.7,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 540.0
+    },
+    {
+      "date": "2024-06-04",
+      "interval": "late",
+      "noon": 9.65,
+      "raw_min": 2.7,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 145.0
+    },
+    {
+      "date": "2024-06-05",
+      "interval": "late",
+      "noon": 9.4,
+      "raw_min": 2.4,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 520.0
+    },
+    {
+      "date": "2024-06-08",
+      "interval": "late",
+      "noon": 11.65,
+      "raw_min": 2.7,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 165.0
+    },
+    {
+      "date": "2024-06-09",
+      "interval": "late",
+      "noon": 11.4,
+      "raw_min": 2.2,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 525.0
+    },
+    {
+      "date": "2024-06-11",
+      "interval": "late",
+      "noon": 10.75,
+      "raw_min": 2.5,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 535.0
+    },
+    {
+      "date": "2024-06-12",
+      "interval": "late",
+      "noon": 9.5,
+      "raw_min": 3.2,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 555.0
+    },
+    {
+      "date": "2024-06-13",
+      "interval": "late",
+      "noon": 10.05,
+      "raw_min": 2.9,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 525.0
+    },
+    {
+      "date": "2024-06-19",
+      "interval": "late",
+      "noon": 9.55,
+      "raw_min": 4.3,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 285.0
+    },
+    {
+      "date": "2024-06-20",
+      "interval": "late",
+      "noon": 9.35,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 390.0
+    },
+    {
+      "date": "2024-06-21",
+      "interval": "late",
+      "noon": 9.75,
+      "raw_min": 4.7,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 260.0
+    },
+    {
+      "date": "2024-06-22",
+      "interval": "late",
+      "noon": 9.9,
+      "raw_min": 4.1,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 440.0
+    },
+    {
+      "date": "2024-06-23",
+      "interval": "late",
+      "noon": 10.25,
+      "raw_min": 3.5,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 455.0
+    },
+    {
+      "date": "2024-06-24",
+      "interval": "late",
+      "noon": 10.15,
+      "raw_min": 4.0,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 275.0
+    },
+    {
+      "date": "2024-06-25",
+      "interval": "late",
+      "noon": 10.05,
+      "raw_min": 3.7,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 435.0
+    },
+    {
+      "date": "2024-06-26",
+      "interval": "late",
+      "noon": 10.1,
+      "raw_min": 3.5,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 490.0
+    },
+    {
+      "date": "2024-07-07",
+      "interval": "late",
+      "noon": 10.4,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 315.0
+    },
+    {
+      "date": "2024-07-08",
+      "interval": "late",
+      "noon": 11.4,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 270.0
+    },
+    {
+      "date": "2024-07-09",
+      "interval": "late",
+      "noon": 10.2,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 150.0
+    },
+    {
+      "date": "2024-07-10",
+      "interval": "late",
+      "noon": 10.85,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 405.0
+    },
+    {
+      "date": "2024-07-11",
+      "interval": "late",
+      "noon": 10.7,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 340.0
+    },
+    {
+      "date": "2024-07-12",
+      "interval": "late",
+      "noon": 8.5,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 140.0
+    },
+    {
+      "date": "2024-07-15",
+      "interval": "late",
+      "noon": 10.75,
+      "raw_min": 4.1,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 225.0
+    },
+    {
+      "date": "2024-07-16",
+      "interval": "late",
+      "noon": 11.65,
+      "raw_min": 3.9,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 440.0
+    },
+    {
+      "date": "2024-07-17",
+      "interval": "late",
+      "noon": 11.15,
+      "raw_min": 4.0,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 440.0
+    },
+    {
+      "date": "2024-07-18",
+      "interval": "late",
+      "noon": 8.649999999999999,
+      "raw_min": 3.7,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 460.0
+    },
+    {
+      "date": "2024-07-19",
+      "interval": "late",
+      "noon": 10.1,
+      "raw_min": 3.9,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 490.0
+    },
+    {
+      "date": "2024-07-20",
+      "interval": "late",
+      "noon": 10.95,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 300.0
+    },
+    {
+      "date": "2024-07-21",
+      "interval": "late",
+      "noon": 10.75,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 2,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 100.0
+    },
+    {
+      "date": "2024-07-22",
+      "interval": "late",
+      "noon": 9.3,
+      "raw_min": 4.5,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 185.0
+    },
+    {
+      "date": "2024-07-25",
+      "interval": "late",
+      "noon": 9.45,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 225.0
+    },
+    {
+      "date": "2024-07-26",
+      "interval": "late",
+      "noon": 11.8,
+      "raw_min": 4.6,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 110.0
+    },
+    {
+      "date": "2024-07-29",
+      "interval": "late",
+      "noon": 12.6,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 190.0
+    },
+    {
+      "date": "2024-07-30",
+      "interval": "late",
+      "noon": 11.9,
+      "raw_min": 3.8,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 485.0
+    },
+    {
+      "date": "2024-08-02",
+      "interval": "late",
+      "noon": 9.3,
+      "raw_min": 3.8,
+      "max_consecutive_low_hourly_bins": 3,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 170.0
+    },
+    {
+      "date": "2024-08-03",
+      "interval": "late",
+      "noon": 9.75,
+      "raw_min": 3.1,
+      "max_consecutive_low_hourly_bins": 4,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 230.0
+    },
+    {
+      "date": "2024-08-06",
+      "interval": "late",
+      "noon": 11.05,
+      "raw_min": 4.1,
+      "max_consecutive_low_hourly_bins": 6,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 370.0
+    },
+    {
+      "date": "2024-08-07",
+      "interval": "late",
+      "noon": 9.0,
+      "raw_min": 3.5,
+      "max_consecutive_low_hourly_bins": 9,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 565.0
+    },
+    {
+      "date": "2024-08-29",
+      "interval": "late",
+      "noon": 9.7,
+      "raw_min": 4.2,
+      "max_consecutive_low_hourly_bins": 7,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 410.0
+    },
+    {
+      "date": "2024-09-13",
+      "interval": "late",
+      "noon": 9.6,
+      "raw_min": 4.5,
+      "max_consecutive_low_hourly_bins": 5,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 255.0
+    },
+    {
+      "date": "2024-09-16",
+      "interval": "late",
+      "noon": 10.5,
+      "raw_min": 4.4,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 485.0
+    },
+    {
+      "date": "2024-09-17",
+      "interval": "late",
+      "noon": 10.2,
+      "raw_min": 3.9,
+      "max_consecutive_low_hourly_bins": 8,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 495.0
+    },
+    {
+      "date": "2024-09-22",
+      "interval": "late",
+      "noon": 7.8,
+      "raw_min": 4.7,
+      "max_consecutive_low_hourly_bins": 2,
+      "native_cadence_minutes": 5.0,
+      "native_longest_low_first_to_last_minutes": 45.0
+    }
+  ]
+}
