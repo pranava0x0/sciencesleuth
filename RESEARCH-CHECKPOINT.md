@@ -116,8 +116,9 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   entries all exist with matching titles; 6 dates differ from the document
   (five OIG catalog dates off by one or two days, one Auditor WordPress date
   off by ten months). Cite document dates, not catalog dates.
-  Four of the five OIG dates are exactly one day early; `parse_oig` keeps the
-  date part of the listing's datetime attribute, which may be UTC (unconfirmed).
+  Four of the five OIG dates are exactly one day early. The OIG listing
+  itself shows the earlier date (Child Care Subsidy Voucher inspection listed
+  02/07/2021, letter dated February 8, 2021), so `parse_oig` is not the cause.
   The records search now labels these as listing dates.
   A second sample of 30 OIG entries: 17 same day, 11 one day early (10 of
   them from 2013 to 2021), 2 later; every entry from 2024 on matches.
@@ -133,6 +134,10 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
     `data/evidence/dc-vendors/profiles.json`.
   - Purchase-order layer repeats every DYRS order with a blank agency (660
     rows, $118.2m twice). The published builds keep one row per PO number.
+  - Carried-page fixes: the year-end page no longer credits the OIG with the
+    delivery-date test (it is our next step); the $100,000 page says "over
+    $10,000 and up to $100,000", drops every status starting "Cancel", and
+    notes that several same-vendor groups are plainly separate purchases.
   - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
     the Public Works committee's FY27 budget report do not give it.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).

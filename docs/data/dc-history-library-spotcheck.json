@@ -236,7 +236,7 @@
       "note": "Page: Thursday, September 7, 2017"
     }
   ],
-  "possible_cause": "In four of the five OIG mismatches the catalog date is exactly one day before the letter date. scripts/dc_history_acquire.py (parse_oig) takes the first ten characters of the listing's <time datetime> attribute; if that attribute is a UTC timestamp, the date can shift by a day. Not confirmed: the listing HTML was not reread here.",
+  "possible_cause": "Checked 2026-12-19: the OIG listing itself shows the earlier date. The inspections and evaluations list (page 2) shows 'Inspection of the Child Care Subsidy Voucher Program' as 02/07/2021, the date in our catalog, while the report is dated February 8, 2021. So the parser copies the listing correctly and the one-day gap comes from the OIG site. Several of the early listing dates fall on a Sunday (2013-02-03, 2014-12-28, 2016-03-13, 2021-02-07), which fits a date stored one day early on the site, but that is our reading, not something the OIG states.",
   "oig_date_sample": {
     "method": "30 more random OIG entries (seed 7); the date printed on each document (cover or transmittal letter) was compared with the catalog date.",
     "results": {
@@ -488,5 +488,12 @@
         "note": "Cover and transmittal letter February 28, 2013"
       }
     ]
+  },
+  "parser_ruled_out": {
+    "checked_on": "2026-12-19",
+    "listing_url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=1",
+    "listed_date": "02/07/2021",
+    "document_date": "2021-02-08",
+    "catalog_date": "2021-02-07"
   }
 }
