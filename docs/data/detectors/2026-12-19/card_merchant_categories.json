@@ -1,0 +1,104 @@
+{
+ "name": "card_merchant_categories",
+ "category": "Personal or blocked merchant categories",
+ "question": "How much did DC cards spend in merchant categories auditors watch?",
+ "run_date": "2026-12-19",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "words": [
+   "LIQUOR",
+   "BAR LOUNGE",
+   "JEWELRY",
+   "BEAUTY",
+   "GOLF",
+   "GIFT CARD",
+   "CRUISE",
+   "TIMESHARE"
+  ],
+  "flag_total": 10000
+ },
+ "inputs": {
+  "by_category": {
+   "retrieved": "2026-12-19",
+   "capture": "Copied from data/evidence/dc-card-outliers/merchant-categories.json (by_category), which was read in a browser and transcribed. 2022-2025 positive charges whose merchant category matches personal-goods keywords (liquor, bars, jewelry, money transfer, betting, casino, cigar, gift, pawn, massage, tobacco, beauty, golf, timeshare, cruise, stored value, quasi cash), grouped by MCC_DESCRIPTION",
+   "query": "card_merchant_categories/by_category"
+  }
+ },
+ "queries": {
+  "by_category": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+%28MCC_DESCRIPTION+LIKE+%27%25LIQUOR%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25BAR+LOUNGE%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25JEWELRY%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25BEAUTY%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25GOLF%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25GIFT+CARD%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25CRUISE%25%27+OR+MCC_DESCRIPTION+LIKE+%27%25TIMESHARE%25%27%29&returnGeometry=false&groupByFieldsForStatistics=MCC_DESCRIPTION&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D"
+ },
+ "result": {
+  "summary": "325 charges in watched categories total $358,554.36; 4 categories reach $10,000.",
+  "total": 358554.36,
+  "categories": [
+   [
+    "GIFT CARD NOVELTY AND SOUVENIR SHOPS",
+    177,
+    181069.26
+   ],
+   [
+    "CLUBS-CNTRY MBRSHIP(ATHLET REC SPRTS PRIVATE GOLF",
+    103,
+    106195.9
+   ],
+   [
+    "BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS",
+    26,
+    35196.52
+   ],
+   [
+    "BARBER AND BEAUTY SHOPS",
+    9,
+    13040.33
+   ],
+   [
+    "HEALTH AND BEAUTY SPAS",
+    5,
+    8800.0
+   ],
+   [
+    "CLOCK JEWELRY WATCH AND SILVERWARE STORE",
+    1,
+    4926.0
+   ],
+   [
+    "CRUISE LINES",
+    1,
+    4772.43
+   ],
+   [
+    "TIMESHARES",
+    1,
+    3061.6
+   ],
+   [
+    "PACKAGE STORES BEER WINE LIQUOR",
+    2,
+    1492.32
+   ]
+  ],
+  "flags": [
+   {
+    "category": "GIFT CARD NOVELTY AND SOUVENIR SHOPS",
+    "charges": 177,
+    "total": 181069.26
+   },
+   {
+    "category": "CLUBS-CNTRY MBRSHIP(ATHLET REC SPRTS PRIVATE GOLF",
+    "charges": 103,
+    "total": 106195.9
+   },
+   {
+    "category": "BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS",
+    "charges": 26,
+    "total": 35196.52
+   },
+   {
+    "category": "BARBER AND BEAUTY SHOPS",
+    "charges": 9,
+    "total": 13040.33
+   }
+  ]
+ }
+}
