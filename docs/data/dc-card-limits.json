@@ -3052,6 +3052,50 @@
   ],
   "documents_capture": "Read through a web reader on 2026-12-19; quotes are short excerpts."
  },
+ "boundtree_same_day": {
+  "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "retrieved": "2026-12-19",
+  "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed.",
+  "query": "VENDOR_NAME LIKE 'BOUND TREE%' AND TRANSACTION_AMOUNT > 0, 2022-2025, grouped by AGENCY and TRANSACTION_DATE, HAVING COUNT >= 2 AND SUM > 5000 AND MAX <= 5000",
+  "groups": [
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2023-08-08",
+    "charges": 5,
+    "total": 9352.04,
+    "largest": 4729.04
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2023-08-16",
+    "charges": 2,
+    "total": 9900.14,
+    "largest": 4992.0
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2023-10-24",
+    "charges": 3,
+    "total": 14909.48,
+    "largest": 4991.56
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2025-05-23",
+    "charges": 3,
+    "total": 8379.8,
+    "largest": 3919.9
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2025-12-23",
+    "charges": 3,
+    "total": 5484.45,
+    "largest": 4989.85
+   }
+  ],
+  "note": "The 2025-12-23 group falls after the late-October 2025 move to a $10,000 limit."
+ },
  "limit_shift": {
   "split_date": "2025-10-29",
   "split_reason": "OCP's FY2026 Performance Plan (section 5.6, page 12, https://oca.dc.gov/sites/default/files/dc/sites/oca/FY26%20Plan%20-%20OCP.pdf) lists raising the single-purchase threshold from $5,000 to $10,000 and the monthly cycle limit from $20,000 to $40,000. The 2025-10-29 effective date comes from an OCP oversight attachment cited in docs/data/dc-purchase-card-coverage.json; the signed policy has not been seen.",
