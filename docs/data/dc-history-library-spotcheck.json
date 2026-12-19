@@ -236,5 +236,257 @@
       "note": "Page: Thursday, September 7, 2017"
     }
   ],
-  "possible_cause": "In four of the five OIG mismatches the catalog date is exactly one day before the letter date. scripts/dc_history_acquire.py (parse_oig) takes the first ten characters of the listing's <time datetime> attribute; if that attribute is a UTC timestamp, the date can shift by a day. Not confirmed: the listing HTML was not reread here."
+  "possible_cause": "In four of the five OIG mismatches the catalog date is exactly one day before the letter date. scripts/dc_history_acquire.py (parse_oig) takes the first ten characters of the listing's <time datetime> attribute; if that attribute is a UTC timestamp, the date can shift by a day. Not confirmed: the listing HTML was not reread here.",
+  "oig_date_sample": {
+    "method": "30 more random OIG entries (seed 7); the date printed on each document (cover or transmittal letter) was compared with the catalog date.",
+    "results": {
+      "same day": 17,
+      "catalog one day early": 11,
+      "catalog one day late": 1,
+      "catalog two days late": 1
+    },
+    "pattern": "Ten of the eleven one-day-early dates are reports from 2013 to 2021; every entry from 2024 on matches. About a third of older OIG catalog dates may be a day early.",
+    "entries": [
+      {
+        "id": "dc-h-4fe98e7f36629fa8",
+        "catalog_date": "2018-09-26",
+        "document_date": "2018-09-26",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Transmittal letter dated September 26, 2018"
+      },
+      {
+        "id": "dc-h-3445849b4992b409",
+        "catalog_date": "2023-02-01",
+        "document_date": "2023-01-31",
+        "difference_days": -1,
+        "where": "letter",
+        "note": "Transmittal letter January 31, 2023; cover shows January 2023 only"
+      },
+      {
+        "id": "dc-h-b9944d9a3b147b16",
+        "catalog_date": "2016-03-30",
+        "document_date": "2016-03-31",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Transmittal letter March 31, 2016; cover shows March 2016 only"
+      },
+      {
+        "id": "dc-h-b0641018afdc82f5",
+        "catalog_date": "2025-11-26",
+        "document_date": "2025-11-26",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover: OIG No. 2026-ES-02, November 26, 2025 (WebFetch stored copy)"
+      },
+      {
+        "id": "dc-h-39cc4cc1c6c2868c",
+        "catalog_date": "2025-03-17",
+        "document_date": "2025-03-17",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "First page of investigative summary: March 17, 2025"
+      },
+      {
+        "id": "dc-h-7e57eb91c806fff1",
+        "catalog_date": "2013-05-02",
+        "document_date": "2013-05-03",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover and transmittal letter May 3, 2013; enclosed KPMG letter dated Jan 25, 2013"
+      },
+      {
+        "id": "dc-h-367309674ac8ab40",
+        "catalog_date": "2025-01-31",
+        "document_date": "2025-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 31, 2025"
+      },
+      {
+        "id": "dc-h-e1f6618e4487ec78",
+        "catalog_date": "2017-03-09",
+        "document_date": "2017-03-09",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Transmittal letter page header March 9, 2017; cover not in extracted text"
+      },
+      {
+        "id": "dc-h-4b41ea034ad08c48",
+        "catalog_date": "2025-05-06",
+        "document_date": "2025-05-06",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Revised report: transmittal memo May 6, 2025; cover reads December 31, 2024 (Rev.), original publication Dec 31, 2024 (WebFetch stored copy)"
+      },
+      {
+        "id": "dc-h-4bbb9be171cb6574",
+        "catalog_date": "2014-01-09",
+        "document_date": "2014-01-10",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover and transmittal letter January 10, 2014"
+      },
+      {
+        "id": "dc-h-1bafeba84eb6482c",
+        "catalog_date": "2021-08-31",
+        "document_date": "2021-08-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover: FY 2022 Audit and Inspection Plan, August 31, 2021; letter undated"
+      },
+      {
+        "id": "dc-h-08c9503a70cf3866",
+        "catalog_date": "2026-01-30",
+        "document_date": "2026-01-30",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 30, 2026"
+      },
+      {
+        "id": "dc-h-f20801316d1c7196",
+        "catalog_date": "2025-01-31",
+        "document_date": "2025-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 31, 2025"
+      },
+      {
+        "id": "dc-h-614967adf8b5f28b",
+        "catalog_date": "2014-12-28",
+        "document_date": "2014-12-29",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Letter to Mayor Gray dated December 29, 2014"
+      },
+      {
+        "id": "dc-h-d77bdcd557fb3716",
+        "catalog_date": "2015-05-04",
+        "document_date": "2015-05-04",
+        "difference_days": 0,
+        "where": "other",
+        "note": "Press release dated Monday, May 4, 2015"
+      },
+      {
+        "id": "dc-h-d9f9b916eb1e800e",
+        "catalog_date": "2025-03-21",
+        "document_date": "2025-03-21",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover March 21, 2025 (Rev.); transmittal memo 'March 21, 2025 (Revised April 3, 2025)' (WebFetch stored copy)"
+      },
+      {
+        "id": "dc-h-64bafcf94cbf8f4c",
+        "catalog_date": "2021-01-31",
+        "document_date": "2021-01-29",
+        "difference_days": -2,
+        "where": "letter",
+        "note": "Transmittal letter page header January 29, 2021; cover January 2021 only; file name prefixed 'replaced_'"
+      },
+      {
+        "id": "dc-h-eadbc1cdc26f4326",
+        "catalog_date": "2025-01-31",
+        "document_date": "2025-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 31, 2025; enclosed auditor letter Jan 3, 2025"
+      },
+      {
+        "id": "dc-h-cc304b2e16dfab0c",
+        "catalog_date": "2013-03-14",
+        "document_date": "2013-03-15",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Transmittal letter header March 15, 2013; cover March 2013 only"
+      },
+      {
+        "id": "dc-h-48e8f2b4633a0489",
+        "catalog_date": "2015-03-31",
+        "document_date": "2015-04-01",
+        "difference_days": 1,
+        "where": "other",
+        "note": "Running header on page 2: April 1, 2015; cover April 2015 only; no transmittal letter"
+      },
+      {
+        "id": "dc-h-c2c4037b39e33350",
+        "catalog_date": "2025-05-05",
+        "document_date": "2025-05-05",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Significant Activity Report first page: May 5, 2025"
+      },
+      {
+        "id": "dc-h-82de6280556cf1f7",
+        "catalog_date": "2013-02-03",
+        "document_date": "2013-02-04",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover OIG No. 13-1-05MA and transmittal letter February 4, 2013"
+      },
+      {
+        "id": "dc-h-b1c27e14e2aeab77",
+        "catalog_date": "2024-01-31",
+        "document_date": "2024-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal letter January 31, 2024; auditor opinion Jan 5, 2024"
+      },
+      {
+        "id": "dc-h-607588813a26f310",
+        "catalog_date": "2021-02-07",
+        "document_date": "2021-02-08",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Transmittal letter February 8, 2021; cover February 2021 only"
+      },
+      {
+        "id": "dc-h-041f49060c26d643",
+        "catalog_date": "2025-04-25",
+        "document_date": "2025-04-25",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo April 25, 2025"
+      },
+      {
+        "id": "dc-h-4ed462841b93b3b6",
+        "catalog_date": "2016-03-13",
+        "document_date": "2016-03-14",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Management implication report letter dated March 14, 2016"
+      },
+      {
+        "id": "dc-h-9e6ec8467f276711",
+        "catalog_date": "2025-11-19",
+        "document_date": "2025-11-19",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo November 19, 2025"
+      },
+      {
+        "id": "dc-h-f8868b510d5df822",
+        "catalog_date": "2021-02-22",
+        "document_date": "2021-02-23",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Management implication report letter dated February 23, 2021"
+      },
+      {
+        "id": "dc-h-d6340242444c4c09",
+        "catalog_date": "2026-01-26",
+        "document_date": "2026-01-26",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Memo header 'Date: January 26, 2026'"
+      },
+      {
+        "id": "dc-h-8b6f64bb4543aa6d",
+        "catalog_date": "2013-02-27",
+        "document_date": "2013-02-28",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover and transmittal letter February 28, 2013"
+      }
+    ]
+  }
 }
