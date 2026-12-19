@@ -1,0 +1,383 @@
+{
+"rule": "First orders only (no revision suffix), fiscal years 2023-2025. Columns: final-14-day orders, final-14-day cents, other-day orders, other-day cents. Kept: the 30 largest categories by each of the first three columns.",
+"columns": [
+"category",
+"final14_orders",
+"final14_cents",
+"rest_orders",
+"rest_cents"
+],
+"rows": [
+[
+"Administrative support, consulting services",
+20,
+352816901,
+359,
+4468325156
+],
+[
+"Air Conditioning, Heating, and Ventilating Equipment (HVAC) Manufacturing Services",
+15,
+431274380,
+93,
+2622892304
+],
+[
+"Arts Services (Cultural, Design, Visual, etc.)",
+142,
+227288256,
+1077,
+3639866409
+],
+[
+"Badges, security officer",
+20,
+473378968,
+31,
+2731449532
+],
+[
+"Bicycle share programs",
+3,
+638386700,
+7,
+1056937200
+],
+[
+"Billing collection services",
+1,
+275734132,
+10,
+1155665600
+],
+[
+"Books, All Types (Library, School, etc.)",
+2,
+3717780,
+196,
+1076079511
+],
+[
+"Bridge Engineering",
+7,
+1152315352,
+31,
+2080240588
+],
+[
+"Building construction services, non-residential",
+16,
+258795424,
+88,
+2503470353
+],
+[
+"Building Construction, Commercial and Institutional",
+13,
+295103987,
+213,
+38355098856
+],
+[
+"Catering services",
+2,
+550000,
+204,
+148332674
+],
+[
+"Construction Consulting",
+2,
+237677457,
+89,
+9369569202
+],
+[
+"Construction Equipment Maintenance and Repair (Not Otherwise Listed)",
+14,
+550121292,
+380,
+21717828165
+],
+[
+"Construction Management Services",
+29,
+2006255846,
+541,
+86671273316
+],
+[
+"Construction services, concrete (new construction)",
+4,
+602945768,
+20,
+13159387398
+],
+[
+"Consultant services, computer systems/networking",
+12,
+95988865,
+429,
+6115687506
+],
+[
+"Consulting services (not otherwise classified)",
+15,
+72231360,
+537,
+10680165055
+],
+[
+"Consulting services related to the implementation of software",
+93,
+757750946,
+1571,
+24038871118
+],
+[
+"Depositions and expert witness testimony (occ use only)",
+7,
+3473410,
+415,
+280619858
+],
+[
+"Design Build Services",
+5,
+234951798,
+47,
+9164388222
+],
+[
+"Economic Development, Domestic and Foreign",
+22,
+572513622,
+144,
+13053117409
+],
+[
+"Educational training consultant services",
+19,
+114994984,
+389,
+1800608059
+],
+[
+"Educational/training",
+16,
+141068890,
+546,
+3893980214
+],
+[
+"For Credit Classes, Seminars, Workshops, etc.",
+16,
+5890054,
+601,
+192416547
+],
+[
+"Grants, Community Service Programs",
+8,
+125088990,
+398,
+9763595117
+],
+[
+"Homelessness Prevention Services",
+6,
+369938690,
+79,
+19666484338
+],
+[
+"Human Services (Not Otherwise Classified)",
+11,
+304637806,
+275,
+8400942392
+],
+[
+"Labor, miscellaneous",
+15,
+119453465,
+417,
+4681720282
+],
+[
+"License, application software (microcomputer)",
+16,
+438734481,
+461,
+6052203687
+],
+[
+"Maintenance and license agreement services, microcomputer software",
+12,
+124457800,
+243,
+3149836579
+],
+[
+"Maintenance and Repair, Non-Residential Building",
+17,
+177634630,
+22,
+271207580
+],
+[
+"Maintenance and support, software, mainframe",
+4,
+11981088,
+353,
+6461042110
+],
+[
+"Maintenance Services, Building (Not Otherwise Classified)",
+51,
+403686612,
+401,
+6872855869
+],
+[
+"Mental Health Management Services, Including Operations, Facilities Maintenance, Nursing, Food Service, etc. 24/7",
+22,
+148400000,
+126,
+1992044913
+],
+[
+"Miscellaneous promotional items, imprinted",
+24,
+30746244,
+89,
+134518135
+],
+[
+"Office supplies, general (not otherwise classified)",
+16,
+97929036,
+209,
+266050203
+],
+[
+"Paint, pavement marking",
+1,
+200000000,
+16,
+970642082
+],
+[
+"Paving/Resurfacing, Highway and Road",
+1,
+400000000,
+28,
+10649144709
+],
+[
+"Personnel services, temporary",
+4,
+14943880,
+331,
+7207075668
+],
+[
+"Professional development",
+14,
+604610941,
+648,
+3429163976
+],
+[
+"Professional Services w/receipts (not 1099)",
+14,
+126158675,
+221,
+1101699770
+],
+[
+"Professional Services, Subcontractor and Contractor >25000",
+72,
+1177756336,
+1172,
+11746459566
+],
+[
+"Public relations services",
+13,
+44032942,
+121,
+654074154
+],
+[
+"Remove and reset existing street lights.",
+2,
+723000000,
+14,
+6299730927
+],
+[
+"Security guard services, buildings",
+15,
+732350389,
+88,
+4056794235
+],
+[
+"Site Work (Incl. Site Clean-Up)",
+2,
+359304200,
+19,
+7642374739
+],
+[
+"Software, microcomputer, subscriptions",
+13,
+185491031,
+178,
+3066972393
+],
+[
+"Student Activities Services",
+2,
+12748600,
+226,
+415400108
+],
+[
+"Subscriptions, software licensing, cloud based",
+48,
+554245297,
+665,
+8542361646
+],
+[
+"Supplies, school, various (not otherwise classified)",
+6,
+31306133,
+722,
+724815005
+],
+[
+"Testing services, educational",
+3,
+293192800,
+109,
+1211999390
+],
+[
+"Training, professional development",
+9,
+26893436,
+374,
+1204410994
+],
+[
+"Youth Care Services",
+14,
+240527319,
+124,
+3488343284
+]
+]
+}

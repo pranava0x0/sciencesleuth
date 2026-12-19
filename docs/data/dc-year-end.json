@@ -1,0 +1,3967 @@
+{
+ "retrieved": "2026-12-19",
+ "title": "Which DC agencies place the most purchase orders in the last two weeks of the fiscal year?",
+ "status": "New check of public records. No finding of improper spending.",
+ "sources": {
+  "purchase_orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "inspector_general_2022": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%20--%20FY%202022%20Procurement%20Risk%20Assessment.pdf",
+  "payments": "https://contracts.ocp.dc.gov/payments/search"
+ },
+ "inspector_general": {
+  "title": "Year-end spending and missing purchasing records",
+  "summary": "The 2022 risk assessment identifies weaknesses in year-end purchasing, retained documentation, coordination and receipt checks.",
+  "source_title": "FY 2022 Procurement Risk Assessment",
+  "url": "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%20--%20FY%202022%20Procurement%20Risk%20Assessment.pdf",
+  "source_page": 3,
+  "date": "2022-08-01",
+  "next_check": "Test September purchases against actual delivery dates, operational needs and competition records.",
+  "context": "This is a systemwide risk assessment, not a finding against a named vendor."
+ },
+ "population": {
+  "orders_fy2023_2025": 50482,
+  "first_orders": 36677,
+  "revised_orders": 13805
+ },
+ "baselines": {
+  "even_final14_share": 3.8,
+  "even_month_share": 8.3
+ },
+ "citywide": {
+  "all": {
+   "2023": {
+    "final14": {
+     "orders": 1666,
+     "cents": 42405281879,
+     "order_share": 8.6,
+     "dollar_share": 9.2
+    },
+    "september": {
+     "orders": 2902,
+     "cents": 64142459594,
+     "order_share": 15.0,
+     "dollar_share": 13.9
+    },
+    "august": {
+     "orders": 2571,
+     "cents": 68509091103,
+     "order_share": 13.3,
+     "dollar_share": 14.9
+    },
+    "orders": 19297,
+    "cents": 460208026494
+   },
+   "2024": {
+    "final14": {
+     "orders": 1199,
+     "cents": 28038431621,
+     "order_share": 7.3,
+     "dollar_share": 8.2
+    },
+    "september": {
+     "orders": 2192,
+     "cents": 53714654113,
+     "order_share": 13.3,
+     "dollar_share": 15.8
+    },
+    "august": {
+     "orders": 1635,
+     "cents": 46521889864,
+     "order_share": 9.9,
+     "dollar_share": 13.7
+    },
+    "orders": 16509,
+    "cents": 339989501847
+   },
+   "2025": {
+    "final14": {
+     "orders": 1063,
+     "cents": 36052306964,
+     "order_share": 7.2,
+     "dollar_share": 8.5
+    },
+    "september": {
+     "orders": 1793,
+     "cents": 62988233460,
+     "order_share": 12.2,
+     "dollar_share": 14.9
+    },
+    "august": {
+     "orders": 1212,
+     "cents": 23855823900,
+     "order_share": 8.3,
+     "dollar_share": 5.6
+    },
+    "orders": 14676,
+    "cents": 423622492503
+   },
+   "pooled": {
+    "orders": 50482,
+    "final14_orders": 3928,
+    "order_share": 7.8,
+    "dollar_share": 8.7,
+    "final14_cents": 106496020464
+   }
+  },
+  "first": {
+   "2023": {
+    "final14": {
+     "orders": 811,
+     "cents": 10322967034,
+     "order_share": 5.7,
+     "dollar_share": 3.4
+    },
+    "september": {
+     "orders": 1546,
+     "cents": 18561815101,
+     "order_share": 10.9,
+     "dollar_share": 6.2
+    },
+    "august": {
+     "orders": 1830,
+     "cents": 41797265217,
+     "order_share": 12.9,
+     "dollar_share": 13.9
+    },
+    "orders": 14189,
+    "cents": 301088992205
+   },
+   "2024": {
+    "final14": {
+     "orders": 542,
+     "cents": 6173889142,
+     "order_share": 4.5,
+     "dollar_share": 3.0
+    },
+    "september": {
+     "orders": 1135,
+     "cents": 11927933990,
+     "order_share": 9.3,
+     "dollar_share": 5.8
+    },
+    "august": {
+     "orders": 1106,
+     "cents": 21562781691,
+     "order_share": 9.1,
+     "dollar_share": 10.5
+    },
+    "orders": 12148,
+    "cents": 205366995455
+   },
+   "2025": {
+    "final14": {
+     "orders": 422,
+     "cents": 7461938033,
+     "order_share": 4.1,
+     "dollar_share": 3.5
+    },
+    "september": {
+     "orders": 801,
+     "cents": 20306512649,
+     "order_share": 7.7,
+     "dollar_share": 9.4
+    },
+    "august": {
+     "orders": 676,
+     "cents": 10791489498,
+     "order_share": 6.5,
+     "dollar_share": 5.0
+    },
+    "orders": 10340,
+    "cents": 215936261256
+   },
+   "pooled": {
+    "orders": 36677,
+    "final14_orders": 1775,
+    "order_share": 4.8,
+    "dollar_share": 3.3,
+    "final14_cents": 23958794209
+   }
+  }
+ },
+ "monthly": {
+  "all": {
+   "2023": {
+    "total_orders": 19297,
+    "total_cents": 460208026494,
+    "months": [
+     {
+      "month": "Oct",
+      "orders": 1672,
+      "cents": 33882628997,
+      "order_share": 8.7,
+      "dollar_share": 7.4
+     },
+     {
+      "month": "Nov",
+      "orders": 1376,
+      "cents": 36180586467,
+      "order_share": 7.1,
+      "dollar_share": 7.9
+     },
+     {
+      "month": "Dec",
+      "orders": 1268,
+      "cents": 37571194070,
+      "order_share": 6.6,
+      "dollar_share": 8.2
+     },
+     {
+      "month": "Jan",
+      "orders": 1424,
+      "cents": 23413027514,
+      "order_share": 7.4,
+      "dollar_share": 5.1
+     },
+     {
+      "month": "Feb",
+      "orders": 1341,
+      "cents": 22289079560,
+      "order_share": 6.9,
+      "dollar_share": 4.8
+     },
+     {
+      "month": "Mar",
+      "orders": 1320,
+      "cents": 25656892628,
+      "order_share": 6.8,
+      "dollar_share": 5.6
+     },
+     {
+      "month": "Apr",
+      "orders": 1119,
+      "cents": 23467978617,
+      "order_share": 5.8,
+      "dollar_share": 5.1
+     },
+     {
+      "month": "May",
+      "orders": 1423,
+      "cents": 34088733189,
+      "order_share": 7.4,
+      "dollar_share": 7.4
+     },
+     {
+      "month": "Jun",
+      "orders": 1541,
+      "cents": 51267617283,
+      "order_share": 8.0,
+      "dollar_share": 11.1
+     },
+     {
+      "month": "Jul",
+      "orders": 1340,
+      "cents": 39738737472,
+      "order_share": 6.9,
+      "dollar_share": 8.6
+     },
+     {
+      "month": "Aug",
+      "orders": 2571,
+      "cents": 68509091103,
+      "order_share": 13.3,
+      "dollar_share": 14.9
+     },
+     {
+      "month": "Sep",
+      "orders": 2902,
+      "cents": 64142459594,
+      "order_share": 15.0,
+      "dollar_share": 13.9
+     }
+    ]
+   },
+   "2024": {
+    "total_orders": 16509,
+    "total_cents": 339989501847,
+    "months": [
+     {
+      "month": "Oct",
+      "orders": 1693,
+      "cents": 22304647213,
+      "order_share": 10.3,
+      "dollar_share": 6.6
+     },
+     {
+      "month": "Nov",
+      "orders": 1126,
+      "cents": 23785337782,
+      "order_share": 6.8,
+      "dollar_share": 7.0
+     },
+     {
+      "month": "Dec",
+      "orders": 1041,
+      "cents": 29283541077,
+      "order_share": 6.3,
+      "dollar_share": 8.6
+     },
+     {
+      "month": "Jan",
+      "orders": 1132,
+      "cents": 16920521680,
+      "order_share": 6.9,
+      "dollar_share": 5.0
+     },
+     {
+      "month": "Feb",
+      "orders": 1095,
+      "cents": 21357287667,
+      "order_share": 6.6,
+      "dollar_share": 6.3
+     },
+     {
+      "month": "Mar",
+      "orders": 1273,
+      "cents": 14994379007,
+      "order_share": 7.7,
+      "dollar_share": 4.4
+     },
+     {
+      "month": "Apr",
+      "orders": 1036,
+      "cents": 34569873823,
+      "order_share": 6.3,
+      "dollar_share": 10.2
+     },
+     {
+      "month": "May",
+      "orders": 1304,
+      "cents": 17565736380,
+      "order_share": 7.9,
+      "dollar_share": 5.2
+     },
+     {
+      "month": "Jun",
+      "orders": 1299,
+      "cents": 24449487917,
+      "order_share": 7.9,
+      "dollar_share": 7.2
+     },
+     {
+      "month": "Jul",
+      "orders": 1683,
+      "cents": 34522145324,
+      "order_share": 10.2,
+      "dollar_share": 10.2
+     },
+     {
+      "month": "Aug",
+      "orders": 1635,
+      "cents": 46521889864,
+      "order_share": 9.9,
+      "dollar_share": 13.7
+     },
+     {
+      "month": "Sep",
+      "orders": 2192,
+      "cents": 53714654113,
+      "order_share": 13.3,
+      "dollar_share": 15.8
+     }
+    ]
+   },
+   "2025": {
+    "total_orders": 14676,
+    "total_cents": 423622492503,
+    "months": [
+     {
+      "month": "Oct",
+      "orders": 1785,
+      "cents": 30059537875,
+      "order_share": 12.2,
+      "dollar_share": 7.1
+     },
+     {
+      "month": "Nov",
+      "orders": 975,
+      "cents": 17793698833,
+      "order_share": 6.6,
+      "dollar_share": 4.2
+     },
+     {
+      "month": "Dec",
+      "orders": 1095,
+      "cents": 66510368621,
+      "order_share": 7.5,
+      "dollar_share": 15.7
+     },
+     {
+      "month": "Jan",
+      "orders": 987,
+      "cents": 24826579169,
+      "order_share": 6.7,
+      "dollar_share": 5.9
+     },
+     {
+      "month": "Feb",
+      "orders": 1129,
+      "cents": 29714860202,
+      "order_share": 7.7,
+      "dollar_share": 7.0
+     },
+     {
+      "month": "Mar",
+      "orders": 1312,
+      "cents": 36137581957,
+      "order_share": 8.9,
+      "dollar_share": 8.5
+     },
+     {
+      "month": "Apr",
+      "orders": 943,
+      "cents": 31953114130,
+      "order_share": 6.4,
+      "dollar_share": 7.5
+     },
+     {
+      "month": "May",
+      "orders": 980,
+      "cents": 25745393089,
+      "order_share": 6.7,
+      "dollar_share": 6.1
+     },
+     {
+      "month": "Jun",
+      "orders": 1150,
+      "cents": 28663909670,
+      "order_share": 7.8,
+      "dollar_share": 6.8
+     },
+     {
+      "month": "Jul",
+      "orders": 1315,
+      "cents": 45373391597,
+      "order_share": 9.0,
+      "dollar_share": 10.7
+     },
+     {
+      "month": "Aug",
+      "orders": 1212,
+      "cents": 23855823900,
+      "order_share": 8.3,
+      "dollar_share": 5.6
+     },
+     {
+      "month": "Sep",
+      "orders": 1793,
+      "cents": 62988233460,
+      "order_share": 12.2,
+      "dollar_share": 14.9
+     }
+    ]
+   }
+  },
+  "first": {
+   "2023": {
+    "total_orders": 14189,
+    "total_cents": 301088992205,
+    "months": [
+     {
+      "month": "Oct",
+      "orders": 1362,
+      "cents": 28862334052,
+      "order_share": 9.6,
+      "dollar_share": 9.6
+     },
+     {
+      "month": "Nov",
+      "orders": 1290,
+      "cents": 34501843291,
+      "order_share": 9.1,
+      "dollar_share": 11.5
+     },
+     {
+      "month": "Dec",
+      "orders": 1145,
+      "cents": 33709527449,
+      "order_share": 8.1,
+      "dollar_share": 11.2
+     },
+     {
+      "month": "Jan",
+      "orders": 1230,
+      "cents": 19504861246,
+      "order_share": 8.7,
+      "dollar_share": 6.5
+     },
+     {
+      "month": "Feb",
+      "orders": 1080,
+      "cents": 17383017460,
+      "order_share": 7.6,
+      "dollar_share": 5.8
+     },
+     {
+      "month": "Mar",
+      "orders": 896,
+      "cents": 17152383387,
+      "order_share": 6.3,
+      "dollar_share": 5.7
+     },
+     {
+      "month": "Apr",
+      "orders": 841,
+      "cents": 13617964698,
+      "order_share": 5.9,
+      "dollar_share": 4.5
+     },
+     {
+      "month": "May",
+      "orders": 974,
+      "cents": 13746111041,
+      "order_share": 6.9,
+      "dollar_share": 4.6
+     },
+     {
+      "month": "Jun",
+      "orders": 1066,
+      "cents": 39068262518,
+      "order_share": 7.5,
+      "dollar_share": 13.0
+     },
+     {
+      "month": "Jul",
+      "orders": 929,
+      "cents": 23183606745,
+      "order_share": 6.5,
+      "dollar_share": 7.7
+     },
+     {
+      "month": "Aug",
+      "orders": 1830,
+      "cents": 41797265217,
+      "order_share": 12.9,
+      "dollar_share": 13.9
+     },
+     {
+      "month": "Sep",
+      "orders": 1546,
+      "cents": 18561815101,
+      "order_share": 10.9,
+      "dollar_share": 6.2
+     }
+    ]
+   },
+   "2024": {
+    "total_orders": 12148,
+    "total_cents": 205366995455,
+    "months": [
+     {
+      "month": "Oct",
+      "orders": 1370,
+      "cents": 16552299060,
+      "order_share": 11.3,
+      "dollar_share": 8.1
+     },
+     {
+      "month": "Nov",
+      "orders": 1021,
+      "cents": 20521830686,
+      "order_share": 8.4,
+      "dollar_share": 10.0
+     },
+     {
+      "month": "Dec",
+      "orders": 916,
+      "cents": 27657861952,
+      "order_share": 7.5,
+      "dollar_share": 13.5
+     },
+     {
+      "month": "Jan",
+      "orders": 925,
+      "cents": 15072912744,
+      "order_share": 7.6,
+      "dollar_share": 7.3
+     },
+     {
+      "month": "Feb",
+      "orders": 734,
+      "cents": 13445899785,
+      "order_share": 6.0,
+      "dollar_share": 6.5
+     },
+     {
+      "month": "Mar",
+      "orders": 873,
+      "cents": 9743013355,
+      "order_share": 7.2,
+      "dollar_share": 4.7
+     },
+     {
+      "month": "Apr",
+      "orders": 824,
+      "cents": 26314120970,
+      "order_share": 6.8,
+      "dollar_share": 12.8
+     },
+     {
+      "month": "May",
+      "orders": 977,
+      "cents": 8913646868,
+      "order_share": 8.0,
+      "dollar_share": 4.3
+     },
+     {
+      "month": "Jun",
+      "orders": 998,
+      "cents": 15107935295,
+      "order_share": 8.2,
+      "dollar_share": 7.4
+     },
+     {
+      "month": "Jul",
+      "orders": 1269,
+      "cents": 18546759059,
+      "order_share": 10.4,
+      "dollar_share": 9.0
+     },
+     {
+      "month": "Aug",
+      "orders": 1106,
+      "cents": 21562781691,
+      "order_share": 9.1,
+      "dollar_share": 10.5
+     },
+     {
+      "month": "Sep",
+      "orders": 1135,
+      "cents": 11927933990,
+      "order_share": 9.3,
+      "dollar_share": 5.8
+     }
+    ]
+   },
+   "2025": {
+    "total_orders": 10340,
+    "total_cents": 215936261256,
+    "months": [
+     {
+      "month": "Oct",
+      "orders": 1551,
+      "cents": 22853904370,
+      "order_share": 15.0,
+      "dollar_share": 10.6
+     },
+     {
+      "month": "Nov",
+      "orders": 873,
+      "cents": 16343553743,
+      "order_share": 8.4,
+      "dollar_share": 7.6
+     },
+     {
+      "month": "Dec",
+      "orders": 987,
+      "cents": 19398420492,
+      "order_share": 9.5,
+      "dollar_share": 9.0
+     },
+     {
+      "month": "Jan",
+      "orders": 816,
+      "cents": 19074260921,
+      "order_share": 7.9,
+      "dollar_share": 8.8
+     },
+     {
+      "month": "Feb",
+      "orders": 774,
+      "cents": 23613631255,
+      "order_share": 7.5,
+      "dollar_share": 10.9
+     },
+     {
+      "month": "Mar",
+      "orders": 798,
+      "cents": 8963782889,
+      "order_share": 7.7,
+      "dollar_share": 4.2
+     },
+     {
+      "month": "Apr",
+      "orders": 684,
+      "cents": 16521105363,
+      "order_share": 6.6,
+      "dollar_share": 7.7
+     },
+     {
+      "month": "May",
+      "orders": 721,
+      "cents": 14916377151,
+      "order_share": 7.0,
+      "dollar_share": 6.9
+     },
+     {
+      "month": "Jun",
+      "orders": 810,
+      "cents": 18744856314,
+      "order_share": 7.8,
+      "dollar_share": 8.7
+     },
+     {
+      "month": "Jul",
+      "orders": 849,
+      "cents": 24408366611,
+      "order_share": 8.2,
+      "dollar_share": 11.3
+     },
+     {
+      "month": "Aug",
+      "orders": 676,
+      "cents": 10791489498,
+      "order_share": 6.5,
+      "dollar_share": 5.0
+     },
+     {
+      "month": "Sep",
+      "orders": 801,
+      "cents": 20306512649,
+      "order_share": 7.7,
+      "dollar_share": 9.4
+     }
+    ]
+   }
+  }
+ },
+ "final14_rows_that_are_revisions": 54.8,
+ "final14_rows_that_are_revisions_dollars": 77.5,
+ "revisions_share_all_rows": 27.3,
+ "agencies_first_orders": [
+  {
+   "agency": "FEMS",
+   "name": "Fire and Emergency Medical Services",
+   "years": {
+    "2023": {
+     "orders": 144,
+     "final14_orders": 16,
+     "order_share": 11.1,
+     "dollar_share": 5.2,
+     "sep_order_share": 18.8,
+     "sep_dollar_share": 8.2
+    },
+    "2024": {
+     "orders": 174,
+     "final14_orders": 9,
+     "order_share": 5.2,
+     "dollar_share": 0.7,
+     "sep_order_share": 17.8,
+     "sep_dollar_share": 5.3
+    },
+    "2025": {
+     "orders": 196,
+     "final14_orders": 25,
+     "order_share": 12.8,
+     "dollar_share": 11.9,
+     "sep_order_share": 18.9,
+     "sep_dollar_share": 17.3
+    }
+   },
+   "orders": 514,
+   "final14_orders": 50,
+   "order_share": 9.7,
+   "dollar_share": 5.3,
+   "final14_cents": 914301466,
+   "sep_order_share": 18.5,
+   "sep_dollar_share": 9.8,
+   "lowest_year_share": 5.2,
+   "revision_share_of_final14_rows": 33.3,
+   "rank": 1
+  },
+  {
+   "agency": "DGS",
+   "name": "Department of General Services",
+   "years": {
+    "2023": {
+     "orders": 1250,
+     "final14_orders": 175,
+     "order_share": 14.0,
+     "dollar_share": 4.7,
+     "sep_order_share": 17.8,
+     "sep_dollar_share": 6.1
+    },
+    "2024": {
+     "orders": 1196,
+     "final14_orders": 104,
+     "order_share": 8.7,
+     "dollar_share": 2.2,
+     "sep_order_share": 16.7,
+     "sep_dollar_share": 5.3
+    },
+    "2025": {
+     "orders": 942,
+     "final14_orders": 47,
+     "order_share": 5.0,
+     "dollar_share": 1.5,
+     "sep_order_share": 8.7,
+     "sep_dollar_share": 12.3
+    }
+   },
+   "orders": 3388,
+   "final14_orders": 326,
+   "order_share": 9.6,
+   "dollar_share": 2.7,
+   "final14_cents": 5786647327,
+   "sep_order_share": 14.9,
+   "sep_dollar_share": 8.2,
+   "lowest_year_share": 5.0,
+   "revision_share_of_final14_rows": 40.6,
+   "rank": 2
+  },
+  {
+   "agency": "OCTO",
+   "name": "Office of the Chief Technology Officer",
+   "years": {
+    "2023": {
+     "orders": 380,
+     "final14_orders": 26,
+     "order_share": 6.8,
+     "dollar_share": 2.6,
+     "sep_order_share": 18.7,
+     "sep_dollar_share": 6.7
+    },
+    "2024": {
+     "orders": 408,
+     "final14_orders": 29,
+     "order_share": 7.1,
+     "dollar_share": 2.5,
+     "sep_order_share": 21.1,
+     "sep_dollar_share": 7.3
+    },
+    "2025": {
+     "orders": 373,
+     "final14_orders": 55,
+     "order_share": 14.7,
+     "dollar_share": 5.9,
+     "sep_order_share": 24.1,
+     "sep_dollar_share": 8.6
+    }
+   },
+   "orders": 1161,
+   "final14_orders": 110,
+   "order_share": 9.5,
+   "dollar_share": 3.9,
+   "final14_cents": 1026947441,
+   "sep_order_share": 21.3,
+   "sep_dollar_share": 7.6,
+   "lowest_year_share": 6.8,
+   "revision_share_of_final14_rows": 76.5,
+   "rank": 3
+  },
+  {
+   "agency": "DBH",
+   "name": "Department of Behavioral Health",
+   "years": {
+    "2023": {
+     "orders": 554,
+     "final14_orders": 39,
+     "order_share": 7.0,
+     "dollar_share": 3.5,
+     "sep_order_share": 14.1,
+     "sep_dollar_share": 7.5
+    },
+    "2024": {
+     "orders": 394,
+     "final14_orders": 25,
+     "order_share": 6.3,
+     "dollar_share": 2.2,
+     "sep_order_share": 11.9,
+     "sep_dollar_share": 4.1
+    },
+    "2025": {
+     "orders": 351,
+     "final14_orders": 47,
+     "order_share": 13.4,
+     "dollar_share": 7.9,
+     "sep_order_share": 19.7,
+     "sep_dollar_share": 10.9
+    }
+   },
+   "orders": 1299,
+   "final14_orders": 111,
+   "order_share": 8.5,
+   "dollar_share": 4.6,
+   "final14_cents": 567252542,
+   "sep_order_share": 14.9,
+   "sep_dollar_share": 7.7,
+   "lowest_year_share": 6.3,
+   "revision_share_of_final14_rows": 51.9,
+   "rank": 4
+  },
+  {
+   "agency": "DYRS",
+   "name": "Department of Youth Rehabilitation Services",
+   "years": {
+    "2023": {
+     "orders": 107,
+     "final14_orders": 8,
+     "order_share": 7.5,
+     "dollar_share": 17.9,
+     "sep_order_share": 13.1,
+     "sep_dollar_share": 18.5
+    },
+    "2024": {
+     "orders": 121,
+     "final14_orders": 11,
+     "order_share": 9.1,
+     "dollar_share": 2.9,
+     "sep_order_share": 10.7,
+     "sep_dollar_share": 4.5
+    },
+    "2025": {
+     "orders": 106,
+     "final14_orders": 7,
+     "order_share": 6.6,
+     "dollar_share": 2.2,
+     "sep_order_share": 10.4,
+     "sep_dollar_share": 2.9
+    }
+   },
+   "orders": 334,
+   "final14_orders": 26,
+   "order_share": 7.8,
+   "dollar_share": 6.6,
+   "final14_cents": 249540915,
+   "sep_order_share": 11.4,
+   "sep_dollar_share": 7.5,
+   "lowest_year_share": 6.6,
+   "revision_share_of_final14_rows": 55.2,
+   "rank": 5
+  },
+  {
+   "agency": "DPR",
+   "name": "Department of Parks and Recreation",
+   "years": {
+    "2023": {
+     "orders": 223,
+     "final14_orders": 18,
+     "order_share": 8.1,
+     "dollar_share": 3.8,
+     "sep_order_share": 18.8,
+     "sep_dollar_share": 10.3
+    },
+    "2024": {
+     "orders": 203,
+     "final14_orders": 14,
+     "order_share": 6.9,
+     "dollar_share": 15.6,
+     "sep_order_share": 8.9,
+     "sep_dollar_share": 17.4
+    },
+    "2025": {
+     "orders": 169,
+     "final14_orders": 12,
+     "order_share": 7.1,
+     "dollar_share": 9.2,
+     "sep_order_share": 7.1,
+     "sep_dollar_share": 9.2
+    }
+   },
+   "orders": 595,
+   "final14_orders": 44,
+   "order_share": 7.4,
+   "dollar_share": 8.7,
+   "final14_cents": 281431848,
+   "sep_order_share": 12.1,
+   "sep_dollar_share": 11.9,
+   "lowest_year_share": 6.9,
+   "revision_share_of_final14_rows": 37.1,
+   "rank": 6
+  },
+  {
+   "agency": "DDOT",
+   "name": "District Department of Transportation",
+   "years": {
+    "2023": {
+     "orders": 581,
+     "final14_orders": 41,
+     "order_share": 7.1,
+     "dollar_share": 4.3,
+     "sep_order_share": 11.9,
+     "sep_dollar_share": 8.8
+    },
+    "2024": {
+     "orders": 537,
+     "final14_orders": 40,
+     "order_share": 7.4,
+     "dollar_share": 4.5,
+     "sep_order_share": 13.0,
+     "sep_dollar_share": 5.8
+    },
+    "2025": {
+     "orders": 488,
+     "final14_orders": 37,
+     "order_share": 7.6,
+     "dollar_share": 6.9,
+     "sep_order_share": 16.0,
+     "sep_dollar_share": 12.4
+    }
+   },
+   "orders": 1606,
+   "final14_orders": 118,
+   "order_share": 7.3,
+   "dollar_share": 5.2,
+   "final14_cents": 6191036675,
+   "sep_order_share": 13.5,
+   "sep_dollar_share": 9.0,
+   "lowest_year_share": 7.1,
+   "revision_share_of_final14_rows": 15.7,
+   "rank": 7
+  },
+  {
+   "agency": "DOH",
+   "name": "DC Health",
+   "years": {
+    "2023": {
+     "orders": 333,
+     "final14_orders": 22,
+     "order_share": 6.6,
+     "dollar_share": 2.8,
+     "sep_order_share": 12.6,
+     "sep_dollar_share": 8.9
+    },
+    "2024": {
+     "orders": 261,
+     "final14_orders": 17,
+     "order_share": 6.5,
+     "dollar_share": 7.5,
+     "sep_order_share": 10.3,
+     "sep_dollar_share": 15.2
+    },
+    "2025": {
+     "orders": 199,
+     "final14_orders": 12,
+     "order_share": 6.0,
+     "dollar_share": 18.5,
+     "sep_order_share": 8.0,
+     "sep_dollar_share": 20.6
+    }
+   },
+   "orders": 793,
+   "final14_orders": 51,
+   "order_share": 6.4,
+   "dollar_share": 8.7,
+   "final14_cents": 764236682,
+   "sep_order_share": 10.7,
+   "sep_dollar_share": 14.2,
+   "lowest_year_share": 6.0,
+   "revision_share_of_final14_rows": 69.5,
+   "rank": 8
+  },
+  {
+   "agency": "DHS",
+   "name": "Department of Human Services",
+   "years": {
+    "2023": {
+     "orders": 242,
+     "final14_orders": 4,
+     "order_share": 1.7,
+     "dollar_share": 0.1,
+     "sep_order_share": 6.2,
+     "sep_dollar_share": 8.9
+    },
+    "2024": {
+     "orders": 221,
+     "final14_orders": 29,
+     "order_share": 13.1,
+     "dollar_share": 6.5,
+     "sep_order_share": 18.1,
+     "sep_dollar_share": 9.3
+    },
+    "2025": {
+     "orders": 168,
+     "final14_orders": 6,
+     "order_share": 3.6,
+     "dollar_share": 1.2,
+     "sep_order_share": 6.5,
+     "sep_dollar_share": 2.1
+    }
+   },
+   "orders": 631,
+   "final14_orders": 39,
+   "order_share": 6.2,
+   "dollar_share": 2.1,
+   "final14_cents": 903847125,
+   "sep_order_share": 10.5,
+   "sep_dollar_share": 8.4,
+   "lowest_year_share": 1.7,
+   "revision_share_of_final14_rows": 64.2,
+   "rank": 9
+  },
+  {
+   "agency": "DOES",
+   "name": "Department of Employment Services",
+   "years": {
+    "2023": {
+     "orders": 464,
+     "final14_orders": 30,
+     "order_share": 6.5,
+     "dollar_share": 5.3,
+     "sep_order_share": 9.7,
+     "sep_dollar_share": 7.7
+    },
+    "2024": {
+     "orders": 286,
+     "final14_orders": 17,
+     "order_share": 5.9,
+     "dollar_share": 6.7,
+     "sep_order_share": 11.5,
+     "sep_dollar_share": 7.6
+    },
+    "2025": {
+     "orders": 282,
+     "final14_orders": 6,
+     "order_share": 2.1,
+     "dollar_share": 1.3,
+     "sep_order_share": 5.0,
+     "sep_dollar_share": 1.9
+    }
+   },
+   "orders": 1032,
+   "final14_orders": 53,
+   "order_share": 5.1,
+   "dollar_share": 4.5,
+   "final14_cents": 413643850,
+   "sep_order_share": 8.9,
+   "sep_dollar_share": 6.0,
+   "lowest_year_share": 2.1,
+   "revision_share_of_final14_rows": 40.4,
+   "rank": 10
+  },
+  {
+   "agency": "DPW",
+   "name": "Department of Public Works",
+   "years": {
+    "2023": {
+     "orders": 163,
+     "final14_orders": 7,
+     "order_share": 4.3,
+     "dollar_share": 0.4,
+     "sep_order_share": 7.4,
+     "sep_dollar_share": 1.3
+    },
+    "2024": {
+     "orders": 195,
+     "final14_orders": 11,
+     "order_share": 5.6,
+     "dollar_share": 4.1,
+     "sep_order_share": 15.4,
+     "sep_dollar_share": 8.7
+    },
+    "2025": {
+     "orders": 181,
+     "final14_orders": 7,
+     "order_share": 3.9,
+     "dollar_share": 0.4,
+     "sep_order_share": 7.7,
+     "sep_dollar_share": 3.9
+    }
+   },
+   "orders": 539,
+   "final14_orders": 25,
+   "order_share": 4.6,
+   "dollar_share": 1.5,
+   "final14_cents": 132706208,
+   "sep_order_share": 10.4,
+   "sep_dollar_share": 4.4,
+   "lowest_year_share": 3.9,
+   "revision_share_of_final14_rows": 80.3,
+   "rank": 11
+  },
+  {
+   "agency": "DCPL",
+   "name": "DC Public Library",
+   "years": {
+    "2023": {
+     "orders": 424,
+     "final14_orders": 20,
+     "order_share": 4.7,
+     "dollar_share": 5.6,
+     "sep_order_share": 11.6,
+     "sep_dollar_share": 8.8
+    },
+    "2024": {
+     "orders": 384,
+     "final14_orders": 19,
+     "order_share": 4.9,
+     "dollar_share": 2.4,
+     "sep_order_share": 12.8,
+     "sep_dollar_share": 7.2
+    },
+    "2025": {
+     "orders": 297,
+     "final14_orders": 8,
+     "order_share": 2.7,
+     "dollar_share": 4.0,
+     "sep_order_share": 6.4,
+     "sep_dollar_share": 6.3
+    }
+   },
+   "orders": 1105,
+   "final14_orders": 47,
+   "order_share": 4.3,
+   "dollar_share": 4.3,
+   "final14_cents": 156386544,
+   "sep_order_share": 10.6,
+   "sep_dollar_share": 7.6,
+   "lowest_year_share": 2.7,
+   "revision_share_of_final14_rows": 47.8,
+   "rank": 12
+  },
+  {
+   "agency": "OAG",
+   "name": "Office of the Attorney General",
+   "years": {
+    "2023": {
+     "orders": 353,
+     "final14_orders": 15,
+     "order_share": 4.2,
+     "dollar_share": 0.7,
+     "sep_order_share": 7.6,
+     "sep_dollar_share": 1.4
+    },
+    "2024": {
+     "orders": 275,
+     "final14_orders": 15,
+     "order_share": 5.5,
+     "dollar_share": 13.0,
+     "sep_order_share": 9.8,
+     "sep_dollar_share": 15.2
+    },
+    "2025": {
+     "orders": 264,
+     "final14_orders": 8,
+     "order_share": 3.0,
+     "dollar_share": 2.8,
+     "sep_order_share": 6.8,
+     "sep_dollar_share": 3.4
+    }
+   },
+   "orders": 892,
+   "final14_orders": 38,
+   "order_share": 4.3,
+   "dollar_share": 4.4,
+   "final14_cents": 149761785,
+   "sep_order_share": 8.1,
+   "sep_dollar_share": 5.4,
+   "lowest_year_share": 3.0,
+   "revision_share_of_final14_rows": 74.0,
+   "rank": 13
+  },
+  {
+   "agency": "DFS",
+   "name": "Department of Forensic Sciences",
+   "years": {
+    "2023": {
+     "orders": 151,
+     "final14_orders": 5,
+     "order_share": 3.3,
+     "dollar_share": 2.1,
+     "sep_order_share": 13.9,
+     "sep_dollar_share": 8.9
+    },
+    "2024": {
+     "orders": 171,
+     "final14_orders": 6,
+     "order_share": 3.5,
+     "dollar_share": 1.5,
+     "sep_order_share": 8.8,
+     "sep_dollar_share": 5.7
+    },
+    "2025": {
+     "orders": 171,
+     "final14_orders": 7,
+     "order_share": 4.1,
+     "dollar_share": 4.3,
+     "sep_order_share": 7.0,
+     "sep_dollar_share": 7.9
+    }
+   },
+   "orders": 493,
+   "final14_orders": 18,
+   "order_share": 3.7,
+   "dollar_share": 2.8,
+   "final14_cents": 56078337,
+   "sep_order_share": 9.7,
+   "sep_dollar_share": 7.5,
+   "lowest_year_share": 3.3,
+   "revision_share_of_final14_rows": 78.0,
+   "rank": 14
+  },
+  {
+   "agency": "DCNG",
+   "name": "District of Columbia National Guard",
+   "years": {
+    "2023": {
+     "orders": 295,
+     "final14_orders": 14,
+     "order_share": 4.7,
+     "dollar_share": 8.2,
+     "sep_order_share": 12.5,
+     "sep_dollar_share": 24.0
+    },
+    "2024": {
+     "orders": 258,
+     "final14_orders": 9,
+     "order_share": 3.5,
+     "dollar_share": 3.0,
+     "sep_order_share": 5.4,
+     "sep_dollar_share": 6.2
+    },
+    "2025": {
+     "orders": 264,
+     "final14_orders": 2,
+     "order_share": 0.8,
+     "dollar_share": 0.2,
+     "sep_order_share": 7.2,
+     "sep_dollar_share": 2.0
+    }
+   },
+   "orders": 817,
+   "final14_orders": 25,
+   "order_share": 3.1,
+   "dollar_share": 2.6,
+   "final14_cents": 27335001,
+   "sep_order_share": 8.6,
+   "sep_dollar_share": 7.7,
+   "lowest_year_share": 0.8,
+   "revision_share_of_final14_rows": 47.9,
+   "rank": 15
+  },
+  {
+   "agency": "DOC",
+   "name": "Department of Corrections",
+   "years": {
+    "2023": {
+     "orders": 167,
+     "final14_orders": 8,
+     "order_share": 4.8,
+     "dollar_share": 2.1,
+     "sep_order_share": 12.6,
+     "sep_dollar_share": 4.3
+    },
+    "2024": {
+     "orders": 171,
+     "final14_orders": 6,
+     "order_share": 3.5,
+     "dollar_share": 2.9,
+     "sep_order_share": 7.0,
+     "sep_dollar_share": 5.1
+    },
+    "2025": {
+     "orders": 140,
+     "final14_orders": 1,
+     "order_share": 0.7,
+     "dollar_share": 0.2,
+     "sep_order_share": 9.3,
+     "sep_dollar_share": 6.1
+    }
+   },
+   "orders": 478,
+   "final14_orders": 15,
+   "order_share": 3.1,
+   "dollar_share": 1.8,
+   "final14_cents": 146118450,
+   "sep_order_share": 9.6,
+   "sep_dollar_share": 4.9,
+   "lowest_year_share": 0.7,
+   "revision_share_of_final14_rows": 58.3,
+   "rank": 16
+  },
+  {
+   "agency": "OSSE",
+   "name": "Office of the State Superintendent of Education",
+   "years": {
+    "2023": {
+     "orders": 281,
+     "final14_orders": 8,
+     "order_share": 2.8,
+     "dollar_share": 16.8,
+     "sep_order_share": 4.6,
+     "sep_dollar_share": 18.0
+    },
+    "2024": {
+     "orders": 309,
+     "final14_orders": 13,
+     "order_share": 4.2,
+     "dollar_share": 1.8,
+     "sep_order_share": 9.4,
+     "sep_dollar_share": 6.4
+    },
+    "2025": {
+     "orders": 287,
+     "final14_orders": 5,
+     "order_share": 1.7,
+     "dollar_share": 0.6,
+     "sep_order_share": 7.0,
+     "sep_dollar_share": 2.3
+    }
+   },
+   "orders": 877,
+   "final14_orders": 26,
+   "order_share": 3.0,
+   "dollar_share": 5.3,
+   "final14_cents": 542292942,
+   "sep_order_share": 7.1,
+   "sep_dollar_share": 8.1,
+   "lowest_year_share": 1.7,
+   "revision_share_of_final14_rows": 67.9,
+   "rank": 17
+  },
+  {
+   "agency": "DOEE",
+   "name": "Department of Energy and Environment",
+   "years": {
+    "2023": {
+     "orders": 233,
+     "final14_orders": 0,
+     "order_share": 0.0,
+     "dollar_share": 0.0,
+     "sep_order_share": 3.0,
+     "sep_dollar_share": 0.9
+    },
+    "2024": {
+     "orders": 164,
+     "final14_orders": 6,
+     "order_share": 3.7,
+     "dollar_share": 0.8,
+     "sep_order_share": 10.4,
+     "sep_dollar_share": 4.0
+    },
+    "2025": {
+     "orders": 163,
+     "final14_orders": 8,
+     "order_share": 4.9,
+     "dollar_share": 6.8,
+     "sep_order_share": 10.4,
+     "sep_dollar_share": 9.9
+    }
+   },
+   "orders": 560,
+   "final14_orders": 14,
+   "order_share": 2.5,
+   "dollar_share": 1.0,
+   "final14_cents": 83348485,
+   "sep_order_share": 7.3,
+   "sep_dollar_share": 2.8,
+   "lowest_year_share": 0.0,
+   "revision_share_of_final14_rows": 51.7,
+   "rank": 18
+  },
+  {
+   "agency": "OCFO",
+   "name": "Office of the Chief Financial Officer",
+   "years": {
+    "2023": {
+     "orders": 214,
+     "final14_orders": 9,
+     "order_share": 4.2,
+     "dollar_share": 1.1,
+     "sep_order_share": 8.4,
+     "sep_dollar_share": 4.0
+    },
+    "2024": {
+     "orders": 327,
+     "final14_orders": 5,
+     "order_share": 1.5,
+     "dollar_share": 0.3,
+     "sep_order_share": 6.7,
+     "sep_dollar_share": 2.4
+    },
+    "2025": {
+     "orders": 342,
+     "final14_orders": 8,
+     "order_share": 2.3,
+     "dollar_share": 2.6,
+     "sep_order_share": 6.1,
+     "sep_dollar_share": 3.2
+    }
+   },
+   "orders": 883,
+   "final14_orders": 22,
+   "order_share": 2.5,
+   "dollar_share": 1.5,
+   "final14_cents": 242599494,
+   "sep_order_share": 6.9,
+   "sep_dollar_share": 3.0,
+   "lowest_year_share": 1.5,
+   "revision_share_of_final14_rows": 63.3,
+   "rank": 19
+  },
+  {
+   "agency": "DHCF",
+   "name": "Department of Health Care Finance",
+   "years": {
+    "2023": {
+     "orders": 248,
+     "final14_orders": 8,
+     "order_share": 3.2,
+     "dollar_share": 2.9,
+     "sep_order_share": 8.5,
+     "sep_dollar_share": 4.5
+    },
+    "2024": {
+     "orders": 302,
+     "final14_orders": 8,
+     "order_share": 2.6,
+     "dollar_share": 0.2,
+     "sep_order_share": 5.0,
+     "sep_dollar_share": 0.7
+    },
+    "2025": {
+     "orders": 285,
+     "final14_orders": 4,
+     "order_share": 1.4,
+     "dollar_share": 0.3,
+     "sep_order_share": 4.6,
+     "sep_dollar_share": 1.4
+    }
+   },
+   "orders": 835,
+   "final14_orders": 20,
+   "order_share": 2.4,
+   "dollar_share": 0.8,
+   "final14_cents": 227591723,
+   "sep_order_share": 5.9,
+   "sep_dollar_share": 1.8,
+   "lowest_year_share": 1.4,
+   "revision_share_of_final14_rows": 73.7,
+   "rank": 20
+  },
+  {
+   "agency": "MPD",
+   "name": "Metropolitan Police Department",
+   "years": {
+    "2023": {
+     "orders": 242,
+     "final14_orders": 8,
+     "order_share": 3.3,
+     "dollar_share": 1.4,
+     "sep_order_share": 5.4,
+     "sep_dollar_share": 2.7
+    },
+    "2024": {
+     "orders": 185,
+     "final14_orders": 3,
+     "order_share": 1.6,
+     "dollar_share": 0.3,
+     "sep_order_share": 2.7,
+     "sep_dollar_share": 0.5
+    },
+    "2025": {
+     "orders": 207,
+     "final14_orders": 2,
+     "order_share": 1.0,
+     "dollar_share": 0.2,
+     "sep_order_share": 2.9,
+     "sep_dollar_share": 1.0
+    }
+   },
+   "orders": 634,
+   "final14_orders": 13,
+   "order_share": 2.1,
+   "dollar_share": 0.6,
+   "final14_cents": 62174258,
+   "sep_order_share": 3.8,
+   "sep_dollar_share": 1.4,
+   "lowest_year_share": 1.0,
+   "revision_share_of_final14_rows": 53.6,
+   "rank": 21
+  },
+  {
+   "agency": "OUC",
+   "name": "Office of Unified Communications",
+   "years": {
+    "2023": {
+     "orders": 146,
+     "final14_orders": 3,
+     "order_share": 2.1,
+     "dollar_share": 0.1,
+     "sep_order_share": 5.5,
+     "sep_dollar_share": 0.3
+    },
+    "2024": {
+     "orders": 149,
+     "final14_orders": 2,
+     "order_share": 1.3,
+     "dollar_share": 0.4,
+     "sep_order_share": 6.0,
+     "sep_dollar_share": 1.0
+    },
+    "2025": {
+     "orders": 172,
+     "final14_orders": 3,
+     "order_share": 1.7,
+     "dollar_share": 0.1,
+     "sep_order_share": 2.9,
+     "sep_dollar_share": 0.4
+    }
+   },
+   "orders": 467,
+   "final14_orders": 8,
+   "order_share": 1.7,
+   "dollar_share": 0.1,
+   "final14_cents": 7972972,
+   "sep_order_share": 4.7,
+   "sep_dollar_share": 0.5,
+   "lowest_year_share": 1.3,
+   "revision_share_of_final14_rows": 42.9,
+   "rank": 22
+  },
+  {
+   "agency": "DCPS",
+   "name": "District of Columbia Public Schools",
+   "years": {
+    "2023": {
+     "orders": 2830,
+     "final14_orders": 25,
+     "order_share": 0.9,
+     "dollar_share": 4.5,
+     "sep_order_share": 6.2,
+     "sep_dollar_share": 6.3
+    },
+    "2024": {
+     "orders": 3345,
+     "final14_orders": 21,
+     "order_share": 0.6,
+     "dollar_share": 2.7,
+     "sep_order_share": 2.0,
+     "sep_dollar_share": 4.5
+    },
+    "2025": {
+     "orders": 2340,
+     "final14_orders": 10,
+     "order_share": 0.4,
+     "dollar_share": 0.7,
+     "sep_order_share": 1.3,
+     "sep_dollar_share": 1.1
+    }
+   },
+   "orders": 8515,
+   "final14_orders": 56,
+   "order_share": 0.7,
+   "dollar_share": 3.0,
+   "final14_cents": 964611852,
+   "sep_order_share": 3.2,
+   "sep_dollar_share": 4.4,
+   "lowest_year_share": 0.4,
+   "revision_share_of_final14_rows": 39.8,
+   "rank": 23
+  }
+ ],
+ "agencies_all_orders": [
+  {
+   "agency": "DDS",
+   "name": "Department on Disability Services",
+   "years": {
+    "2023": {
+     "orders": 433,
+     "final14_orders": 63,
+     "order_share": 14.5,
+     "dollar_share": 20.4,
+     "sep_order_share": 30.7,
+     "sep_dollar_share": 30.0
+    },
+    "2024": {
+     "orders": 398,
+     "final14_orders": 104,
+     "order_share": 26.1,
+     "dollar_share": 29.3,
+     "sep_order_share": 30.4,
+     "sep_dollar_share": 39.9
+    },
+    "2025": {
+     "orders": 340,
+     "final14_orders": 81,
+     "order_share": 23.8,
+     "dollar_share": 26.2,
+     "sep_order_share": 29.1,
+     "sep_dollar_share": 38.7
+    }
+   },
+   "orders": 1171,
+   "final14_orders": 248,
+   "order_share": 21.2,
+   "dollar_share": 25.2,
+   "final14_cents": 3224884594,
+   "sep_order_share": 30.1,
+   "sep_dollar_share": 36.0,
+   "lowest_year_share": 14.5,
+   "revision_share_of_final14_rows": 96.0,
+   "rank": 1
+  },
+  {
+   "agency": "OCTO",
+   "name": "Office of the Chief Technology Officer",
+   "years": {
+    "2023": {
+     "orders": 995,
+     "final14_orders": 195,
+     "order_share": 19.6,
+     "dollar_share": 10.0,
+     "sep_order_share": 30.9,
+     "sep_dollar_share": 16.5
+    },
+    "2024": {
+     "orders": 1025,
+     "final14_orders": 108,
+     "order_share": 10.5,
+     "dollar_share": 6.4,
+     "sep_order_share": 25.7,
+     "sep_dollar_share": 15.4
+    },
+    "2025": {
+     "orders": 1049,
+     "final14_orders": 165,
+     "order_share": 15.7,
+     "dollar_share": 8.1,
+     "sep_order_share": 24.3,
+     "sep_dollar_share": 15.9
+    }
+   },
+   "orders": 3069,
+   "final14_orders": 468,
+   "order_share": 15.2,
+   "dollar_share": 8.2,
+   "final14_cents": 3873352160,
+   "sep_order_share": 26.9,
+   "sep_dollar_share": 15.9,
+   "lowest_year_share": 10.5,
+   "revision_share_of_final14_rows": 76.5,
+   "rank": 2
+  },
+  {
+   "agency": "DPW",
+   "name": "Department of Public Works",
+   "years": {
+    "2023": {
+     "orders": 307,
+     "final14_orders": 72,
+     "order_share": 23.5,
+     "dollar_share": 23.8,
+     "sep_order_share": 27.0,
+     "sep_dollar_share": 25.3
+    },
+    "2024": {
+     "orders": 296,
+     "final14_orders": 19,
+     "order_share": 6.4,
+     "dollar_share": 12.0,
+     "sep_order_share": 17.9,
+     "sep_dollar_share": 18.2
+    },
+    "2025": {
+     "orders": 293,
+     "final14_orders": 36,
+     "order_share": 12.3,
+     "dollar_share": 20.0,
+     "sep_order_share": 20.1,
+     "sep_dollar_share": 29.7
+    }
+   },
+   "orders": 896,
+   "final14_orders": 127,
+   "order_share": 14.2,
+   "dollar_share": 18.9,
+   "final14_cents": 4149669701,
+   "sep_order_share": 21.8,
+   "sep_dollar_share": 24.9,
+   "lowest_year_share": 6.4,
+   "revision_share_of_final14_rows": 80.3,
+   "rank": 3
+  },
+  {
+   "agency": "DGS",
+   "name": "Department of General Services",
+   "years": {
+    "2023": {
+     "orders": 1513,
+     "final14_orders": 252,
+     "order_share": 16.7,
+     "dollar_share": 7.1,
+     "sep_order_share": 20.4,
+     "sep_dollar_share": 8.7
+    },
+    "2024": {
+     "orders": 1410,
+     "final14_orders": 149,
+     "order_share": 10.6,
+     "dollar_share": 3.6,
+     "sep_order_share": 20.2,
+     "sep_dollar_share": 9.0
+    },
+    "2025": {
+     "orders": 1231,
+     "final14_orders": 148,
+     "order_share": 12.0,
+     "dollar_share": 3.5,
+     "sep_order_share": 15.3,
+     "sep_dollar_share": 10.8
+    }
+   },
+   "orders": 4154,
+   "final14_orders": 549,
+   "order_share": 13.2,
+   "dollar_share": 4.5,
+   "final14_cents": 13045462984,
+   "sep_order_share": 18.8,
+   "sep_dollar_share": 9.7,
+   "lowest_year_share": 10.6,
+   "revision_share_of_final14_rows": 40.6,
+   "rank": 4
+  },
+  {
+   "agency": "DOB",
+   "name": "Department of Buildings",
+   "years": {
+    "2023": {
+     "orders": 162,
+     "final14_orders": 18,
+     "order_share": 11.1,
+     "dollar_share": 12.8,
+     "sep_order_share": 14.2,
+     "sep_dollar_share": 16.7
+    },
+    "2024": {
+     "orders": 127,
+     "final14_orders": 15,
+     "order_share": 11.8,
+     "dollar_share": 8.9,
+     "sep_order_share": 22.0,
+     "sep_dollar_share": 17.4
+    },
+    "2025": {
+     "orders": 108,
+     "final14_orders": 19,
+     "order_share": 17.6,
+     "dollar_share": 16.9,
+     "sep_order_share": 19.4,
+     "sep_dollar_share": 20.1
+    }
+   },
+   "orders": 397,
+   "final14_orders": 52,
+   "order_share": 13.1,
+   "dollar_share": 12.7,
+   "final14_cents": 803757877,
+   "sep_order_share": 18.1,
+   "sep_dollar_share": 17.9,
+   "lowest_year_share": 11.1,
+   "revision_share_of_final14_rows": 57.7,
+   "rank": 5
+  },
+  {
+   "agency": "DOH",
+   "name": "DC Health",
+   "years": {
+    "2023": {
+     "orders": 677,
+     "final14_orders": 104,
+     "order_share": 15.4,
+     "dollar_share": 19.5,
+     "sep_order_share": 19.9,
+     "sep_dollar_share": 21.8
+    },
+    "2024": {
+     "orders": 371,
+     "final14_orders": 33,
+     "order_share": 8.9,
+     "dollar_share": 24.6,
+     "sep_order_share": 13.7,
+     "sep_dollar_share": 31.6
+    },
+    "2025": {
+     "orders": 295,
+     "final14_orders": 30,
+     "order_share": 10.2,
+     "dollar_share": 17.6,
+     "sep_order_share": 18.0,
+     "sep_dollar_share": 25.6
+    }
+   },
+   "orders": 1343,
+   "final14_orders": 167,
+   "order_share": 12.4,
+   "dollar_share": 20.2,
+   "final14_cents": 6236265639,
+   "sep_order_share": 17.8,
+   "sep_dollar_share": 24.6,
+   "lowest_year_share": 8.9,
+   "revision_share_of_final14_rows": 69.5,
+   "rank": 6
+  },
+  {
+   "agency": "DYRS",
+   "name": "Department of Youth Rehabilitation Services",
+   "years": {
+    "2023": {
+     "orders": 161,
+     "final14_orders": 15,
+     "order_share": 9.3,
+     "dollar_share": 12.3,
+     "sep_order_share": 18.0,
+     "sep_dollar_share": 23.4
+    },
+    "2024": {
+     "orders": 164,
+     "final14_orders": 23,
+     "order_share": 14.0,
+     "dollar_share": 15.8,
+     "sep_order_share": 15.2,
+     "sep_dollar_share": 16.4
+    },
+    "2025": {
+     "orders": 168,
+     "final14_orders": 20,
+     "order_share": 11.9,
+     "dollar_share": 16.6,
+     "sep_order_share": 16.1,
+     "sep_dollar_share": 17.8
+    }
+   },
+   "orders": 493,
+   "final14_orders": 58,
+   "order_share": 11.8,
+   "dollar_share": 15.0,
+   "final14_cents": 1313269214,
+   "sep_order_share": 16.4,
+   "sep_dollar_share": 19.1,
+   "lowest_year_share": 9.3,
+   "revision_share_of_final14_rows": 55.2,
+   "rank": 7
+  },
+  {
+   "agency": "FEMS",
+   "name": "Fire and Emergency Medical Services",
+   "years": {
+    "2023": {
+     "orders": 182,
+     "final14_orders": 22,
+     "order_share": 12.1,
+     "dollar_share": 36.8,
+     "sep_order_share": 20.9,
+     "sep_dollar_share": 39.5
+    },
+    "2024": {
+     "orders": 238,
+     "final14_orders": 26,
+     "order_share": 10.9,
+     "dollar_share": 12.6,
+     "sep_order_share": 22.7,
+     "sep_dollar_share": 18.4
+    },
+    "2025": {
+     "orders": 221,
+     "final14_orders": 27,
+     "order_share": 12.2,
+     "dollar_share": 9.2,
+     "sep_order_share": 19.9,
+     "sep_dollar_share": 14.0
+    }
+   },
+   "orders": 641,
+   "final14_orders": 75,
+   "order_share": 11.7,
+   "dollar_share": 17.1,
+   "final14_cents": 4284730748,
+   "sep_order_share": 21.2,
+   "sep_dollar_share": 21.8,
+   "lowest_year_share": 10.9,
+   "revision_share_of_final14_rows": 33.3,
+   "rank": 8
+  },
+  {
+   "agency": "DBH",
+   "name": "Department of Behavioral Health",
+   "years": {
+    "2023": {
+     "orders": 887,
+     "final14_orders": 93,
+     "order_share": 10.5,
+     "dollar_share": 19.2,
+     "sep_order_share": 19.8,
+     "sep_dollar_share": 30.9
+    },
+    "2024": {
+     "orders": 655,
+     "final14_orders": 57,
+     "order_share": 8.7,
+     "dollar_share": 9.4,
+     "sep_order_share": 17.3,
+     "sep_dollar_share": 27.6
+    },
+    "2025": {
+     "orders": 536,
+     "final14_orders": 81,
+     "order_share": 15.1,
+     "dollar_share": 21.0,
+     "sep_order_share": 21.1,
+     "sep_dollar_share": 28.5
+    }
+   },
+   "orders": 2078,
+   "final14_orders": 231,
+   "order_share": 11.1,
+   "dollar_share": 16.6,
+   "final14_cents": 4859338130,
+   "sep_order_share": 19.3,
+   "sep_dollar_share": 29.2,
+   "lowest_year_share": 8.7,
+   "revision_share_of_final14_rows": 51.9,
+   "rank": 9
+  },
+  {
+   "agency": "HBX",
+   "name": "Health Benefit Exchange Authority",
+   "years": {
+    "2023": {
+     "orders": 167,
+     "final14_orders": 10,
+     "order_share": 6.0,
+     "dollar_share": 32.4,
+     "sep_order_share": 14.4,
+     "sep_dollar_share": 39.5
+    },
+    "2024": {
+     "orders": 140,
+     "final14_orders": 19,
+     "order_share": 13.6,
+     "dollar_share": 11.9,
+     "sep_order_share": 16.4,
+     "sep_dollar_share": 23.0
+    },
+    "2025": {
+     "orders": 169,
+     "final14_orders": 23,
+     "order_share": 13.6,
+     "dollar_share": 20.9,
+     "sep_order_share": 18.3,
+     "sep_dollar_share": 40.7
+    }
+   },
+   "orders": 476,
+   "final14_orders": 52,
+   "order_share": 10.9,
+   "dollar_share": 22.4,
+   "final14_cents": 1498876437,
+   "sep_order_share": 16.4,
+   "sep_dollar_share": 35.1,
+   "lowest_year_share": 6.0,
+   "revision_share_of_final14_rows": 73.1,
+   "rank": 10
+  },
+  {
+   "agency": "DPR",
+   "name": "Department of Parks and Recreation",
+   "years": {
+    "2023": {
+     "orders": 252,
+     "final14_orders": 29,
+     "order_share": 11.5,
+     "dollar_share": 7.3,
+     "sep_order_share": 22.6,
+     "sep_dollar_share": 17.6
+    },
+    "2024": {
+     "orders": 228,
+     "final14_orders": 21,
+     "order_share": 9.2,
+     "dollar_share": 14.5,
+     "sep_order_share": 13.6,
+     "sep_dollar_share": 26.1
+    },
+    "2025": {
+     "orders": 193,
+     "final14_orders": 20,
+     "order_share": 10.4,
+     "dollar_share": 19.3,
+     "sep_order_share": 10.9,
+     "sep_dollar_share": 19.9
+    }
+   },
+   "orders": 673,
+   "final14_orders": 70,
+   "order_share": 10.4,
+   "dollar_share": 12.8,
+   "final14_cents": 531310869,
+   "sep_order_share": 16.2,
+   "sep_dollar_share": 20.7,
+   "lowest_year_share": 9.2,
+   "revision_share_of_final14_rows": 37.1,
+   "rank": 11
+  },
+  {
+   "agency": "DFS",
+   "name": "Department of Forensic Sciences",
+   "years": {
+    "2023": {
+     "orders": 254,
+     "final14_orders": 27,
+     "order_share": 10.6,
+     "dollar_share": 17.5,
+     "sep_order_share": 22.4,
+     "sep_dollar_share": 26.4
+    },
+    "2024": {
+     "orders": 274,
+     "final14_orders": 36,
+     "order_share": 13.1,
+     "dollar_share": 6.4,
+     "sep_order_share": 21.9,
+     "sep_dollar_share": 15.0
+    },
+    "2025": {
+     "orders": 268,
+     "final14_orders": 19,
+     "order_share": 7.1,
+     "dollar_share": 5.9,
+     "sep_order_share": 16.4,
+     "sep_dollar_share": 17.0
+    }
+   },
+   "orders": 796,
+   "final14_orders": 82,
+   "order_share": 10.3,
+   "dollar_share": 9.9,
+   "final14_cents": 406669221,
+   "sep_order_share": 20.2,
+   "sep_dollar_share": 19.4,
+   "lowest_year_share": 7.1,
+   "revision_share_of_final14_rows": 78.0,
+   "rank": 12
+  },
+  {
+   "agency": "CFSA",
+   "name": "Child and Family Services Agency",
+   "years": {
+    "2023": {
+     "orders": 211,
+     "final14_orders": 26,
+     "order_share": 12.3,
+     "dollar_share": 10.7,
+     "sep_order_share": 24.6,
+     "sep_dollar_share": 20.1
+    },
+    "2024": {
+     "orders": 159,
+     "final14_orders": 14,
+     "order_share": 8.8,
+     "dollar_share": 29.2,
+     "sep_order_share": 18.2,
+     "sep_dollar_share": 32.5
+    },
+    "2025": {
+     "orders": 180,
+     "final14_orders": 11,
+     "order_share": 6.1,
+     "dollar_share": 18.5,
+     "sep_order_share": 13.9,
+     "sep_dollar_share": 19.9
+    }
+   },
+   "orders": 550,
+   "final14_orders": 51,
+   "order_share": 9.3,
+   "dollar_share": 19.5,
+   "final14_cents": 2312326903,
+   "sep_order_share": 19.3,
+   "sep_dollar_share": 23.9,
+   "lowest_year_share": 6.1,
+   "revision_share_of_final14_rows": 64.7,
+   "rank": 13
+  },
+  {
+   "agency": "DHS",
+   "name": "Department of Human Services",
+   "years": {
+    "2023": {
+     "orders": 449,
+     "final14_orders": 38,
+     "order_share": 8.5,
+     "dollar_share": 15.0,
+     "sep_order_share": 20.0,
+     "sep_dollar_share": 29.1
+    },
+    "2024": {
+     "orders": 416,
+     "final14_orders": 49,
+     "order_share": 11.8,
+     "dollar_share": 13.7,
+     "sep_order_share": 15.9,
+     "sep_dollar_share": 15.8
+    },
+    "2025": {
+     "orders": 319,
+     "final14_orders": 22,
+     "order_share": 6.9,
+     "dollar_share": 6.4,
+     "sep_order_share": 17.2,
+     "sep_dollar_share": 34.2
+    }
+   },
+   "orders": 1184,
+   "final14_orders": 109,
+   "order_share": 9.2,
+   "dollar_share": 13.2,
+   "final14_cents": 12107363892,
+   "sep_order_share": 17.8,
+   "sep_dollar_share": 25.5,
+   "lowest_year_share": 6.9,
+   "revision_share_of_final14_rows": 64.2,
+   "rank": 14
+  },
+  {
+   "agency": "DDOT",
+   "name": "District Department of Transportation",
+   "years": {
+    "2023": {
+     "orders": 616,
+     "final14_orders": 50,
+     "order_share": 8.1,
+     "dollar_share": 4.9,
+     "sep_order_share": 13.0,
+     "sep_dollar_share": 9.0
+    },
+    "2024": {
+     "orders": 622,
+     "final14_orders": 45,
+     "order_share": 7.2,
+     "dollar_share": 4.3,
+     "sep_order_share": 14.5,
+     "sep_dollar_share": 6.1
+    },
+    "2025": {
+     "orders": 612,
+     "final14_orders": 45,
+     "order_share": 7.4,
+     "dollar_share": 8.0,
+     "sep_order_share": 16.2,
+     "sep_dollar_share": 16.7
+    }
+   },
+   "orders": 1850,
+   "final14_orders": 140,
+   "order_share": 7.6,
+   "dollar_share": 5.9,
+   "final14_cents": 9104302606,
+   "sep_order_share": 14.5,
+   "sep_dollar_share": 11.1,
+   "lowest_year_share": 7.2,
+   "revision_share_of_final14_rows": 15.7,
+   "rank": 15
+  },
+  {
+   "agency": "OAG",
+   "name": "Office of the Attorney General",
+   "years": {
+    "2023": {
+     "orders": 834,
+     "final14_orders": 59,
+     "order_share": 7.1,
+     "dollar_share": 2.4,
+     "sep_order_share": 12.2,
+     "sep_dollar_share": 5.7
+    },
+    "2024": {
+     "orders": 523,
+     "final14_orders": 43,
+     "order_share": 8.2,
+     "dollar_share": 9.7,
+     "sep_order_share": 12.4,
+     "sep_dollar_share": 11.6
+    },
+    "2025": {
+     "orders": 614,
+     "final14_orders": 44,
+     "order_share": 7.2,
+     "dollar_share": 10.7,
+     "sep_order_share": 12.4,
+     "sep_dollar_share": 12.2
+    }
+   },
+   "orders": 1971,
+   "final14_orders": 146,
+   "order_share": 7.4,
+   "dollar_share": 6.1,
+   "final14_cents": 451832885,
+   "sep_order_share": 12.3,
+   "sep_dollar_share": 8.7,
+   "lowest_year_share": 7.1,
+   "revision_share_of_final14_rows": 74.0,
+   "rank": 16
+  },
+  {
+   "agency": "DOES",
+   "name": "Department of Employment Services",
+   "years": {
+    "2023": {
+     "orders": 589,
+     "final14_orders": 47,
+     "order_share": 8.0,
+     "dollar_share": 11.4,
+     "sep_order_share": 11.4,
+     "sep_dollar_share": 14.2
+    },
+    "2024": {
+     "orders": 410,
+     "final14_orders": 27,
+     "order_share": 6.6,
+     "dollar_share": 6.0,
+     "sep_order_share": 13.7,
+     "sep_dollar_share": 8.1
+    },
+    "2025": {
+     "orders": 353,
+     "final14_orders": 15,
+     "order_share": 4.2,
+     "dollar_share": 4.3,
+     "sep_order_share": 7.6,
+     "sep_dollar_share": 8.3
+    }
+   },
+   "orders": 1352,
+   "final14_orders": 89,
+   "order_share": 6.6,
+   "dollar_share": 7.9,
+   "final14_cents": 1036094225,
+   "sep_order_share": 11.1,
+   "sep_dollar_share": 10.9,
+   "lowest_year_share": 4.2,
+   "revision_share_of_final14_rows": 40.4,
+   "rank": 17
+  },
+  {
+   "agency": "DCPL",
+   "name": "DC Public Library",
+   "years": {
+    "2023": {
+     "orders": 534,
+     "final14_orders": 33,
+     "order_share": 6.2,
+     "dollar_share": 7.2,
+     "sep_order_share": 14.2,
+     "sep_dollar_share": 13.9
+    },
+    "2024": {
+     "orders": 484,
+     "final14_orders": 36,
+     "order_share": 7.4,
+     "dollar_share": 6.5,
+     "sep_order_share": 16.1,
+     "sep_dollar_share": 17.6
+    },
+    "2025": {
+     "orders": 360,
+     "final14_orders": 21,
+     "order_share": 5.8,
+     "dollar_share": 17.9,
+     "sep_order_share": 10.8,
+     "sep_dollar_share": 27.4
+    }
+   },
+   "orders": 1378,
+   "final14_orders": 90,
+   "order_share": 6.5,
+   "dollar_share": 10.3,
+   "final14_cents": 758856998,
+   "sep_order_share": 14.0,
+   "sep_dollar_share": 19.3,
+   "lowest_year_share": 5.8,
+   "revision_share_of_final14_rows": 47.8,
+   "rank": 18
+  },
+  {
+   "agency": "OSSE",
+   "name": "Office of the State Superintendent of Education",
+   "years": {
+    "2023": {
+     "orders": 470,
+     "final14_orders": 18,
+     "order_share": 3.8,
+     "dollar_share": 11.7,
+     "sep_order_share": 11.7,
+     "sep_dollar_share": 20.1
+    },
+    "2024": {
+     "orders": 487,
+     "final14_orders": 36,
+     "order_share": 7.4,
+     "dollar_share": 10.1,
+     "sep_order_share": 13.1,
+     "sep_dollar_share": 16.4
+    },
+    "2025": {
+     "orders": 484,
+     "final14_orders": 27,
+     "order_share": 5.6,
+     "dollar_share": 9.3,
+     "sep_order_share": 13.0,
+     "sep_dollar_share": 14.1
+    }
+   },
+   "orders": 1441,
+   "final14_orders": 81,
+   "order_share": 5.6,
+   "dollar_share": 10.3,
+   "final14_cents": 2127367798,
+   "sep_order_share": 12.6,
+   "sep_dollar_share": 16.6,
+   "lowest_year_share": 3.8,
+   "revision_share_of_final14_rows": 67.9,
+   "rank": 19
+  },
+  {
+   "agency": "DOC",
+   "name": "Department of Corrections",
+   "years": {
+    "2023": {
+     "orders": 232,
+     "final14_orders": 11,
+     "order_share": 4.7,
+     "dollar_share": 1.8,
+     "sep_order_share": 12.9,
+     "sep_dollar_share": 8.8
+    },
+    "2024": {
+     "orders": 223,
+     "final14_orders": 18,
+     "order_share": 8.1,
+     "dollar_share": 33.6,
+     "sep_order_share": 13.0,
+     "sep_dollar_share": 76.5
+    },
+    "2025": {
+     "orders": 213,
+     "final14_orders": 7,
+     "order_share": 3.3,
+     "dollar_share": 8.5,
+     "sep_order_share": 12.7,
+     "sep_dollar_share": 11.2
+    }
+   },
+   "orders": 668,
+   "final14_orders": 36,
+   "order_share": 5.4,
+   "dollar_share": 14.4,
+   "final14_cents": 3111273802,
+   "sep_order_share": 12.9,
+   "sep_dollar_share": 31.2,
+   "lowest_year_share": 3.3,
+   "revision_share_of_final14_rows": 58.3,
+   "rank": 20
+  },
+  {
+   "agency": "DHCD",
+   "name": "Department of Housing and Community Development",
+   "years": {
+    "2023": {
+     "orders": 242,
+     "final14_orders": 10,
+     "order_share": 4.1,
+     "dollar_share": 1.2,
+     "sep_order_share": 12.0,
+     "sep_dollar_share": 2.7
+    },
+    "2024": {
+     "orders": 135,
+     "final14_orders": 7,
+     "order_share": 5.2,
+     "dollar_share": 7.3,
+     "sep_order_share": 12.6,
+     "sep_dollar_share": 11.6
+    },
+    "2025": {
+     "orders": 121,
+     "final14_orders": 8,
+     "order_share": 6.6,
+     "dollar_share": 4.3,
+     "sep_order_share": 11.6,
+     "sep_dollar_share": 6.2
+    }
+   },
+   "orders": 498,
+   "final14_orders": 25,
+   "order_share": 5.0,
+   "dollar_share": 1.4,
+   "final14_cents": 847166223,
+   "sep_order_share": 12.0,
+   "sep_dollar_share": 3.0,
+   "lowest_year_share": 4.1,
+   "revision_share_of_final14_rows": 56.0,
+   "rank": 21
+  },
+  {
+   "agency": "DHCF",
+   "name": "Department of Health Care Finance",
+   "years": {
+    "2023": {
+     "orders": 460,
+     "final14_orders": 14,
+     "order_share": 3.0,
+     "dollar_share": 6.1,
+     "sep_order_share": 8.5,
+     "sep_dollar_share": 10.5
+    },
+    "2024": {
+     "orders": 578,
+     "final14_orders": 53,
+     "order_share": 9.2,
+     "dollar_share": 6.9,
+     "sep_order_share": 10.9,
+     "sep_dollar_share": 12.3
+    },
+    "2025": {
+     "orders": 604,
+     "final14_orders": 9,
+     "order_share": 1.5,
+     "dollar_share": 1.1,
+     "sep_order_share": 3.3,
+     "sep_dollar_share": 4.5
+    }
+   },
+   "orders": 1642,
+   "final14_orders": 76,
+   "order_share": 4.6,
+   "dollar_share": 4.5,
+   "final14_cents": 2449964376,
+   "sep_order_share": 7.4,
+   "sep_dollar_share": 8.9,
+   "lowest_year_share": 1.5,
+   "revision_share_of_final14_rows": 73.7,
+   "rank": 22
+  },
+  {
+   "agency": "DCNG",
+   "name": "District of Columbia National Guard",
+   "years": {
+    "2023": {
+     "orders": 398,
+     "final14_orders": 30,
+     "order_share": 7.5,
+     "dollar_share": 16.5,
+     "sep_order_share": 16.1,
+     "sep_dollar_share": 52.7
+    },
+    "2024": {
+     "orders": 329,
+     "final14_orders": 12,
+     "order_share": 3.6,
+     "dollar_share": 4.4,
+     "sep_order_share": 6.1,
+     "sep_dollar_share": 6.9
+    },
+    "2025": {
+     "orders": 335,
+     "final14_orders": 6,
+     "order_share": 1.8,
+     "dollar_share": 0.4,
+     "sep_order_share": 9.3,
+     "sep_dollar_share": 5.9
+    }
+   },
+   "orders": 1062,
+   "final14_orders": 48,
+   "order_share": 4.5,
+   "dollar_share": 7.5,
+   "final14_cents": 140510131,
+   "sep_order_share": 10.8,
+   "sep_dollar_share": 23.4,
+   "lowest_year_share": 1.8,
+   "revision_share_of_final14_rows": 47.9,
+   "rank": 23
+  },
+  {
+   "agency": "OCFO",
+   "name": "Office of the Chief Financial Officer",
+   "years": {
+    "2023": {
+     "orders": 414,
+     "final14_orders": 31,
+     "order_share": 7.5,
+     "dollar_share": 12.4,
+     "sep_order_share": 14.0,
+     "sep_dollar_share": 14.2
+    },
+    "2024": {
+     "orders": 594,
+     "final14_orders": 11,
+     "order_share": 1.9,
+     "dollar_share": 7.1,
+     "sep_order_share": 5.1,
+     "sep_dollar_share": 13.3
+    },
+    "2025": {
+     "orders": 494,
+     "final14_orders": 18,
+     "order_share": 3.6,
+     "dollar_share": 3.6,
+     "sep_order_share": 8.5,
+     "sep_dollar_share": 5.3
+    }
+   },
+   "orders": 1502,
+   "final14_orders": 60,
+   "order_share": 4.0,
+   "dollar_share": 7.3,
+   "final14_cents": 2230014293,
+   "sep_order_share": 8.7,
+   "sep_dollar_share": 10.7,
+   "lowest_year_share": 1.9,
+   "revision_share_of_final14_rows": 63.3,
+   "rank": 24
+  },
+  {
+   "agency": "DOEE",
+   "name": "Department of Energy and Environment",
+   "years": {
+    "2023": {
+     "orders": 308,
+     "final14_orders": 5,
+     "order_share": 1.6,
+     "dollar_share": 0.6,
+     "sep_order_share": 5.5,
+     "sep_dollar_share": 1.4
+    },
+    "2024": {
+     "orders": 206,
+     "final14_orders": 11,
+     "order_share": 5.3,
+     "dollar_share": 4.2,
+     "sep_order_share": 11.7,
+     "sep_dollar_share": 10.1
+    },
+    "2025": {
+     "orders": 222,
+     "final14_orders": 13,
+     "order_share": 5.9,
+     "dollar_share": 76.0,
+     "sep_order_share": 13.5,
+     "sep_dollar_share": 77.3
+    }
+   },
+   "orders": 736,
+   "final14_orders": 29,
+   "order_share": 3.9,
+   "dollar_share": 24.5,
+   "final14_cents": 7129332951,
+   "sep_order_share": 9.6,
+   "sep_dollar_share": 26.6,
+   "lowest_year_share": 1.6,
+   "revision_share_of_final14_rows": 51.7,
+   "rank": 25
+  },
+  {
+   "agency": "MPD",
+   "name": "Metropolitan Police Department",
+   "years": {
+    "2023": {
+     "orders": 304,
+     "final14_orders": 13,
+     "order_share": 4.3,
+     "dollar_share": 11.9,
+     "sep_order_share": 6.6,
+     "sep_dollar_share": 13.1
+    },
+    "2024": {
+     "orders": 265,
+     "final14_orders": 13,
+     "order_share": 4.9,
+     "dollar_share": 2.5,
+     "sep_order_share": 9.4,
+     "sep_dollar_share": 3.2
+    },
+    "2025": {
+     "orders": 263,
+     "final14_orders": 2,
+     "order_share": 0.8,
+     "dollar_share": 0.1,
+     "sep_order_share": 3.4,
+     "sep_dollar_share": 1.1
+    }
+   },
+   "orders": 832,
+   "final14_orders": 28,
+   "order_share": 3.4,
+   "dollar_share": 4.7,
+   "final14_cents": 934881024,
+   "sep_order_share": 6.5,
+   "sep_dollar_share": 5.6,
+   "lowest_year_share": 0.8,
+   "revision_share_of_final14_rows": 53.6,
+   "rank": 26
+  },
+  {
+   "agency": "OUC",
+   "name": "Office of Unified Communications",
+   "years": {
+    "2023": {
+     "orders": 160,
+     "final14_orders": 5,
+     "order_share": 3.1,
+     "dollar_share": 0.9,
+     "sep_order_share": 6.2,
+     "sep_dollar_share": 1.0
+    },
+    "2024": {
+     "orders": 173,
+     "final14_orders": 2,
+     "order_share": 1.2,
+     "dollar_share": 0.1,
+     "sep_order_share": 6.4,
+     "sep_dollar_share": 39.1
+    },
+    "2025": {
+     "orders": 206,
+     "final14_orders": 7,
+     "order_share": 3.4,
+     "dollar_share": 0.7,
+     "sep_order_share": 4.4,
+     "sep_dollar_share": 1.0
+    }
+   },
+   "orders": 539,
+   "final14_orders": 14,
+   "order_share": 2.6,
+   "dollar_share": 0.6,
+   "final14_cents": 67487053,
+   "sep_order_share": 5.6,
+   "sep_dollar_share": 12.3,
+   "lowest_year_share": 1.2,
+   "revision_share_of_final14_rows": 42.9,
+   "rank": 27
+  },
+  {
+   "agency": "DCCOUNCIL",
+   "name": "Council of the District of Columbia",
+   "years": {
+    "2023": {
+     "orders": 134,
+     "final14_orders": 6,
+     "order_share": 4.5,
+     "dollar_share": 0.6,
+     "sep_order_share": 7.5,
+     "sep_dollar_share": 0.9
+    },
+    "2024": {
+     "orders": 102,
+     "final14_orders": 2,
+     "order_share": 2.0,
+     "dollar_share": 0.4,
+     "sep_order_share": 9.8,
+     "sep_dollar_share": 1.5
+    },
+    "2025": {
+     "orders": 132,
+     "final14_orders": 0,
+     "order_share": 0.0,
+     "dollar_share": 0.0,
+     "sep_order_share": 13.6,
+     "sep_dollar_share": 5.9
+    }
+   },
+   "orders": 368,
+   "final14_orders": 8,
+   "order_share": 2.2,
+   "dollar_share": 0.3,
+   "final14_cents": 3821574,
+   "sep_order_share": 10.3,
+   "sep_dollar_share": 2.9,
+   "lowest_year_share": 0.0,
+   "revision_share_of_final14_rows": 0.0,
+   "rank": 28
+  },
+  {
+   "agency": "DCPS",
+   "name": "District of Columbia Public Schools",
+   "years": {
+    "2023": {
+     "orders": 2974,
+     "final14_orders": 28,
+     "order_share": 0.9,
+     "dollar_share": 16.0,
+     "sep_order_share": 6.2,
+     "sep_dollar_share": 17.8
+    },
+    "2024": {
+     "orders": 3508,
+     "final14_orders": 38,
+     "order_share": 1.1,
+     "dollar_share": 13.6,
+     "sep_order_share": 2.6,
+     "sep_dollar_share": 30.5
+    },
+    "2025": {
+     "orders": 2500,
+     "final14_orders": 27,
+     "order_share": 1.1,
+     "dollar_share": 27.8,
+     "sep_order_share": 2.3,
+     "sep_dollar_share": 33.4
+    }
+   },
+   "orders": 8982,
+   "final14_orders": 93,
+   "order_share": 1.0,
+   "dollar_share": 19.2,
+   "final14_cents": 10942375127,
+   "sep_order_share": 3.7,
+   "sep_dollar_share": 27.1,
+   "lowest_year_share": 0.9,
+   "revision_share_of_final14_rows": 39.8,
+   "rank": 29
+  }
+ ],
+ "min_orders_per_year": 100,
+ "categories": {
+  "top_by_orders": [
+   {
+    "category": "Arts Services (Cultural, Design, Visual, etc.)",
+    "final14_orders": 142,
+    "final14_cents": 227288256,
+    "rest_orders": 1077,
+    "rest_cents": 3639866409,
+    "final14_order_share": 8.0,
+    "rest_order_share": 3.1,
+    "final14_dollar_share": 0.9,
+    "rest_dollar_share": 0.5,
+    "ratio": 2.6,
+    "order_rate": 11.6
+   },
+   {
+    "category": "Consulting services related to the implementation of software",
+    "final14_orders": 93,
+    "final14_cents": 757750946,
+    "rest_orders": 1571,
+    "rest_cents": 24038871118,
+    "final14_order_share": 5.2,
+    "rest_order_share": 4.5,
+    "final14_dollar_share": 3.2,
+    "rest_dollar_share": 3.4,
+    "ratio": 1.2,
+    "order_rate": 5.6
+   },
+   {
+    "category": "Professional Services, Subcontractor and Contractor >25000",
+    "final14_orders": 72,
+    "final14_cents": 1177756336,
+    "rest_orders": 1172,
+    "rest_cents": 11746459566,
+    "final14_order_share": 4.1,
+    "rest_order_share": 3.4,
+    "final14_dollar_share": 4.9,
+    "rest_dollar_share": 1.7,
+    "ratio": 1.2,
+    "order_rate": 5.8
+   },
+   {
+    "category": "Maintenance Services, Building (Not Otherwise Classified)",
+    "final14_orders": 51,
+    "final14_cents": 403686612,
+    "rest_orders": 401,
+    "rest_cents": 6872855869,
+    "final14_order_share": 2.9,
+    "rest_order_share": 1.1,
+    "final14_dollar_share": 1.7,
+    "rest_dollar_share": 1.0,
+    "ratio": 2.5,
+    "order_rate": 11.3
+   },
+   {
+    "category": "Subscriptions, software licensing, cloud based",
+    "final14_orders": 48,
+    "final14_cents": 554245297,
+    "rest_orders": 665,
+    "rest_cents": 8542361646,
+    "final14_order_share": 2.7,
+    "rest_order_share": 1.9,
+    "final14_dollar_share": 2.3,
+    "rest_dollar_share": 1.2,
+    "ratio": 1.4,
+    "order_rate": 6.7
+   },
+   {
+    "category": "Construction Management Services",
+    "final14_orders": 29,
+    "final14_cents": 2006255846,
+    "rest_orders": 541,
+    "rest_cents": 86671273316,
+    "final14_order_share": 1.6,
+    "rest_order_share": 1.6,
+    "final14_dollar_share": 8.4,
+    "rest_dollar_share": 12.4,
+    "ratio": 1.1,
+    "order_rate": 5.1
+   },
+   {
+    "category": "Miscellaneous promotional items, imprinted",
+    "final14_orders": 24,
+    "final14_cents": 30746244,
+    "rest_orders": 89,
+    "rest_cents": 134518135,
+    "final14_order_share": 1.4,
+    "rest_order_share": 0.3,
+    "final14_dollar_share": 0.1,
+    "rest_dollar_share": 0.0,
+    "ratio": 5.3,
+    "order_rate": 21.2
+   },
+   {
+    "category": "Economic Development, Domestic and Foreign",
+    "final14_orders": 22,
+    "final14_cents": 572513622,
+    "rest_orders": 144,
+    "rest_cents": 13053117409,
+    "final14_order_share": 1.2,
+    "rest_order_share": 0.4,
+    "final14_dollar_share": 2.4,
+    "rest_dollar_share": 1.9,
+    "ratio": 3.0,
+    "order_rate": 13.3
+   }
+  ],
+  "top_by_dollars": [
+   {
+    "category": "Construction Management Services",
+    "final14_orders": 29,
+    "final14_cents": 2006255846,
+    "rest_orders": 541,
+    "rest_cents": 86671273316,
+    "final14_order_share": 1.6,
+    "rest_order_share": 1.6,
+    "final14_dollar_share": 8.4,
+    "rest_dollar_share": 12.4,
+    "ratio": 1.1,
+    "order_rate": 5.1
+   },
+   {
+    "category": "Professional Services, Subcontractor and Contractor >25000",
+    "final14_orders": 72,
+    "final14_cents": 1177756336,
+    "rest_orders": 1172,
+    "rest_cents": 11746459566,
+    "final14_order_share": 4.1,
+    "rest_order_share": 3.4,
+    "final14_dollar_share": 4.9,
+    "rest_dollar_share": 1.7,
+    "ratio": 1.2,
+    "order_rate": 5.8
+   },
+   {
+    "category": "Bridge Engineering",
+    "final14_orders": 7,
+    "final14_cents": 1152315352,
+    "rest_orders": 31,
+    "rest_cents": 2080240588,
+    "final14_order_share": 0.4,
+    "rest_order_share": 0.1,
+    "final14_dollar_share": 4.8,
+    "rest_dollar_share": 0.3,
+    "ratio": 4.4,
+    "order_rate": 18.4
+   },
+   {
+    "category": "Consulting services related to the implementation of software",
+    "final14_orders": 93,
+    "final14_cents": 757750946,
+    "rest_orders": 1571,
+    "rest_cents": 24038871118,
+    "final14_order_share": 5.2,
+    "rest_order_share": 4.5,
+    "final14_dollar_share": 3.2,
+    "rest_dollar_share": 3.4,
+    "ratio": 1.2,
+    "order_rate": 5.6
+   },
+   {
+    "category": "Security guard services, buildings",
+    "final14_orders": 15,
+    "final14_cents": 732350389,
+    "rest_orders": 88,
+    "rest_cents": 4056794235,
+    "final14_order_share": 0.8,
+    "rest_order_share": 0.3,
+    "final14_dollar_share": 3.1,
+    "rest_dollar_share": 0.6,
+    "ratio": 3.4,
+    "order_rate": 14.6
+   },
+   {
+    "category": "Remove and reset existing street lights.",
+    "final14_orders": 2,
+    "final14_cents": 723000000,
+    "rest_orders": 14,
+    "rest_cents": 6299730927,
+    "final14_order_share": 0.1,
+    "rest_order_share": 0.0,
+    "final14_dollar_share": 3.0,
+    "rest_dollar_share": 0.9,
+    "ratio": 2.8,
+    "order_rate": 12.5
+   },
+   {
+    "category": "Bicycle share programs",
+    "final14_orders": 3,
+    "final14_cents": 638386700,
+    "rest_orders": 7,
+    "rest_cents": 1056937200,
+    "final14_order_share": 0.2,
+    "rest_order_share": 0.0,
+    "final14_dollar_share": 2.7,
+    "rest_dollar_share": 0.2,
+    "ratio": 8.4,
+    "order_rate": 30.0
+   },
+   {
+    "category": "Professional development",
+    "final14_orders": 14,
+    "final14_cents": 604610941,
+    "rest_orders": 648,
+    "rest_cents": 3429163976,
+    "final14_order_share": 0.8,
+    "rest_order_share": 1.9,
+    "final14_dollar_share": 2.5,
+    "rest_dollar_share": 0.5,
+    "ratio": 0.4,
+    "order_rate": 2.1
+   }
+  ],
+  "most_over_represented": [
+   {
+    "category": "Arts Services (Cultural, Design, Visual, etc.)",
+    "final14_orders": 142,
+    "final14_cents": 227288256,
+    "rest_orders": 1077,
+    "rest_cents": 3639866409,
+    "final14_order_share": 8.0,
+    "rest_order_share": 3.1,
+    "final14_dollar_share": 0.9,
+    "rest_dollar_share": 0.5,
+    "ratio": 2.6,
+    "order_rate": 11.6
+   },
+   {
+    "category": "Maintenance Services, Building (Not Otherwise Classified)",
+    "final14_orders": 51,
+    "final14_cents": 403686612,
+    "rest_orders": 401,
+    "rest_cents": 6872855869,
+    "final14_order_share": 2.9,
+    "rest_order_share": 1.1,
+    "final14_dollar_share": 1.7,
+    "rest_dollar_share": 1.0,
+    "ratio": 2.5,
+    "order_rate": 11.3
+   },
+   {
+    "category": "Subscriptions, software licensing, cloud based",
+    "final14_orders": 48,
+    "final14_cents": 554245297,
+    "rest_orders": 665,
+    "rest_cents": 8542361646,
+    "final14_order_share": 2.7,
+    "rest_order_share": 1.9,
+    "final14_dollar_share": 2.3,
+    "rest_dollar_share": 1.2,
+    "ratio": 1.4,
+    "order_rate": 6.7
+   },
+   {
+    "category": "Professional Services, Subcontractor and Contractor >25000",
+    "final14_orders": 72,
+    "final14_cents": 1177756336,
+    "rest_orders": 1172,
+    "rest_cents": 11746459566,
+    "final14_order_share": 4.1,
+    "rest_order_share": 3.4,
+    "final14_dollar_share": 4.9,
+    "rest_dollar_share": 1.7,
+    "ratio": 1.2,
+    "order_rate": 5.8
+   },
+   {
+    "category": "Consulting services related to the implementation of software",
+    "final14_orders": 93,
+    "final14_cents": 757750946,
+    "rest_orders": 1571,
+    "rest_cents": 24038871118,
+    "final14_order_share": 5.2,
+    "rest_order_share": 4.5,
+    "final14_dollar_share": 3.2,
+    "rest_dollar_share": 3.4,
+    "ratio": 1.2,
+    "order_rate": 5.6
+   }
+  ],
+  "final14_orders": 1775,
+  "rest_orders": 34902,
+  "final14_cents": 23958794209,
+  "rest_cents": 698433454707
+ },
+ "small_orders": {
+  "first": {
+   "final14_orders": 1775,
+   "rest_orders": 34902,
+   "small_share_final14": 29.2,
+   "small_share_rest": 39.7,
+   "no_contract_share_final14": 35.8,
+   "no_contract_share_rest": 47.2,
+   "small_no_contract_share_final14": 14.9,
+   "small_no_contract_share_rest": 25.6
+  },
+  "all": {
+   "final14_orders": 3928,
+   "rest_orders": 46554,
+   "small_share_final14": 22.4,
+   "small_share_rest": 35.0,
+   "no_contract_share_final14": 24.7,
+   "no_contract_share_rest": 40.6,
+   "small_no_contract_share_final14": 9.8,
+   "small_no_contract_share_rest": 21.3
+  }
+ },
+ "focus": {
+  "FEMS": {
+   "agency": "FEMS",
+   "final14": {
+    "orders": 50,
+    "with_payment": 43,
+    "without_payment": 7,
+    "median_days_to_first_payment": 20,
+    "paid_within_30": 35,
+    "paid_after_90": 0,
+    "longest_days": 79,
+    "share_paid_in_full_first_voucher": 60.0
+   },
+   "comparison": {
+    "orders": 50,
+    "with_payment": 46,
+    "without_payment": 4,
+    "median_days_to_first_payment": 41.5,
+    "paid_within_30": 17,
+    "paid_after_90": 10,
+    "longest_days": 1138,
+    "share_paid_in_full_first_voucher": 35.0
+   },
+   "final14_cents": 914301466,
+   "final14_small": 7,
+   "final14_modification": 0,
+   "comparison_modification": 0,
+   "busiest_three_days": 17,
+   "busiest_days": [
+    {
+     "date": "2025-09-25",
+     "orders": 7
+    },
+    {
+     "date": "2023-09-27",
+     "orders": 5
+    },
+    {
+     "date": "2025-09-18",
+     "orders": 5
+    }
+   ],
+   "same_day_same_vendor_groups": 1,
+   "same_day_same_vendor_orders": 3,
+   "top_vendors": [
+    {
+     "vendor": "TRICORE SYSTEMS  LLC",
+     "orders": 4
+    },
+    {
+     "vendor": "CAPITAL BUSINESS SOLUTIONS",
+     "orders": 3
+    },
+    {
+     "vendor": "OMEGA SUPPLY SERVICES, INC",
+     "orders": 2
+    }
+   ],
+   "year_end_in_title": 1,
+   "no_payment": [
+    {
+     "po": "PO695011",
+     "date": "2023-09-22",
+     "vendor": "COMPUTER AID, INC",
+     "cents": 579040,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695425",
+     "date": "2023-09-27",
+     "vendor": "INTERNATIONAL PUBLIC SAFETY DATA INSTITUTE",
+     "cents": 3664800,
+     "status": "Received"
+    },
+    {
+     "po": "PO713764",
+     "date": "2024-09-23",
+     "vendor": "ARI Phoenix Inc dba ARI Hetra",
+     "cents": 8440800,
+     "status": "Received"
+    },
+    {
+     "po": "PO714108",
+     "date": "2024-09-27",
+     "vendor": "EMERGENCY 911 SECURITY",
+     "cents": 964000,
+     "status": "Received"
+    },
+    {
+     "po": "PO729720",
+     "date": "2025-09-18",
+     "vendor": "CUMMINS SALES AND SERVICE",
+     "cents": 7500000,
+     "status": "Receiving"
+    },
+    {
+     "po": "PO729875",
+     "date": "2025-09-24",
+     "vendor": "K. NEAL INTERNATIONAL TRUCK I",
+     "cents": 5000000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO729939",
+     "date": "2025-09-25",
+     "vendor": "Fastenal Company",
+     "cents": 6000000,
+     "status": "Received"
+    }
+   ]
+  },
+  "DGS": {
+   "agency": "DGS",
+   "final14": {
+    "orders": 326,
+    "with_payment": 295,
+    "without_payment": 31,
+    "median_days_to_first_payment": 20,
+    "paid_within_30": 234,
+    "paid_after_90": 33,
+    "longest_days": 674,
+    "share_paid_in_full_first_voucher": 51.0
+   },
+   "comparison": {
+    "orders": 326,
+    "with_payment": 320,
+    "without_payment": 6,
+    "median_days_to_first_payment": 67.5,
+    "paid_within_30": 60,
+    "paid_after_90": 122,
+    "longest_days": 767,
+    "share_paid_in_full_first_voucher": 23.0
+   },
+   "final14_cents": 5786647327,
+   "final14_small": 45,
+   "final14_modification": 0,
+   "comparison_modification": 0,
+   "busiest_three_days": 115,
+   "busiest_days": [
+    {
+     "date": "2023-09-27",
+     "orders": 68
+    },
+    {
+     "date": "2023-09-26",
+     "orders": 26
+    },
+    {
+     "date": "2024-09-24",
+     "orders": 21
+    }
+   ],
+   "same_day_same_vendor_groups": 17,
+   "same_day_same_vendor_orders": 62,
+   "top_vendors": [
+    {
+     "vendor": "SPECTRUM MANAGEMENT, LLC",
+     "orders": 30
+    },
+    {
+     "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+     "orders": 23
+    },
+    {
+     "vendor": "CHIARAMONTE CONSTRUCTION COMP",
+     "orders": 10
+    }
+   ],
+   "year_end_in_title": 0,
+   "no_payment": [
+    {
+     "po": "PO694632",
+     "date": "2023-09-27",
+     "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+     "cents": 2017904,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO694638",
+     "date": "2023-09-18",
+     "vendor": "RWD CONSULTING  LLC",
+     "cents": 2500000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO694724",
+     "date": "2023-09-27",
+     "vendor": "Cornerstone Concilium, Inc.",
+     "cents": 7500000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO694954",
+     "date": "2023-09-22",
+     "vendor": "A2 Services, Inc.",
+     "cents": 987000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695033",
+     "date": "2023-09-24",
+     "vendor": "AAA COMPLETE BUILDING SERVICES, Inc.",
+     "cents": 3649478,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695035",
+     "date": "2023-09-24",
+     "vendor": "THE DONOHOE COMPANIES  INC",
+     "cents": 4060900,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695080",
+     "date": "2023-09-25",
+     "vendor": "UNITED RENTALS  INC.",
+     "cents": 601886,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695321",
+     "date": "2023-09-27",
+     "vendor": "DELL MARKETING L.P.",
+     "cents": 8811246,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695452",
+     "date": "2023-09-27",
+     "vendor": "LIGHTBOX/BLUEFIN PARTNERS",
+     "cents": 10844200,
+     "status": "Received"
+    },
+    {
+     "po": "PO695536",
+     "date": "2023-09-28",
+     "vendor": "RBK-BV JV, LLC",
+     "cents": 7945052,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO695544",
+     "date": "2023-09-28",
+     "vendor": "ALLSTATE FLOORS OF DC, LLC",
+     "cents": 8047200,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713518",
+     "date": "2024-09-17",
+     "vendor": "JJPS INC.",
+     "cents": 199610,
+     "status": "Received"
+    },
+    {
+     "po": "PO713556",
+     "date": "2024-09-17",
+     "vendor": "SOIL AND LAND USE TECHNOLOGY",
+     "cents": 4914000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713579",
+     "date": "2024-09-18",
+     "vendor": "RAPISCAN SYSTEMS INC",
+     "cents": 237641,
+     "status": "Received"
+    },
+    {
+     "po": "PO713582",
+     "date": "2024-09-18",
+     "vendor": "OFFICE SPACE SOFTWARE INC",
+     "cents": 2372500,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713750",
+     "date": "2024-09-23",
+     "vendor": "AAA COMPLETE BUILDING SERVICES, Inc.",
+     "cents": 8028851,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713787",
+     "date": "2024-09-23",
+     "vendor": "RAPISCAN SYSTEMS INC",
+     "cents": 521050,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713799",
+     "date": "2024-09-24",
+     "vendor": "ASPEN OF DC ADC MANAGEMEN",
+     "cents": 194840,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713885",
+     "date": "2024-09-24",
+     "vendor": "SPD CONTRACTING INC",
+     "cents": 3000000,
+     "status": "Ordering"
+    },
+    {
+     "po": "PO713904",
+     "date": "2024-09-25",
+     "vendor": "SPECTRUM MANAGEMENT, LLC",
+     "cents": 162300,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO714098",
+     "date": "2024-09-27",
+     "vendor": "RSC ELECTRICAL AND MECHANIC",
+     "cents": 3700000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730076",
+     "date": "2025-09-27",
+     "vendor": "Hegens Management and Consulting service",
+     "cents": 227050,
+     "status": "Receiving"
+    },
+    {
+     "po": "PO730081",
+     "date": "2025-09-27",
+     "vendor": "GLOBAL VISION AND DEVELOPMENT",
+     "cents": 2120454,
+     "status": "Received"
+    },
+    {
+     "po": "PO730089",
+     "date": "2025-09-27",
+     "vendor": "McGraw Bagnoli Architects, PLLC",
+     "cents": 39360400,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730094",
+     "date": "2025-09-27",
+     "vendor": "Hegens Management and Consulting service",
+     "cents": 556850,
+     "status": "Receiving"
+    },
+    {
+     "po": "PO730104",
+     "date": "2025-09-27",
+     "vendor": "RBK CONSTRUCTION, INC.",
+     "cents": 1600000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730105",
+     "date": "2025-09-27",
+     "vendor": "RBK CONSTRUCTION, INC.",
+     "cents": 1520000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730106",
+     "date": "2025-09-27",
+     "vendor": "RBK CONSTRUCTION, INC.",
+     "cents": 864000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730107",
+     "date": "2025-09-27",
+     "vendor": "RBK CONSTRUCTION, INC.",
+     "cents": 1724300,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730109",
+     "date": "2025-09-28",
+     "vendor": "DMY CAPITOL  LLC",
+     "cents": 1991278,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO730116",
+     "date": "2025-09-28",
+     "vendor": "Alliance Material Handling, Inc.",
+     "cents": 9500000,
+     "status": "Receiving"
+    }
+   ]
+  },
+  "OCTO": {
+   "agency": "OCTO",
+   "final14": {
+    "orders": 110,
+    "with_payment": 99,
+    "without_payment": 11,
+    "median_days_to_first_payment": 23,
+    "paid_within_30": 93,
+    "paid_after_90": 1,
+    "longest_days": 111,
+    "share_paid_in_full_first_voucher": 83.0
+   },
+   "comparison": {
+    "orders": 110,
+    "with_payment": 109,
+    "without_payment": 1,
+    "median_days_to_first_payment": 39,
+    "paid_within_30": 30,
+    "paid_after_90": 4,
+    "longest_days": 182,
+    "share_paid_in_full_first_voucher": 62.0
+   },
+   "final14_cents": 1026947441,
+   "final14_small": 51,
+   "final14_modification": 62,
+   "comparison_modification": 27,
+   "busiest_three_days": 30,
+   "busiest_days": [
+    {
+     "date": "2025-09-26",
+     "orders": 12
+    },
+    {
+     "date": "2025-09-22",
+     "orders": 9
+    },
+    {
+     "date": "2025-09-23",
+     "orders": 9
+    }
+   ],
+   "same_day_same_vendor_groups": 8,
+   "same_day_same_vendor_orders": 26,
+   "top_vendors": [
+    {
+     "vendor": "COMPUTER AID, INC",
+     "orders": 24
+    },
+    {
+     "vendor": "ADVANCED NETWORK CONSULTING",
+     "orders": 17
+    },
+    {
+     "vendor": "CARAHSOFT TECHNOLOGY CORP",
+     "orders": 8
+    }
+   ],
+   "year_end_in_title": 0,
+   "no_payment": [
+    {
+     "po": "PO694976",
+     "date": "2023-09-22",
+     "vendor": "MIDTOWN PERSONNEL, INC.",
+     "cents": 34450,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713519",
+     "date": "2024-09-17",
+     "vendor": "COMPUTER AID, INC",
+     "cents": 1320000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713723",
+     "date": "2024-09-23",
+     "vendor": "DELL MARKETING L.P.",
+     "cents": 626130,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713724",
+     "date": "2024-09-23",
+     "vendor": "DELL MARKETING L.P.",
+     "cents": 858125,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713791",
+     "date": "2024-09-23",
+     "vendor": "COMPUTER AID, INC",
+     "cents": 314272,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713822",
+     "date": "2024-09-24",
+     "vendor": "PRECISELY SOFTWARE INCORPORATE",
+     "cents": 6562671,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO713892",
+     "date": "2024-09-25",
+     "vendor": "MVS INC",
+     "cents": 852540,
+     "status": "Received"
+    },
+    {
+     "po": "PO714093",
+     "date": "2024-09-27",
+     "vendor": "Daniel J Edelman. Inc.",
+     "cents": 10000,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO729709",
+     "date": "2025-09-18",
+     "vendor": "HeroDevs, Inc.",
+     "cents": 1183000,
+     "status": "Received"
+    },
+    {
+     "po": "PO729755",
+     "date": "2025-09-19",
+     "vendor": "AVID SYSTEMS  LLC",
+     "cents": 274140,
+     "status": "Ordered"
+    },
+    {
+     "po": "PO729765",
+     "date": "2025-09-22",
+     "vendor": "COMPUTER AID, INC",
+     "cents": 7240800,
+     "status": "Ordered"
+    }
+   ]
+  }
+ },
+ "example_hetra": {
+  "supplier": "ARI Phoenix Inc dba ARI Hetra",
+  "orders": [
+   {
+    "po": "PO712365",
+    "date": "2024-08-21",
+    "cents": 8901159,
+    "status": "Received",
+    "contract": "N/A",
+    "title": "FY24 FB0 Apparatus Div CAPITAL - Hetra lifts equipment"
+   },
+   {
+    "po": "PO713764",
+    "date": "2024-09-23",
+    "cents": 8440800,
+    "status": "Received",
+    "contract": "N/A",
+    "title": "FY24 FB0 Apparatus Div Hetra Mobile lifts URGENT FY24 YEAR END"
+   },
+   {
+    "po": "PO721366",
+    "date": "2025-01-23",
+    "cents": 8440800,
+    "status": "Received",
+    "contract": "N/A",
+    "title": "FY25 FB0 Apparatus Div CAPITAL - Hetra lifts equipment"
+   }
+  ],
+  "vouchers": [
+   {
+    "po": "PO712365",
+    "voucher": "VOO21162",
+    "date": "2024-12-18",
+    "cents": 8901159,
+    "agency": "Fire and Emergency Services Department (FEMS)"
+   },
+   {
+    "po": "PO721366",
+    "voucher": "VOO40100",
+    "date": "2025-02-20",
+    "cents": 8440800,
+    "agency": "Fire and Emergency Services Department (FEMS)"
+   }
+  ],
+  "year_end_order_has_payment": false,
+  "later_same_amount_order": "PO721366",
+  "later_paid": "2025-02-20",
+  "days_year_end_to_later_payment": 150,
+  "august_order_days_to_payment": 119
+ },
+ "example_tricore": {
+  "vendor": "TRICORE SYSTEMS  LLC",
+  "date": "2023-09-27",
+  "contract": "BPAPS230007",
+  "orders": [
+   {
+    "po": "PO695469",
+    "cents": 9077700,
+    "title": "FB0 FY23 CCTV Parts & Equipment Part 1",
+    "first_payment": "2023-10-17",
+    "paid": 9077700
+   },
+   {
+    "po": "PO695489",
+    "cents": 10000000,
+    "title": "FB0 FY23 CCTV Parts & Equipment Part 2",
+    "first_payment": "2023-10-17",
+    "paid": 10000000
+   },
+   {
+    "po": "PO695492",
+    "cents": 5983713,
+    "title": "FB0 FY23 CCTV Parts & Equipment Part 3",
+    "first_payment": "2023-10-17",
+    "paid": 5983713
+   }
+  ],
+  "total": 25061413,
+  "days_to_payment": 20
+ },
+ "example_octo": {
+  "date": "2024-09-26",
+  "vendor": "COMPUTER AID, INC",
+  "contract": "CW95481",
+  "orders": [
+   {
+    "po": "PO713991",
+    "cents": 235680,
+    "title": "Modification- IT Consultants (STaR2) - FY24 - OCTO - App Tech Spclst (Entry) - InterAgency",
+    "first_payment": "2024-10-11"
+   },
+   {
+    "po": "PO713992",
+    "cents": 1162512,
+    "title": "Modification - IT Consultants (STaR2) - FY24 - OCTO - STaR2 IT Consultant (Journeyman) - InterAgency",
+    "first_payment": "2024-10-17"
+   },
+   {
+    "po": "PO714015",
+    "cents": 329976,
+    "title": "Modification - IT Consultants (STaR2) - FY24 - OCTO - Enterprise Architect Master - Local",
+    "first_payment": "2024-10-12"
+   },
+   {
+    "po": "PO714016",
+    "cents": 235704,
+    "title": "Modification - IT Consultants (STaR2) - FY24 - OCTO - Enterprise Architect Senior - Local",
+    "first_payment": "2024-10-12"
+   }
+  ],
+  "total": 1963872
+ },
+ "example_dgs_service": [
+  {
+   "po": "PO695514",
+   "title": "FY23 PSD DHS COVID Security Skyline July1-July5 - DCAM-23-NC-COVID-0007F",
+   "period_text": "July1-July5",
+   "period_end": "2023-07-05",
+   "order_date": "2023-09-27",
+   "days_after_period_end": 84,
+   "cents": 7281000,
+   "paid_cents": 6267017,
+   "first_payment": "2023-10-17",
+   "status": "Receiving",
+   "contract": "DCAM-23-NC-COVID-0007F",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC"
+  },
+  {
+   "po": "PO695512",
+   "title": "FY23 PSD ASRs Asset Class E Apr11-Jun30 - DCAM-17-NC-0007 TO96",
+   "period_text": "Apr11-Jun30",
+   "period_end": "2023-06-30",
+   "order_date": "2023-09-27",
+   "days_after_period_end": 89,
+   "cents": 38450163,
+   "paid_cents": 34902579,
+   "first_payment": "2023-10-17",
+   "status": "Receiving",
+   "contract": "DCAM-17-NC-0007 TO96",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC"
+  },
+  {
+   "po": "PO694632",
+   "title": "FY23 PSD DPR KGL ASR JULY 5, 2023 -AUGUST 26, 2023 - DCAM-17-NC-0007 - TO92",
+   "period_text": "JULY 5, 2023 -AUGUST 26, 2023",
+   "period_end": "2023-08-26",
+   "order_date": "2023-09-27",
+   "days_after_period_end": 32,
+   "cents": 2017904,
+   "paid_cents": 0,
+   "first_payment": null,
+   "status": "Ordered",
+   "contract": "DCAM-17-NC-0007 TO92",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC"
+  },
+  {
+   "po": "PO695373",
+   "title": "FY23 PSD DHS COVID Security Skyline July6-Sept11 - DCAM-23-NC-EM-0050B",
+   "period_text": "July6-Sept11",
+   "period_end": "2023-09-11",
+   "order_date": "2023-09-27",
+   "days_after_period_end": 16,
+   "cents": 99021600,
+   "paid_cents": 84962976,
+   "first_payment": "2023-10-17",
+   "status": "Receiving",
+   "contract": "DCAM-23-NC-EM-0050B",
+   "vendor": "SECURITY ASSURANCE MANAGEMENT INC"
+  }
+ ],
+ "dgs_27_sep_2023": {
+  "date": "2023-09-27",
+  "orders": 68,
+  "cents": 967660635,
+  "paid_oct_17": 21,
+  "with_payment": 64
+ },
+ "september_dollars_in_revisions": {
+  "2023": 71.1,
+  "2024": 77.8,
+  "2025": 67.8
+ },
+ "unpaid_fy2023": {
+  "final14": [
+   {
+    "po": "PO695011",
+    "agency": "FEMS",
+    "date": "2023-09-22",
+    "vendor": "COMPUTER AID, INC",
+    "cents": 579040,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695425",
+    "agency": "FEMS",
+    "date": "2023-09-27",
+    "vendor": "INTERNATIONAL PUBLIC SAFETY DATA INSTITUTE",
+    "cents": 3664800,
+    "status": "Received"
+   },
+   {
+    "po": "PO694632",
+    "agency": "DGS",
+    "date": "2023-09-27",
+    "vendor": "SECURITY ASSURANCE MANAGEMENT INC",
+    "cents": 2017904,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO694638",
+    "agency": "DGS",
+    "date": "2023-09-18",
+    "vendor": "RWD CONSULTING  LLC",
+    "cents": 2500000,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO694724",
+    "agency": "DGS",
+    "date": "2023-09-27",
+    "vendor": "Cornerstone Concilium, Inc.",
+    "cents": 7500000,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO694954",
+    "agency": "DGS",
+    "date": "2023-09-22",
+    "vendor": "A2 Services, Inc.",
+    "cents": 987000,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695033",
+    "agency": "DGS",
+    "date": "2023-09-24",
+    "vendor": "AAA COMPLETE BUILDING SERVICES, Inc.",
+    "cents": 3649478,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695035",
+    "agency": "DGS",
+    "date": "2023-09-24",
+    "vendor": "THE DONOHOE COMPANIES  INC",
+    "cents": 4060900,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695080",
+    "agency": "DGS",
+    "date": "2023-09-25",
+    "vendor": "UNITED RENTALS  INC.",
+    "cents": 601886,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695321",
+    "agency": "DGS",
+    "date": "2023-09-27",
+    "vendor": "DELL MARKETING L.P.",
+    "cents": 8811246,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695452",
+    "agency": "DGS",
+    "date": "2023-09-27",
+    "vendor": "LIGHTBOX/BLUEFIN PARTNERS",
+    "cents": 10844200,
+    "status": "Received"
+   },
+   {
+    "po": "PO695536",
+    "agency": "DGS",
+    "date": "2023-09-28",
+    "vendor": "RBK-BV JV, LLC",
+    "cents": 7945052,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO695544",
+    "agency": "DGS",
+    "date": "2023-09-28",
+    "vendor": "ALLSTATE FLOORS OF DC, LLC",
+    "cents": 8047200,
+    "status": "Ordered"
+   },
+   {
+    "po": "PO694976",
+    "agency": "OCTO",
+    "date": "2023-09-22",
+    "vendor": "MIDTOWN PERSONNEL, INC.",
+    "cents": 34450,
+    "status": "Ordered"
+   }
+  ],
+  "comparison_count": 4,
+  "final14_orders": 217,
+  "comparison_orders": 175
+ },
+ "limitations": [
+  "A revised order shows its revision date and current amount. First orders (no -V suffix) show when the order was placed, so they are the main count. The all-orders count is shown because it matches the citywide September shares.",
+  "Fiscal years 2023 to 2025 only. The download starts in January 2022, so fiscal year 2022 lacks October to December 2021 and fiscal year 2026 is incomplete.",
+  "The order date is the date entered in the purchasing system. It is not the date goods arrived or services were performed.",
+  "The payment search lists vouchers by order number. A payment made under a different order number is not found by that search. The payment records show when the city paid, not when the work was done.",
+  "Legitimate reasons for year-end orders include spending authority that must be committed by 30 September, grant deadlines, budget release timing, and (for DC Public Schools) the start of the school year in August.",
+  "The contract field is typed by hand. “No contract number” here means the field holds no digit, for example blank, N/A, none or PO ONLY.",
+  "Only two agencies were checked against payment records, and only first orders. The other agencies in the ranking were not checked."
+ ],
+ "next_records": [
+  "For PO713764: the receiving record or delivery date for the Hetra mobile lifts, and whether PO721366 replaced it",
+  "For the 17 October 2023 payments on PO695469, PO695489 and PO695492: the delivery records and the blanket purchase agreement terms",
+  "Delivery or receiving dates for any order in the ranking, to compare against the order date",
+  "The agency’s own year-end procurement guidance and spending-deadline memos, if any"
+ ],
+ "reproduce": "python3 scripts/dc_year_end.py"
+}
