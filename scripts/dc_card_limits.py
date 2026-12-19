@@ -70,6 +70,9 @@ QUERIES = {
     'dcps_same_day_sellers': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME IN (" + ','.join("'" + n.replace("'", "''") + "'" for n in COMPARE_NAMES) + ')', groupByFieldsForStatistics='VENDOR_NAME,TRANSACTION_DATE', outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='VENDOR_NAME'),
     'limit_shift': dict(where="TRANSACTION_DATE >= DATE '2024-10-29' AND TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 10000",
                         groupByFieldsForStatistics="CASE WHEN TRANSACTION_DATE < DATE '2025-10-29' THEN 'before' ELSE 'after' END," + f"CASE WHEN AGENCY = '{DCPS}' THEN 'dcps' ELSE 'other' END," + LIMIT_BANDS, outStatistics=stats(COUNT)),
+    'limit_shift_agencies': dict(where="TRANSACTION_DATE >= DATE '2024-10-29' AND TRANSACTION_AMOUNT >= 9000 AND TRANSACTION_AMOUNT < 10000",
+                                 groupByFieldsForStatistics="AGENCY,CASE WHEN TRANSACTION_DATE < DATE '2025-10-29' THEN 'before' ELSE 'after' END,CASE WHEN TRANSACTION_AMOUNT >= 9900 THEN 'near10' ELSE 'base10' END",
+                                 outStatistics=stats(COUNT), orderByFields='AGENCY'),
     'abc_2026': dict(where=f"TRANSACTION_DATE >= DATE '2026-01-01' AND TRANSACTION_AMOUNT > 0 AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_DATE', 'last'))),
     'contract_c16077': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", groupByFieldsForStatistics='AGENCYCODE', outStatistics=json.dumps([{'statisticType': 'count', 'onStatisticField': 'PONUMBER', 'outStatisticFieldName': 'n'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'first'}, {'statisticType': 'max', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'last'}])),
     'contract_c16077_suppliers': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", outFields='SUPPLIER', returnDistinctValues='true', returnGeometry='false'),
@@ -128,6 +131,8 @@ def fetch():
     got = {tuple(list(r.values())[:3]): r['N'] for r in get('limit_shift')}
     old = load('limit-shift.json')
     write(EVID / 'limit-shift.json', dict(old, **common, rows=[dict(period=p, group=g, band=b, count=got.get((p, g, b), 0)) for p in ('before', 'after') for g in ('other', 'dcps') for b in ('base5', 'near5', 'base10', 'near10')]))
+    old = load('limit-shift-agencies.json')
+    write(EVID / 'limit-shift-agencies.json', dict(old, **common, rows=[dict(agency=r['AGENCY'], period=list(r.values())[1], band=list(r.values())[2], count=r['N']) for r in get('limit_shift_agencies')]))
     a26 = get('abc_2026')
     write(EVID / 'abc-2026.json', dict(common, query_id='abc_2026', rows=[dict(agency=DCPS, near=list(r.values())[0] == 'near', count=r['N'], total=round(r['TOTAL'], 2)) for r in a26], last_transaction_ms=max(r['LAST'] for r in a26)))
     old = load('contract-c16077.json')
@@ -187,6 +192,7 @@ def ad_near_check(merch):
 def build():
     yb, bins, merch, abc, same = (load(n) for n in ['year-band.json', 'bins.json', 'near-limit-merchants.json', 'abc-by-agency-year.json', 'abc-same-day.json'])
     share, dyear, cat, apass, hist, sdays = (load(n) for n in ['dcps-merchant-share.json', 'dcps-year-near.json', 'abc-dcps-category-2500.json', 'abc-pass-dcps.json', 'card-audit-history.json', 'dcps-same-day-sellers.json'])
+    shift_ag = load('limit-shift-agencies.json')
     shift, a26, c160, lowcat = load('limit-shift.json'), load('abc-2026.json'), load('contract-c16077.json'), load('dcps-low-limit-categories.json')
     c_rows = c160['rows']
     c16077 = dict(suppliers=c160['suppliers'], lines=sum(r['lines'] for r in c_rows), dcps_lines=sum(r['lines'] for r in c_rows if r['agency_code'] == 'GA0'), agencies=len(c_rows),
@@ -199,6 +205,18 @@ def build():
             b5, b10 = sh[(per, grp, 'base5')] / 8, sh[(per, grp, 'base10')] / 8
             shift_out[f'{grp}_{per}'] = dict(near5_ratio=round(sh[(per, grp, 'near5')] / b5, 1) if b5 else None, near10=sh[(per, grp, 'near10')],
                                             over_9000=sh[(per, grp, 'base10')] + sh[(per, grp, 'near10')])
+    ag = {}
+    for r in shift_ag['rows']:
+        d = ag.setdefault(r['agency'], dict(agency=r['agency'], before=0, after=0, after_near10=0))
+        d[r['period']] += r['count']
+        if r['period'] == 'after' and r['band'] == 'near10':
+            d['after_near10'] += r['count']
+    ag_rows = sorted(ag.values(), key=lambda d: -d['after'])
+    others_ag = [d for d in ag_rows if d['agency'] != DCPS]
+    dcps_ag = ag.get(DCPS, dict(before=0, after=0, after_near10=0))
+    shift_out['by_agency_9000_9999'] = dict(rows=ag_rows, other_before=sum(d['before'] for d in others_ag), other_after=sum(d['after'] for d in others_ag),
+                                          other_agencies_after=sum(1 for d in others_ag if d['after']), dcps_before=dcps_ag['before'], dcps_after=dcps_ag['after'], top=others_ag[:5])
+    assert shift_out['by_agency_9000_9999']['other_after'] >= shift_out['other_after']['over_9000']
     a26_near = sum(r['count'] for r in a26['rows'] if r['near']); a26_n = sum(r['count'] for r in a26['rows'])
     abc_2026 = dict(charges=a26_n, total=round(sum(r['total'] for r in a26['rows']), 2), near=a26_near, near_share=round(a26_near / a26_n, 3), last_date=day(a26['last_transaction_ms']).isoformat())
 
@@ -444,6 +462,10 @@ def page(d):
     sd_abc = next(g for g in cmp_['same_day_by_seller'] if g['seller'].startswith('ABC Technical'))
     sd_rest = [g for g in cmp_['same_day_by_seller'] if g is not sd_abc and g['charges'] >= 150]
     ls, a26, cc = d['limit_shift'], d['abc_dcps_2026'], d['contract_c16077']
+    lsa = ls['by_agency_9000_9999']
+    nice = {'Office of the Mayor': 'the Mayor\'s office', 'Fire & Emergency Medical Services': 'Fire and EMS', 'Department of Health': 'the Health Department', 'Unknown New Agency': 'an agency the data calls "Unknown New Agency"', 'Board of Elections & Ethics': 'the Board of Elections'}
+    tops = [f"{nice.get(t['agency'], t['agency'])} ({t['after']})" for t in lsa['top'][:4]]
+    top_ag = ', '.join(tops[:-1]) + ' and ' + tops[-1]
     hist_items = ''.join(f'<li><a href="{e(h["url"])}">{e(h["publisher"])}, {e(h["date"][:4])}</a>: {e(h["finding"])}</li>' for h in d['audit_history'])
     dcps_po = [g for g in a['purchase_order_groups'] if g['agency'] == DCPS]
     ddot_po = [g for g in a['purchase_order_groups'] if g['agency'] != DCPS]
@@ -456,7 +478,7 @@ def page(d):
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-mobile.svg"><img src="assets/dc-card-limits.svg" alt="Bar chart of card charges in $100 ranges. Most ranges between $3,000 and $4,800 hold about 250 to 500 charges; $4,900 to $4,999.99 holds {hp['peak_count']:,}."></picture><figcaption>Smaller peaks at $2,000–$2,099 and $2,400–$2,599 sit at the DCPS limits for construction ($2,000) and services ($2,500); at DCPS, the merchant types most common from $2,400 to $2,500 are education and professional services. <a href="data/dc-card-limits.json">Counts</a> from the <a href="{LAYER}">city's card records</a>; limits from <a href="{DCPS_RULE}">DCPS</a>.</figcaption></figure>
 <p><strong>New check.</strong> Purchase-order records do not promise to cover purchases under $2,500, and {c['under_2500_share']:.0%} of the {c['charges']:,} card charges in these years are below that amount. A charge near a limit is normal when someone spends up to an approved amount. It does not establish a split purchase.</p>
 <h3>Does the pile-up follow the limit?</h3>
-<p>It appears to. City oversight material reportedly records a rise in the citywide card limit from $5,000 to $10,000 on October 29, 2025; we have not seen the signed policy, but the records change around then. In the year before, agencies other than DCPS made {ls['other_before']['over_9000']} charges between $9,000 and $9,999.99. In the 13 months after, they made {ls['other_after']['over_9000']}, with {ls['other_after']['near10']} just under $10,000, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. DCPS, which publishes its own $5,000 goods limit, made no charges above $9,000 after the change and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
+<p>It appears to. City oversight material reportedly records a rise in the citywide card limit from $5,000 to $10,000 on October 29, 2025; we have not seen the signed policy, but the records change around then. In the year before, agencies other than DCPS made {lsa['other_before']} charges between $9,000 and $9,999.99. In the 13 months after, {lsa['other_agencies_after']} agencies made {lsa['other_after']}, {ls['other_after']['near10']} of them from $9,900 to $9,999.99, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. No single agency drives the change; the most were at {top_ag}. DCPS, which publishes its own $5,000 goods limit, made {lsa['dcps_before']} charges between $9,000 and $9,999.99 before and {lsa['dcps_after']} after, and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
 <p class="small">Periods: {ls['periods']['before'][0]} to {ls['periods']['before'][1]} and {ls['periods']['after'][0]} to {ls['periods']['after'][1]}. <a href="data/dc-card-limits.json">Counts</a>.</p>
 <h3>ABC Technical Solution at DCPS</h3>
 <p>DCPS card spending with this seller grew from {money(first['total'])} in {first['year']} to {money(last['total'])} in {last['year']}. Its positive charges in 2026 came to {money(a26['total'])} through {long_date(datetime.fromisoformat(a26['last_date']).date())}, with {a26['near']} of {a26['charges']} charges just under $5,000.</p>
