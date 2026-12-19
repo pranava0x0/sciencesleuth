@@ -221,6 +221,7 @@ def build():
     dd, dsup = load('abc-pass-ddot.json'), load('ddot-near10k-suppliers.json')
     portal = load('ocp-portal-abc.json')
     odca = load('odca-fy25-payments.json')
+    fy25n = load('fy25-transaction-count.json')
     odca_abc = next(r for r in odca['rows'] if r['supplier'].startswith('ABC TECHNICAL'))
     portal_out = dict(source=portal['source'], rows=portal['supplier_rows'], contracts=len(portal['contracts']), agencies=len({c['agency'] for c in portal['contracts']}),
                       dcps=sum(1 for c in portal['contracts'] if 'DCPS' in c['agency']), c16077_results=portal['c16077_results'], council_catalog_hits=portal['council_catalog_hits'], list=portal['contracts'])
@@ -375,10 +376,11 @@ def build():
         abc_card_category=dict(rows=cat['rows'], over_2500_charges=sum(r['count'] for r in over), over_2500_total=round(sum(r['total'] for r in over), 2),
                                note='Merchant category describes the seller as registered with the card network, not the item bought.'),
         audit_history=hist['items'],
-        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
+        limit_shift=shift_out, abc_dcps_2026=abc_2026, contract_c16077=c16077, abc_purchase_orders_ddot=ddot, ocp_portal_abc=portal_out, fy25_count=fy25n, odca_fy25=dict(source=odca['source'], dashboard=odca['dashboard'], retrieved=odca['retrieved'], note=odca['note'], rows=odca['rows'], abc=odca_abc), outside_dcps_near=outside, dcps_low_limit_categories=lowcat['rows'],
         other_vendors=dict(card_names_with_no_rows=abc['names_with_no_rows'], purchase_order_groups=[g for g in pass_groups if g['vendor'] != 'ABC Technical Solutions']),
         limitations=[
-            'Two inputs are hand captures rather than query results: the contracts portal search for the company, and its fiscal 2025 payment total, copied from the DC Auditor\'s published CSV. Both are saved with their source addresses in the frozen inputs.',
+            f"The public layer may not hold every card charge. The city purchasing office told the Council it processed {fy25n['ocp_stated_count']:,} card transactions in fiscal 2025; the layer has {fy25n['layer_count']:,} for the same 12 months. We do not know what accounts for the gap.",
+            'Three inputs are hand captures rather than query results: the contracts portal search for the company, its fiscal 2025 payment total copied from the DC Auditor\'s published CSV, and the purchasing office\'s stated fiscal 2025 transaction count. Both are saved with their source addresses in the frozen inputs.',
             'The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.',
             'Buying up to an approved limit is normal; a charge near $5,000 does not by itself indicate a divided purchase.',
             'DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.',
