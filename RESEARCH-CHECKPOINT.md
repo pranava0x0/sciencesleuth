@@ -97,6 +97,13 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   be checked there), and the layer holds 28,554 FY2025 charges against OCP's
   stated 33,000 transactions.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
+- $1 million page vs the Council catalog: of the 106 near-$1 million orders the
+  page lists with no Council record by contract number, 38 (30 vendors) have a
+  Council contract filing naming the same vendor within 400 days of the order
+  (`docs/data/dc-million-council-catalog-crosscheck.json`, built by
+  `scripts/dc_million_catalog_crosscheck.py`). These are candidates, not
+  matches. The page's own caveat already says a filing may exist under a
+  name its search missed; a later edit could mark these rows.
 
 ## Local evidence locations
 
