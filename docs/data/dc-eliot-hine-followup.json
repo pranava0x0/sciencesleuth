@@ -1,0 +1,213 @@
+{
+  "updated_at": "2026-12-18T19:10:16.107649-05:00",
+  "timezone": "America/New_York",
+  "title": "Eliot-Hine: a credit recorded and an insurance concern narrowed",
+  "summary": "A later closeout review reports a $14,919 project credit from the 2020 audit. It also says Turner\u2019s insurance billing followed the contract, narrowing the earlier conditional recovery concern. Separate 2022 recovery recommendations remain requests rather than verified receipts.",
+  "review_scope": "Case-specific findings and agency responses read; selected original pages visually checked. This is not a claim that every appendix or all historical reports were manually reviewed.",
+  "project": {
+    "school": "Eliot-Hine Middle School",
+    "agency": "Department of General Services",
+    "construction_manager": "Turner Construction Company",
+    "related_entity": "Turner Logistics",
+    "contract_number": "DCAM-18-CS-0054",
+    "contract_number_source_id": "closeout",
+    "contract_number_pdf_page": 13,
+    "closeout_scope": "Project inception through pay application 36, July 18,2018\u2013August 31,2021",
+    "scope_source_id": "closeout",
+    "scope_pdf_page": 11
+  },
+  "outcomes": [
+    {
+      "id": "training-credit",
+      "interim_requested_credit_usd": 14919,
+      "interim_source_id": "interim",
+      "interim_pdf_pages": [
+        4,
+        11
+      ],
+      "later_reported_credit_usd": 14919,
+      "later_credit_vehicle": "Pay application 30",
+      "later_status": "Closeout reviewer found the credit returned to the owner and no further recovery action required.",
+      "source_id": "closeout",
+      "pdf_pages": [
+        7,
+        16
+      ],
+      "agency_agreed_pdf_page": 32,
+      "amount_type": "Reported project credit, not independently traced bank cash.",
+      "visually_checked_page": 16
+    },
+    {
+      "id": "sdi-contract-clarification",
+      "interim_conditional_credit_usd": 70070,
+      "interim_condition": "Credit requested if Turner Logistics costs were included in the SDI calculation.",
+      "interim_source_id": "interim",
+      "interim_pdf_page": 10,
+      "later_exposure_usd": 196511,
+      "later_status": "Closeout review says Turner billed according to the agreement, which permitted the stipulated 1.5% rate on direct work; it classifies the difference as non-recoverable exposure and recommends future contract changes.",
+      "source_id": "closeout",
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "amount_type": "Contract-pricing exposure; do not treat as unpaid overbilling or combine with the earlier conditional amount.",
+      "agency_agreed_future_contract_changes_pdf_page": 34
+    },
+    {
+      "id": "closeout-request",
+      "requested_credit_usd": 49032,
+      "components": [
+        {
+          "description": "Labor-related impact",
+          "usd": 44982,
+          "pdf_page": 13
+        },
+        {
+          "description": "Change-order calculation impact",
+          "usd": 4050,
+          "pdf_page": 14
+        }
+      ],
+      "source_id": "closeout",
+      "pdf_pages": [
+        7,
+        13,
+        14
+      ],
+      "status": "Reviewer recommended deduction from final payment, or deductive change order and reimbursement. Actual recovery not established here.",
+      "agency_response": "DGS acknowledged $41,472 labor overbilling, disputed the remaining allocation and fee treatment, and acknowledged the $4,050 change-order impact.",
+      "agency_response_pdf_pages": [
+        13,
+        14,
+        31,
+        32
+      ],
+      "actual_received_usd": null
+    }
+  ],
+  "limits": [
+    "No combined loss or outstanding-balance total: these amounts concern different recommendations, stages and contract interpretations.",
+    "RSM describes the project as generally controlled and accounted for while identifying specific deficiencies (closeout p6).",
+    "The closeout report\u2019s $424,210 fringe-cost illustration comes from judgmental sampling explicitly unsuitable for statistical extrapolation (p24); it is not a validated project-wide loss.",
+    "The 2020 report\u2019s splitting language in its risk appendix describes contractual requirements and risks; it is not an observed purchase-splitting finding.",
+    "No finding of intent, personal official-vendor relationship, fraud or criminal liability is asserted."
+  ],
+  "sources": [
+    {
+      "id": "interim",
+      "title": "Improvements to School Modernization Contract Administration Could Save District Money",
+      "published_date": "2020-10-19",
+      "official_url": "https://dcauditor.org/report/improvements-to-school-modernization-contract-administration-could-save-district-money/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf",
+      "raw_file": "data/raw/new/history/report-bc9f947e5f686f1f.pdf",
+      "native_text_file": "data/raw/new/history/report-bc9f947e5f686f1f.pages.json",
+      "sha256": "e645df24e5d24d68631e45d4493ccee8945199a2b75a3dae95e97efc960b9a96",
+      "pdf_pages": 60,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 4,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=4"
+        },
+        {
+          "pdf_page": 6,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=6"
+        },
+        {
+          "pdf_page": 10,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=10"
+        },
+        {
+          "pdf_page": 11,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=11"
+        },
+        {
+          "pdf_page": 55,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=55"
+        },
+        {
+          "pdf_page": 56,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=56"
+        },
+        {
+          "pdf_page": 57,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=57"
+        },
+        {
+          "pdf_page": 58,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/School.Modernization.Eliot_.Hine_.10.19.20.Web_.pdf#page=58"
+        }
+      ],
+      "internal_consultant_issued_date": "2020-09-11",
+      "agency_response_date": "2020-10-02"
+    },
+    {
+      "id": "closeout",
+      "title": "Eliot-Hine Middle School Modernization Construction Closeout Report",
+      "published_date": "2022-01-18",
+      "official_url": "https://dcauditor.org/report/eliot-hine-middle-school-modernization-construction-closeout-report/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf",
+      "raw_file": "data/raw/new/dc-report-96f09d5ba0be580f.pdf",
+      "native_text_file": "data/raw/new/history/report-96f09d5ba0be580f.pages.json",
+      "sha256": "1d0add70c004ce0859401790b7e30ae11dd67659c24df940de5b37f96a14c1e9",
+      "pdf_pages": 40,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 6,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=6"
+        },
+        {
+          "pdf_page": 7,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=7"
+        },
+        {
+          "pdf_page": 13,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=13"
+        },
+        {
+          "pdf_page": 14,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=14"
+        },
+        {
+          "pdf_page": 16,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=16"
+        },
+        {
+          "pdf_page": 21,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=21"
+        },
+        {
+          "pdf_page": 22,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=22"
+        },
+        {
+          "pdf_page": 24,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=24"
+        },
+        {
+          "pdf_page": 31,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=31"
+        },
+        {
+          "pdf_page": 32,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=32"
+        },
+        {
+          "pdf_page": 33,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=33"
+        },
+        {
+          "pdf_page": 34,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=34"
+        },
+        {
+          "pdf_page": 37,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=37"
+        }
+      ],
+      "internal_consultant_issued_date": "2021-11-19",
+      "consultant_transmittal_date": "2021-11-29",
+      "agency_response_date": "2022-01-04"
+    }
+  ],
+  "reproduce": "python3 scripts/dc_history_eliot_hine_curate.py"
+}

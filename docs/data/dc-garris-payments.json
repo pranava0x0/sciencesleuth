@@ -1,0 +1,189 @@
+{
+  "reviewed_at": "2026-12-19T00:38:53.980912+00:00",
+  "category": "DC spending \u00b7 Employee-owned vendors",
+  "title": "A DPR employee approved his own company\u2019s work",
+  "decision": {
+    "case": "23-0091-P",
+    "approved_date": "2024-01-11",
+    "respondent": "C. Garris",
+    "company": "Innovative Recordings",
+    "fine_usd": "15000.00",
+    "finding": "BEGA\u2019s negotiated disposition says the DPR recreation specialist wrote scopes of work, bid through his company, and approved the company\u2019s work before payment. Other personnel also reviewed invoices.",
+    "mitigation": "The respondent cooperated and accepted responsibility. He said he did not profit and wanted to ensure the youth program went ahead.",
+    "fine_received_status": "Not established"
+  },
+  "verified_payments": {
+    "po": "PO665063",
+    "sum_usd": "62000.00",
+    "vouchers": [
+      {
+        "agencyName": "Parks and Recreation (DPR)",
+        "contractNumber": "N/A",
+        "vendorName": "INNOVATIVE RECORDINGS",
+        "poNumber": "PO665063",
+        "voucherNumber": "VOL29474",
+        "paymentDate": "9/12/2022",
+        "voucherAmount": "$20,666.66"
+      },
+      {
+        "agencyName": "Parks and Recreation (DPR)",
+        "contractNumber": "N/A",
+        "vendorName": "INNOVATIVE RECORDINGS",
+        "poNumber": "PO665063",
+        "voucherNumber": "VOL21566",
+        "paymentDate": "9/2/2022",
+        "voucherAmount": "$20,666.67"
+      },
+      {
+        "agencyName": "Parks and Recreation (DPR)",
+        "contractNumber": "N/A",
+        "vendorName": "INNOVATIVE RECORDINGS",
+        "poNumber": "PO665063",
+        "voucherNumber": "VOL09878",
+        "paymentDate": "8/9/2022",
+        "voucherAmount": "$20,666.67"
+      }
+    ]
+  },
+  "stopped_invoices": {
+    "po": "PO686077-V2",
+    "invoices": [
+      {
+        "submitted": "2023-06-01",
+        "amount_usd": "9990.00",
+        "purpose": "Studio engineering supplies"
+      },
+      {
+        "submitted": "2023-06-26",
+        "amount_usd": "20666.67",
+        "purpose": "Two studio engineers"
+      }
+    ],
+    "total_usd": "30656.67",
+    "finding": "The disposition says both requests were rejected following discovery of ownership. The later PASS version is zeroed and titled DEOBLIGATION.",
+    "payment_snapshot_result": "No matching payment row found for PO686077. This supports but does not by itself prove rejection.",
+    "no_threshold_claim": "The $9,990 invoice alone does not establish deliberate splitting; the decision establishes an employee financial conflict."
+  },
+  "reported_total_not_fully_reproduced": {
+    "bega_total_usd": "70910.01",
+    "verified_usd": "62000.00",
+    "other_po": "PO481776",
+    "issue": "PASS assigns that PO to a 2013 Commission on the Arts and Humanities order for Innovative School of Performing Arts, $8,910. Its identity, agency and relationship to the decision require reconciliation; do not merge solely on the similar name. No payment row is in the 2016\u20132026 snapshot."
+  },
+  "later_order": {
+    "po": "PO726213",
+    "agency": "Commission on the Arts and Humanities",
+    "amount_usd": "5000.00",
+    "payment_date": "2025-07-02",
+    "interpretation": "A separate later order for the same vendor name. Current ownership, employee involvement and approvals are not established; no new conflict is inferred."
+  },
+  "purchase_rows": [
+    {
+      "PONUMBER": "PO481776",
+      "SUPPLIER": "Innovative School of Performing Arts",
+      "POTOTAL": "8910.0",
+      "ORDEREDDATE": "1380062160000",
+      "POTITLE": "Innovative School of the Performing Arts - SPFO-11730-2013",
+      "CONTRACTNUMBER": null,
+      "AGENCY_NAME": "Commission on the Arts and Humanities",
+      "REQUISTIONNUMBER": "RQ831047",
+      "ORDEREDDATE_ISO": "2013-09-24T22:36:00+00:00"
+    },
+    {
+      "PONUMBER": "PO665063",
+      "SUPPLIER": "INNOVATIVE RECORDINGS",
+      "POTOTAL": "62000.0",
+      "ORDEREDDATE": "1654718069000",
+      "POTITLE": "FY22 STUDIO ENGINEERING INSTRUCTION (TEENS)",
+      "CONTRACTNUMBER": "N/A",
+      "AGENCY_NAME": "Department of Parks and Recreation",
+      "REQUISTIONNUMBER": "RK210602",
+      "ORDEREDDATE_ISO": "2022-06-08T19:54:29+00:00"
+    },
+    {
+      "PONUMBER": "PO686077-V3",
+      "SUPPLIER": "INNOVATIVE RECORDINGS",
+      "POTOTAL": "0.0",
+      "ORDEREDDATE": "1695838721000",
+      "POTITLE": "(DEOBLIGATION) FY23 Studio Engineer (TEENS)",
+      "CONTRACTNUMBER": "C16900-V2",
+      "AGENCY_NAME": "Department of Parks and Recreation",
+      "REQUISTIONNUMBER": "RK239898-V4",
+      "ORDEREDDATE_ISO": "2023-09-27T18:18:41+00:00"
+    },
+    {
+      "PONUMBER": "PO726213",
+      "SUPPLIER": "INNOVATIVE RECORDINGS",
+      "POTOTAL": "5000.0",
+      "ORDEREDDATE": "1749253394000",
+      "POTITLE": "FY25 - Folks Arts Partnership with Innovative Recordings",
+      "CONTRACTNUMBER": "N/A",
+      "AGENCY_NAME": "Commission on the Arts and Humanities",
+      "REQUISTIONNUMBER": "RK303222",
+      "ORDEREDDATE_ISO": "2025-06-06T23:43:14+00:00"
+    }
+  ],
+  "payment_rows": [
+    {
+      "agencyName": "Parks and Recreation (DPR)",
+      "contractNumber": "N/A",
+      "vendorName": "INNOVATIVE RECORDINGS",
+      "poNumber": "PO665063",
+      "voucherNumber": "VOL29474",
+      "paymentDate": "9/12/2022",
+      "voucherAmount": "$20,666.66"
+    },
+    {
+      "agencyName": "Parks and Recreation (DPR)",
+      "contractNumber": "N/A",
+      "vendorName": "INNOVATIVE RECORDINGS",
+      "poNumber": "PO665063",
+      "voucherNumber": "VOL21566",
+      "paymentDate": "9/2/2022",
+      "voucherAmount": "$20,666.67"
+    },
+    {
+      "agencyName": "Parks and Recreation (DPR)",
+      "contractNumber": "N/A",
+      "vendorName": "INNOVATIVE RECORDINGS",
+      "poNumber": "PO665063",
+      "voucherNumber": "VOL09878",
+      "paymentDate": "8/9/2022",
+      "voucherAmount": "$20,666.67"
+    },
+    {
+      "agencyName": "Commission on Arts and Humanities (CAH)",
+      "contractNumber": "N/A",
+      "vendorName": "INNOVATIVE RECORDINGS",
+      "poNumber": "PO726213",
+      "voucherNumber": "VOO74606",
+      "paymentDate": "7/2/2025",
+      "voucherAmount": "$5,000.00"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bega.dc.gov/sites/bega/files/publication/attachments/In%20Re%20C.%20Garris.pdf",
+      "sha256": "84bb840b35555cd125ee5805e58b18706e1697e16a79d51fff359fdbd19e7623",
+      "local_file": "data/raw/new/history/bega/document-2a74e79dea1c691f.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "url": "https://contracts.ocp.dc.gov/api/payments/search",
+      "raw_file": "data/raw/new/history/streetcar-payments-by-contract.json",
+      "scope": "Snapshot 2016\u20132026"
+    },
+    {
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+      "method": "PASS purchase rows; exact PO matches",
+      "coverage_file": "docs/data/dc-history-coverage.json"
+    }
+  ],
+  "reproduce": "python3 scripts/dc_garris_curate.py"
+}

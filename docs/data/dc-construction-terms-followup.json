@@ -1,0 +1,348 @@
+{
+  "updated_at": "2026-12-18T19:32:15.950154-05:00",
+  "timezone": "America/New_York",
+  "title": "Later school contracts change insurance wording; billing follow-through remains unverified",
+  "summary": "Two later signed DGS school agreements replace the audited Eliot-Hine clause\u2019s explicit 1.5% of Direct Work formula with discretionary, advance-approved subcontractor default insurance at a negotiated rate after a cost-benefit analysis. Their general-conditions staff and fringe costs are within a lump sum. This selected comparison establishes later contract wording, not complete implementation or actual billing compliance.",
+  "review_scope": "Case-specific clauses, execution blocks and selected attachments read. Execution blocks and key insurance/pricing pages visually checked. This is a purposive two-contract comparison, not a representative or agencywide audit.",
+  "prior_promise": {
+    "source_id": "closeout",
+    "agency_response_date": "2022-01-04",
+    "published_date": "2022-01-18",
+    "pdf_pages": [
+      21,
+      22,
+      23,
+      24,
+      34
+    ],
+    "sdi": "DGS agreed to specify project-related or enrolled-subcontractor-only SDI costs, make actual costs subject to audit, and validate the rate during GMP development.",
+    "fringe": "DGS agreed to define fully burdened staff rates and delineate allowable and disallowed fringe costs.",
+    "original_context": "The reviewer said Turner billed SDI according to the Eliot-Hine agreement; the $196,511 comparison was non-recoverable contract-pricing exposure, not established unlawful billing."
+  },
+  "agreements": [
+    {
+      "id": "burroughs",
+      "project": "Burroughs Elementary School modernization and modular swing space",
+      "contract_number": "DCAM-24-CS-RFP-0006",
+      "contractor": "Gilbane Building Company",
+      "contract_type": "Design-build agreement with guaranteed maximum price",
+      "signed_by_contractor_date": "2024-06-14",
+      "signed_by_dgs_date": "2024-08-27",
+      "signature_pdf_page": 148,
+      "source_id": "burroughs",
+      "later_packet_date": "2026-12-15",
+      "packet_scope": "Proposed Modification 4 packet reproduces the previously signed base agreement. The modification itself is not treated as approved or paid here.",
+      "sdi_clause": {
+        "section": "9.1.6",
+        "pdf_pages": [
+          99,
+          100
+        ],
+        "observation": "DGS may allow SDI at a mutually agreed rate instead of trade-level bonds, with advance approval after a cost-benefit analysis. This section does not repeat the Eliot-Hine fixed 1.5%-of-Direct-Work formula.",
+        "limits": "The SDI section does not itself expressly name enrolled-only costs or actual-cost auditing. Other incorporated terms, exhibits, approvals and later GMP negotiations may control; the full exhibit folder could not be retrieved without authentication."
+      },
+      "staff_and_fringe": {
+        "sections": [
+          "8.2",
+          "9.2"
+        ],
+        "pdf_pages": [
+          96,
+          100
+        ],
+        "observation": "Staff and associated fringe benefits are included within lump-sum general conditions, subject to the agreement\u2019s modification rules. Exhibit E is reserved rather than an attached hourly staff-rate schedule.",
+        "exhibit_pdf_page": 148,
+        "limits": "This payment structure differs from the audited hourly-rate arrangement; the comparison does not establish whether later fringe billings duplicated costs."
+      },
+      "pricing_example": {
+        "document": "PCO 034, National Registration Nomination and Interpretive Signage Design",
+        "date": "2026-08-27",
+        "pdf_page": 38,
+        "status": "Cost proposal included in a proposed modification; not verified payment.",
+        "subcontractor_direct_cost_usd": 30000,
+        "sdi_rate_percent": 1.3,
+        "sdi_proposed_usd": 390,
+        "additional_design_fee_usd": 46800,
+        "observation": "The proposal calculates SDI on the $30,000 subcontractor line and adds the design fee separately afterward. It demonstrates the proposed calculation base in this one example, not subcontractor enrollment or actual insurer cost.",
+        "loss_or_savings_usd": null
+      }
+    },
+    {
+      "id": "chisholm",
+      "project": "Chisholm Elementary School modernization, formerly Tyler Elementary School",
+      "contract_number": "DCAM-24-CS-RFP-0032",
+      "contractor": "MCN Build, Inc.",
+      "contract_type": "Design-build agreement with guaranteed maximum price",
+      "signed_by_contractor_date": "2026-03-10",
+      "signed_by_dgs_date": "2026-03-11",
+      "signature_pdf_page": 142,
+      "source_id": "chisholm",
+      "later_packet_date": "2026-10-14",
+      "packet_scope": "Proposed Modification 3 packet reproduces the previously signed base agreement and exhibits. Proposed early-release funding is not treated as spending or loss.",
+      "sdi_clause": {
+        "section": "9.1.6",
+        "pdf_page": 95,
+        "observation": "Same advance-approval, negotiated-rate and cost-benefit-analysis condition as the Burroughs agreement; no fixed 1.5%-of-Direct-Work formula in this section.",
+        "limits": "This section does not itself expressly restrict SDI to enrolled subcontractors or set out an SDI-specific actual-cost audit. General records and other terms remain relevant."
+      },
+      "staff_and_fringe": {
+        "sections": [
+          "8.2",
+          "9.2"
+        ],
+        "pdf_pages": [
+          92,
+          96,
+          97
+        ],
+        "observation": "Lump-sum general conditions encompass construction staff, associated fringe, payroll taxes and payroll insurance; increases require specified duration/necessity conditions and written modification. Exhibit E is reserved.",
+        "exhibit_pdf_page": 142,
+        "limits": "No inference about actual staffing, fringe invoices or overbilling is established by these terms."
+      },
+      "counterevidence_and_other_controls": [
+        {
+          "observation": "The agreement requires certain cost-plus or time-and-material subcontractor records to remain available for Department review or audit.",
+          "section": "5.3.8.6",
+          "pdf_page": 76
+        },
+        {
+          "observation": "Incorporated standard construction provisions require records bearing on contract costs and expenses to be preserved and made available for three years after final settlement. These are general records protections, not proof an SDI-specific audit occurred.",
+          "section": "Standard Contract Provisions, Article 28",
+          "pdf_pages": [
+            544,
+            545
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "established": "Later executed agreements use materially different SDI wording and a lump-sum staff/fringe structure. One later proposed change-cost sheet uses a subcontractor-only line rather than a broad total including the design-fee line.",
+    "not_established": [
+      "Whether these terms were adopted because of the Eliot-Hine audit; no dated redline or policy-change directive was acquired.",
+      "Whether all elements of the 2022 promise were implemented across DGS contracts.",
+      "Whether subcontractors were enrolled, rates matched actual insurance costs, or specific cost-benefit analyses were completed.",
+      "Whether the example proposal was approved, billed or paid; no loss, savings or recovery total is calculated."
+    ],
+    "followup_records_needed": [
+      "Burroughs incorporated exhibits and GMP assumptions/clarifications, including evidence of the negotiated insurance basis.",
+      "Project-specific SDI cost-benefit analyses, enrollment schedules, rate validation and actual-cost audit records.",
+      "Executed GMP amendments and payment-application insurance/fringe support before drawing billing conclusions."
+    ]
+  },
+  "acquisition_gaps": [
+    {
+      "source_id": "burroughs",
+      "pdf_page": 150,
+      "item": "Publicly linked external SharePoint exhibit folder",
+      "url": "https://dcgovict-my.sharepoint.com/:f:/g/personal/suzi_tabot_dc_gov/EgV9y-g1foVKjsUgA-a3cRsBxRzqPZIOsaSh8mN57Z9rfQ?e=EON1pE",
+      "status": "HTTP retrieval returned a Microsoft authentication/redirect page, not exhibit files.",
+      "raw_response": "data/raw/new/history/construction-terms/burroughs-exhibits-sharepoint.html"
+    }
+  ],
+  "sources": [
+    {
+      "id": "closeout",
+      "title": "Eliot-Hine Middle School Modernization Construction Closeout Report",
+      "published_date": "2022-01-18",
+      "official_url": "https://dcauditor.org/report/eliot-hine-middle-school-modernization-construction-closeout-report/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf",
+      "raw_file": "data/raw/new/dc-report-96f09d5ba0be580f.pdf",
+      "native_text_file": "data/raw/new/history/report-96f09d5ba0be580f.pages.json",
+      "sha256": "1d0add70c004ce0859401790b7e30ae11dd67659c24df940de5b37f96a14c1e9",
+      "pdf_pages": 40,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 6,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=6"
+        },
+        {
+          "pdf_page": 7,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=7"
+        },
+        {
+          "pdf_page": 13,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=13"
+        },
+        {
+          "pdf_page": 14,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=14"
+        },
+        {
+          "pdf_page": 16,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=16"
+        },
+        {
+          "pdf_page": 21,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=21"
+        },
+        {
+          "pdf_page": 22,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=22"
+        },
+        {
+          "pdf_page": 24,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=24"
+        },
+        {
+          "pdf_page": 31,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=31"
+        },
+        {
+          "pdf_page": 32,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=32"
+        },
+        {
+          "pdf_page": 33,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=33"
+        },
+        {
+          "pdf_page": 34,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=34"
+        },
+        {
+          "pdf_page": 37,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Eliot-Hine.Modernization.Closeout.Report.1.18.22.Web_.pdf#page=37"
+        }
+      ],
+      "internal_consultant_issued_date": "2021-11-19",
+      "consultant_transmittal_date": "2021-11-29",
+      "agency_response_date": "2022-01-04"
+    },
+    {
+      "id": "burroughs",
+      "title": "Proposed Contract No. DCAM-24-CS-RFP-0006 with Gilbane Building Company",
+      "council_number": "CA26-1119",
+      "official_url": "https://lims.dccouncil.gov/Legislation/CA26-1119",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348",
+      "raw_file": "data/raw/new/history/construction-terms/CA26-1119-00.pdf",
+      "native_text_file": "data/raw/new/history/construction-terms/CA26-1119-00.pages.json",
+      "sha256": "75b19167e7d7bb9ffb0b27b7551ac9adb7fb7e67347692fc213b02761c87dcb8",
+      "pdf_pages": 150,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=2"
+        },
+        {
+          "pdf_page": 38,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=38"
+        },
+        {
+          "pdf_page": 96,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=96"
+        },
+        {
+          "pdf_page": 98,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=98"
+        },
+        {
+          "pdf_page": 99,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=99"
+        },
+        {
+          "pdf_page": 100,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=100"
+        },
+        {
+          "pdf_page": 148,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=148"
+        },
+        {
+          "pdf_page": 150,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63987/Introduction/CA26-1119-Introduction.pdf?Id=252348#page=150"
+        }
+      ]
+    },
+    {
+      "id": "chisholm",
+      "title": "Proposed Contract No. DCAM-24-CS-RFP-0032 with MCN Build, Inc.",
+      "council_number": "CA26-1033",
+      "official_url": "https://lims.dccouncil.gov/Legislation/CA26-1033",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640",
+      "raw_file": "data/raw/new/history/construction-terms/CA26-1033-00.pdf",
+      "native_text_file": "data/raw/new/history/construction-terms/CA26-1033-00.pages.json",
+      "sha256": "5eb4a3f26dbe0d8016f21a50c9e6c0063c97dd5dfd01a445b5668e843d67e2b9",
+      "pdf_pages": 718,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=2"
+        },
+        {
+          "pdf_page": 47,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=47"
+        },
+        {
+          "pdf_page": 48,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=48"
+        },
+        {
+          "pdf_page": 76,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=76"
+        },
+        {
+          "pdf_page": 92,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=92"
+        },
+        {
+          "pdf_page": 93,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=93"
+        },
+        {
+          "pdf_page": 94,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=94"
+        },
+        {
+          "pdf_page": 95,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=95"
+        },
+        {
+          "pdf_page": 96,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=96"
+        },
+        {
+          "pdf_page": 97,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=97"
+        },
+        {
+          "pdf_page": 142,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=142"
+        },
+        {
+          "pdf_page": 544,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=544"
+        },
+        {
+          "pdf_page": 545,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=545"
+        },
+        {
+          "pdf_page": 714,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=714"
+        },
+        {
+          "pdf_page": 716,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=716"
+        },
+        {
+          "pdf_page": 717,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=717"
+        },
+        {
+          "pdf_page": 718,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62693/Introduction/CA26-1033-Introduction.pdf?Id=247640#page=718"
+        }
+      ]
+    }
+  ],
+  "reproduce": "python3 scripts/dc_history_construction_followup.py"
+}
