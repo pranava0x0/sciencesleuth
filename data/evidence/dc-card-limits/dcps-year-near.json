@@ -1,0 +1,12 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "dcps_year_near",
+ "rows": [
+  {"year": 2022, "near": 124, "near_total": 616515.47, "other": 11678, "other_total": 7942558.57},
+  {"year": 2023, "near": 163, "near_total": 811220.88, "other": 12736, "other_total": 9739986.25},
+  {"year": 2024, "near": 200, "near_total": 995706.27, "other": 11415, "other_total": 9637051.23},
+  {"year": 2025, "near": 248, "near_total": 1233594.08, "other": 8379, "other_total": 8396386.91}
+ ]
+}
