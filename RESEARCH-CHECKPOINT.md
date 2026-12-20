@@ -256,3 +256,18 @@ Planned as one page each, same file pattern, a null result is acceptable and sho
 - Virginia, `va-purchase-limits`: eVA purchase orders from data.virginia.gov, 2022–2025, summed to order level. Thresholds to verify in Va. Code § 2.2-4303 G and the Agency Procurement and Surplus Property Manual before measuring (single-quote and small-purchase limits, with their effective dates). Use the procurement-type and contract fields to separate orders against existing contracts.
 - Maryland, `md-board-line`: contracts just under the $200,000 Board of Public Works approval level and the $50,000 small-procurement limit. Candidate sources: opendata.maryland.gov, eMMA public awards, Board agendas. Verify both thresholds and their dates in COMAR 21.05.07 and the Board's advisories.
 - Washington, `wa-sole-source`: the agency contract reports that the Department of Enterprise Services publishes on data.wa.gov under RCW 39.26.210. Two measures: amounts just under the direct-buy limit, and each agency's share of sole-source and emergency contracts, including repeat sole-source awards to one vendor. Verify the limits in the department's policies first.
+
+## New science ideas (20 Dec 2026, proposals only)
+
+None of these has been run. Data access is from memory of the public sources and must be confirmed before any work. Each needs a control and a stated null result.
+
+1. **Washington tide gauge: have high-tide flood days multiplied?** NOAA station 8594900 (Washington, DC), hourly water levels since 1931, open API. Count days above the NOAA minor-flood threshold per year; separate sea-level rise from river floods using the Little Falls stream gauge. Control: Baltimore and Annapolis gauges.
+2. **Did the Anacostia tunnels reduce low-oxygen days?** Follows `river-oxygen.html`. Interrupted time series around the tunnel openings (March 2018 and September 2023), using continuous dissolved-oxygen records. Control: a tributary site upstream of the sewer outfalls, and summer temperature and flow.
+3. **Is T Coronae Borealis repeating its 1945 pre-eruption dip?** The recurrent nova is overdue. Compare the current visual light curve with the years before the 1946 eruption, using Harvard plate photometry (DASCH) and public observer data. Null: the present dip is within ordinary variation.
+4. **Cherry blossom peak bloom against March temperature.** National Park Service peak-bloom dates since 1921 and the long Washington temperature record. Fit on years before 2000, predict the years after, and report the misses.
+5. **Two more Kepler candidates through the existing pixel test.** Report files for K02770.01 and K03508.01 are already downloaded. Reuse the K07833.01 light-curve and source-location code unchanged; report where it fails.
+6. **Does the Washington heat record depend on where the thermometer sits?** Compare Reagan National with Dulles, BWI and a rural cooperative station in the daily climate archive; test for breakpoints at documented station moves.
+7. **Chesapeake dead-zone forecasts against outcomes.** Compare each June forecast of summer low-oxygen volume with the measured volume, and with a forecast from Susquehanna spring flow alone.
+8. **Stars that vanished between 1950s sky-survey plates and modern surveys.** Take a few published candidates and check them on independent Harvard plates. Null: plate defects.
+
+Suggested order: 1, 2, 5 (data paths are known and work reuses existing code), then 3.
