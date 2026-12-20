@@ -114,3 +114,7 @@ Follow-up checks on the same page: (1) Same-day groups were counted for every co
 ## Maryland Board of Public Works line (md-board-line)
 
 Placebo-boundary heaping test: instead of judging a pile-up at one line, compute the same ratio (records just under the line divided by the mean of the two neighboring ranges) at every $10,000 boundary across a wide span, and report how many boundaries show a larger ratio. Round-number spikes such as exactly $200,000 are counted separately from the just-under range. The source has only annual agency-vendor payment totals, so repeated awards within 12 months cannot be tested. A small standard-library PDF text extractor searches Board agendas for named vendors; unreadable agendas are counted and disclosed.
+
+## Virginia purchase limits (va-purchase-limits)
+
+`scripts/va_purchase_limits_fetch.py` downloads the four eVA fiscal-year files (about 4 GB) and the rule documents. `scripts/va_purchase_limits.py --freeze` loads all lines into a scratch SQLite file, keeps the latest row per order line, groups amended versions (-V2, -V3) into one order, and sorts orders into three kinds: imported, against a contract, and no contract number. It writes counts in ranges of 1% of each limit, 23 round-number controls, per-agency counts, vendor pairs, same-day order groups and two examples as about 165 KB of JSON. The default run rebuilds the chart, results file and page from those inputs alone. Buyer and requester fields are never read.
