@@ -8,7 +8,8 @@ QUESTION = 'How much did DC cards spend in merchant categories auditors watch?'
 PARAMS = {
     'start': '2022-01-01',
     'end': '2026-01-01',
-    'words': ['LIQUOR', 'BAR LOUNGE', 'JEWELRY', 'BEAUTY', 'GOLF', 'GIFT CARD', 'CRUISE', 'TIMESHARE'],  # words in the category name
+    # words in the category name; % stands for any characters, because the layer writes "GIFT  CARD" with two spaces
+    'words': ['LIQUOR', 'BAR LOUNGE', 'JEWELRY', 'BEAUTY', 'GOLF', 'GIFT%CARD', 'CRUISE', 'TIMESHARE'],
     'flag_total': 10000,   # flag categories with at least this much
 }
 

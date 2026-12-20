@@ -19,8 +19,11 @@ OUT = ROOT / 'docs/data/detectors'
 CARD_LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50'
 PO_LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16'
 PO_ID = 'OBJECT_ID'    # the order layer's id field; the card layer's is OBJECTID
-# The $10,000 single-purchase limit took effect around 29 Oct 2025; $5,000 applied before.
+# An OCP oversight attachment gives 29 Oct 2025 as the date the single-purchase limit rose from $5,000 to
+# $10,000. In the layer, charges above $5,000 outside DCPS rise from December 2025 (5 in October, 10 in
+# November, 41 in December; data/evidence/dc-card-limits/limit-shift-months.json).
 LIMIT_CHANGE = '2025-10-29'
+MAX_GROUPS = 1000    # the layers return at most this many rows per request, grouped results included
 
 
 @dataclass
@@ -69,10 +72,12 @@ def between(column, start, end):
 
 def rows_from_features(q, features):
     """Turn ArcGIS features into rows in q.fields order. Statistic and group outputs come back in
-    request order; expression groups come back under server-made names, so use position."""
+    request order; expression groups come back under server-made names, so use position. Runs of
+    spaces in names are collapsed: the layers hold "Department of  Youth Rehabilitation Services" and
+    category names with doubled spaces, and the frozen inputs use single spaces."""
     rows = []
     for feat in features:
-        vals = list(feat['attributes'].values())
+        vals = [' '.join(v.split()) if isinstance(v, str) else v for v in feat['attributes'].values()]
         rows.append(vals[:len(q.fields)])
     return rows
 
@@ -90,6 +95,8 @@ def fetch(q, page=2000):
         if 'error' in data:
             raise RuntimeError(f"{q.layer}: {data['error']}")
         got = rows_from_features(q, data.get('features', []))
+        if q.stats and not q.limit and (len(got) >= MAX_GROUPS or data.get('exceededTransferLimit')):
+            raise RuntimeError(f'{q.where[:60]}...: grouped result hit the {MAX_GROUPS}-row limit; narrow the query before trusting it')
         rows += got
         if q.stats or q.limit or not data.get('exceededTransferLimit'):
             return rows
@@ -115,7 +122,8 @@ def records(frozen):
 
 
 def day(ms):
-    """Card transaction dates are stored as midnight UTC of the posting day."""
+    """Card transaction dates from 2022 on come back as midnight UTC of the transaction day (checked
+    against the live layer on 2026-12-20), so the UTC date is the day the layer shows."""
     return datetime.fromtimestamp(ms / 1000, tz=timezone.utc).date().isoformat()
 
 
