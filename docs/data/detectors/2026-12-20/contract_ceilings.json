@@ -1,0 +1,536 @@
+{
+ "name": "contract_ceilings",
+ "category": "Contract amounts just under the $1 million Council line",
+ "question": "How many contracts in the city\u2019s list are set just under $1 million, and which amounts repeat?",
+ "run_date": "2026-12-20",
+ "params": {
+  "bin": 50000,
+  "fit_range": [
+   300000,
+   2000000
+  ],
+  "window": [
+   900000,
+   1000000
+  ],
+  "degree": 3,
+  "placebo_windows": [
+   [
+    600000,
+    700000
+   ],
+   [
+    1200000,
+    1300000
+   ],
+   [
+    1500000,
+    1600000
+   ]
+  ],
+  "repeat_min": 10,
+  "exclude_fit": [
+   [
+    900000,
+    1050000
+   ]
+  ],
+  "round_placebos": [
+   [
+    450000,
+    500000
+   ],
+   [
+    700000,
+    750000
+   ],
+   [
+    1450000,
+    1500000
+   ]
+  ],
+  "degrees": [
+   2,
+   3,
+   4
+  ],
+  "bootstrap": 1000,
+  "seed": 20261220,
+  "agency_band": [
+   500000,
+   2000000
+  ],
+  "agency_min": 20,
+  "fdr": 0.05
+ },
+ "inputs": {
+  "contracts": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_contract_list_fetch.py. Vendor names that look like a person\u2019s are replaced by numbered placeholders.",
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "1,281 of 6,743 contract records are from $900,000 up to $1 million, 11.6 times the 111 a smooth curve predicts (95% interval 7.4 to 17.6; windows just under $500,000, $750,000 and $1.5 million give 0.6, 0.6, 0.9); 1,077 of them sit at 6 repeated amounts, led by $950,000 (659). 596 are standing agreements that agencies order against. 4 of 16 agencies put a larger share of their own contracts just under the line than the other agencies do, after false-discovery control.",
+  "records": 6743,
+  "near_line": 1281,
+  "bunching": {
+   "window": [
+    900000,
+    1000000
+   ],
+   "seen": 1281,
+   "expected": 110.6,
+   "ratio": 11.6,
+   "interval_95": [
+    7.4,
+    17.6
+   ],
+   "by_degree": {
+    "2": 11.6,
+    "3": 11.6,
+    "4": 12.8
+   }
+  },
+  "placebos": [
+   {
+    "window": [
+     600000,
+     700000
+    ],
+    "seen": 158,
+    "expected": 241.0,
+    "ratio": 0.7
+   },
+   {
+    "window": [
+     1200000,
+     1300000
+    ],
+    "seen": 32,
+    "expected": 41.8,
+    "ratio": 0.8
+   },
+   {
+    "window": [
+     1500000,
+     1600000
+    ],
+    "seen": 31,
+    "expected": 8.6,
+    "ratio": 3.6
+   }
+  ],
+  "round_placebos": [
+   {
+    "window": [
+     450000,
+     500000
+    ],
+    "seen": 100,
+    "expected": 161.8,
+    "ratio": 0.6
+   },
+   {
+    "window": [
+     700000,
+     750000
+    ],
+    "seen": 64,
+    "expected": 99.7,
+    "ratio": 0.6
+   },
+   {
+    "window": [
+     1450000,
+     1500000
+    ],
+    "seen": 7,
+    "expected": 7.8,
+    "ratio": 0.9
+   }
+  ],
+  "agencies": [
+   {
+    "agency": "Contracting and Procurement (OCP)",
+    "contracts_in_band": 91,
+    "just_under": 62,
+    "share": 0.681,
+    "other_agencies_share": 0.34,
+    "p": 3.5e-11,
+    "passes_fdr": true
+   },
+   {
+    "agency": "Deputy Mayor for Planning and Economic Development (DMPED)",
+    "contracts_in_band": 32,
+    "just_under": 26,
+    "share": 0.812,
+    "other_agencies_share": 0.355,
+    "p": 1.5e-07,
+    "passes_fdr": true
+   },
+   {
+    "agency": "State Superintendent of Education (OSSE)",
+    "contracts_in_band": 71,
+    "just_under": 46,
+    "share": 0.648,
+    "other_agencies_share": 0.349,
+    "p": 2.8e-07,
+    "passes_fdr": true
+   },
+   {
+    "agency": "Health (DOH)",
+    "contracts_in_band": 56,
+    "just_under": 29,
+    "share": 0.518,
+    "other_agencies_share": 0.36,
+    "p": 0.011,
+    "passes_fdr": true
+   },
+   {
+    "agency": "Human Services (DHS)",
+    "contracts_in_band": 166,
+    "just_under": 67,
+    "share": 0.404,
+    "other_agencies_share": 0.361,
+    "p": 0.15,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Behavioral Health (DBH)",
+    "contracts_in_band": 96,
+    "just_under": 37,
+    "share": 0.385,
+    "other_agencies_share": 0.366,
+    "p": 0.38,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Employment Services (DOES)",
+    "contracts_in_band": 39,
+    "just_under": 13,
+    "share": 0.333,
+    "other_agencies_share": 0.369,
+    "p": 0.73,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Chief Technology Officer (OCTO)",
+    "contracts_in_band": 45,
+    "just_under": 14,
+    "share": 0.311,
+    "other_agencies_share": 0.37,
+    "p": 0.83,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Transportation (DDOT)",
+    "contracts_in_band": 56,
+    "just_under": 15,
+    "share": 0.268,
+    "other_agencies_share": 0.372,
+    "p": 0.96,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Department Of Buildings (DOB)",
+    "contracts_in_band": 21,
+    "just_under": 4,
+    "share": 0.19,
+    "other_agencies_share": 0.371,
+    "p": 0.98,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Youth Rehabilitation Services (DYRS)",
+    "contracts_in_band": 28,
+    "just_under": 5,
+    "share": 0.179,
+    "other_agencies_share": 0.372,
+    "p": 0.99,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Department on Disability Services (DDS)",
+    "contracts_in_band": 42,
+    "just_under": 1,
+    "share": 0.024,
+    "other_agencies_share": 0.38,
+    "p": 1.0,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Fire and Emergency Services Department (FEMS)",
+    "contracts_in_band": 33,
+    "just_under": 4,
+    "share": 0.121,
+    "other_agencies_share": 0.375,
+    "p": 1.0,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Health Care Finance (DHCF)",
+    "contracts_in_band": 46,
+    "just_under": 5,
+    "share": 0.109,
+    "other_agencies_share": 0.378,
+    "p": 1.0,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Housing and Community Development (DHCD)",
+    "contracts_in_band": 20,
+    "just_under": 2,
+    "share": 0.1,
+    "other_agencies_share": 0.372,
+    "p": 1.0,
+    "passes_fdr": false
+   },
+   {
+    "agency": "Public Works (DPW)",
+    "contracts_in_band": 101,
+    "just_under": 23,
+    "share": 0.228,
+    "other_agencies_share": 0.381,
+    "p": 1.0,
+    "passes_fdr": false
+   }
+  ],
+  "repeated_amounts": [
+   {
+    "amount": 950000.0,
+    "records": 659,
+    "contracts": 338,
+    "vendors": 242,
+    "standing_agreements": 436,
+    "top_agencies": [
+     [
+      "Agency not given",
+      262
+     ],
+     [
+      "Contracting and Procurement (OCP)",
+      234
+     ],
+     [
+      "Behavioral Health (DBH)",
+      56
+     ]
+    ],
+    "example_titles": [
+     "DHS-FSA Temporary Staffing Services",
+     "FY22 DCSS OFFICE SUPPLIES",
+     "FY23 DCSS INFORMATION TECHNOLOGY EQUIPMENT AND SOFTWARE"
+    ]
+   },
+   {
+    "amount": 900000.0,
+    "records": 233,
+    "contracts": 131,
+    "vendors": 106,
+    "standing_agreements": 158,
+    "top_agencies": [
+     [
+      "Contracting and Procurement (OCP)",
+      111
+     ],
+     [
+      "Agency not given",
+      80
+     ],
+     [
+      "Office on Aging (OA)",
+      8
+     ]
+    ],
+    "example_titles": [
+     "FY25 DCSS MARKETING MEDIA AND PUBLIC INFORMATION",
+     "Engineering & Logistics Services - Engineering Project Management Constraction Management Consulting, LLC",
+     "FY23 DCSS MARKETING, MEDIA AND PUBLIC INFORMATION"
+    ]
+   },
+   {
+    "amount": 990000.0,
+    "records": 140,
+    "contracts": 71,
+    "vendors": 61,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "State Superintendent of Education (OSSE)",
+      54
+     ],
+     [
+      "Deputy Mayor for Planning and Economic Development (DMPED)",
+      48
+     ],
+     [
+      "Special Education Transportation (SET)",
+      25
+     ]
+    ],
+    "example_titles": [
+     "HCA - Nurse Staffing Services (Sage Business Services LLC)",
+     "HCA - Nurse Staffing Services (School Health Partners LLC)",
+     "Alternative Student Transporation Services"
+    ]
+   },
+   {
+    "amount": 999999.0,
+    "records": 19,
+    "contracts": 18,
+    "vendors": 15,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "Human Services (DHS)",
+      15
+     ],
+     [
+      "Transportation (DDOT)",
+      2
+     ],
+     [
+      "Department Of Buildings (DOB)",
+      2
+     ]
+    ],
+    "example_titles": [
+     "DOB - Translation Services",
+     "EMERGENCY- Meals for Migrants",
+     "EMERGENCY-Hotel Linen- Migrant - The Family Laundromat"
+    ]
+   },
+   {
+    "amount": 975000.0,
+    "records": 13,
+    "contracts": 7,
+    "vendors": 7,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "Cable Television, Film, Music and Entertainment (OFTE)",
+      8
+     ],
+     [
+      "Transportation (DDOT)",
+      4
+     ],
+     [
+      "Deputy Mayor for Planning and Economic Development (DMPED)",
+      1
+     ]
+    ],
+    "example_titles": [
+     "Project Oversight and Permit Submittal Review for DCCR and Mega Projects",
+     "Production Staffing",
+     "Administrative Staffing Services"
+    ]
+   },
+   {
+    "amount": 995000.0,
+    "records": 13,
+    "contracts": 12,
+    "vendors": 12,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "Health (DOH)",
+      4
+     ],
+     [
+      "Metropolitan Police Department (MPD)",
+      2
+     ],
+     [
+      "Employment Services (DOES)",
+      1
+     ]
+    ],
+    "example_titles": [
+     "MPD Mark43 SaaS RMS licenses, maintenance and support services",
+     "FY22 - UI Benefits Modernization Advisory & Assistance",
+     "DC Housing Authority Consulting Services - Phase II"
+    ]
+   }
+  ],
+  "exactly_at_line": 158,
+  "just_over": 51,
+  "not_standing_agreements": 685,
+  "flags": [
+   {
+    "agency": "Contracting and Procurement (OCP)",
+    "contracts_in_band": 91,
+    "just_under": 62,
+    "share": 0.681,
+    "other_agencies_share": 0.34,
+    "p": 3.5e-11,
+    "passes_fdr": true,
+    "records": 78
+   },
+   {
+    "agency": "Deputy Mayor for Planning and Economic Development (DMPED)",
+    "contracts_in_band": 32,
+    "just_under": 26,
+    "share": 0.812,
+    "other_agencies_share": 0.355,
+    "p": 1.5e-07,
+    "passes_fdr": true,
+    "records": 55
+   },
+   {
+    "agency": "State Superintendent of Education (OSSE)",
+    "contracts_in_band": 71,
+    "just_under": 46,
+    "share": 0.648,
+    "other_agencies_share": 0.349,
+    "p": 2.8e-07,
+    "passes_fdr": true,
+    "records": 75
+   },
+   {
+    "agency": "Health (DOH)",
+    "contracts_in_band": 56,
+    "just_under": 29,
+    "share": 0.518,
+    "other_agencies_share": 0.36,
+    "p": 0.011,
+    "passes_fdr": true,
+    "records": 48
+   }
+  ],
+  "rule": "The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded (D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it and whether work was divided to stay under it, which D.C. Code 2-352.02 forbids.",
+  "sources": [
+   {
+    "label": "D.C. Code 1-204.51",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+   },
+   {
+    "label": "D.C. Code 2-352.02",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02"
+   },
+   {
+    "label": "City contract list",
+    "url": "https://contracts.ocp.dc.gov/contracts/search"
+   },
+   {
+    "label": "Kleven, Bunching, Annual Review of Economics 2016",
+    "url": "https://eml.berkeley.edu/~saez/course/kleven_annualreview.pdf"
+   },
+   {
+    "label": "Carril, Rules versus discretion in public procurement",
+    "url": "https://rcarril.com/carrilJMP.pdf"
+   }
+  ],
+  "limits": [
+   "A listed amount is a ceiling or award value, not money spent.",
+   "Each option year is its own record, so one contract can appear up to five times.",
+   "The curve is a cubic fitted to $50,000 bins from $300,000 to $2 million, leaving out $900,000 to $1.05 million. Other round amounts also attract contracts, which the placebo windows show.",
+   "The interval resamples the curve\u2019s residuals 1,000 times. It measures uncertainty in the curve, not in why the amounts were chosen.",
+   "The agency comparison counts each contract once at its largest listed amount, leaves out standing agreements, and compares contracts from $500,000 to $2 million. An agency that buys many services priced near the line will pass the test for that reason alone.",
+   "A study of the federal $100,000 to $150,000 threshold change found bunching that contract splitting did not explain (Carril). A pile-up shows buyers staying under a rule, not that work was divided.",
+   "The list is the procurement office\u2019s; agencies that buy for themselves are mostly not in it."
+  ]
+ }
+}

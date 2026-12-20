@@ -98,6 +98,27 @@
    "question": "Which suppliers hold the largest share of an agency's purchase orders?",
    "summary": "30 agency and supplier pairs reach $75m in 2022-2025 orders; in 5 the supplier holds 25% or more of the agency's order dollars.",
    "flags": 5
+  },
+  {
+   "name": "contract_ceilings",
+   "category": "Contract amounts just under the $1 million Council line",
+   "question": "How many contracts in the city\u2019s list are set just under $1 million, and which amounts repeat?",
+   "summary": "1,281 of 6,743 contract records are from $900,000 up to $1 million, 11.6 times the 111 a smooth curve predicts; 1,077 of them sit at 6 repeated amounts, led by $950,000 (659). 596 are standing agreements that agencies order against.",
+   "flags": 10
+  },
+  {
+   "name": "contract_series",
+   "category": "Strings of contracts under $1 million with one vendor",
+   "question": "Which vendors hold several contracts under $1 million with one agency that start within 12 months and together pass $1 million?",
+   "summary": "68 vendor-and-agency pairs hold 3 or more contracts under $1 million that start within 12 months and together pass $1 million. In 3 of them, three or more of the contracts run a month or less; the largest such group is Samu First Response at Human Services (DHS) (23 contracts, $16.1m).",
+   "flags": 3
+  },
+  {
+   "name": "contract_spend",
+   "category": "Orders past $1 million on contracts listed under $1 million",
+   "question": "Which contracts listed under $1 million have orders totalling more than $1 million in one fiscal year?",
+   "summary": "59 contracts whose listed amounts are all under $1 million have orders totalling more than $1 million in a fiscal year (77 contract-years). In 69 contract-years every order went to one supplier; 69 of those are not standing agreements. Among those 69, a Council filing names the contract number in 21, names only the vendor in 23, and none was found for 14.",
+   "flags": 60
   }
  ]
 }
