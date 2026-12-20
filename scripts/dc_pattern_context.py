@@ -77,6 +77,9 @@ def veic_page():
     limit_rows = [[e(a), e(b), e(c), link(s, d) + (' · ' + link(s, f) if f else '')] for a, b, c, d, f in v['limits']]
     review_rows = [[link(s, k).replace(e(s[k]['name']), e(who)), e(found)] for who, k, found in v['reviews']]
     share = paid / po['pototal']
+    why_rows = [[link(s, k).replace(e(s[k]['name']), e(who)), e(txt)] for who, k, txt in v['why_reviewed']]
+    concern_rows = [[e(y), e(cn), e(resp), e(now) + ' (' + ' · '.join(link(s, k) for k in (k1, k2) if k) + ')', f'<strong>{e(st)}</strong>'] for y, cn, resp, now, k1, k2, st in v['concerns']]
+    since_txt = ' '.join(f'{e(a)}: {e(b)} ({link(s, k)}).' for a, b, k in v['since'])
     out = {'orders_2022_2025': n['window_total'], 'po650904_total': po['pototal'], 'po650904_paid': paid,
            'po650904_vouchers': len(n['payments']), 'paid_share': round(share, 4), 'retrieved': v['retrieved']}
     page = HEAD.format(title="Why does one company hold most of Energy and Environment's purchase orders?",
@@ -97,6 +100,12 @@ def veic_page():
 <p>No. It is cost reimbursement plus a fixed fee of 4% of costs, with performance incentives on top. Most incentives are paid only after option year 5, which ends on 30 September 2026, and $500,000 of that year's money is held back for them ({link(s, 'contract')}). DOEE told the Council in 2024 that the cumulative incentive decision “will be made after the conclusion of Option Year 5” ({link(s, 'doee2024')}).</p>
 <h3>What limits apply, and why?</h3>
 {table(['Limit', 'What it says', 'Why', 'Source'], limit_rows)}
+<h3>What was behind the 2018 and 2020 reviews?</h3>
+{table(['Review', 'Why and how it was done'], why_rows)}
+<h3>Do those concerns still hold?</h3>
+<p>Two of the 2020 concerns still hold because DOEE chose not to act on them, and one 2018 concern has been replaced by a larger gap in independent evaluation.</p>
+{table(['Year', 'Concern', 'Response then', 'Where it stands now', 'Status'], concern_rows)}
+<p>Newer changes the reviews did not cover: {since_txt}</p>
 <h3>Has anyone looked into it?</h3>
 <p>Yes. The inspector general, the DC Auditor and the program's own advisory board have each reviewed it, mostly on oversight and benchmarks rather than payments. We found no news coverage and no record of incentives paid or penalties applied.</p>
 {table(['Review', 'What it found'], review_rows)}
@@ -117,15 +126,19 @@ def cases_page():
         [f'<a href="#{x["id"]}">{e(x["question"])}</a>', e(x['status'])] for x in cases]
     parts = []
     for x in cases:
+        rules = ''.join(f'<li><a href="{e(r["url"])}">{e(r["rule"])}</a></li>' for r in x['rules'])
         src = ''.join(f'<li><a href="{e(s["url"])}">{e(s["name"])}</a> ({e(s["date"])}): {e(s["claim"])}</li>' for s in x['sources'])
         parts.append(f'''<h3 id="{x['id']}">{e(x['question'])}</h3>
 <p>{e(x['answer'])}</p>
-<details><summary>Deep dive</summary><ul><li><strong>What the data shows:</strong> {e(x['data'])}</li><li><strong>Ordinary explanation:</strong> {e(x['ordinary'])}</li><li><strong>What would make it a problem:</strong> {e(x['problem'])}</li><li><strong>Records that would settle it:</strong> {e(x['records'])}</li></ul><p>What public sources say:</p><ul>{src}</ul></details>''')
+<p><strong>Why it's worth a look:</strong> {e(x['why'])}</p>
+<p><strong>Compared with the norm:</strong> {e(x['norm'])}</p>
+<p><strong>Against the rules:</strong> {e(x['verdict'])}</p>
+<details><summary>Deep dive</summary><p>Rules that apply:</p><ul>{rules}</ul><ul><li><strong>What the data shows:</strong> {e(x['data'])}</li><li><strong>Ordinary explanation:</strong> {e(x['ordinary'])}</li><li><strong>What would make it a problem:</strong> {e(x['problem'])}</li><li><strong>Records that would settle it:</strong> {e(x['records'])}</li></ul><p>What public sources say:</p><ul>{src}</ul></details>''')
     page = HEAD.format(title='What do public records say about the patterns the checks flag?',
                        desc="Press releases, Council records, audits and news that explain or leave open the unusual DC card charges and purchase orders.") + f'''
 <p class="category">DC spending · Case studies</p>
 <h2>What do public records say about the patterns the checks flag?</h2>
-<p>Public records give a likely explanation for five of the nine patterns and leave four open. Each source line below is that source's own claim; how it fits the card or order record is our reading. None of the sources says anything was improper.</p>
+<p>Public records give a likely explanation for five of the nine patterns and leave four open. For each one, this page says why it stood out, how it compares with other agencies and years, and which rule it is measured against. In no case does the public record show a rule broken; in three, a charge is far above the card limit and the approval that would allow it is not public. Each source line is that source's own claim; how it fits the record is our reading.</p>
 {table(['Pattern', 'Status'], summary)}
 {''.join(parts)}
 <p><strong>What this does not show.</strong> A matching date or event is not proof of what a charge paid for. The card file names no cardholder and no item.</p>

@@ -30,7 +30,20 @@
      "claim": "The explosion was on 20 September 2024 and displaced 38 families; the District declined to extend a 33-day hotel stay."
     }
    ],
-   "records": "The agency's emergency housing log for September 2024."
+   "records": "The agency's emergency housing log for September 2024.",
+   "why": "It is the largest group of identical charges by count in the card file, and the agency's weekend share is twice the city's.",
+   "norm": "Far from typical card use: 27 of the 28 hotel groups of five or more identical charges citywide are this agency's. But hotels are what its emergency housing program buys.",
+   "verdict": "Departs from the citywide norm for a documented reason. Each charge, $2,646, is under the $5,000 limit; we found no rule broken.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "No rule bars weekend purchases. GAO's audit guide says a weekend test “would not be effective if the organization's operations routinely involve weekend and holiday purchasing.”",
+     "url": "https://www.gao.gov/assets/a76724.html"
+    }
+   ]
   },
   {
    "id": "catering",
@@ -54,7 +67,20 @@
      "claim": "The event was at 5:30 pm at the convention center."
     }
    ],
-   "records": "The card statement and the caterer's invoice."
+   "records": "The card statement and the caterer's invoice.",
+   "why": "It is the largest single card charge in 2022–2025, about 30 times the $5,000 limit, and it is food.",
+   "norm": "No other card charge in 2022–2025 is larger; the next largest are the Public Works charges of $88,300.",
+   "verdict": "Departs from both the card limit and the food rule unless the card had a raised limit and OCP approved a food waiver; neither approval is public.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "OCP card policy lists food as prohibited unless OCP approves a waiver before the purchase.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    }
+   ]
   },
   {
    "id": "stockbridge",
@@ -78,7 +104,20 @@
      "claim": "Stockbridge is described as the only certified business enterprise able to fill an order of art, music and performing arts equipment for about 100 schools, estimated at $364,160."
     }
    ],
-   "records": "The schools and cardholders behind the 15 charges, and the invoices."
+   "records": "The schools and cardholders behind the 15 charges, and the invoices.",
+   "why": "It is the largest same-day group outside hotels, travel and online marketplaces.",
+   "norm": "20 of the 23 such groups are DCPS, so DCPS buys this way more than other agencies; DCPS is also the agency a 2003 audit found splitting card purchases.",
+   "verdict": "Each charge is under the $5,000 goods limit. It breaks the splitting rule only if the 15 charges were one school's single need, which the card file cannot show.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 2-354.07(b) and 27 DCMR § 1800.2: a purchase “shall not be parceled, split, divided, or purchased over a period of time” to stay under the limit.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07"
+    },
+    {
+     "rule": "DCPS card rules: up to $5,000 for goods, $2,500 for services, $2,000 for construction; food, catering and entertainment need prior authorization.",
+     "url": "https://dcps.dc.gov/node/1320606"
+    }
+   ]
   },
   {
    "id": "edconnective",
@@ -102,7 +141,20 @@
      "claim": "Cardholders can make individual purchases “of up to $5,000 for goods, $2,500 for services, and $2,000 for construction.”"
     }
    ],
-   "records": "The invoices and whether DCPS had an agreement with EdConnective in 2023."
+   "records": "The invoices and whether DCPS had an agreement with EdConnective in 2023.",
+   "why": "Fourteen charges at exactly the DCPS services limit is the pattern auditors look for.",
+   "norm": "It is the only group of five or more identical charges in the card file at exactly $2,500.",
+   "verdict": "Each charge is at, not over, the $2,500 services limit. If the charges paid for one coaching contract, the splitting rule would apply; if each was one teacher's own package, they would not.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 2-354.07(b) and 27 DCMR § 1800.2: a purchase “shall not be parceled, split, divided, or purchased over a period of time” to stay under the limit.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07"
+    },
+    {
+     "rule": "DCPS card rules: up to $5,000 for goods, $2,500 for services, $2,000 for construction; food, catering and entertainment need prior authorization.",
+     "url": "https://dcps.dc.gov/node/1320606"
+    }
+   ]
   },
   {
    "id": "bound-tree",
@@ -126,7 +178,20 @@
      "claim": "The same medical supplies line, plus “Medical Surgical & Lab” at $1,310,000; no contract numbers."
     }
    ],
-   "records": "The Bound Tree invoices for those days and the stations they shipped to."
+   "records": "The Bound Tree invoices for those days and the stations they shipped to.",
+   "why": "Several same-day charges with one supplier that together pass $5,000 is the GAO split test.",
+   "norm": "Only four days in the period qualify, and the largest day is $14,909.48, small next to DCPS groups.",
+   "verdict": "Each charge is under the limit. Several stations restocking would be normal; one order divided would break the splitting rule. Not shown either way.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 2-354.07(b) and 27 DCMR § 1800.2: a purchase “shall not be parceled, split, divided, or purchased over a period of time” to stay under the limit.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07"
+    },
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    }
+   ]
   },
   {
    "id": "us-mint",
@@ -156,7 +221,20 @@
      "claim": "The Mint opened sales of the bronze copies after the ceremony, at $20 and $160."
     }
    ],
-   "records": "The card statement and the Mint's order confirmation."
+   "records": "The card statement and the Mint's order confirmation.",
+   "why": "Ten charges far over the limit to a coin seller, filed as government services.",
+   "norm": "Police have the second-largest total of charges over $10,000 in 2022–2025 after Public Works.",
+   "verdict": "Each $24,960 charge is about five times the card limit and needed a raised limit. If the items were employee awards worth $160 each, they would exceed the $50 cap for tangible awards; that depends on what was bought.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "6B DCMR § 1905.2: a tangible employee award such as a pin or plaque may be worth no more than $50.",
+     "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/district-of-columbia-administrative-code/title-6-personnel/subtitle-6-b-government-personnel/chapter-6-b19-incentive-awards/rule-6-b1905-non-monetary-awards"
+    }
+   ]
   },
   {
    "id": "masters",
@@ -180,7 +258,20 @@
      "claim": "No mention of a seller named Masters or of vehicles bought by card."
     }
    ],
-   "records": "The card statement for 26 April 2023 and the limit approval for that card."
+   "records": "The card statement for 26 April 2023 and the limit approval for that card.",
+   "why": "Eleven charges totaling $918,320 on one day, the largest agency total over $10,000 in the card file.",
+   "norm": "Public Works also has a $66,803 charge with Apple Ford of Lynchburg on 3 April 2023, so it was buying from vehicle dealers by card that month. No other agency has charges like this.",
+   "verdict": "Public Works is the agency the law lets buy vehicles, so who bought is within the statute. Each $88,300 charge is about 18 times the $5,000 card limit and needed an approved higher limit; none is public.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "D.C. Code § 50-211.05: only the Public Works director (and exempt agencies such as police) may buy or lease vehicles for the District.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/titles/50/chapters/2/index.full.html"
+    }
+   ]
   },
   {
    "id": "fort-myer",
@@ -204,7 +295,16 @@
      "claim": "Fort Myer “received more than $426 million from the District” in fiscal 2020–2022."
     }
    ],
-   "records": "The contract DCKA-2018-C-0006, its modifications and their Council approvals."
+   "records": "The contract DCKA-2018-C-0006, its modifications and their Council approvals.",
+   "why": "It is the only order of $1 million or more on a twelfth version, and the largest revised order in the file.",
+   "norm": "Only 5 of 2,134 orders of $1 million or more in 2022–2025 reached a tenth version; the other four are $1.2m to $1.6m.",
+   "verdict": "Revisions are allowed and no rule caps them. Whether the increases had the Council approvals the law requires cannot be checked from the public file.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 1-204.51: contracts over $1 million in 12 months, and modifications that take them there, need Council approval; the inspector general found in 2023 that contracts passing $1 million without approval were “pervasive across the District.”",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+    }
+   ]
   }
  ]
 }
