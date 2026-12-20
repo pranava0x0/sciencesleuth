@@ -417,6 +417,95 @@
     "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Declaration Resolution of 2023"
    }
   ],
+  "contract_list": {
+   "source": "https://contracts.ocp.dc.gov/api/contracts/search",
+   "retrieved": "2026-12-20",
+   "supplier_name": "SAMU First Response",
+   "records": 38,
+   "from_october_2023": {
+    "records": 37,
+    "total": "29650154.06",
+    "largest_other": "992874.51",
+    "one_month_or_less": 30,
+    "with_council_record": 0
+   },
+   "cw113915": {
+    "contract": "CW113915",
+    "title": "All Migrant Service",
+    "vendor": "Samu First Response",
+    "agency": "Human Services (DHS)",
+    "period": "Base Period",
+    "start": "2024-02-01",
+    "end": "2025-01-31",
+    "award": "2024-01-04",
+    "amount": "5956700.52",
+    "council_records": []
+   },
+   "cw119312": {
+    "contract": "CW119312",
+    "title": "DHS Reception Center Intake and Respite",
+    "vendor": "Samu First Response",
+    "agency": "Human Services (DHS)",
+    "period": "Base Period",
+    "start": "2024-08-01",
+    "end": "2024-08-31",
+    "award": "2024-07-23",
+    "amount": "677000.00",
+    "council_records": []
+   },
+   "cw103879": {
+    "contract": "CW103879",
+    "title": "OMS Site Contract",
+    "vendor": "Samu First Response",
+    "agency": "Human Services (DHS)",
+    "period": "Base Period",
+    "start": "2022-12-01",
+    "end": "2023-09-30",
+    "award": "2022-11-18",
+    "amount": "2964514.56",
+    "council_records": [
+     {
+      "number": "B25-0458",
+      "introduced": "2023-09-18",
+      "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of 2023"
+     },
+     {
+      "number": "PR25-0378",
+      "introduced": "2023-09-18",
+      "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+     }
+    ]
+   },
+   "not_listed_numbers_matched_by_amount": [
+    {
+     "po": "PO703007-V2",
+     "contract_field": "CW103897",
+     "amount": "616650.81",
+     "listed_contract": "CW114271",
+     "listed_title": "November 2023 Migrants services overall operations",
+     "start": "2023-11-01",
+     "end": "2023-11-30"
+    },
+    {
+     "po": "PO701234-V2",
+     "contract_field": "CW103897",
+     "amount": "627573.64",
+     "listed_contract": "CW114269",
+     "listed_title": "October 2023 Migrants Services Overall Operations",
+     "start": "2023-10-01",
+     "end": "2023-10-31"
+    },
+    {
+     "po": "PO703006-V2",
+     "contract_field": "CW103897",
+     "amount": "608868.35",
+     "listed_contract": "CW114274",
+     "listed_title": "December 2023 Migrants services overall operations",
+     "start": "2023-12-01",
+     "end": "2023-12-31"
+    }
+   ]
+  },
   "act_2023": {
    "number": "B25-0458",
    "act": "A25-0219",
@@ -4317,7 +4406,9 @@
  ],
  "limitations": [
   "An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.",
-  "The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract.",
+  "The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract. The Council must also approve multiyear contracts and option years that pass the line.",
+  "The count just above $1 million is not a like-for-like baseline. Round ceilings attract amounts, and a contract above the line can be funded through several smaller orders.",
+  "Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (11 of the 215 orders here).",
   "The contract field in purchase-order records is typed by hand. It includes entries such as “TBD” and misspelled numbers.",
   "The Council search is a text search of titles and filed documents. A missing match can mean the filing used another number or scanned text that the search cannot read.",
   "This is the current snapshot of the purchase-order file. A revised order can show its revision date and amount instead of the original.",
@@ -4325,7 +4416,8 @@
  ],
  "next_records": [
   "The contract files for CW115239, CW115321, CW116144 and CW116146, including the reason each month was a separate contract",
-  "Any Council transmittal or approval covering CW119312 and the other 2024–2025 migrant-services contract numbers",
+  "Any Council transmittal or approval covering CW113915 or the monthly 2024–2025 migrant-services contracts",
+  "The contract file for CW113915, including whether any payment was made under it",
   "The emergency or sole-source determinations behind the monthly contracts",
   "For other vendors: the definitized contract and Council filing that followed each letter contract"
  ],

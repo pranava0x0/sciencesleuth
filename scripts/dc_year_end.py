@@ -23,6 +23,7 @@ import statistics
 import textwrap
 import sys
 from collections import Counter, defaultdict
+from math import comb
 from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
@@ -186,7 +187,7 @@ def freeze():
     (EVID / 'oig.json').write_text(json.dumps(dict(source='docs/data/dc-review-evidence.json, report_priorities, rank 11', entry={k: entry[k] for k in ('title', 'summary', 'source_title', 'url', 'source_page', 'date', 'next_check', 'context')}), indent=1) + '\n')
     (EVID / 'focus-orders.json').write_text(json.dumps(dict(
         source=PAYMENTS_API, retrieved=man['retrieved_utc'][:10], request="POST {'FilterBy':[{'name':'PONumber','value':'PO...'}],'OrderBy':[]}",
-        rule='First orders (no revision suffix) of FEMS and OCTO placed 17-30 September in fiscal years 2023-2025, plus an evenly spaced sample of their other first orders in those years. payments = [date, voucher cents], one entry per voucher number.',
+        rule='First orders (no revision suffix) of FEMS, DGS and OCTO placed 17-30 September in fiscal years 2023-2025, plus an evenly spaced sample of their other first orders in those years. payments = [date, voucher cents], one entry per voucher number.',
         supplier_check=example, rows=focus), indent=0) + '\n')
     print('froze', len(cells), 'cells', len(top), 'categories', len(focus), 'orders with payments')
 
@@ -258,6 +259,14 @@ def payment_block(rows):
                 share_paid_in_full_first_voucher=pct(sum(r['payments'][0][1] >= r['cents'] for r in paid), len(paid), 0))
 
 
+def fisher_two_sided(a, b, c, d):
+    """Two-sided Fisher exact p-value for the table [[a, b], [c, d]]."""
+    n, r1, c1 = a + b + c + d, a + b, a + c
+    prob = lambda x: comb(r1, x) * comb(n - r1, c1 - x) / comb(n, c1)
+    p0 = prob(a)
+    return sum(prob(x) for x in range(max(0, c1 - (n - r1)), min(r1, c1) + 1) if prob(x) <= p0 * (1 + 1e-9))
+
+
 def focus_block(rows, ag):
     mine = [r for r in rows if r['agency'] == ag]
     late = [r for r in mine if r['group'] == 'final14']
@@ -271,6 +280,8 @@ def focus_block(rows, ag):
                 same_day_same_vendor_groups=sum(n >= 3 for n in sameday.values()), same_day_same_vendor_orders=sum(n for n in sameday.values() if n >= 3),
                 top_vendors=[dict(vendor=k, orders=n) for k, n in vendors.most_common(3)],
                 year_end_in_title=sum(bool(re.search(r'year[ -]?end', r['title'], re.I)) for r in late),
+                no_payment_p_value=float(f"{fisher_two_sided(sum(not r['payments'] for r in late), sum(bool(r['payments']) for r in late), sum(not r['payments'] for r in rest), sum(bool(r['payments']) for r in rest)):.2g}"),
+                no_payment_status_ordered=sum(1 for r in late if not r['payments'] and r['status'] == 'Ordered'),
                 no_payment=[dict(po=r['po'], date=r['date'], vendor=r['vendor'], cents=r['cents'], status=r['status']) for r in late if not r['payments']])
 
 
@@ -387,7 +398,8 @@ def analyze():
             'The payment search lists vouchers by order number. A payment made under a different order number is not found by that search. The payment records show when the city paid, not when the work was done.',
             'Legitimate reasons for year-end orders include spending authority that must be committed by 30 September, grant deadlines, budget release timing, and (for DC Public Schools) the start of the school year in August.',
             'The contract field is typed by hand. “No contract number” here means the field holds no digit, for example blank, N/A, none or PO ONLY.',
-            'Only two agencies were checked against payment records, and only first orders. The other agencies in the ranking were not checked.',
+            'Only three agencies were checked against payment records, and only first orders. They were chosen because they rank highest, so their gaps are not a sample of all agencies. The other agencies in the ranking were not checked.',
+            'Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (about 5% of orders). A rerun on 20 December 2026 with the dates moved back left the ranking of the three leading agencies unchanged and moved none of their shares by more than 0.2 points; the 77.5% and 54.8% revision shares became 77.6% and 54.7%.',
         ],
         next_records=[
             'For PO713764: the receiving record or delivery date for the Hetra mobile lifts, and whether PO721366 replaced it',
@@ -553,7 +565,7 @@ def page(d):
 <p>{e(cat['top_by_orders'][0]['category'])} lead the final 14 days ({cat['top_by_orders'][0]['final14_orders']} orders, {P(cat['top_by_orders'][0]['final14_order_share'])} of final-14-day orders against {P(cat['top_by_orders'][0]['rest_order_share'])} of other days; we did not look into these). Software consulting, professional services, building maintenance and software subscriptions follow. Year-end orders are larger and more often on a contract. {P(sm['small_no_contract_share_final14'])} are $10,000 or less with no contract number, against {P(sm['small_no_contract_share_rest'])} for the rest of the year.</p>
 {t_cat}
 <h3>Were year-end orders paid months later?</h3>
-<p>The three agencies’ year-end orders were paid sooner than their other orders, not later: {fe['final14']['paid_within_30']} of {fe['final14']['with_payment']} for FEMS, {dg['final14']['paid_within_30']} of {dg['final14']['with_payment']} for DGS and {oc_f['final14']['paid_within_30']} of {oc_f['final14']['with_payment']} for OCTO were first paid within 30 days. The exception is orders with no payment found under their number: {fe['final14']['without_payment']} of {fe['final14']['orders']} for FEMS, {dg['final14']['without_payment']} of {dg['final14']['orders']} for DGS and {oc_f['final14']['without_payment']} of {oc_f['final14']['orders']} for OCTO, against {fe['comparison']['without_payment']}, {dg['comparison']['without_payment']} and {oc_f['comparison']['without_payment']} of the same number of other orders. Payment dates come from the <a href="{PAYMENTS}">city’s payment search</a>, queried by order number.</p>
+<p>The three agencies’ year-end orders were paid sooner than their other orders, not later: {fe['final14']['paid_within_30']} of {fe['final14']['with_payment']} for FEMS, {dg['final14']['paid_within_30']} of {dg['final14']['with_payment']} for DGS and {oc_f['final14']['paid_within_30']} of {oc_f['final14']['with_payment']} for OCTO were first paid within 30 days. The exception is orders with no payment found under their number: {fe['final14']['without_payment']} of {fe['final14']['orders']} for FEMS, {dg['final14']['without_payment']} of {dg['final14']['orders']} for DGS and {oc_f['final14']['without_payment']} of {oc_f['final14']['orders']} for OCTO, against {fe['comparison']['without_payment']}, {dg['comparison']['without_payment']} and {oc_f['comparison']['without_payment']} of the same number of other orders. A gap that size would rarely arise by chance for DGS (Fisher exact test, p = {dg['no_payment_p_value']:.5f}) or OCTO (p = {oc_f['no_payment_p_value']:.3f}); the FEMS gap could (p = {fe['no_payment_p_value']:.2f}). {dg['no_payment_status_ordered']} of the {dg['final14']['without_payment']} unpaid DGS orders still have the status “Ordered”, the status before goods are marked received. Payment dates come from the <a href="{PAYMENTS}">city’s payment search</a>, queried by order number.</p>
 {t_pay}
 <p><strong>{e(nm('FEMS'))}.</strong> {fe['final14']['orders']} first orders worth {mm(fe['final14_cents'])} in the final 14 days, including equipment, vehicle repair and software subscriptions. Only {fe['final14_small']} are $10,000 or less. On {long_date(tc['date'])}, {e(vend(tc['vendor']))} received three orders titled “Part 1”, “Part 2” and “Part 3” for closed-circuit camera parts, {money(tc['total'], 2)} in all, under one contract-field entry, {e(tc['contract'])}. The prefix BPA usually means a blanket purchase agreement, a standing agreement for repeat buying. Each was paid in full on {long_date(tc['orders'][0]['first_payment'])}, {tc['days_to_payment']} days later. One order is titled “URGENT FY24 YEAR END”: {money(hx['orders'][1]['cents'], 2)} for “Hetra Mobile lifts”, ordered {long_date(hx['orders'][1]['date'])}. The city’s payment search shows no payment under that order number. It shows a payment of exactly {money(hx['vouchers'][1]['cents'], 2)} to the same vendor on {long_date(hx['later_paid'])}, {hx['days_year_end_to_later_payment']} days after the year-end order, under a new order {e(hx['later_same_amount_order'])} placed in January 2025. The records do not say whether the two orders are the same purchase.</p>
 <p><strong>{e(nm('OCTO'))}.</strong> {oc_f['final14']['orders']} first orders; {oc_f['final14_modification']} are titled “Modification”. On {long_date(oc['date'])}, {len(oc['orders'])} of them went to one vendor under contract {e(oc['contract'])}, {money(oc['total'], 2)} in all. Their titles name consulting roles, such as an enterprise architect, so they appear to add money for staff. They were paid between {short_date(min(o['first_payment'] for o in oc['orders']))} and {short_date(max(o['first_payment'] for o in oc['orders']))}. Of OCTO’s {oc_f['final14']['orders']} orders, {oc_f['same_day_same_vendor_orders']} are part of a group of three or more on the same day to the same vendor.</p>

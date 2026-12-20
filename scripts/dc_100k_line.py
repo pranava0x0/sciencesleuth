@@ -56,6 +56,12 @@ def day(r):
     return datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ).strftime('%Y-%m-%d')
 
 
+def shifted_day(r):
+    """Order date if the published timestamp carries the Eastern offset twice (see the limitations). Used only to count affected rows."""
+    shown = datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ)
+    return shown.replace(tzinfo=ZoneInfo('UTC')).astimezone(TZ).strftime('%Y-%m-%d')
+
+
 def base_po(p):
     return re.split(r'-V\d+$', p)[0]
 
@@ -85,7 +91,8 @@ def freeze():
             k = (r['PONUMBER'] or '').strip()
             if k and (k not in versions or (r['AGENCY_ACRONYM'] and not versions[k]['AGENCY_ACRONYM'])):
                 versions[k] = r
-    live = [r for r in versions.values() if r['POTOTAL'] > 0 and not r['STATUS'].lower().startswith('cancel')]
+    # Same rule as the $1 million and year-end pages: status Canceled is removed, the in-progress status Canceling is kept.
+    live = [r for r in versions.values() if r['POTOTAL'] > 0 and r['STATUS'].lower() not in ('cancelled', 'canceled')]
     bins = []
     for k in range(90, 100):
         bins.append(dict(lo=k * 1000, hi=(k + 1) * 1000, kind='below', count=sum(k * 1000 <= r['POTOTAL'] < (k + 1) * 1000 for r in live)))
@@ -233,7 +240,8 @@ def analyze():
         sources=dict(purchase_orders=PASS, small_purchase_law=rules['dc_code_2_354_07']['url'], bidding_law=rules['dc_code_2_354_02']['url'], small_purchase_rules=DCMR, payments=PAYMENTS, contracts=CONTRACTS),
         rules=rules,
         population=src['population'],
-        heaping=dict(bins=bins, near_count=len(near), exact_count=len(exact), above_count=len(above), baseline_mean=round(base_mean, 1),
+        heaping=dict(bins=bins, near_count=len(near), exact_count=len(exact), exact_canceling=sorted(r['PONUMBER'] for r in exact if r['STATUS'].lower() == 'canceling'),
+                     near_canceling=sum(r['STATUS'].lower() == 'canceling' for r in near), above_count=len(above), baseline_mean=round(base_mean, 1),
                      baseline_rule='Average of the nine $1,000 ranges from $90,000 to $98,999.99', ratio_near=round(len(near) / base_mean, 1),
                      above_mean=round(sum(above_counts) / len(above_counts), 1), near_total=str(sum(cents(r['POTOTAL']) for r in near)),
                      common_amounts=[dict(amount=a, orders=n) for a, n in amounts], by_year=dict(sorted(Counter(day(r)[:4] for r in near).items()))),
@@ -255,6 +263,7 @@ def analyze():
             'An order that cites a contract number may be a release under a contract or schedule that was competed earlier. The contract field is typed by hand, so we did not check each number against the contract record.',
             'The law counts one procurement requirement, not one order. Two orders for different needs can each be a valid small purchase. The records show amounts, dates and titles, not the requirement behind them.',
             'Orders are the current snapshot of the purchase-order file. A revised order (a PO number ending in a version such as -V2) shows its latest amount and date.',
+            f'Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date ({sum(day(r) != shifted_day(r) for r in near)} of the {len(near)} orders here; neither example pair is affected).',
             'Payment totals come from the city public payment search by order number and may lag. Purchases paid for with grants or by other agencies may follow other rules.',
         ],
         next_records=[
@@ -341,6 +350,9 @@ def page(d):
     a1, a2 = ap['orders']
     ru = d['rules']
     near_n, exact_n = hp['near_count'], hp['exact_count']
+    cancelling = hp['exact_canceling']
+    assert len(cancelling) == 1 and hp['near_canceling'] == 0
+    canceling_note = f'One of the {exact_n} orders at exactly $100,000 ({e(cancelling[0])}) has the status Canceling; without it the count is {exact_n - 1}. None of the {near_n} orders just under the limit has that status.'
     pct = lambda a, b: f'{round(100 * a / b)}%'
     agency_rows = table(['Agency', 'Orders', 'No contract named'], [[e(a['agency']), a['orders'], a['no_contract']] for a in who['top_agencies'][:5]])
     vend = '; '.join(f'{e(v["vendor"])} {v["orders"]}' for v in who['top_vendors'][:4])
@@ -383,7 +395,7 @@ def page(d):
 <details><summary>Agencies and vendors in the {near_n} orders</summary>{ag_all}{vn_all}<p class="small">An agency count of “no contract named” covers entries that are blank, “N/A”, “TBD”, “NONE” or “SMALL PURCHASE”.</p></details>
 <details><summary>All {near_n} orders from $99,000 to $99,999.99</summary>{all_rows}</details>
 <details><summary>Records that would settle the question</summary><ul>{''.join(f'<li>{e(x)}</li>' for x in d['next_records'])}</ul></details>
-<details><summary>Method, limits and sources</summary><p>Orders come from the unfiltered 2022–2025 download of the <a href="{PASS}">purchase-order layer</a>: {d['population']['distinct_orders']:,} distinct order numbers, {d['population']['counted_orders']:,} after removing cancelled and zero-amount rows. Each order number counts once. The saved counts kept one order with the status Canceling, so the exact-$100,000 count may be 632 rather than 633; rerunning with <code>--freeze</code> on the raw download drops every status that starts with Cancel. The $1,000 ranges below the limit include their lower end. The ranges above start just over $100,000 and include their upper end, so exactly $101,000 is in the first one. The baseline is the average of the nine ranges from $90,000 to $98,999.99. Contract fields are sorted into three groups: a number (three or more digits), no contract (blank, N/A and similar), and text without a number. Rule text was read from <a href="{ru['dc_code_2_354_07']['url']}">D.C. Code § 2-354.07</a>, <a href="{ru['dc_code_2_354_02']['url']}">§ 2-354.02</a> and <a href="{DCMR}">27 DCMR chapter 18</a> (current version effective {long_date(ru['dcmr_27_1800']['effective'])}) on {checked}. Payments and contracts come from the <a href="{PAYMENTS}">payment</a> and <a href="{CONTRACTS}">contract</a> searches of the Office of Contracting and Procurement.</p><ul>{''.join(f'<li>{e(x)}</li>' for x in d['limitations'])}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.</p><p><a href="data/dc-100k-line.json">Results file</a> · <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-100k-line">Frozen inputs</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_100k_line.py">Reproduction code</a></p></details>
+<details><summary>Method, limits and sources</summary><p>Orders come from the unfiltered 2022–2025 download of the <a href="{PASS}">purchase-order layer</a>: {d['population']['distinct_orders']:,} distinct order numbers, {d['population']['counted_orders']:,} after removing cancelled and zero-amount rows. Each order number counts once. Orders with the status Canceled are removed; orders with the status Canceling are kept, as on the other purchase-order pages. {canceling_note} The $1,000 ranges below the limit include their lower end. The ranges above start just over $100,000 and include their upper end, so exactly $101,000 is in the first one. The baseline is the average of the nine ranges from $90,000 to $98,999.99. Contract fields are sorted into three groups: a number (three or more digits), no contract (blank, N/A and similar), and text without a number. Rule text was read from <a href="{ru['dc_code_2_354_07']['url']}">D.C. Code § 2-354.07</a>, <a href="{ru['dc_code_2_354_02']['url']}">§ 2-354.02</a> and <a href="{DCMR}">27 DCMR chapter 18</a> (current version effective {long_date(ru['dcmr_27_1800']['effective'])}) on {checked}. Payments and contracts come from the <a href="{PAYMENTS}">payment</a> and <a href="{CONTRACTS}">contract</a> searches of the Office of Contracting and Procurement.</p><ul>{''.join(f'<li>{e(x)}</li>' for x in d['limitations'])}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.</p><p><a href="data/dc-100k-line.json">Results file</a> · <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-100k-line">Frozen inputs</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_100k_line.py">Reproduction code</a></p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
 </main><footer><a href="./">Science Sleuth</a><span>Data checked {checked}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
