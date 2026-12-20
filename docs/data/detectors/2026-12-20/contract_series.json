@@ -1,0 +1,4988 @@
+{
+ "name": "contract_series",
+ "category": "Strings of contracts under $1 million with one vendor",
+ "question": "Which vendors hold several contracts under $1 million with one agency that start within 12 months and together pass $1 million?",
+ "run_date": "2026-12-20",
+ "params": {
+  "window_days": 365,
+  "min_contracts": 3,
+  "line": 1000000,
+  "short_days": 45,
+  "list_top": 40
+ },
+ "inputs": {
+  "contracts": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_contract_list_fetch.py. Vendor names that look like a person\u2019s are replaced by numbered placeholders.",
+   "query": null
+  },
+  "council": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "68 vendor-and-agency pairs hold 3 or more contracts under $1 million that start within 12 months and together pass $1 million. In 3 of them, three or more of the contracts run a month or less; the largest such group is Samu First Response at Human Services (DHS) (23 contracts, $16.1m).",
+  "pairs": 68,
+  "with_three_or_more_short_contracts": 3,
+  "groups": [
+   {
+    "contracts_searched_at_council": 23,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 2,
+    "vendor": "Samu First Response",
+    "agency": "Human Services (DHS)",
+    "contracts": 23,
+    "records": 23,
+    "total": 16110714.74,
+    "from": "2024-01-01",
+    "to": "2025-12-31",
+    "one_month_or_less": 19,
+    "same_amount_repeats": 16,
+    "largest": 992874.51,
+    "titles_share_words": 0.73,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW115239",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "January 2024 Migrants sites Operations Services",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW115323",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Jan-Feb 2024 Migrants sites Staffing - SAMU",
+      "start": "2024-01-01",
+      "end": "2024-02-29",
+      "amount": 852993.5
+     },
+     {
+      "contract": "CW115321",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "February 2024 Migrants sites Operation services",
+      "start": "2024-02-01",
+      "end": "2024-02-29",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW115392",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "March 2024 Migrants sites staffing - IEM",
+      "start": "2024-03-01",
+      "end": "2024-03-31",
+      "amount": 859243.0
+     },
+     {
+      "contract": "CW116144",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "March 2024 Migrants sites operations - SAMU",
+      "start": "2024-03-01",
+      "end": "2024-03-31",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW116149",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "March-April 2024 Migrants sites surge staffing - SAMU",
+      "start": "2024-03-01",
+      "end": "2024-04-30",
+      "amount": 852993.5
+     },
+     {
+      "contract": "CW116146",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "April 2024 Migrants sites operations - SAMU",
+      "start": "2024-04-01",
+      "end": "2024-04-30",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW117789",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "May 2024 Migrants sites operations - SAMU",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW117794",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "May 2024 Staffing - SAMU",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW117791",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "June 2024 - Migrants sites operations - SAMU",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW117796",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "June 2024 Staffing - SAMU",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW119257",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Untitled Contract Workspace (Procurement)",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW119259",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Migrant Services Operations (July)",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 667000.0
+     },
+     {
+      "contract": "CW119309",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Office of Migrant Services Staffing SAMU",
+      "start": "2024-08-01",
+      "end": "2024-08-31",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW119312",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "DHS Reception Center Intake and Respite",
+      "start": "2024-08-01",
+      "end": "2024-08-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW120834",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services_September Operations_FY24",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW120881",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services September Staffing Services",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "amount": 520998.0
+     },
+     {
+      "contract": "CW121013",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services October Staffing Services",
+      "start": "2024-10-01",
+      "end": "2024-10-31",
+      "amount": 520998.0
+     },
+     {
+      "contract": "CW121016",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services_October Operations_FY24",
+      "start": "2024-10-01",
+      "end": "2025-10-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW121946",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services November Staffing Services",
+      "start": "2024-11-01",
+      "end": "2024-11-30",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW121948",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services_November Operations_FY25",
+      "start": "2024-11-01",
+      "end": "2024-11-30",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW122716",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU--Operations for the Migrant Services Program in December--FY25",
+      "start": "2024-12-01",
+      "end": "2025-12-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW122719",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU--Staffing for Migrant Program Sites in December--FY25",
+      "start": "2024-12-01",
+      "end": "2024-12-31",
+      "amount": 520998.45
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 9,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "IEM International, Inc.",
+    "agency": "Human Services (DHS)",
+    "contracts": 9,
+    "records": 9,
+    "total": 7688267.0,
+    "from": "2023-10-01",
+    "to": "2024-07-31",
+    "one_month_or_less": 9,
+    "same_amount_repeats": 2,
+    "largest": 999403.0,
+    "titles_share_words": 0.78,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW112546",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Staff Augmentation - Migrant",
+      "start": "2023-10-01",
+      "end": "2023-10-31",
+      "amount": 999403.0
+     },
+     {
+      "contract": "CW112550",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Staff Augmentation - Migrant",
+      "start": "2023-11-01",
+      "end": "2023-11-30",
+      "amount": 967933.0
+     },
+     {
+      "contract": "CW113559",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY24 Dec Emergency Migrant Shelter Staffing",
+      "start": "2023-12-01",
+      "end": "2023-12-31",
+      "amount": 999403.0
+     },
+     {
+      "contract": "CW113581",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY24-Jan Migrant Shelter Staffing-IEM",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "amount": 999403.0
+     },
+     {
+      "contract": "CW114612",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY24-Feb Migrant Shelter Staffing-IEM",
+      "start": "2024-02-01",
+      "end": "2024-02-29",
+      "amount": 934863.0
+     },
+     {
+      "contract": "CW116151",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "April 2024 Migrants sites staffing - IEM",
+      "start": "2024-04-01",
+      "end": "2024-04-30",
+      "amount": 705133.0
+     },
+     {
+      "contract": "CW117057",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "May 2024 Migrants sites staffing",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "amount": 727843.0
+     },
+     {
+      "contract": "CW117841",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "June 2024 - Migrants sites staffing - IEM",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 666433.0
+     },
+     {
+      "contract": "CW117843",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "July 2024 - Migrants sites staffing - IEM",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 687853.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 3,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "NoMa Hospitality LLC",
+    "agency": "Human Services (DHS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 2723500.0,
+    "from": "2024-01-01",
+    "to": "2024-07-31",
+    "one_month_or_less": 3,
+    "same_amount_repeats": 1,
+    "largest": 913625.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "HAMPTON",
+     "INN"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW113953",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Accommodations for Migrant Families Hampton Inn",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "amount": 913625.0
+     },
+     {
+      "contract": "CW117785",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Hampton Inn Emergency accommodation for Migrants - June 2024",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 896250.0
+     },
+     {
+      "contract": "CW117787",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Hampton Inn July 2024 Migrants contract",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 913625.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 7,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 13,
+    "vendor": "Purfoods llc dba Mom's Meals",
+    "agency": "Office on Aging (OA)",
+    "contracts": 7,
+    "records": 7,
+    "total": 6382060.1,
+    "from": "2022-12-01",
+    "to": "2024-03-23",
+    "one_month_or_less": 2,
+    "same_amount_repeats": 5,
+    "largest": 982060.1,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "MEALS"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW104889",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency Contract for Home Delivered Meals",
+      "start": "2022-12-01",
+      "end": "2023-01-30",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW105647",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency Home Delivered Refrigerated Meals",
+      "start": "2023-01-31",
+      "end": "2024-01-31",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW107008",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DACL Emergency Contract for Refrigerated Meals",
+      "start": "2023-04-01",
+      "end": "2024-03-23",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW108377",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency Contract for Home Delivered Meals #4",
+      "start": "2023-06-01",
+      "end": "2023-08-01",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW109692",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency Contract for Home Delivered Meals #5",
+      "start": "2023-08-01",
+      "end": "2023-08-30",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW112380",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency Contract for Home Delivered Meals",
+      "start": "2023-11-02",
+      "end": "2023-11-19",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW112197",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 13,
+       "by_vendor_name_examples": [
+        {
+         "number": "B24-0670",
+         "introduced": "2022-02-17",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0190",
+         "introduced": "2025-05-22",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0797",
+         "introduced": "2026-05-28",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "FY24-Home Delivered Meals -DACL",
+      "start": "2023-11-20",
+      "end": "2024-01-28",
+      "amount": 982060.1
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 4,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 23,
+    "vendor": "MIDTOWN PERSONNEL INC",
+    "agency": "Human Services (DHS)",
+    "contracts": 4,
+    "records": 5,
+    "total": 4738156.8,
+    "from": "2024-11-22",
+    "to": "2026-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 3,
+    "largest": 950000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "STAFFING",
+     "TEMPORARY"
+    ],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW112590",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 23,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0569",
+         "introduced": "2026-01-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1011",
+         "introduced": "2026-09-21",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1051",
+         "introduced": "2026-10-29",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Temporary Staffing Midtown",
+      "start": "2024-11-22",
+      "end": "2025-09-30",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW125157",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 23,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0569",
+         "introduced": "2026-01-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1011",
+         "introduced": "2026-09-21",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1051",
+         "introduced": "2026-10-29",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DHS_Temporary Staffing for OAH Staffing Contract (Hearing Examiner & Program Support Specialist)",
+      "start": "2025-03-24",
+      "end": "2026-03-23",
+      "amount": 938156.8
+     },
+     {
+      "contract": "CW112590",
+      "period": "Option 2",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 23,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0569",
+         "introduced": "2026-01-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1011",
+         "introduced": "2026-09-21",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1051",
+         "introduced": "2026-10-29",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Temporary Staffing Midtown",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW130160",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 23,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0569",
+         "introduced": "2026-01-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1011",
+         "introduced": "2026-09-21",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1051",
+         "introduced": "2026-10-29",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Temporary Staffing Midtown",
+      "start": "2025-10-07",
+      "end": "2026-09-30",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW130414",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 23,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0569",
+         "introduced": "2026-01-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1011",
+         "introduced": "2026-09-21",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1051",
+         "introduced": "2026-10-29",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Temporary Staffing Midtown Rider",
+      "start": "2025-10-17",
+      "end": "2026-09-30",
+      "amount": 950000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 4,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 11,
+    "vendor": "The Coles Group LLC",
+    "agency": "Human Services (DHS)",
+    "contracts": 4,
+    "records": 4,
+    "total": 3800000.0,
+    "from": "2022-01-01",
+    "to": "2023-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 3,
+    "largest": 950000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "STAFFING"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW96388",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 11,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA25-0681",
+         "introduced": "2024-04-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0085",
+         "introduced": "2025-03-19",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0819",
+         "introduced": "2026-06-08",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency COVID 19 Shelter Staffing",
+      "start": "2022-01-01",
+      "end": "2022-03-31",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW101528",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 11,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA25-0681",
+         "introduced": "2024-04-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0085",
+         "introduced": "2025-03-19",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0819",
+         "introduced": "2026-06-08",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Emergency Immigration Shelter Staffing",
+      "start": "2022-08-09",
+      "end": "2022-09-30",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW102436",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 11,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA25-0681",
+         "introduced": "2024-04-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0085",
+         "introduced": "2025-03-19",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0819",
+         "introduced": "2026-06-08",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "EMERGENCY - Migrant Shelter Staffing - Coles",
+      "start": "2022-10-01",
+      "end": "2023-09-30",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW102984",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 11,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA25-0681",
+         "introduced": "2024-04-08",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0085",
+         "introduced": "2025-03-19",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0819",
+         "introduced": "2026-06-08",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "EMERGENCY FY23 Migrant - Temporary Staffing Services - Coles",
+      "start": "2022-11-01",
+      "end": "2023-09-30",
+      "amount": 950000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 10,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 4,
+    "vendor": "72 Hour LLC",
+    "agency": "Public Works (DPW)",
+    "contracts": 10,
+    "records": 10,
+    "total": 3754682.48,
+    "from": "2026-02-18",
+    "to": "2027-09-15",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 779071.02,
+    "titles_share_words": 0.58,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW131846",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DPW - One 14-Yard Electric Refuse Truck",
+      "start": "2026-02-18",
+      "end": "2027-02-17",
+      "amount": 537122.0
+     },
+     {
+      "contract": "CW131848",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DPW - One 16-Yard Electric Refuse Truck",
+      "start": "2026-02-18",
+      "end": "2027-02-17",
+      "amount": 538122.0
+     },
+     {
+      "contract": "CW135729",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DGS -2026 Blue Ford Police Intercepter Utility K8A- FY26",
+      "start": "2026-05-12",
+      "end": "2027-05-11",
+      "amount": 341277.58
+     },
+     {
+      "contract": "CW138402",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "(3) Ford F-250 Super Duty Crew Cabs",
+      "start": "2026-08-17",
+      "end": "2027-08-17",
+      "amount": 204433.44
+     },
+     {
+      "contract": "CW138406",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "(9) new 2027 Ford Maverick (W8B) XL AWD super crew",
+      "start": "2026-08-17",
+      "end": "2027-08-17",
+      "amount": 291123.72
+     },
+     {
+      "contract": "CW138417",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Ford F-550 XLT Regular Cabs",
+      "start": "2026-08-18",
+      "end": "2027-08-18",
+      "amount": 408840.0
+     },
+     {
+      "contract": "CW138644",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "(9) Ford Maverick Hybrids",
+      "start": "2026-08-24",
+      "end": "2027-08-23",
+      "amount": 301847.04
+     },
+     {
+      "contract": "CW138641",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "(3) Ford Transit Vans",
+      "start": "2026-08-25",
+      "end": "2027-08-24",
+      "amount": 209995.68
+     },
+     {
+      "contract": "CW138929",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "(4) new 2026 Honda Accord Hybrid (CY2F5TJW) Sport Sedan",
+      "start": "2026-09-03",
+      "end": "2027-09-03",
+      "amount": 142850.0
+     },
+     {
+      "contract": "CW138287",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 4,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0426",
+         "introduced": "2025-09-23",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0471",
+         "introduced": "2025-10-30",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0566",
+         "introduced": "2025-12-17",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DPW - 14 Ford F-150 Hybrid 4WD Pickups - 2026",
+      "start": "2026-09-16",
+      "end": "2027-09-15",
+      "amount": 779071.02
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 3,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 7,
+    "vendor": "LIMBIC SYSTEMS INC",
+    "agency": "Department Of Buildings (DOB)",
+    "contracts": 3,
+    "records": 6,
+    "total": 3372796.6,
+    "from": "2024-11-04",
+    "to": "2026-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 726000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "DOB"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW121292",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 7,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA24-0092",
+         "introduced": "2021-05-03",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0491",
+         "introduced": "2022-04-29",
+         "category": "Contract"
+        },
+        {
+         "number": "CA25-0166",
+         "introduced": "2023-05-12",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DOB - Enhancement (System Support Services)",
+      "start": "2024-11-04",
+      "end": "2025-09-30",
+      "amount": 721726.0
+     },
+     {
+      "contract": "CW122015",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 7,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA24-0092",
+         "introduced": "2021-05-03",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0491",
+         "introduced": "2022-04-29",
+         "category": "Contract"
+        },
+        {
+         "number": "CA25-0166",
+         "introduced": "2023-05-12",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DOB - FY25 Scout Implementation Services",
+      "start": "2024-11-08",
+      "end": "2025-11-07",
+      "amount": 360000.0
+     },
+     {
+      "contract": "CW121064",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 7,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA24-0092",
+         "introduced": "2021-05-03",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0491",
+         "introduced": "2022-04-29",
+         "category": "Contract"
+        },
+        {
+         "number": "CA25-0166",
+         "introduced": "2023-05-12",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DOB - Permit Wizard",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "amount": 726000.0
+     },
+     {
+      "contract": "CW121064",
+      "period": "Option 3",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 7,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA24-0092",
+         "introduced": "2021-05-03",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0491",
+         "introduced": "2022-04-29",
+         "category": "Contract"
+        },
+        {
+         "number": "CA25-0166",
+         "introduced": "2023-05-12",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DOB - Permit Wizard",
+      "start": "2025-10-01",
+      "end": "2026-04-30",
+      "amount": 396000.0
+     },
+     {
+      "contract": "CW121292",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 7,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA24-0092",
+         "introduced": "2021-05-03",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0491",
+         "introduced": "2022-04-29",
+         "category": "Contract"
+        },
+        {
+         "number": "CA25-0166",
+         "introduced": "2023-05-12",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DOB - Enhancement (System Support Services)",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "amount": 719722.8
+     },
+     {
+      "contract": "CW121292",
+      "period": "Option 2",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 7,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA24-0092",
+         "introduced": "2021-05-03",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0491",
+         "introduced": "2022-04-29",
+         "category": "Contract"
+        },
+        {
+         "number": "CA25-0166",
+         "introduced": "2023-05-12",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DOB - Enhancement (System Support Services)",
+      "start": "2025-10-01",
+      "end": "2026-04-30",
+      "amount": 449347.8
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 5,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Atlantic Machinery, Inc.",
+    "agency": "Public Works (DPW)",
+    "contracts": 5,
+    "records": 5,
+    "total": 3283131.0,
+    "from": "2026-06-10",
+    "to": "2027-09-27",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 999970.0,
+    "titles_share_words": 0.5,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW136681",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "(2) Ravo R2 bike lane sweepers",
+      "start": "2026-06-10",
+      "end": "2027-06-10",
+      "amount": 460402.0
+     },
+     {
+      "contract": "CW137899",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "(Qty 2) Schwarze M6 Hybrid Avalanche's",
+      "start": "2026-07-30",
+      "end": "2027-07-30",
+      "amount": 812436.0
+     },
+     {
+      "contract": "CW139227",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "DPW - Two Schwarze A7 Street Sweepers for SWMA",
+      "start": "2026-09-18",
+      "end": "2027-08-14",
+      "amount": 779418.0
+     },
+     {
+      "contract": "CW139503",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "BONNELL OLYMPIAN LEAF PRO PLUS TRAILER",
+      "start": "2026-09-23",
+      "end": "2026-12-31",
+      "amount": 230905.0
+     },
+     {
+      "contract": "CW138032",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "DPW - Two Schwarze M6 Street Sweepers for SWMA",
+      "start": "2026-09-28",
+      "end": "2027-09-27",
+      "amount": 999970.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 7,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 30,
+    "vendor": "MBI HEALTH SERVICES, LLC",
+    "agency": "Behavioral Health (DBH)",
+    "contracts": 7,
+    "records": 8,
+    "total": 3123532.98,
+    "from": "2024-01-13",
+    "to": "2026-01-03",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 960000.0,
+    "titles_share_words": 0.64,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW88011",
+      "period": "Option 2",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DBH Transition Aged Youth (TAY) Provider Services",
+      "start": "2024-01-13",
+      "end": "2025-01-12",
+      "amount": 474883.49
+     },
+     {
+      "contract": "CW88011",
+      "period": "Option 3",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DBH Transition Aged Youth (TAY) Provider Services",
+      "start": "2024-01-13",
+      "end": "2025-01-12",
+      "amount": 474883.49
+     },
+     {
+      "contract": "CW91496",
+      "period": "Option 3",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "FY2021 - DBH Forensic Mental Health Services with MBI Health",
+      "start": "2024-07-01",
+      "end": "2025-06-30",
+      "amount": 196692.0
+     },
+     {
+      "contract": "CW108830",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DBH-FY23 Substance Use Disorder Treatment Services-MBI",
+      "start": "2024-07-06",
+      "end": "2025-07-05",
+      "amount": 50000.0
+     },
+     {
+      "contract": "CW100126",
+      "period": "Option 2",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DBH -HEALTH HOME CARES SERVICS - MBI HEALTH SERVICES LLC",
+      "start": "2024-07-20",
+      "end": "2025-07-19",
+      "amount": 452700.0
+     },
+     {
+      "contract": "CW94469",
+      "period": "Option 3",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Supported Rehabilitative Residence (SRR) Services - MBI Health Services, LLC.",
+      "start": "2024-10-01",
+      "end": "2025-09-30",
+      "amount": 369380.0
+     },
+     {
+      "contract": "CW102596",
+      "period": "Option 2",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DBH-FY23- High Fidelity Wraparound Services for School and Community",
+      "start": "2024-11-01",
+      "end": "2025-10-31",
+      "amount": 144994.0
+     },
+     {
+      "contract": "CW121132",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 30,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0256",
+         "introduced": "2025-06-12",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0541",
+         "introduced": "2025-12-09",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0785",
+         "introduced": "2026-05-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Wayne Place Transitional Housing",
+      "start": "2025-01-04",
+      "end": "2026-01-03",
+      "amount": 960000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 3,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "HR&A Advisors Inc.",
+    "agency": "Deputy Mayor for Planning and Economic Development (DMPED)",
+    "contracts": 3,
+    "records": 3,
+    "total": 2946134.0,
+    "from": "2025-01-28",
+    "to": "2026-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 990000.0,
+    "titles_share_words": 0.67,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW123716",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "DMPED-Real Estate and Financial Advisory Services (HR&A Advisors Inc)",
+      "start": "2025-01-28",
+      "end": "2025-09-30",
+      "amount": 990000.0
+     },
+     {
+      "contract": "CW128981",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "DMPED - OPTION YEAR ONE Poplar Point Environmental Assessment + Master Plan Project",
+      "start": "2025-05-05",
+      "end": "2026-05-04",
+      "amount": 990000.0
+     },
+     {
+      "contract": "CW120231",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "OPTION YEAR ONE Poplar Point Owner's Representative Services",
+      "start": "2025-08-25",
+      "end": "2026-09-30",
+      "amount": 966134.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 3,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 2,
+    "vendor": "Stryker Sales Corporation",
+    "agency": "Fire and Emergency Services Department (FEMS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 2773279.16,
+    "from": "2024-09-03",
+    "to": "2026-07-27",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 995000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "FEMS"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW113549",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B23-0955",
+         "introduced": "2020-09-29",
+         "category": "Bill"
+        },
+        {
+         "number": "PR23-0979",
+         "introduced": "2020-09-29",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "FEMS FY24 Logistics Cardiac Medical Supplies",
+      "start": "2024-09-03",
+      "end": "2025-09-02",
+      "amount": 995000.0
+     },
+     {
+      "contract": "CW127688",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B23-0955",
+         "introduced": "2020-09-29",
+         "category": "Bill"
+        },
+        {
+         "number": "PR23-0979",
+         "introduced": "2020-09-29",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "FEMS FY25 Capital Funded Stryker Off Road Ambulance Cots",
+      "start": "2025-07-09",
+      "end": "2026-07-08",
+      "amount": 878279.16
+     },
+     {
+      "contract": "CW128054",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B23-0955",
+         "introduced": "2020-09-29",
+         "category": "Bill"
+        },
+        {
+         "number": "PR23-0979",
+         "introduced": "2020-09-29",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "FEMS FY25 Stryker Cots for Offroad Ambulances",
+      "start": "2025-07-28",
+      "end": "2026-07-27",
+      "amount": 900000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 6,
+    "contracts_with_council_filing_by_number": 1,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Catholic Charities Archdiocese of Washington DC",
+    "agency": "Human Services (DHS)",
+    "contracts": 6,
+    "records": 6,
+    "total": 2669564.41,
+    "from": "2024-10-01",
+    "to": "2025-09-30",
+    "one_month_or_less": 1,
+    "same_amount_repeats": 2,
+    "largest": 511692.8,
+    "titles_share_words": 0.6,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW101231",
+      "period": "Option 2",
+      "council_filings": {
+       "by_number": [
+        {
+         "number": "PR26-0125",
+         "introduced": "2025-03-06",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0169",
+         "introduced": "2025-03-06",
+         "category": "Bill"
+        }
+       ],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "DHS FY22 Family Rehousing and Stabilization Program -Catholic Charities",
+      "start": "2024-10-01",
+      "end": "2025-09-30",
+      "amount": 447433.83
+     },
+     {
+      "contract": "CW124851",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Migrant Case Management- Jan 2025- Feb 2025",
+      "start": "2024-11-01",
+      "end": "2024-12-31",
+      "amount": 467498.46
+     },
+     {
+      "contract": "CW124853",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY25 Emergency Migrant Case Management Services Nov 24-Dec24",
+      "start": "2025-01-01",
+      "end": "2025-02-28",
+      "amount": 467498.46
+     },
+     {
+      "contract": "CW124855",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY25 Emergency Migrant Case Management Services-Mar-april 2025",
+      "start": "2025-03-01",
+      "end": "2025-04-30",
+      "amount": 467498.46
+     },
+     {
+      "contract": "CW126137",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY25 Catholic Charities Case Management May",
+      "start": "2025-05-01",
+      "end": "2025-05-31",
+      "amount": 307942.4
+     },
+     {
+      "contract": "CW126237",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Catholic Charities Staffing June - July",
+      "start": "2025-06-01",
+      "end": "2025-07-31",
+      "amount": 511692.8
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 7,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 40,
+    "vendor": "Networking For Future, Inc.",
+    "agency": "Chief Technology Officer (OCTO)",
+    "contracts": 7,
+    "records": 7,
+    "total": 2558311.32,
+    "from": "2023-05-23",
+    "to": "2025-01-25",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 788700.0,
+    "titles_share_words": 0.71,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW108060",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Cisco Hardware and Licenses",
+      "start": "2023-05-23",
+      "end": "2024-05-22",
+      "amount": 278139.15
+     },
+     {
+      "contract": "CW108327",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Cisco Equipment (DDOT)",
+      "start": "2023-05-24",
+      "end": "2024-05-23",
+      "amount": 343741.6
+     },
+     {
+      "contract": "CW108854",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Cisco Wireless Equipment (DACL)",
+      "start": "2023-06-27",
+      "end": "2024-06-26",
+      "amount": 115613.02
+     },
+     {
+      "contract": "CW108925",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Cisco IP Phones and Voice Gateways",
+      "start": "2023-06-27",
+      "end": "2024-06-26",
+      "amount": 146452.68
+     },
+     {
+      "contract": "CW113174",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "FY24 - OCTO - Cisco Expert Services HTOM - Capital",
+      "start": "2023-12-05",
+      "end": "2024-12-04",
+      "amount": 244816.63
+     },
+     {
+      "contract": "CW114369",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "CISCO-DNAC Redundancy",
+      "start": "2024-01-24",
+      "end": "2025-01-23",
+      "amount": 640848.24
+     },
+     {
+      "contract": "CW114371",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 40,
+       "by_vendor_name_examples": [
+        {
+         "number": "PR26-0712",
+         "introduced": "2026-05-18",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0691",
+         "introduced": "2026-05-18",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0979",
+         "introduced": "2026-09-14",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Scrum Services",
+      "start": "2024-01-26",
+      "end": "2025-01-25",
+      "amount": 788700.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 3,
+    "contracts_with_council_filing_by_number": 1,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Wheeler Creek Estates CDC",
+    "agency": "Human Services (DHS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 2521325.8,
+    "from": "2022-08-01",
+    "to": "2023-07-31",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 990000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "CREEK",
+     "WHEELER"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW100401",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [
+        {
+         "number": "PR25-0219",
+         "introduced": "2023-04-26",
+         "category": "Resolution"
+        },
+        {
+         "number": "B25-0275",
+         "introduced": "2023-04-26",
+         "category": "Bill"
+        },
+        {
+         "number": "PR26-0415",
+         "introduced": "2025-11-24",
+         "category": "Resolution"
+        },
+        {
+         "number": "B26-0504",
+         "introduced": "2025-11-24",
+         "category": "Bill"
+        },
+        {
+         "number": "CA26-0818",
+         "introduced": "2026-06-05",
+         "category": "Contract"
+        }
+       ],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "PSH3 - Wheeler Creek",
+      "start": "2022-08-01",
+      "end": "2023-06-30",
+      "amount": 990000.0
+     },
+     {
+      "contract": "CW92968",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "DHS - FY21- Rapid Re-Housing for Individuals - Wheeler Creek",
+      "start": "2022-08-01",
+      "end": "2023-07-31",
+      "amount": 921452.0
+     },
+     {
+      "contract": "CW106753",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "PSH 3 - EMERGENCY - WHEELER CREEK",
+      "start": "2023-04-05",
+      "end": "2023-07-04",
+      "amount": 609873.8
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "WOODLEY HOUSE INC",
+    "agency": "Behavioral Health (DBH)",
+    "contracts": 3,
+    "records": 4,
+    "total": 2416919.0,
+    "from": "2024-10-02",
+    "to": "2026-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 796919.0,
+    "titles_share_words": 0.5,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW120812",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Psychiatric Residential Crisis Stabilization Beds - Woodley",
+      "start": "2024-10-02",
+      "end": "2025-10-01",
+      "amount": 750000.0
+     },
+     {
+      "contract": "CW105129",
+      "period": "Option 2",
+      "council_filings": null,
+      "title": "Mental Health Rehabilitation Services - MHRS",
+      "start": "2025-02-01",
+      "end": "2026-01-31",
+      "amount": 120000.0
+     },
+     {
+      "contract": "CW124401",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Supported Residential (SR) Services`",
+      "start": "2025-04-01",
+      "end": "2026-03-31",
+      "amount": 796919.0
+     },
+     {
+      "contract": "CW120812",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "Psychiatric Residential Crisis Stabilization Beds - Woodley",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "amount": 750000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "MVS, Inc.",
+    "agency": "Chief Technology Officer (OCTO)",
+    "contracts": 5,
+    "records": 6,
+    "total": 2390240.43,
+    "from": "2022-01-05",
+    "to": "2023-12-29",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 842456.67,
+    "titles_share_words": 0.6,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW96513",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY22- Box Enterprise User License",
+      "start": "2022-01-05",
+      "end": "2022-12-29",
+      "amount": 517595.45
+     },
+     {
+      "contract": "CW97744",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY22 OCTO Yubiko Security Key",
+      "start": "2022-02-16",
+      "end": "2022-09-30",
+      "amount": 38055.07
+     },
+     {
+      "contract": "CW100632",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Enterprise Cybersecurity Platform Awareness",
+      "start": "2022-06-29",
+      "end": "2023-06-28",
+      "amount": 110160.0
+     },
+     {
+      "contract": "CW85750",
+      "period": "Option 2",
+      "council_filings": null,
+      "title": "FY20-OCTO-Tableau Server Enterprise License Subscription",
+      "start": "2022-09-22",
+      "end": "2023-09-21",
+      "amount": 842456.67
+     },
+     {
+      "contract": "CW102954",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY22-OCTO-SolarWinds Annual Maintenance",
+      "start": "2022-10-11",
+      "end": "2023-09-30",
+      "amount": 254806.34
+     },
+     {
+      "contract": "CW96513",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "FY22- Box Enterprise User License",
+      "start": "2022-12-30",
+      "end": "2023-12-29",
+      "amount": 627166.9
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 1,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Ernst & Young LLP",
+    "agency": "Criminal Justice Coordinating Council (CJCC)",
+    "contracts": 3,
+    "records": 3,
+    "total": 2383456.59,
+    "from": "2025-03-18",
+    "to": "2026-03-17",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 999402.67,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "JUSTIS"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW122944",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "JUSTIS Cloud Migration",
+      "start": "2025-03-18",
+      "end": "2026-03-17",
+      "amount": 997675.15
+     },
+     {
+      "contract": "CW129167",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "JUSTIS Cloud Migration",
+      "start": "2025-10-01",
+      "end": "2026-01-29",
+      "amount": 999402.67
+     },
+     {
+      "contract": "CW131736",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "JUSTIS Modernization Project",
+      "start": "2026-01-30",
+      "end": "2026-03-17",
+      "amount": 386378.77
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "ADVANCED NETWORK CONSULTING",
+    "agency": "Chief Technology Officer (OCTO)",
+    "contracts": 5,
+    "records": 5,
+    "total": 2330278.58,
+    "from": "2021-11-20",
+    "to": "2023-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 749734.43,
+    "titles_share_words": 0.5,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW87257",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "Red Hat OpenShift Container & API Management",
+      "start": "2021-11-20",
+      "end": "2022-09-30",
+      "amount": 405864.35
+     },
+     {
+      "contract": "CW97073",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "OCTO- VMWare Maintenance and Support FY23-FY27",
+      "start": "2022-02-14",
+      "end": "2023-02-13",
+      "amount": 674048.0
+     },
+     {
+      "contract": "CW100608",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY22-OCTO-Data Advantage License Renewal",
+      "start": "2022-07-01",
+      "end": "2023-06-30",
+      "amount": 749734.43
+     },
+     {
+      "contract": "CW63476",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "Call Center Support Services",
+      "start": "2022-09-05",
+      "end": "2023-09-04",
+      "amount": 217500.55
+     },
+     {
+      "contract": "CW102967",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY22-OCTO-FOIAExpress Software, Support, and Training",
+      "start": "2022-10-01",
+      "end": "2023-09-30",
+      "amount": 283131.25
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "CORNELL ABRAXAS GROUP INC",
+    "agency": "Youth Rehabilitation Services (DYRS)",
+    "contracts": 4,
+    "records": 4,
+    "total": 2198992.68,
+    "from": "2025-06-11",
+    "to": "2026-09-15",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 800000.0,
+    "titles_share_words": 0.5,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW126953",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY25-Residential Treatment Services-Emergency contract",
+      "start": "2025-06-11",
+      "end": "2025-10-10",
+      "amount": 800000.0
+     },
+     {
+      "contract": "CW125748",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Substance Abuse Services",
+      "start": "2025-09-16",
+      "end": "2026-09-15",
+      "amount": 640737.6
+     },
+     {
+      "contract": "CW129909",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY26-Residential Treatment Services",
+      "start": "2025-10-11",
+      "end": "2026-02-08",
+      "amount": 375849.8
+     },
+     {
+      "contract": "CW132692",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY 26 DYRS Residential Treatment Services Emergency",
+      "start": "2026-02-09",
+      "end": "2026-05-09",
+      "amount": 382405.28
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "GENERAL SERVICE ADMINISTRATION",
+    "agency": "Public Works (DPW)",
+    "contracts": 6,
+    "records": 6,
+    "total": 2007638.76,
+    "from": "2024-12-24",
+    "to": "2026-09-02",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 542329.92,
+    "titles_share_words": 0.73,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW123058",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 8 Chevrolet Stake Bed Trucks (DPW)",
+      "start": "2024-12-24",
+      "end": "2025-12-23",
+      "amount": 443585.76
+     },
+     {
+      "contract": "CW123679",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 2 Ford F250 4X2 Pickup, 2025 (DPW)",
+      "start": "2025-01-29",
+      "end": "2026-01-28",
+      "amount": 98754.36
+     },
+     {
+      "contract": "CW123850",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 6 Ford F250 4X4 Pickup, 2025 (DPW)",
+      "start": "2025-01-31",
+      "end": "2026-01-30",
+      "amount": 294225.12
+     },
+     {
+      "contract": "CW125484",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY25 - 4x2 Van Wagon 15 Passenger FMA - DPW - GSA",
+      "start": "2025-03-27",
+      "end": "2026-03-27",
+      "amount": 542329.92
+     },
+     {
+      "contract": "CW125363",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "15 Passenger Van Wagon, Full Size",
+      "start": "2025-04-02",
+      "end": "2026-09-02",
+      "amount": 539085.6
+     },
+     {
+      "contract": "CW128453",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DPW - 3 Hybrid Sedan - GSA - FY25",
+      "start": "2025-08-05",
+      "end": "2026-08-05",
+      "amount": 89658.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "CRISWELL CHEVEROLET, INC.",
+    "agency": "Transportation (DDOT)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1958552.4,
+    "from": "2021-12-01",
+    "to": "2023-11-09",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 867825.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "BOLT",
+     "CHEVROLET"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW95734",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DCKT FY22 - 2022 Chevrolet Bolt EUV FWD 4 DR LT",
+      "start": "2021-12-01",
+      "end": "2022-11-30",
+      "amount": 671160.0
+     },
+     {
+      "contract": "CW103441",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DCKT FY23 - 2023 New Chevrolet Bolt",
+      "start": "2022-11-03",
+      "end": "2023-11-02",
+      "amount": 419567.4
+     },
+     {
+      "contract": "CW103694",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Chevrolet Bolt EUV",
+      "start": "2022-11-10",
+      "end": "2023-11-09",
+      "amount": 867825.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Maximus US Services, Inc",
+    "agency": "Human Services (DHS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1956350.2,
+    "from": "2025-03-01",
+    "to": "2025-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 782540.08,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "CASE",
+     "MANAGEMENT"
+    ],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW123994",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "EMERGENCY- Case management",
+      "start": "2025-03-01",
+      "end": "2025-06-30",
+      "amount": 586905.06
+     },
+     {
+      "contract": "CW124057",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Case Management services",
+      "start": "2025-03-01",
+      "end": "2025-06-30",
+      "amount": 586905.06
+     },
+     {
+      "contract": "CW126886",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Emergency Case Management - Maximus",
+      "start": "2025-06-01",
+      "end": "2025-09-30",
+      "amount": 782540.08
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "GENERAL SERVICE ADMINISTRATION",
+    "agency": "Metropolitan Police Department (MPD)",
+    "contracts": 5,
+    "records": 5,
+    "total": 1920891.24,
+    "from": "2025-01-29",
+    "to": "2026-07-06",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 609031.8,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "GSA",
+     "MPD"
+    ],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW123688",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 10 Ford Police Inceptor 100L SUV - 2025 (MPD)",
+      "start": "2025-01-29",
+      "end": "2026-01-28",
+      "amount": 609031.8
+     },
+     {
+      "contract": "CW125564",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 5 Ford F150PR 4x4 Pickups - 2025 (MPD)",
+      "start": "2025-03-31",
+      "end": "2026-03-30",
+      "amount": 235242.6
+     },
+     {
+      "contract": "CW126281",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY25 - MPD - 2025 Horse Mounted Unit Crewcab - GSA",
+      "start": "2025-04-30",
+      "end": "2026-04-30",
+      "amount": 152496.84
+     },
+     {
+      "contract": "CW127530",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 20 Nissan Altima Compact Sedan White, 2025 (MPD)",
+      "start": "2025-07-01",
+      "end": "2026-06-30",
+      "amount": 462060.0
+     },
+     {
+      "contract": "CW127527",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "GSA - 20 Nissan Altima Compact Sedan, 2025 (MPD)",
+      "start": "2025-07-07",
+      "end": "2026-07-06",
+      "amount": 462060.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "SOS Human Capital Solutions",
+    "agency": "Behavioral Health (DBH)",
+    "contracts": 3,
+    "records": 6,
+    "total": 1861120.0,
+    "from": "2024-09-15",
+    "to": "2026-09-12",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 499620.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "DBH",
+     "STAFFING",
+     "TEMPORARY"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW93695",
+      "period": "Option 3",
+      "council_filings": null,
+      "title": "FY'21 - DBH - Temporary Staffing Services",
+      "start": "2024-09-15",
+      "end": "2025-08-14",
+      "amount": 346920.0
+     },
+     {
+      "contract": "CW93701",
+      "period": "Option 3",
+      "council_filings": null,
+      "title": "FY'21 - DBH - Temporary Staffing Services - Aggregate Group 2",
+      "start": "2024-09-15",
+      "end": "2025-09-14",
+      "amount": 234640.0
+     },
+     {
+      "contract": "CW93752",
+      "period": "Option 3",
+      "council_filings": null,
+      "title": "fy'21 - DBH - Temporary Staffing Services - Aggregate Group 3",
+      "start": "2024-09-15",
+      "end": "2025-09-14",
+      "amount": 242300.0
+     },
+     {
+      "contract": "CW93695",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "FY'21 - DBH - Temporary Staffing Services",
+      "start": "2025-09-13",
+      "end": "2026-09-12",
+      "amount": 499620.0
+     },
+     {
+      "contract": "CW93701",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "FY'21 - DBH - Temporary Staffing Services - Aggregate Group 2",
+      "start": "2025-09-13",
+      "end": "2026-09-12",
+      "amount": 238640.0
+     },
+     {
+      "contract": "CW93752",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "fy'21 - DBH - Temporary Staffing Services - Aggregate Group 3",
+      "start": "2025-09-13",
+      "end": "2026-09-12",
+      "amount": 299000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 1,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 2,
+    "vendor": "POWERSCHOOL GROUP LLC",
+    "agency": "State Superintendent of Education (OSSE)",
+    "contracts": 3,
+    "records": 4,
+    "total": 1818355.94,
+    "from": "2021-12-20",
+    "to": "2023-10-31",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 755610.0,
+    "titles_share_words": 0.5,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW96365",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Professional Learning Management System - OSSE",
+      "start": "2021-12-20",
+      "end": "2022-09-30",
+      "amount": 166026.97
+     },
+     {
+      "contract": "CW92444",
+      "period": "Option 1",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA22-0170",
+         "introduced": "2017-06-13",
+         "category": "Contract"
+        },
+        {
+         "number": "CA24-0357",
+         "introduced": "2021-12-21",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "Special Education System (SaaS)",
+      "start": "2022-07-01",
+      "end": "2023-06-30",
+      "amount": 755610.0
+     },
+     {
+      "contract": "CW96365",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "Professional Learning Management System - OSSE",
+      "start": "2022-10-01",
+      "end": "2023-09-30",
+      "amount": 166026.97
+     },
+     {
+      "contract": "CW60671",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "FY18_GDO_DAR_eSchoolPlus v3_PowerSchool",
+      "start": "2022-11-01",
+      "end": "2023-10-31",
+      "amount": 730692.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "A Digital Solutions Inc.",
+    "agency": "Contracting and Procurement (OCP)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1800000.0,
+    "from": "2023-02-04",
+    "to": "2025-01-10",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 900000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "DIGITAL",
+     "SOLUTIONS"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW104190",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "CW104190-A Digital Solutions Marketing, Media and Public Information",
+      "start": "2023-02-04",
+      "end": "2024-02-03",
+      "amount": 900000.0
+     },
+     {
+      "contract": "CW102745",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "CW102745-A Digital Solutions Advertising, Novelties, Souvenirs",
+      "start": "2024-01-10",
+      "end": "2025-01-10",
+      "amount": 400000.0
+     },
+     {
+      "contract": "CW104187",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "CW104187 A Digital Solutions Moving and Logistics Services",
+      "start": "2024-01-10",
+      "end": "2025-01-09",
+      "amount": 500000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Carter Machinery Co. Inc.",
+    "agency": "Transportation (DDOT)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1743030.0,
+    "from": "2021-10-20",
+    "to": "2023-05-24",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 807228.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "BACKHOE"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW95167",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DCKT FY22 - 2021 Caterpillar 430 Backhoe Loader",
+      "start": "2021-10-20",
+      "end": "2022-10-19",
+      "amount": 368790.0
+     },
+     {
+      "contract": "CW95740",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Three Backhoe Loaders for DDOT",
+      "start": "2021-11-29",
+      "end": "2022-11-28",
+      "amount": 567012.0
+     },
+     {
+      "contract": "CW99915",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DCKT FY22 - New 2023 Caterpillar 430 Backhoe Loader",
+      "start": "2022-05-25",
+      "end": "2023-05-24",
+      "amount": 807228.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Public Performance Management",
+    "agency": "Employment Services (DOES)",
+    "contracts": 4,
+    "records": 4,
+    "total": 1693697.52,
+    "from": "2023-08-27",
+    "to": "2025-07-28",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 950000.0,
+    "titles_share_words": 0.5,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW93729",
+      "period": "Option 2",
+      "council_filings": null,
+      "title": "FY2021-CFO-DOES-OIT for GC-ABACUSNEXT CASE MANAGEMENT",
+      "start": "2023-08-27",
+      "end": "2024-08-26",
+      "amount": 64620.0
+     },
+     {
+      "contract": "CW96709",
+      "period": "Option 2",
+      "council_filings": null,
+      "title": "FY22- DOES-LMS 365",
+      "start": "2024-01-28",
+      "end": "2025-01-27",
+      "amount": 79077.52
+     },
+     {
+      "contract": "CW117711",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY24-CF0-DOES OIT-Agency Information Technology Equipment-Public Performance Management, LLC",
+      "start": "2024-05-29",
+      "end": "2024-09-30",
+      "amount": 950000.0
+     },
+     {
+      "contract": "CW118287",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Eightfold - AI",
+      "start": "2024-07-29",
+      "end": "2025-07-28",
+      "amount": 600000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Change and Innovation Agency, LLC",
+    "agency": "Human Services (DHS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1690000.0,
+    "from": "2021-12-17",
+    "to": "2023-10-31",
+    "one_month_or_less": 1,
+    "same_amount_repeats": 1,
+    "largest": 950000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "ASSISTANCE",
+     "PROGRAM",
+     "RENTAL"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW96179",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DHS-Business Process Redesign (BPR) Services for Emergency Rental Assistance Program",
+      "start": "2021-12-17",
+      "end": "2022-01-01",
+      "amount": 370000.0
+     },
+     {
+      "contract": "CW96489",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Emergency Rental Assistance Program (ERAP)",
+      "start": "2022-01-01",
+      "end": "2022-09-30",
+      "amount": 370000.0
+     },
+     {
+      "contract": "CW103521",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Emergency Rental Assistance Program (ERAP)",
+      "start": "2022-11-01",
+      "end": "2023-10-31",
+      "amount": 950000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Carahsoft Technology Corporation",
+    "agency": "Metropolitan Police Department (MPD)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1581726.1,
+    "from": "2023-03-20",
+    "to": "2025-02-14",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 761165.1,
+    "titles_share_words": 0.67,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW105416",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "MPD-CCTV Performance Monitoring Solution",
+      "start": "2023-03-20",
+      "end": "2024-03-19",
+      "amount": 187582.4
+     },
+     {
+      "contract": "CW97927",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "FY22-MPD-Digital Conversion of Hard Copy Reports and Records",
+      "start": "2023-05-11",
+      "end": "2024-05-10",
+      "amount": 632978.6
+     },
+     {
+      "contract": "CW113583",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Digital Conversion of Hard Copy Reports and Records",
+      "start": "2024-02-15",
+      "end": "2025-02-14",
+      "amount": 761165.1
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Carahsoft Technology Corporation",
+    "agency": "Department Of Buildings (DOB)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1496079.01,
+    "from": "2025-09-26",
+    "to": "2026-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 585957.45,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "DOB"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW129402",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DOB - Salesforce Professional Services",
+      "start": "2025-09-26",
+      "end": "2026-09-25",
+      "amount": 585957.45
+     },
+     {
+      "contract": "CW129708",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DOB - Accela Maintenance and Enhancement",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "amount": 510121.56
+     },
+     {
+      "contract": "CW131188",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DOB - Salesforce Migration Services",
+      "start": "2025-12-08",
+      "end": "2026-09-30",
+      "amount": 400000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 1,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 14,
+    "vendor": "NCS PEARSON, INC",
+    "agency": "State Superintendent of Education (OSSE)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1485000.0,
+    "from": "2022-06-25",
+    "to": "2023-02-28",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 1,
+    "largest": 987000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW59981",
+      "period": "Option 4",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 14,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0009",
+         "introduced": "2025-01-10",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0575",
+         "introduced": "2026-01-21",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-1046",
+         "introduced": "2026-10-26",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "PARCC Assessment Administration Services",
+      "start": "2022-06-25",
+      "end": "2023-02-28",
+      "amount": 987000.0
+     },
+     {
+      "contract": "CW101998",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY23_GDO_DAR_Science Administration 9.30 -12.31.22",
+      "start": "2022-10-01",
+      "end": "2022-12-31",
+      "amount": 249000.0
+     },
+     {
+      "contract": "CW104493",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY23_GDO_DAR_Science Assessment",
+      "start": "2023-01-01",
+      "end": "2023-02-28",
+      "amount": 249000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Syra Health Corp",
+    "agency": "Behavioral Health (DBH)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1439000.0,
+    "from": "2023-01-10",
+    "to": "2024-09-10",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 950000.0,
+    "titles_share_words": 0.67,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW103760",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DBH - SYRA HEALTH - Epidemiological Studies Report",
+      "start": "2023-01-10",
+      "end": "2024-01-09",
+      "amount": 240000.0
+     },
+     {
+      "contract": "CW105133",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DBH - Syra Health Corp (Nurses Temporary Staffing)",
+      "start": "2023-02-01",
+      "end": "2024-01-31",
+      "amount": 249000.0
+     },
+     {
+      "contract": "CW110938",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Temporary Staffing Services for Clinicians, Social Workers and Pharmacist",
+      "start": "2023-09-11",
+      "end": "2024-09-10",
+      "amount": 950000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "District of Columbia Care Center",
+    "agency": "Department on Disability Services (DDS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1279934.1,
+    "from": "2022-04-01",
+    "to": "2024-02-29",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 522935.41,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "CARES",
+     "CENTER",
+     "EXPENSES",
+     "RESIDENTIAL"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW59925",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "Residential Expenses - DC Cares Center",
+      "start": "2022-04-01",
+      "end": "2023-03-31",
+      "amount": 280370.0
+     },
+     {
+      "contract": "CW105536",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Residential Expenses (DC Cares Center, Inc.)",
+      "start": "2023-03-01",
+      "end": "2024-02-29",
+      "amount": 476628.69
+     },
+     {
+      "contract": "CW106048",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Residential Expenses (DC Cares Center, Inc.)",
+      "start": "2023-03-01",
+      "end": "2024-02-29",
+      "amount": 522935.41
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "ACQUISITION SOLUTIONS, INC.",
+    "agency": "Behavioral Health (DBH)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1254972.4,
+    "from": "2022-10-03",
+    "to": "2023-09-30",
+    "one_month_or_less": 1,
+    "same_amount_repeats": 0,
+    "largest": 635222.4,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "ACQUISITION",
+     "STAFFING",
+     "SUPPORT"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW102463",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Acquisition Staffing Support- ASI Inc.",
+      "start": "2022-10-03",
+      "end": "2023-03-31",
+      "amount": 635222.4
+     },
+     {
+      "contract": "CW106928",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Acquisition Staffing Support",
+      "start": "2023-04-01",
+      "end": "2023-09-30",
+      "amount": 173500.0
+     },
+     {
+      "contract": "CW107043",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Acquisition Staffing Support for multiple agencies - ASI INC",
+      "start": "2023-04-01",
+      "end": "2023-04-28",
+      "amount": 446250.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "agency": "Employment Services (DOES)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1181770.4,
+    "from": "2024-12-03",
+    "to": "2026-11-22",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 750000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "DOES"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW87952",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "FY2021-CFO-DOES-CAREER PRO (CSW)",
+      "start": "2024-12-03",
+      "end": "2025-12-02",
+      "amount": 181770.4
+     },
+     {
+      "contract": "CW115934",
+      "period": "Option 1",
+      "council_filings": null,
+      "title": "FY24-DOES-DCIA-DCIA IT Services (CSW)",
+      "start": "2025-03-22",
+      "end": "2026-03-21",
+      "amount": 250000.0
+     },
+     {
+      "contract": "CW130576",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY26-CFO-DOES-Occupational Skills Training (ITA)",
+      "start": "2025-11-23",
+      "end": "2026-11-22",
+      "amount": 750000.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "PROJECT REDIRECT, INC.",
+    "agency": "Department on Disability Services (DDS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1143912.58,
+    "from": "2022-08-30",
+    "to": "2024-07-31",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 823410.58,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "PROJECT",
+     "REDIRECT"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW74364",
+      "period": "Option 3",
+      "council_filings": null,
+      "title": "Vocational Services - Project ReDirect Inc",
+      "start": "2022-08-30",
+      "end": "2023-07-31",
+      "amount": 80000.0
+     },
+     {
+      "contract": "CW104742",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Residential Expenses (Project ReDirect, Inc.)",
+      "start": "2023-04-01",
+      "end": "2024-03-31",
+      "amount": 823410.58
+     },
+     {
+      "contract": "CW109632",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "Fy23 Vocational Services- Project ReDirect",
+      "start": "2023-08-01",
+      "end": "2024-07-31",
+      "amount": 240502.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 1,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 9,
+    "vendor": "Immediate Mailing Services, Inc",
+    "agency": "Health Care Finance (DHCF)",
+    "contracts": 3,
+    "records": 3,
+    "total": 1112284.05,
+    "from": "2023-10-01",
+    "to": "2024-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 454481.66,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "DCAS",
+     "MAILING",
+     "PRINTING"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW111056",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 9,
+       "by_vendor_name_examples": [
+        {
+         "number": "CA26-0365",
+         "introduced": "2025-08-27",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0935",
+         "introduced": "2026-08-18",
+         "category": "Contract"
+        },
+        {
+         "number": "CA26-0961",
+         "introduced": "2026-09-11",
+         "category": "Contract"
+        }
+       ]
+      },
+      "title": "DCAS Printing and Mailing Services",
+      "start": "2023-10-01",
+      "end": "2024-02-27",
+      "amount": 454481.66
+     },
+     {
+      "contract": "CW115006",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DCAS Printing and Mailing Services (Emergency)",
+      "start": "2024-02-28",
+      "end": "2024-05-27",
+      "amount": 278071.01
+     },
+     {
+      "contract": "CW116019",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "DCAS Printing and Mailing Services",
+      "start": "2024-05-28",
+      "end": "2024-09-30",
+      "amount": 379731.38
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 0,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "TRANSPERFECT TRANSLATIONS,INC.",
+    "agency": "Agency not given",
+    "contracts": 3,
+    "records": 3,
+    "total": 1061498.11,
+    "from": "2022-02-01",
+    "to": "2023-09-30",
+    "one_month_or_less": 0,
+    "same_amount_repeats": 0,
+    "largest": 995000.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "INTERPRETATION",
+     "TRANSLATION"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW58755",
+      "period": "Option 4",
+      "council_filings": null,
+      "title": "Document Translation and Face-to-Face Interpretation Service- TransPerfect Translations International",
+      "start": "2022-02-01",
+      "end": "2023-01-31",
+      "amount": 995000.0
+     },
+     {
+      "contract": "CW104987",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY23-DOES-DSI Translation & Interpretation Services",
+      "start": "2023-01-10",
+      "end": "2023-09-30",
+      "amount": 20000.0
+     },
+     {
+      "contract": "CW105023",
+      "period": "Base Period",
+      "council_filings": null,
+      "title": "FY23-CF0-DOES Translation and Interpretation Services",
+      "start": "2023-01-10",
+      "end": "2023-09-30",
+      "amount": 46498.11
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "contracts_searched_at_council": 23,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 2,
+    "vendor": "Samu First Response",
+    "agency": "Human Services (DHS)",
+    "contracts": 23,
+    "records": 23,
+    "total": 16110714.74,
+    "from": "2024-01-01",
+    "to": "2025-12-31",
+    "one_month_or_less": 19,
+    "same_amount_repeats": 16,
+    "largest": 992874.51,
+    "titles_share_words": 0.73,
+    "common_title_words": [],
+    "also_has_contract_over_line": true,
+    "rows": [
+     {
+      "contract": "CW115239",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "January 2024 Migrants sites Operations Services",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW115323",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Jan-Feb 2024 Migrants sites Staffing - SAMU",
+      "start": "2024-01-01",
+      "end": "2024-02-29",
+      "amount": 852993.5
+     },
+     {
+      "contract": "CW115321",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "February 2024 Migrants sites Operation services",
+      "start": "2024-02-01",
+      "end": "2024-02-29",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW115392",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "March 2024 Migrants sites staffing - IEM",
+      "start": "2024-03-01",
+      "end": "2024-03-31",
+      "amount": 859243.0
+     },
+     {
+      "contract": "CW116144",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "March 2024 Migrants sites operations - SAMU",
+      "start": "2024-03-01",
+      "end": "2024-03-31",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW116149",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "March-April 2024 Migrants sites surge staffing - SAMU",
+      "start": "2024-03-01",
+      "end": "2024-04-30",
+      "amount": 852993.5
+     },
+     {
+      "contract": "CW116146",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "April 2024 Migrants sites operations - SAMU",
+      "start": "2024-04-01",
+      "end": "2024-04-30",
+      "amount": 992874.51
+     },
+     {
+      "contract": "CW117789",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "May 2024 Migrants sites operations - SAMU",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW117794",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "May 2024 Staffing - SAMU",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW117791",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "June 2024 - Migrants sites operations - SAMU",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW117796",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "June 2024 Staffing - SAMU",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW119257",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Untitled Contract Workspace (Procurement)",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW119259",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Migrant Services Operations (July)",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 667000.0
+     },
+     {
+      "contract": "CW119309",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "Office of Migrant Services Staffing SAMU",
+      "start": "2024-08-01",
+      "end": "2024-08-31",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW119312",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "DHS Reception Center Intake and Respite",
+      "start": "2024-08-01",
+      "end": "2024-08-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW120834",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services_September Operations_FY24",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW120881",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services September Staffing Services",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "amount": 520998.0
+     },
+     {
+      "contract": "CW121013",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services October Staffing Services",
+      "start": "2024-10-01",
+      "end": "2024-10-31",
+      "amount": 520998.0
+     },
+     {
+      "contract": "CW121016",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services_October Operations_FY24",
+      "start": "2024-10-01",
+      "end": "2025-10-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW121946",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services November Staffing Services",
+      "start": "2024-11-01",
+      "end": "2024-11-30",
+      "amount": 520998.45
+     },
+     {
+      "contract": "CW121948",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU_Migrant Services_November Operations_FY25",
+      "start": "2024-11-01",
+      "end": "2024-11-30",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW122716",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU--Operations for the Migrant Services Program in December--FY25",
+      "start": "2024-12-01",
+      "end": "2025-12-31",
+      "amount": 677000.0
+     },
+     {
+      "contract": "CW122719",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 2,
+       "by_vendor_name_examples": [
+        {
+         "number": "B25-0458",
+         "introduced": "2023-09-18",
+         "category": "Bill"
+        },
+        {
+         "number": "PR25-0378",
+         "introduced": "2023-09-18",
+         "category": "Resolution"
+        }
+       ]
+      },
+      "title": "SAMU--Staffing for Migrant Program Sites in December--FY25",
+      "start": "2024-12-01",
+      "end": "2024-12-31",
+      "amount": 520998.45
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 9,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "IEM International, Inc.",
+    "agency": "Human Services (DHS)",
+    "contracts": 9,
+    "records": 9,
+    "total": 7688267.0,
+    "from": "2023-10-01",
+    "to": "2024-07-31",
+    "one_month_or_less": 9,
+    "same_amount_repeats": 2,
+    "largest": 999403.0,
+    "titles_share_words": 0.78,
+    "common_title_words": [],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW112546",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Staff Augmentation - Migrant",
+      "start": "2023-10-01",
+      "end": "2023-10-31",
+      "amount": 999403.0
+     },
+     {
+      "contract": "CW112550",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Staff Augmentation - Migrant",
+      "start": "2023-11-01",
+      "end": "2023-11-30",
+      "amount": 967933.0
+     },
+     {
+      "contract": "CW113559",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY24 Dec Emergency Migrant Shelter Staffing",
+      "start": "2023-12-01",
+      "end": "2023-12-31",
+      "amount": 999403.0
+     },
+     {
+      "contract": "CW113581",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY24-Jan Migrant Shelter Staffing-IEM",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "amount": 999403.0
+     },
+     {
+      "contract": "CW114612",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "FY24-Feb Migrant Shelter Staffing-IEM",
+      "start": "2024-02-01",
+      "end": "2024-02-29",
+      "amount": 934863.0
+     },
+     {
+      "contract": "CW116151",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "April 2024 Migrants sites staffing - IEM",
+      "start": "2024-04-01",
+      "end": "2024-04-30",
+      "amount": 705133.0
+     },
+     {
+      "contract": "CW117057",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "May 2024 Migrants sites staffing",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "amount": 727843.0
+     },
+     {
+      "contract": "CW117841",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "June 2024 - Migrants sites staffing - IEM",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 666433.0
+     },
+     {
+      "contract": "CW117843",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "July 2024 - Migrants sites staffing - IEM",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 687853.0
+     }
+    ]
+   },
+   {
+    "contracts_searched_at_council": 3,
+    "contracts_with_council_filing_by_number": 0,
+    "council_filings_naming_vendor": 0,
+    "vendor": "NoMa Hospitality LLC",
+    "agency": "Human Services (DHS)",
+    "contracts": 3,
+    "records": 3,
+    "total": 2723500.0,
+    "from": "2024-01-01",
+    "to": "2024-07-31",
+    "one_month_or_less": 3,
+    "same_amount_repeats": 1,
+    "largest": 913625.0,
+    "titles_share_words": 1.0,
+    "common_title_words": [
+     "HAMPTON",
+     "INN"
+    ],
+    "also_has_contract_over_line": false,
+    "rows": [
+     {
+      "contract": "CW113953",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Emergency Accommodations for Migrant Families Hampton Inn",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "amount": 913625.0
+     },
+     {
+      "contract": "CW117785",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Hampton Inn Emergency accommodation for Migrants - June 2024",
+      "start": "2024-06-01",
+      "end": "2024-06-30",
+      "amount": 896250.0
+     },
+     {
+      "contract": "CW117787",
+      "period": "Base Period",
+      "council_filings": {
+       "by_number": [],
+       "by_vendor_name": 0,
+       "by_vendor_name_examples": []
+      },
+      "title": "Hampton Inn July 2024 Migrants contract",
+      "start": "2024-07-01",
+      "end": "2024-07-31",
+      "amount": 913625.0
+     }
+    ]
+   }
+  ],
+  "rule": "The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded (D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it and whether work was divided to stay under it, which D.C. Code 2-352.02 forbids.",
+  "sources": [
+   {
+    "label": "D.C. Code 1-204.51",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+   },
+   {
+    "label": "D.C. Code 2-352.02",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02"
+   },
+   {
+    "label": "City contract list",
+    "url": "https://contracts.ocp.dc.gov/contracts/search"
+   },
+   {
+    "label": "Council legislation search",
+    "url": "https://lims.dccouncil.gov"
+   },
+   {
+    "label": "GAO-04-87G purchase card audit guide",
+    "url": "https://www.gao.gov/products/gao-04-87g"
+   }
+  ],
+  "limits": [
+   "Different contracts for different work are ordinary. The title comparison is a rough guide to whether the work is related.",
+   "Standing agreements (supply schedule, blanket purchase agreements) are left out because their amount is a ceiling shared by many agencies.",
+   "Emergency contracts are limited by law to short terms, which can itself produce a string of them.",
+   "Vendor names are matched after removing punctuation and words such as Inc and LLC; two spellings of one vendor can be missed.",
+   "Council filings were searched by contract number, then by vendor name where no filing names the number. A filing that names the vendor can be for a different contract. A filing under another spelling is missed, so no filing found is not proof that none exists."
+  ]
+ }
+}
