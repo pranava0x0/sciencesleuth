@@ -3,12 +3,13 @@ The Institute of Internal Auditors lists duplicate dates and amounts among its s
 (GTAG 13). The UK National Fraud Initiative, which runs the same match on payments, says no
 assumption can be made about whether a match is fraud, error or neither."""
 from collections import defaultdict
-from .contracts import AMOUNTS, ORDER_SOURCE, order_rows, public_name
+from .rules import band_under
+from .contracts import LINE, SMALL, AMOUNTS, ORDER_SOURCE, order_rows, public_name
 
 NAME = 'order_duplicates'
 CATEGORY = 'Orders repeated on the same day for the same amount'
 QUESTION = 'Which agencies issued two or more orders to one supplier on one day for exactly the same total?'
-PARAMS = {'min_amount': 5000, 'list_top': 40, 'near_line': [900_000, 1_000_000], 'near_small': [90_000, 100_000]}
+PARAMS = {'min_amount': 5000, 'list_top': 40, 'near_line': band_under(LINE), 'near_small': band_under(SMALL)}   # from data/rules/thresholds.json
 STATIC = {'orders': AMOUNTS}
 
 
@@ -48,5 +49,6 @@ def analyze(data, p):
                    'The data has no invoice number, so a true duplicate-payment test is not possible here.',
                    'In one National Fraud Initiative pilot a council cleared 428 of 456 matches. Most matches of this kind have an ordinary explanation.',
                    'A revised order shows only its latest total.',
+                   'The two thresholds are the District’s. Another government’s orders need that government’s limits.',
                    'Supplier names with no company word may be people, such as grant recipients; those names are not printed.'],
     }

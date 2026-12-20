@@ -5,13 +5,14 @@ a few round ceilings, so the round amounts are reported one by one."""
 import math
 import random
 from collections import Counter
+from .rules import band_under
 from .contracts import LINE, LIST, RULE, SOURCES, is_schedule, rows
 
 NAME = 'contract_ceilings'
 CATEGORY = 'Contract amounts just under the $1 million Council line'
 QUESTION = 'How many contracts in the city’s list are set just under $1 million, and which amounts repeat?'
 PARAMS = {
-    'bin': 50_000, 'fit_range': [300_000, 2_000_000], 'window': [900_000, 1_000_000], 'degree': 3,
+    'bin': 50_000, 'fit_range': [300_000, 2_000_000], 'window': band_under(LINE), 'degree': 3,
     'placebo_windows': [[600_000, 700_000], [1_200_000, 1_300_000], [1_500_000, 1_600_000]],
     'repeat_min': 10,   # an exact amount is listed when at least this many records carry it
     'exclude_fit': [[900_000, 1_050_000]],
