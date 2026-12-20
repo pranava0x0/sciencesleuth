@@ -5,8 +5,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from detectors import (ALL, card_bunching, card_identical, card_over_limit, card_splits, common, order_labels, order_revisions,  # noqa: E402
-                       vendor_share, weekend_holiday)
+from detectors import (ALL, card_awards, card_bunching, card_cap, card_food, card_identical, card_over_limit, card_splits,  # noqa: E402
+                       common, order_council, order_labels, order_revisions, vendor_share, weekend_holiday)
 import run_detectors  # noqa: E402
 
 
@@ -96,6 +96,63 @@ class Synthetic(unittest.TestCase):
         where = order_labels.queries(order_labels.PARAMS)['by_agency_raw'].group_by[1]
         self.assertIn("UPPER(CONTRACTNUMBER) IN ('N/A'", where)
 
+    def test_cap_limit_in_effect(self):
+        expr = card_cap.over_expr(card_cap.PARAMS)
+        self.assertIn("TRANSACTION_DATE < TIMESTAMP '2014-09-02 00:00:00' AND TRANSACTION_AMOUNT > 2500", expr)
+        self.assertIn("TRANSACTION_DATE >= TIMESTAMP '2014-09-02 00:00:00' AND TRANSACTION_DATE < TIMESTAMP '2025-10-29 00:00:00' "
+                      "AND TRANSACTION_AMOUNT > 5000", expr)
+        self.assertTrue(expr.endswith("TRANSACTION_DATE >= TIMESTAMP '2025-10-29 00:00:00' AND TRANSACTION_AMOUNT > 10000)"))
+
+    def test_cap_flags_and_shares(self):
+        caps = {'sources': {'s': {'name': 'x'}}, 'caps': [{'id': 'card_limit', 'cap': '', 'why': '', 'lawful_exceedance': '',
+                                                             'who_approves': '', 'public_record': '', 'audits': [['s', 'f']]}]}
+        data = {'caps': caps,
+                'by_year': frozen(['year', 'band', 'n', 't'], [[2022, 'over', 30, 200000.0], [2022, 'within', 970, 800000.0], [2016, 'over', 1, 9.0]]),
+                'by_agency': frozen(['agency', 'n', 't', 'mx'], [['A', 26, 50000.0, 9000.0], ['B', 4, 150000.0, 90000.0], ['C', 1, 6000.0, 6000.0]]),
+                'snow_2016': frozen(['vendor', 'n', 't', 'mx', 'first', 'last'], [['SNOW', 1, 9.0, 9.0, 0, 0]])}
+        r = card_cap.analyze(data, card_cap.PARAMS)
+        self.assertEqual((r['charges'], r['share_of_dollars']), (30, 0.2))
+        self.assertEqual([f['agency'] for f in r['flags']], ['B', 'A'])
+        self.assertEqual(r['by_year'][0]['emergency_total'], 9.0)
+
+    def test_food_flags_large_and_context(self):
+        caps = {'sources': {}, 'caps': [{'id': 'food', 'cap': '', 'why': '', 'lawful_exceedance': '', 'who_approves': '',
+                                          'public_record': '', 'audits': []}]}
+        data = {'caps': caps, 'context': {'card_charges': {'7': {'note': 'event'}}},
+                'by_category': frozen(['mcc', 'n', 't', 'mx'], [['CATERERS', 2, 30000.0, 20000.0]]),
+                'by_agency': frozen(['agency', 'n', 't', 'mx'], [['A', 2, 30000.0, 20000.0]]),
+                'large': frozen(['id', 'agency', 'vendor', 'date_ms', 'amount'], [[7, 'A', 'X', 1743739200000, 20000.0], [8, 'A', 'Y', 0, 10000.0]])}
+        r = card_food.analyze(data, card_food.PARAMS)
+        self.assertEqual([f['public_context'] for f in r['flags']], ['event', 'none found'])
+        self.assertEqual(r['flags'][0]['date'], '2025-04-04')
+
+    def test_food_query_allows_doubled_spaces(self):
+        self.assertIn("LIKE 'EATING%PLACES%'", card_food.queries(card_food.PARAMS)['by_agency'].where)
+
+    def test_awards_near_and_over(self):
+        caps = {'sources': {}, 'caps': [{'id': 'awards', 'cap': '', 'why': '', 'lawful_exceedance': '', 'who_approves': '',
+                                          'public_record': '', 'audits': []}]}
+        big = [[1, 'A', 'MINT', 0, 24960.0], [2, 'B', 'TROPHY', 0, 4998.2], [3, 'B', 'TROPHY', 0, 4400.0]]
+        data = {'caps': caps, 'by_agency': frozen(['agency', 'n', 't', 'mx'], [['A', 1, 24960.0, 24960.0], ['B', 2, 9398.2, 4998.2]]),
+                'large': frozen(['id', 'agency', 'vendor', 'date_ms', 'amount'], big)}
+        r = card_awards.analyze(data, card_awards.PARAMS)
+        self.assertEqual((len(r['over_card_limit']), r['near_limit']['charges'], len(r['flags'])), (1, 1, 1))
+        self.assertIn("NOT LIKE '%MINTON%'", card_awards.queries(card_awards.PARAMS)['by_agency'].where)
+
+    def test_council_kind_by_order(self):
+        caps = {'sources': {}, 'caps': [{'id': 'council_1m', 'cap': '', 'why': '', 'lawful_exceedance': '', 'who_approves': '',
+                                          'public_record': '', 'audits': []}]}
+        largest = frozen(['ponumber', 'pototal', 'ordereddate', 'agency', 'supplier', 'contract'],
+                         [['PO1-V10', 2e6, 0, 'X', 'S', 'C1'], ['PO2-V10', 2e6, 0, 'X', 'S', 'C1'], ['PO3-V5', 5e5, 0, 'X', 'S', 'C2']])
+        lims = frozen(['contract', 'kind', 'records', 'note', 'by_order', 'order_notes'],
+                      [['C1', 'each_step', [], '', {'PO2-V10': 'filed_amount_exceeded'}, {'PO2-V10': 'late'}]])
+        data = {'caps': caps, 'largest': largest, 'lims': lims, 'council': {'by_contract': {'K': []}},
+                'line_orders': {'rows': [{'CONTRACTNUMBER': 'K', 'POTOTAL': 995000}]}}
+        r = order_council.analyze(data, order_council.PARAMS)
+        self.assertEqual([o['kind'] for o in r['orders']], ['each_step', 'filed_amount_exceeded'])
+        self.assertEqual(r['orders'][1]['note'], 'late')
+        self.assertEqual(r['line_comparison']['just_under'], {'orders': 1, 'searched': 1, 'found': 0})
+
 
 class Frozen(unittest.TestCase):
     """The frozen inputs reproduce the figures the pages quote."""
@@ -132,6 +189,22 @@ class Frozen(unittest.TestCase):
     def test_shares_are_fractions(self):
         for p in self.out['vendor_share']['pairs']:
             self.assertLessEqual(p['share'], 1)
+
+    def test_cap(self):
+        r = self.out['card_cap']
+        self.assertEqual((r['charges'], r['total']), (548, 5834219.44))
+        self.assertEqual((r['emergency_2016']['charges'], r['emergency_2016']['total']), (117, 22570829.82))
+
+    def test_food(self):
+        self.assertEqual((self.out['card_food']['charges'], self.out['card_food']['total']), (1839, 1617985.94))
+
+    def test_awards(self):
+        r = self.out['card_awards']
+        self.assertEqual((r['charges'], r['total'], r['near_limit']['charges']), (531, 676586.43, 15))
+
+    def test_council(self):
+        self.assertEqual(self.out['order_council']['counts'],
+                         {'each_step': 4, 'after_the_fact': 3, 'filed_amount_exceeded': 4, 'none_found': 3, 'not_a_contract': 1})
 
 
 if __name__ == '__main__':

@@ -1,0 +1,672 @@
+{
+ "name": "order_council",
+ "category": "Council approval of orders of $1 million or more",
+ "question": "Do the largest and most-revised orders have the Council approvals the $1 million rule requires?",
+ "run_date": "2026-12-20",
+ "params": {
+  "line": 1000000,
+  "near": [
+   990000,
+   1000000
+  ],
+  "above": [
+   1000000,
+   1200000
+  ]
+ },
+ "inputs": {
+  "lims": {
+   "retrieved": "2026-12-20",
+   "capture": "Searched in a browser on 2026-12-20: each contract number in quotes, with document text included. Titles and figures copied from the result list; VEIC records come from the VEIC case study.",
+   "query": "order_council/lims"
+  },
+  "largest": {
+   "retrieved": "2026-12-19",
+   "capture": "Two reads in a browser on 2026-12-19 (ten or more revisions; the ten largest with five to nine revisions), transcribed. Rerun with --fetch to refresh.",
+   "query": "order_revisions/largest"
+  },
+  "caps": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  },
+  "council": {
+   "retrieved": "2026-12-19",
+   "capture": null,
+   "query": null
+  },
+  "line_orders": {
+   "retrieved": null,
+   "capture": null,
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "Of 15 most-revised orders of $1 million or more, 4 have a filing for each step, 3 were approved after the work began, 4 run past the amount or term filed and 3 have no filing found.",
+  "orders": [
+   {
+    "po": "PO584810-V12",
+    "amount": 101544352.32,
+    "agency": "DDOT",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "contract": "DCKA-2018-C-0006",
+    "kind": "none_found",
+    "records": [],
+    "note": "No filing names this number; see the Fort Myer case study."
+   },
+   {
+    "po": "PO651788-V10",
+    "amount": 1642274.85,
+    "agency": "HBX",
+    "supplier": "IDEACREW,INC",
+    "contract": "DCHBX-2020-C-0002",
+    "kind": "each_step",
+    "records": [
+     [
+      "CA23-0364",
+      "2019-12-13",
+      "Base year, not to exceed $7,000,000"
+     ],
+     [
+      "CA23-0623",
+      "2020-07-08",
+      "Option year one"
+     ],
+     [
+      "CA24-0177",
+      "2021-06-28",
+      "Option period October 2021 to September 2022, maximum $10,800,000"
+     ],
+     [
+      "CA24-0551",
+      "2022-06-10",
+      "Option year three"
+     ],
+     [
+      "CA25-0258",
+      "2023-06-12",
+      "Modification M072, option year four, not to exceed $8,500,000, October 2023 to September 2024"
+     ]
+    ],
+    "note": "Option years through September 2024 were filed."
+   },
+   {
+    "po": "PO717492-V10",
+    "amount": 1422466.73,
+    "agency": "OCTO",
+    "supplier": "SCIENCE APPLICATIONS INTERNATI",
+    "contract": "CW82657",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "CA23-0633",
+      "2020-07-15",
+      "Base contract, not to exceed $13,000,000"
+     ],
+     [
+      "CA24-0144",
+      "2021-06-02",
+      "Option year one, July 2021 to July 2022"
+     ],
+     [
+      "CA24-0586",
+      "2022-06-28",
+      "Option year two"
+     ],
+     [
+      "CA25-0245",
+      "2023-06-05",
+      "Option year three"
+     ],
+     [
+      "CA25-0811",
+      "2024-06-07",
+      "Option year four, 27 July 2024 to 26 July 2025"
+     ],
+     [
+      "CA26-0281",
+      "2025-06-24",
+      "Successor contract CW126113, approved"
+     ]
+    ],
+    "note": "Ordered 10 November 2025, after option year four ended on 26 July 2025; the successor contract has its own number."
+   },
+   {
+    "po": "PO652567-V10",
+    "amount": 1210500.7,
+    "agency": "OCTO",
+    "supplier": "SCIENCE APPLICATIONS INTERNATI",
+    "contract": "CW82657",
+    "kind": "each_step",
+    "records": [
+     [
+      "CA23-0633",
+      "2020-07-15",
+      "Base contract, not to exceed $13,000,000"
+     ],
+     [
+      "CA24-0144",
+      "2021-06-02",
+      "Option year one, July 2021 to July 2022"
+     ],
+     [
+      "CA24-0586",
+      "2022-06-28",
+      "Option year two"
+     ],
+     [
+      "CA25-0245",
+      "2023-06-05",
+      "Option year three"
+     ],
+     [
+      "CA25-0811",
+      "2024-06-07",
+      "Option year four, 27 July 2024 to 26 July 2025"
+     ],
+     [
+      "CA26-0281",
+      "2025-06-24",
+      "Successor contract CW126113, approved"
+     ]
+    ],
+    "note": "Each option year was filed."
+   },
+   {
+    "po": "PO701471-V10",
+    "amount": 1190000.0,
+    "agency": "HBX",
+    "supplier": "IDEACREW,INC",
+    "contract": "DCHBX-2020-C-0002",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "CA23-0364",
+      "2019-12-13",
+      "Base year, not to exceed $7,000,000"
+     ],
+     [
+      "CA23-0623",
+      "2020-07-08",
+      "Option year one"
+     ],
+     [
+      "CA24-0177",
+      "2021-06-28",
+      "Option period October 2021 to September 2022, maximum $10,800,000"
+     ],
+     [
+      "CA24-0551",
+      "2022-06-10",
+      "Option year three"
+     ],
+     [
+      "CA25-0258",
+      "2023-06-12",
+      "Modification M072, option year four, not to exceed $8,500,000, October 2023 to September 2024"
+     ]
+    ],
+    "note": "Ordered 27 September 2024; no filing for an option year from October 2024 was found."
+   },
+   {
+    "po": "PO601575-V7",
+    "amount": 95977183.76,
+    "agency": "DCPL",
+    "supplier": "SMOOT GILBANE III MLK A Joint Venture",
+    "contract": "DCPL-2016-C-0005",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "B21-0477",
+      "2015-11-09",
+      "Emergency act approving the multiyear MLK Library construction-manager contract through 31 December 2019"
+     ],
+     [
+      "PR21-0420",
+      "2015-11-09",
+      "Emergency declaration"
+     ],
+     [
+      "CA22-0157",
+      "2017-06-02",
+      "Proposed contract filing"
+     ]
+    ],
+    "note": "The approved term ran through 2019; the order is dated January 2022 and no later filing names the number."
+   },
+   {
+    "po": "PO696915-V6",
+    "amount": 34363901.0,
+    "agency": "DOEE",
+    "supplier": "VERMONT ENERGY INVESTMENT CORP",
+    "contract": "DCOEE-2016-C-0002",
+    "kind": "each_step",
+    "records": [
+     [
+      "PR22-0175",
+      "2017",
+      "Base contract approved with a $95 million ceiling"
+     ],
+     [
+      "PR24-0325",
+      "2021",
+      "Modification 14 and payments up to $240 million, October 2021 to September 2026"
+     ]
+    ],
+    "note": "See the Sustainable Energy Utility case study."
+   },
+   {
+    "po": "PO655453-V6",
+    "amount": 30477997.62,
+    "agency": "DHS",
+    "supplier": "GREATER WASHINGTON URBAN LEAGUE",
+    "contract": "JA-FSA-PR-001-21/22",
+    "kind": "not_a_contract",
+    "records": [],
+    "note": "No filing found; the number looks like a provider agreement or grant, which the contract-approval rule may not cover."
+   },
+   {
+    "po": "PO606632-V8",
+    "amount": 21913205.14,
+    "agency": "DDOT",
+    "supplier": "ARCHER WESTERN CONSTRUCTION LLC",
+    "contract": "DCKA-2017-C-0755",
+    "kind": "none_found",
+    "records": [],
+    "note": "No filing names this number."
+   },
+   {
+    "po": "PO694813-V5",
+    "amount": 12470486.36,
+    "agency": "OUC",
+    "supplier": "CHIARAMONTE CONSTRUCTION COMP",
+    "contract": "DCAM-22-CS-RFP-0026",
+    "kind": "after_the_fact",
+    "records": [
+     [
+      "CA25-0604",
+      "2024-02-12",
+      "Definitive contract $11,471,875, including a $990,000 letter contract"
+     ],
+     [
+      "B26-0034",
+      "2025-01-08",
+      "Emergency act approving Modifications 1 to 6 and paying up to $13,693,879.06 for goods and services received and to be received"
+     ]
+    ],
+    "note": "Six modifications were approved after the fact."
+   },
+   {
+    "po": "PO643689-V5",
+    "amount": 10428319.55,
+    "agency": "DGS",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "contract": "DCAM-21-CS-IFB-0001",
+    "kind": "after_the_fact",
+    "records": [
+     [
+      "CA24-0127",
+      "2021-05-19",
+      "Proposed contract filing"
+     ],
+     [
+      "B24-0828",
+      "2022-05-31",
+      "Emergency act approving Modifications 1, 2 and 6, raising the contract from $9,976,624.90 to $11,378,319.55 and paying for services received and to be received"
+     ]
+    ],
+    "note": "Three modifications were approved after the fact."
+   },
+   {
+    "po": "PO690000-V5",
+    "amount": 9750505.61,
+    "agency": "DDOT",
+    "supplier": "CAPITOL PAVING OF DC INC",
+    "contract": "DCKA-2022-C-0069",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "CA25-0219",
+      "2023-05-25",
+      "Proposed contract $9,597,662.40"
+     ],
+     [
+      "CA25-0299",
+      "2023-06-29",
+      "Same contract"
+     ],
+     [
+      "CA25-0567",
+      "2023-12-20",
+      "Same contract, $9,597,662.40"
+     ]
+    ],
+    "note": "The order, $9,750,505.61, is $152,843.21 above the amount filed; no modification filing was found."
+   },
+   {
+    "po": "PO699863-V5",
+    "amount": 9086440.0,
+    "agency": "CFSA",
+    "supplier": "MICROSOFT CORPORATION",
+    "contract": "DCRL-2023-F-0071",
+    "kind": "each_step",
+    "records": [
+     [
+      "CA25-0462",
+      "2023-10-17",
+      "Definitive contract, not to exceed $12,901,260"
+     ],
+     [
+      "CA25-0740",
+      "2024-05-24",
+      "Option year one, $11,856,800"
+     ],
+     [
+      "CA26-0079",
+      "2025-02-28",
+      "Option year one raised by $3,688,350 to $16,543,430"
+     ],
+     [
+      "CA26-0196",
+      "2025-05-23",
+      "Contract summary"
+     ],
+     [
+      "CA26-0584",
+      "2026-01-23",
+      "Option year two raised by $2,999,385 to $9,322,940"
+     ],
+     [
+      "CA26-0753",
+      "2026-05-20",
+      "Option year three, $1,329,625"
+     ]
+    ],
+    "note": "Each option and increase was filed."
+   },
+   {
+    "po": "PO654343-V5",
+    "amount": 8577524.58,
+    "agency": "DOES",
+    "supplier": "CAPITOL BRIDGE LLC",
+    "contract": "CW84178",
+    "kind": "none_found",
+    "records": [
+     [
+      "IG25-0023",
+      "2023-04-06",
+      "Inspector general report: DOES did not enforce section C.5.2 of this contract"
+     ],
+     [
+      "RC24-0015",
+      "2021-02-08",
+      "FY21 acquisition plan lists $2,324,285.56 for call-center staff under this existing contract"
+     ]
+    ],
+    "note": "No approval filing; the number appears only in an inspector general report and an acquisition plan."
+   },
+   {
+    "po": "PO726085-V6",
+    "amount": 6991021.74,
+    "agency": "DMV",
+    "supplier": "Modaxo Traffic Management USA Inc.",
+    "contract": "CW125486",
+    "kind": "after_the_fact",
+    "records": [
+     [
+      "B26-0378",
+      "2025-09-26",
+      "Emergency act approving this emergency ticket-processing contract and paying for goods and services received and to be received"
+     ],
+     [
+      "CA26-0433",
+      "2025-10-01",
+      "Successor contract CW124879; says the emergency contract expires 16 October 2025"
+     ]
+    ],
+    "note": "Approved after the fact. The FY2025 management letter also found DMV executed an emergency ticket-processing contract before Council approval."
+   }
+  ],
+  "counts": {
+   "each_step": 4,
+   "after_the_fact": 3,
+   "filed_amount_exceeded": 4,
+   "none_found": 3,
+   "not_a_contract": 1
+  },
+  "kinds": {
+   "each_step": "Each option or increase has a Council filing",
+   "after_the_fact": "The Council approved the contract or its changes after the work began",
+   "filed_amount_exceeded": "A filing exists, but the order is larger than the amount filed or later than the term filed",
+   "none_found": "No Council filing names the contract number",
+   "not_a_contract": "The number looks like a grant or provider agreement"
+  },
+  "line_comparison": {
+   "just_under": {
+    "orders": 215,
+    "searched": 210,
+    "found": 109
+   },
+   "just_over": {
+    "orders": 251,
+    "searched": 17,
+    "found": 15
+   },
+   "note": "Orders searched in the $1 million line study; just-under orders do not need approval on their own."
+  },
+  "flags": [
+   {
+    "po": "PO584810-V12",
+    "amount": 101544352.32,
+    "agency": "DDOT",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "contract": "DCKA-2018-C-0006",
+    "kind": "none_found",
+    "records": [],
+    "note": "No filing names this number; see the Fort Myer case study."
+   },
+   {
+    "po": "PO717492-V10",
+    "amount": 1422466.73,
+    "agency": "OCTO",
+    "supplier": "SCIENCE APPLICATIONS INTERNATI",
+    "contract": "CW82657",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "CA23-0633",
+      "2020-07-15",
+      "Base contract, not to exceed $13,000,000"
+     ],
+     [
+      "CA24-0144",
+      "2021-06-02",
+      "Option year one, July 2021 to July 2022"
+     ],
+     [
+      "CA24-0586",
+      "2022-06-28",
+      "Option year two"
+     ],
+     [
+      "CA25-0245",
+      "2023-06-05",
+      "Option year three"
+     ],
+     [
+      "CA25-0811",
+      "2024-06-07",
+      "Option year four, 27 July 2024 to 26 July 2025"
+     ],
+     [
+      "CA26-0281",
+      "2025-06-24",
+      "Successor contract CW126113, approved"
+     ]
+    ],
+    "note": "Ordered 10 November 2025, after option year four ended on 26 July 2025; the successor contract has its own number."
+   },
+   {
+    "po": "PO701471-V10",
+    "amount": 1190000.0,
+    "agency": "HBX",
+    "supplier": "IDEACREW,INC",
+    "contract": "DCHBX-2020-C-0002",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "CA23-0364",
+      "2019-12-13",
+      "Base year, not to exceed $7,000,000"
+     ],
+     [
+      "CA23-0623",
+      "2020-07-08",
+      "Option year one"
+     ],
+     [
+      "CA24-0177",
+      "2021-06-28",
+      "Option period October 2021 to September 2022, maximum $10,800,000"
+     ],
+     [
+      "CA24-0551",
+      "2022-06-10",
+      "Option year three"
+     ],
+     [
+      "CA25-0258",
+      "2023-06-12",
+      "Modification M072, option year four, not to exceed $8,500,000, October 2023 to September 2024"
+     ]
+    ],
+    "note": "Ordered 27 September 2024; no filing for an option year from October 2024 was found."
+   },
+   {
+    "po": "PO601575-V7",
+    "amount": 95977183.76,
+    "agency": "DCPL",
+    "supplier": "SMOOT GILBANE III MLK A Joint Venture",
+    "contract": "DCPL-2016-C-0005",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "B21-0477",
+      "2015-11-09",
+      "Emergency act approving the multiyear MLK Library construction-manager contract through 31 December 2019"
+     ],
+     [
+      "PR21-0420",
+      "2015-11-09",
+      "Emergency declaration"
+     ],
+     [
+      "CA22-0157",
+      "2017-06-02",
+      "Proposed contract filing"
+     ]
+    ],
+    "note": "The approved term ran through 2019; the order is dated January 2022 and no later filing names the number."
+   },
+   {
+    "po": "PO606632-V8",
+    "amount": 21913205.14,
+    "agency": "DDOT",
+    "supplier": "ARCHER WESTERN CONSTRUCTION LLC",
+    "contract": "DCKA-2017-C-0755",
+    "kind": "none_found",
+    "records": [],
+    "note": "No filing names this number."
+   },
+   {
+    "po": "PO690000-V5",
+    "amount": 9750505.61,
+    "agency": "DDOT",
+    "supplier": "CAPITOL PAVING OF DC INC",
+    "contract": "DCKA-2022-C-0069",
+    "kind": "filed_amount_exceeded",
+    "records": [
+     [
+      "CA25-0219",
+      "2023-05-25",
+      "Proposed contract $9,597,662.40"
+     ],
+     [
+      "CA25-0299",
+      "2023-06-29",
+      "Same contract"
+     ],
+     [
+      "CA25-0567",
+      "2023-12-20",
+      "Same contract, $9,597,662.40"
+     ]
+    ],
+    "note": "The order, $9,750,505.61, is $152,843.21 above the amount filed; no modification filing was found."
+   },
+   {
+    "po": "PO654343-V5",
+    "amount": 8577524.58,
+    "agency": "DOES",
+    "supplier": "CAPITOL BRIDGE LLC",
+    "contract": "CW84178",
+    "kind": "none_found",
+    "records": [
+     [
+      "IG25-0023",
+      "2023-04-06",
+      "Inspector general report: DOES did not enforce section C.5.2 of this contract"
+     ],
+     [
+      "RC24-0015",
+      "2021-02-08",
+      "FY21 acquisition plan lists $2,324,285.56 for call-center staff under this existing contract"
+     ]
+    ],
+    "note": "No approval filing; the number appears only in an inspector general report and an acquisition plan."
+   }
+  ],
+  "rule": {
+   "cap": "Contracts over $1 million in a 12-month period, and multiyear contracts, need Council approval before award; so do modifications that take a contract past that line",
+   "why": "The Home Rule Act gives the elected Council a check on the largest spending commitments the Mayor's agencies make.",
+   "lawful_exceedance": "Emergency contracts can start first if the Council is notified; the Council can also approve a contract or its modifications after the fact through an \u201cApproval and Payment Authorization Emergency Act\u201d, which pays for \u201cgoods and services received and to be received\u201d.",
+   "who_approves": "The Council of the District of Columbia",
+   "public_record": "The Council's legislative system (LIMS) publishes each filing with its text, so a contract number can be searched. A search can miss filings that write the number differently."
+  },
+  "audits": [
+   {
+    "source": {
+     "name": "OIG Management Implication Report 23-R-002",
+     "date": "25 July 2023",
+     "url": "https://www.oig.dc.gov/sites/default/files/Documents/OIG%20Management%20Implication%20Report%2023-R-002%20--%20Contracts%20in%20Excess%20of%20%241%20Million%20Awarded%20Without%20Council%20Approval.pdf"
+    },
+    "finding": "In July 2023 the inspector general wrote that contracts over $1 million without Council approval were \u201cpervasive across the District of Columbia government.\u201d"
+   },
+   {
+    "source": {
+     "name": "OIG 23-E-09, Part I (DCPS)",
+     "date": "9 July 2025",
+     "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-E-09-PS0%28m%29%20-%20District%20Compliance%20with%20the%20Home%20Rule%20Act%2C%20PPRA%2C%20and%20District%20Code%20Evaluation%20Part%20I%20-%20DCPS.pdf"
+    },
+    "finding": "DCPS awarded 46 non-emergency contracts over $1 million, about $350 million, without pre-approval in FY2020 to FY2023; the Council later approved 22 of them, and 24 (about $217.8 million) still lacked approval in June 2024."
+   },
+   {
+    "source": {
+     "name": "OIG 23-E-09, Part II (DGS and OCFO)",
+     "date": "21 January 2026",
+     "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_23-E-09-PS0%28m%29.pdf"
+    },
+    "finding": "\u201cDGS and OCFO generally followed the Council pre-approval rule for $1M+ and multi-year contracts\u201d; one OCFO contract of $1.45 million did not."
+   },
+   {
+    "source": {
+     "name": "OIG 25-1-01MA(a), FY2025 management recommendations",
+     "date": "30 January 2026",
+     "url": "https://oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf"
+    },
+    "finding": "In FY2025 DMV awarded or executed a contract over $1 million before Council approval: a 120-day emergency contract worth $5,156,650 for traffic ticket processing, after an earlier emergency contract with the same vendor."
+   }
+  ]
+ }
+}

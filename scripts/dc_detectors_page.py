@@ -106,6 +106,14 @@ def sections(r):
 <p>{res['charges']} charges in 2022–2025 are over $10,000, totaling {money(res['total'])}. Six agency and seller pairs reach $50,000; Public Works charges filed under an auto and truck dealer code are the largest. Some cards carry raised limits, so each charge needs its approved limit before it means anything.</p>
 {table(['Agency', 'Seller', 'Charges over $10,000', 'Total'], rows)}
 {method(o, 'Sums charges over $10,000 by agency and seller. The <a href="dc-card-outliers.html">card outlier page</a> has the record numbers and dates for the largest pairs.')}''')
+    cp = r['card_cap']
+    res = cp['result']
+    rows = [[ag(f['agency']), f"{f['charges']}", money(f['total'])] for f in res['flags']]
+    yrs = {y['year']: y for y in res['by_year']}
+    out.append(f'''<h3 id="cap">How often do card charges go past the limit in effect on the day?</h3>
+<p>{res['charges']} charges in 2022–2025, {money(res['total'])} or {res['share_of_dollars']:.1%} of card dollars. The share of charges rose from {yrs[2022]['share_of_charges']:.2%} in 2022 to {yrs[2025]['share_of_charges']:.2%} in 2025, below the 1% to 2% of 2009–2013. In 2016, {money(res['emergency_2016']['total'])} was Contracting and Procurement paying snow contractors after Winter Storm Jonas. The COVID-19 emergency cards, about $244 million by the inspector general's count, are not in the public file. Raised limits are not published, so no charge here can be matched to its approval (<a href="dc-caps.html#card-limit">why the limit exists</a>).</p>
+{table(['Agency', 'Charges past the limit', 'Total'], rows)}
+{method(cp, 'Counts charges above the default limit on their own date: $2,500 before 2 September 2014, $5,000 until 29 October 2025 and $10,000 after. Agencies pass at $100,000 or 25 such charges in 2022–2025.')}''')
     i = r['card_identical']
     res = i['result']
     rows = [[ag(f['agency']), sel(f['vendor']), long_date(f['date']), f"{f['copies']} × ${f['amount']:,.2f}"] for f in res['flags']]
@@ -120,6 +128,20 @@ def sections(r):
 <p>About {money(res['total'])} in 2022–2025, mostly gift and souvenir shops and private clubs. A category describes the seller, not the purchase.</p>
 {table(['Merchant category', 'Charges', 'Total'], rows)}
 {method(m, 'Sums charges whose merchant category name contains words that point to personal goods, following the <a href="' + GAO + '">GAO purchase card audit guide</a>. Hotel-casino brand codes are lodging and are left out.')}''')
+    fd = r['card_food']
+    res = fd['result']
+    rows = [[ag(f['agency']), sel(f['vendor']), long_date(f['date']), money(f['amount']), e(f['public_context'])] for f in res['flags']]
+    out.append(f'''<h3 id="food">How much do DC cards spend on food, and do large charges have a public explanation?</h3>
+<p>{money(res['total'])} in {res['charges']:,} charges at caterers, restaurants, fast food, bakeries and grocery stores in 2022–2025. Five charges reach $10,000, and one has public context. Food for staff is barred unless an exception applies, such as an emergency or a program for residents (<a href="dc-caps.html#food">the food rule</a>).</p>
+{table(['Agency', 'Seller', 'Date', 'Amount', 'Public context'], rows)}
+{method(fd, 'Sums charges in five food seller categories, matched with wildcards between words because the layer writes some names with two spaces, and lists single charges of $5,000 or more. A category describes the seller, not who ate.')}''')
+    aw = r['card_awards']
+    res = aw['result']
+    rows = [[ag(a[0]), f'{a[1]}', money(a[2])] for a in res['by_agency'][:6]]
+    out.append(f'''<h3 id="awards">Where does award and trophy money go?</h3>
+<p>{money(res['total'])} in {res['charges']} charges at award sellers in 2022–2025, and Police coin purchases from the US Mint are {money(sum(x[4] for x in res['over_card_limit'] if x[2] == 'US MINT COIN SALES-HQ'))} of it. {res['near_limit']['charges']} award charges sit between $4,500 and $4,999.99. A tangible award to an employee is capped at $50, which the card file cannot test (<a href="dc-caps.html#awards">the award rule</a>).</p>
+{table(['Agency', 'Charges', 'Total'], rows)}
+{method(aw, 'Sums charges whose seller name contains mint, trophy, award, plaque, medal or engrave words, leaving out sellers that match by accident and contest entry fees.')}''')
     w = r['weekend_holiday']
     res = w['result']
     rows = [[ag(f['agency']), f"{f['charges']:,}", f"{f['weekend_holiday']}", f"{f['share']:.1%}"] for f in res['flags']]
@@ -141,6 +163,13 @@ def sections(r):
 <p>{res['large']['heavily_revised']} of {res['large']['orders']:,} orders of $1 million or more placed in 2022–2025 ({res['large']['share']:.1%}) are on a fifth version or later, against {res['small']['share']:.1%} of smaller orders. The largest is a Transportation order with Fort Myer Construction on its twelfth version, at {money(res['flags'][0]['total'])}. The order file keeps only the latest version of each order, so it shows how often an order changed, not how much it grew.</p>
 {table(['Order and version', 'Agency', 'Supplier', 'Current total'], rows)}
 {method(v, 'Reads the version number at the end of each order number (for example -V12). Orders with no agency and orders with a zero total are left out. A records request for the first version would show the original amount.')}''')
+    oc = r['order_council']
+    res = oc['result']
+    rows = [[e(o['po']), ag(o['agency']), money(o['amount']), e(res['kinds'].get(o['kind'], o['kind']))] for o in res['orders']]
+    out.append(f'''<h3 id="council">Do the most-revised large orders have the Council approvals the $1 million rule requires?</h3>
+<p>Not all of them in public records. Of {len(res['orders'])} orders of $1 million or more with the most versions, {res['counts']['each_step']} have a filing for each option or increase, {res['counts']['after_the_fact']} were approved after the work began, {res['counts']['filed_amount_exceeded']} run past the amount or term filed and {res['counts']['none_found']} have no filing found (<a href="dc-caps.html#council">the rule and the filings</a>).</p>
+{table(['Order', 'Agency', 'Amount', 'What the Council records show'], rows)}
+{method(oc, 'Searches the Council legislative system for each contract number, with document text included, and reads the filings found. A filing that writes the number differently would be missed; grants are outside the rule.')}''')
     l = r['order_labels']
     res = l['result']
     rows = [[ag(f['agency']), f"{f['orders']}", money(f['total']), f"{f['share_of_agency']:.1%}"] for f in res['flags'][:10]]
@@ -168,16 +197,21 @@ def build():
     index = json.loads((folder / 'index.json').read_text())
     r = {d['name']: json.loads((folder / f"{d['name']}.json").read_text()) for d in index['detectors']}
     run_date = latest['run_date']
-    rows = [[f'<a href="#{a}">{e(d["category"])}</a>', f"{d['flags']}"] for a, d in zip(
-        ['bunching', 'splits', 'over-limit', 'identical', 'categories', 'weekend', 'repeat', 'revisions', 'labels', 'vendor-share'], index['detectors'])]
-    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What does each automated check flag in DC's spending data? — Science Sleuth</title><meta name="description" content="Ten repeatable checks on DC's public card and purchase-order records, with thresholds, code and what each one flags."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
+    anchor = {'card_bunching': 'bunching', 'card_splits': 'splits', 'card_over_limit': 'over-limit', 'card_cap': 'cap', 'card_identical': 'identical',
+              'card_merchant_categories': 'categories', 'card_food': 'food', 'card_awards': 'awards', 'weekend_holiday': 'weekend', 'repeat_findings': 'repeat',
+              'order_revisions': 'revisions', 'order_council': 'council', 'order_labels': 'labels', 'vendor_share': 'vendor-share'}
+    rows = [[f'<a href="#{anchor[d["name"]]}">{e(d["category"])}</a>', f"{d['flags']}"] for d in index['detectors']]
+    words = {10: 'Ten', 11: 'Eleven', 12: 'Twelve', 13: 'Thirteen', 14: 'Fourteen'}
+    count = words.get(len(index['detectors']), str(len(index['detectors'])))
+    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What does each automated check flag in DC's spending data? — Science Sleuth</title><meta name="description" content="Repeatable checks on DC's public card and purchase-order records, with thresholds, code and what each one flags."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
 <p class="category">DC spending · Automated checks</p>
 <h2>What does each automated check flag in DC's spending data?</h2>
-<p>Ten checks run on the city's public card transactions and purchase orders. Each one comes from an audit guide and has fixed thresholds, so anyone can rerun it and get the same list. A flag is a place to ask a question. None is a finding of misuse.</p>
+<p>{count} checks run on the city's public card transactions and purchase orders. Each one comes from an audit guide and has fixed thresholds, so anyone can rerun it and get the same list. A flag is a place to ask a question. None is a finding of misuse.</p>
 {table(['Check', 'Flags'], rows)}
 {sections(r)}
+<p>Why each cap exists, how agencies lawfully pass it and whether passing it matters: <a href="dc-caps.html">spending caps</a>.</p>
 <p><strong>What this does not show.</strong> The card file names no cardholder and no item, and the order file keeps only the latest version of each order. We have not seen receipts, approvals or contract files for the flagged items.</p>
 <details><summary>Method, limits and sources</summary><p>Each check is a Python module in <a href="{REPO}/tree/main/scripts/detectors">scripts/detectors</a> with its thresholds written at the top. <code>python3 scripts/run_detectors.py</code> reads the saved inputs in <a href="{REPO}/tree/main/data/evidence/detectors">data/evidence/detectors</a> and writes results to <a href="data/detectors/{run_date}/index.json">data/detectors/{run_date}/</a>; adding <code>--fetch</code> asks the city's map server for fresh grouped counts first. The saved inputs were first read in a browser on {long_date(run_date)} because the build machine could not reach the city's server. A <code>--fetch</code> run on 20 December 2026 returned the same rows for every card check and for the order checks, except the count of orders with no contract number: the first capture did not record which placeholder entries it counted, so that input was fetched again with the list now written in the detector. Card dates are the file's transaction dates. The card data is missing most of December 2024 and February 2023. A purchasing office document gives 29 October 2025 as the date the card limit rose to $10,000, so the pile-up and split checks stop before then; in the records, charges above $5,000 become common from December 2025. Tests: <code>python3 scripts/test_detectors.py</code>.</p><p>This page was drafted with an AI assistant (Claude).</p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
