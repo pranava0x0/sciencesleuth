@@ -4,6 +4,7 @@ system (LIMS) with document text included. A missing match is a question, not a 
 provider agreements are outside the rule, and a filing can write the number differently."""
 import re
 from .common import records
+from .order_revisions import largest_rows
 
 NAME = 'order_council'
 CATEGORY = 'Council approval of orders of $1 million or more'
@@ -13,13 +14,15 @@ PARAMS = {
     'near': [990_000, 1_000_000],   # band just under the line, from the $1 million line page
     'above': [1_000_000, 1_200_000],
 }
-INPUTS = {'largest': ('order_revisions', 'largest')}
+INPUTS = {'largest': ('order_revisions', 'largest'), 'largest_v10': ('order_revisions', 'largest_v10'),
+          'largest_v5to9': ('order_revisions', 'largest_v5to9')}   # files that are missing are skipped
 STATIC = {'caps': 'data/evidence/dc-caps/caps.json', 'council': 'data/evidence/dc-million-line/council.json',
           'line_orders': 'data/evidence/dc-million-line/orders.json'}
 KINDS = {
     'each_step': 'Each option or increase has a Council filing',
     'after_the_fact': 'The Council approved the contract or its changes after the work began',
-    'filed_amount_exceeded': 'A filing exists, but the order is larger than the amount filed or later than the term filed',
+    'filed_amount_exceeded': 'A filing exists, but the order is larger than the amount filed',
+    'term_unclear': 'The order file shows only the latest revision date, which falls near or after the end of the filed term, so whether work ran past the term cannot be told',
     'none_found': 'No Council filing names the contract number',
     'not_a_contract': 'The number looks like a grant or provider agreement',
 }
@@ -37,7 +40,7 @@ def queries(p):
 def analyze(data, p):
     lims = {r['contract']: r for r in records(data['lims'])}
     rows = []
-    for r in records(data['largest']):
+    for r in largest_rows(data):
         if r['pototal'] < p['line']:
             continue
         hit = lims.get(r['contract'], {})
@@ -56,8 +59,8 @@ def analyze(data, p):
     c = next(x for x in data['caps']['caps'] if x['id'] == 'council_1m')
     return {
         'summary': f"Of {len(rows)} most-revised orders of $1 million or more, {counts['each_step']} have a filing for each step, "
-                   f"{counts['after_the_fact']} were approved after the work began, {counts['filed_amount_exceeded']} run past the "
-                   f"amount or term filed and {counts['none_found']} have no filing found.",
+                   f"{counts['after_the_fact']} were approved after the work began, {counts['filed_amount_exceeded']} is above the "
+                   f"amount filed, {counts['term_unclear']} cannot be checked against the filed term because only the latest revision date is public, {counts['not_a_contract']} is a grant-like number and {counts['none_found']} have no filing found.",
         'orders': rows, 'counts': counts, 'kinds': KINDS,
         'line_comparison': {'just_under': near, 'just_over': above,
                             'note': 'Orders searched in the $1 million line study; just-under orders do not need approval on their own.'},

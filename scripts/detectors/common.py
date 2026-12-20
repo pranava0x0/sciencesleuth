@@ -78,7 +78,12 @@ def rows_from_features(q, features):
     category names with doubled spaces, and the frozen inputs use single spaces."""
     rows = []
     for feat in features:
-        vals = [' '.join(v.split()) if isinstance(v, str) else v for v in feat['attributes'].values()]
+        a = feat['attributes']
+        if q.out_fields and not q.stats and all(f in a for f in q.out_fields):
+            vals = [a[f] for f in q.out_fields]   # plain queries: map by name, the layer may reorder fields
+        else:
+            vals = list(a.values())
+        vals = [' '.join(v.split()) if isinstance(v, str) else v for v in vals]
         rows.append(vals[:len(q.fields)])
     return rows
 
@@ -147,7 +152,7 @@ def dedupe_identical(rows, key_fields, value_fields, min_copies=3):
         by_val.setdefault(tuple(r[f] for f in value_fields), []).append(r)
     out, collapsed = [], []
     for val, group in by_val.items():
-        if len(group) >= min_copies and val[-1]:
+        if len(group) >= min_copies and any(val):   # skip groups that are all zero
             keep = dict(group[0])
             names = sorted(str(g[k]) for g in group for k in key_fields)
             keep[key_fields[0]] = names[0]

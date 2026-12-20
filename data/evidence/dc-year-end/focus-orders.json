@@ -2,7 +2,7 @@
 "source": "https://contracts.ocp.dc.gov/api/payments/search",
 "retrieved": "2026-12-19",
 "request": "POST {'FilterBy':[{'name':'PONumber','value':'PO...'}],'OrderBy':[]}",
-"rule": "First orders (no revision suffix) of FEMS and OCTO placed 17-30 September in fiscal years 2023-2025, plus an evenly spaced sample of their other first orders in those years. payments = [date, voucher cents], one entry per voucher number. Order dates corrected on 2026-12-20 (scripts/dc_year_end_datefix.py): dates of orders published in the early hours moved back one day. Orders that moved out of the final 14 days left the sample, and the comparison group was cut to the same size.",
+"rule": "First orders (no revision suffix) of FEMS, DGS and OCTO placed 17-30 September in fiscal years 2023-2025, plus an evenly spaced sample of their other first orders in those years. payments = [date, voucher cents], one entry per voucher number. Order dates corrected on 2026-12-20 (scripts/dc_year_end_datefix.py): dates of orders published in the early hours moved back one day. Orders that moved out of the final 14 days left the sample, and the comparison group was cut to the same size.",
 "supplier_check": {
 "supplier": "ARI Phoenix Inc dba ARI Hetra",
 "filter": "Supplier = 'ARI Phoenix Inc dba ARI Hetra'",
@@ -25442,5 +25442,6 @@
 ]
 ]
 }
-]
+],
+"orders_source": "Agency, date, vendor, amount, contract, status and title come from the purchase-order layer: https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16; payments come from the payment search named in source."
 }

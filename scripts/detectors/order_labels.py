@@ -45,13 +45,36 @@ def agency_totals(rows):
             a['none_orders'] += r['n']
             a['none_total'] += r['t']
     rows = [dict(v, total=round(v['total'], 2), none_total=round(v['none_total'], 2)) for v in out.values()]
-    return dedupe_identical(rows, ['agency'], ['orders', 'total', 'none_orders', 'none_total'])
+    # Two copies are enough here: four totals identical to the cent do not happen by chance (OCA and ORE, OFRA and OSA, SI and SIA).
+    return dedupe_identical(rows, ['agency'], ['orders', 'total', 'none_orders', 'none_total'], min_copies=2)
+
+
+def collapse_pairs(rows, groups):
+    """Agencies whose order totals are copies of each other (see agency_totals) also repeat their
+    keyword rows; keep one row per group when the rows match exactly."""
+    out, done, collapsed = [], set(), []
+    for r in rows:
+        g = next((g for g in groups if r['agency'] in g), None)
+        if g is None or r.get('listed_under'):
+            out.append(r)
+            continue
+        twins = [x for x in rows if x['agency'] in g and (x['n'], x['t']) == (r['n'], r['t'])]
+        key = (tuple(g), r['n'], r['t'])
+        if len(twins) < 2:
+            out.append(r)
+        elif key not in done:
+            done.add(key)
+            names = sorted(x['agency'] for x in twins)
+            out.append(dict(r, agency=names[0], listed_under=names))
+            collapsed.append(names)
+    return out, collapsed
 
 
 def analyze(data, p):
     totals, dup_totals = agency_totals(records(data['by_agency_raw']))
-    by_ag = {t['agency']: t for t in totals}
+    by_ag = {name: t for t in totals for name in (t.get('listed_under') or [t['agency']])}
     kw, dup_kw = dedupe_identical(records(data['title_keywords']), ['agency'], ['n', 't'])
+    kw, dup_pairs = collapse_pairs(kw, dup_totals)
     keyword = []
     for r in sorted(kw, key=lambda r: -r['t']):
         tot = by_ag.get(r['agency'], {}).get('total', 0)
@@ -64,4 +87,4 @@ def analyze(data, p):
     return {'summary': f"{sum(k['orders'] for k in keyword):,} orders worth ${sum(k['total'] for k in keyword) / 1e6:,.1f}m have titles that say "
                        f"{', '.join(w.lower() for w in p['words'])}; {len(flags)} agencies reach ${p['keyword_min_total'] / 1e6:.0f}m, and "
                        f"{len(none)} agencies put {p['none_share_flag']:.0%} or more of their order dollars on orders with no contract number.",
-            'duplicate_listings': dup_totals + [d for d in dup_kw if d not in dup_totals], 'keyword': keyword, 'no_contract': none, 'flags': flags}
+            'duplicate_listings': dup_totals + [d for d in dup_kw + dup_pairs if d not in dup_totals], 'keyword': keyword, 'no_contract': none, 'flags': flags}

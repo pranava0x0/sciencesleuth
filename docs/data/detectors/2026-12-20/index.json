@@ -82,14 +82,14 @@
    "name": "order_council",
    "category": "Council approval of orders of $1 million or more",
    "question": "Do the largest and most-revised orders have the Council approvals the $1 million rule requires?",
-   "summary": "Of 15 most-revised orders of $1 million or more, 4 have a filing for each step, 3 were approved after the work began, 4 run past the amount or term filed and 3 have no filing found.",
-   "flags": 7
+   "summary": "Of 15 most-revised orders of $1 million or more, 4 have a filing for each step, 3 were approved after the work began, 1 is above the amount filed, 3 cannot be checked against the filed term because only the latest revision date is public, 1 is a grant-like number and 3 have no filing found.",
+   "flags": 4
   },
   {
    "name": "order_labels",
    "category": "Non-competitive and no-contract orders",
    "question": "Which agencies place the most orders labeled sole source or emergency, or with no contract?",
-   "summary": "777 orders worth $329.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
+   "summary": "776 orders worth $328.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
    "flags": 14
   },
   {
