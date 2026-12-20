@@ -6471,7 +6471,151 @@
      "Requirements": 1
     }
    },
-   "background": null,
+   "background": {
+    "key": "abc-technical",
+    "name": "ABC TECHNICAL SOLUTIONS INC",
+    "retrieved": "2026-12-20",
+    "summary": "ABC Technical Solutions, Inc. is a Washington, DC company that resells computer hardware, software and related equipment and also sells IT staffing, support, and janitorial and office supplies. It holds two current DC Supply Schedule contracts (IT equipment and software; industrial supplies and apparel) and is listed with DC small/local/disadvantaged business certifications. Its federal contract record is small (about $160,000, 2009-2014).",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "The company gives a Washington, DC office address and describes itself as a technical service and support provider for the Baltimore/Washington area.",
+      "source_title": "ABC Technical Solutions company website, home page",
+      "source_url": "http://www.abctsi.com/",
+      "source_date": "",
+      "quote": "ABC Technical Solutions, Inc. (ABC) is ready to deliver quality technical service and support to organizations throughout the Baltimore/Washington DC Metropolitan area.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "Its website lists IT staffing, support and maintenance, cabling, procurement of hardware and software from named manufacturers, and janitorial products and office supplies.",
+      "source_title": "ABC Technical Solutions company website, procurement page",
+      "source_url": "http://www.abctsi.com/procurement.cfm",
+      "source_date": "",
+      "quote": "ABC Technical Solutions supplies and supports systems, software, networking equipment and peripherals from a number of vendors",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The home page also lists a janitorial and office supply line (chemicals, paper products, trash liners, lighting).",
+      "source_title": "ABC Technical Solutions company website, home page",
+      "source_url": "http://www.abctsi.com/",
+      "source_date": "",
+      "quote": "JANITORIAL PROFUCTS & OFFICE SUPPLIES Chemicals Paper Products Specialty Products Trash Liners Equipments Lighting",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "A third-party directory built from federal contractor registration data lists the company as an S corporation established in 2004, primary industry code 541519 (other computer related services).",
+      "source_title": "GovCon in a Box company profile: ABC TECHNICAL SOLUTIONS INC",
+      "source_url": "https://www.govconinabox.com/explore/smb-federal-contractors/abc-technical-solutions-inc-NM6GLRQ5LRZ3",
+      "source_date": "",
+      "quote": "UEI NM6GLRQ5LRZ3 CAGE Code 3WFQ7 Year Established 2004 Legal Structure Subchapter S Corporation",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The company describes itself on its own website as service-disabled-veteran-owned and minority-owned. This is self-description, not a certification record.",
+      "source_title": "ABC Technical Solutions company website, home page",
+      "source_url": "http://www.abctsi.com/",
+      "source_date": "",
+      "quote": "BUSINESS CERTIFICATION Service Disable Veteran Owned Minority Owned African American Owned Veteran Owned",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The current DC Supply Schedule list shows an IT Equipment & Software contract, CW106799, in its third option year (8/9/26-8/8/27), with DC certification codes LBE, DBE, SBE, DZE expiring 12/18/28.",
+      "source_title": "DC Supply Schedule awarded contracts 12/14/26 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/documents/DCSS%20Supply%20Schedule%20AWARDED%2012-14-26.pdf",
+      "source_date": "2026-12-14",
+      "quote": "IT Equipment & Software CW106799 ABC Technical Solutions, Inc. LBE, DBE, SBE, DZE 12/18/28",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The same list shows a second schedule contract, CW115191, for Industrial Supplies & Apparel, in its second option year (5/1/26-4/30/27).",
+      "source_title": "DC Supply Schedule awarded contracts 12/14/26 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/documents/DCSS%20Supply%20Schedule%20AWARDED%2012-14-26.pdf",
+      "source_date": "2026-12-14",
+      "quote": "Industrial Supplies & Apparel CW115191 ABC Technical Solutions, Inc. LBE, DBE, SBE, DZE 12/18/28",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The company already held a DC Supply Schedule IT Equipment & Software contract (CW22147) in 2013.",
+      "source_title": "DC Supply Schedule awarded contracts 11-22-13 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/DCSS_11-22-13_0.pdf",
+      "source_date": "2013-11-22",
+      "quote": "DCSS-2013-D-920-004S CW22147",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "A 2014 DC Auditor report on subcontracting rules included the company's $9.5 million IT Equipment and Software schedule contract (4/1/2013-3/31/2014) in its sample and listed it among five contracts exempt from subcontracting requirements because they were awarded to certified small, local or disadvantaged businesses. The report makes no finding about the company.",
+      "source_title": "Office of the DC Auditor, \"District of Columbia Agencies' and Contractors' Compliance with Subcontracting Requirements Needs Significant Improvement\"",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA332014.pdf",
+      "source_date": "2014-09-30",
+      "quote": "OCP awarded 5 of the 13 contracts to SBEs, LBEs, and/or DBEs. The five contracts were non-construction contracts and the Act excludes these types of contracts from subcontracting requirements.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending shows $159,615.50 in federal contract transactions (12 transactions) for the company, all years. The awards found run 2009-2014; the largest is an $88,000 printer order from the Department of Housing and Urban Development in 2010.",
+      "source_title": "USAspending recipient profile, ABC TECHNICAL SOLUTIONS INC (all years)",
+      "source_url": "https://api.usaspending.gov/api/v2/recipient/8fc32b54-1e83-4c0e-64f9-4dd7d03455c4-C/?year=all",
+      "source_date": "",
+      "quote": "\"total_transaction_amount\":159615.5,\"total_transactions\":12",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "The company held a General Services Administration federal supply schedule contract (GS35F0585V) from 2009-07-20 to 2014-07-19.",
+      "source_title": "USAspending award record GS35F0585V",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/CONT_IDV_GS35F0585V_4730/",
+      "source_date": "2009-07-20",
+      "quote": "FEDERAL SUPPLY SCHEDULE CONTRACT.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "It received one Paycheck Protection Program loan with a face value of $10,500, dated 2020-04-30.",
+      "source_title": "USAspending award record 4669627308 (Small Business Administration)",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_4669627308_073/",
+      "source_date": "2020-04-30",
+      "quote": "TO AID SMALL BUSINESSES IN MAINTAINING WORK FORCE DURING COVID-19 PANDEMIC.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "DC Council budget attachments show the Office of the Attorney General buying software licences and online-marketplace purchasing through the company for fiscal 2026, each marked competitive and firm fixed price.",
+      "source_title": "Office of the Attorney General FY26 Attachment I, contracts and grants (DC Council budget responses)",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2025/06/CB0_FY26-Attachment-I-Contracts-Grants-Final.pdf",
+      "source_date": "2025-06",
+      "quote": "FY26 ABC Technical Solutions (Jira) / FY26/OAG/CSSD/IT - Jira",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (companies or individuals tables), list marked \"Updated October 6, 2026\", retrieved 2026-12-20 (https://ocp.dc.gov/page/excluded-parties-list); searched for ABC.",
+     "No federal exclusion record: SAM.gov public exclusions search for \"ABC TECHNICAL SOLUTIONS\" with all-words matching returned 0 records on 2026-12-20 (https://sam.gov/api/prod/sgs/v1/search/?index=ex&q=ABC%20TECHNICAL%20SOLUTIONS&qMode=ALL). This is the public search endpoint, not the keyed entity API.",
+     "Not on the Department of Small and Local Business Development suspended/revoked Certified Business Enterprise list (\"Updated January 29, 2025\") or its voluntary rescind/resign list, retrieved 2026-12-20 (https://dslbd.dc.gov/page/suspendedrevoked-certified-business-enterprises-list ; https://dslbd.dc.gov/sites/default/files/dc/sites/dslbd/Voluntary%20Rescindapril.pdf).",
+     "Contract Appeals Board full-text search of the entire board database for \"ABC Technical Solutions\" (https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx, 2026-12-20): 1 document, an exhibit of purchase-card transaction listings attached to the District's motion in another company's appeal (CAB No. D-1558, 2020). No protest or appeal with ABC Technical Solutions as a party was found.",
+     "No DC Council contract title names the company (repository catalog docs/data/dc-council-contract-history.json, 8,013 titles).",
+     "No mention in the repository catalog of DC oversight reports (docs/data/dc-history-library.json), checked 2026-12-20.",
+     "No news coverage, court case, Inspector General report, Attorney General or Justice Department release naming the company was found in two general web searches and one search restricted to oversight domains (2026-12-20).",
+     "No public performance evaluation, cure notice or termination for default was found.",
+     "DC Inspector General (oig.dc.gov) and DC Auditor (dcauditor.org) site searches returned \"no results\" for every term tried, including a control term (\"purchase card\"), so they are not a valid check; a web search restricted to oig.dc.gov, dcauditor.org, bega.dc.gov, cab.dc.gov, oag.dc.gov, justice.gov, gao.gov and dccouncil.gov was used instead (2026-12-20).",
+     "The repository page notes contract number C16077 on purchase orders; that number returned no result in the city contracts portal (data/evidence/dc-card-limits/ocp-portal-abc.json). Not rechecked here."
+    ],
+    "could_not_check": [
+     "DC business registration (legal form, formation date, standing): https://corponline.dlcp.dc.gov/ needs a login; https://opencorporates.com returned HTTP 403.",
+     "Certified Business Enterprise directory search: https://cbe.dslbd.dc.gov/public/certification/search.aspx did not connect. Certification codes below come from the Office of Contracting and Procurement supply schedule list instead.",
+     "SAM.gov entity registration (active/expired, registration dates): https://sam.gov/api/prod/entity-information/v2/entities needs an API key.",
+     "Court dockets: https://www.courtlistener.com/api/rest/v4/search/ returned HTTP 401 (key needed); DC Superior Court and PACER not searched.",
+     "Board of Ethics and Government Accountability and US Department of Justice site searches (https://bega.dc.gov/search, https://www.justice.gov/search) returned HTTP 403; covered only by the domain-restricted web search.",
+     "Company website over HTTPS failed certificate verification; the pages were read over plain HTTP (http://www.abctsi.com/). The site carries no date and names manufacturers (Compaq, Gateway, Micron) that suggest it is old."
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -8859,7 +9003,152 @@
      "Requirements": 2
     }
    },
-   "background": null,
+   "background": {
+    "key": "bayne",
+    "name": "Bayne LLC",
+    "retrieved": "2026-12-20",
+    "summary": "Bayne, LLC is a Washington, DC consulting firm, operating under that name since 2019, that sells research, communications, training and temporary staffing services to government agencies. It holds five current DC Supply Schedule contracts, and since 2020 a citywide temporary support services contract with a ceiling of $10 million a year that the DC Council has reviewed five times. None of its current schedule contracts is in a school or office supplies category.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "A map directory entry, generated from the company website, describes Bayne LLC as a Washington, DC firm established in 2014 that works for state and local government agencies.",
+      "source_title": "MapQuest business listing: Bayne LLC, Washington, DC",
+      "source_url": "https://startpage.mapquest.com/us/district-of-columbia/bayne-llc-536776234",
+      "source_date": "",
+      "quote": "specializes in supporting state and local government agencies by enhancing operational effectiveness and efficiency.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The same listing gives its lines of work as research and analytics, communications and outreach, workforce and professional development, and supply chain management.",
+      "source_title": "MapQuest business listing: Bayne LLC, Washington, DC",
+      "source_url": "https://startpage.mapquest.com/us/district-of-columbia/bayne-llc-536776234",
+      "source_date": "",
+      "quote": "The firm offers expertise in research and analytics, communications and outreach, workforce and professional development, and supply chain management.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "A speaker biography of the chief executive says the firm started in 2014 under another name and was renamed Bayne LLC in 2019. This is self-reported.",
+      "source_title": "BigMarker speaker details page",
+      "source_url": "https://www.bigmarker.com/series/a2167020073f/show_speaker_details",
+      "source_date": "",
+      "quote": "He subsequently rebranded the firm as Bayne LLC in 2019.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The current DC Supply Schedule list shows five Bayne contracts: IT Equipment & Software (CW115193), Marketing, Media & Public Information Services (CW136842), MOBIS Services (CW96185), Temporary Support Services (CW132993) and Training Services (CW132905), with certification codes LBE, DBE, SBE, ROB, EIE expiring 5/14/28.",
+      "source_title": "DC Supply Schedule awarded contracts 12/14/26 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/documents/DCSS%20Supply%20Schedule%20AWARDED%2012-14-26.pdf",
+      "source_date": "2026-12-14",
+      "quote": "MOBIS Services CW96185 Bayne, LLC LBE, DBE, SBE, ROB, EIE 5/14/28",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "DC law defines the \"equity impact enterprise\" category that appears in its certification codes.",
+      "source_title": "DC Code \u00a7 2-218.02, definitions",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-218.02",
+      "source_date": "",
+      "quote": "\"Equity impact enterprise\" means a business enterprise that is a resident- owned business, small business enterprise, and disadvantaged business enterprise.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The 2022 base award of schedule contract CW96185 is for Mission Oriented Business Integrated Services (studies, analyses, reports and consulting), set aside for certified local businesses, with a maximum of $950,000 a year.",
+      "source_title": "Award/Contract CW96185, Bayne, LLC (Office of Contracting and Procurement contracts portal)",
+      "source_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9",
+      "source_date": "2022-01-14",
+      "quote": "services and supplies in support of District agencies' Mission Oriented Business Integrated Services functions, which may include studies, analyses and reports documenting developmental, consultative or implementation efforts.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "In October 2020 the Mayor sent the Council a one-year Temporary Support Services contract with Bayne, CW81914, awarded through the DC Supply Schedule with a not-to-exceed amount of $10 million. It is a staffing vehicle open to all District agencies.",
+      "source_title": "DC Council CA23-0719, proposed contract with Bayne, LLC (introduction packet)",
+      "source_url": "https://lims.dccouncil.gov/downloads/LIMS/45884/Introduction/CA23-0719-Introduction.pdf?Id=112771",
+      "source_date": "2020-10-27",
+      "quote": "This IDIQ contract is intended to provide District agencies with the ability to acquire Temporary Support Services and to serve as the primary vehicle for all District agencies to augment temporary staffing needs.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The Council received option-year filings for the same contract in 2021, 2022, 2023 and 2024 (CA24-0302, CA24-0688, CA25-0454, CA25-1034), each with a $10 million maximum; the 2024 filing covered 10 November 2024 to 9 November 2025 and was deemed approved on 7 October 2024.",
+      "source_title": "DC Council CA25-1034, proposed contract modification with Bayne, LLC (introduction packet)",
+      "source_url": "https://lims.dccouncil.gov/downloads/LIMS/56227/Introduction/CA25-1034-Introduction.pdf?Id=197943",
+      "source_date": "2024-09-26",
+      "quote": "proposed Modification No. M0009 to Contract No. CW81914 with Bayne, LLC, to exercise option year three in the not-to-exceed amount of $10,000,000.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "The 2020 contract summary records the contracting officer's responsibility finding, based on a Dun & Bradstreet report. It is a pre-award finding, not an evaluation of delivered work.",
+      "source_title": "DC Council CA23-0719, council contract summary, item (F)",
+      "source_url": "https://lims.dccouncil.gov/downloads/LIMS/45884/Introduction/CA23-0719-Introduction.pdf?Id=112771",
+      "source_date": "2020-10-27",
+      "quote": "the CO determined that Bayne, LLC has the necessary organizational experience, technical skills, accounting and operational controls to provide the requirements of the contract.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "litigation",
+      "statement": "The 2020 contract summary states there was no bid protest on the award and no pending legal claims by the company against the District.",
+      "source_title": "DC Council CA23-0719, council contract summary, items (E) and (K)",
+      "source_url": "https://lims.dccouncil.gov/downloads/LIMS/45884/Introduction/CA23-0719-Introduction.pdf?Id=112771",
+      "source_date": "2020-10-27",
+      "quote": "There are no bid protests related to the award of the contract.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "exclusion",
+      "statement": "The 2020 contract summary states the company was not on the federal or District excluded parties lists, and the 2024 summary states it was current with District taxes.",
+      "source_title": "DC Council CA23-0719, council contract summary, item (P)",
+      "source_url": "https://lims.dccouncil.gov/downloads/LIMS/45884/Introduction/CA23-0719-Introduction.pdf?Id=112771",
+      "source_date": "2020-10-27",
+      "quote": "Bayne, LLC is not listed on the Federal or District Excluded Parties List.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "litigation",
+      "statement": "Bayne appears as a bidder, not as a party, in Contract Appeals Board protests filed by other companies: a 2021 recycling outreach solicitation where the opinion lists it as \"The Bayne Corporation\" (P-1142, protest denied) and a 2026 temporary personnel solicitation (P-1234, protest denied 10 December 2026).",
+      "source_title": "Contract Appeals Board, CAB No. P-1142, opinion (Resource Recycling Systems, Inc.)",
+      "source_url": "https://app.cab.dc.gov/CabAsp/GetDoc.aspx?Database=CAB_DOCS&docnum=35935&version=1&minLevel=0",
+      "source_date": "2021-10-22",
+      "quote": "the District received bids from six offerors including: 1) The Bayne Corporation; 2) Engage Strategies; 3) Emerald Cut Public Relations",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending shows no federal contracts for Bayne LLC. It shows two pandemic-era Small Business Administration loans to Bayne LLC in Washington, DC, at the address on the company's 2020 city contract: a Paycheck Protection Program loan of $37,100 (2020) and a disaster assistance loan with a face value of $400,000.",
+      "source_title": "USAspending award record 8392708102 (Small Business Administration)",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_8392708102_073/",
+      "source_date": "2020-07-25",
+      "quote": "\"cfda_title\":\"Disaster Assistance Loans\"",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (companies or individuals tables), list marked \"Updated October 6, 2026\", retrieved 2026-12-20 (https://ocp.dc.gov/page/excluded-parties-list); searched for Bayne.",
+     "No federal exclusion record for the company: SAM.gov public exclusions search for \"BAYNE\" returned 3 records on 2026-12-20, all individuals in Florida and North Carolina with no link to this company (https://sam.gov/api/prod/sgs/v1/search/?index=ex&q=BAYNE&qMode=ALL).",
+     "Not on the Department of Small and Local Business Development suspended/revoked Certified Business Enterprise list (\"Updated January 29, 2025\") or its voluntary rescind/resign list, retrieved 2026-12-20 (https://dslbd.dc.gov/page/suspendedrevoked-certified-business-enterprises-list ; https://dslbd.dc.gov/sites/default/files/dc/sites/dslbd/Voluntary%20Rescindapril.pdf).",
+     "No federal contract awards: USAspending award search for recipient \"BAYNE LLC\", contracts and indefinite-delivery vehicles, 2007-10-01 to 2026-12-20, returned none (https://api.usaspending.gov/api/v2/search/spending_by_award/).",
+     "Contract Appeals Board full-text search for \"Bayne\" (22 documents, 2026-12-20): no protest or appeal with Bayne, LLC as a party. Older hits (1983-2011) are unrelated uses of the name.",
+     "No public evaluation of delivered work, cure notice or termination for default was found. The Council packets for the option years of CW81914 were not searched beyond the 2020 and 2024 summaries.",
+     "No news coverage, court case, Inspector General, Auditor, Attorney General or Justice Department document naming the company was found in two general web searches and one search restricted to oversight domains (2026-12-20).",
+     "No mention in the repository catalog of DC oversight reports (docs/data/dc-history-library.json), checked 2026-12-20.",
+     "DC Inspector General (oig.dc.gov) and DC Auditor (dcauditor.org) site searches returned \"no results\" for every term tried, including a control term (\"purchase card\"), so they are not a valid check; a web search restricted to oig.dc.gov, dcauditor.org, bega.dc.gov, cab.dc.gov, oag.dc.gov, justice.gov, gao.gov and dccouncil.gov was used instead (2026-12-20).",
+     "The three February 2025 Kramer Middle School orders are titled classroom supplies; no current schedule contract held by the company is in a school-supplies or office-supplies category (see the supply schedule list). The orders cite no contract number, so which authority they used is not established by these sources."
+    ],
+    "could_not_check": [
+     "DC business registration (legal form, formation date, standing): https://corponline.dlcp.dc.gov/ needs a login; https://opencorporates.com returned HTTP 403.",
+     "Certified Business Enterprise directory search: https://cbe.dslbd.dc.gov/public/certification/search.aspx did not connect. Certification codes below come from the Office of Contracting and Procurement supply schedule list instead.",
+     "SAM.gov entity registration (active/expired, registration dates): https://sam.gov/api/prod/entity-information/v2/entities needs an API key.",
+     "Court dockets: https://www.courtlistener.com/api/rest/v4/search/ returned HTTP 401 (key needed); DC Superior Court and PACER not searched.",
+     "Board of Ethics and Government Accountability and US Department of Justice site searches (https://bega.dc.gov/search, https://www.justice.gov/search) returned HTTP 403; covered only by the domain-restricted web search.",
+     "Company website https://thebaynecorporation.com/ timed out; https://www.crunchbase.com/organization/bayne returned HTTP 403. The business description relies on a directory entry generated from the website.",
+     "The award document for CW96185 is a scanned image; the quoted text was read from the page image, not extracted text."
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -13157,7 +13446,142 @@
      "Indefinite Delivery Indefinite Quantity": 9
     }
    },
-   "background": null,
+   "background": {
+    "key": "mdm-office",
+    "name": "MDM Office Systems DBA Standard Office Supply",
+    "retrieved": "2026-12-20",
+    "summary": "MDM Office Systems, Inc. is a Washington, DC company that trades as Standard Office Supply and Standard Business Furniture and sells office supplies, office furniture and furniture installation and moving services. It has held DC Supply Schedule contracts since at least the mid-2000s and holds three now, plus a federal furniture supply schedule contract. Federal records show about $960,000 in small federal orders across many agencies.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "A third-party directory built from federal contractor registration data lists MDM Office Systems Inc, Washington, DC, as an S corporation established in 1984, with office-supply and furniture industry codes.",
+      "source_title": "GovCon in a Box company profile: MDM OFFICE SYSTEMS INC",
+      "source_url": "https://www.govconinabox.com/explore/smb-federal-contractors/mdm-office-systems-inc-DXMQPBMHJNC3",
+      "source_date": "",
+      "quote": "UEI DXMQPBMHJNC3 CAGE Code 0PGR4 Year Established 1984 Legal Structure Subchapter S Corporation",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The same profile lists the company's keywords as computers, copiers, design, furniture, office supplies, paper, reconfiguration and systems furniture.",
+      "source_title": "GovCon in a Box company profile: MDM OFFICE SYSTEMS INC",
+      "source_url": "https://www.govconinabox.com/explore/smb-federal-contractors/mdm-office-systems-inc-DXMQPBMHJNC3",
+      "source_date": "",
+      "quote": "Keywords Computers, Copiers, Design, Furniture, Office Supplies, Paper, Reconfiguration, Systems Furniture",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "DC Council contract titles from 2007 and 2009 tie the three trading names together.",
+      "source_title": "DC Council CA17-0101, proposed contract modification (title) - Council legislation record",
+      "source_url": "https://lims.dccouncil.gov/api/Search/GetLegislationDetails/CA17-0101",
+      "source_date": "2007-03-23",
+      "quote": "MDM OFFICE SYSTEMS, INC. D/B/A STANDARD OFFICE SUPPLY/ STANDARD BUSINESS FURNITURE",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The current DC Supply Schedule list shows three contracts for MDM Office Systems Inc. dba Standard Office Supply: Furniture and Furniture Management Services (CW118858), Moving and Logistics (CW120816) and Office Supplies (CW118033), with certification codes LBE, LRB, SBE expiring 1/27/28.",
+      "source_title": "DC Supply Schedule awarded contracts 12/14/26 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/documents/DCSS%20Supply%20Schedule%20AWARDED%2012-14-26.pdf",
+      "source_date": "2026-12-14",
+      "quote": "MDM Office Systems Inc.dba Standard Office",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "DC law defines the \"longtime resident business\" category that appears in its certification codes.",
+      "source_title": "DC Code \u00a7 2-218.02, definitions",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-218.02",
+      "source_date": "",
+      "quote": "\u201cLongtime resident business\u201d means a business enterprise that has been continuously eligible for certification as a local business enterprise",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The company held a DC Supply Schedule furniture contract (DCSS-2009-D-425-17S, CW15836) in 2013, then in its fourth option year.",
+      "source_title": "DC Supply Schedule awarded contracts 11-22-13 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/DCSS_11-22-13_0.pdf",
+      "source_date": "2013-11-22",
+      "quote": "DCSS-2009-D-425-17S CW15836",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The Council catalog holds five contract filings naming the company between 2006 and 2009, including a $5,000,000 ceiling increase on its supply schedule contract (2007) and a $1,370,347.96 contract (2009). No later filings were found.",
+      "source_title": "DC Council CA18-0208, proposed contract (title) - Council legislation record",
+      "source_url": "https://lims.dccouncil.gov/api/Search/GetLegislationDetails/CA18-0208",
+      "source_date": "2009-12-17",
+      "quote": "PROPOSED CONTRACT WITH MDM OFFICE SYSTEM, INC. (DBA STANDARD BUSINESS FURNITURE) FOR $1,370,347.96.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "An undated Department of General Services sole-source determination proposed Standard Business Furniture for 15 workstations (about $41,586) because they had to match a system first bought in 2017 through competition on a federal schedule. The document does not use the MDM name.",
+      "source_title": "Department of General Services, Determination and Findings for Sole Source Procurement, 1250 U Street NW furniture",
+      "source_url": "https://dgs.dc.gov/sites/default/files/dc/sites/dgs/event_content/attachments/DF%20for%201250%20U%20Street%20Furniture.pdf",
+      "source_date": "",
+      "quote": "The original acquisition of the product, which began in 2017 was by free and open competition and purchased on GSA schedule.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "litigation",
+      "statement": "In 2009 Standard Business Furniture was one of eight bidders on a citywide furniture contract and intervened in another bidder's protest (CAB No. P-0819). The board denied that protest; the decision makes no finding about Standard Business Furniture.",
+      "source_title": "Contract Appeals Board, CAB No. P-0819, opinion (Configuration Incorporated)",
+      "source_url": "https://app.cab.dc.gov/CabAsp/GetDoc.aspx?Database=CAB_DOCS&docnum=9869&version=1&minLevel=0",
+      "source_date": "2009-11-09",
+      "quote": "On October 2, 2009, Standard Business Furniture intervened in CAB No. P-0819.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending shows $963,632.78 in federal contract transactions (439 transactions) for MDM Office Systems Inc, all years. In the awards found (2006-2024), the largest buyers are the Department of Defense and the General Services Administration.",
+      "source_title": "USAspending recipient profile, MDM OFFICE SYSTEMS INC (all years)",
+      "source_url": "https://api.usaspending.gov/api/v2/recipient/f8741bd5-d69c-f3e0-69b9-093f0f15566a-C/?year=all",
+      "source_date": "",
+      "quote": "\"total_transaction_amount\":963632.78,\"total_transactions\":439",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "The company holds a General Services Administration federal supply schedule contract for office furniture (GS28F0004X), signed 2010-10-25 with a current end date of 2030-10-24.",
+      "source_title": "USAspending award record GS28F0004X",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/CONT_IDV_GS28F0004X_4732/",
+      "source_date": "2010-10-25",
+      "quote": "\"description\":\"FEDERAL SUPPLY SCHEDULE CONTRACT\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "A recipient named MDM Office Systems in Washington, DC received two Paycheck Protection Program loans with a face value of $243,400 each, dated 2020-04-29 and 2021-03-09.",
+      "source_title": "USAspending award record 2139897301 (Small Business Administration)",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_2139897301_073/",
+      "source_date": "2020-04-29",
+      "quote": "\"recipient_name\":\"MDM OFFICE SYSTEMS\"",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (companies or individuals tables), list marked \"Updated October 6, 2026\", retrieved 2026-12-20 (https://ocp.dc.gov/page/excluded-parties-list); searched for MDM, Standard Office, Standard Business.",
+     "No federal exclusion record: SAM.gov public exclusions search for \"MDM OFFICE SYSTEMS\" with all-words matching returned 0 records on 2026-12-20 (https://sam.gov/api/prod/sgs/v1/search/?index=ex&q=MDM%20OFFICE%20SYSTEMS&qMode=ALL). This is the public search endpoint, not the keyed entity API. The same search for \"STANDARD OFFICE SUPPLY\" also returned 0.",
+     "Not on the Department of Small and Local Business Development suspended/revoked Certified Business Enterprise list (\"Updated January 29, 2025\") or its voluntary rescind/resign list, retrieved 2026-12-20 (https://dslbd.dc.gov/page/suspendedrevoked-certified-business-enterprises-list ; https://dslbd.dc.gov/sites/default/files/dc/sites/dslbd/Voluntary%20Rescindapril.pdf).",
+     "Contract Appeals Board full-text searches (2026-12-20): \"MDM Office Systems\" 5 documents, \"Standard Business Furniture\" 26, \"Standard Office Supply\" 38. The ones read show the company as a bidder or intervener in other firms' protests (P-0819 and P-0823 in 2009; P-0713 in 2005) and in purchase-card listings in an exhibit (D-1558). Documents from 1995-2004 naming a \"Standard Office Supply\" were not read and may concern a different or predecessor company; no case with MDM Office Systems as protester or appellant was identified.",
+     "Purchase-card charges to merchant names starting \"STANDARD OFFICE\" are not linked to MDM by the card data itself (repository note in docs/data/dc-vendors.json); other US companies use the name Standard Office Supply (USAspending lists ones in Michigan and elsewhere).",
+     "No news coverage, court case, Inspector General, Auditor, Attorney General or Justice Department document naming the company was found in two general web searches and one search restricted to oversight domains (2026-12-20).",
+     "No public evaluation of delivered work, cure notice or termination for default was found.",
+     "No mention in the repository catalog of DC oversight reports (docs/data/dc-history-library.json), checked 2026-12-20.",
+     "DC Inspector General (oig.dc.gov) and DC Auditor (dcauditor.org) site searches returned \"no results\" for every term tried, including a control term (\"purchase card\"), so they are not a valid check; a web search restricted to oig.dc.gov, dcauditor.org, bega.dc.gov, cab.dc.gov, oag.dc.gov, justice.gov, gao.gov and dccouncil.gov was used instead (2026-12-20)."
+    ],
+    "could_not_check": [
+     "DC business registration (legal form, formation date, standing): https://corponline.dlcp.dc.gov/ needs a login; https://opencorporates.com returned HTTP 403.",
+     "Certified Business Enterprise directory search: https://cbe.dslbd.dc.gov/public/certification/search.aspx did not connect. Certification codes below come from the Office of Contracting and Procurement supply schedule list instead.",
+     "SAM.gov entity registration (active/expired, registration dates): https://sam.gov/api/prod/entity-information/v2/entities needs an API key.",
+     "Court dockets: https://www.courtlistener.com/api/rest/v4/search/ returned HTTP 401 (key needed); DC Superior Court and PACER not searched.",
+     "Board of Ethics and Government Accountability and US Department of Justice site searches (https://bega.dc.gov/search, https://www.justice.gov/search) returned HTTP 403; covered only by the domain-restricted web search.",
+     "Company website https://www.mdmstandard.com/ returned HTTP 503 / connection reset, so the company's own description of itself was not read.",
+     "The 2005 Contract Appeals Board opinion in P-0713 is a scanned image and was not read."
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -16432,7 +16856,126 @@
      "Indefinite Delivery Indefinite Quantity": 10
     }
    },
-   "background": null,
+   "background": {
+    "key": "formost",
+    "name": "Formost Advanced Creations",
+    "retrieved": "2026-12-20",
+    "summary": "FORMost Advanced Creations, LLC is a Washington, DC printing and promotional products company that says it was set up in 2007 to serve local governments. It holds three current DC Supply Schedule contracts (printing; advertising novelties and promotional products; office supplies) and is listed with DC small/local/disadvantaged business certifications. It has no federal contracts on record, and it has twice protested District awards to other printers.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "The company gives a Washington, DC address and describes itself as a minority-owned disadvantaged business that provides printing, promotional products, mailing, warehousing and apparel web stores.",
+      "source_title": "FORMost Advanced Creations company website, home page",
+      "source_url": "https://www.facprint.com/",
+      "source_date": "",
+      "quote": "Our firm provides print solutions, promotional products, mailing services, warehousing,",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "Its website says the company was established in 2007 to sell printing to local governments.",
+      "source_title": "FORMost Advanced Creations company website, About Us",
+      "source_url": "https://www.facprint.com/about-us",
+      "source_date": "",
+      "quote": "Our mission is to provide innovative cost effective print solutions to local governments in order to meet their specific needs.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The company lists its own DC Supply Schedule contracts on its website, and the numbers match the city list.",
+      "source_title": "FORMost Advanced Creations company website, DC Government page",
+      "source_url": "https://www.facprint.com/dc-government",
+      "source_date": "",
+      "quote": "FORMost Advanced Creations, as a partner of the Office of Contracting and Procurement is a DC Supply schedule Contractor for all DC Agencies. We are certified as CBE, LBE, SBE, DBE, DZE.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "The current DC Supply Schedule list shows three contracts: Advertising Novelties, Souvenirs, Promotional and Specialty Products (CW128301), Printing and Document Management Services (CW127545) and Office Supplies (CW115732), with certification expiring 3/17/28.",
+      "source_title": "DC Supply Schedule awarded contracts 12/14/26 (Office of Contracting and Procurement)",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/documents/DCSS%20Supply%20Schedule%20AWARDED%2012-14-26.pdf",
+      "source_date": "2026-12-14",
+      "quote": "CW128301 Formost Advanced Creations, LLC LBE, DBE, SBE, ROB, EIE 3/17/28",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "DC law defines the \"equity impact enterprise\" category that appears in its certification codes on two of the three contracts.",
+      "source_title": "DC Code \u00a7 2-218.02, definitions",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-218.02",
+      "source_date": "",
+      "quote": "\"Equity impact enterprise\" means a business enterprise that is a resident- owned business, small business enterprise, and disadvantaged business enterprise.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "A Council budget attachment for the Office of Neighborhood Safety and Engagement lists a competitively awarded indefinite-quantity contract, CW110565, of about $983,642 a year for community supplies distribution. The attachment spells the vendor \"ForMost Advance Creation\".",
+      "source_title": "Office of Neighborhood Safety and Engagement FY26 Attachment I, contracts and grants (DC Council budget responses)",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2025/06/NS0_FY26_Attachment-I.pdf",
+      "source_date": "2025-06",
+      "quote": "ForMost Advance Creation CW110565 Community supplies distribution for violence interupption Competitive Indefinite Delivery Indefinite Quantity",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "litigation",
+      "statement": "In 2018 the company protested a printing and mailing award to another bidder (CAB No. P-1087). The District argued its bid was non-responsive for lack of a subcontracting plan; the company withdrew the protest and the board dismissed it with prejudice on 2 October 2018 without ruling on the merits.",
+      "source_title": "Contract Appeals Board, CAB No. P-1087, order of dismissal",
+      "source_url": "https://app.cab.dc.gov/CabAsp/GetDoc.aspx?Database=CAB_DOCS&docnum=34473&version=1&minLevel=0",
+      "source_date": "2018-10-02",
+      "quote": "Based upon the protester\u2019s notice of its withdrawal of this protest, the Board dismisses this protest with prejudice",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "litigation",
+      "statement": "On 1 March 2024 the company filed a protest over a Board of Elections request for quotes (CAB No. P-1193, solicitation DOC700290). The public docket shows three entries, the last dated 11 April 2024, and no decision.",
+      "source_title": "Contract Appeals Board, CAB No. P-1193, acknowledgment of receipt of protest filing",
+      "source_url": "https://app.cab.dc.gov/CabAsp/GetDoc.aspx?Database=CAB_DOCS&docnum=90366&version=1&minLevel=0",
+      "source_date": "2024-03-01",
+      "quote": "The Contract Appeals Board hereby acknowledges receipt of the Protest filed SEALED by or on behalf of the protester, on March 1, 2024. The protest has been docketed as CAB No. P-1193.",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending shows no federal contracts for the company. It shows two Paycheck Protection Program loans to Formost Advanced Creations LLC in Washington, DC, with face values of $21,775 (2020) and $22,305 (2021).",
+      "source_title": "USAspending award record 9660677210 (Small Business Administration)",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_9660677210_073/",
+      "source_date": "2020-04-28",
+      "quote": "\"recipient_name\":\"FORMOST ADVANCED CREATIONS, LLC\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "The only statements about delivered work found are unattributed testimonials the company publishes on its own website. They are not independent evaluations.",
+      "source_title": "FORMost Advanced Creations company website, About Us / Testimonials",
+      "source_url": "https://www.facprint.com/about-us",
+      "source_date": "",
+      "quote": "FAC is deemed as a committed, efficient and responsive contractor with the capacity to complete printing projects in a very short turnaround time",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (companies or individuals tables), list marked \"Updated October 6, 2026\", retrieved 2026-12-20 (https://ocp.dc.gov/page/excluded-parties-list); searched for Formost.",
+     "No federal exclusion record: SAM.gov public exclusions search for \"FORMOST ADVANCED CREATIONS\" with all-words matching returned 0 records on 2026-12-20 (https://sam.gov/api/prod/sgs/v1/search/?index=ex&q=FORMOST%20ADVANCED%20CREATIONS&qMode=ALL). This is the public search endpoint, not the keyed entity API.",
+     "Not on the Department of Small and Local Business Development suspended/revoked Certified Business Enterprise list (\"Updated January 29, 2025\") or its voluntary rescind/resign list, retrieved 2026-12-20 (https://dslbd.dc.gov/page/suspendedrevoked-certified-business-enterprises-list ; https://dslbd.dc.gov/sites/default/files/dc/sites/dslbd/Voluntary%20Rescindapril.pdf).",
+     "No federal contract awards: USAspending award search for recipient \"FORMOST ADVANCED CREATIONS\", contracts and indefinite-delivery vehicles, 2007-10-01 to 2026-12-20, returned none.",
+     "Relationship to Formost Graphic Communications, Inc. of Gaithersburg, Maryland is not established. A directory page reached under the DC company's name shows the Maryland corporation's federal registration (established 1994), and the DC company's website refers to \"print professionals at FORMost\"; no registry record linking the two was read, so the Maryland firm's facts are not attributed to this vendor.",
+     "The two 2021 Department of Human Services orders ($9,110 and $9,828, \"Return to Work\") are discussed in the repository against an Inspector General narrative that does not name any vendor; no oversight document naming Formost in that matter was found, and none is attributed to it here.",
+     "No DC Council contract title names the company (repository catalog docs/data/dc-council-contract-history.json).",
+     "No news coverage, court case, Inspector General, Auditor, Attorney General or Justice Department document naming the company was found in two general web searches and one search restricted to oversight domains (2026-12-20).",
+     "No independent evaluation of delivered work, cure notice or termination for default was found.",
+     "No mention in the repository catalog of DC oversight reports (docs/data/dc-history-library.json), checked 2026-12-20.",
+     "DC Inspector General (oig.dc.gov) and DC Auditor (dcauditor.org) site searches returned \"no results\" for every term tried, including a control term (\"purchase card\"), so they are not a valid check; a web search restricted to oig.dc.gov, dcauditor.org, bega.dc.gov, cab.dc.gov, oag.dc.gov, justice.gov, gao.gov and dccouncil.gov was used instead (2026-12-20).",
+     "Outcome of CAB No. P-1193 (2024): the docket search by case number returned only the acknowledgment, the District's notice of appearance and a notice that the District would proceed with the award while the protest was pending."
+    ],
+    "could_not_check": [
+     "DC business registration (legal form, formation date, standing): https://corponline.dlcp.dc.gov/ needs a login; https://opencorporates.com returned HTTP 403.",
+     "Certified Business Enterprise directory search: https://cbe.dslbd.dc.gov/public/certification/search.aspx did not connect. Certification codes below come from the Office of Contracting and Procurement supply schedule list instead.",
+     "SAM.gov entity registration (active/expired, registration dates): https://sam.gov/api/prod/entity-information/v2/entities needs an API key.",
+     "Court dockets: https://www.courtlistener.com/api/rest/v4/search/ returned HTTP 401 (key needed); DC Superior Court and PACER not searched.",
+     "Board of Ethics and Government Accountability and US Department of Justice site searches (https://bega.dc.gov/search, https://www.justice.gov/search) returned HTTP 403; covered only by the domain-restricted web search.",
+     "https://opengovus.com/sam-entity/YKKNHS1KCJN9 and https://naicslist.com/company-profile/formost-advanced-creation-llc-washington-dc-20012 returned HTTP 403."
+    ]
+   },
    "cross_contract_findings": []
   },
   {
