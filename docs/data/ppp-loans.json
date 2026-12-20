@@ -11,6 +11,9 @@
   "different_lender_principal": "5475683",
   "different_lender_forgiveness": "5534915.42",
   "selection": "2020 approvals; ProcessingMethod PPP; forgiveness at least current principal; exact normalized name, address and ZIP5; distinct loan IDs; exclude groups with reported franchise or NAICS 72. Then require more than one lender.",
+  "different_lender_groups_principal_within_3_percent": 5,
+  "largest_different_lender_group_loans": 3,
+  "largest_different_lender_group_principal": "2239220",
   "limitations": "Public data lacks EINs, applications, repayment/recovery ledgers and bank records. These are matching records, not determinations of duplicate eligibility or fraud. Loan forgiveness can include interest. Lender names reflect the 2024 source.",
   "examples": [
     {
