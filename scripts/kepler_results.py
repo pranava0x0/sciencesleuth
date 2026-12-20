@@ -132,6 +132,11 @@ def main():
                 offset_east_north_arcsec=location.tolist(),offset_radius_arcsec=float(np.linalg.norm(location)),
                 bootstrap_std_arcsec=boots.std(axis=0,ddof=1).tolist(),
                 bootstrap_coordinate_percentiles={str(p):np.percentile(boots,p,axis=0).tolist() for p in [2.5,16,50,84,97.5]},
+                # Delete-one-quarter jackknife: unlike the within-window bootstrap it also
+                # reflects quarter-to-quarter differences in detector position and PRF.
+                jackknife_std_arcsec=(np.sqrt((len(leave_one_out)-1)/len(leave_one_out)*np.sum(
+                    (np.array([r['offset_arcsec'] for r in leave_one_out])
+                     -np.mean([r['offset_arcsec'] for r in leave_one_out],axis=0))**2,axis=0))).tolist(),
                 bootstrap_note='300 circular residual block resamples, 5 cadences per block; conditional on the polynomial and PRF models. Does not include calibration systematics.',
                 delta_chi2_onstar=float(onstar-chi),quarters=rows,sensitivity=sensitivity,
                 leave_one_out=leave_one_out,phase_controls=controls,
