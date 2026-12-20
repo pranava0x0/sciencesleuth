@@ -170,7 +170,7 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   coin sales charges 2022-11-28 to 12-01 plus $16,000 in May 2023. Identical
   same-day charges are mostly Tenant Advocate hotels, fees and rebills.
   Watched merchant codes total about $360,000. Taxonomy of 16 categories is
-  in a Claude Doc for the owner, not in the repo.
+  kept outside the repo.
   - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
     the Public Works committee's FY27 budget report do not give it.
 - Still unverified: the 2004 FEMS audit (web.archive.org copy only).
@@ -301,7 +301,7 @@ Suggested order: 1, 2, 5 (data paths are known and work reuses existing code), t
   - `card_cap`: 548 charges in 2022–2025 past the limit in effect on their date, $5.83m or 4.6% of card dollars; share of charges up each year from 0.29% to 0.53%; 2009–2013 ran 1.2% to 2.1%. 2016's $23.4m is mostly 117 OCP charges ($22.57m) to snow contractors after Winter Storm Jonas.
   - `card_food`: 1,839 food charges, $1,617,985.94; five of $10,000 or more, one with public context. Category names need wildcards between words (doubled spaces): an exact IN list found 1,025 charges.
   - `card_awards`: 531 charges at award sellers, $676,586.43; US Mint coin purchases are $240,640; 15 charges between $4,500 and $4,999.99. The $50 cap cannot be tested from the file.
-  - `order_council`: Council records searched for the 15 most-revised orders of $1 million or more. 4 filed at each step, 3 approved after the fact (Chiaramonte PSCC B26-0034, Fort Myer St. Elizabeths B24-0828, Modaxo DMV B26-0378), 4 past the amount or term filed (IdeaCrew Sept. 2024 order, SAIC Nov. 2025 order, MLK Library, Capitol Paving +$152,843.21), 3 none found (Fort Myer DCKA-2018-C-0006, Archer Western DCKA-2017-C-0755, Capitol Bridge CW84178), 1 grant-like number.
+  - `order_council`: Council records searched for the 15 most-revised orders of $1 million or more. 4 filed at each step, 3 approved after the fact (Chiaramonte PSCC B26-0034, Fort Myer St. Elizabeths B24-0828, Modaxo DMV B26-0378), 1 above the amount filed (Capitol Paving +$152,843.21), 3 that cannot be checked against the filed term because the order file gives only the latest revision date (IdeaCrew Sept. 2024 order, SAIC Nov. 2025 order, MLK Library; reclassified in the 20 December review), 3 none found (Fort Myer DCKA-2018-C-0006, Archer Western DCKA-2017-C-0755, Capitol Bridge CW84178), 1 grant-like number.
 - Data gap: the OIG counted about $244m paid with emergency cards from March 2020 to September 2021 (21-1-29MA(b)), but the public card layer holds $13.7m in all charges for 2020 and $21.6m for 2021, so emergency cards are not in it.
 - New page `docs/dc-caps.html` (`scripts/dc_caps_page.py`); case studies gain a "The cap behind it" line; detectors page shows all 14 checks.
 - Open: the $10,000 limit date (29 Oct 2025) still rests on one OCP attachment; option-year filings for IdeaCrew from October 2024; whether the Capitol Paving increase needed approval.
@@ -313,3 +313,13 @@ Suggested order: 1, 2, 5 (data paths are known and work reuses existing code), t
 - $100,000 page: 12 of 315 near-limit orders move back a day. $1 million page: dates move, counts do not. Card-limits and VEIC dates unchanged.
 - Year-end page: 125 orders published in the early hours of a month's first day or of 17 September were moved (97 change month, 28 leave the final 14 days). In the payment sample 143 dates move; three DGS orders leave the final 14 days and the sample, and three DGS comparison orders were dropped. DGS's share is now 9.5% (was 9.6%); 27 September 2023 has 78 DGS first orders worth $10.8m (was 68, $9.7m); revision shares 77.6% and 54.7%. Inputs: `data/evidence/dc-year-end/date-fix.json`, applied by `scripts/dc_year_end_datefix.py`.
 - Not regenerated (raw downloads absent): four-year screen, exclusion screen, same-day history clusters, purchases page. Their scripts now use the helper.
+
+## Pre-merge review (20 Dec 2026)
+Reviewed from four angles: detector correctness, figures and provenance, page claims, and security and site quality.
+- Council check: three term notes used an order's latest revision date, which is not its award date. Those orders are now "cannot be checked against the filed term"; one order is still above the amount filed (Capitol Paving, 1.6%). Flags fell from 7 to 4.
+- order_council reads the freshly fetched revision lists, like order_revisions. run_detectors keeps the frozen run date unless --fetch.
+- Copied agency listings: two-copy pairs (OCA/ORE, OFRA/OSA, SI/SIA) now collapse, and keyword rows for those pairs are counted once: 776 orders and $328.4m (was 777 and $329.4m). The 16-agency no-contract count is unchanged.
+- rows_from_features maps plain queries by field name; the zero-value guard in dedupe_identical checks every value.
+- Hand-typed figures on the caps, year-end and VEIC pages are now computed from their data. Wording that went beyond sources was narrowed: the Fort Myer cap note, "audit guide", "pervasive", the VEIC modification sentence and the split-purchase lines.
+- Section headings on the line, card-limit and vendor pages are now literal questions.
+- A private document link was removed from this file (it remains in git history). The streetcar page loads the current stylesheet.

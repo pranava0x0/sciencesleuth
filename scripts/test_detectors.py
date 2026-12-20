@@ -77,6 +77,23 @@ class Synthetic(unittest.TestCase):
         self.assertEqual(len(out), 2)
         self.assertEqual(groups, [['EOM', 'MONC', 'MOTA']])
 
+    def test_rows_from_features_maps_plain_queries_by_name(self):
+        q = common.Query(layer='x', where='1=1', fields=['a', 'b'], out_fields=['a', 'b'])
+        rows = common.rows_from_features(q, [{'attributes': {'b': 2, 'a': 'one  two'}}])
+        self.assertEqual(rows, [['one two', 2]])
+
+    def test_dedupe_two_copies_and_zero_values(self):
+        rows = [{'agency': a, 'n': 2, 't': 10.0} for a in ['OCA', 'ORE']] + [{'agency': a, 'n': 0, 't': 0} for a in ['X', 'Y', 'Z']]
+        out, groups = common.dedupe_identical(rows, ['agency'], ['n', 't'], min_copies=2)
+        self.assertEqual(groups, [['OCA', 'ORE']])
+        self.assertEqual(len(out), 4)
+
+    def test_keyword_rows_collapse_for_copied_agencies(self):
+        rows = [{'agency': 'OCA', 'n': 1, 't': 5.0}, {'agency': 'ORE', 'n': 1, 't': 5.0}, {'agency': 'DGS', 'n': 1, 't': 5.0}]
+        out, groups = order_labels.collapse_pairs(rows, [['OCA', 'ORE']])
+        self.assertEqual([r['agency'] for r in out], ['OCA', 'DGS'])
+        self.assertEqual(groups, [['OCA', 'ORE']])
+
     def test_vendor_share_uses_all_buckets(self):
         raw = frozen(['agency', 'bucket', 'n', 't'], [['A', 'k', 1, 60.0], ['A', 'nc', 1, 20.0], ['A', 'none', 1, 20.0]])
         pairs = frozen(['agency', 'supplier', 'n', 't'], [['A', 'S', 1, 80.0]])
@@ -215,7 +232,7 @@ class Frozen(unittest.TestCase):
 
     def test_council(self):
         self.assertEqual(self.out['order_council']['counts'],
-                         {'each_step': 4, 'after_the_fact': 3, 'filed_amount_exceeded': 4, 'none_found': 3, 'not_a_contract': 1})
+                         {'each_step': 4, 'after_the_fact': 3, 'filed_amount_exceeded': 1, 'term_unclear': 3, 'none_found': 3, 'not_a_contract': 1})
 
 
 if __name__ == '__main__':

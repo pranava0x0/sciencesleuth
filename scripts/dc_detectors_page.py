@@ -167,7 +167,7 @@ def sections(r):
     res = oc['result']
     rows = [[e(o['po']), ag(o['agency']), money(o['amount']), e(res['kinds'].get(o['kind'], o['kind']))] for o in res['orders']]
     out.append(f'''<h3 id="council">Do the most-revised large orders have the Council approvals the $1 million rule requires?</h3>
-<p>Not all of them in public records. Of {len(res['orders'])} orders of $1 million or more with the most versions, {res['counts']['each_step']} have a filing for each option or increase, {res['counts']['after_the_fact']} were approved after the work began, {res['counts']['filed_amount_exceeded']} run past the amount or term filed and {res['counts']['none_found']} have no filing found (<a href="dc-caps.html#council">the rule and the filings</a>).</p>
+<p>Not all of them in public records. Of {len(res['orders'])} orders of $1 million or more with the most versions, {res['counts']['each_step']} have a filing for each option or increase, {res['counts']['after_the_fact']} were approved after the work began, {res['counts']['filed_amount_exceeded']} {'is' if res['counts']['filed_amount_exceeded'] == 1 else 'are'} above the amount filed, {res['counts']['term_unclear']} cannot be checked against the filed term because the order file shows only the latest revision date, and {res['counts']['none_found']} have no filing found (<a href="dc-caps.html#council">the rule and the filings</a>).</p>
 {table(['Order', 'Agency', 'Amount', 'What the Council records show'], rows)}
 {method(oc, 'Searches the Council legislative system for each contract number, with document text included, and reads the filings found. A filing that writes the number differently would be missed; grants are outside the rule.')}''')
     l = r['order_labels']
@@ -208,7 +208,7 @@ def build():
 <main class="case">
 <p class="category">DC spending · Automated checks</p>
 <h2>What does each automated check flag in DC's spending data?</h2>
-<p>{count} checks run on the city's public card transactions and purchase orders. Each one comes from an audit guide and has fixed thresholds, so anyone can rerun it and get the same list. A flag is a place to ask a question. None is a finding of misuse.</p>
+<p>{count} checks run on the city's public card transactions and purchase orders. Most follow a pattern named in audit guidance or past DC audits, and each has fixed thresholds, so anyone can rerun it and get the same list. A flag is a place to ask a question. None is a finding of misuse.</p>
 {table(['Check', 'Flags'], rows)}
 {sections(r)}
 <p>Why each cap exists, how agencies lawfully pass it and whether passing it matters: <a href="dc-caps.html">spending caps</a>.</p>
