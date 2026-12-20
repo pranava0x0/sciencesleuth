@@ -1,0 +1,846 @@
+{
+ "name": "order_duplicates",
+ "category": "Orders repeated on the same day for the same amount",
+ "question": "Which agencies issued two or more orders to one supplier on one day for exactly the same total?",
+ "run_date": "2026-12-20",
+ "params": {
+  "min_amount": 5000,
+  "list_top": 40,
+  "near_line": [
+   900000,
+   1000000
+  ],
+  "near_small": [
+   90000,
+   100000
+  ]
+ },
+ "inputs": {
+  "orders": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_order_amounts_fetch.py.",
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "716 sets of two or more orders share an agency, supplier, day and total of $5,000 or more (1,684 orders, $179 million). In 26 sets each order is just under $100,000 or $1 million.",
+  "sets": 716,
+  "orders": 1684,
+  "combined": 178828269.21,
+  "by_agency": [
+   [
+    "DHCF",
+    129,
+    34750299.56
+   ],
+   [
+    "DGS",
+    49,
+    29084249.37
+   ],
+   [
+    "OCFO",
+    42,
+    23269244.0
+   ],
+   [
+    "DHS",
+    42,
+    18324867.46
+   ],
+   [
+    "OCTO",
+    96,
+    15747406.86
+   ],
+   [
+    "DOES",
+    45,
+    9375636.94
+   ],
+   [
+    "OSSE",
+    36,
+    6906993.76
+   ],
+   [
+    "ONSE",
+    6,
+    6032367.0
+   ],
+   [
+    "DOH",
+    31,
+    4624332.58
+   ],
+   [
+    "FEMS",
+    16,
+    4576028.0
+   ],
+   [
+    "DCPS",
+    77,
+    3860475.54
+   ],
+   [
+    "DDOT",
+    17,
+    3151079.98
+   ]
+  ],
+  "rows": [
+   {
+    "agency": "ONSE",
+    "supplier": "PROGRESSIVE LIFE CENTER INC.",
+    "day": "2022-04-19",
+    "total": 2545433.5,
+    "orders": 2,
+    "combined": 5090867.0,
+    "cite_contract": 0,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2023-12-06",
+    "total": 950000.0,
+    "orders": 3,
+    "combined": 2850000.0,
+    "cite_contract": 3,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2024-11-22",
+    "total": 950000.0,
+    "orders": 3,
+    "combined": 2850000.0,
+    "cite_contract": 3,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2025-10-30",
+    "total": 950000.0,
+    "orders": 3,
+    "combined": 2850000.0,
+    "cite_contract": 3,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SECURITY ASSURANCE MANAGEMENT INC",
+    "day": "2022-08-29",
+    "total": 641729.76,
+    "orders": 4,
+    "combined": 2566919.04,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "MCN BUILD INC.",
+    "day": "2025-10-07",
+    "total": 995000.0,
+    "orders": 2,
+    "combined": 1990000.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "SAMU Foundation (dba SAMU First Response",
+    "day": "2024-05-12",
+    "total": 992874.51,
+    "orders": 2,
+    "combined": 1985749.02,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2023-10-02",
+    "total": 325228.8,
+    "orders": 6,
+    "combined": 1951372.8,
+    "cite_contract": 6,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2025-11-03",
+    "total": 950000.0,
+    "orders": 2,
+    "combined": 1900000.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "day": "2025-01-08",
+    "total": 950000.0,
+    "orders": 2,
+    "combined": 1900000.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "T&L HOSPITALITY-DAYS INN GATEW",
+    "day": "2024-03-21",
+    "total": 905400.0,
+    "orders": 2,
+    "combined": 1810800.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2024-10-03",
+    "total": 331718.4,
+    "orders": 5,
+    "combined": 1658592.0,
+    "cite_contract": 5,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OAG",
+    "supplier": "Nationals Association for the Advancement of Returning Citizens",
+    "day": "2022-10-25",
+    "total": 814000.0,
+    "orders": 2,
+    "combined": 1628000.0,
+    "cite_contract": 0,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SECURITY ASSURANCE MANAGEMENT INC",
+    "day": "2022-08-09",
+    "total": 746931.36,
+    "orders": 2,
+    "combined": 1493862.72,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SECURITY ASSURANCE MANAGEMENT INC",
+    "day": "2022-08-29",
+    "total": 696454.08,
+    "orders": 2,
+    "combined": 1392908.16,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "SAMU Foundation (dba SAMU First Response",
+    "day": "2024-07-30",
+    "total": 677000.0,
+    "orders": 2,
+    "combined": 1354000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2024-10-01",
+    "total": 331718.4,
+    "orders": 4,
+    "combined": 1326873.6,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCTO",
+    "supplier": "THE TRIAGE GROUP LLC",
+    "day": "2023-03-02",
+    "total": 218220.94,
+    "orders": 6,
+    "combined": 1309325.64,
+    "cite_contract": 6,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "AXAR MANAGEMENT LLC",
+    "day": "2024-09-25",
+    "total": 651695.0,
+    "orders": 2,
+    "combined": 1303390.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2024-10-01",
+    "total": 308235.2,
+    "orders": 4,
+    "combined": 1232940.8,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2023-10-02",
+    "total": 297107.2,
+    "orders": 4,
+    "combined": 1188428.8,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SECURITY ASSURANCE MANAGEMENT INC",
+    "day": "2022-08-29",
+    "total": 568354.08,
+    "orders": 2,
+    "combined": 1136708.16,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "NOMA HOSPITALITY LLC",
+    "day": "2024-03-05",
+    "total": 538625.0,
+    "orders": 2,
+    "combined": 1077250.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "FEMS",
+    "supplier": "Alternative Support Apparatus, LLC",
+    "day": "2025-05-29",
+    "total": 538014.0,
+    "orders": 2,
+    "combined": 1076028.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "SAMU Foundation (dba SAMU First Response",
+    "day": "2024-12-06",
+    "total": 520998.45,
+    "orders": 2,
+    "combined": 1041996.9,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "SAMU Foundation (dba SAMU First Response",
+    "day": "2025-03-24",
+    "total": 520998.45,
+    "orders": 2,
+    "combined": 1041996.9,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "CHIARAMONTE CONSTRUCTION COMP",
+    "day": "2022-04-21",
+    "total": 501500.0,
+    "orders": 2,
+    "combined": 1003000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "PROTEC CONTRUCTION INC.",
+    "day": "2025-11-14",
+    "total": 500000.0,
+    "orders": 2,
+    "combined": 1000000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2023-03-17",
+    "total": 230713.12,
+    "orders": 4,
+    "combined": 922852.48,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DOES",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2023-02-15",
+    "total": 227321.68,
+    "orders": 4,
+    "combined": 909286.72,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "DC GENERAL CONSTRUCTION INC",
+    "day": "2025-11-09",
+    "total": 450000.0,
+    "orders": 2,
+    "combined": 900000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2025-11-17",
+    "total": 294400.0,
+    "orders": 3,
+    "combined": 883200.0,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2023-12-19",
+    "total": 281278.08,
+    "orders": 3,
+    "combined": 843834.24,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "AVID SYSTEMS LLC",
+    "day": "2025-10-31",
+    "total": 278880.0,
+    "orders": 3,
+    "combined": 836640.0,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "AVID SYSTEMS LLC",
+    "day": "2023-10-06",
+    "total": 277760.0,
+    "orders": 3,
+    "combined": 833280.0,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DOES",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2025-12-31",
+    "total": 263756.48,
+    "orders": 3,
+    "combined": 791269.44,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2023-03-17",
+    "total": 258239.52,
+    "orders": 3,
+    "combined": 774718.56,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "CFSA",
+    "supplier": "Payee that may be an individual 1054",
+    "day": "2021-12-02",
+    "total": 385000.0,
+    "orders": 2,
+    "combined": 770000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2024-10-03",
+    "total": 381888.0,
+    "orders": 2,
+    "combined": 763776.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DOES",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2025-01-13",
+    "total": 252532.8,
+    "orders": 3,
+    "combined": 757598.4,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": false
+   }
+  ],
+  "flags": [
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2023-12-06",
+    "total": 950000.0,
+    "orders": 3,
+    "combined": 2850000.0,
+    "cite_contract": 3,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2024-11-22",
+    "total": 950000.0,
+    "orders": 3,
+    "combined": 2850000.0,
+    "cite_contract": 3,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2025-10-30",
+    "total": 950000.0,
+    "orders": 3,
+    "combined": 2850000.0,
+    "cite_contract": 3,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "MCN BUILD INC.",
+    "day": "2025-10-07",
+    "total": 995000.0,
+    "orders": 2,
+    "combined": 1990000.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "SAMU Foundation (dba SAMU First Response",
+    "day": "2024-05-12",
+    "total": 992874.51,
+    "orders": 2,
+    "combined": 1985749.02,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SOIL AND LAND USE TECHNOLOGY",
+    "day": "2025-11-03",
+    "total": 950000.0,
+    "orders": 2,
+    "combined": 1900000.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DGS",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "day": "2025-01-08",
+    "total": 950000.0,
+    "orders": 2,
+    "combined": 1900000.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHS",
+    "supplier": "T&L HOSPITALITY-DAYS INN GATEW",
+    "day": "2024-03-21",
+    "total": 905400.0,
+    "orders": 2,
+    "combined": 1810800.0,
+    "cite_contract": 2,
+    "each_under_council_line": true,
+    "each_under_small_purchase_limit": false
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "AVID SYSTEMS LLC",
+    "day": "2022-03-24",
+    "total": 90720.0,
+    "orders": 4,
+    "combined": 362880.0,
+    "cite_contract": 4,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "OSSE",
+    "supplier": "THE NEW TEACHER PROJECT",
+    "day": "2025-08-28",
+    "total": 98000.0,
+    "orders": 3,
+    "combined": 294000.0,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "ZC SOLUTIONS LLC",
+    "day": "2022-06-29",
+    "total": 94417.92,
+    "orders": 3,
+    "combined": 283253.76,
+    "cite_contract": 3,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "ROCK HILL LAWN & LANDSCAPE LLC",
+    "day": "2023-07-28",
+    "total": 99055.0,
+    "orders": 2,
+    "combined": 198110.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "ROCK HILL LAWN & LANDSCAPE LLC",
+    "day": "2024-07-25",
+    "total": 99055.0,
+    "orders": 2,
+    "combined": 198110.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "AVID SYSTEMS LLC",
+    "day": "2023-01-04",
+    "total": 98736.0,
+    "orders": 2,
+    "combined": 197472.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DOES",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2022-05-19",
+    "total": 97097.2,
+    "orders": 2,
+    "combined": 194194.4,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DCPL",
+    "supplier": "Payee that may be an individual 26",
+    "day": "2022-10-17",
+    "total": 95000.0,
+    "orders": 2,
+    "combined": 190000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "day": "2023-10-17",
+    "total": 94426.64,
+    "orders": 2,
+    "combined": 188853.28,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DOH",
+    "supplier": "SYLVER RAIN CONSULTING LLC",
+    "day": "2022-06-24",
+    "total": 92700.0,
+    "orders": 2,
+    "combined": 185400.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "AVID SYSTEMS LLC",
+    "day": "2022-06-28",
+    "total": 92160.0,
+    "orders": 2,
+    "combined": 184320.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "OSSE",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2025-03-28",
+    "total": 92071.6,
+    "orders": 2,
+    "combined": 184143.2,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DOH",
+    "supplier": "COMPASS SOLUTIONS, LLC",
+    "day": "2026-05-22",
+    "total": 91032.97,
+    "orders": 2,
+    "combined": 182065.94,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "COMPUTER AID, INC",
+    "day": "2025-03-11",
+    "total": 90891.72,
+    "orders": 2,
+    "combined": 181783.44,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DBH",
+    "supplier": "COMMUNITY CONNECTIONS INC",
+    "day": "2022-08-05",
+    "total": 90000.0,
+    "orders": 2,
+    "combined": 180000.0,
+    "cite_contract": 0,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DOC",
+    "supplier": "PRECISION CAPITAL PARTNERS, LLC",
+    "day": "2024-02-06",
+    "total": 90000.0,
+    "orders": 2,
+    "combined": 180000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "DOC",
+    "supplier": "PROSPECTUS ENTERPRISES INC.",
+    "day": "2025-11-20",
+    "total": 90000.0,
+    "orders": 2,
+    "combined": 180000.0,
+    "cite_contract": 2,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   },
+   {
+    "agency": "ONSE",
+    "supplier": "PLEASANT SERVICE LLC",
+    "day": "2022-07-06",
+    "total": 90000.0,
+    "orders": 2,
+    "combined": 180000.0,
+    "cite_contract": 0,
+    "each_under_council_line": false,
+    "each_under_small_purchase_limit": true
+   }
+  ],
+  "flag_count": 26,
+  "sources": [
+   {
+    "label": "DC purchase orders, Open Data DC",
+    "url": "https://opendata.dc.gov/datasets/purchase-orders"
+   },
+   {
+    "label": "IIA GTAG 13, Fraud prevention and detection in an automated world",
+    "url": "https://www.theiia.org/en/content/guidance/recommended/supplemental/gtags/gtag-fraud-prevention-and-detection-in-an-automated-world/"
+   },
+   {
+    "label": "UK National Fraud Initiative report 2022-24",
+    "url": "https://gov.uk/government/publications/national-fraud-initiative-reports/national-fraud-initiative-report-2022-2024-html"
+   }
+  ],
+  "limits": [
+   "These are orders, not payments. Two identical orders can fund two buildings, two schools, two grant periods or two budget lines.",
+   "The data has no invoice number, so a true duplicate-payment test is not possible here.",
+   "In one National Fraud Initiative pilot a council cleared 428 of 456 matches. Most matches of this kind have an ordinary explanation.",
+   "A revised order shows only its latest total.",
+   "Supplier names with no company word may be people, such as grant recipients; those names are not printed."
+  ]
+ }
+}

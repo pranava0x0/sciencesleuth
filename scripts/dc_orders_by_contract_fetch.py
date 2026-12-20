@@ -13,6 +13,8 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
+from detectors.contracts import public_name
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'data/evidence/dc-contract-list/orders-by-contract.json'
 LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16'
@@ -35,18 +37,20 @@ def main():
             k = a['PONUMBER']
             if k not in best or (not (best[k]['AGENCY_ACRONYM'] or '').strip() and (a['AGENCY_ACRONYM'] or '').strip()):
                 best[k] = a
-    groups = defaultdict(lambda: [0, 0.0])
+    groups, masked = defaultdict(lambda: [0, 0.0]), {}
     kept = 0
     for a in best.values():
         if (a['STATUS'] or '').lower().startswith('cancel') or not a['POTOTAL']:
             continue
         kept += 1
-        g = groups[(' '.join((a['CONTRACTNUMBER'] or '').split()), a['FISCALYEAR'], ' '.join((a['SUPPLIER'] or '').split()), (a['AGENCY_ACRONYM'] or '').strip())]
+        name = ' '.join((a['SUPPLIER'] or '').split())
+        name = public_name(name, masked.setdefault(name, len(masked) + 1))
+        g = groups[(' '.join((a['CONTRACTNUMBER'] or '').split()), a['FISCALYEAR'], name, (a['AGENCY_ACRONYM'] or '').strip())]
         g[0] += 1
         g[1] += a['POTOTAL']
     rows = sorted([[c, fy, s, ag, n, round(t, 2)] for (c, fy, s, ag), (n, t) in groups.items()])
     body = {'source': LAYER, 'where': WHERE, 'retrieved': date.today().isoformat(), 'capture': 'Fetched by scripts/dc_orders_by_contract_fetch.py.',
-            'rule': 'One row per order number; cancelled and zero-amount orders left out; grouped by contract number as typed, fiscal year, supplier and agency.',
+            'rule': 'One row per order number; cancelled and zero-amount orders left out; grouped by contract number as typed, fiscal year, supplier and agency. Supplier names with no company word are replaced by numbered placeholders.',
             'order_numbers': len(best), 'orders_kept': kept, 'fields': ['contract', 'fiscal_year', 'supplier', 'agency', 'orders', 'total'], 'rows': rows}
     OUT.write_text(json.dumps(body, separators=(',', ':')).replace('],[', '],\n[') + '\n')
     print(len(best), 'order numbers,', kept, 'kept,', len(rows), 'groups')
