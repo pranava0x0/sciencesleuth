@@ -253,7 +253,7 @@ Notes from the session that built the $1 million, $100,000 and fiscal-year-end p
 - Each check has one build script, frozen inputs under `data/evidence/<name>/` and a test file: `scripts/dc_million_line.py`, `scripts/dc_100k_line.py`, `scripts/dc_year_end.py`. A `--freeze` run needs the raw purchase-order download; set `SLEUTH_RAW` to the folder that holds `dc-all-2022.json` to `dc-all-2025.json`.
 
 **Things learned that change later work**
-- Revised orders (numbers ending `-Vn`) show their revision date. 77.5% of the dollars dated in the last 14 days of the fiscal year are revisions, so timing counts must use first orders.
+- Revised orders (numbers ending `-Vn`) show their revision date. 77.6% of the dollars dated in the last 14 days of the fiscal year are revisions (after the order-date correction), so timing counts must use first orders.
 - The Council search (LIMS) returns near matches: a search for CW115321 returns CW110321. Count a record only when its title or returned text holds the exact number.
 - The payment search by order number returns the same voucher number on more than one payment date for eight of the 215 near-$1 million orders. Per-order paid totals were left off that page for this reason; SAMU's vouchers are unique and are shown.
 - LIMS PDF downloads return HTTP 406 to scripts. Act text on the $1 million page is the excerpt returned by the search.
@@ -306,3 +306,11 @@ Suggested order: 1, 2, 5 (data paths are known and work reuses existing code), t
 - Data gap: the OIG counted about $244m paid with emergency cards from March 2020 to September 2021 (21-1-29MA(b)), but the public card layer holds $13.7m in all charges for 2020 and $21.6m for 2021, so emergency cards are not in it.
 - New page `docs/dc-caps.html` (`scripts/dc_caps_page.py`); case studies gain a "The cap behind it" line; detectors page shows all 14 checks.
 - Open: the $10,000 limit date (29 Oct 2025) still rests on one OCP attachment; option-year filings for IdeaCrew from October 2024; whether the Capitol Paving increase needed approval.
+
+## Order-date correction (20 Dec 2026, before PR 2 merge)
+
+- Purchase-order timestamps carry the Eastern offset twice. `scripts/dc_dates.py` moves each back by the offset once more (busiest hours 8:00 to 17:00 in summer and winter; tests in `scripts/test_dc_dates.py`). Order queries start and end at 05:00 on the published clock, which is local midnight. The layer reads `TIMESTAMP` literals on that clock (checked with PO598927-V2).
+- No orders were published between 00:00 and 05:00 on 1 January 2022, 2023, 2024, 2025 or 2026, so detector inputs, population counts and vendor year totals are unchanged.
+- $100,000 page: 12 of 315 near-limit orders move back a day. $1 million page: dates move, counts do not. Card-limits and VEIC dates unchanged.
+- Year-end page: 125 orders published in the early hours of a month's first day or of 17 September were moved (97 change month, 28 leave the final 14 days). In the payment sample 143 dates move; three DGS orders leave the final 14 days and the sample, and three DGS comparison orders were dropped. DGS's share is now 9.5% (was 9.6%); 27 September 2023 has 78 DGS first orders worth $10.8m (was 68, $9.7m); revision shares 77.6% and 54.7%. Inputs: `data/evidence/dc-year-end/date-fix.json`, applied by `scripts/dc_year_end_datefix.py`.
+- Not regenerated (raw downloads absent): four-year screen, exclusion screen, same-day history clusters, purchases page. Their scripts now use the helper.

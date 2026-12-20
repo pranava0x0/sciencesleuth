@@ -1,5 +1,5 @@
 {
-"rule": "First orders only (no revision suffix), fiscal years 2023-2025. Columns: final-14-day orders, final-14-day cents, other-day orders, other-day cents. Kept: the 30 largest categories by each of the first three columns.",
+"rule": "First orders only (no revision suffix), fiscal years 2023-2025. Columns: final-14-day orders, final-14-day cents, other-day orders, other-day cents. Kept: the 30 largest categories by each of the first three columns. Order dates corrected on 2026-12-20 (scripts/dc_year_end_datefix.py).",
 "columns": [
 "category",
 "final14_orders",
@@ -10,10 +10,10 @@
 "rows": [
 [
 "Administrative support, consulting services",
-20,
-352816901,
-359,
-4468325156
+19,
+339235030,
+360,
+4481907027
 ],
 [
 "Air Conditioning, Heating, and Ventilating Equipment (HVAC) Manufacturing Services",
@@ -192,10 +192,10 @@
 ],
 [
 "Human Services (Not Otherwise Classified)",
-11,
-304637806,
-275,
-8400942392
+8,
+202033311,
+278,
+8503546887
 ],
 [
 "Labor, miscellaneous",
@@ -297,10 +297,10 @@
 ],
 [
 "Professional Services, Subcontractor and Contractor >25000",
-72,
-1177756336,
-1172,
-11746459566
+71,
+1177148560,
+1173,
+11747067342
 ],
 [
 "Public relations services",
@@ -318,10 +318,10 @@
 ],
 [
 "Security guard services, buildings",
-15,
-732350389,
-88,
-4056794235
+14,
+732245685,
+89,
+4056898939
 ],
 [
 "Site Work (Incl. Site Clean-Up)",

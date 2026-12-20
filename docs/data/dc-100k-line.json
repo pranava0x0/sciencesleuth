@@ -661,7 +661,7 @@
   "An order that cites a contract number may be a release under a contract or schedule that was competed earlier. The contract field is typed by hand, so we did not check each number against the contract record.",
   "The law counts one procurement requirement, not one order. Two orders for different needs can each be a valid small purchase. The records show amounts, dates and titles, not the requirement behind them.",
   "Orders are the current snapshot of the purchase-order file. A revised order (a PO number ending in a version such as -V2) shows its latest amount and date.",
-  "Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (12 of the 315 orders here; neither example pair is affected).",
+  "Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late. Each timestamp is moved back by the offset once more, which puts the busiest hours at 8 a.m. to 5 p.m. The correction moves 12 of the 315 orders here to the previous day; neither example pair is affected.",
   "Payment totals come from the city public payment search by order number and may lag. Purchases paid for with grants or by other agencies may follow other rules."
  ],
  "next_records": [
@@ -1168,7 +1168,7 @@
   },
   {
    "po": "PO674781",
-   "date": "2022-10-18",
+   "date": "2022-10-17",
    "vendor": "CONTEXT GLOBAL INC.",
    "agency": "District of Columbia Public Schools",
    "amount": "99000.00",
@@ -1294,7 +1294,7 @@
   },
   {
    "po": "PO679880",
-   "date": "2022-12-28",
+   "date": "2022-12-27",
    "vendor": "ACSI ENTERPRISES  LLC",
    "agency": "District of Columbia Public Schools",
    "amount": "99000.00",
@@ -1312,7 +1312,7 @@
   },
   {
    "po": "PO674259-V2",
-   "date": "2023-01-19",
+   "date": "2023-01-18",
    "vendor": "TAMAH  LLC",
    "agency": "District of Columbia Public Schools",
    "amount": "99575.00",
@@ -1465,7 +1465,7 @@
   },
   {
    "po": "PO685814",
-   "date": "2023-04-07",
+   "date": "2023-04-06",
    "vendor": "SCHOOL OUTFITTERS LLC",
    "agency": "District of Columbia Public Schools",
    "amount": "99983.02",
@@ -1726,7 +1726,7 @@
   },
   {
    "po": "PO686290-V2",
-   "date": "2023-08-10",
+   "date": "2023-08-09",
    "vendor": "E-LOGIC INC.",
    "agency": "District of Columbia Public Schools",
    "amount": "99999.40",
@@ -1735,7 +1735,7 @@
   },
   {
    "po": "PO690449-V2",
-   "date": "2023-08-11",
+   "date": "2023-08-10",
    "vendor": "KONSTRUCTURE LLC",
    "agency": "Department of Buildings",
    "amount": "99719.22",
@@ -1815,6 +1815,15 @@
    "kind": "number"
   },
   {
+   "po": "PO693446",
+   "date": "2023-08-29",
+   "vendor": "CONTEXT GLOBAL INC.",
+   "agency": "District of Columbia Public Schools",
+   "amount": "99000.00",
+   "contract": "GAGA-2016-P-0131",
+   "kind": "number"
+  },
+  {
    "po": "PO692195-V2",
    "date": "2023-08-30",
    "vendor": "OLIVE TREE INC.",
@@ -1822,15 +1831,6 @@
    "amount": "99600.00",
    "contract": "none",
    "kind": "none"
-  },
-  {
-   "po": "PO693446",
-   "date": "2023-08-30",
-   "vendor": "CONTEXT GLOBAL INC.",
-   "agency": "District of Columbia Public Schools",
-   "amount": "99000.00",
-   "contract": "GAGA-2016-P-0131",
-   "kind": "number"
   },
   {
    "po": "PO693693",
@@ -1978,7 +1978,7 @@
   },
   {
    "po": "PO696346",
-   "date": "2023-10-03",
+   "date": "2023-10-02",
    "vendor": "INTL NETWORK FOR PUBLIC SCHOOL",
    "agency": "District of Columbia Public Schools",
    "amount": "99700.00",
@@ -2049,21 +2049,21 @@
    "kind": "none"
   },
   {
+   "po": "PO698036",
+   "date": "2023-10-19",
+   "vendor": "SHERYL J FRANK PHD",
+   "agency": "Department of Behavioral Health",
+   "amount": "99540.00",
+   "contract": "CW86298",
+   "kind": "number"
+  },
+  {
    "po": "PO697130-V2",
    "date": "2023-10-20",
    "vendor": "NETWORKING FOR FUTURE INC",
    "agency": "Office of the Chief Technology Officer",
    "amount": "99543.84",
    "contract": "C17204-V2",
-   "kind": "number"
-  },
-  {
-   "po": "PO698036",
-   "date": "2023-10-20",
-   "vendor": "SHERYL J FRANK PHD",
-   "agency": "Department of Behavioral Health",
-   "amount": "99540.00",
-   "contract": "CW86298",
    "kind": "number"
   },
   {
@@ -2293,7 +2293,7 @@
   },
   {
    "po": "PO705615",
-   "date": "2024-03-19",
+   "date": "2024-03-18",
    "vendor": "RSC ELECTRICAL AND MECHANIC",
    "agency": "Department of General Services",
    "amount": "99320.00",
@@ -2392,7 +2392,7 @@
   },
   {
    "po": "PO708776",
-   "date": "2024-06-07",
+   "date": "2024-06-06",
    "vendor": "NETWORKING FOR FUTURE INC",
    "agency": "Office of the Chief Technology Officer",
    "amount": "99302.50",
@@ -3067,7 +3067,7 @@
   },
   {
    "po": "PO725824",
-   "date": "2025-05-23",
+   "date": "2025-05-22",
    "vendor": "COMPUTER AID, INC",
    "agency": "Department of Health Care Finance",
    "amount": "99190.00",
