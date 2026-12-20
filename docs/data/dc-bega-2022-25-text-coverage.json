@@ -1,0 +1,1458 @@
+{
+  "timezone": "America/New_York",
+  "scope": "Catalog-dated 2022\u201325 negotiated dispositions and final/dismissal/ministerial orders; excludes notices/procedural scheduling. Catalog date is not necessarily execution date.",
+  "coverage_rule": "OCR queue = native <60 nonspace characters OR mixed image/body heuristic OR >=5 non-newline/tab control characters constituting >1.5% text or >=3 replacement characters. Other extraction defects may remain.",
+  "counts": {
+    "catalog_entries": 66,
+    "distinct_pdf_hashes": 68,
+    "physical_pages_by_unique_hash": 299,
+    "distinct_pages_needing_ocr_by_heuristics": 123,
+    "pending_pages": 0,
+    "entries_with_pending_pages": 0,
+    "errors": 0
+  },
+  "errors": {},
+  "records": [
+    {
+      "title": "#25-0053-P J. Dempson Ministerial Fine Order",
+      "catalog_date": "2025-11-20",
+      "official_url": "https://www.bega.dc.gov/publication/25-0053-p-j-dempson-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-03fc10b32d4ae1ba.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/25-0053-P%20J.%20Dempson%20Ministerial%20Fine%20Order_Redacted.2.pdf",
+          "sha256": "4259ed0dba28c587d26e05a9614d611ec185d634d6b8d93caf4f0eb8b5b52654",
+          "pdf_pages": 3,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "25-0004-F Dana McDaniel Dismissal Order",
+      "catalog_date": "2025-10-03",
+      "official_url": "https://www.bega.dc.gov/publication/25-0004-f-dana-mcdaniel-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-098950f2f66a8db1.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/25-0004-F%20Dana%20McDaniel%20Dismissal%20Order.pdf",
+          "sha256": "61a8d3c4887b7c58ee9f0c677c482a49e1df5ebb8f55b3023c44d2db79f684e7",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#24-0134-P C. Jones Ministerial Fine Order",
+      "catalog_date": "2025-09-30",
+      "official_url": "https://www.bega.dc.gov/publication/24-0134-p-c-jones-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-160a68bc6a6b2f2f.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2324-0134-P%20-%20C%20Jones%20Ministerial%20Fine%20Order_Redacted.pdf",
+          "sha256": "b68518218654064691c4216cb2f2c2f3171bee532c2c366f9d3fd39387fd64fd",
+          "pdf_pages": 3,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#25-0064-P M. Whittier Ministerial Fine Order",
+      "catalog_date": "2025-09-08",
+      "official_url": "https://www.bega.dc.gov/publication/25-0064-p-m-whittier-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-09cd98fdffebb760.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2325-0064-P%20-%20M.%20Whittier%20Ministerial%20Fine%20Order_Redacted.pdf",
+          "sha256": "bb43ac741c7efb73fef1e0f26b7a116cfe1b1f5b23f78e47cc1552c6190d1df5",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0112-P M. Williams Ministerial Fine Order",
+      "catalog_date": "2025-07-25",
+      "official_url": "https://www.bega.dc.gov/publication/24-0112-p-m-williams-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-a917c3faf4eef129.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2324-0112-P%20-%20M%20Williams%20Ministerial%20Fine%20Order_Redacted.pdf",
+          "sha256": "c41cd9a4255dab1c1581de2865bec14d50764955f38ce521cfa6fc49bcbacdc2",
+          "pdf_pages": 3,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0010-F Marcellus Willis Final Decision & Order",
+      "catalog_date": "2025-06-05",
+      "official_url": "https://www.bega.dc.gov/publication/24-0010-f-marcellus-willis-final-decision-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-34253147a8049f00.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0010-F%20In%20re%20Marcellus%20Willis%20Final%20Decision%20signed.pdf",
+          "sha256": "44da107678aa50d535be396f4c3c98d1381a00488c4b3d8b95df1f7090f8921e",
+          "pdf_pages": 14,
+          "native_text_pages_by_character_threshold": 14,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        },
+        {
+          "raw_file": "data/raw/new/history/bega/document-422605661365e58f.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0010-F%20In%20re%20Marcellus%20Willis%20Final%20Order%20signed.pdf",
+          "sha256": "df2287dc4449106bc88118234256fa4adbd1e42010dd21d20d205acd4838191f",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0012-F Ruth Nivar Dismissal Order",
+      "catalog_date": "2025-05-02",
+      "official_url": "https://www.bega.dc.gov/publication/24-0012-f-ruth-nivar-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-0b9d869b1cad8ad0.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0012-F%20In%20re%20Ruth%20Nivar%20Dismissal%20Order.pdf",
+          "sha256": "28ef44ad5f61d7e51dffb44380fe2ce74507785d88a6cd18c6484d58c36e73e5",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0013-F Bridgette Crowell Dismissal Order",
+      "catalog_date": "2024-11-15",
+      "official_url": "https://www.bega.dc.gov/publication/24-0013-f-bridgette-crowell-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-f522bdd568ebdf9e.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0013-F%20In%20re%20Bridgette%20Crowell%20Order%20of%20Dismissal.pdf",
+          "sha256": "2f12caf3540c391816161eb283348473502d9d3626d286b1dc01da7f7d7880be",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0005-F Larry Garrett Dismissal Order",
+      "catalog_date": "2024-09-13",
+      "official_url": "https://www.bega.dc.gov/publication/23-0005-f-larry-garrett-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-22282389a22d2058.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0005-F%20In%20re%20Larry%20Garrett%20Dismissal%20Order.pdf",
+          "sha256": "c233a9facbd7b483df160a82457c86f573fbea3c2f93c9d40060ea041cc44268",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0006-F Vincent Slater Dismissal Order",
+      "catalog_date": "2024-05-03",
+      "official_url": "https://www.bega.dc.gov/publication/24-0006-f-vincent-slater-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-9de7850426553f3b.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0006-F%20Vincent%20Slater%20Dismissal%20Order.pdf",
+          "sha256": "be8ed228e39425d5f90118c646e2e051bbbab6c152e8716ff4e1f9be138b80e4",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0003-F Anita Bonds Dismissal Order",
+      "catalog_date": "2024-03-08",
+      "official_url": "https://www.bega.dc.gov/publication/24-0003-f-anita-bonds-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-ca76b8961722e2dc.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0003-F%20Anita%20Bonds%20Dismissal%20Order.3.27.24.pdf",
+          "sha256": "94d5fe6bc64c9cc8fe62854676d211c353e2b98e54f576543e36206f42fa0136",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0005-F Anthony Merritt Dismissal Order",
+      "catalog_date": "2024-03-08",
+      "official_url": "https://www.bega.dc.gov/publication/24-0005-f-anthony-merritt-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-85e0d1bd78f1db1f.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0005-F%20Anthony%20Merritt%20Dismissal%20Order.pdf",
+          "sha256": "73c1d7a562af43dd09d4187ef73b5de5826f33813a1b043c3bf2971b275fc0f9",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#23-0006-F David Deboer Final Decision & Order",
+      "catalog_date": "2024-02-02",
+      "official_url": "https://www.bega.dc.gov/publication/23-0006-f-david-deboer-final-decision-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-191346ba86354b17.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2323-0006-F%20David%20Deboer%20Final%20Decision.pdf",
+          "sha256": "c2923e528bf6bdfbd3973ba3f791eba33a5161df9052ed315af3567a94f4bf69",
+          "pdf_pages": 9,
+          "native_text_pages_by_character_threshold": 9,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        },
+        {
+          "raw_file": "data/raw/new/history/bega/document-dbdd5b8df01002ac.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2323-0006-F%20David%20Deboer%20Final%20Order.pdf",
+          "sha256": "15e252e4b1ed6e5bbcfec439fe0c95d913a9f5890a02b3121619a72c16715287",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "19-0010-F Dawne Dorsey Dismissal Order",
+      "catalog_date": "2024-01-05",
+      "official_url": "https://www.bega.dc.gov/publication/19-0010-f-dawne-dorsey-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-eed14460ce03dbd1.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/19-0010-F%20Dawne%20Dorsey%20Dismissal%20Order.pdf",
+          "sha256": "eef7809689118c127c07669d59801d353081bb1a394cc92389ff2492b19355ec",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0058 P In re R.Owens",
+      "catalog_date": "2023-07-25",
+      "official_url": "https://www.bega.dc.gov/publication/22-0058-p-re-rowens",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-7ecbe0e77ba00b27.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/22-0058P%20R.Owens%20Minsterial%20Fine%20Order%207.25.23_Redacted.pdf",
+          "sha256": "b0c782d5adeaf46d9032de6c51bb7ebfde35bb2f98f8168debe6fda4cab93d3a",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0097 P In re S. Huffman",
+      "catalog_date": "2023-07-03",
+      "official_url": "https://www.bega.dc.gov/publication/22-0097-p-re-s-huffman",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-195b75b34d1ba073.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/S.%20Huffman%20Ministerial%20Fine%20Order.final_Redacted.pdf",
+          "sha256": "2f6ded4e5834e5ab0b559c4018cf43ecc9cc5ffad88f2a29f45397ccf2968e9d",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0072P A. Bell Ministerial Fine Order",
+      "catalog_date": "2023-06-06",
+      "official_url": "https://www.bega.dc.gov/publication/22-0072p-bell-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-058e4f064bbee5b1.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/22-0072-P%20A%20Bell%20Ministerial%20Fine%20Order.6.6.23_Redacted.pdf",
+          "sha256": "0af1989b0674651e82bced93cbfc0a577271c073998b5707875797718526da60",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0076P R. Woodland Ministerial Fine Order",
+      "catalog_date": "2023-04-28",
+      "official_url": "https://www.bega.dc.gov/publication/22-0076p-r-woodland-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-9c2154c864c6a31a.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/R.%20Woodland%20Ministerial%20Fine%20Order.final_Redacted.pdf",
+          "sha256": "38f7313acc3c36ded6f11aff8592b36a4949aaf86da2edc03cf52480c6856a31",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "K. Keane Ministerial Fine Order",
+      "catalog_date": "2023-02-13",
+      "official_url": "https://www.bega.dc.gov/publication/k-keane-ministerial-fine-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-298c4a3fc15bf0a7.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/K-Keane-Ministerial-Fine-Order_2_13_23-REDACTED.pdf",
+          "sha256": "06e845adc725fe23a6569577fcecaee3ad6553255e7ea08f310f848506ffbaf3",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "18-0008-F Johnson Dismissal Order",
+      "catalog_date": "2023-02-03",
+      "official_url": "https://www.bega.dc.gov/publication/18-0008-f-johnson-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-379d3404a859a319.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/18-0008-F-Johnson-Dismissal-Order_Redacted.pdf",
+          "sha256": "c6fe9b0d721bdc345450ed4fe129fad295993a0302061162ac2b73899a77513e",
+          "pdf_pages": 3,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "16-0019-F In re Y Brown Dismissal Order",
+      "catalog_date": "2023-02-03",
+      "official_url": "https://www.bega.dc.gov/publication/16-0019-f-re-y-brown-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-8abd598b34736b9d.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/16-0019-F-In-re-Y-Brown-dismissal-order_redacted.pdf",
+          "sha256": "50fcdd40e5ac840a7b1c7885cedcb0dea8e6c2e445d2052e005a3ebb986e12e2",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "L Moore Dismissal Order",
+      "catalog_date": "2022-02-15",
+      "official_url": "https://www.bega.dc.gov/publication/l-moore-dismissal-order",
+      "family": "bega-orders",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-0fc35a15ccc67a44.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/L%20Moore%20-%20Dismissal%20Order%20%28without%20prejudice%29.final_Redacted.pdf",
+          "sha256": "3e0db09f5665de00cf1448dbd32ed844ea251b00430a8e333212d96bb88e0173",
+          "pdf_pages": 2,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "25-0029-P D. Jackson Negotiated Disposition",
+      "catalog_date": "2025-11-07",
+      "official_url": "https://www.bega.dc.gov/publication/25-0029-p-d-jackson-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-8118fc0443bb10fd.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/25-0029-P%20D.%20Jackson%20Negotiated%20Disposition%20and%20Order.redacted.pdf",
+          "sha256": "9dbf964daecd6bcc5893cf4c43caacbc957c6f07f67b1bb3caf4687f6506a4c0",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "25-0008-F M Stinson Negotiated Disposition",
+      "catalog_date": "2025-10-03",
+      "official_url": "https://www.bega.dc.gov/publication/25-0008-f-m-stinson-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-5be7bb229b8294e4.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/25-0008-F%20-%20M%20Stinson%20Negotiated%20Disposition.pdf",
+          "sha256": "6f203bab784f09949ed6e549e265a550755f87f7774542df4c6a9cddd2221eb7",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 6,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0007-F M.Davis Negotiated Disposition",
+      "catalog_date": "2025-10-03",
+      "official_url": "https://www.bega.dc.gov/publication/24-0007-f-mdavis-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-b680697ce6ad30f8.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0007-F%20M.%20Davis%20Negotiated%20Disposition%20Redactedpdf.pdf",
+          "sha256": "144ba7c57fc377c599d750601b6fcdf3f54952954b44108fd10f03dd0b854dac",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0141-P B. Irving Negotiated Disposition",
+      "catalog_date": "2025-07-14",
+      "official_url": "https://www.bega.dc.gov/publication/24-0141-p-b-irving-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-c703f11bdb460206.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0141-Irving%20B.%20-%20Fully%20Executed_Redacted.pdf",
+          "sha256": "ba4490a5f83ddf699fcceed3d8ca65d43c2c7f3a0714c7a8ef5f958f5f292195",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "25-0070-P T. Clements Negotiated Disposition",
+      "catalog_date": "2025-07-14",
+      "official_url": "https://www.bega.dc.gov/publication/25-0070-p-t-clements-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-53cc815ca178f4bb.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/25-0070-P%20-%20T.%20Clements%20-%20Fully%20Executed_Redacted.pdf",
+          "sha256": "2ab80e7353b64a5c861ca5dc4bae73c73a99988f6342fa01f92fa1e99d82dbbc",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0070-P A. Hannah Negotiated Disposition",
+      "catalog_date": "2025-07-14",
+      "official_url": "https://www.bega.dc.gov/publication/24-0070-p-hannah-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-db52c1aa4c7bac85.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Hannah%20A%20-%20Respondent%20-%20Fully%20Executed_Redacted.pdf",
+          "sha256": "a705b00f5fedd6cf135bbe5ae78a455c443ea37b38e0eb29ff1e115a6995ceec",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0124-P N. Smith Negotiated Disposition",
+      "catalog_date": "2025-07-11",
+      "official_url": "https://www.bega.dc.gov/publication/24-0124-p-n-smith-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-beb81f8c90677624.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0124-P%20N.%20Smith%20ND%20Redacted.pdf",
+          "sha256": "dd9ce0785734bf2086ce53c49f95f5aa627af1739830b8be877b7edecc3c3e87",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0124-P A. Smith Negotiated Disposition",
+      "catalog_date": "2025-06-06",
+      "official_url": "https://www.bega.dc.gov/publication/24-0124-p-smith-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-f9d1842c51c5178b.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0124P%20A.%20Smith%20_%20Negotiated%20Disposition%20Redacted.pdf",
+          "sha256": "189bfc8c91a66ef330d9cd8e48c9ab25d04a8b57b477c64bd6ab1a2ae62be532",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [
+            3
+          ],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "25-0001-F A. Lozada Negotiated Disposition",
+      "catalog_date": "2025-06-06",
+      "official_url": "https://www.bega.dc.gov/publication/25-0001-f-lozada-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-d1509cb163e81e8a.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/A.%20Lozada%20Negotiated%20Disposition%20fully%20executed%20%28002%29_Redacted.pdf",
+          "sha256": "ecb4756198adc3ae459276e59e96b0b7289525f69d65e50cda8ebbf1fa75a907",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0064-P V Duckett Negotiated Disposition",
+      "catalog_date": "2025-03-11",
+      "official_url": "https://www.bega.dc.gov/publication/24-0064-p-v-duckett-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-b36306dd1c719315.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0064-V%20Duckett%20Negotiated%20Disposition%20Redacted.pdf",
+          "sha256": "2676136bc78e31d50255ad492ef3a604deb5088eef1211a0bed9a38252599dd2",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0009-F A. Chapman Amended Negotiated Disposition",
+      "catalog_date": "2025-01-16",
+      "official_url": "https://www.bega.dc.gov/publication/24-0009-f-chapman-amended-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-3213c5ae355844b4.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0009-F%20A.%20Chapman%20Amended%20Negotiated%20Disposition..pdf",
+          "sha256": "7f00ffd5359e7d20fc45096db120fa9bda2f56fd7816e1e87a91bba88d870a91",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0073 A. Barnes Johnson Negotiated Disposition",
+      "catalog_date": "2024-12-06",
+      "official_url": "https://www.bega.dc.gov/publication/24-0073-barnes-johnson-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-c8af60de8693cf49.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0073%20Andrea%20Barnes%20Johnson%20ND%20and%20Order%20-%20Redacted.12.4.24.pdf",
+          "sha256": "091f0b9fac2081bc842cef57030dc8b7235adc4a65a6438ccb88537071270f3f",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0086-P A. Akeredolu-Ale Negotiated Disposition",
+      "catalog_date": "2024-09-12",
+      "official_url": "https://www.bega.dc.gov/publication/24-0086-p-akeredolu-ale-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-61976ecc9e669430.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2324-0086-P%20-%20A%20Akeredolu-Ale%20Negotiated%20Disposition%20-%20fully%20signed_Redacted.pdf",
+          "sha256": "4ef7c07c7189c7f6343685bb663e0544f82beee940491a8e080480c006290bea",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0056-P C. Lian Negotiated Disposition",
+      "catalog_date": "2024-08-02",
+      "official_url": "https://www.bega.dc.gov/publication/24-0056-p-c-lian-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-e0c973516622b6ef.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2324-0056-P%20C.%20Lian%20-%208.1.24%20final.pdf",
+          "sha256": "4362d54ea529169cf07a4d27f348fd66ef31566e711ffdf4df7126e84282edc6",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 3,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 3,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0057-P N. Tourinho Negotiated Disposition",
+      "catalog_date": "2024-08-02",
+      "official_url": "https://www.bega.dc.gov/publication/24-0057-p-n-tourinho-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-df593b118aaf0005.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0057P%20In%20Re%20N.%20Tourinho%20Redacted.pdf",
+          "sha256": "75fb5a509340bdab291275aafd8d239978c12807b7f63eb81ed56ae1b2031a99",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [
+            3,
+            4,
+            5
+          ],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0051-P Y. Fields Negotiated Disposition",
+      "catalog_date": "2024-06-13",
+      "official_url": "https://www.bega.dc.gov/publication/24-0051-p-y-fields-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-66e3ab1c306e0bfb.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Negotiated%20Disposition%20-%20Y.Fields%20-%2024-0051-P%20-%20Redacted.pdf",
+          "sha256": "1663181e8bf6b1c1cedcd72c2254e28f2ee4ab9b9368a9406e6f636cf16c2640",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [
+            5
+          ],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0050-P U. Ogbue Negotiated Disposition",
+      "catalog_date": "2024-05-02",
+      "official_url": "https://www.bega.dc.gov/publication/24-0050-p-u-ogbue-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-523816cbb4fd3810.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2324-0050-P%20-%20U%20Ogbue%20-%20Negotiated%20Disposition%20-%20redacted%20final_0.pdf",
+          "sha256": "96410fd54d31282ec283a1eb6c710e3be658baed684b5d2f5e10c6fd1d4b4325",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 3,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 3,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0039-P M.Scott Negotiated Disposition",
+      "catalog_date": "2024-04-08",
+      "official_url": "https://www.bega.dc.gov/publication/24-0039-p-mscott-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-4053ae6265e1d4a1.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0039-P%20Negotiated%20Disposition%20-%20M.%20Scott.executed_Redacted_0.pdf",
+          "sha256": "3c0e10bfe11bc5f7623b419eb3fd781950703e169768a730ead54661d22dcf23",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0045-P J. Scott Negotiated Disposition",
+      "catalog_date": "2024-04-08",
+      "official_url": "https://www.bega.dc.gov/publication/24-0045-p-j-scott-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-2a0a4fac6ccccd54.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/24-0045P%20Negotiated%20Disposition%20-%20J.%20Scott.executed_Redacted.pdf",
+          "sha256": "ad6fb684999cf8169fde3198c988f19ee83fa24d4437b52d9f5b043b2e187ab8",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0100-P L. Graves Negotiated Disposition",
+      "catalog_date": "2024-04-04",
+      "official_url": "https://www.bega.dc.gov/publication/23-0100-p-l-graves-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-651ad0b9bc77a0b9.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0100p%20L.%20Graves.NEGOTIATED%20DISPOSITION.executed%204.4.24_Redacted.pdf",
+          "sha256": "3111fab6f2bc5662e6e3af9cdf42027967bd1e7d20fb570bb4874e5dd2656c55",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 6,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 6,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0019-P Re: M. Briggs Negotiated Disposition",
+      "catalog_date": "2024-03-12",
+      "official_url": "https://www.bega.dc.gov/publication/24-0019-p-re-m-briggs-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-668a751b11602f2e.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2324-0019-%20P%20-%20M.%20Briggs%20Negotiated%20Disposition.3.7.24.executed_Redacted.pdf",
+          "sha256": "5104063d34c889d0aa5350e29836875a20c478f6770e34a5da342e0995849c5d",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "24-0004-P Re: L. Palmer Negotiated Disposition",
+      "catalog_date": "2024-03-12",
+      "official_url": "https://www.bega.dc.gov/publication/24-0004-p-re-l-palmer-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-9e584ff5b8aa7419.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Negotiated%20Disposition%20-%2024-0004-%20P%20-%20L.%20Palmer.executed_Redacted.pdf",
+          "sha256": "e64e77739ed46cc2223ea47ed55ef25ba56b8ba0a34e2a386e06718bd2be62ae",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0102P In re C. Mischel - Negotiated Disposition",
+      "catalog_date": "2024-01-17",
+      "official_url": "https://www.bega.dc.gov/publication/23-0102p-re-c-mischel-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-cb5edceb9afa649c.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-102P-In-re-C.pdf",
+          "sha256": "80a5512af82e05b2a8ac4008ecac89d7512ea73bad2611041eb75348b8679881",
+          "pdf_pages": 3,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 3,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 3,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0091-P In re C. Garris - Negotiated Disposition",
+      "catalog_date": "2024-01-12",
+      "official_url": "https://www.bega.dc.gov/publication/23-0091-p-re-c-garris-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-2a74e79dea1c691f.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/In%20Re%20C.%20Garris.pdf",
+          "sha256": "84bb840b35555cd125ee5805e58b18706e1697e16a79d51fff359fdbd19e7623",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0092-P Re: C.Mclaughlin Negotiated Disposition",
+      "catalog_date": "2023-11-06",
+      "official_url": "https://www.bega.dc.gov/publication/23-0092-p-re-cmclaughlin-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-0c173a22f26d257f.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/Fully%20Executed%20-%20Negotiated%20Disposition%20-%2023-0092-%20P%20-%20C.%20Mclaughlin%20-%2011.2.23_Redacted.pdf",
+          "sha256": "31567e12b3a7f2dca3d18caa987388f505273d35ce482f40c9e49f71ef8eced2",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0075-P re R.Broadnax - Negotiated Disposition and Order",
+      "catalog_date": "2023-10-06",
+      "official_url": "https://www.bega.dc.gov/publication/23-0075-p-re-rbroadnax-negotiated-disposition-and-order",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-fefc4334e87aff2d.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0075-P%20R%20Broadnax%20-%20Negotiated%20Disposition%20and%20Order_Redacted.pdf",
+          "sha256": "c95a91d336dd11433860a6f41de0202c4ed67a16ed46f206881c43edbe0685b2",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0074-P In re D Neal - Negotiated Disposition Redacted",
+      "catalog_date": "2023-09-21",
+      "official_url": "https://www.bega.dc.gov/publication/23-0074-p-re-d-neal-negotiated-disposition-redacted",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-9478d9ff58621759.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0074P%20D%20Neal%20Negotiated%20Disposition.executed_Redacted.pdf",
+          "sha256": "25a9684fb7ffedc865829663b7ae3a62fff39348dfe0ddd2556524a77059efa0",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0102-P In re H. Muhammad",
+      "catalog_date": "2023-07-13",
+      "official_url": "https://www.bega.dc.gov/publication/22-0102-p-re-h-muhammad",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-dd31e2a8a0e43a30.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0102-P%20-%20H%20Muhammad%20-%20Negotiated%20Disposition%20-%20signed_Redacted.pdf",
+          "sha256": "920f9d171651e5665a57f4d388d1bca3c137787ad8e65d038158c87f54bd1725",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0029-P In re L. Samuels",
+      "catalog_date": "2023-06-08",
+      "official_url": "https://www.bega.dc.gov/publication/23-0029-p-re-l-samuels",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-73af2c5ac279db75.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/L%20Samuels%20-ND%20-%2023-0029-P%205.12.23-executed_Redacted.pdf",
+          "sha256": "26c82fe3b133e5f87333d5efde20d359121388ec06a02936a27afc05fb4f0c5e",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0046-P In re B. Smith",
+      "catalog_date": "2023-06-08",
+      "official_url": "https://www.bega.dc.gov/publication/23-0046-p-re-b-smith",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-5692ed30ef73e07c.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0046P%20In%20re%20B%20Smith%20Negotiated%20Disposition%20and%20Order_Redacted.pdf",
+          "sha256": "aa3daa7819213c96afe603c1493705b8c19c72be10267155511c24fbcb1b1c22",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 3,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 3,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0007P K. Barnes Negotiated Disposition",
+      "catalog_date": "2023-05-04",
+      "official_url": "https://www.bega.dc.gov/publication/23-0007p-k-barnes-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-efba4ea52813f40b.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0007P%20In%20re%20K.%20Barnes%20-%20Negotiated%20Disposition.signed_Redacted.pdf",
+          "sha256": "14bf6cfc405229ac2b9a50c412e1ba74903562f7aa810b3899518e38641797a4",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [
+            5
+          ],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0100-P K Boodlal Negotiated Disposition",
+      "catalog_date": "2023-04-06",
+      "official_url": "https://www.bega.dc.gov/publication/22-0100-p-k-boodlal-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-62c4c3e0cb58fbb6.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/22-0100-P-K_Boodlal_Neg_Disposition_signed_Redacted.pdf",
+          "sha256": "78399e5d9d6b575478d42a2dc880a7ee81474c785aa9755f06f0002f763fab3b",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "23-0012-P C. Troxler Negotiated Disposition",
+      "catalog_date": "2023-03-03",
+      "official_url": "https://www.bega.dc.gov/publication/23-0012-p-c-troxler-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-5cca560e6bf01c03.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf",
+          "sha256": "d272025830d9527eac79b575a7e5651ec72b1a414c176aaa52f00387390efc96",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0078 J. Smith Negotiated Disposition",
+      "catalog_date": "2023-01-05",
+      "official_url": "https://www.bega.dc.gov/publication/22-0078-j-smith-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-0c6a68ae2a9cd9e6.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/22-0078P-J.%20Smith_Negotiated-Disposition-final-Redacted.pdf",
+          "sha256": "5f059cc33efe9b4398cba7742c7dbfa85a45a7951c1ec6468e525d7f1bc8f241",
+          "pdf_pages": 7,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 2,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 2,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#22-0013-P - K Dobson - Negotiated Disposition",
+      "catalog_date": "2022-10-12",
+      "official_url": "https://www.bega.dc.gov/publication/22-0013-p-k-dobson-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-035036c682ee15ac.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0013-P%20-%20K%20Dobson%20-%20Negotiated%20Disposition_signed_Redacted.pdf",
+          "sha256": "200350244736c411d5aa5c93732b82db246eb0862e7179e29b4238937e099127",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "21-0077P- C. Thornton Negotiated Disposition",
+      "catalog_date": "2022-09-08",
+      "official_url": "https://www.bega.dc.gov/publication/21-0077p-c-thornton-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-b7e0c3c0cfc24be2.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/21-0077P-%20C%20Thornton%20Negotiated%20Disposition%20and%20Order.Executed_Redacted-min.pdf",
+          "sha256": "ca15521ff7605a66202de8d629de015fddeae380fc434a534fdc9ec4c98dbf28",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 3,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 3,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "22-0040P In re Yeolman Owens Ministerial Fine Order",
+      "catalog_date": "2022-07-29",
+      "official_url": "https://www.bega.dc.gov/publication/22-0040p-re-yeolman-owens-ministerial-fine-order",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-30d2139e0df64895.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/22-0040-P%20Yeolman%20Owens%20Amended%20Ministerial%20Fine%20Order.final_Redacted.pdf",
+          "sha256": "d67e898d5720942a52f63b24d25ce17768f54b4446734b595dc1ff6e2c7d472d",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 5,
+          "pages_needing_ocr_by_heuristics": 0,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 0,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "19-0011F In re J. Sumner Negotiated Disposition",
+      "catalog_date": "2022-07-14",
+      "official_url": "https://www.bega.dc.gov/publication/19-0011f-re-j-sumner-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-809a92624824162c.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/19-0011F%20In%20re%20J.%20Sumner%20Negotiated%20Disposition%20%28002%29_Redacted%20signed.pdf",
+          "sha256": "5011af3d0a6a47e84bdb8e8e346bb5fe595f1c727573da8d776e29d9a0adb162",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#22-0044-F S Diallo Negotiated Dispostion",
+      "catalog_date": "2022-06-07",
+      "official_url": "https://www.bega.dc.gov/publication/22-0044-f-s-diallo-negotiated-dispostion",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-4b7ec53ee512e75f.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0044-F%20-%20S%20Diallo%20-%20Negotiated%20Disposition%20with%20Order%20signed%20and%20redacted.pdf",
+          "sha256": "583f496b68e27a555989ff8f3dc039d5eeef01e010595f3004ab8ebe3089481e",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 3,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 3,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#21-0046-P C Witt Negotiated Disposition",
+      "catalog_date": "2022-04-12",
+      "official_url": "https://www.bega.dc.gov/publication/21-0046-p-c-witt-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-2179ec2d9d81cdd4.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/21-0046-P%20-%20C%20Witt%20ND%20-%20SIGNED%20REDACTED.pdf",
+          "sha256": "cce171952f64b7577d91c463133429096dbeb5065d7c5c79169e025235254dbd",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 0,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#22-0002-F \u2013 N. Albert Negotiated Disposition",
+      "catalog_date": "2022-03-04",
+      "official_url": "https://www.bega.dc.gov/publication/22-0002-f-%E2%80%93-n-albert-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-875a71ecae75dce0.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2322-0002-F%20-%20N%20Albert%20-%20Negotiated%20Disposition.pdf",
+          "sha256": "e9c3ccfd8a1ad519c25d9e546e686842f4d1f084add80c299b19f8827739c425",
+          "pdf_pages": 6,
+          "native_text_pages_by_character_threshold": 2,
+          "pages_needing_ocr_by_heuristics": 5,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 5,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "#21-0076 \u2013 P J. Nelson Negotiated Disposition",
+      "catalog_date": "2022-03-04",
+      "official_url": "https://www.bega.dc.gov/publication/21-0076-%E2%80%93-p-j-nelson-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-e83249436aab208e.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/%2321-0076-P%20J%20Nelson%20-%20Negotiated%20Disposition.pdf",
+          "sha256": "63098ce910f8d97a18cebc3bdc8706babcfd693d76529a24db86a4317bcf1df9",
+          "pdf_pages": 5,
+          "native_text_pages_by_character_threshold": 3,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [
+            4
+          ],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "20-0003-F H. Iida Negotiated Disposition",
+      "catalog_date": "2022-02-04",
+      "official_url": "https://www.bega.dc.gov/publication/20-0003-f-h-iida-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-a6765d2d80d7bdab.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/In%20re%20H.%20Iida%20Negotiated%20Disposition.%20final_Redacted.pdf",
+          "sha256": "a1cf7e0d8fbcf8a5b27fa660c391be5e60a7d1e87ef95a7dd90b7458e764df7a",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 4,
+          "pages_needing_ocr_by_heuristics": 1,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 1,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    },
+    {
+      "title": "T. Brooks Negotiated Disposition",
+      "catalog_date": "2022-01-10",
+      "official_url": "https://www.bega.dc.gov/publication/t-brooks-negotiated-disposition",
+      "family": "bega-dispositions",
+      "documents": [
+        {
+          "raw_file": "data/raw/new/history/bega/document-6c8176770094996e.pdf",
+          "source_url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/21-0070-P%20T.%20Brooks%20Negotiated%20Disposition%20-%20signed_Redacted%20%281%29.pdf",
+          "sha256": "a8026934a957aed712752d1e650d44b7f6cce8de2aa8005d51f4a205b1a8e1fe",
+          "pdf_pages": 4,
+          "native_text_pages_by_character_threshold": 1,
+          "pages_needing_ocr_by_heuristics": 4,
+          "garbled_native_candidates": [],
+          "ocr_pages_available": 4,
+          "pending_pdf_pages": [],
+          "status": "Heuristic OCR queue complete; not manual review"
+        }
+      ],
+      "attachment_errors": []
+    }
+  ],
+  "review_status": "Machine acquisition/text coverage only; no manual review asserted.",
+  "updated_at": "2026-12-18T20:08:47.018415-05:00",
+  "limitations": [
+    "The 66 selected catalog entries include 68 distinct PDF hashes and are not necessarily 66 distinct underlying enforcement cases.",
+    "Scope is catalog-dated 2022\u201325 dispositions and final/dismissal/ministerial orders in acquired BEGA publication families; 22 procedural notice/scheduling/service records are excluded.",
+    "Six quarterly reports and three advisory opinions selected by FINAL filenames in the initial broad queue are excluded from these final case counts.",
+    "Heuristic OCR queue completion does not prove flawless extraction, accessibility or manual substantive review. Blank OCR output may represent a blank page or recognition failure.",
+    "Report/settlement dates inside documents can differ from catalog dates.",
+    "No raw complaint spreadsheets, support-recipient names or individual financial-disclosure records are reproduced."
+  ],
+  "reproduce": [
+    ".venv-ocr/bin/python scripts/dc_history_bega_priority.py --inventory-only",
+    "python3 scripts/dc_history_bega_coverage.py"
+  ]
+}

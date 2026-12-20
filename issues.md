@@ -25,7 +25,7 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 
 ## Purchase cards near $5,000, 2026-12-19
 - Charges from $4,900 to $4,999.99 are 5.0 times the $4,000–$4,799.99 average. Heaping at a limit is expected when buyers spend up to approved amounts; it does not establish splitting.
-- ABC Technical Solution: 639 DCPS card charges, $1.71m, in 2022–2025; 123 same-day groups above $5,000 with each charge at or below it. The public layer has no cardholder or school, so these may be separate schools. No invoice, approval or audit finding has been located.
+- ABC Technical Solution: 639 DCPS card rows (629 charges, $1,729,433, and 10 refunds, −$20,515; $1.71m net) in 2022–2025; 123 same-day groups above $5,000 with each charge at or below it. The public layer has no cardholder or school, so these may be separate schools. No invoice, approval or audit finding has been located.
 - Bayne and MDM Office Systems have no card rows under those names. Their PASS order groups remain unresolved.
 - maps2.dcgis.dc.gov was unreachable from the sandbox shell; statistics were captured in a browser and transcribed. Rerun `--fetch` on a machine with direct access to confirm.
 
@@ -34,3 +34,35 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - SAMU First Response: four monthly migrant-services contracts at $992,874.51 each (January–April 2024), all paid in full; 19 fiscal-2024 orders, $13.5m, under 17 contract entries; 12 orders, $6.3m, citing CW119312. The only Council record found is the September 2023 emergency act for CW103879. Contracts and procurement determinations not read. Unresolved.
 - LIMS document search found 101 of 188 contract numbers; 87 not found. The search cannot read every filed scan, and the purchase-order contract field is typed by hand. A missing match is not a finding.
 - LIMS PDF downloads returned 406; the 2023 act text is the excerpt returned by the search API.
+
+## Purchase orders at or just under $100,000, 2026-12-19
+- 633 orders at exactly $100,000 (inside the small-purchase limit), 315 from $99,000 to $99,999.99, 61 in the $1,000 above. 506 of the 633 cite a contract number; a round cap under an existing contract is the ordinary explanation.
+- The contract field is typed by hand. A cited number was not checked against contract records.
+- Open leads, not findings: the state education office and CitySchools Collaborative (two $99,900 training orders on consecutive days, no contract named, both paid). The 911 office and APCO pair fits 13 seats at $7,690 each; that is our reading of the payments.
+- Not checked: quotations, sole-source findings, requisitions, and the other four repeat groups beyond payments.
+
+## Year-end order timing, 2026-12-19
+- Revised orders carry their revision date, and 77.6% of final-14-day dollars are revisions (77.5% before the order-date correction of 2026-12-20). Any "placed at year end" count must use first orders. The citywide September dollar shares (13.9%, 15.8%, 14.9%) mix both.
+- Fire and EMS, General Services and the Chief Technology Officer tie within 0.2 points and none is steady across years. Do not describe any agency as a consistent year-end buyer.
+- 31 of 323 General Services year-end orders have no payment under their own number, against 6 of 323 other orders (326 and 326 before the order-date correction). A lead that needs receiving records, not a finding.
+- Fire and EMS PO713764 ("URGENT FY24 YEAR END", $84,408) has no payment; the same amount was paid under PO721366 on 20 February 2025. Whether one replaced the other is unknown. Delivery dates are not public.
+
+## Independent review, 2026-12-20
+Every investigation was rechecked; card and purchase-order figures were rerun by code against the live city layers for the first time. Open items:
+- Order dates: FIXED 2026-12-20. The layer's timestamps carry the Eastern offset twice (four or five hours late). scripts/dc_dates.py corrects them; the $100,000, $1 million, year-end, card-limit and case-study pages and the order detectors use it, and order queries now start and end at 05:00 on the published clock (local midnight). No orders fall in the early hours of 1 January 2022 to 2026, so detector inputs and population counts are unchanged. Year-end inputs were corrected from 125 boundary orders and 461 early-hour focus orders read again from the layer (data/evidence/dc-year-end/date-fix.json). Not regenerated, because their raw downloads are not in the repository: the four-year screen, the exclusion screen, the same-day history clusters and the purchases page. Their scripts now use the helper; rerun them from the raw downloads before relying on their dates.
+- SAMU First Response: the city's contract list has 38 contracts. CW119312 is a one-month $677,000 contract, not a $6.3m one. CW113915 ($5,956,700.52, February 2024 to January 2025) is cited by no order and has no Council record found; whether it was used is unknown.
+- $1 million check should be rebuilt on contracts (amount and period from the contract list, summed per vendor per 12 months). The order's contract field is unreliable.
+- ABC Technical Solution: the 25 October 2023 same-day group (nine charges, $28,783) was followed by three refunds totalling $11,236.56 within 14 days. Same-day groups should net refunds before counting.
+- Card charges at $4,900 to $4,999.99 were already 2.8 times the baseline in 2009–2013, when the limit was $2,500. 450 charges are exactly $5,000.00 and are outside the pile-up count.
+- Card outliers page: the identical-charges table shows a chosen five of 125 groups, not the top five.
+- Detector queries must tolerate doubled spaces in the layer's agency and merchant text (this hid Youth Rehabilitation's 18 near-limit charges and half the gift-card total) and the 1,000-row cap on grouped results.
+- dc.html names Formost Advanced Creations as a possible match to an Inspector General finding that names no supplier. The amounts match ($9,110 + $9,828 = $18,938); the finding gives no order numbers. Owner to decide whether the name stays.
+- Federal page: ten orders to two Thermo Fisher affiliates are counted under other suppliers.
+- Loan page: only five of eight cross-lender groups have amounts within 3%; one non-profit group is 41% of the dollar total. Consider a title that does not name one borrower.
+- V630 Cas: single near-limit entries in 1902, 1919 and 1929 pass the same filter and were not examined; a Gaia neighbour 25 arcseconds away was not the injected contaminant.
+- River oxygen: summer 2024 supplies 45 of 87 low days and is the year both field checks disagreed with the sensor.
+- Kepler K07833.01: the phase 0.594 feature is noise (280 of 400 other periods give a dip at least as strong). The headline figure and the homepage card still show white-noise errors (±27 ppm; about ±40 is realistic) and the 0.15/0.17 arcsecond centroid errors (0.26/0.18 by leaving out one quarter). The image needs regenerating from the FITS files. The 173-day signal itself has no empirical false-alarm rate yet. The Pan-STARRS imaging test was not rerun.
+- Shredded page: our own solver's held-out score is 10/93; 27/38, 23/26 and 19/22 are the published Liang and Li solver with its authors' per-page settings. Papyrus join tests have no usable false-match rate.
+- analyze.py rewrites docs/manifest.json from local files only, dropping Kepler entries on a fresh clone.
+- Not rechecked for lack of raw data in the cloud checkout: dc.html's 34,742-order screen, plate-image and long-term oxygen pipelines, papyrus measurements, the Liang and Li scores, school archive OCR, and about a dozen DC follow-up files (housing trust fund, homeless services, child welfare letter contracts, teacher cards and others).
+- Pre-merge review, not fixed: revision bands use '%-V1_', which misses V20 and later; "under $5,000" and "at or under" are used for the same test in places; card_outliers figures and dc-review cards are typed but match their data; browser captures lack exact search URLs; dc_vendors year groups use the server's year, not the corrected order date (four-year totals are unaffected); four http:// links in dc-history-library.json; dc.html names a person from a Justice Department plea (on main before this PR); the dc-oah title is not a question.

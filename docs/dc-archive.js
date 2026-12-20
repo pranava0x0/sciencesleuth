@@ -11,7 +11,7 @@ function render(){
  el('archive-count').textContent=`${number(filtered.length)} matching entries`;
  const root=el('archive-rows');root.replaceChildren();
  for(const r of filtered.slice(page*size,(page+1)*size)){
-  const article=node('article',undefined,'archive-record'),date=node('div',`${r.invalid_date?'Date needs checking':r.date||'Undated'} · ${officeName(r.publisher)}`,'archive-date'),body=node('div'),title=node('h3');title.append(link(r.title,r.official_url));body.append(title);
+  const article=node('article',undefined,'archive-record'),date=node('div',`${r.invalid_date?'Date needs checking':r.date?'Listed '+r.date:'Undated'} · ${officeName(r.publisher)}`,'archive-date'),body=node('div'),title=node('h3');title.append(link(r.title,r.official_url));body.append(title);
   const docs=r.documents||[],status=node('p');
   if(docs.length){status.append(link(`Open ${(docs[0].format||'pdf').toUpperCase()}`,docs[0].url));if(docs[0].pages)status.append(document.createTextNode(` · ${number(docs[0].pages)} pages`));}
   else status.textContent='PDF not retrieved';
@@ -38,7 +38,7 @@ Promise.all(['data/dc-history-library.json','data/dc-bega-history-library.json',
  screenMap=new Map(screen.reports.map(r=>[r.official_url,r]));
  for(const [key,label]of Object.entries(screen.category_labels)){const option=node('option',label.replace(/ language$/,''));option.value=key;el('archive-topic').append(option);}
  el('archive-screen-note').textContent=`${number(screen.counts.catalog_records_with_flags)} entries have topic matches. Open “Text matches” for pages; wording may be a rule, allegation or finding.`;
- reports=[...data.reports,...ethics.reports].sort((a,b)=>(b.date||'').localeCompare(a.date||''));const c=data.counts;el('archive-coverage').textContent=`${number(reports.length)} audit, ethics and advisory entries from OIG, DC Auditor and BEGA.`;
+ reports=[...data.reports,...ethics.reports].sort((a,b)=>(b.date||'').localeCompare(a.date||''));const c=data.counts;el('archive-coverage').textContent=`${number(reports.length)} audit, ethics and advisory entries from OIG, DC Auditor and BEGA. Dates are when each office listed the item, which can differ by days or more from the date on the document.`;
  for(const y of [...new Set(reports.map(r=>r.year).filter(Boolean))].sort((a,b)=>b-a)){const option=node('option',String(y));option.value=String(y);el('archive-year').append(option);}
  const distinct=new Map();for(const r of reports)for(const d of r.documents||[])if(d.pages)distinct.set(d.sha256,d);const pages=[...distinct.values()].reduce((n,d)=>n+d.pages,0),pending=[...distinct.values()].reduce((n,d)=>n+(d.low_native_text_pages_remaining||0),0);
  el('archive-method').textContent=`${number(c.catalog_entries)} OIG/Auditor entries and ${number(ethics.counts.catalog_entries)} BEGA entries. ${number(c.catalog_entries_without_downloaded_documents)} lack downloaded documents; ${number(c.catalog_entries_with_document_gaps)} have an attachment gap. ${number(distinct.size)} distinct PDFs contain ${number(pages)} pages; ${number(pending)} low-text pages remain; scans with printed headers may also need OCR.`;

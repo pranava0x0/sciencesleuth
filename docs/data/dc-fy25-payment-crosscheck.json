@@ -1,0 +1,212 @@
+{
+  "updated_at": "2026-12-18T20:47:17.761119-05:00",
+  "timezone": "America/New_York",
+  "title": "FY2025 payments: Auditor recipient totals and selected portal crosschecks",
+  "case_provenance": {
+    "status": "Our new source and scope check; no misconduct finding.",
+    "what_changed": "The Auditor\u2019s FY2025 cleared-payment recipient totals add an annual benchmark beyond the partial OCP portal records."
+  },
+  "fiscal_period": {
+    "start": "2024-10-01",
+    "end_inclusive": "2025-09-30"
+  },
+  "acronyms": {
+    "ODCA": "Office of the District of Columbia Auditor",
+    "OCP": "Office of Contracting and Procurement",
+    "OCFO": "Office of the Chief Financial Officer",
+    "DIFS": "District Integrated Financial System"
+  },
+  "sources": [
+    {
+      "id": "odca-dashboard",
+      "url": "https://dcauditor.org/data-dashboard/23303/",
+      "raw_file": "data/raw/new/history/pcard-context/odca-payment-dashboard.html",
+      "sha256": "2d3029e3fb6476950f397745ec68ee60ad1975c3e217181dc6319bbb8b2bcd27",
+      "published_date": "2026-11-24"
+    },
+    {
+      "id": "odca-download",
+      "url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+      "raw_file": "data/raw/new/history/pcard-context/odca-fy25-payment-dashboard.csv",
+      "sha256": "0938a8988d33ef00cf697e0e7f3eff67843b848151156c74050c54ea92140b7f"
+    },
+    {
+      "id": "ocp-partial-snapshot",
+      "url": "https://contracts.ocp.dc.gov/",
+      "raw_file": "data/raw/new/history/streetcar-payments-by-contract.json",
+      "sha256": "95a44c17bfe3f119cedc98a583af992fde9fbbce5fe7f0f360db1303c4a62090",
+      "rows": 889324
+    }
+  ],
+  "coverage": {
+    "download_rows": 3160,
+    "named_recipient_rows": 3159,
+    "aggregate_rows": 1,
+    "source_stated_recipient_entities": 10629,
+    "source_stated_under100k_entities": 7316,
+    "unreconciled_entity_count_difference": 154,
+    "download_sum_whole_dollars": 15286569220,
+    "published_total_dollars": 15286569180,
+    "sum_difference_dollars": 40,
+    "count_qualification": "The source states 10,629 entities and 7,316 aggregated below $100,000. The download separately names 3,159 recipients, leaving 154 entities unreconciled at the presentation-count level. This does not establish missing dollars or misconduct.",
+    "amount_qualification": "The downloaded whole-dollar amounts sum $40 above the published total. Whole-dollar rounding is a possible explanation; unrounded underlying data have not been recovered.",
+    "original_header": [
+      "",
+      "",
+      "",
+      "Rank by Total Received along Supplier",
+      "Supplier Total Cleared (LOD)"
+    ],
+    "parser_note": "Use positional csv.reader. Three blank headers cause DictReader to overwrite names."
+  },
+  "recipient_comparisons": [
+    {
+      "id": "mvs",
+      "odca_recipient_as_published": "MVS INC",
+      "ocp_vendor_exact_match": "MVS INC",
+      "odca_fy25_cleared_total_whole_dollars": 35395170,
+      "ocp_payment_date_fy25_source_rows": 273,
+      "ocp_distinct_vendor_voucher_keys": 273,
+      "ocp_repeated_vendor_voucher_groups": 0,
+      "ocp_repeated_response_id_groups": 0,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_selected_voucher_record_sum": 35230092.3,
+      "odca_whole_dollar_total_minus_ocp_record_sum": 165077.7,
+      "ocp_sum_status": "Each selected vendor/voucher key appears once in the FY25 payment-date subset. This is a partial portal-record sum, not a verified cleared total."
+    },
+    {
+      "id": "bayne",
+      "odca_recipient_as_published": "BAYNE LLC",
+      "ocp_vendor_exact_match": "BAYNE LLC",
+      "odca_fy25_cleared_total_whole_dollars": 3174807,
+      "ocp_payment_date_fy25_source_rows": 85,
+      "ocp_distinct_vendor_voucher_keys": 83,
+      "ocp_repeated_vendor_voucher_groups": 2,
+      "ocp_repeated_response_id_groups": 2,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_sum_status": "Annual portal total withheld: repeated vendor/voucher keys have different check/payment-date fields. No automatic deduplication or received-money conclusion.",
+      "duplicate_field_types": [
+        "paymentAmount",
+        "paymentDate",
+        "paymentNumber"
+      ]
+    },
+    {
+      "id": "bobb",
+      "odca_recipient_as_published": "THE ROBERT BOBB GROUP LLC",
+      "ocp_vendor_exact_match": "THE ROBERT BOBB GROUP LLC",
+      "odca_fy25_cleared_total_whole_dollars": 265063,
+      "ocp_payment_date_fy25_source_rows": 16,
+      "ocp_distinct_vendor_voucher_keys": 16,
+      "ocp_repeated_vendor_voucher_groups": 0,
+      "ocp_repeated_response_id_groups": 0,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_selected_voucher_record_sum": 265062.69,
+      "odca_whole_dollar_total_minus_ocp_record_sum": 0.31,
+      "ocp_sum_status": "Each selected vendor/voucher key appears once in the FY25 payment-date subset. This is a partial portal-record sum, not a verified cleared total."
+    },
+    {
+      "id": "stockbridge",
+      "odca_recipient_as_published": "STOCKBRIDGE CONSULTING LLC",
+      "ocp_vendor_exact_match": "STOCKBRIDGE CONSULTING LLC",
+      "odca_fy25_cleared_total_whole_dollars": 1626459,
+      "ocp_payment_date_fy25_source_rows": 111,
+      "ocp_distinct_vendor_voucher_keys": 92,
+      "ocp_repeated_vendor_voucher_groups": 19,
+      "ocp_repeated_response_id_groups": 19,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_sum_status": "Annual portal total withheld: repeated vendor/voucher keys have different check/payment-date fields. No automatic deduplication or received-money conclusion.",
+      "duplicate_field_types": [
+        "paymentAmount",
+        "paymentDate",
+        "paymentNumber"
+      ]
+    },
+    {
+      "id": "hdr",
+      "odca_recipient_as_published": "HDR ENGINEERING INC.",
+      "ocp_vendor_exact_match": "HDR ENGINEERING INC.",
+      "odca_fy25_cleared_total_whole_dollars": 701319,
+      "ocp_payment_date_fy25_source_rows": 25,
+      "ocp_distinct_vendor_voucher_keys": 25,
+      "ocp_repeated_vendor_voucher_groups": 0,
+      "ocp_repeated_response_id_groups": 0,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_selected_voucher_record_sum": 691066.42,
+      "odca_whole_dollar_total_minus_ocp_record_sum": 10252.58,
+      "ocp_sum_status": "Each selected vendor/voucher key appears once in the FY25 payment-date subset. This is a partial portal-record sum, not a verified cleared total."
+    },
+    {
+      "id": "turner",
+      "odca_recipient_as_published": "Turner Construction Company",
+      "ocp_vendor_exact_match": "TURNER CONSTRUCTION COMPANY",
+      "odca_fy25_cleared_total_whole_dollars": 2076540,
+      "ocp_payment_date_fy25_source_rows": 20,
+      "ocp_distinct_vendor_voucher_keys": 20,
+      "ocp_repeated_vendor_voucher_groups": 0,
+      "ocp_repeated_response_id_groups": 0,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_selected_voucher_record_sum": 2076539.79,
+      "odca_whole_dollar_total_minus_ocp_record_sum": 0.21,
+      "ocp_sum_status": "Each selected vendor/voucher key appears once in the FY25 payment-date subset. This is a partial portal-record sum, not a verified cleared total."
+    },
+    {
+      "id": "whiting-turner",
+      "odca_recipient_as_published": "WHITING-TURNER CONTRACTING CO",
+      "ocp_vendor_exact_match": "WHITING-TURNER CONTRACTING CO",
+      "odca_fy25_cleared_total_whole_dollars": 16408573,
+      "ocp_payment_date_fy25_source_rows": 13,
+      "ocp_distinct_vendor_voucher_keys": 13,
+      "ocp_repeated_vendor_voucher_groups": 0,
+      "ocp_repeated_response_id_groups": 0,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_selected_voucher_record_sum": 16408572.65,
+      "odca_whole_dollar_total_minus_ocp_record_sum": 0.35,
+      "ocp_sum_status": "Each selected vendor/voucher key appears once in the FY25 payment-date subset. This is a partial portal-record sum, not a verified cleared total."
+    },
+    {
+      "id": "mcn",
+      "odca_recipient_as_published": "MCN BUILD  INC.",
+      "ocp_vendor_exact_match": "MCN BUILD  INC.",
+      "odca_fy25_cleared_total_whole_dollars": 127187957,
+      "ocp_payment_date_fy25_source_rows": 97,
+      "ocp_distinct_vendor_voucher_keys": 97,
+      "ocp_repeated_vendor_voucher_groups": 0,
+      "ocp_repeated_response_id_groups": 0,
+      "name_join": "Explicit exact source-name correspondence. Turner Construction and Whiting-Turner remain separate companies; no substring aggregation.",
+      "ocp_selected_voucher_record_sum": 127187957.17,
+      "odca_whole_dollar_total_minus_ocp_record_sum": -0.17,
+      "ocp_sum_status": "Each selected vendor/voucher key appears once in the FY25 payment-date subset. This is a partial portal-record sum, not a verified cleared total."
+    }
+  ],
+  "not_separately_identified": [
+    {
+      "search": "TPM",
+      "result": "No literal TPM recipient name in the named export of recipients receiving at least $100,000; aliases and aggregated smaller recipients prevent a zero-payment inference."
+    },
+    {
+      "search": "MOTIR",
+      "result": "No literal MOTIR recipient name in the named export of recipients receiving at least $100,000; aliases and aggregated smaller recipients prevent a zero-payment inference."
+    }
+  ],
+  "methods": [
+    "ODCA uses cleared amounts from DIFS report R079, validated against invoice totals. The underlying 307,409 lines and 141,865 payment numbers are described by ODCA but are not part of this downloaded recipient-total CSV.",
+    "The OCP subset uses the portal\u2019s displayed paymentDate, inclusive October 1, 2024 through September 30, 2025. A payment issue/display date and a bank-cleared date can differ.",
+    "The portal exposes invoice/voucher amounts and whole-check payment amounts. Selected sums use voucherAmount. Repeated check amounts must not be summed once per invoice.",
+    "Bayne has 2 repeated vendor/voucher groups; Stockbridge has 19. Their fields differ, so annual received-payment totals are not derived by deleting duplicate IDs or counting each voucher once.",
+    "No annual vendor total is assigned to a particular school, contract, project, historical audit, alleged violation, repayment or recovered balance.",
+    "These are gross government payment totals, not vendor profit, public loss, or proof of an undisclosed relationship.",
+    "The dashboard excludes payroll and taxpayer refunds and excludes approximately $1.9 million of employee reimbursements/advances. It includes certain payroll-related withholdings, taxes and contributions.",
+    "Recipient names are preserved as published; spelling, legal-entity and aggregation ambiguities remain. Smaller recipients are not individually visible in this export."
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "ODCA FY2025 payment dashboard download, read directly from the published CSV",
+      "url": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+      "confirms": "All eight recipient totals above match the published file exactly. Ranks in the file: MCN Build 15, MVS 57, Whiting-Turner 145, Bayne 550, Turner 734, Stockbridge 853, HDR 1,384, Robert Bobb Group 2,166.",
+      "adds": "Three suppliers from the purchase-card review also appear: ABC Technical Solutions Inc $6,578,158 (rank 316), Metropolitan Office Products $2,813,236 (rank 588) and Precision Capital Partners, LLC $1,405,007 (rank 934).",
+      "limits": "These are payments cleared to the named supplier. Purchase-card charges are settled with the card issuer, so card totals for the same supplier should not be added to or netted against these figures."
+    }
+  ]
+}

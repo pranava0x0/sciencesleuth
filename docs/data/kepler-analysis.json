@@ -45,6 +45,10 @@
       0.5426107204314249
     ]
   },
+  "jackknife_std_arcsec": [
+    0.25860073794611627,
+    0.18441788506575546
+  ],
   "bootstrap_note": "300 circular residual block resamples, 5 cadences per block; conditional on the polynomial and PRF models. Does not include calibration systematics.",
   "delta_chi2_onstar": 7.154253055532763,
   "quarters": [

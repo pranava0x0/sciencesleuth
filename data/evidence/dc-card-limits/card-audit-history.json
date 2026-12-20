@@ -14,6 +14,15 @@
    "relevance": "Documented precedent: same-day, same-vendor charges that together exceed the limit were the pattern auditors found at DCPS."
   },
   {
+   "id": "dca-2005-followup",
+   "date": "2005-02-28",
+   "publisher": "DC Auditor (follow-up)",
+   "title": "Implementation status of Auditor recommendations, Committee on Finance and Revenue agencies",
+   "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf",
+   "finding": "OCP wrote on 31 January 2005 that it retrieved all DCPS purchase cards and closed the accounts in July 2003. DCPS wrote on 10 February 2005 that its interim superintendent at the time of the 2003 audit decided not to act on the recommendations, including recovery of the money.",
+   "relevance": "The earlier DCPS card program was shut down; recovery of the split purchases was not pursued. The research file docs/data/dc-dcps-card-splitting-history.json has the full case."
+  },
+  {
    "id": "oig-fy2023-ml",
    "date": "2024",
    "publisher": "OIG (independent auditor's management letter)",
@@ -48,6 +57,18 @@
    "url": "https://dccouncil.gov/wp-content/uploads/2026/02/OCP-FY25-26-Performance-Oversight-Pre-Hearing-Questions.pdf",
    "finding": "Lists a fiscal 2026 DC Auditor audit of OCP's purchase card program as ongoing (page 15).",
    "relevance": "A current audit of the citywide card program; whether it covers DCPS cards is not stated."
+  }
+ ],
+ "policy_history": [
+  {
+   "id": "cfsa-2010-pcard-policy",
+   "date": "2010-05-04",
+   "publisher": "Child and Family Services Agency",
+   "title": "General Administrative Policy: Purchase Card",
+   "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/GAP%20-%20Purchase%20Card%20%28final%29%28H%29_1.pdf",
+   "limit_then": "Single purchase limit 'typically $2,500' (Procedure F); Attachment B: 'Single Purchase Limit of: $2,500'. The Chief Procurement Officer may set other limits (Procedure B).",
+   "splitting": "Defines splitting as intentionally breaking up a known requirement to stay under a threshold and makes avoiding it a cardholder and approver duty.",
+   "capture": "Read through a web reader on 2026-12-19."
   }
  ]
 }

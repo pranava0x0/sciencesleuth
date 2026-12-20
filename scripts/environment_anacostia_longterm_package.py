@@ -26,7 +26,7 @@ bundle=dict(
    day='All 24 hourly oxygen bins must be available; temperature and discharge each need at least 18 hourly bins.',
    event='At least two consecutive hourly medians strictly below 5 mg/L within one civil calendar day. This does not require every instantaneous reading to stay below 5 for two full hours.',
    simulated_observation='Median of readings from 12:00 through 12:59 local civil time; all study dates use EDT (UTC−4). A miss means this median is at least 5 mg/L on an event day.',
-   threshold='5 mg/L is a descriptive analysis threshold, not a finding of a regulatory violation.',
+   threshold='5 mg/L is used as a descriptive analysis threshold. It equals Maryland’s general dissolved-oxygen criterion (not less than 5 mg/L at any time, COMAR 26.08.02.03-3A(2)); this analysis is not a compliance assessment or a finding of a violation.',
    uncertainty='Resample whole years within each interval, 10,000 replicates. The 100–100% early empirical bootstrap interval is degenerate because every observed event was missed; it is not certainty about future monitoring.',
    gate='At least 20 event days in at least three years in each interval; both intervals pass. No temperature/flow stratum reaches the separate preset ten-event minimum in both intervals.'),
  validation=dict(independent_grouping='Python standard-library grouping/median independently reproduced all primary counts.',
@@ -44,7 +44,9 @@ bundle=dict(
   'The simulated hourly observation is not an actual grab sample. Native longest continuous below-threshold runs are shorter than two hours on 15 of the 107 selected days.',
   'The official daily minimum uses an empirically reconciled fixed-EST, inclusive-endpoint window; the primary monitoring calculation intentionally uses civil EDT days and noon.',
   'Thresholds 4 and 6 mg/L and equal 15-minute subsampling were specified after the primary results as descriptive validation checks.',
-  'These are multiple representations of the same USGS sensor record, not independent instruments.'
+  'These are multiple representations of the same USGS sensor record, not independent instruments.',
+  'Three summers supply 83 of the 87 later-period event days: 2019 (22), 2023 (16) and 2024 (45). Five of the nine later summers had zero or one.',
+  'Summer 2024 supplies 45 of the 87 later-period event days. Both summer 2024 field checks differed from the simultaneous sensor reading by 1 mg/L or more (4 June: field median 9.1, sensor 7.7; 31 July: field median 7.7, sensor 8.7), and 4 June 2024 is itself an event day. See riverdale-field-profiles.json.'
  ],
  novelty=dict(prior_work='Kevin Mei, Diurnal variations in urban stream chemistry, University of Maryland GEOL394 thesis, April 26, 2018, already describes diel oxygen behavior at this station.',
    source='https://www.geol.umd.edu/undergraduate/paper/mei.pdf',

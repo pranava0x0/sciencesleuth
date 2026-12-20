@@ -1,0 +1,18 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-20",
+ "capture": "Live server-side statistics fetched by scripts/dc_card_limits.py --fetch.",
+ "query_id": "abc_dcps_sign",
+ "rows": [
+  {
+   "kind": "refund",
+   "count": 10,
+   "total": -20515.32
+  },
+  {
+   "kind": "charge",
+   "count": 629,
+   "total": 1729433.1
+  }
+ ]
+}

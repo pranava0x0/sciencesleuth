@@ -9,6 +9,17 @@
   ],
   "correct_best_neighbors": 0,
   "total_testable_neighbors": 27,
+  "chance_expected_correct": 1.0,
+  "true_neighbor_median_rank": 20.0,
+  "posthoc_edge_inset_check": {
+    "note": "Correct neighbours when the three compared columns start this many pixels inside each cut edge. Rerun after the result was known; not a replacement score.",
+    "correct_by_inset_pixels": {
+      "0": 0,
+      "1": 0,
+      "2": 9,
+      "3": 2
+    }
+  },
   "withheld_ids": [
     5,
     12,
@@ -253,5 +264,5 @@
     "unshred-scanned.jpg": "f6492b7b6daa56caf9da41c17cda273918fd687e373f8b73f4307669743062e1",
     "unshred-scanned1.jpg": "73124b97ae3521012c657cabf13b5f454c90d982242207920174a4506eefd262"
   },
-  "limits": "One public benchmark page, not recovered criminal evidence. Threshold .4 is a registration selection, not calibrated confidence. The baseline failed on all tested neighbors. Cropping, residual skew and lost edge pixels can contribute; this does not evaluate the source author\u2019s algorithm. No text has been invented to fill gaps."
+  "limits": "One public benchmark page, not recovered criminal evidence. Threshold .4 is a registration selection, not calibrated confidence. The baseline failed on all tested neighbors, and ranked the expected neighbor worse than a random pick would on average, which points to the compared edge columns holding little page content. The expected order comes from this registration, not from an answer key supplied with the scans. Cropping, residual skew and lost edge pixels can contribute; this does not evaluate the source author\u2019s algorithm. No text has been invented to fill gaps."
 }

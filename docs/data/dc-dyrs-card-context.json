@@ -189,5 +189,14 @@
     "Distinct public OBJECTIDs remain distinct rows, even when visible fields repeat. No deduplication by repeated dollar value.",
     "The quoted agency statement is attributed; the signed authorization has not been located. Transaction amounts are not losses.",
     "The two PDF manifestations repeat the same underlying agency table and are not independent corroborating witnesses."
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "DC purchase card transactions layer, queried live by OBJECTID",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=OBJECTID+IN+(580499,580500,580501,580502,582166,582167)&outFields=OBJECTID,VENDOR_NAME,AGENCY,TRANSACTION_DATE,TRANSACTION_AMOUNT,MCC_DESCRIPTION&orderByFields=OBJECTID&returnGeometry=false&f=pjson",
+      "confirms": "The four electrical-service rows (three at $2,500 and one at $1,074.50, 30 September 2024) and the two equipment-rental rows ($3,031.89 and the -$373.89 credit, 7 October 2024) are in the layer as described, all under DYRS.",
+      "not_rechecked": "The OCP attachment cited for the October 29, 2025 policy change (LIMS hearing attachment 150FE589-4E5E-4EB6-9B52-6764F4F6742B, page 252) downloads rather than opening in this browser, so its wording was not reread here."
+    }
   ]
 }

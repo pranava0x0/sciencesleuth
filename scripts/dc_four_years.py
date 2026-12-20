@@ -5,8 +5,12 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from decimal import Decimal
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from dc_dates import order_day  # noqa: E402  (order timestamps carry the Eastern offset twice)
 ROOT=Path(__file__).resolve().parents[1];RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
-def day(r):return datetime.fromtimestamp(r['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).strftime('%Y-%m-%d')
+def day(r):return order_day(r['ORDEREDDATE'])
 def amount(rs):return str(sum(Decimal(str(r['POTOTAL'])) for r in rs).quantize(Decimal('.01')))
 def valid_contract(s):return (s or '').strip().upper() not in ['', 'N/A','NA','NONE','NO','PO','PO ISSUE','NOT APPLICABLE']
 def main():

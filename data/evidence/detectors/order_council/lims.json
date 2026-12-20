@@ -1,0 +1,303 @@
+{
+ "query": "order_council/lims",
+ "url": "https://lims.dccouncil.gov/searchresult/documentSearch=true&searchString=%22<contract>%22",
+ "retrieved": "2026-12-20",
+ "capture": "Searched in a browser on 2026-12-20: each contract number in quotes, with document text included. Titles and figures copied from the result list; VEIC records come from the VEIC case study. Reclassified on 2026-12-20 after review: three term notes relied on the date of an order's latest revision, which is not its award date.",
+ "fields": [
+  "contract",
+  "kind",
+  "records",
+  "note",
+  "by_order",
+  "order_notes"
+ ],
+ "rows": [
+  [
+   "DCHBX-2020-C-0002",
+   "each_step",
+   [
+    [
+     "CA23-0364",
+     "2019-12-13",
+     "Base year, not to exceed $7,000,000"
+    ],
+    [
+     "CA23-0623",
+     "2020-07-08",
+     "Option year one"
+    ],
+    [
+     "CA24-0177",
+     "2021-06-28",
+     "Option period October 2021 to September 2022, maximum $10,800,000"
+    ],
+    [
+     "CA24-0551",
+     "2022-06-10",
+     "Option year three"
+    ],
+    [
+     "CA25-0258",
+     "2023-06-12",
+     "Modification M072, option year four, not to exceed $8,500,000, October 2023 to September 2024"
+    ]
+   ],
+   "Option years through September 2024 were filed.",
+   {
+    "PO701471-V10": "term_unclear"
+   },
+   {
+    "PO701471-V10": "The latest revision is dated 27 September 2024, the last week of option year four; no filing for an option year from October 2024 was found. A revised order shows its revision date, so this does not show work outside the filed term."
+   }
+  ],
+  [
+   "DCKA-2018-C-0006",
+   "none_found",
+   [],
+   "No filing names this number; see the Fort Myer case study.",
+   {},
+   {}
+  ],
+  [
+   "CW82657",
+   "each_step",
+   [
+    [
+     "CA23-0633",
+     "2020-07-15",
+     "Base contract, not to exceed $13,000,000"
+    ],
+    [
+     "CA24-0144",
+     "2021-06-02",
+     "Option year one, July 2021 to July 2022"
+    ],
+    [
+     "CA24-0586",
+     "2022-06-28",
+     "Option year two"
+    ],
+    [
+     "CA25-0245",
+     "2023-06-05",
+     "Option year three"
+    ],
+    [
+     "CA25-0811",
+     "2024-06-07",
+     "Option year four, 27 July 2024 to 26 July 2025"
+    ],
+    [
+     "CA26-0281",
+     "2025-06-24",
+     "Successor contract CW126113, approved"
+    ]
+   ],
+   "Each option year was filed.",
+   {
+    "PO717492-V10": "term_unclear"
+   },
+   {
+    "PO717492-V10": "The latest revision is dated 10 November 2025, after option year four ended on 26 July 2025; the successor contract has its own number. A revised order shows its revision date, so the original order may fall inside the filed term."
+   }
+  ],
+  [
+   "DCPL-2016-C-0005",
+   "term_unclear",
+   [
+    [
+     "B21-0477",
+     "2015-11-09",
+     "Emergency act approving the multiyear MLK Library construction-manager contract through 31 December 2019"
+    ],
+    [
+     "PR21-0420",
+     "2015-11-09",
+     "Emergency declaration"
+    ],
+    [
+     "CA22-0157",
+     "2017-06-02",
+     "Proposed contract filing"
+    ]
+   ],
+   "The approved term ran through 2019. The order is a seventh version whose latest revision is dated January 2022; a revised order shows its revision date, so the original order may fall inside the term. No later filing names the number.",
+   {},
+   {}
+  ],
+  [
+   "DCOEE-2016-C-0002",
+   "each_step",
+   [
+    [
+     "PR22-0175",
+     "2017",
+     "Base contract approved with a $95 million ceiling"
+    ],
+    [
+     "PR24-0325",
+     "2021",
+     "Modification 14 and payments up to $240 million, October 2021 to September 2026"
+    ]
+   ],
+   "See the Sustainable Energy Utility case study.",
+   {},
+   {}
+  ],
+  [
+   "JA-FSA-PR-001-21/22",
+   "not_a_contract",
+   [],
+   "No filing found; the number looks like a provider agreement or grant, which the contract-approval rule may not cover.",
+   {},
+   {}
+  ],
+  [
+   "DCKA-2017-C-0755",
+   "none_found",
+   [],
+   "No filing names this number.",
+   {},
+   {}
+  ],
+  [
+   "DCAM-22-CS-RFP-0026",
+   "after_the_fact",
+   [
+    [
+     "CA25-0604",
+     "2024-02-12",
+     "Definitive contract $11,471,875, including a $990,000 letter contract"
+    ],
+    [
+     "B26-0034",
+     "2025-01-08",
+     "Emergency act approving Modifications 1 to 6 and paying up to $13,693,879.06 for goods and services received and to be received"
+    ]
+   ],
+   "Six modifications were approved after the fact.",
+   {},
+   {}
+  ],
+  [
+   "DCAM-21-CS-IFB-0001",
+   "after_the_fact",
+   [
+    [
+     "CA24-0127",
+     "2021-05-19",
+     "Proposed contract filing"
+    ],
+    [
+     "B24-0828",
+     "2022-05-31",
+     "Emergency act approving Modifications 1, 2 and 6, raising the contract from $9,976,624.90 to $11,378,319.55 and paying for services received and to be received"
+    ]
+   ],
+   "Three modifications were approved after the fact.",
+   {},
+   {}
+  ],
+  [
+   "DCKA-2022-C-0069",
+   "filed_amount_exceeded",
+   [
+    [
+     "CA25-0219",
+     "2023-05-25",
+     "Proposed contract $9,597,662.40"
+    ],
+    [
+     "CA25-0299",
+     "2023-06-29",
+     "Same contract"
+    ],
+    [
+     "CA25-0567",
+     "2023-12-20",
+     "Same contract, $9,597,662.40"
+    ]
+   ],
+   "The order, $9,750,505.61, is $152,843.21 (1.6%) above the amount filed, and no modification filing was found. Whether an increase of this size needed its own filing was not checked.",
+   {},
+   {}
+  ],
+  [
+   "DCRL-2023-F-0071",
+   "each_step",
+   [
+    [
+     "CA25-0462",
+     "2023-10-17",
+     "Definitive contract, not to exceed $12,901,260"
+    ],
+    [
+     "CA25-0740",
+     "2024-05-24",
+     "Option year one, $11,856,800"
+    ],
+    [
+     "CA26-0079",
+     "2025-02-28",
+     "Option year one raised by $3,688,350 to $16,543,430"
+    ],
+    [
+     "CA26-0196",
+     "2025-05-23",
+     "Contract summary"
+    ],
+    [
+     "CA26-0584",
+     "2026-01-23",
+     "Option year two raised by $2,999,385 to $9,322,940"
+    ],
+    [
+     "CA26-0753",
+     "2026-05-20",
+     "Option year three, $1,329,625"
+    ]
+   ],
+   "Each option and increase was filed.",
+   {},
+   {}
+  ],
+  [
+   "CW84178",
+   "none_found",
+   [
+    [
+     "IG25-0023",
+     "2023-04-06",
+     "Inspector general report: DOES did not enforce section C.5.2 of this contract"
+    ],
+    [
+     "RC24-0015",
+     "2021-02-08",
+     "FY21 acquisition plan lists $2,324,285.56 for call-center staff under this existing contract"
+    ]
+   ],
+   "No approval filing; the number appears only in an inspector general report and an acquisition plan.",
+   {},
+   {}
+  ],
+  [
+   "CW125486",
+   "after_the_fact",
+   [
+    [
+     "B26-0378",
+     "2025-09-26",
+     "Emergency act approving this emergency ticket-processing contract and paying for goods and services received and to be received"
+    ],
+    [
+     "CA26-0433",
+     "2025-10-01",
+     "Successor contract CW124879; says the emergency contract expires 16 October 2025"
+    ]
+   ],
+   "Approved after the fact. The FY2025 management letter also found DMV executed an emergency ticket-processing contract before Council approval.",
+   {},
+   {}
+  ]
+ ]
+}

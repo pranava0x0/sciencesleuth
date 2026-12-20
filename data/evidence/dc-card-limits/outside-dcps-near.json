@@ -1,0 +1,162 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Two server-side statistics responses read in a browser on 2026-12-19 and transcribed: seller-agency pairs outside DCPS with at least 7 positive charges from $4,900 to $4,999.99 in 2022-2025, then all positive charges for those pairs split by band. Rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "outside_dcps_near",
+ "rows": [
+  {
+   "merchant": "IN *ALL ABOUT SHOW GRO",
+   "agency": "Office of the Mayor",
+   "near": false,
+   "count": 11,
+   "total": 37423.0
+  },
+  {
+   "merchant": "AMERICAN HEART SHOPCPR",
+   "agency": "Fire & Emergency Medical Services",
+   "near": false,
+   "count": 14,
+   "total": 42178.15
+  },
+  {
+   "merchant": "SENODA INC",
+   "agency": "Unknown New Agency",
+   "near": false,
+   "count": 163,
+   "total": 314487.87
+  },
+  {
+   "merchant": "SENODA INC",
+   "agency": "Office of the State Superintendent of Education",
+   "near": true,
+   "count": 9,
+   "total": 44726.05
+  },
+  {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "agency": "District Department of Transportation",
+   "near": false,
+   "count": 9,
+   "total": 32106.37
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Office of the Mayor",
+   "near": true,
+   "count": 11,
+   "total": 54669.5
+  },
+  {
+   "merchant": "DYNAMIC ADVERTISING",
+   "agency": "Department of Parks & Recreation",
+   "near": true,
+   "count": 7,
+   "total": 34787.27
+  },
+  {
+   "merchant": "SENODA INC",
+   "agency": "Office of the State Superintendent of Education",
+   "near": false,
+   "count": 97,
+   "total": 179139.9
+  },
+  {
+   "merchant": "BOUND TREE MEDICAL LLC",
+   "agency": "Fire & Emergency Medical Services",
+   "near": false,
+   "count": 80,
+   "total": 188367.27
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Department of Parks & Recreation",
+   "near": false,
+   "count": 472,
+   "total": 603210.31
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Department of Parks & Recreation",
+   "near": true,
+   "count": 19,
+   "total": 94396.32
+  },
+  {
+   "merchant": "JTM SOLUTIONS",
+   "agency": "Department of Parks & Recreation",
+   "near": false,
+   "count": 41,
+   "total": 90153.93
+  },
+  {
+   "merchant": "IN *ALL ABOUT SHOW GRO",
+   "agency": "Office of the Mayor",
+   "near": true,
+   "count": 7,
+   "total": 34915.0
+  },
+  {
+   "merchant": "AMERICAN HEART SHOPCPR",
+   "agency": "Fire & Emergency Medical Services",
+   "near": true,
+   "count": 7,
+   "total": 34859.71
+  },
+  {
+   "merchant": "SENODA INC",
+   "agency": "Unknown New Agency",
+   "near": true,
+   "count": 7,
+   "total": 34797.36
+  },
+  {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "agency": "District Department of Transportation",
+   "near": true,
+   "count": 9,
+   "total": 44775.99
+  },
+  {
+   "merchant": "ULINE",
+   "agency": "Fire & Emergency Medical Services",
+   "near": false,
+   "count": 104,
+   "total": 199518.47
+  },
+  {
+   "merchant": "ULINE",
+   "agency": "Fire & Emergency Medical Services",
+   "near": true,
+   "count": 13,
+   "total": 64497.34
+  },
+  {
+   "merchant": "BOUND TREE MEDICAL LLC",
+   "agency": "Fire & Emergency Medical Services",
+   "near": true,
+   "count": 25,
+   "total": 124049.21
+  },
+  {
+   "merchant": "JTM SOLUTIONS",
+   "agency": "Department of Parks & Recreation",
+   "near": true,
+   "count": 7,
+   "total": 34828.06
+  },
+  {
+   "merchant": "DYNAMIC ADVERTISING",
+   "agency": "Department of Parks & Recreation",
+   "near": false,
+   "count": 18,
+   "total": 71808.7
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Office of the Mayor",
+   "near": false,
+   "count": 134,
+   "total": 197508.32
+  }
+ ]
+}

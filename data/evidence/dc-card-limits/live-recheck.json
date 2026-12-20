@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-20",
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "capture": "scripts/dc_card_limits.py --fetch was run in a scratch copy of the repository against the live layers on 2026-12-20 and its output compared with the files saved here on 2026-12-19. The card layer held 651,612 rows; its newest edit was dated 2026-12-02 and its newest transaction 2026-11-30.",
+ "result": "Every count and total in the files the script fetches matched. Differences were limited to doubled spaces in names (the agency 'Department of  Youth Rehabilitation Services', some merchant categories and two supplier names). The page text built from the live pull differed from the frozen build only in the date checked.",
+ "hand_captures_requeried": [
+  "monthly-counts.json (all months and low months)",
+  "fy25-transaction-count.json (28,554 rows, $25,244,400.82)",
+  "limit-history.json (by year and by month)",
+  "repeat-agencies.json (five agencies)",
+  "outside-dcps-2500.json (bands, top agencies, 54 same-day groups)",
+  "boundtree-fems-same-day.json (five groups)",
+  "abc-po-near10k-agencies.json"
+ ],
+ "corrections": [
+  "repeat-agencies.json said Youth Rehabilitation Services had no charges from $4,000 to $4,999.99; it has 18 near and 60 base (youth-rehabilitation-near.json).",
+  "The page said the records change around 29 October 2025; charges above $5,000 outside DCPS rise from December 2025 (limit-shift-months.json).",
+  "The page dated the earlier limit change to around October 2014; charges from $2,500.01 to $5,000 rise from the first week of September 2014 (64 in August, 194 in September)."
+ ],
+ "checks_added": [
+  "bins-wide.json: the same pile-up test at $2,900-$2,999.99 (0.5) and $3,900-$3,999.99 (0.9)",
+  "abc-dcps-sign.json: 629 positive charges and 10 refunds in the 639 DCPS rows"
+ ],
+ "date_handling": "Transaction dates from 2022 on come back as midnight UTC; DATE and TIMESTAMP literals in a where clause match that same calendar day (20 rows on Saturday 4 January 2025 by either form)."
+}
