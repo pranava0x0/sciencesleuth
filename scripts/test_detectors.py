@@ -94,6 +94,20 @@ class Synthetic(unittest.TestCase):
         self.assertEqual([r['agency'] for r in out], ['OCA', 'DGS'])
         self.assertEqual(groups, [['OCA', 'ORE']])
 
+    def test_partial_run_keeps_latest(self):
+        import tempfile, json as _j
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            (out / 'latest.json').write_text(_j.dumps({'run_date': '2000-01-01', 'folder': 'detectors/2000-01-01/'}))
+            old = run_detectors.OUT
+            run_detectors.OUT = out
+            try:
+                run_detectors.main(['--only', 'card_splits', '--date', '2099-01-01'])
+            finally:
+                run_detectors.OUT = old
+            self.assertEqual(_j.loads((out / 'latest.json').read_text())['run_date'], '2000-01-01')
+            self.assertTrue((out / '2099-01-01' / 'card_splits.json').exists())
+
     def test_vendor_share_uses_all_buckets(self):
         raw = frozen(['agency', 'bucket', 'n', 't'], [['A', 'k', 1, 60.0], ['A', 'nc', 1, 20.0], ['A', 'none', 1, 20.0]])
         pairs = frozen(['agency', 'supplier', 'n', 't'], [['A', 'S', 1, 80.0]])
