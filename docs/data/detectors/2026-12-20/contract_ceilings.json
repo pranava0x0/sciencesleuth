@@ -1,0 +1,314 @@
+{
+ "name": "contract_ceilings",
+ "category": "Contract amounts just under the $1 million Council line",
+ "question": "How many contracts in the city\u2019s list are set just under $1 million, and which amounts repeat?",
+ "run_date": "2026-12-20",
+ "params": {
+  "bin": 50000,
+  "fit_range": [
+   300000,
+   2000000
+  ],
+  "window": [
+   900000,
+   1000000
+  ],
+  "degree": 3,
+  "placebo_windows": [
+   [
+    600000,
+    700000
+   ],
+   [
+    1200000,
+    1300000
+   ],
+   [
+    1500000,
+    1600000
+   ]
+  ],
+  "repeat_min": 10,
+  "exclude_fit": [
+   [
+    900000,
+    1050000
+   ]
+  ]
+ },
+ "inputs": {
+  "contracts": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_contract_list_fetch.py.",
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "1,281 of 6,743 contract records are from $900,000 up to $1 million, 11.6 times the 111 a smooth curve predicts; 1,077 of them sit at 6 repeated amounts, led by $950,000 (659). 596 are standing agreements that agencies order against.",
+  "records": 6743,
+  "near_line": 1281,
+  "bunching": {
+   "window": [
+    900000,
+    1000000
+   ],
+   "seen": 1281,
+   "expected": 110.6,
+   "ratio": 11.6
+  },
+  "placebos": [
+   {
+    "window": [
+     600000,
+     700000
+    ],
+    "seen": 158,
+    "expected": 241.0,
+    "ratio": 0.7
+   },
+   {
+    "window": [
+     1200000,
+     1300000
+    ],
+    "seen": 32,
+    "expected": 41.8,
+    "ratio": 0.8
+   },
+   {
+    "window": [
+     1500000,
+     1600000
+    ],
+    "seen": 31,
+    "expected": 8.6,
+    "ratio": 3.6
+   }
+  ],
+  "repeated_amounts": [
+   {
+    "amount": 950000.0,
+    "records": 659,
+    "contracts": 338,
+    "vendors": 242,
+    "standing_agreements": 436,
+    "top_agencies": [
+     [
+      "Agency not given",
+      262
+     ],
+     [
+      "Contracting and Procurement (OCP)",
+      234
+     ],
+     [
+      "Behavioral Health (DBH)",
+      56
+     ]
+    ],
+    "example_titles": [
+     "DHS-FSA Temporary Staffing Services",
+     "FY22 DCSS OFFICE SUPPLIES",
+     "FY23 DCSS INFORMATION TECHNOLOGY EQUIPMENT AND SOFTWARE"
+    ]
+   },
+   {
+    "amount": 900000.0,
+    "records": 233,
+    "contracts": 131,
+    "vendors": 106,
+    "standing_agreements": 158,
+    "top_agencies": [
+     [
+      "Contracting and Procurement (OCP)",
+      111
+     ],
+     [
+      "Agency not given",
+      80
+     ],
+     [
+      "Office on Aging (OA)",
+      8
+     ]
+    ],
+    "example_titles": [
+     "FY25 DCSS MARKETING MEDIA AND PUBLIC INFORMATION",
+     "Engineering & Logistics Services - Engineering Project Management Constraction Management Consulting, LLC",
+     "FY23 DCSS MARKETING, MEDIA AND PUBLIC INFORMATION"
+    ]
+   },
+   {
+    "amount": 990000.0,
+    "records": 140,
+    "contracts": 71,
+    "vendors": 61,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "State Superintendent of Education (OSSE)",
+      54
+     ],
+     [
+      "Deputy Mayor for Planning and Economic Development (DMPED)",
+      48
+     ],
+     [
+      "Special Education Transportation (SET)",
+      25
+     ]
+    ],
+    "example_titles": [
+     "HCA - Nurse Staffing Services (Sage Business Services LLC)",
+     "HCA - Nurse Staffing Services (School Health Partners LLC)",
+     "Alternative Student Transporation Services"
+    ]
+   },
+   {
+    "amount": 999999.0,
+    "records": 19,
+    "contracts": 18,
+    "vendors": 15,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "Human Services (DHS)",
+      15
+     ],
+     [
+      "Transportation (DDOT)",
+      2
+     ],
+     [
+      "Department Of Buildings (DOB)",
+      2
+     ]
+    ],
+    "example_titles": [
+     "DOB - Translation Services",
+     "EMERGENCY- Meals for Migrants",
+     "EMERGENCY-Hotel Linen- Migrant - The Family Laundromat"
+    ]
+   },
+   {
+    "amount": 975000.0,
+    "records": 13,
+    "contracts": 7,
+    "vendors": 7,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "Cable Television, Film, Music and Entertainment (OFTE)",
+      8
+     ],
+     [
+      "Transportation (DDOT)",
+      4
+     ],
+     [
+      "Deputy Mayor for Planning and Economic Development (DMPED)",
+      1
+     ]
+    ],
+    "example_titles": [
+     "Project Oversight and Permit Submittal Review for DCCR and Mega Projects",
+     "Production Staffing",
+     "Administrative Staffing Services"
+    ]
+   },
+   {
+    "amount": 995000.0,
+    "records": 13,
+    "contracts": 12,
+    "vendors": 12,
+    "standing_agreements": 0,
+    "top_agencies": [
+     [
+      "Health (DOH)",
+      4
+     ],
+     [
+      "Metropolitan Police Department (MPD)",
+      2
+     ],
+     [
+      "Employment Services (DOES)",
+      1
+     ]
+    ],
+    "example_titles": [
+     "MPD Mark43 SaaS RMS licenses, maintenance and support services",
+     "FY22 - UI Benefits Modernization Advisory & Assistance",
+     "DC Housing Authority Consulting Services - Phase II"
+    ]
+   }
+  ],
+  "exactly_at_line": 158,
+  "just_over": 51,
+  "not_standing_agreements": 685,
+  "flags": [
+   {
+    "agency": "Human Services (DHS)",
+    "records": 95
+   },
+   {
+    "agency": "Behavioral Health (DBH)",
+    "records": 83
+   },
+   {
+    "agency": "Contracting and Procurement (OCP)",
+    "records": 78
+   },
+   {
+    "agency": "State Superintendent of Education (OSSE)",
+    "records": 75
+   },
+   {
+    "agency": "Deputy Mayor for Planning and Economic Development (DMPED)",
+    "records": 55
+   },
+   {
+    "agency": "Health (DOH)",
+    "records": 48
+   },
+   {
+    "agency": "Special Education Transportation (SET)",
+    "records": 34
+   },
+   {
+    "agency": "Agency not given",
+    "records": 27
+   },
+   {
+    "agency": "Public Works (DPW)",
+    "records": 27
+   },
+   {
+    "agency": "Transportation (DDOT)",
+    "records": 24
+   }
+  ],
+  "rule": "The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded (D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it and whether work was divided to stay under it, which D.C. Code 2-352.02 forbids.",
+  "sources": [
+   {
+    "label": "D.C. Code 1-204.51",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+   },
+   {
+    "label": "D.C. Code 2-352.02",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02"
+   },
+   {
+    "label": "City contract list",
+    "url": "https://contracts.ocp.dc.gov/contracts/search"
+   }
+  ],
+  "limits": [
+   "A listed amount is a ceiling or award value, not money spent.",
+   "Each option year is its own record, so one contract can appear up to five times.",
+   "The curve is a cubic fitted to $50,000 bins from $300,000 to $2 million, leaving out $900,000 to $1.05 million. Other round amounts also attract contracts, which the placebo windows show.",
+   "The list is the procurement office\u2019s; agencies that buy for themselves are mostly not in it."
+  ]
+ }
+}
