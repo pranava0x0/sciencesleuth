@@ -228,3 +228,31 @@ publication. No merge is authorized by this checkpoint.
 - Order layer facts found here: its id field is OBJECT_ID (OBJECTID errors 400); 1,911 orders in 2022-2025 have a zero total (left out); `AGENCY_ACRONYM <> ''` in a where clause returns nothing, so the universe uses `IS NOT NULL`.
 - Year-end and approval-line categories stay with `dc_year_end.py`, `dc_100k_line.py` and `dc_million_line.py`.
 - Open: run `--fetch` from a machine that can reach maps2.dcgis.dc.gov to confirm each saved input matches the code's query; first versions of heavily revised orders need a records request.
+
+## Threshold checks and next states (20 Dec 2026)
+
+Notes from the session that built the $1 million, $100,000 and fiscal-year-end pages. Nothing here is a finding of wrongdoing.
+
+**Done and where it is**
+- `dc-million-line.html` is on `main` (merged with PR 1). `dc-100k-line.html` and `dc-year-end.html` were pushed to the PR 1 branch after it merged and are carried in this branch only; they are not live.
+- Each check has one build script, frozen inputs under `data/evidence/<name>/` and a test file: `scripts/dc_million_line.py`, `scripts/dc_100k_line.py`, `scripts/dc_year_end.py`. A `--freeze` run needs the raw purchase-order download; set `SLEUTH_RAW` to the folder that holds `dc-all-2022.json` to `dc-all-2025.json`.
+
+**Things learned that change later work**
+- Revised orders (numbers ending `-Vn`) show their revision date. 77.5% of the dollars dated in the last 14 days of the fiscal year are revisions, so timing counts must use first orders.
+- The Council search (LIMS) returns near matches: a search for CW115321 returns CW110321. Count a record only when its title or returned text holds the exact number.
+- The payment search by order number returns the same voucher number on more than one payment date for eight of the 215 near-$1 million orders. Per-order paid totals were left off that page for this reason; SAMU's vouchers are unique and are shown.
+- LIMS PDF downloads return HTTP 406 to scripts. Act text on the $1 million page is the excerpt returned by the search.
+- The purchase-order contract field is typed by hand ("TBD", "CW11932", "SMALL PURCHASE"). A cited number is not proof of a competed contract.
+
+**Open leads, each needing records not yet read**
+- SAMU First Response: why January to April 2024 were four separate contracts at $992,874.51, and whether any Council filing covers CW119312 ($6.3m across 12 orders).
+- State education office and CitySchools Collaborative: two $99,900 training orders on consecutive days in September 2024, no contract named. Quotations or a sole-source finding would settle it.
+- General Services: 31 of 326 year-end first orders show no payment under their own number, against 6 of 326 other orders. Needs receiving records.
+- Fire and EMS PO713764 ("URGENT FY24 YEAR END", $84,408): no payment; the same amount was paid under PO721366 in February 2025. Unknown whether one replaced the other.
+- Not looked into: the 142 arts-services orders placed in the final 14 days; four of the six repeat groups on the $100,000 page.
+
+**Not started: the same threshold method in three states**
+Planned as one page each, same file pattern, a null result is acceptable and should be published as one.
+- Virginia, `va-purchase-limits`: eVA purchase orders from data.virginia.gov, 2022–2025, summed to order level. Thresholds to verify in Va. Code § 2.2-4303 G and the Agency Procurement and Surplus Property Manual before measuring (single-quote and small-purchase limits, with their effective dates). Use the procurement-type and contract fields to separate orders against existing contracts.
+- Maryland, `md-board-line`: contracts just under the $200,000 Board of Public Works approval level and the $50,000 small-procurement limit. Candidate sources: opendata.maryland.gov, eMMA public awards, Board agendas. Verify both thresholds and their dates in COMAR 21.05.07 and the Board's advisories.
+- Washington, `wa-sole-source`: the agency contract reports that the Department of Enterprise Services publishes on data.wa.gov under RCW 39.26.210. Two measures: amounts just under the direct-buy limit, and each agency's share of sole-source and emergency contracts, including repeat sole-source awards to one vendor. Verify the limits in the department's policies first.
