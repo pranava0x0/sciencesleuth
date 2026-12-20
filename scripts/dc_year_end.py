@@ -286,6 +286,23 @@ def focus_block(rows, ag):
                 no_payment=[dict(po=r['po'], date=r['date'], vendor=r['vendor'], cents=r['cents'], status=r['status']) for r in late if not r['payments']])
 
 
+def datefix_summary():
+    """Counts for the order-date correction, from the rows it was applied with (data/evidence/dc-year-end/date-fix.json)."""
+    from dc_dates import NY
+    fix = read('date-fix.json')
+    moved = len(fix['boundary']['rows'])
+    left = [r for r in fix['boundary']['rows'] if not re.search(r'-V\d+$', r[0]) and order_time(r[2]).month == 9
+            and datetime.fromtimestamp(r[2] / 1000, NY).day == 17]
+    early = set(fix['focus']['orders'])
+    in_sample = sum(1 for r in read('focus-orders.json')['rows'] if r['po'] in early)
+    sampled_left = [r[0] for r in left if r[1] in FOCUS]
+    words = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five'}
+    k = len(sampled_left)
+    return (f'{moved} orders moved to an earlier month or out of the final 14 days. In the payment sample, {in_sample} order dates moved '
+            f'back one day; {words.get(k, k)} sampled orders that moved from 17 to 16 September left the sample, and as many comparison '
+            'orders were dropped to keep the groups equal')
+
+
 def analyze():
     src = read('cells.json')
     c = Cells(src)
@@ -400,7 +417,7 @@ def analyze():
             'Legitimate reasons for year-end orders include spending authority that must be committed by 30 September, grant deadlines, budget release timing, and (for DC Public Schools) the start of the school year in August.',
             'The contract field is typed by hand. “No contract number” here means the field holds no digit, for example blank, N/A, none or PO ONLY.',
             'Only three agencies were checked against payment records, and only first orders. They were chosen because they rank highest, so their gaps are not a sample of all agencies. The other agencies in the ranking were not checked.',
-            'Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late and an evening order shows the next day’s date. Each timestamp is moved back by the offset once more (scripts/dc_dates.py). The frozen inputs were corrected on 20 December 2026 from orders read again from the layer: 125 orders moved to an earlier month or out of the final 14 days. In the payment sample, 143 order dates moved back one day; three DGS orders that moved from 17 to 16 September left the sample, and three DGS comparison orders were dropped to keep the groups equal (scripts/dc_year_end_datefix.py).',
+            'Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late and an evening order shows the next day’s date. Each timestamp is moved back by the offset once more (scripts/dc_dates.py). The frozen inputs were corrected on 20 December 2026 from orders read again from the layer: ' + datefix_summary() + ' (scripts/dc_year_end_datefix.py).',
         ],
         next_records=[
             'For PO713764: the receiving record or delivery date for the Hetra mobile lifts, and whether PO721366 replaced it',
@@ -499,7 +516,7 @@ def page(d):
     sep_all = ' / '.join(P(ca[y]['september']['dollar_share']) for y in yrs)
     sep_first = ' / '.join(P(cf[y]['september']['dollar_share']) for y in yrs)
     dds = d['agencies_all_orders'][0]
-    checked = long_date(d['retrieved'])
+    checked = long_date(d['retrieved']) + ' (dates corrected 20 December 2026)'
     names = {a['agency']: a['name'] for a in d['agencies_first_orders'] + d['agencies_all_orders']}
     nm = lambda ag: f'{names[ag]} ({ag})'
     vend = lambda v: ' '.join(w.upper() if w.upper() in ('LLC', 'LP') else w.capitalize() if w.isupper() else w for w in v.split())

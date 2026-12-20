@@ -38,6 +38,13 @@ def revisions(ponumber):
     return int(tail[1]) if len(tail) == 2 and tail[1].isdigit() else 1
 
 
+def largest_rows(data):
+    """The largest heavily revised orders. A --fetch run saves two lists; the first browser capture kept both in one file."""
+    if 'largest_v10' in data and 'largest_v5to9' in data:
+        return records(data['largest_v10']) + records(data['largest_v5to9'])
+    return records(data['largest'])
+
+
 def analyze(data, p):
     bands = records(data['by_band'])
     def share(size):
@@ -47,10 +54,7 @@ def analyze(data, p):
         return {'orders': n, 'heavily_revised': sum(r['n'] for r in heavy), 'heavily_revised_total': round(sum(r['t'] for r in heavy), 2),
                 'share': round(sum(r['n'] for r in heavy) / n, 4) if n else 0}
     large, small = share('1m'), share('lt1m')
-    if 'largest_v10' in data and 'largest_v5to9' in data:   # a --fetch run saves the two lists separately
-        rows = records(data['largest_v10']) + records(data['largest_v5to9'])
-    else:   # the first browser capture kept both lists in one file
-        rows = records(data['largest'])
+    rows = largest_rows(data)
     flags = sorted(({'order': r['ponumber'], 'versions': revisions(r['ponumber']), 'total': r['pototal'], 'agency': r['agency'],
                      'supplier': r['supplier'], 'contract': r['contract']} for r in rows), key=lambda f: -f['total'])
     return {'summary': f"{large['heavily_revised']} of {large['orders']:,} orders of ${p['large']:,} or more ({large['share']:.1%}) have "

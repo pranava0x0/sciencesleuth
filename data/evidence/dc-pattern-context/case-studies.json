@@ -154,7 +154,7 @@
     }
    ],
    "records": "The invoices and whether DCPS had an agreement with EdConnective in 2023.",
-   "why": "Fourteen charges at exactly the DCPS services limit is the pattern auditors look for.",
+   "why": "Fourteen charges at exactly the DCPS services limit, with one supplier, is repeated buying at the limit, which a split-purchase review would look at first.",
    "norm": "It is the only group of five or more identical charges in the card file at exactly $2,500.",
    "verdict": "Each charge is at, not over, the $2,500 services limit. If the charges paid for one coaching contract, the splitting rule would apply; if each was one teacher's own package, they would not.",
    "rules": [
@@ -195,7 +195,7 @@
     }
    ],
    "records": "The Bound Tree invoices for those days and the stations they shipped to.",
-   "why": "Several same-day charges with one supplier that together pass $5,000 is the GAO split test.",
+   "why": "Several same-day charges with one supplier that together pass $5,000 are what a split-purchase test looks for; only the receipts show whether they were one purchase.",
    "norm": "Only four days in the period qualify, and the largest day is $14,909.48, small next to DCPS groups.",
    "verdict": "Each charge is under the limit. Several stations restocking would be normal; one order divided would break the splitting rule. Not shown either way.",
    "rules": [
@@ -305,7 +305,7 @@
    "id": "fort-myer",
    "question": "Why is a $101.5m DDOT order with Fort Myer Construction on its twelfth version?",
    "status": "Open",
-   "answer": "No public record names its contract, DCKA-2018-C-0006: a search of Council filings with document text on 20 December 2026 found none, so the reason for the twelve versions is unknown.",
+   "answer": "No Council filing found names its contract, DCKA-2018-C-0006: a search of Council filings with document text on 20 December 2026 found none, so the reason for the twelve versions is unknown from public records.",
    "data": "PO584810-V12, $101,544,352.32. The order file keeps only the latest version, so the first amount is not known.",
    "ordinary": "A multi-year construction program funded year by year through order revisions.",
    "problem": "Growth beyond what the Council approved, or changes made without the approvals the law requires.",
@@ -335,13 +335,13 @@
    "verdict": "Revisions are allowed and no rule caps them. Whether the increases had the Council approvals the law requires cannot be checked from the public file.",
    "rules": [
     {
-     "rule": "D.C. Code § 1-204.51: contracts over $1 million in 12 months, and modifications that take them there, need Council approval; the inspector general found in 2023 that contracts passing $1 million without approval were “pervasive across the District.”",
+     "rule": "D.C. Code § 1-204.51: contracts over $1 million in 12 months, and modifications that take them there, need Council approval; the inspector general found in 2023 that contracts passing $1 million without approval were “pervasive across the District of Columbia government.”",
      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
     }
    ],
    "cap": {
     "anchor": "council",
-    "text": "$1 million Council approval. Of the 15 most-revised orders of $1 million or more, it is one of three with no Council filing that names its contract. A different Fort Myer contract with General Services, DCAM-21-CS-IFB-0001, had three modifications approved by the Council after the fact in 2022 (B24-0828)."
+    "text": "$1 million Council approval. Of the 15 most-revised orders of $1 million or more, it is one of three with no Council filing that names its contract."
    }
   }
  ]

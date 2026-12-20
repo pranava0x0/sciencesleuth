@@ -44,7 +44,7 @@
   "by_agency_raw": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY_ACRONYM%2CCASE+WHEN+CONTRACTNUMBER+IS+NULL+OR+UPPER%28CONTRACTNUMBER%29+IN+%28%27N%2FA%27%2C%27NA%27%2C%27NONE%27%2C%27PO%27%2C%27SEE+PO%27%2C%27PO+ISSUE%27%2C%27PO+ISSUED%27%2C%27TBD%27%2C%27QUOTE%27%2C%27+%27%29+THEN+%27none%27+ELSE+%27k%27+END&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D"
  },
  "result": {
-  "summary": "777 orders worth $329.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
+  "summary": "776 orders worth $328.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
   "duplicate_listings": [
    [
     "EOM",
@@ -61,6 +61,18 @@
     "MOWPI",
     "OGVP",
     "OPLA"
+   ],
+   [
+    "SI",
+    "SIA"
+   ],
+   [
+    "OCA",
+    "ORE"
+   ],
+   [
+    "OFRA",
+    "OSA"
    ]
   ],
   "keyword": [
@@ -209,14 +221,10 @@
     "orders": 1,
     "total": 988848.0,
     "share_of_agency": 0.3449,
-    "listed_under": null
-   },
-   {
-    "agency": "ORE",
-    "orders": 1,
-    "total": 988848.0,
-    "share_of_agency": 0.3449,
-    "listed_under": null
+    "listed_under": [
+     "OCA",
+     "ORE"
+    ]
    },
    {
     "agency": "DOC",
