@@ -1,0 +1,1168 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "FORT MYER CONSTRUCTION CORPORA",
+  "Fort Myer Construction Company",
+  "Fort Myer Construction Corporation"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "FORT MYER CONSTRUCTION CORPORA",
+   "results": 23
+  },
+  {
+   "filter": "Supplier",
+   "value": "Fort Myer Construction Company",
+   "results": 3
+  },
+  {
+   "filter": "Supplier",
+   "value": "Fort Myer Construction Corporation",
+   "results": 4
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW129023",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-17-NC-0062A",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-21-CS-IFB-0001",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-21-CS-IFB-0003",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-21-CS-IFB-0003 M1",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-21-CS-IFB-0003 M6",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-23-NC-EM-0037E",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-23-NC-SP-0019E",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-24-CS-IFB-0001",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-24-CS-IFB-0007",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-24-CS-RFP-0016",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-24-NC-EM-0003B",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2017-C-0074",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2018-C- 0084",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2018-C-0006",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2018-C-0030",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2018-C-0084",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2020-B-0013",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2020-C-0020",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2020-C-0095",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2021-C-0012",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2021-C-0022",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2021-C-0044",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2021-C-0050",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2021-C-0078",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2022-B-0066",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2022-C-0066",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2022-C-0068",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2023-C-0006",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2023-C-0010",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2023-C-0036",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2023-C-0047",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2024-C-0058",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2024-C-0086",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2025-B-0051",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2025-C-0005",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2025-C-0034",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA-2025-C-0116-001 (CW130349)",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCKA2025-C-0109",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK283995",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "CW129023",
+  "DCAM-17-NC-0062A",
+  "DCAM-21-CS-IFB-0001",
+  "DCAM-21-CS-IFB-0003",
+  "DCAM-21-CS-IFB-0003 M1",
+  "DCAM-21-CS-IFB-0003 M6",
+  "DCAM-23-NC-EM-0037E",
+  "DCAM-23-NC-SP-0019E",
+  "DCAM-24-CS-IFB-0001",
+  "DCAM-24-CS-IFB-0007",
+  "DCAM-24-CS-RFP-0016",
+  "DCAM-24-NC-EM-0003B",
+  "DCKA-2017-C-0074",
+  "DCKA-2018-C- 0084",
+  "DCKA-2018-C-0006",
+  "DCKA-2018-C-0030",
+  "DCKA-2018-C-0084",
+  "DCKA-2020-B-0013",
+  "DCKA-2020-C-0020",
+  "DCKA-2020-C-0095",
+  "DCKA-2021-C-0012",
+  "DCKA-2021-C-0022",
+  "DCKA-2021-C-0044",
+  "DCKA-2021-C-0050",
+  "DCKA-2021-C-0078",
+  "DCKA-2022-B-0066",
+  "DCKA-2022-C-0066",
+  "DCKA-2022-C-0068",
+  "DCKA-2023-C-0006",
+  "DCKA-2023-C-0010",
+  "DCKA-2023-C-0036",
+  "DCKA-2023-C-0047",
+  "DCKA-2024-C-0058",
+  "DCKA-2024-C-0086",
+  "DCKA-2025-B-0051",
+  "DCKA-2025-C-0005",
+  "DCKA-2025-C-0034",
+  "DCKA-2025-C-0116-001 (CW130349)",
+  "DCKA2025-C-0109",
+  "RK283995"
+ ],
+ "rows": [
+  {
+   "contract": "DCKA-2021-C-0020",
+   "title": "Federal Aid Pavement Restoration National Highway Performance Program (\u001aNHPP\u001a) Streets",
+   "vendor": "Fort Myer Construction Company",
+   "agencies": [
+    "DDOT"
+   ],
+   "period": "3",
+   "start": "2022-01-10",
+   "end": "2027-01-10",
+   "award": "2022-01-10",
+   "amount": 73227890.29,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW126828",
+   "title": "LED Sign Procurement and Installation",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2022-07-07",
+   "end": "2023-07-06",
+   "award": "2022-07-07",
+   "amount": 688651.34,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M008_OY3_LED Sign_2025.05.22.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7MkE2NzFDQTUtQzUxMS00MDZELUFCQTItODU3QkEyMDk3RUUzfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M010 Add First Source Clauses_2025.10.28_corrected_.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7QzQxQ0NFODMtRkMzNy00RkZGLTk4RkYtMjUwODA0RjA5NEZGfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M007_OY2_LED Sign_2025.04.17.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7N0MwNkIxNTctMDUwOS00NTk4LTgyRjAtN0Q4Q0FBMzcyRjI0fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Task Orders-Executed Task Order 01 M001_LED Sign_2022.11.09.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NjA0MTExNjktQzUzNi00NjY5LTg5MUMtQjhEMDFCMkMzMjMyfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Task Orders-PLEASE NOTE_LED Sign_2025.10.21.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NEU4OUQzRkYtMzJCRi00NENELTg0REItNzE2OTIyNEFDQzRDfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-Executed DF Price Reasonableness_OY2_LED Sign_2025.05.23.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7QUU1QjdFQzItNDU3Ni00QzkzLTg5MzctNUNFMkQ0ODI1NDE2fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-Executed DF Responsibility_OY2_LED Sign_2025.05.23.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7Q0NCODYyQkEtNDk4Ny00MzFBLUE3RDEtRkUxRjdDQkVDREEyfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Task Orders-Executed Task Order 01_OY2_LED Sign_2024.09.17_FINAL.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7RUVCQzQzNzctQjA4My00RDlBLUJFQTAtQTA4NDZCOEQ4MjM2fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-Executed DF Price Reasonableness_OY3_LED Sign_2025.05.22.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7Q0RDNDkzRjUtOUE0NC00MjFGLTlGQzMtQUNGQkUzODBFMkI2fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M004_OY1_LED Sign_2023.07.05.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7RkFGMkUzMTEtMDkzRC00MjYxLUIyRTgtMjdGNkI0RDlCNEZGfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-Executed DF Responsibility_Base Year_LED Sign_2022.08.05.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NUQwQURFOTQtQTg5QS00M0UyLTk3OEItMzJERDJGRDlBOENDfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M003_LED Sign_2023.03.02.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7RDk1QzYwQTAtREQ4Ni00REU5LUJERTMtNEJENzhCQTJERTEwfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M005_OY2_LED Sign_2024.07.02.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7QkZFMEQwQjMtRjkwNy00QjNDLUJDQjYtMUIyMUM0RjkyNDdFfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-PLEASE NOTE_LED Sign_2025.10.21.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NjQzRDI5QjAtRDk2OC00QTk2LTg2NjEtREE3OTY1MkY4QTJFfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Task Orders-Executed Task Order 01 M002_LED Sign_2023.03.02.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7ODQzNjJDMUQtOTU0OS00MzI3LUI1NzItN0NFMjgxNTdBMkY3fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-Executed DF Price Reasonableness_Base Year_LED Sign_2022.08.05.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7OURBQjM2RUMtODAzQi00NDRGLUFGMjQtNkM4MTA0MEJEOTA2fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M006_OY2_LED Sign_2024.09.17.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NjQwNzZFRjItQUIwOS00NTcwLTlCM0UtMDBBMzFBRUQzRUUzfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M001_LED Sign_2022.08.05.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NzEyQzc5RjYtNkYxNy00NjczLTg0NDEtMzVBNEQzMzk5OThFfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Task Orders-Executed Task Order 01_Base Year_2022.08.23.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7QjBCNTg5MDUtMURGRC00ODVCLTgyQ0UtOTlDRUVFRkJDMEY2fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Contract Award-Executed DCKA-2021-C-0078 LED Sign_2022.07.07_Redacted.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7RkY2NTM0OTItQUZCMS00NDE1LTkzRjktNzNGQUQ0QjAxNTM3fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-D&Fs-Executed DF Responsibility_OY3_LED Sign_2025.05.22.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7OUU4N0VCNzktNTkwRC00RkIyLUFFRUUtOEQ5M0NEMjBFRDZFfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M002_LED Sign_2022.11.09.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7OTE5ODAwNzUtQkY2MC00MEIwLUJBMDYtREY3MjQxQ0VDOUI2fQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Task Orders-Executed Task Order 01_OY3_LED Sign_2025.05.22.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7MjFEREE5MzYtMjY5Mi00MEM1LTg3REEtQzFDODI2NUU2MDFBfQ%3D%3D"
+    },
+    {
+     "name": "CW126828-Base Period-Modifications-Executed M009_OY2_LED Sign_2025.05.27.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjY4MjjCpkJhc2UgUGVyaW9kwqZ7NjhERDczQTMtOTZCRS00ODU4LUFDMTAtM0RCNzk1MDIwRDQzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW114382",
+   "title": "DC PLUG Feeder 14008 Construction",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2023-06-20",
+   "end": "2025-02-21",
+   "award": "2023-04-28",
+   "amount": 8272110.25,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW114382-Base Period-D&Fs-8.E. DF for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQzODLCpkJhc2UgUGVyaW9kwqZ7QkQ0QjkzRjQtQTIwQy00MDIxLUEwQUEtMTRERkMzNTlCRjdDfQ%3D%3D"
+    },
+    {
+     "name": "CW114382-Base Period-Contract Award-6.A DCKA-2022-C-0068 DC PlUG Contruction 14008 Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQzODLCpkJhc2UgUGVyaW9kwqZ7NkJGQzI4MTQtM0Q1Qy00M0QyLTlFNkYtMEFGMkRERjBBREIxfQ%3D%3D"
+    },
+    {
+     "name": "CW114382-Base Period-D&Fs-8.D. D&F for Contractor Responsability.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQzODLCpkJhc2UgUGVyaW9kwqZ7MjIyNjQ4MTgtMUYwQS00ODNELThGNTItMjAwRjFFMDBBNDIzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW111081",
+   "title": "Florida Avenue, NE and New York Avenue, NE Intersection Ward 6",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2023-06-21",
+   "end": "2024-12-12",
+   "award": "2023-05-25",
+   "amount": 21119924.3,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW111081-Base Period-Modifications-Mod-01 Administrative Changes.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwODHCpkJhc2UgUGVyaW9kwqZ7RERDRDcxQjItRDhGRC00OEQ0LTgzNjEtNjk5MjRBNDg1MjdDfQ%3D%3D"
+    },
+    {
+     "name": "CW111081-Base Period-Contract Award-Executed Ct. 23-C-0010 FL-NY Ave Intersection FMCC FE signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwODHCpkJhc2UgUGVyaW9kwqZ7NkQ1RkNBMjctOTdGOS00ODZFLUE2MkEtOTkwMTE2RkQ5QzY1fQ%3D%3D"
+    },
+    {
+     "name": "CW111081-Base Period-D&Fs-DF- Responsibility 23-C-0010.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwODHCpkJhc2UgUGVyaW9kwqZ7OUE4REZBQTUtQTlGRC00NjFGLUE1NUQtNDVGNDNEQjcwRUM1fQ%3D%3D"
+    },
+    {
+     "name": "CW111081-Base Period-D&Fs-DF- Price Reasonableness 23-C-0010.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwODHCpkJhc2UgUGVyaW9kwqZ7NURCMzk1OTYtNkY3Ni00MzUxLUE4NjAtRTAzMzBDRjc4N0E5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW105089",
+   "title": "Metropolitan Branch Trail from Fort Totten NE to Takoma NW",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2023-07-19",
+   "end": "2026-06-15",
+   "award": "2023-04-20",
+   "amount": 12177167.23,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW105089-Base Period-Modifications-M02 - MBT Change CO to Mohammad Ferdaws.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDUwODnCpkJhc2UgUGVyaW9kwqZ7OThDQThGRTMtRkM4Mi00ODY5LTlBN0MtOEYzQTI3NUJDNzFFfQ%3D%3D"
+    },
+    {
+     "name": "CW105089-Base Period-Modifications-M01 - MBT Change CO to Troy Francis.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDUwODnCpkJhc2UgUGVyaW9kwqZ7OEJGRTUzM0MtMTQyQS00M0I3LTk3QzctN0I5OTIyQTZFRTgyfQ%3D%3D"
+    },
+    {
+     "name": "CW105089-Base Period-D&Fs-23-0006 Signed Price reasonableness D&F.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDUwODnCpkJhc2UgUGVyaW9kwqZ7QjBFQjJBQkItRkJBOC00NzlFLUI1RDMtNDk0QUU0ODVBMzIwfQ%3D%3D"
+    },
+    {
+     "name": "CW105089-Base Period-Contract Award-Executed Ct. A thru J for MBT 23-C-0006.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDUwODnCpkJhc2UgUGVyaW9kwqZ7MTYzNkU3MjItNjhGRi00MTdGLTlFNDQtNEEwQUFGRTdDNURDfQ%3D%3D"
+    },
+    {
+     "name": "CW105089-Base Period-D&Fs-23-0006 Signed Responsibility D&F.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDUwODnCpkJhc2UgUGVyaW9kwqZ7OTQyNzY5N0MtMEI2NC00N0Q4LUE3NDktMDM3QjlFOTAyMEI3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW113895",
+   "title": "Emergency Repairs for Bridge 529",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2024-01-02",
+   "end": "2024-04-01",
+   "award": "2024-01-02",
+   "amount": 805208.9,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW113919",
+   "title": "Reconstruction of Kennedy Street from Georgia Ave. NW to 16th Street NW",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2024-02-26",
+   "end": "2026-06-30",
+   "award": "2023-09-25",
+   "amount": 19177144.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW113919-Base Period-D&Fs-D&F for Price Reasonableness 23-0032.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTM5MTnCpkJhc2UgUGVyaW9kwqZ7QTgyRkI0OTUtODQyOS00Q0QyLTgzRjMtNjI0NjE1ODFGMjhBfQ%3D%3D"
+    },
+    {
+     "name": "CW113919-Base Period-D&Fs-D&F for Responsibility 23-0032.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTM5MTnCpkJhc2UgUGVyaW9kwqZ7RTQxM0E5MjMtQTZDQi00MEMzLUIxNDktRUU0OTAwRDcwNkM0fQ%3D%3D"
+    },
+    {
+     "name": "CW113919-Base Period-Contract Award-23-C-0032 Executed Contract to Section J _signed by MF 09252023-2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTM5MTnCpkJhc2UgUGVyaW9kwqZ7NDk1OUYwQTMtNjcyRS00QkRCLThBOTItQTQ3NzYyRjc2NjAyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "DCKA-2020-C-0013",
+   "title": "Guardrail and Impact Attenuator Upgrade and Replacement",
+   "vendor": "Fort Myer Construction Company",
+   "agencies": [
+    "DDOT"
+   ],
+   "period": "3",
+   "start": "2024-07-27",
+   "end": "2025-07-26",
+   "award": "2021-07-27",
+   "amount": 2600000.0,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "DCKA-2024-C-0011",
+   "title": "Rehabilitation of I-395 HOV (Rochambeau) Bridge over Potomac River.",
+   "vendor": "Fort Myer Construction Company",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base",
+   "start": "2024-07-29",
+   "end": "2026-01-25",
+   "award": "2024-07-29",
+   "amount": 23328930.01,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120674",
+   "title": "Citywide Large Guide and Traffic Sign Maintenance",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2024-09-10",
+   "end": "2025-09-09",
+   "award": "2024-09-10",
+   "amount": 2040068.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW120674-Base Period-D&Fs-Executed DF Responsibility_Fort Myer_Exercise OY1_2025.08.18.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7OUE2RjA5RDUtNjhEOC00NDE4LTlBQTAtREU0QTI3MTUzNDY4fQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Task Orders-Executed Task Order 02_OY1_2025.09.12.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7MjQyRkM2QUEtNDUzMS00MjMwLTgwOUYtRDhGRTA2RTA2RkYwfQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Task Orders-Executed Task Order 01 Large Guide Sign_2024.09.10.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7OUU4MUI1NTYtMzdFOS00QzgyLUExQkMtQjNBNkE0OEE5RURDfQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-D&Fs-Executed DF Price Reasonableness_Fort Myer_Exercise OY1_2025.09.04.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7RTBDMzZCRjYtMjVEQi00QUJELTgxNzEtRjExQ0VFMEM1QjJEfQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Modifications-Executed M003 Updated B.2 IDIQ_2026.01.28.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7OEJEOTI0MkMtRDNCNi00QzFELUFFMzItOTYzNzYxRjM0N0E0fQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-D&Fs-Executed DF Responsibility_Fort Myer_2024.07.25.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7NzhGRTMxMEQtQUJCMi00OTE1LTlCOTktNzFBRTI4QzI0RDE1fQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Modifications-Executed M001 Exercise OY1 with no funding_2025.08.07.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7NEQ0M0RBMDctRkJEQi00NjY1LThBRDctOUI4NkNCNUVEMTcxfQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Contract Award-Redacted Executed Contract DCKA-2024-C-0058 Large Guide Sign_2024.09.10_.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7Qjg5MDkwMTYtNUVCQS00NUQ1LTg5NkUtOUJFMzZCMTlGMDZCfQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Modifications-Executed M002 Award Task Order 02_OY1_2025.09.11.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7OEZDMEU1MjItRDZGOS00NkZDLThDNTktMUE0OThFMEU4RDg1fQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-Task Orders-Executed M001 of Task Order 01_POP extension_2025.08.27.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7MDA4RTgzNDQtRDJDOS00MTIxLTgyNTctQTk5RTU5NjQwQUZEfQ%3D%3D"
+    },
+    {
+     "name": "CW120674-Base Period-D&Fs-Executed DF Price Reasonableness_Fort Myer_2024.07.25.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA2NzTCpkJhc2UgUGVyaW9kwqZ7NTYxRUZENDEtMUZDNi00QkZGLThCMDYtMjVBNEM5RDU4MjA1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW119746",
+   "title": "Contract Number DCKA-2024-C-0011_KA0-IPMA-Team1_Rehabilitation of I-395 HOV Bridge over Potomac River",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2024-12-09",
+   "end": "2027-04-30",
+   "award": "2024-07-29",
+   "amount": 23328930.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW119746-Base Period-Contract Award-CW119746-CON-0-Fully Executed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTk3NDbCpkJhc2UgUGVyaW9kwqZ7RTgxMUM2QzUtOUM3OS00QjQwLThFNzEtOUFDNUQ0OTFCOEI4fQ%3D%3D"
+    },
+    {
+     "name": "CW119746-Base Period-D&Fs-CW119746-DET-0-Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTk3NDbCpkJhc2UgUGVyaW9kwqZ7NUY1MzNEMjgtMDc5NS00NkFFLTlCMjMtMDc5Mjc1MUYxOUM1fQ%3D%3D"
+    },
+    {
+     "name": "CW119746-Base Period-Contract Award-CW119746-CON-0-Fully Executed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTk3NDbCpkJhc2UgUGVyaW9kwqZ7MUM3Q0U0MDktQUZERi00NjQ5LUE2RjUtQ0FCQjEyN0M1ODY1fQ%3D%3D"
+    },
+    {
+     "name": "CW119746-Base Period-D&Fs-CW119746-DET-0-Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTk3NDbCpkJhc2UgUGVyaW9kwqZ7MjlFRUNFQ0UtMzMwMS00REFCLUJBQ0MtQTdEOTVDMDYzMjZCfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW124047",
+   "title": "Connecticut Avenue Streetscape and Deckover",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-02-04",
+   "end": "2026-07-17",
+   "award": "2025-02-04",
+   "amount": 37855249.48,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW124047-Base Period-D&Fs-D&F for Price Reasonableness 24-0044.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQwNDfCpkJhc2UgUGVyaW9kwqZ7RDM5Q0E2REUtQUNDMy00MzMyLTlCMkUtNzZFMzg4MDE1MDI5fQ%3D%3D"
+    },
+    {
+     "name": "CW124047-Base Period-Contract Award-fully executed Contract_2024-C-0044_FMCC. pdf REDACTED.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQwNDfCpkJhc2UgUGVyaW9kwqZ7Q0FDMDQxQTgtRTlFQi00QjJELTg0RkQtM0YzRjkyNUQ0ODI3fQ%3D%3D"
+    },
+    {
+     "name": "CW124047-Base Period-D&Fs-fully executed D&F_Responsibility_Fort Myer Construction Corp rev 2_2025.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQwNDfCpkJhc2UgUGVyaW9kwqZ7MzQxNjI5QzUtOUM3Ri00RTY4LUIxNkQtRDM1NTYwN0ZDODA2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "DCKA-2024-C-0044",
+   "title": "Connecticut Avenue Streetscape and Deckover",
+   "vendor": "Fort Myer Construction Corporation",
+   "agencies": [
+    "DDOT"
+   ],
+   "period": "N/A",
+   "start": "2025-02-04",
+   "end": "2027-04-25",
+   "award": "2025-02-04",
+   "amount": 37855249.48,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW125080",
+   "title": "Garfield Park-Canal Park Connector",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-03-20",
+   "end": "2026-03-20",
+   "award": "2025-03-13",
+   "amount": 2407557.51,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW125080-Base Period-D&Fs-8.E. DF for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjUwODDCpkJhc2UgUGVyaW9kwqZ7ODlFRkY2NDItRUEzQi00QTA4LThCODMtOENCMjBGNzE3RjYwfQ%3D%3D"
+    },
+    {
+     "name": "CW125080-Base Period-Contract Award-Fully Exe-Construction Contract DCKA-2024-C-0086.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjUwODDCpkJhc2UgUGVyaW9kwqZ7MkJGQjNGRjgtQzRBOC00RjNBLUEwMEMtMkQ2RjM3NDg5OTI2fQ%3D%3D"
+    },
+    {
+     "name": "CW125080-Base Period-D&Fs-8.D DF Contractor Responsibility_.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjUwODDCpkJhc2UgUGVyaW9kwqZ7N0JGQjFDRDctODlGMC00NTI0LTgxQkYtMkNFMzFFNzQ0RkU2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW125368",
+   "title": "KA0-DCKA-2024-B-0080_MULTIMODAL TRAFFIC SAFETY CONSTRUCTION IDIQ_Fort Myer Construction",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-03-20",
+   "end": "2026-03-19",
+   "award": "2025-03-20",
+   "amount": 20000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW125368-Base Period-D&Fs-CW125368-DET-0-D&F for Reasponsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjUzNjjCpkJhc2UgUGVyaW9kwqZ7N0ZCRTFGMTEtOTFCMS00MDM0LUIzMTMtNUIyNDMwQTFDQ0YwfQ%3D%3D"
+    },
+    {
+     "name": "CW125368-Base Period-Contract Award-CW125368-CON-0-Fully Executed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjUzNjjCpkJhc2UgUGVyaW9kwqZ7MkZFNjZGRTctOUNCNC00MDVFLUI0ODUtOENERjk3MTY4MDM5fQ%3D%3D"
+    },
+    {
+     "name": "CW125368-Base Period-D&Fs-CW125368-DET-0-D&F for Price Reasonableness_Redacted.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjUzNjjCpkJhc2UgUGVyaW9kwqZ7ODQ2QjUzRTAtRERFQy00MjA0LUFBMjktMzkyNjE3QjAxMUNCfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "DCKA-2024-C-0116",
+   "title": "MULTIMODAL TRAFFIC SAFETY CONSTRUCTION IDIQ",
+   "vendor": "Fort Myer Construction Corporation",
+   "agencies": [
+    "DDOT"
+   ],
+   "period": "Base",
+   "start": "2025-03-20",
+   "end": "2026-03-19",
+   "award": "2025-03-20",
+   "amount": 20000000.0,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW128550",
+   "title": "Untitled Contract Workspace (Procurement)",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-08-20",
+   "end": "2026-08-20",
+   "award": "2025-08-04",
+   "amount": 8917970.08,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW128550-Base Period-D&Fs-DF_Responsibility_Fort Myer Construction Corporation - Signed_July 23, 2025.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjg1NTDCpkJhc2UgUGVyaW9kwqZ7QzlFNjQ2RkQtMkQ5OS00NjUyLTgyNzAtMzc3NDEyOUUyN0M5fQ%3D%3D"
+    },
+    {
+     "name": "CW128550-Base Period-Contract Award-DCKA-2025-C-0051 Taft Bridge Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjg1NTDCpkJhc2UgUGVyaW9kwqZ7NkI2QUUwQ0QtQkM2OS00REM2LUIxOUEtOUJGQzc4QUM5NzIwfQ%3D%3D"
+    },
+    {
+     "name": "CW128550-Base Period-D&Fs-DF for Price Reasonableness _ Signed_Jul 21, 2025.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjg1NTDCpkJhc2UgUGVyaW9kwqZ7Njc0NTBFM0YtRjkyRS00NEI2LTkzMTEtNTBGNUVEMjhBQkYwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "DCKA-2025-C-0051",
+   "title": "William Howard Taft Bridge \u001a Pedestrian Railing Improvement Project \u001a Construction.",
+   "vendor": "Fort Myer Construction Corporation",
+   "agencies": [
+    "DDOT"
+   ],
+   "period": "Base",
+   "start": "2025-08-20",
+   "end": "2026-08-20",
+   "award": "2025-08-04",
+   "amount": 8917970.08,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW129033",
+   "title": "Removal of Nash Street Pedestrian Bridge",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-08-29",
+   "end": "2025-12-30",
+   "award": "2025-08-29",
+   "amount": 729049.5,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW129033-Base Period-Contract Award-Executed Contract A thru K DCKA-2025-C-0109 Nash St. Pedestrian Bridge 8-29-25.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjkwMzPCpkJhc2UgUGVyaW9kwqZ7QTJBOTZGNTAtNzQ3Ni00REQ4LUIzNkMtN0VFQkI0NTEyQ0E5fQ%3D%3D"
+    },
+    {
+     "name": "CW129033-Base Period-D&Fs-D&F_Responsibility_Fort Myer Construction Corporation.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjkwMzPCpkJhc2UgUGVyaW9kwqZ7MUVGRkYxQ0MtOEFEOC00MzJELTg3QjYtM0UyQkM1QjFEMEQxfQ%3D%3D"
+    },
+    {
+     "name": "CW129033-Base Period-D&Fs-D&F Sole Source _ Nash Bridge Demolition-signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjkwMzPCpkJhc2UgUGVyaW9kwqZ7MDc4NjlEODctRUE2OC00QkY5LThDQjQtODAwNTUxNTc2MTVFfQ%3D%3D"
+    },
+    {
+     "name": "CW129033-Base Period-D&Fs-D&F  for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjkwMzPCpkJhc2UgUGVyaW9kwqZ7RDNGRUJDRTMtQTBCNy00NDQ2LUJEODAtRjlBNjY4NjUxMEZBfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120674",
+   "title": "Citywide Large Guide and Traffic Sign Maintenance",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Option 1",
+   "start": "2025-09-10",
+   "end": "2026-09-09",
+   "award": "2024-09-10",
+   "amount": 2040068.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW130349",
+   "title": "DCKA-2024-C-0116-001 - City-wide Traffic Safety Construction - Category I, Corridor Safety and Mobility Projects",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-10-15",
+   "end": "2027-10-15",
+   "award": "2025-10-15",
+   "amount": 11621639.3,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW130349-Base Period-Contract Award-CW130349-TDO-0-Fully Executed Contract_Redacted.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzAzNDnCpkJhc2UgUGVyaW9kwqZ7N0E0RjQ2RTctNzZBQS00RUVCLTlDQzMtQTQ4ODhGODBFMjVGfQ%3D%3D"
+    },
+    {
+     "name": "CW130349-Base Period-D&Fs-CW130349-DET-0-Price Reasonableness_Redacted.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzAzNDnCpkJhc2UgUGVyaW9kwqZ7MEJBMkMzOEUtMzEyOS00RUVBLTlGREQtRTZGMEQwQzg2NjVFfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW137602",
+   "title": "Emergency Snow Removal and Dumping Services",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-01-27",
+   "end": "2026-02-19",
+   "award": "2026-01-27",
+   "amount": 8842541.25,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW137602-Base Period-D&Fs-FMCC D&F for Contractor Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2MDLCpkJhc2UgUGVyaW9kwqZ7NEI3MzQ3QjMtQTAwNy00QjdBLUJEMzItOUEzNkRENERGNTUxfQ%3D%3D"
+    },
+    {
+     "name": "CW137602-Base Period-Contract Award-Letter Contract as Modified.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2MDLCpkJhc2UgUGVyaW9kwqZ7M0JGRTgxQTAtMzhDQi00MjIxLUI2QkYtM0JCOUZDMjhBOEMzfQ%3D%3D"
+    },
+    {
+     "name": "CW137602-Base Period-D&Fs-FMCC D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2MDLCpkJhc2UgUGVyaW9kwqZ7MzQxQUNBMUQtQ0E5MC00OTQ1LTgxMDktQUNDMEI2RDdDMjcyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW125368",
+   "title": "KA0-DCKA-2024-B-0080_MULTIMODAL TRAFFIC SAFETY CONSTRUCTION IDIQ_Fort Myer Construction",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Option 1",
+   "start": "2026-03-20",
+   "end": "2027-03-19",
+   "award": "2025-03-20",
+   "amount": 20000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW132784",
+   "title": "Local Sidewalk Restoration Citywide",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-03-23",
+   "end": "2028-03-22",
+   "award": "2026-03-23",
+   "amount": 60458931.03,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW132784-Base Period-Contract Award-DCKA-2024-C-0037 Sidewalk Restoration Contract - Executed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI3ODTCpkJhc2UgUGVyaW9kwqZ7OENEOThEQUYtMEEzNS00RjlELTg3RjQtMzUwNDA5MjFERjQxfQ%3D%3D"
+    },
+    {
+     "name": "CW132784-Base Period-D&Fs-8.F. FMCC D&F for Contractor Responsibility - LMB.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI3ODTCpkJhc2UgUGVyaW9kwqZ7ODU3NThEQTYtNjI1NS00NDgzLTkwNjMtOTVEQ0E3NEMwODc0fQ%3D%3D"
+    },
+    {
+     "name": "CW132784-Base Period-Task Orders-DCKA-2024-C-0037_Sidewalk Restoration TO1_LMB_.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI3ODTCpkJhc2UgUGVyaW9kwqZ7RDFEQUY4RUMtNkVFMi00QTExLUE5RTItMjZGQ0FDQzI0RUU4fQ%3D%3D"
+    },
+    {
+     "name": "CW132784-Base Period-D&Fs-8.E. FMCC D&F for Price Reasonableness - LMB.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI3ODTCpkJhc2UgUGVyaW9kwqZ7QzQ4RkYwNzktRjY5Qi00Q0Y4LUI2MzMtN0QxN0E4QUI5MEI0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW136655",
+   "title": "Drainage and Stormwater Improvement Construction MAC IDIQ",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-06-10",
+   "end": "2027-06-09",
+   "award": "2026-06-10",
+   "amount": 16000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW136655-Base Period-Contract Award-DCKA-2025-C-0112_Contract_FMCC_Fully Executed_Jun 10, 2026_Redacted.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzY2NTXCpkJhc2UgUGVyaW9kwqZ7MUNFMjJBQUYtQjJDMS00QkZELUI5NkYtRUE4MjczODYwQjUzfQ%3D%3D"
+    },
+    {
+     "name": "CW136655-Base Period-D&Fs-DF Price Reasonableness_Fort Myer Construction Corporation_Jun 10, 2026.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzY2NTXCpkJhc2UgUGVyaW9kwqZ7MDdFNTdFODYtQjQzOS00NDFGLTg4QjktQ0VBNTIwNkJEN0JFfQ%3D%3D"
+    },
+    {
+     "name": "CW136655-Base Period-Modifications-FMCC_DCKA-2025-C-0112_Mod 1_Issued_Jun 25, 2026.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzY2NTXCpkJhc2UgUGVyaW9kwqZ7NTQwRjA5OTQtNjY4QS00MDQzLUJBNUItRDIyNEVCQjU1OTY2fQ%3D%3D"
+    },
+    {
+     "name": "CW136655-Base Period-D&Fs-DF_Responsibility_Fort Myer Construction Corporation_Signed_Jun 12, 2026.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzY2NTXCpkJhc2UgUGVyaW9kwqZ7MDlCRkYxOEEtMzE2OS00NEY2LTgzM0UtMUQ1RjlBRDEyNEVGfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW137521",
+   "title": "DC Plug Feeder 15171",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-07-07",
+   "end": "2027-09-19",
+   "award": "2026-03-26",
+   "amount": 8736737.56,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW137521-Base Period-D&Fs-8.D D&F for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc1MjHCpkJhc2UgUGVyaW9kwqZ7Njc3QkZFMUItODczMC00RDFELTlGQjMtOTUzMDczNkQ2MTE4fQ%3D%3D"
+    },
+    {
+     "name": "CW137521-Base Period-Contract Award-DCKA-2025-C-0110 Feeder 15171 Construction contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc1MjHCpkJhc2UgUGVyaW9kwqZ7NjVCRTI4RDEtRjI2MC00RkMyLUI3Q0EtN0QwOUY0RUI3NUIxfQ%3D%3D"
+    },
+    {
+     "name": "CW137521-Base Period-D&Fs-8.E. D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc1MjHCpkJhc2UgUGVyaW9kwqZ7NDhGRjBBMjEtNkRGOS00QkQ0LTlCQjQtRkY2NDcwQUMwNkRGfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "DCKA-2025-C-0110",
+   "title": "Caption/Description: DC PLUG FEEDER 15171 Civil Construction",
+   "vendor": "Fort Myer Construction Corporation",
+   "agencies": [
+    "DDOT"
+   ],
+   "period": "Base Year",
+   "start": "2026-07-07",
+   "end": "2027-10-19",
+   "award": "2026-05-26",
+   "amount": 8736737.56,
+   "contract_type": null,
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW137662",
+   "title": "NHS Federal Aid Pavement Restoration NHPP Streets",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-07-24",
+   "end": "2031-07-23",
+   "award": "2026-07-20",
+   "amount": 116861248.55,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW137662-Base Period-D&Fs-D&F Responsibility_Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2NjLCpkJhc2UgUGVyaW9kwqZ7ODhFRDVDMDgtOUI5QS00NkYxLTlBQjctNzU5NDNGRTBGRkUwfQ%3D%3D"
+    },
+    {
+     "name": "CW137662-Base Period-D&Fs-DF Price Reasonableness_Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2NjLCpkJhc2UgUGVyaW9kwqZ7OUE5MkJGNEYtNURFMy00NDNGLTlERTItMTMwMUUxQzk3RDkyfQ%3D%3D"
+    },
+    {
+     "name": "CW137662-Base Period-Modifications-Modification No 1-Administrative-CO_Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2NjLCpkJhc2UgUGVyaW9kwqZ7NDg3NUQyMTQtQUJBQS00MjdFLTg3MTEtRDJFMTcyNENCNTc0fQ%3D%3D"
+    },
+    {
+     "name": "CW137662-Base Period-Contract Award-Conforming_Contract_DCKA-2026-C-0093_NHS NHPP_Streets - SIGNED.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzc2NjLCpkJhc2UgUGVyaW9kwqZ7QTg5REI2QTctNzQ3Ri00OUIxLTg4MzMtODAzMzBDQURGMEI2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW138204",
+   "title": "DCKA-2024-C-0116-002 - PRECAST WALL FOR PLANTERS Fabrication - 507011",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-08-17",
+   "end": "2026-11-01",
+   "award": "2026-08-11",
+   "amount": 252500.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW138204-Base Period-Contract Award-CW138204-TDO No. 2-Precast Walll - Redacted.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzgyMDTCpkJhc2UgUGVyaW9kwqZ7QjczRkNEMEUtREFDOS00RDk1LUEwN0YtMjBCQUQzMjc3RTI3fQ%3D%3D"
+    },
+    {
+     "name": "CW138204-Base Period-D&Fs-CW138204-DET Price Reasonableness - Precast Planter.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzgyMDTCpkJhc2UgUGVyaW9kwqZ7N0RDRjYxOTQtRjFGRS00MDJBLTkxOUQtQjJEOEJGMDM1NDU4fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW137629",
+   "title": "Guardrails and Attenuators - Repair, Upgrade, and Replacement",
+   "vendor": "FORT MYER CONSTRUCTION CORPORA",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2026-09-03",
+   "end": "2031-09-02",
+   "award": "2026-09-03",
+   "amount": 23559590.11,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  }
+ ]
+}

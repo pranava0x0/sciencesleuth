@@ -1,0 +1,189 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "Boundtree Medical LLC"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "Boundtree Medical LLC",
+   "results": 3
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "400009563",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW88846",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "400009563",
+  "CW88846"
+ ],
+ "rows": [
+  {
+   "contract": "CW103730",
+   "title": "FY23-FEMS-Medical Supplies & Pharmaceuticals-Bound Tree",
+   "vendor": "Boundtree Medical LLC",
+   "agencies": [
+    "Fire and Emergency Services Department (FEMS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-01-26",
+   "end": "2023-09-30",
+   "award": "2023-01-26",
+   "amount": 990000.0,
+   "contract_type": "Fixed Price Incentive",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW103730-Base Period-D&Fs-CW103730-FEMS-Bound Tree-D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpkJhc2UgUGVyaW9kwqZ7RkVBN0UwNTItRURBOS00Qjg4LThCRTEtMDA0MzgzQjM2NzE0fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Base Period-D&Fs-CW103730-FEMS-Bound Tree- D&F for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpkJhc2UgUGVyaW9kwqZ7OTcyNzIwNUItQ0U4Qi00NzA2LTgwNUYtMTY3NTk4OUExRUY0fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Base Period-D&Fs-Executed-Bound Tree - D&F for Use of Cooperative Agreement (Final) (002).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpkJhc2UgUGVyaW9kwqZ7QkYyRjQ0NzMtNkVBOS00OTIyLThFNkItREJBQzg5NTRCQkJDfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Base Period-Contract Award-Executed-FEMS-Task Order-Boundtree.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpkJhc2UgUGVyaW9kwqZ7MzhBQTMxMTEtQTY2OC00MzM5LUEyOTctMEM4OEU5RDk2NjJCfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW103730",
+   "title": "FY23-FEMS-Medical Supplies & Pharmaceuticals-Bound Tree",
+   "vendor": "Boundtree Medical LLC",
+   "agencies": [
+    "Fire and Emergency Services Department (FEMS)"
+   ],
+   "period": "Option 1",
+   "start": "2023-10-01",
+   "end": "2024-09-30",
+   "award": "2023-01-26",
+   "amount": 990000.0,
+   "contract_type": "Fixed Price Incentive",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW103730-Option 1-Contract Award-Executed-FEMS-Task Order-Boundtree.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7OTAxMTFENjYtRTZCRS00Q0YzLUEwRTYtNkEzQzEwMjU2QzE3fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-Modifications-Executed-Mod M0002-Boundtree-Increase.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7NDNEMTE1MTctODk5Mi00NTFFLUE4NTMtMTU2NDlGQkZDNDg1fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-Modifications-Executed-Mod M0001-Boundtree OY1 Partial.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7RjVDODIyRjYtOTg1OS00QjFCLTgzQTItODhEREFGQzI3Q0U0fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-D&Fs-CW103730-FEMS-Bound Tree- D&F for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7QjM4OTY4RDktNzc2OS00NTY1LThDNTYtQzExOEQzRTNFNTc0fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-D&Fs-CW103730-FEMS-Bound Tree-D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7NEI1NjgyMkQtNzZDNC00OUQ2LTkxRDUtNkU2RDc2RUU2MUM3fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-Modifications-Executed-Mod M0003-Boundtree-Remainder Option 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7Qzk3NUQ2MzEtRTQxOS00QTQ2LUE1MUYtNzc5OTQyQjBBNzVFfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-D&Fs-Executed- D&F for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7NzZBQkE4NzgtNkNGNS00ODZBLTgwRkQtNDM0NzBCQjA4MjYxfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-D&Fs-Executed-Bound Tree - D&F for Use of Cooperative Agreement (Final) (002).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7QjE2NTFCQkYtRDA0Ny00MTdGLTgxRjgtNDQwOUMwRURBOUE1fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 1-D&Fs-Executed-D&F Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAxwqZ7QTk3RTA1RkYtQzA2NC00RUM5LUI1MTktNDczMDlDNTNCMTQ3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW103730",
+   "title": "FY23-FEMS-Medical Supplies & Pharmaceuticals-Bound Tree",
+   "vendor": "Boundtree Medical LLC",
+   "agencies": [
+    "Fire and Emergency Services Department (FEMS)"
+   ],
+   "period": "Option 2",
+   "start": "2024-10-01",
+   "end": "2025-09-30",
+   "award": "2023-01-26",
+   "amount": 990000.0,
+   "contract_type": "Fixed Price Incentive",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW103730-Option 2-Modifications-Executed-Mod M0003-Boundtree-Remainder Option 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7NEQ3NEFCN0QtMUM3Mi00NUI2LUIxRDctMTIxNDU2QUEzRDZFfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-Modifications-Executed-Mod M0001-Boundtree OY1 Partial.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7QzY4MDYwRjktRTFGQS00NDhBLUFCMzItNDk4OTNEREE1RjFFfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-Executed-D&F Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7OEFFMUI1OEUtRUZEQi00QzRDLUFDRTYtMjI0NTJDQkY2QUI5fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-Executed-Bound Tree - D&F for Use of Cooperative Agreement (Final) (002).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7QkJGOUZFOTktRTNGNy00QTY5LUI5QjAtM0JFREI2MTU0RTMyfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-Modifications-Executed-Mod M0004 Boundtree OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7MjM5OEUzMDEtOTVBNi00NjVGLUIzOEYtRkIzNEY3QTI0RUYxfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-CW103730-FEMS-Bound Tree- D&F for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7RkExQ0NEMDgtNTVCNy00Njc3LUJFRTAtQzVGMTMxQkQ2NUQzfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-CW103730-FEMS-Bound Tree-D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7OUQ5Njg4MjYtQkVCRC00QzBELUJGMEYtMkY5RTU3RDNCNDY1fQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-Modifications-Executed-Mod M0002-Boundtree-Increase.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7MkFFMjlENDAtRjMzRC00MUNFLUFEOEEtMjMwOTgwQjk2RTFCfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-Modifications-Executed-Mod M0005-Boundtree OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7MTg4NTJDQjMtQjMwMS00RkI1LUE0MjQtQzMzMTI5QUU4NEYyfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-Executed- D&F Price Reasonableness OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7MzRDODdDOTYtNkI5Ri00N0FELThEM0EtMkQ5QUExRTdBMzgyfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-Contract Award-Executed-FEMS-Task Order-Boundtree.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7MDdFMDRBQjctM0NGOC00NjU0LUE2N0UtNUREMDk3MkI4QTZEfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-Executed- D&F for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7RTdCODQyNDgtODRGQy00RDVCLUEwNzUtRURDRURGNDUzOUQyfQ%3D%3D"
+    },
+    {
+     "name": "CW103730-Option 2-D&Fs-Executed- D&F for Responsibility OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM3MzDCpk9wdGlvbiAywqZ7RTYyRDBBNDAtQkUxNC00MzZGLUI0RjctNjcyODQ5RjdBOTA1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  }
+ ]
+}
