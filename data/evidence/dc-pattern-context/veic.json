@@ -1,0 +1,43 @@
+{
+ "retrieved": "2026-12-20",
+ "note": "Claims are what each source says, read on the retrieved date. The payment and order figures are computed from veic-orders.json and veic-po650904-payments.json.",
+ "sources": {
+  "code_01": {"name": "D.C. Code § 8-1774.01", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/8-1774.01"},
+  "code_02": {"name": "D.C. Code § 8-1774.02", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/8-1774.02"},
+  "code_10": {"name": "D.C. Code § 8-1774.10", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/8-1774.10"},
+  "contract": {"name": "the contract as modified (DOEE copy, through modification M23)", "url": "https://doee.dc.gov/sites/default/files/dc/sites/doee/service_content/attachments/FULL_%20MOD%2024_DCSEU%20Contract.pdf"},
+  "contract14": {"name": "the contract with modification 14", "url": "https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/DCSEU%20Contract.pdf"},
+  "res2017": {"name": "Council approval of the base contract (PR22-0175)", "url": "https://legiscan.com/DC/text/PR22-0175/id/1593984/Washington_D_C_-2017-PR22-0175-Enrolled.pdf"},
+  "res2018": {"name": "2018 proposed resolution adding Solar for All", "url": "https://dccouncil.gov/wp-content/uploads/2018/11/VEIC-SEU-MultiyrResolution10-18-18-1.pdf"},
+  "res2021": {"name": "2021 proposed approval of modification 14 (PR24-0325)", "url": "https://legiscan.com/DC/text/PR24-0325/id/2423136/Washington_D_C_-2021-PR24-0325-Introduced.pdf"},
+  "oig2018": {"name": "Inspector General evaluation OIG 18-I-05KG0", "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20No.%2018-I-05KG0%20--%20Evaluation%20of%20the%20DC%20Sustainable%20Energy%20Utility%20Contract.pdf"},
+  "odca2020": {"name": "DC Auditor report on the Clean and Affordable Energy Act", "url": "https://dcauditor.org/wp-content/uploads/2023/08/Clean.Affordable.Energy.2.27.20.pdf"},
+  "odca2016": {"name": "DC Auditor review of the energy trust funds", "url": "https://dcauditor.org/wp-content/uploads/2023/08/Review-of-Sustainable-Energy-and-Energy-Assistance-Trust-Funds.pdf"},
+  "board22": {"name": "DCSEU Advisory Board FY2022 report", "url": "https://doee.dc.gov/sites/default/files/dc/sites/doee/publication/attachments/FINAL_SEUAB%202022%20Annual%20Report.pdf"},
+  "board2425": {"name": "DCSEU Advisory Board FY2024–2025 report", "url": "https://doee.dc.gov/sites/default/files/dc/sites/doee/publication/attachments/SIGNED_DCSEUAB%2024%27%20%26%2025%27%20Annual%20Report.pdf"},
+  "doee2024": {"name": "DOEE answers to the Council, 2024", "url": "https://dccouncil.gov/wp-content/uploads/2024/08/2024-DOEE-Performance-Oversight-Pre-Hearing-Narrative-Responses_2-23-24_final_-3-21-24-update.pdf"},
+  "orders": {"name": "purchase-order layer", "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16"},
+  "payments": {"name": "OCP payment search", "url": "https://contracts.ocp.dc.gov/payments/search"}
+ },
+ "limits": [
+  ["Council approval", "The Council approved the base contract with a ceiling of $95 million in 2017. The 2021 request asked it to approve modification 14 and payments up to $240 million for October 2021 to September 2026.", "Multiyear contracts and contracts over $1 million in 12 months need Council approval.", "res2017", "res2021"],
+  ["Overhead cap", "General and administrative costs plus the fixed fee “shall not exceed 20% annually” of the cost ceiling for the main scope; separate programs carry their own caps.", "Keeps most money in programs.", "contract", ""],
+  ["Fixed fee", "“A Fixed Fee equal to 4.0% of reimbursed costs.”", "Pays the contractor a set margin on costs.", "contract", ""],
+  ["Term", "The total term “shall not exceed eleven (11) years”; the current option period runs “through September 30, 2027.”", "Contract terms; the law sets a minimum of 5 years for the first contract and 2 years per option.", "contract", "code_02"],
+  ["Yearly order", "Work in a fiscal year cannot start until DOEE issues that year's purchase order; “unspent funds allocated in one fiscal year may be eligible to be added to the next availability of funding.”", "City money is appropriated one fiscal year at a time.", "contract", ""],
+  ["Funding floor", "The law sets SEU funding of $19.8 million in fiscal 2026 and $10 million a year from fiscal 2027, paid from an assessment on electricity use.", "Set by the Council in the Act.", "code_10", ""],
+  ["Incentives held back", "“In Option Year 5, $500,000 dollars will be withheld for performance incentives.”", "The law requires incentives for beating benchmarks and penalties for missing them.", "contract", "code_02"]
+ ],
+ "reviews": [
+  ["Inspector General, September 2018", "oig2018", "Called it “a 5-year cost reimbursement plus fixed-fee contract”; found DOEE “cannot track and monitor all contract activities” and that the contract was missing from OCP's database of awarded contracts, but no significant problems with contract terms. Nine recommendations; benchmarks were not tested."],
+  ["DC Auditor, June 2016", "odca2016", "Found about $24.1 million moved, net, from the energy trust fund to the general fund since 2009; sampled spending had sufficient controls."],
+  ["DC Auditor, February 2020", "odca2020", "Said it is “difficult to determine whether the DCSEU's performance targets are sufficiently ambitious”; incentives do not separate savings that would have happened anyway (56% in one program); the 20% overhead cap gives a reason to move costs into program lines."],
+  ["DCSEU Advisory Board, FY2022", "board22", "No independent evaluation report for FY2022 because the evaluator's contract expired; budget $57.7 million, spent $31.6 million; the financial auditor found the DCSEU in compliance."],
+  ["DCSEU Advisory Board, FY2024–2025", "board2425", "No independent evaluation for FY2024 or FY2025; the DCSEU missed the 35% local-business spending minimum in FY2024 (31%); an evaluator found green-job hours overstated; $17.3 million of the fund was redirected."]
+ ],
+ "open": [
+  "Why no independent evaluation report exists for FY2022, FY2024 or FY2025, when the law calls for an annual independent review of the SEU's performance and spending.",
+  "Whether DOEE will pay the deferred incentives, or apply penalties, after option year 5 ends on 30 September 2026, given the missed deep-retrofit and local-business targets.",
+  "Why each year's order is set well above what is spent: the FY2022 order was $57.7 million and $31.6 million was paid."
+ ]
+}
