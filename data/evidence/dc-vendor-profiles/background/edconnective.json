@@ -1,0 +1,74 @@
+{
+ "key": "edconnective",
+ "name": "EdConnective, Inc.",
+ "retrieved": "2026-12-20",
+ "summary": "EdConnective is a private company that sells one-to-one coaching by video for teachers, instructional coaches and school leaders, plus online workshops. Its website gives an Arlington, Virginia address and a business directory places it in Richmond, Virginia, founded in 2013. No government contract record, audit or dispute naming it was found.",
+ "facts": [
+  {
+   "topic": "business",
+   "statement": "The company sells one-to-one virtual coaching for teachers, for instructional coaches and for school and district leaders, and virtual workshops.",
+   "source_title": "EdConnective website, home page",
+   "source_url": "https://www.edconnective.com/",
+   "source_date": "",
+   "quote": "Personalized 1:1 virtual instructional coaching for teachers, helping them turn professional development into consistent classroom practice",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "identity",
+   "statement": "The company's website gives Arlington, Virginia as its address.",
+   "source_title": "EdConnective website, contact page",
+   "source_url": "https://www.edconnective.com/contact",
+   "source_date": "2026",
+   "quote": "Arlington, VA 22201",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "identity",
+   "statement": "A business directory says the company was founded in 2013 and is based in Richmond, Virginia, and records $180,000 of seed funding. This is a third-party listing the company has not claimed.",
+   "source_title": "CB Insights company profile, EdConnective",
+   "source_url": "https://www.cbinsights.com/company/edconnective",
+   "source_date": "",
+   "quote": "It was founded in 2013 and is based in Richmond, Virginia",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "A 2016 education news report described EdConnective as a start-up that pairs a teacher with a remote coach who reviews classroom video over about six weeks.",
+   "source_title": "The Hechinger Report, article on virtual classroom coaching",
+   "source_url": "https://hechingerreport.org/?p=26102",
+   "source_date": "2016-02-17",
+   "quote": "A startup called EdConnective matched Liptrap with a veteran teacher in another state trained as an instructional coach",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "federal",
+   "statement": "USAspending has recipient entries named 'EDCONNECTIVE' and 'EDCONNECTIVE, INC.' but shows no award amounts against them, and an award search returned no federal prime contracts or grants.",
+   "source_title": "USAspending.gov API, recipient search for 'EDCONNECTIVE' (POST query)",
+   "source_url": "https://api.usaspending.gov/api/v2/recipient/",
+   "source_date": "2026-12-20",
+   "quote": "\"name\":\"EDCONNECTIVE, INC.\",\"recipient_level\":\"R\",\"amount\":0.0",
+   "confidence": "read-source"
+  }
+ ],
+ "not_found": [
+  "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"EdConnective\" (https://ocp.dc.gov/page/excluded-parties-list)",
+  "DC Inspector General site search for \"EdConnective\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=EdConnective). This searches page titles and summaries, not the full text of every report.",
+  "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names EdConnective.",
+  "ProPublica Nonprofit Explorer search for 'EdConnective' returned no organisation, consistent with it not being a tax-exempt non-profit (https://projects.propublica.org/nonprofits/api/v2/search.json?q=EdConnective).",
+  "Legal form, state and year of incorporation were not confirmed in an official registry; the company's own 'about' pages returned 'page not found'.",
+  "No DC Public Schools contract, audit finding, dispute, lawsuit or independent evaluation naming EdConnective was found by web search on 2026-12-20.",
+  "No award, termination or performance record was found."
+ ],
+ "could_not_check": [
+  "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+  "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+  "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+  "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+  "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+  "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+  "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+  "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+  "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run",
+  "Virginia State Corporation Commission entity search was not attempted because it needs an interactive session (https://cis.scc.virginia.gov/)"
+ ]
+}

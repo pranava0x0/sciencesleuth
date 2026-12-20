@@ -1,0 +1,191 @@
+{
+ "key": "samu",
+ "name": "SAMU Foundation dba SAMU First Response",
+ "retrieved": "2026-12-20",
+ "summary": "SAMU Foundation, which also uses the name SAMU First Response, is a Washington, DC non-profit that provides emergency humanitarian services and describes a sister organisation in Spain. For the DC Department of Human Services it ran the welcome and respite centres and temporary lodging for migrants who arrived on buses from border states, starting under a 2023 contract. The city wound the migrant programme down in 2025.",
+ "facts": [
+  {
+   "topic": "identity",
+   "statement": "SAMU Foundation, doing business as SAMU First Response, describes itself as a Washington, DC non-profit with a sister organisation, SAMU, in Spain.",
+   "source_title": "SAMU Foundation website, home page",
+   "source_url": "https://www.samufirstresponse.org/",
+   "source_date": "",
+   "quote": "is a Washington, D.C.-based nonprofit whose mission is to provide impactful humanitarian care",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "identity",
+   "statement": "The site says its work draws on more than 40 years of relief experience through the Spanish organisation.",
+   "source_title": "SAMU Foundation website, home page",
+   "source_url": "https://www.samufirstresponse.org/",
+   "source_date": "",
+   "quote": "Our work draws on 40+ years of humanitarian relief experience through our sister organization, SAMU in Spain",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "The Internal Revenue Service lists Samu Foundation (EIN 81-4198808) in Washington, DC as a 501(c)(3) organisation with a ruling date of September 2017.",
+   "source_title": "ProPublica Nonprofit Explorer API, Samu Foundation",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/814198808",
+   "source_date": "2017",
+   "quote": "\"ruling_date\":\"2017-09-01\"",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "Its tax return for 2024 reported revenue of $19,746,770 and expenses of $13,943,235; revenue was $8,984,634 in 2023 and $1,981,712 in 2022.",
+   "source_title": "ProPublica Nonprofit Explorer API, Samu Foundation (Form 990 extracts)",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/814198808",
+   "source_date": "2024",
+   "quote": "\"totrevenue\":19746770",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "The first DC contract the Council saw, CW103879, covered managing the migrant welcome centres, respite sites and temporary lodging for the Department of Human Services from 6 March to 30 September 2023, for up to $2,964,514.56.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879, Office of Contracting and Procurement",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-09",
+   "quote": "manage the overall operations of the migrant services welcome centers where initial intake and basic needs are provided",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The contract was a sole-source emergency award; the city solicited an emergency quote from SAMU and recorded no protest.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-09",
+   "quote": "solicited an emergency quote from SAMU to provide emergency migrant services",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The city's own summary says the contract was awarded in error under a legal authority that had already expired, which is why the Council was asked to approve it after the fact. The error described is the city's, not the contractor's.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-09",
+   "quote": "it was erroneously authorized under the Migrant Services and Supports Temporary Act of 2022, under which the contracting authority did not require prior Council approval",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The Council approved the contract by emergency bill B25-458, which became Act A25-219 (the date in the quote is the emergency act's expiry).",
+   "source_title": "Council of the District of Columbia, Emergency Bill Status Report, January 9, 2024",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2024/06/EA-report-January-9-2024.pdf",
+   "source_date": "2024-01-09",
+   "quote": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of B25-458 A25-219 1/4/2024",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "performance",
+   "statement": "The city told the Council that SAMU had provided the same services for neighbouring local governments and had been doing similar work in the DC area since early 2022.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-09",
+   "quote": "SAMU has provided similar services in response to the migrant emergency in the District and surrounding area since early 2022",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "performance",
+   "statement": "The Council's housing committee described SAMU as the organisation managing the Office of Migrant Services welcome and respite centre, and cited earlier work for Montgomery County, Maryland.",
+   "source_title": "Committee on Housing memo, agenda requests for the September 19, 2023 legislative meeting",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/Memo-Housing-Cmte-Agenda-Requests-09.19.2023.pdf",
+   "source_date": "2023-09",
+   "quote": "had a track record of providing similar services for neighboring jurisdictions like Montgomery County, Maryland",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "exclusion",
+   "statement": "In August 2023 the city reported that SAMU was not debarred or suspended by the District or the federal government.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-08-06",
+   "quote": "conducted on August 6, 2023 SAMU is not debarred or suspended from Federal or District procurements",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "certification",
+   "statement": "SAMU is not a Certified Business Enterprise; the city says non-profits cannot join that programme.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-09",
+   "quote": "SAMU is a not-for-profit organization and is not qualified to participate in the District's CBE certification program",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The city certified that SAMU was current on District taxes in August 2023 and had no pending legal claims against the District.",
+   "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+   "source_date": "2023-08-08",
+   "quote": "The proposed contractor does not currently have any pending legal claims against the District",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "In July 2022, before any DC contract, the mayor's office said a federal grant was paying SAMU to meet migrants arriving at Union Station; SAMU said its 25 paid staff were overwhelmed by the number of arrivals.",
+   "source_title": "DCist/WAMU, report on non-profits aiding migrants bused to DC",
+   "source_url": "https://dcist.com/story/22/07/27/nonprofits-aid-migrants-bused-dc-bowser-administration",
+   "source_date": "2022-07-27",
+   "quote": "they've worked with the Biden administration to provide a federal grant for an international nonprofit called SAMU First Response",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "NBC4 reported in July 2023 that DC had spent more than $20 million on the migrant response in a year and that non-profits including SAMU provided most of the support.",
+   "source_title": "NBC4 Washington, 'DC has spent over $20 million on migrant crisis in past year'",
+   "source_url": "https://www.nbcwashington.com/news/local/dc-has-spent-over-20-million-on-migrant-crisis-in-past-year/3384352/",
+   "source_date": "2023-07-13",
+   "quote": "Nonprofits including SAMU First Response have provided the majority of support for thousands of people who continue to arrive in D.C. on buses sent from border states",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "After the city closed its three hotel shelters at the end of 2024, the Harbor Light Center run by SAMU was the District's only migrant shelter.",
+   "source_title": "Street Sense Media, 'Residents at D.C.'s last operating migrant shelter told to leave'",
+   "source_url": "https://streetsensemedia.org/article/residents-at-d-c-s-last-operating-migrant-shelter-leave/",
+   "source_date": "2025-07-18",
+   "quote": "the former rehabilitation facility, operated by SAMU First Response, was the District's sole migrant shelter",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "The Harbor Light shelter closed in July 2025, and the Department of Human Services said the Office of Migrant Services would not operate in fiscal year 2026. This explains why the purchase orders stop in 2025.",
+   "source_title": "Street Sense Media, 'Residents at D.C.'s last operating migrant shelter told to leave'",
+   "source_url": "https://streetsensemedia.org/article/residents-at-d-c-s-last-operating-migrant-shelter-leave/",
+   "source_date": "2025-07-18",
+   "quote": "there will no longer be a need to continue to operate OMS in Fiscal Year 2026",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "federal",
+   "statement": "USAspending shows no federal prime contract or grant to SAMU Foundation; it lists one sub-grant of $338,826 from Project HOPE under a Department of State award, dated November 2025.",
+   "source_title": "USAspending.gov API, spending_by_award sub-award search for recipient 'SAMU FOUNDATION' (POST query)",
+   "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+   "source_date": "2025-11-08",
+   "quote": "\"Sub-Awardee Name\":\"SAMU FOUNDATION\",\"Sub-Award Amount\":338826.0",
+   "confidence": "read-source"
+  }
+ ],
+ "not_found": [
+  "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"SAMU\" (https://ocp.dc.gov/page/excluded-parties-list)",
+  "DC Inspector General site search for \"SAMU\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=SAMU). This searches page titles and summaries, not the full text of every report.",
+  "No DC Inspector General or DC Auditor report on the Office of Migrant Services or SAMU was found by web search on 2026-12-20 (queries: 'Office of Migrant Services SAMU audit', 'DC Auditor Inspector General Office of Migrant Services').",
+  "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names SAMU.",
+  "No lawsuit naming SAMU First Response or SAMU Foundation was found by news search on 2026-12-20; court dockets were not searched.",
+  "No Council approval document was found for SAMU contracts after CW103879 (the 2024-2025 purchase orders total far more than that contract's $2.96 million). Searched dccouncil.gov files by web search; the Council's own legislation system could not be searched.",
+  "The city's published performance report for the Deputy Mayor for Health and Human Services, fiscal year 2025, has an Office of Migrant Services section with 'No Related Measures', so it gives no performance data on the programme (https://oca.dc.gov/sites/default/files/dc/sites/oca/FY25%20PAR%20-%20DMHHS.pdf).",
+  "The federal grant reported by DCist in 2022 does not appear as a prime award to SAMU on USAspending; the granting programme was not identified in a source that was opened."
+ ],
+ "could_not_check": [
+  "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+  "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+  "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+  "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+  "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+  "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+  "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+  "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+  "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run"
+ ]
+}
