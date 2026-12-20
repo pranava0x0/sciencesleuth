@@ -72,3 +72,10 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - The Board delegation rule as now posted shows $500,000 for some General Services and Transportation contract types until 2030. The effective date is not confirmed; FY2026 may be affected.
 - The agenda scan reads only the 2026 agendas posted on the Board home page. One gave no text. Agendas for 2019-2025 and eMMA award pages are unchecked (eMMA sits behind a captcha).
 - Payee names that do not look like organizations are withheld at freeze time with a keyword rule (1,520 of 6,530 names). It is not a guarantee.
+
+## Virginia purchase limits check (20 Dec 2026)
+
+- eVA files are line-level with versioned orders, replacement rows for cancelled lines and a fiscal-year layout; the order-total rule is in the script.
+- Universities follow their own purchasing manuals; the check reads only the state agency manual.
+- The 2022 and 2024 amendments to Va. Code 2.2-4303 were not retrieved. Manual page numbers were read with a PDF library outside the standard-library pipeline.
+- Round-number controls at $5,000 (1.7 times) and $25,000 (1.4 times) are unexplained; the pile-up could partly be vendors pricing just under $10,000. The Veterans Services and Norfolk State examples have no documents explaining the amounts.
