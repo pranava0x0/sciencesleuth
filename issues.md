@@ -86,3 +86,10 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - Contract amounts are agency-typed, sometimes a total and sometimes the added amount, so amendment increases are questions only.
 - The Sole Source Contracts Database needs a login and the public posting list is not published as a file, so no filing or justification was checked. A records request to the department is the next step.
 - The start date of the wording that sole-source contracts at or below the direct-buy limit need not be filed is not established. The statute has no dollar exemption.
+
+## Washington tide-gauge check (20 Dec 2026)
+
+- NOAA's flood-level file gives no unit or datum. Feet above station datum was inferred because it reproduces NOAA's annual counts (245 against 246 days). Confirm with NOAA.
+- Our counts use hourly values in local standard time and differ from NOAA's by 2 or more days in 6 years; NOAA's day boundary and data source are unverified.
+- The river rule is a flow percentile on one gauge, not a storm model. Storms can raise tide and river together.
+- The sea-level counterfactual uses one straight-line trend, which includes land sinking. Gauge benchmark history and the 1927-30 gap are unchecked. Baltimore and Annapolis are regional, not independent, controls.
