@@ -1,6 +1,6 @@
 """Orders in one fiscal year that total more than $1 million against a contract whose every listed
 amount is under $1 million. Comparing spending with the authorised ceiling is a standard contract
-audit test; the DC Inspector General applied it to the Council line in report 23-E-09."""
+audit test."""
 from collections import defaultdict
 from .contracts import COUNCIL, COUNCIL_LIMIT, COUNCIL_SOURCE, council_filings, council_state, LINE, LIST, ORDERS, RULE, SOURCES, contract_key, is_schedule, rows
 
@@ -54,7 +54,7 @@ def analyze(data, p):
         'council_counts': {k: count(k) for k in order},
         'contract_years': len(out), 'contracts': len({r['contract'] for r in out}), 'single_supplier_contract_years': len(one_vendor),
         'rows': out[:p['list_top']], 'flags': flags[:p['list_top']], 'flag_count': len(flags),
-        'rule': RULE, 'sources': SOURCES + [COUNCIL_SOURCE, {'label': 'DC Inspector General report 23-E-09', 'url': 'https://oig.dc.gov'}],
+        'rule': RULE, 'sources': SOURCES + [COUNCIL_SOURCE],
         'limits': ['The order’s contract field is typed by hand. Orders that cite a number by mistake are counted against it; orders with several suppliers under one number are a sign of that.',
                    'A listed amount can be one agency’s ceiling while several agencies order against the same number.',
                    'An order total is the amount ordered, not paid, and a revised order shows only its latest total.',
