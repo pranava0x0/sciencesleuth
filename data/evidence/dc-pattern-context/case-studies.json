@@ -43,7 +43,11 @@
      "rule": "No rule bars weekend purchases. GAO's audit guide says a weekend test “would not be effective if the organization's operations routinely involve weekend and holiday purchasing.”",
      "url": "https://www.gao.gov/assets/a76724.html"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "card-limit",
+    "text": "Card limit. Hotel nights at one rate stay under it; 2025 had 145 charges citywide above the limit in effect, 0.53% of charges."
+   }
   },
   {
    "id": "catering",
@@ -80,7 +84,11 @@
      "rule": "OCP card policy lists food as prohibited unless OCP approves a waiver before the purchase.",
      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "food",
+    "text": "Card limit and food rule. It is the largest single food charge of 1,839 in 2022–2025 and one of five food charges of $10,000 or more; past audits questioned $145,193 in staff food in 2016 and $426,638 in COVID-19 catering."
+   }
   },
   {
    "id": "stockbridge",
@@ -117,7 +125,11 @@
      "rule": "DCPS card rules: up to $5,000 for goods, $2,500 for services, $2,000 for construction; food, catering and entertainment need prior authorization.",
      "url": "https://dcps.dc.gov/node/1320606"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "splitting",
+    "text": "Splitting rule. It is the largest of 23 same-day groups outside hotels and travel."
+   }
   },
   {
    "id": "edconnective",
@@ -154,7 +166,11 @@
      "rule": "DCPS card rules: up to $5,000 for goods, $2,500 for services, $2,000 for construction; food, catering and entertainment need prior authorization.",
      "url": "https://dcps.dc.gov/node/1320606"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "splitting",
+    "text": "Splitting rule and the $2,500 services limit."
+   }
   },
   {
    "id": "bound-tree",
@@ -191,7 +207,11 @@
      "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
      "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "splitting",
+    "text": "Splitting rule."
+   }
   },
   {
    "id": "us-mint",
@@ -234,7 +254,11 @@
      "rule": "6B DCMR § 1905.2: a tangible employee award such as a pin or plaque may be worth no more than $50.",
      "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/district-of-columbia-administrative-code/title-6-personnel/subtitle-6-b-government-personnel/chapter-6-b19-incentive-awards/rule-6-b1905-non-monetary-awards"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "awards",
+    "text": "Card limit and the $50 award cap. The coin purchases are $240,640 of the $676,586 that cards spent at award sellers in 2022–2025."
+   }
   },
   {
    "id": "masters",
@@ -271,13 +295,17 @@
      "rule": "D.C. Code § 50-211.05: only the Public Works director (and exempt agencies such as police) may buy or lease vehicles for the District.",
      "url": "https://code.dccouncil.gov/us/dc/council/code/titles/50/chapters/2/index.full.html"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "card-limit",
+    "text": "Card limit. Public Works has the most money past the limit in effect of any agency in 2022–2025, $1.2m in 34 charges."
+   }
   },
   {
    "id": "fort-myer",
    "question": "Why is a $101.5m DDOT order with Fort Myer Construction on its twelfth version?",
    "status": "Open",
-   "answer": "No public record names its contract, DCKA-2018-C-0006, so the reason for the twelve versions is unknown.",
+   "answer": "No public record names its contract, DCKA-2018-C-0006: a search of Council filings with document text on 20 December 2026 found none, so the reason for the twelve versions is unknown.",
    "data": "PO584810-V12, $101,544,352.32. The order file keeps only the latest version, so the first amount is not known.",
    "ordinary": "A multi-year construction program funded year by year through order revisions.",
    "problem": "Growth beyond what the Council approved, or changes made without the approvals the law requires.",
@@ -293,6 +321,12 @@
      "url": "https://dcauditor.org/wp-content/uploads/2026/06/Top.District.Vendors.Report.6.18.26.Web_-1.pdf",
      "date": "18 June 2026",
      "claim": "Fort Myer “received more than $426 million from the District” in fiscal 2020–2022."
+    },
+    {
+     "name": "Council act B24-0828",
+     "url": "https://lims.dccouncil.gov/Legislation/B24-0828",
+     "date": "July 2022",
+     "claim": "Approves Modification Nos. 1, 2 and 6 to Contract No. DCAM-21-CS-IFB-0001 with Fort Myer Construction, raising it from $9,976,624.90 to $11,378,319.55, and authorizes payment for services received and to be received. This is a different contract from the order above."
     }
    ],
    "records": "The contract DCKA-2018-C-0006, its modifications and their Council approvals.",
@@ -304,7 +338,11 @@
      "rule": "D.C. Code § 1-204.51: contracts over $1 million in 12 months, and modifications that take them there, need Council approval; the inspector general found in 2023 that contracts passing $1 million without approval were “pervasive across the District.”",
      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
     }
-   ]
+   ],
+   "cap": {
+    "anchor": "council",
+    "text": "$1 million Council approval. Of the 15 most-revised orders of $1 million or more, it is one of three with no Council filing that names its contract. A different Fort Myer contract with General Services, DCAM-21-CS-IFB-0001, had three modifications approved by the Council after the fact in 2022 (B24-0828)."
+   }
   }
  ]
 }

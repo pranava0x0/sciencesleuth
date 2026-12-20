@@ -1,0 +1,314 @@
+{
+ "name": "vendor_share",
+ "category": "One supplier dominating an agency",
+ "question": "Which suppliers hold the largest share of an agency's purchase orders?",
+ "run_date": "2026-12-20",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "min_pair_total": 75000000,
+  "share_flag": 0.25
+ },
+ "inputs": {
+  "top_pairs": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Agency and supplier pairs with $75 million or more in orders, 2022-2025.",
+   "query": "vendor_share/top_pairs"
+  },
+  "by_agency_raw": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/run_detectors.py --fetch on 2026-12-20. It replaces the 2026-12-19 browser capture, whose no-contract bucket used an unrecorded list of placeholder values; order counts and totals per agency are unchanged.",
+   "query": "order_labels/by_agency_raw"
+  }
+ },
+ "queries": {
+  "top_pairs": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY_ACRONYM%2CSUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D&havingClause=SUM%28POTOTAL%29+%3E%3D+75000000"
+ },
+ "result": {
+  "summary": "30 agency and supplier pairs reach $75m in 2022-2025 orders; in 5 the supplier holds 25% or more of the agency's order dollars.",
+  "pairs": [
+   {
+    "agency": "DOEE",
+    "supplier": "VERMONT ENERGY INVESTMENT CORP",
+    "orders": 4,
+    "total": 229766967.18,
+    "agency_total": 398886272.0,
+    "share": 0.576
+   },
+   {
+    "agency": "DMPED",
+    "supplier": "DC ARENA LIMITED PARTNERSHIP",
+    "orders": 1,
+    "total": 427499999.9,
+    "agency_total": 816637947.68,
+    "share": 0.5235
+   },
+   {
+    "agency": "DOC",
+    "supplier": "UNITY HEALTH CARE INC.",
+    "orders": 13,
+    "total": 136046038.06,
+    "agency_total": 261836464.32,
+    "share": 0.5196
+   },
+   {
+    "agency": "DCPL",
+    "supplier": "SMOOT GILBANE III MLK A Joint Venture",
+    "orders": 2,
+    "total": 97054721.76,
+    "agency_total": 200956677.28,
+    "share": 0.483
+   },
+   {
+    "agency": "DHS",
+    "supplier": "The Community Partnership For The Prevention of Homelessness",
+    "orders": 28,
+    "total": 359318582.02,
+    "agency_total": 1301117639.83,
+    "share": 0.2762
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "orders": 90,
+    "total": 538494105.11,
+    "agency_total": 2201937684.94,
+    "share": 0.2446
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "OST, INC.",
+    "orders": 596,
+    "total": 90134500.11,
+    "agency_total": 392679921.82,
+    "share": 0.2295
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "SODEXOMAGIC LLC",
+    "orders": 170,
+    "total": 146423773.84,
+    "agency_total": 809523404.61,
+    "share": 0.1809
+   },
+   {
+    "agency": "DGS",
+    "supplier": "MCN BUILD INC.",
+    "orders": 73,
+    "total": 709428118.81,
+    "agency_total": 4223392571.07,
+    "share": 0.168
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "COMPUTER AID, INC",
+    "orders": 1058,
+    "total": 110803280.17,
+    "agency_total": 771990049.86,
+    "share": 0.1435
+   },
+   {
+    "agency": "OCTO",
+    "supplier": "COMPUTER AID, INC",
+    "orders": 1572,
+    "total": 92003795.4,
+    "agency_total": 645369506.33,
+    "share": 0.1426
+   },
+   {
+    "agency": "DMPED",
+    "supplier": "U.S. Bank Trust Company Nation",
+    "orders": 7,
+    "total": 112099770.34,
+    "agency_total": 816637947.68,
+    "share": 0.1373
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "SECURITY ASSURANCE MANAGEMENT INC",
+    "orders": 5,
+    "total": 104004543.43,
+    "agency_total": 809523404.61,
+    "share": 0.1285
+   },
+   {
+    "agency": "OCTO",
+    "supplier": "CDW GOVERNMENT LLC",
+    "orders": 42,
+    "total": 75973002.54,
+    "agency_total": 645369506.33,
+    "share": 0.1177
+   },
+   {
+    "agency": "DHS",
+    "supplier": "GREATER WASHINGTON URBAN LEAGUE",
+    "orders": 8,
+    "total": 147616603.26,
+    "agency_total": 1301117639.83,
+    "share": 0.1135
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "CONDUENT STATE HEALTHCARE LLC",
+    "orders": 3,
+    "total": 85672000.0,
+    "agency_total": 771990049.86,
+    "share": 0.111
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "CAPITOL PAVING OF DC INC",
+    "orders": 66,
+    "total": 231187879.2,
+    "agency_total": 2201937684.94,
+    "share": 0.105
+   },
+   {
+    "agency": "DGS",
+    "supplier": "UHS BUILDING SOLUTIONS INC",
+    "orders": 7,
+    "total": 388883511.0,
+    "agency_total": 4223392571.07,
+    "share": 0.0921
+   },
+   {
+    "agency": "DGS",
+    "supplier": "Smoot Construction Company of Washington",
+    "orders": 34,
+    "total": 296644125.01,
+    "agency_total": 4223392571.07,
+    "share": 0.0702
+   },
+   {
+    "agency": "DGS",
+    "supplier": "CHIARAMONTE CONSTRUCTION COMP",
+    "orders": 167,
+    "total": 211490348.89,
+    "agency_total": 4223392571.07,
+    "share": 0.0501
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "Plenary Infrastructure DC LLC",
+    "orders": 18,
+    "total": 100574510.27,
+    "agency_total": 2201937684.94,
+    "share": 0.0457
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SECURITY ASSURANCE MANAGEMENT INC",
+    "orders": 220,
+    "total": 188915158.89,
+    "agency_total": 4223392571.07,
+    "share": 0.0447
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "RATP Dev USA Inc. DBA DC Circulator",
+    "orders": 10,
+    "total": 78295353.75,
+    "agency_total": 2201937684.94,
+    "share": 0.0356
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "LYFT BIKES AND SCOOTERS, LLC",
+    "orders": 15,
+    "total": 77431399.18,
+    "agency_total": 2201937684.94,
+    "share": 0.0352
+   },
+   {
+    "agency": "DGS",
+    "supplier": "GCS INC.",
+    "orders": 45,
+    "total": 118060134.66,
+    "agency_total": 4223392571.07,
+    "share": 0.028
+   },
+   {
+    "agency": "DGS",
+    "supplier": "KEYSTONE PLUS CONSTRUCTION COR",
+    "orders": 99,
+    "total": 114891244.17,
+    "agency_total": 4223392571.07,
+    "share": 0.0272
+   },
+   {
+    "agency": "DGS",
+    "supplier": "GILBANE BUILDING CO.",
+    "orders": 17,
+    "total": 111633664.69,
+    "agency_total": 4223392571.07,
+    "share": 0.0264
+   },
+   {
+    "agency": "DGS",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "orders": 19,
+    "total": 99457613.96,
+    "agency_total": 4223392571.07,
+    "share": 0.0235
+   },
+   {
+    "agency": "DGS",
+    "supplier": "Chiaramonte-Davis a Joint Venture",
+    "orders": 7,
+    "total": 87068909.18,
+    "agency_total": 4223392571.07,
+    "share": 0.0206
+   },
+   {
+    "agency": "DGS",
+    "supplier": "BSC-CWC TRUESDELL JV LLC",
+    "orders": 8,
+    "total": 86387020.0,
+    "agency_total": 4223392571.07,
+    "share": 0.0205
+   }
+  ],
+  "flags": [
+   {
+    "agency": "DOEE",
+    "supplier": "VERMONT ENERGY INVESTMENT CORP",
+    "orders": 4,
+    "total": 229766967.18,
+    "agency_total": 398886272.0,
+    "share": 0.576
+   },
+   {
+    "agency": "DMPED",
+    "supplier": "DC ARENA LIMITED PARTNERSHIP",
+    "orders": 1,
+    "total": 427499999.9,
+    "agency_total": 816637947.68,
+    "share": 0.5235
+   },
+   {
+    "agency": "DOC",
+    "supplier": "UNITY HEALTH CARE INC.",
+    "orders": 13,
+    "total": 136046038.06,
+    "agency_total": 261836464.32,
+    "share": 0.5196
+   },
+   {
+    "agency": "DCPL",
+    "supplier": "SMOOT GILBANE III MLK A Joint Venture",
+    "orders": 2,
+    "total": 97054721.76,
+    "agency_total": 200956677.28,
+    "share": 0.483
+   },
+   {
+    "agency": "DHS",
+    "supplier": "The Community Partnership For The Prevention of Homelessness",
+    "orders": 28,
+    "total": 359318582.02,
+    "agency_total": 1301117639.83,
+    "share": 0.2762
+   }
+  ]
+ }
+}

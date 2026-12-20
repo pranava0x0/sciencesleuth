@@ -1,5 +1,5 @@
 """Single charges far above the card limit (GAO-03-678G). Some cards carry raised limits, so a charge
-over the limit needs the card's approved limit before it means anything."""
+over the limit needs the card's approved limit before it means anything. card_cap counts against the limit in effect on each date."""
 from .common import CARD_LAYER, Query, between, records
 
 NAME = 'card_over_limit'
