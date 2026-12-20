@@ -66,3 +66,9 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - analyze.py rewrites docs/manifest.json from local files only, dropping Kepler entries on a fresh clone.
 - Not rechecked for lack of raw data in the cloud checkout: dc.html's 34,742-order screen, plate-image and long-term oxygen pipelines, papyrus measurements, the Liang and Li scores, school archive OCR, and about a dozen DC follow-up files (housing trust fund, homeless services, child welfare letter contracts, teacher cards and others).
 - Pre-merge review, not fixed: revision bands use '%-V1_', which misses V20 and later; "under $5,000" and "at or under" are used for the same test in places; card_outliers figures and dc-review cards are typed but match their data; browser captures lack exact search URLs; dc_vendors year groups use the server's year, not the corrected order date (four-year totals are unaffected); four http:// links in dc-history-library.json; dc.html names a person from a Justice Department plea (on main before this PR); the dc-oah title is not a question.
+## Maryland Board line check (20 Dec 2026)
+
+- Maryland publishes no award-level contract or purchase-order file. The payments file is annual agency-vendor totals, so the page tests a weaker question than the one asked.
+- The Board delegation rule as now posted shows $500,000 for some General Services and Transportation contract types until 2030. The effective date is not confirmed; FY2026 may be affected.
+- The agenda scan reads only the 2026 agendas posted on the Board home page. One gave no text. Agendas for 2019-2025 and eMMA award pages are unchecked (eMMA sits behind a captcha).
+- Payee names that do not look like organizations are withheld at freeze time with a keyword rule (1,520 of 6,530 names). It is not a guarantee.
