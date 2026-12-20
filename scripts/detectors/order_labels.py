@@ -1,7 +1,10 @@
 """Orders made without competition or without a contract (OCP 2024 red flags; World Bank). Order titles
 that say sole source, emergency or letter contract are counted. Contract numbers are not used to find
 non-competitive awards: DGS numbers such as DCAM-22-NC-... mark non-construction work, not a
-non-competitive award. A title word is a lead, not a finding; many emergency orders are proper."""
+non-competitive award. A title word is a lead, not a finding; many emergency orders are proper.
+An order has no contract number when the field is empty or holds a placeholder such as N/A, None or PO.
+The first capture (19 December 2026) used an unrecorded list of placeholders; the 20 December 2026 fetch
+uses the list in PARAMS, which gives the same 16 agencies with slightly different shares."""
 from .common import PO_ID, PO_LAYER, Query, dedupe_identical, records
 from .orders import END, START, universe
 
@@ -13,6 +16,8 @@ PARAMS = {
     'end': END,
     'words': ['SOLE SOURCE', 'EMERGENCY', 'LETTER CONTRACT'],  # words in the order title
     'keyword_min_total': 5000000,    # flag agencies whose labeled orders reach this
+    # contract-number entries counted as no contract number, compared in upper case, besides an empty field
+    'no_contract_values': ['N/A', 'NA', 'NONE', 'PO', 'SEE PO', 'PO ISSUE', 'PO ISSUED', 'TBD', 'QUOTE', ' '],
     'none_share_flag': 0.25,         # flag agencies with this share of order dollars on orders with no contract number
     'none_min_agency_total': 10000000,
 }
@@ -22,9 +27,10 @@ def queries(p):
     u = universe(p)
     words = ' OR '.join(f"UPPER(POTITLE) LIKE '%{w}%'" for w in p['words'])
     stats = [('count', PO_ID, 'n'), ('sum', 'POTOTAL', 't')]
+    blanks = ','.join(f"'{v}'" for v in p['no_contract_values'])
     return {'title_keywords': Query(PO_LAYER, f'{u} AND ({words})', ['agency', 'n', 't'], ['AGENCY_ACRONYM'], stats),
             'by_agency_raw': Query(PO_LAYER, u, ['agency', 'bucket', 'n', 't'],
-                                   ['AGENCY_ACRONYM', "CASE WHEN CONTRACTNUMBER IS NULL OR CONTRACTNUMBER = '' THEN 'none' ELSE 'k' END"], stats)}
+                                   ['AGENCY_ACRONYM', f"CASE WHEN CONTRACTNUMBER IS NULL OR UPPER(CONTRACTNUMBER) IN ({blanks}) THEN 'none' ELSE 'k' END"], stats)}
 
 
 def agency_totals(rows):

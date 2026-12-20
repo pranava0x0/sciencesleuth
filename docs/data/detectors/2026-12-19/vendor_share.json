@@ -16,9 +16,9 @@
    "query": "vendor_share/top_pairs"
   },
   "by_agency_raw": {
-   "retrieved": "2026-12-19",
-   "capture": "Read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Bucket nc here used '-NC-' and '-EM-' in contract numbers plus title words; see the detector for why '-NC-' is not used.",
-   "query": "order_labels/by_agency"
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/run_detectors.py --fetch on 2026-12-20. It replaces the 2026-12-19 browser capture, whose no-contract bucket used an unrecorded list of placeholder values; order counts and totals per agency are unchanged.",
+   "query": "order_labels/by_agency_raw"
   }
  },
  "queries": {

@@ -83,6 +83,20 @@ class Synthetic(unittest.TestCase):
         self.assertEqual(common.rows_from_features(q, [{'attributes': {'EXPR1': 49, 'N': 1509}}]), [[49, 1509]])
 
 
+    def test_rows_from_features_collapses_spaces(self):
+        q = common.Query('x', '1=1', ['agency', 'n'], ['AGENCY'], [('count', 'OBJECTID', 'n')])
+        self.assertEqual(common.rows_from_features(q, [{'attributes': {'AGENCY': 'Department of  Youth Rehabilitation Services', 'N': 2}}]),
+                         [['Department of Youth Rehabilitation Services', 2]])
+
+    def test_category_query_allows_doubled_spaces(self):
+        from detectors import card_merchant_categories as c
+        self.assertIn("LIKE '%GIFT%CARD%'", c.queries(c.PARAMS)['by_category'].where)
+
+    def test_no_contract_query_counts_placeholders(self):
+        where = order_labels.queries(order_labels.PARAMS)['by_agency_raw'].group_by[1]
+        self.assertIn("UPPER(CONTRACTNUMBER) IN ('N/A'", where)
+
+
 class Frozen(unittest.TestCase):
     """The frozen inputs reproduce the figures the pages quote."""
     @classmethod
@@ -108,6 +122,12 @@ class Frozen(unittest.TestCase):
 
     def test_mayor_duplicates_collapsed(self):
         self.assertIn('EOM', self.out['order_labels']['duplicate_listings'][0])
+
+    def test_merchant_categories(self):
+        self.assertEqual(self.out['card_merchant_categories']['total'], 358554.36)
+
+    def test_no_contract_agencies(self):
+        self.assertEqual(len(self.out['order_labels']['no_contract']), 16)
 
     def test_shares_are_fractions(self):
         for p in self.out['vendor_share']['pairs']:

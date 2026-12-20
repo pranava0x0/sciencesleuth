@@ -9,5 +9,5 @@
   {"agency": "Office on Asian/Pacific Affairs", "short": "Asian and Pacific Islander Affairs", "near": 7, "base": 19, "finding": "A 2025 Council committee draft questioned grouped 2024 card charges.", "finding_source": "dc-purchase-card-context-checks.json (committee circulation draft)", "verified_here": false},
   {"agency": "Child & Family Services Administration", "short": "Child and Family Services", "near": 8, "base": 29, "finding": "2008 DC Auditor audit found successive letter contracts that split service costs (contracts, not cards).", "finding_source": "dc-cfsa-letter-contract-history.json (DCA082008, Table II)", "verified_here": true}
  ],
- "note": "Youth Rehabilitation Services (four 2024 electrical charges an agency table says OCP approved splitting) has no charges from $4,000 to $4,999.99 in these years. Latino Affairs has 1 near and 2 base charges, too few to compare."
+ "note": "Youth Rehabilitation Services (four 2024 electrical charges an agency table says OCP approved splitting) has 18 near and 60 base charges in these years; see youth-rehabilitation-near.json. Corrected 2026-12-20: this note first said it had none, because the query used the agency name with one space and the layer spells it with two. Latino Affairs has 1 near and 2 base charges, too few to compare."
 }
