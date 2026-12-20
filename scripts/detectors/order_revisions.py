@@ -47,10 +47,10 @@ def analyze(data, p):
         return {'orders': n, 'heavily_revised': sum(r['n'] for r in heavy), 'heavily_revised_total': round(sum(r['t'] for r in heavy), 2),
                 'share': round(sum(r['n'] for r in heavy) / n, 4) if n else 0}
     large, small = share('1m'), share('lt1m')
-    if 'largest' in data:   # first capture kept both lists in one file
-        rows = records(data['largest'])
-    else:
+    if 'largest_v10' in data and 'largest_v5to9' in data:   # a --fetch run saves the two lists separately
         rows = records(data['largest_v10']) + records(data['largest_v5to9'])
+    else:   # the first browser capture kept both lists in one file
+        rows = records(data['largest'])
     flags = sorted(({'order': r['ponumber'], 'versions': revisions(r['ponumber']), 'total': r['pototal'], 'agency': r['agency'],
                      'supplier': r['supplier'], 'contract': r['contract']} for r in rows), key=lambda f: -f['total'])
     return {'summary': f"{large['heavily_revised']} of {large['orders']:,} orders of ${p['large']:,} or more ({large['share']:.1%}) have "
