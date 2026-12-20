@@ -151,7 +151,7 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
     rows, $118.2m twice). The published builds keep one row per PO number.
   - Carried-page fixes: the year-end page no longer credits the OIG with the
     delivery-date test (it is our next step); the $100,000 page says "over
-    $10,000 and up to $100,000", drops every status starting "Cancel", and
+    $10,000 and up to $100,000", keeps the status "Canceling" like the other order pages (633 with PO694811, 632 without), and
     notes that several same-vendor groups are plainly separate purchases.
   - Card page: charges from $4,000 to $4,999.99 went from 3-11 a month
     (Jan-Aug 2014) to a 21-32% share from October 2014, which fits a higher
