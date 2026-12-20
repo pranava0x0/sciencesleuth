@@ -1,6 +1,6 @@
 """Card charges on weekends and city holidays (ACFE and GAO-03-678G). Agencies that work around the
-clock (police, fire) or run weekend programs will show higher shares for ordinary reasons. Posting
-dates can trail the purchase by a day or two."""
+clock (police, fire) or run weekend programs will show higher shares for ordinary reasons. The layer
+does not say whether its transaction date is the purchase day or the posting day."""
 from .common import CARD_LAYER, Query, between, records, weekend_and_holidays
 
 NAME = 'weekend_holiday'
@@ -36,6 +36,6 @@ def analyze(data, p):
                          'weekend_total': round(w['t'], 2)})
     rows.sort(key=lambda r: -r['share'])
     flags = [r for r in rows if r['share'] >= p['share_ratio'] * city]
-    return {'summary': f"{n_wk:,} of {n_all:,} charges in {p['year']} ({city:.1%}) posted on a weekend or holiday; "
+    return {'summary': f"{n_wk:,} of {n_all:,} charges in {p['year']} ({city:.1%}) are dated on a weekend or holiday; "
                        f"{len(flags)} agencies with {p['min_charges']} or more charges reach {p['share_ratio']}× that share.",
             'citywide_share': round(city, 4), 'days': len(weekend_and_holidays(p['year'], p['holidays'])), 'agencies': rows, 'flags': flags}

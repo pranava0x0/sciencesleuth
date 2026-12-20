@@ -85,6 +85,12 @@ QUERIES = {
     'dcps_low_limit_categories': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND ((TRANSACTION_AMOUNT >= 2400 AND TRANSACTION_AMOUNT <= 2500) OR (TRANSACTION_AMOUNT >= 1900 AND TRANSACTION_AMOUNT <= 2000))",
                                       groupByFieldsForStatistics="MCC_DESCRIPTION,CASE WHEN TRANSACTION_AMOUNT >= 2400 AND TRANSACTION_AMOUNT <= 2500 THEN 'near2500' WHEN TRANSACTION_AMOUNT >= 1900 AND TRANSACTION_AMOUNT <= 2000 THEN 'near2000' ELSE 'x' END",
                                       outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 40', orderByFields='n DESC'),
+    'limit_shift_months': dict(where=f"TRANSACTION_DATE >= DATE '2025-01-01' AND TRANSACTION_AMOUNT > 5000 AND TRANSACTION_AMOUNT <= 10000 AND AGENCY <> '{DCPS}'",
+                               groupByFieldsForStatistics='EXTRACT(YEAR FROM TRANSACTION_DATE)*100+EXTRACT(MONTH FROM TRANSACTION_DATE)', outStatistics=stats(COUNT)),
+    'abc_dcps_sign': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics="CASE WHEN TRANSACTION_AMOUNT < 0 THEN 'refund' ELSE 'charge' END", outStatistics=stats(COUNT, TOTAL)),
+    'bins_wide': dict(where=YEARS + ' AND TRANSACTION_AMOUNT >= 1000 AND TRANSACTION_AMOUNT < 5000', groupByFieldsForStatistics='FLOOR(TRANSACTION_AMOUNT/100)', outStatistics=stats(COUNT)),
+    'youth_rehabilitation_near': dict(where=YEARS + " AND AGENCY LIKE 'Department of%Youth Rehabilitation Services' AND TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 5000",
+                                      groupByFieldsForStatistics="AGENCY,CASE WHEN TRANSACTION_AMOUNT >= 4900 THEN 'near' WHEN TRANSACTION_AMOUNT < 4800 THEN 'base' ELSE 'mid' END", outStatistics=stats(COUNT)),
     'abc_same_day': dict(where=YEARS + " AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics='AGENCY,TRANSACTION_DATE', outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_AMOUNT', 'mx')), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='TRANSACTION_DATE'),
 }
 
@@ -165,7 +171,25 @@ def fetch():
     write(EVID / 'contract-c16077.json', dict(old, **dict(common, layer=PASS_LAYER), suppliers=sorted({r['SUPPLIER'] for r in get('contract_c16077_suppliers')}),
           rows=[dict(agency_code=r['AGENCYCODE'], lines=r['N'], first_ms=r['FIRST'], last_ms=r['LAST']) for r in get('contract_c16077')]))
     write(EVID / 'dcps-low-limit-categories.json', dict(common, query_id='dcps_low_limit_categories', rows=[dict(category=r['MCC_DESCRIPTION'], band=list(r.values())[1], count=r['N']) for r in get('dcps_low_limit_categories')]))
+    fetch_checks(common)
     write(EVID / 'abc-same-day.json', dict(common, query_id='abc_same_day', rows=[dict(agency=r['AGENCY'], transaction_date_ms=r['TRANSACTION_DATE'], count=r['N'], total=round(r['TOTAL'], 2), max_charge=r['MX']) for r in get('abc_same_day')]))
+
+
+def fetch_checks(common):
+    """Checks added in the 20 December 2026 review: when the 2025 change shows in the records, refunds in the
+    ABC count, the same pile-up test at other amounts, and the Youth Rehabilitation Services counts."""
+    vals = lambda r: list(r.values())
+    write(EVID / 'limit-shift-months.json', dict(common, query_id='limit_shift_months', rule='Charges above $5,000 and up to $10,000 by agencies other than DCPS, by month of transaction date, from January 2025.',
+          months={str(int(m)): n for m, n in sorted(map(vals, get('limit_shift_months')))}))
+    write(EVID / 'abc-dcps-sign.json', dict(common, query_id='abc_dcps_sign', rows=[dict(kind=k, count=n, total=round(t, 2)) for k, n, t in map(vals, get('abc_dcps_sign'))]))
+    write(EVID / 'bins-wide.json', dict(common, query_id='bins_wide', rows=[dict(floor_hundreds=int(b), count=n) for b, n in sorted(map(vals, get('bins_wide')))]))
+    yrs = {'near': 0, 'base': 0, 'mid': 0}
+    names = set()
+    for name, band, n in map(vals, get('youth_rehabilitation_near')):
+        yrs[band] += n
+        names.add(name)
+    write(EVID / 'youth-rehabilitation-near.json', dict(common, query_id='youth_rehabilitation_near', agency_names_in_layer=sorted(names),
+          note='The layer spells this agency with two spaces after "of"; a query for the single-space name returns no rows.', **yrs))
 
 
 def merchant_share(rows):
@@ -226,7 +250,14 @@ def build():
     o25 = load('outside-dcps-2500.json')
     rep = load('repeat-agencies.json')
     abc10 = load('abc-po-near10k-agencies.json')
-    rep_out = dict(rep, rows=[dict(r, ratio=round(r['near'] / (r['base'] / 8), 1)) for r in rep['rows']])
+    yrs = load('youth-rehabilitation-near.json')
+    rep_out = dict(rep, rows=[dict(r, ratio=round(r['near'] / (r['base'] / 8), 1)) for r in rep['rows']],
+                   youth_rehabilitation=dict(near=yrs['near'], base=yrs['base'], ratio=round(yrs['near'] / (yrs['base'] / 8), 1), agency_names_in_layer=yrs['agency_names_in_layer']))
+    sign = {r['kind']: r for r in load('abc-dcps-sign.json')['rows']}
+    wide = {r['floor_hundreds']: r['count'] for r in load('bins-wide.json')['rows']}
+    # The same test at amounts with no known limit: last $100 before a round thousand against the eight $100 ranges ending $200 below it.
+    other_amounts = [dict(range=f'${k * 100:,}–${k * 100 + 99:,}.99', count=wide[k], ratio=round(wide[k] / (sum(wide[i] for i in range(k - 9, k - 1)) / 8), 1)) for k in (29, 39)]
+    shift_months = load('limit-shift-months.json')
     def ratio(b):
         return b['2490_2499'] / (b['2300_2399'] / 10)
     o25_out = dict(o25, ratio_other=round(ratio(o25['bands']['other_agencies']), 1), ratio_dcps=round(ratio(o25['bands']['dcps']), 1))
@@ -263,7 +294,8 @@ def build():
                   first=day(min(r['first_ms'] for r in c_rows)).isoformat(), last=day(max(r['last_ms'] for r in c_rows)).isoformat(), rows=c_rows, dcss_listing=c160['dcss_listing'])
     retrieved = max(x['retrieved'] for x in (yb, bins, merch, abc, same, share, dyear, cat, apass, hist, sdays, shift, a26))
     sh = {(r['period'], r['group'], r['band']): r['count'] for r in shift['rows']}
-    shift_out = dict(split_date=shift['split_date'], split_reason=shift['split_reason'], periods=shift['periods'], bands=shift['bands'], rows=shift['rows'])
+    shift_out = dict(split_date=shift['split_date'], split_reason=shift['split_reason'], periods=shift['periods'], bands=shift['bands'], rows=shift['rows'],
+                     other_agencies_5000_to_10000_by_month=dict(rule=shift_months['rule'], months=shift_months['months']))
     for per in ('before', 'after'):
         for grp in ('other', 'dcps'):
             b5, b10 = sh[(per, grp, 'base5')] / 8, sh[(per, grp, 'base10')] / 8
@@ -299,6 +331,7 @@ def build():
     baseline = sum(b[k]['count'] for k in range(40, 48)) / 8
     peak = b[49]
     ratio = peak['count'] / baseline
+    assert wide[49] == peak['count'] and all(wide[k] == b[k]['count'] for k in range(40, 48)), 'bins-wide.json and bins.json disagree'
 
     # ABC Technical Solution.
     rows = abc['rows']
@@ -315,6 +348,7 @@ def build():
     abc_all_total = sum(r['total'] for r in rows)
     abc_dcps_n = sum(v['count'] for v in dcps_years)
     abc_dcps_total = sum(v['total'] for v in dcps_years)
+    assert abc_dcps_n == sign['refund']['count'] + sign['charge']['count'], 'ABC yearly rows and charge/refund counts disagree'
     abc_agencies = len({r['agency'] for r in rows})
     abc_peak = next(r for r in merch['rows'] if r['merchant'].startswith('ABC TECHNICAL') and r['agency'] == DCPS)
 
@@ -374,10 +408,10 @@ def build():
         sources=dict(card_layer=LAYER, dcps_card_rules=DCPS_RULE, purchase_orders='data/dc-four-years.json', frozen_inputs='https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-card-limits'),
         queries={k: query_url(k) for k in QUERIES},
         citywide=dict(charges=card_n, total=round(card_total, 2), under_2500_charges=under_n, under_2500_share=round(under_n / card_n, 3), by_year=list(by_year.values()), layer=yb['layer_totals']),
-        heaping=dict(bins=bins['rows'], baseline_range='$4,000–$4,799.99 ($100 bins)', baseline_mean=round(baseline, 1), peak_range='$4,900–$4,999.99', peak_count=peak['count'], peak_total=peak['total'], ratio=round(ratio, 1)),
+        heaping=dict(bins=bins['rows'], baseline_range='$4,000–$4,799.99 ($100 bins)', baseline_mean=round(baseline, 1), peak_range='$4,900–$4,999.99', peak_count=peak['count'], peak_total=peak['total'], ratio=round(ratio, 1), same_test_at_other_amounts=other_amounts),
         near_limit_merchants=merch['rows'],
         abc=dict(card_name='ABC TECHNICAL SOLUTION', purchase_order_name='ABC TECHNICAL SOLUTIONS INC', all_agencies=dict(charges=abc_all_n, total=round(abc_all_total, 2), agencies=abc_agencies),
-                 dcps=dict(charges=abc_dcps_n, total=round(abc_dcps_total, 2), by_year=dcps_years, peak_range_charges=abc_peak['count'], peak_share_citywide=round(abc_peak['count'] / peak['count'], 3)),
+                 dcps=dict(charges=abc_dcps_n, total=round(abc_dcps_total, 2), refund_rows=sign['refund']['count'], refund_total=sign['refund']['total'], positive_charges=sign['charge']['count'], positive_total=sign['charge']['total'], by_year=dcps_years, peak_range_charges=abc_peak['count'], peak_share_citywide=round(abc_peak['count'] / peak['count'], 3)),
                  dcps_same_day=dict(rule='Two or more charges on one day, each at or below $5,000, together above $5,000', days=days_n, charges=days_charges, total=round(days_total, 2), share_of_dcps_total=round(days_total / abc_dcps_total, 3), largest=top_days, all_days=days),
                  purchase_order_groups=abc_pass),
         dcps_comparison=dict(note='Share of each seller descriptor\'s positive DCPS charges, 2022-2025, from $4,900 to $4,999.99. Purchase-order names are matched by name only.',
@@ -402,6 +436,7 @@ def build():
             'DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.',
             'Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.',
             'Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.',
+            f"ABC Technical Solution's DCPS counts by year include {sign['refund']['count']} refunds totaling {money(-sign['refund']['total'])}; its positive charges number {sign['charge']['count']} and total {money(sign['charge']['total'])}.",
             'Same-day counts per seller were tallied from a grouped server response; ABC Technical Solution\'s tally matches a separate query.',
             'Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.',
             'Dates are the layer\'s transaction dates. The layer is refreshed monthly and may revise earlier rows.',
@@ -551,6 +586,9 @@ def page(d):
     bt_top = max(bt_pre, key=lambda g: g['total'])
     bt_html = (f', a medical supply seller. Before the move to $10,000, Fire and EMS had {len(bt_pre)} days when two or more Bound Tree charges together passed $5,000 while each stayed at or below it; the largest was three charges totaling ${bt_top["total"]:,.2f} on {long_date(date.fromisoformat(bt_top["date"]))}. The card file names no station or cardholder, and we have not seen the invoices.') if od_name == 'Bound Tree Medical' and bt_pre else '.'
     lh = d['limit_history']
+    sm = d['limit_shift']['other_agencies_5000_to_10000_by_month']['months']
+    yrs = d['repeat_agencies']['youth_rehabilitation']
+    oa = hp['same_test_at_other_amounts']
     ly = {r['year']: r for r in lh['by_year']}
     pile25 = lambda yr: ly[yr]['n25'] / (ly[yr]['b25'] / 4)
     lm = lh['by_month']
@@ -565,7 +603,7 @@ def page(d):
       f'September 2014 had {next(r["over4000"] for r in lm if r["year"] == 2014 and r["month"] == 9)}, and from October 2014 to June 2015 the monthly share stayed between '
       f'{min(pct(r) for r in post):.0f} and {max(pct(r) for r in post):.0f} percent. By year, charges from $4,000 to $4,999.99 went from {over4k(2013)} in 2013 to {over4k(2014)} in 2014, {over4k(2015)} in 2015 and {over4k(2016)} in 2016. '
       f'Over the same years the pile-up just under $2,500 shrank, from {pile25(2013):.1f} times a typical $100 range in 2013 to {pile25(2016):.1f} times in 2016.</p>'
-      f'<p>This fits a higher single-purchase limit starting around October 2014, the start of fiscal year 2015. We have not found the policy that set it, so the date is our reading of the records, not a documented fact. Two documents fit that reading: OCP\'s chapter of the <a href="{e(lh_docs["ocp-budget-fy2014"]["url"])}">fiscal 2014 budget</a> describes the card as for purchases under $2,500, while the <a href="{e(lh_docs["ocp-budget-fy2015"]["url"])}">fiscal 2015 chapter</a> drops the figure, and OCP told the Council in <a href="{e(lh_docs["ocp-testimony-2015-03-18"]["url"])}">March 2015</a> that it had updated card policies "to reflect new limits" since 2009, without giving the new amounts. '
+      f'<p>This fits a higher single-purchase limit starting around September 2014, a month before fiscal year 2015 began. We have not found the policy that set it, so the date is our reading of the records, not a documented fact. Two documents fit that reading: OCP\'s chapter of the <a href="{e(lh_docs["ocp-budget-fy2014"]["url"])}">fiscal 2014 budget</a> describes the card as for purchases under $2,500, while the <a href="{e(lh_docs["ocp-budget-fy2015"]["url"])}">fiscal 2015 chapter</a> drops the figure, and OCP told the Council in <a href="{e(lh_docs["ocp-testimony-2015-03-18"]["url"])}">March 2015</a> that it had updated card policies "to reflect new limits" since 2009, without giving the new amounts. '
       f'The records have no charges in either range for July 2015 and only 13 for December 2015.</p></details>')
     dcps_po = [g for g in a['purchase_order_groups'] if g['agency'] == DCPS]
     ddot_po = [g for g in a['purchase_order_groups'] if g['agency'] != DCPS]
@@ -578,7 +616,7 @@ def page(d):
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-mobile.svg"><img src="assets/dc-card-limits.svg" alt="Bar chart of card charges in $100 ranges. Most ranges between $3,000 and $4,800 hold about 250 to 500 charges; $4,900 to $4,999.99 holds {hp['peak_count']:,}."></picture><figcaption>Smaller peaks at $2,000–$2,099 and $2,400–$2,599 sit at the DCPS limits for construction ($2,000) and services ($2,500); at DCPS, the merchant types most common from $2,400 to $2,500 are education and professional services. <a href="data/dc-card-limits.json">Counts</a> from the <a href="{LAYER}">city's card records</a>; limits from <a href="{DCPS_RULE}">DCPS</a>.</figcaption></figure>
 <p><strong>New check.</strong> Purchase-order records do not promise to cover purchases under $2,500, and {c['under_2500_share']:.0%} of the {c['charges']:,} card charges in these years are below that amount. A charge near a limit is normal when someone spends up to an approved amount. It does not establish a split purchase.</p>
 <h3>Does the pile-up follow the limit?</h3>
-<p>It appears to. The city purchasing office's <a href="{OCP_PLAN}">fiscal 2026 performance plan</a> lists raising the citywide single-purchase card limit from $5,000 to $10,000 (page 12); its <a href="{OCP_PAR25}">fiscal 2025 performance report</a> still describes single purchases as under $5,000 (section 5.5). We have not seen the signed policy or confirmed when it took effect, but the records change around October 29, 2025, which we use as the dividing line. In the year before, agencies other than DCPS made {lsa['other_before']} charges between $9,000 and $9,999.99. In the 13 months after, {lsa['other_agencies_after']} agencies made {lsa['other_after']}, {ls['other_after']['near10']} of them from $9,900 to $9,999.99, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. No single agency drives the change; the most were at {top_ag}. DCPS, which publishes its own $5,000 goods limit, made {lsa['dcps_before']} charges between $9,000 and $9,999.99 before and {lsa['dcps_after']} after, and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
+<p>It appears to. The city purchasing office's <a href="{OCP_PLAN}">fiscal 2026 performance plan</a> lists raising the citywide single-purchase card limit from $5,000 to $10,000 (page 12); its <a href="{OCP_PAR25}">fiscal 2025 performance report</a> still describes single purchases as under $5,000 (section 5.5). An OCP oversight attachment, cited in <a href="data/dc-purchase-card-coverage.json">our coverage file</a>, gives October 29, 2025 as the effective date. We have not seen the signed policy. We use that date as the dividing line, though the records change about a month later: agencies other than DCPS made {sm['202510']} charges above $5,000 and up to $10,000 in October 2025, {sm['202511']} in November and {sm['202512']} in December. In the year before the dividing line, agencies other than DCPS made {lsa['other_before']} charges between $9,000 and $9,999.99. In the 13 months after, {lsa['other_agencies_after']} agencies made {lsa['other_after']}, {ls['other_after']['near10']} of them from $9,900 to $9,999.99, and their spike under $5,000 shrank from {ls['other_before']['near5_ratio']:.1f} to {ls['other_after']['near5_ratio']:.1f} times the nearby ranges. No single agency drives the change; the most were at {top_ag}. DCPS, which publishes its own $5,000 goods limit, made {lsa['dcps_before']} charges between $9,000 and $9,999.99 before and {lsa['dcps_after']} after, and its spike under $5,000 held at {ls['dcps_after']['near5_ratio']:.0f} times.</p>
 <p class="small">Periods: {ls['periods']['before'][0]} to {ls['periods']['before'][1]} and {ls['periods']['after'][0]} to {ls['periods']['after'][1]}. <a href="data/dc-card-limits.json">Counts</a>.</p>
 <h3>ABC Technical Solution at schools and DDOT</h3>
 <p>DCPS card spending with this seller grew from {money(first['total'])} in {first['year']} to {money(last['total'])} in {last['year']}. Its positive charges in 2026 came to {money(a26['total'])} through {long_date(datetime.fromisoformat(a26['last_date']).date())}, with {a26['near']} of {a26['charges']} charges just under $5,000.</p>
@@ -596,7 +634,7 @@ def page(d):
 <h3>Do agencies with earlier splitting findings still pile up under $5,000?</h3>
 <p>Two of them do. Fire and EMS, where a 2004 inspector general audit described split card purchases, has {rp['rows'][1]['near']} charges from $4,900 to $4,999.99 in 2022–2025, {rp['rows'][1]['ratio']:.1f} times a typical $100 range just below, more than DCPS's {rp['rows'][0]['ratio']:.1f}; {od_top['near']} of them are with {e(od_name)}{bt_html} The others have few charges in that range. A pile-up repeats the pattern, not the finding: it does not show that any of these charges was split.</p>
 <div class="connection"><table><thead><tr><th>Agency</th><th>Earlier finding</th><th>$4,900–$4,999.99</th><th>Times typical</th></tr></thead><tbody>{rp_rows}</tbody></table></div>
-<p class="small">Typical is the average of the eight $100 ranges from $4,000 to $4,799.99 for that agency. Youth Rehabilitation Services, where an agency table says the purchasing office approved dividing one electrical payment into four charges, has no charges from $4,000 to $4,999.99 in these years. Citywide the figure is {hp['ratio']:.1f}.</p>
+<p class="small">Typical is the average of the eight $100 ranges from $4,000 to $4,799.99 for that agency. Youth Rehabilitation Services, where an agency table says the purchasing office approved dividing one electrical payment into four charges, has {yrs['near']} charges from $4,900 to $4,999.99 in these years, {yrs['ratio']:.1f} times typical. Citywide the figure is {hp['ratio']:.1f}.</p>
 <h3>Do other agencies pile up under $2,500?</h3>
 <p>Yes, about as much as DCPS. Outside DCPS, charges from $2,490 to $2,499.99 are {o2['ratio_other']:.1f} times as common as a typical $10 range in the $2,300s ({o2['bands']['other_agencies']['2490_2499']} charges); at DCPS the figure is {o2['ratio_dcps']:.1f}. Another {o2['bands']['other_agencies']['exactly_2500']} charges outside DCPS are exactly $2,500. No agency stands out: the most in that $10 range are at Fire and EMS ({o2['agencies_2490_2499_top'][0][1]}).</p>
 <p>Outside DCPS, an agency made three or more charges of $2,000 to $2,500 with one seller on the same day {o2['same_day_groups']['groups']} times in 2022–2025. {o2['same_day_groups']['tenant_advocate_hotel_groups']} of those are hotel charges on the Office of the Tenant Advocate's cards; the office <a href="{e(o2['ota_program_source'])}">provides emergency housing</a> to tenants displaced by fires, floods or government closures. Most of the rest are registrations, memberships and travel. The largest, nine charges at the Attorney General's office, is a card-dispute rebill, not a purchase.</p>
@@ -606,7 +644,7 @@ def page(d):
 <details><summary>Bayne and MDM Office Systems</summary><p>Both companies are flagged for purchase-order groups in the <a href="dc-review.html#purchases">order screen</a>. Neither name appears in card records for 2022–2025, so this page adds nothing more on them.</p></details>
 <details><summary>Have auditors found card splitting before?</summary><p>Yes, at DCPS, more than twenty years ago, when the limit was $2,500. Recent citywide audits flagged card review and approval, not splitting, and the DC Auditor has a card audit under way.</p><ul>{hist_items}</ul>{pol_p}<p class="small">These reports were read through a web reader; page numbers are the documents' printed pages.</p></details>{lh_html}
 <details><summary>Records that would settle the question</summary><ul>{nxt}</ul></details>
-<details><summary>Method, limits and sources</summary><p>All counts and sums were computed by the city's own map server from the <a href="{LAYER}">purchase card transactions layer</a>, which the Office of Contracting and Procurement publishes and refreshes monthly. No rows were downloaded one by one. The $5,000 goods limit is from <a href="{DCPS_RULE}">the DCPS purchase card page</a>. The baseline is the average of the eight $100 ranges from $4,000 to $4,799.99 ({hp['baseline_mean']:.0f} charges).</p><ul>{lim}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from saved query results. Because this environment could not reach the city's server directly, those results were read from the server's responses in a browser and transcribed; running the script with --fetch replaces them with a live pull.</p><p>Exact queries:</p><ul class="small">{qs}</ul><p><a href="data/dc-card-limits.json">Results file</a> · <a href="{d['sources']['frozen_inputs']}">Frozen query results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_limits.py">Reproduction code</a></p></details>
+<details><summary>Method, limits and sources</summary><p>All counts and sums were computed by the city's own map server from the <a href="{LAYER}">purchase card transactions layer</a>, which the Office of Contracting and Procurement publishes and refreshes monthly. No rows were downloaded one by one. The $5,000 goods limit is from <a href="{DCPS_RULE}">the DCPS purchase card page</a>. The baseline is the average of the eight $100 ranges from $4,000 to $4,799.99 ({hp['baseline_mean']:.0f} charges). The same comparison at amounts with no known limit shows no pile-up: charges from {oa[0]['range']} are {oa[0]['ratio']:.1f} times their baseline and charges from {oa[1]['range']} are {oa[1]['ratio']:.1f} times.</p><ul>{lim}</ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from saved query results. Most of those results were first read from the server's responses in a browser on 19 December 2026 and transcribed, because that environment could not reach the city's server. On 20 December 2026 the script's --fetch run pulled the same queries from the live server and the counts and totals matched; the only differences were extra spaces in some names. Running the script with --fetch replaces the saved results with a live pull.</p><p>Exact queries:</p><ul class="small">{qs}</ul><p><a href="data/dc-card-limits.json">Results file</a> · <a href="{d['sources']['frozen_inputs']}">Frozen query results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_limits.py">Reproduction code</a></p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
 </main><footer><a href="./">Science Sleuth</a><span>Data checked {checked}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''

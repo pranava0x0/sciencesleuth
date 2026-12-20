@@ -28,6 +28,10 @@
   "contract_c16077": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&groupByFieldsForStatistics=AGENCYCODE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22PONUMBER%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22first%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
   "contract_c16077_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=json",
   "dcps_low_limit_categories": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+%28%28TRANSACTION_AMOUNT+%3E%3D+2400+AND+TRANSACTION_AMOUNT+%3C%3D+2500%29+OR+%28TRANSACTION_AMOUNT+%3E%3D+1900+AND+TRANSACTION_AMOUNT+%3C%3D+2000%29%29&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+2400+AND+TRANSACTION_AMOUNT+%3C%3D+2500+THEN+%27near2500%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+1900+AND+TRANSACTION_AMOUNT+%3C%3D+2000+THEN+%27near2000%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+40&orderByFields=n+DESC&f=json",
+  "limit_shift_months": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272025-01-01%27+AND+TRANSACTION_AMOUNT+%3E+5000+AND+TRANSACTION_AMOUNT+%3C%3D+10000+AND+AGENCY+%3C%3E+%27District+of+Columbia+Public+Schools%27&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2A100%2BEXTRACT%28MONTH+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+  "abc_dcps_sign": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3C+0+THEN+%27refund%27+ELSE+%27charge%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "bins_wide": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+1000+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=FLOOR%28TRANSACTION_AMOUNT%2F100%29&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+  "youth_rehabilitation_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+LIKE+%27Department+of%25Youth+Rehabilitation+Services%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=AGENCY%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+THEN+%27near%27+WHEN+TRANSACTION_AMOUNT+%3C+4800+THEN+%27base%27+ELSE+%27mid%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
   "abc_same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=AGENCY%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22mx%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=TRANSACTION_DATE&f=json"
  },
  "citywide": {
@@ -247,7 +251,19 @@
   "peak_range": "$4,900–$4,999.99",
   "peak_count": 1564,
   "peak_total": 7776633.53,
-  "ratio": 5.0
+  "ratio": 5.0,
+  "same_test_at_other_amounts": [
+   {
+    "range": "$2,900–$2,999.99",
+    "count": 572,
+    "ratio": 0.5
+   },
+   {
+    "range": "$3,900–$3,999.99",
+    "count": 373,
+    "ratio": 0.9
+   }
+  ]
  },
  "near_limit_merchants": [
   {
@@ -340,6 +356,10 @@
   "dcps": {
    "charges": 639,
    "total": 1708917.78,
+   "refund_rows": 10,
+   "refund_total": -20515.32,
+   "positive_charges": 629,
+   "positive_total": 1729433.1,
    "by_year": [
     {
      "year": 2022,
@@ -3213,6 +3233,34 @@
     "count": 0
    }
   ],
+  "other_agencies_5000_to_10000_by_month": {
+   "rule": "Charges above $5,000 and up to $10,000 by agencies other than DCPS, by month of transaction date, from January 2025.",
+   "months": {
+    "202501": 9,
+    "202502": 10,
+    "202503": 5,
+    "202504": 7,
+    "202505": 7,
+    "202506": 7,
+    "202507": 10,
+    "202508": 10,
+    "202509": 40,
+    "202510": 5,
+    "202511": 10,
+    "202512": 41,
+    "202601": 38,
+    "202602": 48,
+    "202603": 62,
+    "202604": 64,
+    "202605": 49,
+    "202606": 69,
+    "202607": 63,
+    "202608": 78,
+    "202609": 162,
+    "202610": 44,
+    "202611": 59
+   }
+  },
   "other_before": {
    "near5_ratio": 3.9,
    "near10": 12,
@@ -4691,7 +4739,15 @@
     "ratio": 2.2
    }
   ],
-  "note": "Youth Rehabilitation Services (four 2024 electrical charges an agency table says OCP approved splitting) has no charges from $4,000 to $4,999.99 in these years. Latino Affairs has 1 near and 2 base charges, too few to compare."
+  "note": "Youth Rehabilitation Services (four 2024 electrical charges an agency table says OCP approved splitting) has 18 near and 60 base charges in these years; see youth-rehabilitation-near.json. Corrected 2026-12-20: this note first said it had none, because the query used the agency name with one space and the layer spells it with two. Latino Affairs has 1 near and 2 base charges, too few to compare.",
+  "youth_rehabilitation": {
+   "near": 18,
+   "base": 60,
+   "ratio": 2.4,
+   "agency_names_in_layer": [
+    "Department of  Youth Rehabilitation Services"
+   ]
+  }
  },
  "outside_dcps_2500": {
   "retrieved": "2026-12-19",
@@ -5032,6 +5088,7 @@
   "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
   "Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.",
   "Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.",
+  "ABC Technical Solution's DCPS counts by year include 10 refunds totaling $20,515; its positive charges number 629 and total $1,729,433.",
   "Same-day counts per seller were tallied from a grouped server response; ABC Technical Solution's tally matches a separate query.",
   "Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.",
   "Dates are the layer's transaction dates. The layer is refreshed monthly and may revise earlier rows."

@@ -87,7 +87,7 @@ def sections(r):
     five, two = res['limits'][-1], res['limits'][0]
     rows = [[ag(f['agency']), f"{f['near_4900_4999']:,}", f"{f['base_4000_4799']:,}", f"{f['ratio']}×"] for f in res['flags']]
     out.append(f'''<h3 id="bunching">Do card charges pile up just under the card limit?</h3>
-<p>Yes, at $5,000. From January 2022 to late October 2025, {five['charges']:,} charges fall between $4,900 and $4,999.99, about {five['ratio']:.0f} times the average $100 range from $4,000 to $4,799.99. There is no pile-up under $2,500 citywide ({two['ratio']}×). Ten agencies pass the agency test; DCPS has the most charges.</p>
+<p>Yes, at $5,000. From January 2022 to late October 2025, {five['charges']:,} charges fall between $4,900 and $4,999.99, about {five['ratio']:.0f} times the average $100 range from $4,000 to $4,799.99. The last $100 range under $2,500 holds {two['ratio']} times its baseline, below this check's threshold; the <a href="dc-card-limits.html">card limit page</a> finds a pile-up in the last $10 under $2,500. Ten agencies pass the agency test; DCPS has the most charges.</p>
 {table(['Agency', '$4,900–$4,999', '$4,000–$4,799', 'Charges per $100, near against base'], rows)}
 {method(b, 'Counts charges in $100 ranges from the card layer, then compares the range just under each limit with the eight ranges that end $300 under it. For agencies, charges per $100 from $4,900 to $4,999.99 are compared with charges per $100 from $4,000 to $4,799.99. Sellers that price at round figures can produce a pile-up without any split.')}''')
     s = r['card_splits']
@@ -98,7 +98,7 @@ def sections(r):
     out.append(f'''<h3 id="splits">Which agencies made several charges with one seller on one day that add up past the limit?</h3>
 <p>Mostly DCPS. {len(res['flags']) + len(res['explained'])} groups of three or more charges, each at or under $5,000 and together $20,000 or more, appear before the limit change. {len(res['explained'])} are hotels, travel, conference registrations or online marketplaces. Of the other {len(res['flags'])}, {dcps} are DCPS, mostly office and classroom suppliers. The largest is 15 charges with Stockbridge Consulting on 5 December 2023.</p>
 {table(['Agency', 'Seller', 'Date', 'Charges', 'Total'], rows)}
-{method(s, 'Groups card charges by agency, seller and posting date. A group passes if it has at least three charges, each at or under the $5,000 limit, that together reach $20,000. Seller names containing hotel, travel, registration or marketplace words are set apart. Several charges on one day can also be separate orders by different staff; the file does not name cardholders.')}''')
+{method(s, 'Groups card charges by agency, seller and transaction date. A group passes if it has at least three charges, each at or under the $5,000 limit, that together reach $20,000. Seller names containing hotel, travel, registration or marketplace words are set apart. Several charges on one day can also be separate orders by different staff; the file does not name cardholders.')}''')
     o = r['card_over_limit']
     res = o['result']
     rows = [[ag(f['agency']), sel(f['vendor']), f"{f['charges']}", money(f['total'])] for f in res['flags']]
@@ -112,7 +112,7 @@ def sections(r):
     out.append(f'''<h3 id="identical">Which agencies were charged the same amount several times by one seller on one day?</h3>
 <p>Hotels, mostly. Of {len(res['flags']) + res['lodging_groups']} groups of five or more identical charges of $2,000 or more, {res['lodging_groups']} are hotel rooms at one nightly rate, all but one on the Tenant Advocate's cards. The other {len(res['flags'])} include DCPS charges from EdConnective: eight for exactly $2,500 on 14 August 2023 and six more on 13 September 2023.</p>
 {table(['Agency', 'Seller', 'Date', 'Charges'], rows)}
-{method(i, 'Groups charges of $2,000 or more by agency, seller, posting date and amount, and keeps groups of five or more. Exact repeats can be one fee per person, such as a training seat, rather than a duplicate.')}''')
+{method(i, 'Groups charges of $2,000 or more by agency, seller, transaction date and amount, and keeps groups of five or more. Exact repeats can be one fee per person, such as a training seat, rather than a duplicate.')}''')
     m = r['card_merchant_categories']
     res = m['result']
     rows = [[e(outliers.CAT.get(c[0], c[0].capitalize())), f'{c[1]}', money(c[2])] for c in res['categories']]
@@ -126,7 +126,7 @@ def sections(r):
     out.append(f'''<h3 id="weekend">Which agencies have an unusual share of card charges on weekends and holidays?</h3>
 <p>The Tenant Advocate, at {res['flags'][0]['share']:.1%} of its 2025 charges, against {res['citywide_share']:.1%} citywide. Most of its large repeated charges are hotel stays (see the identical-charge check below), which can post on any day. Police work every day of the week, so a higher share there is expected.</p>
 {table(['Agency', 'Charges in 2025', 'On a weekend or holiday', 'Share'], rows)}
-{method(w, f"Counts 2025 charges posted on the {res['days']} Saturdays, Sundays and city holidays of the year, for agencies with at least 100 charges. An agency passes at 1.5 times the citywide share. Posting dates can trail the purchase by a day or two.")}''')
+{method(w, f"Counts 2025 charges dated on the {res['days']} Saturdays, Sundays and city holidays of the year, for agencies with at least 100 charges. An agency passes at 1.5 times the citywide share. The file does not say whether its transaction date is the day of purchase or the day the charge posted, which can be a day or two later.")}''')
     rf = r['repeat_findings']
     res = rf['result']
     rows = [[ag(f['agency']), f"{f['ratio']}×" if f['ratio'] else 'none', e(f['past_finding'])] for f in res['agencies']]
@@ -179,7 +179,7 @@ def build():
 {table(['Check', 'Flags'], rows)}
 {sections(r)}
 <p><strong>What this does not show.</strong> The card file names no cardholder and no item, and the order file keeps only the latest version of each order. We have not seen receipts, approvals or contract files for the flagged items.</p>
-<details><summary>Method, limits and sources</summary><p>Each check is a Python module in <a href="{REPO}/tree/main/scripts/detectors">scripts/detectors</a> with its thresholds written at the top. <code>python3 scripts/run_detectors.py</code> reads the saved inputs in <a href="{REPO}/tree/main/data/evidence/detectors">data/evidence/detectors</a> and writes results to <a href="data/detectors/{run_date}/index.json">data/detectors/{run_date}/</a>; adding <code>--fetch</code> asks the city's map server for fresh grouped counts first. The saved inputs were read in a browser on {long_date(run_date)} because the build machine could not reach the city's server. Card dates are posting dates. The card data is missing most of December 2024 and February 2023. The $10,000 card limit took effect around 29 October 2025, so the pile-up and split checks stop before then. Tests: <code>python3 scripts/test_detectors.py</code>.</p><p>This page was drafted with an AI assistant (Claude).</p></details>
+<details><summary>Method, limits and sources</summary><p>Each check is a Python module in <a href="{REPO}/tree/main/scripts/detectors">scripts/detectors</a> with its thresholds written at the top. <code>python3 scripts/run_detectors.py</code> reads the saved inputs in <a href="{REPO}/tree/main/data/evidence/detectors">data/evidence/detectors</a> and writes results to <a href="data/detectors/{run_date}/index.json">data/detectors/{run_date}/</a>; adding <code>--fetch</code> asks the city's map server for fresh grouped counts first. The saved inputs were first read in a browser on {long_date(run_date)} because the build machine could not reach the city's server. A <code>--fetch</code> run on 20 December 2026 returned the same rows for every card check and for the order checks, except the count of orders with no contract number: the first capture did not record which placeholder entries it counted, so that input was fetched again with the list now written in the detector. Card dates are the file's transaction dates. The card data is missing most of December 2024 and February 2023. A purchasing office document gives 29 October 2025 as the date the card limit rose to $10,000, so the pile-up and split checks stop before then; in the records, charges above $5,000 become common from December 2025. Tests: <code>python3 scripts/test_detectors.py</code>.</p><p>This page was drafted with an AI assistant (Claude).</p></details>
 <p><a href="dc-review.html">← DC spending investigations</a></p>
 </main><footer><a href="./">Science Sleuth</a><span>Data checked {long_date(run_date)}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''

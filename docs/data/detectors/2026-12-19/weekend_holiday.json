@@ -39,7 +39,7 @@
   "all_days": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272025-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D"
  },
  "result": {
-  "summary": "2,425 of 27,555 charges in 2025 (8.8%) posted on a weekend or holiday; 6 agencies with 100 or more charges reach 1.5\u00d7 that share.",
+  "summary": "2,425 of 27,555 charges in 2025 (8.8%) are dated on a weekend or holiday; 6 agencies with 100 or more charges reach 1.5\u00d7 that share.",
   "citywide_share": 0.088,
   "days": 116,
   "agencies": [
