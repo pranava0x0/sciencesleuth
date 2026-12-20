@@ -14467,7 +14467,197 @@
      "Firm Fixed Price": 38
     }
    },
-   "background": null,
+   "background": {
+    "key": "samu",
+    "name": "SAMU Foundation dba SAMU First Response",
+    "retrieved": "2026-12-20",
+    "summary": "SAMU Foundation, which also uses the name SAMU First Response, is a Washington, DC non-profit that provides emergency humanitarian services and describes a sister organisation in Spain. For the DC Department of Human Services it ran the welcome and respite centres and temporary lodging for migrants who arrived on buses from border states, starting under a 2023 contract. The city wound the migrant programme down in 2025.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "SAMU Foundation, doing business as SAMU First Response, describes itself as a Washington, DC non-profit with a sister organisation, SAMU, in Spain.",
+      "source_title": "SAMU Foundation website, home page",
+      "source_url": "https://www.samufirstresponse.org/",
+      "source_date": "",
+      "quote": "is a Washington, D.C.-based nonprofit whose mission is to provide impactful humanitarian care",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "The site says its work draws on more than 40 years of relief experience through the Spanish organisation.",
+      "source_title": "SAMU Foundation website, home page",
+      "source_url": "https://www.samufirstresponse.org/",
+      "source_date": "",
+      "quote": "Our work draws on 40+ years of humanitarian relief experience through our sister organization, SAMU in Spain",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "The Internal Revenue Service lists Samu Foundation (EIN 81-4198808) in Washington, DC as a 501(c)(3) organisation with a ruling date of September 2017.",
+      "source_title": "ProPublica Nonprofit Explorer API, Samu Foundation",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/814198808",
+      "source_date": "2017",
+      "quote": "\"ruling_date\":\"2017-09-01\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "Its tax return for 2024 reported revenue of $19,746,770 and expenses of $13,943,235; revenue was $8,984,634 in 2023 and $1,981,712 in 2022.",
+      "source_title": "ProPublica Nonprofit Explorer API, Samu Foundation (Form 990 extracts)",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/814198808",
+      "source_date": "2024",
+      "quote": "\"totrevenue\":19746770",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The first DC contract the Council saw, CW103879, covered managing the migrant welcome centres, respite sites and temporary lodging for the Department of Human Services from 6 March to 30 September 2023, for up to $2,964,514.56.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879, Office of Contracting and Procurement",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-09",
+      "quote": "manage the overall operations of the migrant services welcome centers where initial intake and basic needs are provided",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The contract was a sole-source emergency award; the city solicited an emergency quote from SAMU and recorded no protest.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-09",
+      "quote": "solicited an emergency quote from SAMU to provide emergency migrant services",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The city's own summary says the contract was awarded in error under a legal authority that had already expired, which is why the Council was asked to approve it after the fact. The error described is the city's, not the contractor's.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-09",
+      "quote": "it was erroneously authorized under the Migrant Services and Supports Temporary Act of 2022, under which the contracting authority did not require prior Council approval",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The Council approved the contract by emergency bill B25-458, which became Act A25-219 (the date in the quote is the emergency act's expiry).",
+      "source_title": "Council of the District of Columbia, Emergency Bill Status Report, January 9, 2024",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2024/06/EA-report-January-9-2024.pdf",
+      "source_date": "2024-01-09",
+      "quote": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of B25-458 A25-219 1/4/2024",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "The city told the Council that SAMU had provided the same services for neighbouring local governments and had been doing similar work in the DC area since early 2022.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-09",
+      "quote": "SAMU has provided similar services in response to the migrant emergency in the District and surrounding area since early 2022",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "The Council's housing committee described SAMU as the organisation managing the Office of Migrant Services welcome and respite centre, and cited earlier work for Montgomery County, Maryland.",
+      "source_title": "Committee on Housing memo, agenda requests for the September 19, 2023 legislative meeting",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/Memo-Housing-Cmte-Agenda-Requests-09.19.2023.pdf",
+      "source_date": "2023-09",
+      "quote": "had a track record of providing similar services for neighboring jurisdictions like Montgomery County, Maryland",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "exclusion",
+      "statement": "In August 2023 the city reported that SAMU was not debarred or suspended by the District or the federal government.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-08-06",
+      "quote": "conducted on August 6, 2023 SAMU is not debarred or suspended from Federal or District procurements",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "certification",
+      "statement": "SAMU is not a Certified Business Enterprise; the city says non-profits cannot join that programme.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-09",
+      "quote": "SAMU is a not-for-profit organization and is not qualified to participate in the District's CBE certification program",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The city certified that SAMU was current on District taxes in August 2023 and had no pending legal claims against the District.",
+      "source_title": "Council Contract Summary (Retroactive), Contract CW103879",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2023/09/WF-Attachment-2143808-1.-Council-Contract-Summary.pdf",
+      "source_date": "2023-08-08",
+      "quote": "The proposed contractor does not currently have any pending legal claims against the District",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "In July 2022, before any DC contract, the mayor's office said a federal grant was paying SAMU to meet migrants arriving at Union Station; SAMU said its 25 paid staff were overwhelmed by the number of arrivals.",
+      "source_title": "DCist/WAMU, report on non-profits aiding migrants bused to DC",
+      "source_url": "https://dcist.com/story/22/07/27/nonprofits-aid-migrants-bused-dc-bowser-administration",
+      "source_date": "2022-07-27",
+      "quote": "they've worked with the Biden administration to provide a federal grant for an international nonprofit called SAMU First Response",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "NBC4 reported in July 2023 that DC had spent more than $20 million on the migrant response in a year and that non-profits including SAMU provided most of the support.",
+      "source_title": "NBC4 Washington, 'DC has spent over $20 million on migrant crisis in past year'",
+      "source_url": "https://www.nbcwashington.com/news/local/dc-has-spent-over-20-million-on-migrant-crisis-in-past-year/3384352/",
+      "source_date": "2023-07-13",
+      "quote": "Nonprofits including SAMU First Response have provided the majority of support for thousands of people who continue to arrive in D.C. on buses sent from border states",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "After the city closed its three hotel shelters at the end of 2024, the Harbor Light Center run by SAMU was the District's only migrant shelter.",
+      "source_title": "Street Sense Media, 'Residents at D.C.'s last operating migrant shelter told to leave'",
+      "source_url": "https://streetsensemedia.org/article/residents-at-d-c-s-last-operating-migrant-shelter-leave/",
+      "source_date": "2025-07-18",
+      "quote": "the former rehabilitation facility, operated by SAMU First Response, was the District's sole migrant shelter",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "The Harbor Light shelter closed in July 2025, and the Department of Human Services said the Office of Migrant Services would not operate in fiscal year 2026. This explains why the purchase orders stop in 2025.",
+      "source_title": "Street Sense Media, 'Residents at D.C.'s last operating migrant shelter told to leave'",
+      "source_url": "https://streetsensemedia.org/article/residents-at-d-c-s-last-operating-migrant-shelter-leave/",
+      "source_date": "2025-07-18",
+      "quote": "there will no longer be a need to continue to operate OMS in Fiscal Year 2026",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending shows no federal prime contract or grant to SAMU Foundation; it lists one sub-grant of $338,826 from Project HOPE under a Department of State award, dated November 2025.",
+      "source_title": "USAspending.gov API, spending_by_award sub-award search for recipient 'SAMU FOUNDATION' (POST query)",
+      "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+      "source_date": "2025-11-08",
+      "quote": "\"Sub-Awardee Name\":\"SAMU FOUNDATION\",\"Sub-Award Amount\":338826.0",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"SAMU\" (https://ocp.dc.gov/page/excluded-parties-list)",
+     "DC Inspector General site search for \"SAMU\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=SAMU). This searches page titles and summaries, not the full text of every report.",
+     "No DC Inspector General or DC Auditor report on the Office of Migrant Services or SAMU was found by web search on 2026-12-20 (queries: 'Office of Migrant Services SAMU audit', 'DC Auditor Inspector General Office of Migrant Services').",
+     "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names SAMU.",
+     "No lawsuit naming SAMU First Response or SAMU Foundation was found by news search on 2026-12-20; court dockets were not searched.",
+     "No Council approval document was found for SAMU contracts after CW103879 (the 2024-2025 purchase orders total far more than that contract's $2.96 million). Searched dccouncil.gov files by web search; the Council's own legislation system could not be searched.",
+     "The city's published performance report for the Deputy Mayor for Health and Human Services, fiscal year 2025, has an Office of Migrant Services section with 'No Related Measures', so it gives no performance data on the programme (https://oca.dc.gov/sites/default/files/dc/sites/oca/FY25%20PAR%20-%20DMHHS.pdf).",
+     "The federal grant reported by DCist in 2022 does not appear as a prime award to SAMU on USAspending; the granting programme was not identified in a source that was opened."
+    ],
+    "could_not_check": [
+     "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+     "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+     "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+     "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+     "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+     "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+     "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+     "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+     "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run"
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -16380,7 +16570,106 @@
     "market_types": {},
     "contract_types": {}
    },
-   "background": null,
+   "background": {
+    "key": "cityschools",
+    "name": "CitySchools Collaborative",
+    "retrieved": "2026-12-20",
+    "summary": "CitySchools Collaborative is a Washington, DC non-profit that supports tutoring and school staffing programmes in public schools. Its website says it was previously called CityTutor DC and grew out of CityBridge Education. Under the CityTutor DC name it has held a grant and a contract from the Office of the State Superintendent of Education to support the city's high-impact tutoring programme.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "The organisation describes itself as a partner to public schools in DC, Maryland and Virginia that promotes high-impact tutoring and staffing models.",
+      "source_title": "CitySchools Collaborative website, home page",
+      "source_url": "https://cityschoolscollab.org/",
+      "source_date": "",
+      "quote": "CitySchools Collaborative catalyzes high-impact tutoring and strategic talent models to serve thousands of students",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "Its website says CityBridge Education launched in 2016, started CityTutor DC as a tutoring programme, later became CityTutor DC as an independent organisation, and then took the name CitySchools Collaborative.",
+      "source_title": "CitySchools Collaborative website, 'Highlights From Our History'",
+      "source_url": "https://cityschoolscollab.org/",
+      "source_date": "",
+      "quote": "CityTutor DC rebrands as CitySchools Collaborative to reflect an expanding programmatic and geographic portfolio of school-based strategies for student success",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "The Internal Revenue Service lists Cityschools Collaborative (EIN 81-3516887) in Washington, DC as a 501(c)(3) organisation with a ruling date of November 2016.",
+      "source_title": "ProPublica Nonprofit Explorer API, Cityschools Collaborative",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/813516887",
+      "source_date": "2016",
+      "quote": "\"ruling_date\":\"2016-11-01\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "Its tax return for the year ending June 2024 reported revenue of $8,041,061 and expenses of $6,096,177; the IRS master file shows revenue of $4,306,599 for the year ending June 2025.",
+      "source_title": "ProPublica Nonprofit Explorer API, Cityschools Collaborative (Form 990 extracts)",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/813516887",
+      "source_date": "2024",
+      "quote": "\"totrevenue\":8041061",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "In May 2022 the mayor announced that CityTutor DC would receive the 'Strategic Program Supports' grant in the city's $20 million high-impact tutoring programme.",
+      "source_title": "Deputy Mayor for Education, 'Mayor Bowser Announces $20 Million Investment in High-Impact Tutoring'",
+      "source_url": "https://dme.dc.gov/node/1595901",
+      "source_date": "2022-05-06",
+      "quote": "An additional award will go to CityTutor DC to provide intensive hands-on supports for local education agencies (LEAs) to launch tutoring at their schools",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "In December 2024 the Office of the State Superintendent of Education said the city had awarded CityTutor DC a contract for professional development and consultations for tutoring grantees and contractors. The announcement does not give the amount, so it is not confirmed that this is what the two September 2024 orders paid for.",
+      "source_title": "Office of the State Superintendent of Education, 'Mayor Bowser and OSSE Announce $7 Million Investment in High-Impact Tutoring'",
+      "source_url": "https://osse.dc.gov/node/1758421",
+      "source_date": "2024-12-20",
+      "quote": "award a contract to CityTutor DC to support and improve the quality of HIT programs by providing professional development and customized consultations for grantees and contractors",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The state education office says it wrote its tutoring guide for school leaders with CitySchools Collaborative, updated in September 2025.",
+      "source_title": "Office of the State Superintendent of Education, High-Impact Tutoring (HIT) Initiative page",
+      "source_url": "https://osse.dc.gov/page/high-impact-tutoring-hit-initiative",
+      "source_date": "2025-09",
+      "quote": "In partnership with CitySchools Collaborative , OSSE developed this guide, updated in Sept. 2025",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "The US Department of Education website hosts application documents for a fiscal year 2025 Education Innovation and Research grant numbered S411A250017 in the name of CitySchools Collaborative; the documents could not be opened to confirm an award or amount.",
+      "source_title": "US Department of Education, S411A250017 CitySchools Collaborative project narrative",
+      "source_url": "https://www.ed.gov/media/document/s411a250017-cityschools-collaborative-narrative-113082.pdf",
+      "source_date": "2025",
+      "quote": "s411a250017 cityschools collaborative narrative",
+      "confidence": "search-snippet-only"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"CitySchools\" or \"CityTutor\" (https://ocp.dc.gov/page/excluded-parties-list)",
+     "DC Inspector General site search for \"CitySchools\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=CitySchools). This searches page titles and summaries, not the full text of every report.",
+     "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names CitySchools Collaborative.",
+     "USAspending award search returned no federal prime contracts or grants for 'CITYSCHOOLS COLLABORATIVE', 'CITYTUTOR' or 'CITYBRIDGE EDUCATION', 2007-10-01 to 2026-12-20 (https://api.usaspending.gov/api/v2/search/spending_by_award/).",
+     "No audit, evaluation, dispute or lawsuit naming CitySchools Collaborative or CityTutor DC as a contractor was found by web search on 2026-12-20. The state education office publishes annual high-impact tutoring reports (fiscal years 2022-2024) that were not read for this profile.",
+     "No public document was found that states what the two $99,900 orders of September 2024 bought."
+    ],
+    "could_not_check": [
+     "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+     "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+     "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+     "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+     "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+     "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+     "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+     "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+     "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run",
+     "US Department of Education grant documents returned a block page (https://www.ed.gov/media/document/s411a250017-cityschools-collaborative-abstract-113083.pdf)"
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -16526,7 +16815,104 @@
     "market_types": {},
     "contract_types": {}
    },
-   "background": null,
+   "background": {
+    "key": "apco",
+    "name": "Association of Public-Safety Communications Officials (APCO)",
+    "retrieved": "2026-12-20",
+    "summary": "APCO International is a non-profit professional association for people who run 911 and other public-safety communications systems. It is based in Daytona Beach, Florida, sells training courses for 911 call-takers and dispatchers, and certifies agencies' training programmes against its own standards. The DC 911 office buys APCO courses and holds an APCO training accreditation.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "APCO says it was founded in 1935 and has more than 45,000 members who manage, operate and support public-safety communications systems.",
+      "source_title": "APCO International, 'About APCO'",
+      "source_url": "https://www.apcointl.org/about-apco/",
+      "source_date": "",
+      "quote": "Founded in 1935, APCO International is the world's oldest and largest organization of public safety communications professionals",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "It is based in Daytona Beach, Florida, with executive offices in Alexandria, Virginia.",
+      "source_title": "APCO International, 'About APCO'",
+      "source_url": "https://www.apcointl.org/about-apco/",
+      "source_date": "",
+      "quote": "The association is based in Daytona Beach, Florida, with executive offices in Alexandria, VA",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "The Internal Revenue Service lists the association (EIN 63-0461885) in Daytona Beach, Florida as a 501(c)(3) organisation.",
+      "source_title": "ProPublica Nonprofit Explorer API, Association of Public-Safety Communications Officials-International",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/630461885",
+      "source_date": "",
+      "quote": "\"city\":\"Daytona Beach\",\"state\":\"FL\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "Its tax return for the year ending June 2025 reported revenue of $17,621,801 and expenses of $15,528,205.",
+      "source_title": "ProPublica Nonprofit Explorer API (Form 990 extracts)",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/630461885",
+      "source_date": "2025",
+      "quote": "\"totrevenue\":17621801",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending lists 19 federal contracts to the association since fiscal year 2008 with a combined value of about $4.6 million, about $4.1 million of it from the Department of Homeland Security for radio-equipment compliance testing (the 'P25' programme).",
+      "source_title": "USAspending.gov API, spending_by_award contract search for recipient 'ASSOCIATION OF PUBLIC-SAFETY-COMMUNICATIONS OFFICIALS' (POST query)",
+      "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+      "source_date": "2022-04-01",
+      "quote": "\"Award Amount\":2451505.42,\"Awarding Agency\":\"Department of Homeland Security\",\"Start Date\":\"2022-04-01\",\"Description\":\"SERVICES WITH APCO FOR THE P25 CAP PROGRAM.\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "The same search lists Department of Homeland Security grant records from 2014 for a radio-standards and frequency database project, the largest $1,549,591.",
+      "source_title": "USAspending.gov API, spending_by_award grant search for the same recipient (POST query)",
+      "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+      "source_date": "2014-09-08",
+      "quote": "\"Award Amount\":1549591.0,\"Awarding Agency\":\"Department of Homeland Security\",\"Start Date\":\"2014-09-08\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "APCO runs a certification for agencies' training programmes, which it describes as a way to show that training meets APCO's published national standards.",
+      "source_title": "APCO International, 'Agencies Receive APCO Agency Training Program Certification'",
+      "source_url": "https://www.apcointl.org/psc/agencies-receive-apco-agency-training-program-certification-3/",
+      "source_date": "",
+      "quote": "Public safety agencies use the APCO International Agency Training Program Certification as a formal mechanism to ensure their training programs meet APCO American National Standards (ANS)",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "The DC Office of Unified Communications said in July 2025 that it had earned its first APCO training programme accreditation, and that APCO gave the office a technology award at its annual conference. These are recognitions given by the vendor to its customer, not an evaluation of the vendor.",
+      "source_title": "DC Office of Unified Communications, 'Office of Unified Communications Receives Industry Technology Award and Program Accreditation at APCO'",
+      "source_url": "https://ouc.dc.gov/node/1793341",
+      "source_date": "2025-07-31",
+      "quote": "OUC was recognized for achieving its first Agency Training Program Accreditation , a Project 33\u00ae Initiative, through APCO",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"APCO\" or \"Public-Safety Communications\" (https://ocp.dc.gov/page/excluded-parties-list)",
+     "DC Inspector General site search for \"APCO\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=APCO). This searches page titles and summaries, not the full text of every report.",
+     "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names APCO.",
+     "No audit finding, contract dispute, lawsuit or US Department of Justice release naming APCO International as a contractor was found by web search on 2026-12-20 (query: DC Office of Unified Communications APCO training audit). Audits of the DC 911 office exist but none was found that names APCO.",
+     "No public evaluation of the APCO courses DC bought was found."
+    ],
+    "could_not_check": [
+     "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+     "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+     "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+     "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+     "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+     "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+     "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+     "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+     "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run"
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -16726,7 +17112,206 @@
      "Labor Hour": 2
     }
    },
-   "background": null,
+   "background": {
+    "key": "humane-rescue",
+    "name": "Humane Rescue Alliance",
+    "retrieved": "2026-12-20",
+    "summary": "The Washington Humane Society, which operates as the Humane Rescue Alliance, is a Washington, DC animal-welfare charity that ran the city's animal shelter and animal control service under contract for more than four decades. The contract ended on 31 December 2024 and the Brandywine Valley SPCA took over on 1 January 2025. In August 2025 the DC Auditor reported that DC Health had not adequately monitored the contract and that the Alliance had not provided all deliverables.",
+    "facts": [
+     {
+      "topic": "identity",
+      "statement": "The organisation's audited accounts say it is a not-for-profit founded in 1870 that has run the District's animal control programme under contract since 1980.",
+      "source_title": "Humane Rescue Alliance audited financial statements, year ended September 30, 2022 (hosted by St. Hubert's Animal Welfare Center)",
+      "source_url": "https://www.sthuberts.org/s/Humane-Rescue-Alliance-9302022-Audited-Financial-Statements.pdf",
+      "source_date": "2022-09-30",
+      "quote": "is a not-for-profit organization founded in 1870 to provide and promote animal welfare in the District of Columbia",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "It merged with St. Hubert's Animal Welfare Center of New Jersey in August 2019.",
+      "source_title": "Humane Rescue Alliance audited financial statements, year ended September 30, 2022",
+      "source_url": "https://www.sthuberts.org/s/Humane-Rescue-Alliance-9302022-Audited-Financial-Statements.pdf",
+      "source_date": "2022-09-30",
+      "quote": "On August 27, 2019, the Alliance and New Jersey based St. Hubert's Giralda d/b/a St. Hubert's Animal Welfare Center (St. Hubert's) merged",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "The Internal Revenue Service lists the Washington Humane Society (EIN 53-0219724) in Washington, DC as a 501(c)(3) organisation with a ruling date of 1937.",
+      "source_title": "ProPublica Nonprofit Explorer API, Washington Humane Society",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/530219724",
+      "source_date": "1937",
+      "quote": "\"ruling_date\":\"1937-06-01\"",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "nonprofit_filing",
+      "statement": "Its tax return for the year ending September 2024 reported revenue of $23,841,638 and expenses of $31,147,775.",
+      "source_title": "ProPublica Nonprofit Explorer API (Form 990 extracts)",
+      "source_url": "https://projects.propublica.org/nonprofits/organizations/530219724",
+      "source_date": "2024",
+      "quote": "\"totrevenue\":23841638",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "Contract CW104540 was signed on 25 March 2023 for animal control, disease prevention and shelter services for the Department of Health, at up to $3,441,342 for April to September 2023.",
+      "source_title": "Council of the District of Columbia, emergency declaration resolution for Modifications 4 and 5 to Contract CW104540",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2024/09/WF-Attachment-2206730-Humane-Rescue-Alliance-Emer-Decl_.pdf",
+      "source_date": "2024-09",
+      "quote": "to provide comprehensive animal control, disease prevention, and shelter services to DOH, in the not-to-exceed amount of $3,441,342 for the period April 1, 2023, through September 30, 2023",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "business",
+      "statement": "The first option year (October 2023 to September 2024) was raised to $5,900,000, and the final extension covered only October to December 2024 for up to $2,044,191.",
+      "source_title": "Council of the District of Columbia, emergency declaration resolution for Modifications 4 and 5 to Contract CW104540",
+      "source_url": "https://dccouncil.gov/wp-content/uploads/2024/09/WF-Attachment-2206730-Humane-Rescue-Alliance-Emer-Decl_.pdf",
+      "source_date": "2024-09",
+      "quote": "exercise option year two of the contract in the not-to-exceed amount of $2,044,191 for the period October 1, 2024, through December 31, 2024",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "DC Health's account of the separation: the Alliance told the agency in December 2023 that it intended to stop several functions of the contract, and later said it would end shelter services on 31 December 2024.",
+      "source_title": "DC Department of Health statement, reproduced by PoPville, 'DC Health and Humane Rescue Alliance Separation: Official Statement'",
+      "source_url": "https://www.popville.com/2024/09/dc-health-and-humane-rescue-alliance-separation-official-statement/",
+      "source_date": "2024-09-13",
+      "quote": "In December 2023, the Humane Rescue Alliance (HRA) notified DC Health of their intention to discontinue several key functions of the long-standing animal care and control contract with the District",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "The Alliance's account: after months of talks in which it proposed four models, the District told it the city would take on all the contract services; its chief operating officer cited tight finances on both sides.",
+      "source_title": "WTOP News, 'From dog bites to shelters, DC's Health Department and Humane Rescue Alliance prepare for changeover'",
+      "source_url": "https://wtop.com/dc/2024/09/from-dog-bites-to-cruelty-cases-dcs-health-department-and-the-humane-rescue-alliance-prepare-for-changing-roles",
+      "source_date": "2024-09-11",
+      "quote": "the District notified us a couple of weeks ago that they would be taking on all of the contract-related services",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The DC Auditor states that DC Health terminated the contract on 31 December 2024 and contracted with the Brandywine SPCA in October 2024 (the report gives both 19 and 29 October).",
+      "source_title": "Office of the DC Auditor, 'DC Health Did Not Adequately Monitor Animal Shelter Contract'",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/ODCA_AnimalShelter_Web_v6.pdf",
+      "source_date": "2025-08-20",
+      "quote": "DC Health terminated its contract with HRA on December 31, 2024, and contracted with the Brandywine Society for the Prevention of Cruelty to Animals (SPCA) on October 19, 2024",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "DC Health announced that the Brandywine Valley SPCA replaced the Alliance from 1 January 2025.",
+      "source_title": "DC Health, 'DC Health Partners with Brandywine Valley SPCA to Enhance Animal Services in the District'",
+      "source_url": "https://dchealth.dc.gov/release/dc-health-partners-brandywine-valley-spca-enhance-animal-services",
+      "source_date": "2025-01-10",
+      "quote": "the Humane Rescue Alliance (HRA) will conclude its partnership with DC Health. In its place as of January 1, 2025, DC Health is proud to announce a new collaboration with Brandywine Valley SPCA",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The audit was of DC Health's oversight. Its headline finding was that the agency did not adequately monitor the contract, and that the Alliance did not provide all deliverables. The audit covered March 2023 to September 2024.",
+      "source_title": "Office of the DC Auditor, press release, 'DC Health Did Not Adequately Monitor Animal Shelter Contract'",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+      "source_date": "2025-08-20",
+      "quote": "Audit finds Humane Rescue Alliance did not provide all deliverables and deviated from contract terms for animal care, reporting, fines",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "The auditor found that DC Health reimbursed $53,084 of expenses the contract did not permit, spread across 17 of 19 invoices totalling $911,348.",
+      "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+      "source_date": "2025-08-20",
+      "quote": "Seventeen of those invoices contained $53,084 in reimbursed expenses that were not permitted in the contract",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "Four of the contract's eight required reports were not produced, were incomplete or came on the wrong schedule, and DC Health formally inspected each shelter once in 18 months.",
+      "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+      "source_date": "2025-08-20",
+      "quote": "Of the contract's eight required reports, four reports were not generated, were missing required sections, or provided on the incorrect schedule",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "performance",
+      "statement": "On site visits the audit team saw faeces in the cages of 25 of 77 dogs and could not confirm from the shelters' records that every animal was exercised.",
+      "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+      "source_date": "2025-08-20",
+      "quote": "the audit team observed dog feces in the cages of 25 out of 77 dogs, some with multiple instances of feces",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The audit began after volunteers and former employees made public allegations about animal care in 2023 and contacted the auditor. DC Health agreed with the findings.",
+      "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+      "source_date": "2025-08-20",
+      "quote": "The group contacted ODCA to report potential contract violations prompting the discretionary audit",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "oversight",
+      "statement": "The auditor's comparison says the replacement contract with Brandywine costs more and requires fewer reports.",
+      "source_title": "Office of the DC Auditor, 'DC Health Did Not Adequately Monitor Animal Shelter Contract', Appendix A",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/ODCA_AnimalShelter_Web_v6.pdf",
+      "source_date": "2025-08-20",
+      "quote": "Compared to the contract with HRA, the contract with Brandywine is more expensive, but requires fewer reports",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "When volunteers raised the conditions in August 2023, the Alliance denied being understaffed and rejected the claim that dogs went days without leaving their kennels.",
+      "source_title": "DCist/WAMU, report on conditions at the New York Avenue shelter",
+      "source_url": "https://dcist.com/story/23/08/18/dc-humane-rescue-alliance-dogs-conditions",
+      "source_date": "2023-08-18",
+      "quote": "broadly denies that the agency is understaffed, and rejects allegations that dogs are going days without a break from their kennel or crate",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "Former volunteers told NBC4 in March 2024 that they were dismissed after raising concerns; the Alliance said dismissals were for conduct and policy reasons.",
+      "source_title": "NBC4 Washington, 'Former HRA volunteers claim they were let go after raising concerns about shelter conditions'",
+      "source_url": "https://www.nbcwashington.com/news/local/former-hra-volunteers-claim-they-were-let-go-after-raising-concerns-about-shelter-conditions/3561034/",
+      "source_date": "2024-03-06",
+      "quote": "HRA's responsibility extends not only to the welfare of animals, but also to the safety and wellbeing of our dedicated staff and volunteers",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "The Alliance gave Fox 5 a statement in response to the audit; the text of that statement did not load and is not summarised here.",
+      "source_title": "FOX 5 DC, 'New audit says DC Health did not monitor Humane Rescue Alliance closely enough'",
+      "source_url": "https://www.fox5dc.com/news/new-audit-says-dc-health-did-not-monitor-humane-rescue-alliance-closely-enough",
+      "source_date": "2025-08-20",
+      "quote": "The Humane Rescue Alliance provided FOX 5 with a statement Wednesday night",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"Humane\" (https://ocp.dc.gov/page/excluded-parties-list)",
+     "DC Inspector General site search for \"Humane Rescue\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=Humane+Rescue). This searches page titles and summaries, not the full text of every report.",
+     "USAspending award search returned no federal prime contracts or grants for 'HUMANE RESCUE ALLIANCE' or 'WASHINGTON HUMANE SOCIETY', 2007-10-01 to 2026-12-20 (https://api.usaspending.gov/api/v2/search/spending_by_award/). A similarly named Miami organisation in the results is a different entity.",
+     "No lawsuit over the contract or the volunteers' dismissal was found by news search on 2026-12-20; court dockets were not searched.",
+     "No termination for default or cure notice was found. DC Health and the Alliance give different accounts of who ended the arrangement (see the two news facts).",
+     "Council approval numbers CA25-0055 and CA25-0403 were not opened; only the September 2024 emergency resolution for Modifications 4 and 5 was read."
+    ],
+    "could_not_check": [
+     "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+     "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+     "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+     "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+     "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+     "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+     "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+     "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+     "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run",
+     "Humane Rescue Alliance website returned HTTP 403 (https://www.humanerescuealliance.org/)",
+     "Axios report of 4 September 2024 on the end of the contract returned HTTP 403 (https://www.axios.com/local/washington-dc/2024/09/04/humane-rescue-alliance-contract-ends-dc)"
+    ]
+   },
    "cross_contract_findings": []
   },
   {
@@ -16866,7 +17451,80 @@
     "market_types": {},
     "contract_types": {}
    },
-   "background": null,
+   "background": {
+    "key": "edconnective",
+    "name": "EdConnective, Inc.",
+    "retrieved": "2026-12-20",
+    "summary": "EdConnective is a private company that sells one-to-one coaching by video for teachers, instructional coaches and school leaders, plus online workshops. Its website gives an Arlington, Virginia address and a business directory places it in Richmond, Virginia, founded in 2013. No government contract record, audit or dispute naming it was found.",
+    "facts": [
+     {
+      "topic": "business",
+      "statement": "The company sells one-to-one virtual coaching for teachers, for instructional coaches and for school and district leaders, and virtual workshops.",
+      "source_title": "EdConnective website, home page",
+      "source_url": "https://www.edconnective.com/",
+      "source_date": "",
+      "quote": "Personalized 1:1 virtual instructional coaching for teachers, helping them turn professional development into consistent classroom practice",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "The company's website gives Arlington, Virginia as its address.",
+      "source_title": "EdConnective website, contact page",
+      "source_url": "https://www.edconnective.com/contact",
+      "source_date": "2026",
+      "quote": "Arlington, VA 22201",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "identity",
+      "statement": "A business directory says the company was founded in 2013 and is based in Richmond, Virginia, and records $180,000 of seed funding. This is a third-party listing the company has not claimed.",
+      "source_title": "CB Insights company profile, EdConnective",
+      "source_url": "https://www.cbinsights.com/company/edconnective",
+      "source_date": "",
+      "quote": "It was founded in 2013 and is based in Richmond, Virginia",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "news",
+      "statement": "A 2016 education news report described EdConnective as a start-up that pairs a teacher with a remote coach who reviews classroom video over about six weeks.",
+      "source_title": "The Hechinger Report, article on virtual classroom coaching",
+      "source_url": "https://hechingerreport.org/?p=26102",
+      "source_date": "2016-02-17",
+      "quote": "A startup called EdConnective matched Liptrap with a veteran teacher in another state trained as an instructional coach",
+      "confidence": "read-source"
+     },
+     {
+      "topic": "federal",
+      "statement": "USAspending has recipient entries named 'EDCONNECTIVE' and 'EDCONNECTIVE, INC.' but shows no award amounts against them, and an award search returned no federal prime contracts or grants.",
+      "source_title": "USAspending.gov API, recipient search for 'EDCONNECTIVE' (POST query)",
+      "source_url": "https://api.usaspending.gov/api/v2/recipient/",
+      "source_date": "2026-12-20",
+      "quote": "\"name\":\"EDCONNECTIVE, INC.\",\"recipient_level\":\"R\",\"amount\":0.0",
+      "confidence": "read-source"
+     }
+    ],
+    "not_found": [
+     "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"EdConnective\" (https://ocp.dc.gov/page/excluded-parties-list)",
+     "DC Inspector General site search for \"EdConnective\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=EdConnective). This searches page titles and summaries, not the full text of every report.",
+     "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names EdConnective.",
+     "ProPublica Nonprofit Explorer search for 'EdConnective' returned no organisation, consistent with it not being a tax-exempt non-profit (https://projects.propublica.org/nonprofits/api/v2/search.json?q=EdConnective).",
+     "Legal form, state and year of incorporation were not confirmed in an official registry; the company's own 'about' pages returned 'page not found'.",
+     "No DC Public Schools contract, audit finding, dispute, lawsuit or independent evaluation naming EdConnective was found by web search on 2026-12-20.",
+     "No award, termination or performance record was found."
+    ],
+    "could_not_check": [
+     "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+     "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+     "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+     "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+     "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+     "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+     "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+     "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+     "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run",
+     "Virginia State Corporation Commission entity search was not attempted because it needs an interactive session (https://cis.scc.virginia.gov/)"
+    ]
+   },
    "cross_contract_findings": []
   },
   {
