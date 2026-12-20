@@ -5,6 +5,7 @@
 Current investigations, with original images, numerical results and limits:
 
 - [DC procurement](https://pranava0x0.github.io/sciencesleuth/dc.html): ten $9,999.74 orders under one requisition; separate official findings document deliberate splitting and a friendship scheme. The new order patterns remain unresolved.
+- [DC fraud methods](https://pranava0x0.github.io/sciencesleuth/dc-fraud-methods.html): published audit and research methods for finding fraud in spending data, which ones DC’s public files support, and what six checks on the contract list and purchase orders flag.
 - [DC vendors](https://pranava0x0.github.io/sciencesleuth/dc-vendor-profiles.html): what 13 vendors named in the DC checks were paid for, the contracts cited, what the posted contract documents say, and each company’s public record.
 - [V630 Cas](https://pranava0x0.github.io/sciencesleuth/stellar.html): three December 1982 plates support a possible earlier outburst, pending independent confirmation.
 - [PPP](https://pranava0x0.github.io/sciencesleuth/ppp.html): matching borrower records show multiple forgiven first-draw loans; common tax identity and impropriety are unproven.

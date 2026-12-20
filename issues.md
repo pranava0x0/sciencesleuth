@@ -77,3 +77,16 @@ New page `dc-vendor-profiles.html` (13 vendors): order titles and purchase categ
 - The contract list mostly omits contracts let by General Services (DCAM numbers) and DC Public Schools, so Blue Skye and Winmar have no list records; their Council filings are the source instead.
 - Four background sources were seen only as search results and are listed on the page as not relied on.
 - Add a vendor by adding an entry to `data/evidence/dc-vendor-profiles/vendors.json` and running `python3 scripts/dc_vendor_profiles.py --fetch --only <key>`; background and document notes are separate hand-gathered files.
+
+## Fraud methods and contract checks, 2026-12-20
+
+Added `docs/dc-fraud-methods.html` (built by `scripts/dc_methods_page.py`) and six detectors: `contract_ceilings`, `contract_series`, `contract_spend`, `order_digits`, `order_duplicates`, `order_outsize`. Inputs are in `data/evidence/dc-contract-list/`; refresh with `dc_contract_list_fetch.py`, `dc_orders_by_contract_fetch.py`, `dc_order_amounts_fetch.py`, then `run_detectors.py`, then `dc_contract_council_fetch.py`, then `run_detectors.py` again.
+
+Open items:
+- The 14 contract-years with orders over $1 million, a listed amount under it and no Council filing found by number or vendor name have not been checked against contract files. A listed amount may be one period or one agency's ceiling.
+- 11 flagged contract-years were not searched at the Council because the lookup covers the first 60 rows.
+- Why 1,302 orders are between $9,900 and $9,999 is not checked. The rule that applies at $10,000 needs a source before the page says more.
+- The Council vendor-name search matches the name in titles only; filings under another spelling are missed.
+- `public_name` hides supplier names with no company word. It also hides some organisations (for example names made only of ordinary words). That errs toward not printing a person's name.
+- Sources seen only as search summaries are listed on the page as not relied on. Justice Department pages block automated reading; cases that rest on them are left out of the case table.
+- Not possible from public files: supplier-to-employee matching, shared addresses or bank accounts, bid screens, invoice-level duplicates. A records request for bid tabulations and the vendor master file would be needed.
