@@ -1,1 +1,8 @@
-{"query":"order_revisions/by_band","retrieved":"2026-12-19","capture":"Read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Rerun with --fetch to refresh.","fields":["revisions","size","n","t"],"rows":[["v10plus","lt1m",25,4407642.39],["v5to9","lt1m",1061,161021766.22],["v1","1m",1155,5988677873.06],["v2to4","lt1m",17482,2162025926.08],["v10plus","1m",5,107009594.6],["v1","lt1m",54619,4069243444.88],["v2to4","1m",901,4687198445.41],["v5to9","1m",73,407711541.27]]}
+{"query":"order_revisions/by_band","retrieved":"2026-12-19","capture":"Read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Rerun with --fetch to refresh. Order dates corrected on 2026-12-20: the date window now runs from 05:00 to 05:00 on the layer's published clock, which is local midnight (scripts/dc_dates.py). The layer has no orders published between 00:00 and 05:00 on 1 January 2022 or 1 January 2026 (checked in a browser on 2026-12-20), so these rows are the same under the corrected window.","fields":["revisions","size","n","t"],"rows":[["v10plus","lt1m",25,4407642.39],
+["v5to9","lt1m",1061,161021766.22],
+["v1","1m",1155,5988677873.06],
+["v2to4","lt1m",17482,2162025926.08],
+["v10plus","1m",5,107009594.6],
+["v1","lt1m",54619,4069243444.88],
+["v2to4","1m",901,4687198445.41],
+["v5to9","1m",73,407711541.27]]}

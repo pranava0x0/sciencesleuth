@@ -919,21 +919,8 @@
  },
  "near_orders": [
   {
-   "po": "PO658167-V2",
-   "date": "2022-01-24",
-   "fiscal_year": "2022",
-   "vendor": "MAXIM HEALTHCARE SVCS",
-   "agency": "DOH",
-   "agency_name": "DC Health",
-   "amount": "999895.00",
-   "contract": "CW83468",
-   "title": "COVID FY22 CPPE Contractual Services - Maxim",
-   "status": "Ordered",
-   "council_records": []
-  },
-  {
    "po": "PO653349-V2",
-   "date": "2022-01-25",
+   "date": "2022-01-24",
    "fiscal_year": "2022",
    "vendor": "CDW GOVERNMENT LLC",
    "agency": "DCPS",
@@ -946,6 +933,19 @@
     "PR25-0258",
     "B25-0313"
    ]
+  },
+  {
+   "po": "PO658167-V2",
+   "date": "2022-01-24",
+   "fiscal_year": "2022",
+   "vendor": "MAXIM HEALTHCARE SVCS",
+   "agency": "DOH",
+   "agency_name": "DC Health",
+   "amount": "999895.00",
+   "contract": "CW83468",
+   "title": "COVID FY22 CPPE Contractual Services - Maxim",
+   "status": "Ordered",
+   "council_records": []
   },
   {
    "po": "PO658964",
@@ -1004,7 +1004,7 @@
   },
   {
    "po": "PO660555",
-   "date": "2022-03-01",
+   "date": "2022-02-28",
    "fiscal_year": "2022",
    "vendor": "MAXIM HEALTHCARE SVCS",
    "agency": "DCPS",
@@ -1413,7 +1413,7 @@
   },
   {
    "po": "PO669087",
-   "date": "2022-08-16",
+   "date": "2022-08-15",
    "fiscal_year": "2022",
    "vendor": "DC CENTRAL KITCHEN INC",
    "agency": "DCPS",
@@ -1619,7 +1619,7 @@
   },
   {
    "po": "PO672505",
-   "date": "2022-09-28",
+   "date": "2022-09-27",
    "fiscal_year": "2022",
    "vendor": "SPECTRUM MANAGEMENT, LLC",
    "agency": "DGS",
@@ -1722,7 +1722,7 @@
   },
   {
    "po": "PO676596",
-   "date": "2022-11-09",
+   "date": "2022-11-08",
    "fiscal_year": "2023",
    "vendor": "SOIL AND LAND USE TECHNOLOGY",
    "agency": "DGS",
@@ -1924,7 +1924,7 @@
   },
   {
    "po": "PO679865",
-   "date": "2022-12-28",
+   "date": "2022-12-27",
    "fiscal_year": "2023",
    "vendor": "MILESTONE THERAPEUTIC SERVICES Inc.",
    "agency": "DCPS",
@@ -2318,7 +2318,7 @@
   },
   {
    "po": "PO681964-V2",
-   "date": "2023-06-16",
+   "date": "2023-06-15",
    "fiscal_year": "2023",
    "vendor": "MILLSAPPS, BALLINGER & ASSOCIA",
    "agency": "DGS",
@@ -2857,7 +2857,7 @@
   },
   {
    "po": "PO699222",
-   "date": "2023-12-15",
+   "date": "2023-12-14",
    "fiscal_year": "2024",
    "vendor": "Chiaramonte-Davis a Joint Venture",
    "agency": "DGS",
@@ -3662,7 +3662,7 @@
   },
   {
    "po": "PO720316",
-   "date": "2024-12-28",
+   "date": "2024-12-27",
    "fiscal_year": "2025",
    "vendor": "SOIL AND LAND USE TECHNOLOGY",
    "agency": "DGS",
@@ -3675,7 +3675,7 @@
   },
   {
    "po": "PO720317",
-   "date": "2024-12-28",
+   "date": "2024-12-27",
    "fiscal_year": "2025",
    "vendor": "SOIL AND LAND USE TECHNOLOGY",
    "agency": "DGS",
@@ -4350,7 +4350,7 @@
   },
   {
    "po": "PO733014",
-   "date": "2025-10-31",
+   "date": "2025-10-30",
    "fiscal_year": "2026",
    "vendor": "SOIL AND LAND USE TECHNOLOGY",
    "agency": "DGS",
@@ -4408,7 +4408,7 @@
   "An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.",
   "The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract. The Council must also approve multiyear contracts and option years that pass the line.",
   "The count just above $1 million is not a like-for-like baseline. Round ceilings attract amounts, and a contract above the line can be funded through several smaller orders.",
-  "Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (11 of the 215 orders here).",
+  "Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late. Each timestamp is moved back by the offset once more, which puts the busiest hours at 8 a.m. to 5 p.m. The correction moves 11 of the 215 orders here to the previous day.",
   "The contract field in purchase-order records is typed by hand. It includes entries such as “TBD” and misspelled numbers.",
   "The Council search is a text search of titles and filed documents. A missing match can mean the filing used another number or scanned text that the search cannot read.",
   "This is the current snapshot of the purchase-order file. A revised order can show its revision date and amount instead of the original.",

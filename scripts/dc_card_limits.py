@@ -20,6 +20,9 @@ import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dc_dates import order_between, order_time  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 EVID = ROOT / 'data/evidence/dc-card-limits'
 DOCS = ROOT / 'docs'
@@ -37,6 +40,7 @@ def stats(*items):
 
 
 PASS_LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16'
+ORDER_YEARS = order_between('ORDEREDDATE', '2022-01-01', '2026-01-01')   # local midnight; see scripts/dc_dates.py
 NEAR = "CASE WHEN TRANSACTION_AMOUNT >= 4900 AND TRANSACTION_AMOUNT < 5000 THEN 'near' ELSE 'other' END"
 # DCPS card merchant descriptors with many charges just under $5,000, and the PASS supplier name each
 # appears to correspond to. Matching is by name only; None means no confident purchase-order name.
@@ -69,15 +73,15 @@ QUERIES = {
     'dcps_merchant_share': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME IN (" + ','.join("'" + n.replace("'", "''") + "'" for n in COMPARE_NAMES) + ')', groupByFieldsForStatistics='VENDOR_NAME,' + NEAR, outStatistics=stats(COUNT, TOTAL)),
     'dcps_year_near': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0", groupByFieldsForStatistics='EXTRACT(YEAR FROM TRANSACTION_DATE),' + NEAR, outStatistics=stats(COUNT, TOTAL)),
     'abc_dcps_category_2500': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics="MCC_DESCRIPTION,CASE WHEN TRANSACTION_AMOUNT > 2500 THEN 'over2500' ELSE 'upto2500' END", outStatistics=stats(COUNT, TOTAL)),
-    'abc_pass_dcps': dict(layer=PASS_LAYER, where="SUPPLIER LIKE 'ABC TECHNICAL%' AND AGENCYCODE = 'GA0' AND ORDEREDDATE >= TIMESTAMP '2022-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 00:00:00'", groupByFieldsForStatistics='PONUMBER,CONTRACTNUMBER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'ordered'}]), orderByFields='ordered'),
+    'abc_pass_dcps': dict(layer=PASS_LAYER, where="SUPPLIER LIKE 'ABC TECHNICAL%' AND AGENCYCODE = 'GA0' AND " + ORDER_YEARS, groupByFieldsForStatistics='PONUMBER,CONTRACTNUMBER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'ordered'}]), orderByFields='ordered'),
     'dcps_same_day_sellers': dict(where=YEARS + f" AND AGENCY = '{DCPS}' AND TRANSACTION_AMOUNT > 0 AND VENDOR_NAME IN (" + ','.join("'" + n.replace("'", "''") + "'" for n in COMPARE_NAMES) + ')', groupByFieldsForStatistics='VENDOR_NAME,TRANSACTION_DATE', outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 2 AND SUM(TRANSACTION_AMOUNT) > 5000 AND MAX(TRANSACTION_AMOUNT) <= 5000', orderByFields='VENDOR_NAME'),
     'limit_shift': dict(where="TRANSACTION_DATE >= DATE '2024-10-29' AND TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 10000",
                         groupByFieldsForStatistics="CASE WHEN TRANSACTION_DATE < DATE '2025-10-29' THEN 'before' ELSE 'after' END," + f"CASE WHEN AGENCY = '{DCPS}' THEN 'dcps' ELSE 'other' END," + LIMIT_BANDS, outStatistics=stats(COUNT)),
     'limit_shift_agencies': dict(where="TRANSACTION_DATE >= DATE '2024-10-29' AND TRANSACTION_AMOUNT >= 9000 AND TRANSACTION_AMOUNT < 10000",
                                  groupByFieldsForStatistics="AGENCY,CASE WHEN TRANSACTION_DATE < DATE '2025-10-29' THEN 'before' ELSE 'after' END,CASE WHEN TRANSACTION_AMOUNT >= 9900 THEN 'near10' ELSE 'base10' END",
                                  outStatistics=stats(COUNT), orderByFields='AGENCY'),
-    'abc_pass_ddot': dict(layer=PASS_LAYER, where="SUPPLIER LIKE 'ABC TECHNICAL%' AND AGENCYCODE = 'KA0' AND ORDEREDDATE >= TIMESTAMP '2022-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 00:00:00'", groupByFieldsForStatistics='PONUMBER,CONTRACTNUMBER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'ordered'}]), orderByFields='ordered'),
-    'ddot_near10k_suppliers': dict(layer=PASS_LAYER, where="AGENCYCODE = 'KA0' AND POTOTAL >= 9500 AND POTOTAL < 10000 AND ORDEREDDATE >= TIMESTAMP '2022-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 00:00:00'", groupByFieldsForStatistics='PONUMBER,SUPPLIER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}]), orderByFields='SUPPLIER'),
+    'abc_pass_ddot': dict(layer=PASS_LAYER, where="SUPPLIER LIKE 'ABC TECHNICAL%' AND AGENCYCODE = 'KA0' AND " + ORDER_YEARS, groupByFieldsForStatistics='PONUMBER,CONTRACTNUMBER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'ordered'}]), orderByFields='ordered'),
+    'ddot_near10k_suppliers': dict(layer=PASS_LAYER, where="AGENCYCODE = 'KA0' AND POTOTAL >= 9500 AND POTOTAL < 10000 AND " + ORDER_YEARS, groupByFieldsForStatistics='PONUMBER,SUPPLIER', outStatistics=json.dumps([{'statisticType': 'max', 'onStatisticField': 'POTOTAL', 'outStatisticFieldName': 'amt'}]), orderByFields='SUPPLIER'),
     'outside_dcps_near_pairs': dict(where=YEARS + f" AND AGENCY <> '{DCPS}' AND TRANSACTION_AMOUNT >= 4900 AND TRANSACTION_AMOUNT < 5000", groupByFieldsForStatistics='VENDOR_NAME,AGENCY', outStatistics=stats(COUNT), havingClause='COUNT(OBJECTID) >= 7', orderByFields='n DESC'),
     'abc_2026': dict(where=f"TRANSACTION_DATE >= DATE '2026-01-01' AND TRANSACTION_AMOUNT > 0 AND AGENCY = '{DCPS}' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'", groupByFieldsForStatistics=NEAR, outStatistics=stats(COUNT, TOTAL, ('max', 'TRANSACTION_DATE', 'last'))),
     'contract_c16077': dict(layer=PASS_LAYER, where="CONTRACTNUMBER = 'C16077'", groupByFieldsForStatistics='AGENCYCODE', outStatistics=json.dumps([{'statisticType': 'count', 'onStatisticField': 'PONUMBER', 'outStatisticFieldName': 'n'}, {'statisticType': 'min', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'first'}, {'statisticType': 'max', 'onStatisticField': 'ORDEREDDATE', 'outStatisticFieldName': 'last'}])),
@@ -228,7 +232,13 @@ def millions(x):
 
 
 def day(ms):
+    """Card transaction dates come back as midnight UTC of the transaction day."""
     return datetime.fromtimestamp(ms / 1000, timezone.utc).date()
+
+
+def order_date(ms):
+    """Purchase-order dates carry the Eastern offset twice; see scripts/dc_dates.py."""
+    return order_time(ms).date()
 
 
 def long_date(d):
@@ -287,11 +297,11 @@ def build():
     ddot = dict(orders=len(dd_rows), total=round(sum(r['amount'] for r in dd_rows), 2), near_10k=len(dd_near), near_10k_total=round(sum(r['amount'] for r in dd_near), 2),
                 ddot_near_10k_all=sum(r['orders'] for r in dsup['rows']), next_suppliers=[r for r in dsup['rows'] if not r['supplier'].startswith(('ABC TECHNICAL', 'Individuals'))][:2],
                 no_contract=sum(1 for r in dd_rows if r['contract'].strip().upper() in blank), titles_read=dd['titles_read'], titles_note=dd['titles_note'],
-                jacket=next(dict(r, date=day(r['ordered_ms']).isoformat()) for r in dd_rows if r['po'] == 'PO695103'), suppliers=dsup['rows'], rows=dd_rows)
+                jacket=next(dict(r, date=order_date(r['ordered_ms']).isoformat()) for r in dd_rows if r['po'] == 'PO695103'), suppliers=dsup['rows'], rows=dd_rows)
     shift, a26, c160, lowcat = load('limit-shift.json'), load('abc-2026.json'), load('contract-c16077.json'), load('dcps-low-limit-categories.json')
     c_rows = c160['rows']
     c16077 = dict(suppliers=c160['suppliers'], lines=sum(r['lines'] for r in c_rows), dcps_lines=sum(r['lines'] for r in c_rows if r['agency_code'] == 'GA0'), agencies=len(c_rows),
-                  first=day(min(r['first_ms'] for r in c_rows)).isoformat(), last=day(max(r['last_ms'] for r in c_rows)).isoformat(), rows=c_rows, dcss_listing=c160['dcss_listing'])
+                  first=order_date(min(r['first_ms'] for r in c_rows)).isoformat(), last=order_date(max(r['last_ms'] for r in c_rows)).isoformat(), rows=c_rows, dcss_listing=c160['dcss_listing'])
     retrieved = max(x['retrieved'] for x in (yb, bins, merch, abc, same, share, dyear, cat, apass, hist, sdays, shift, a26))
     sh = {(r['period'], r['group'], r['band']): r['count'] for r in shift['rows']}
     shift_out = dict(split_date=shift['split_date'], split_reason=shift['split_reason'], periods=shift['periods'], bands=shift['bands'], rows=shift['rows'],

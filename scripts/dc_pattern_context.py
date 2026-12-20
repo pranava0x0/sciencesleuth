@@ -4,9 +4,13 @@ patterns the checks flag). Inputs were read in a browser on the dates they carry
 only. Run: python3 scripts/dc_pattern_context.py"""
 import html
 import json
+import sys
 from collections import OrderedDict
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dc_dates import order_day  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 EV = ROOT / 'data/evidence/dc-pattern-context'
@@ -50,7 +54,7 @@ def veic_numbers():
     pays = load('veic-po650904-payments.json')
     rows = [dict(zip(orders['fields'], r)) for r in orders['rows']]
     for r in rows:
-        r['date'] = datetime.fromtimestamp(r['ordereddate_ms'] / 1000, tz=timezone.utc).date().isoformat()
+        r['date'] = order_day(r['ordereddate_ms'])   # the layer's order timestamps carry the Eastern offset twice
     window = [r for r in rows if r['fiscal_year'] in ('2022', '2023', '2024', '2025')]
     p = [dict(zip(pays['fields'], r)) for r in pays['rows']]
     by_month = OrderedDict()

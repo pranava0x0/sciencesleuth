@@ -8,6 +8,10 @@ from pathlib import Path
 from html.parser import HTMLParser
 from datetime import datetime
 from zoneinfo import ZoneInfo
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from dc_dates import order_day  # noqa: E402  (order timestamps carry the Eastern offset twice)
 P=Path('data/raw/new/history');OUT=P/'exclusions';OUT.mkdir(exist_ok=True)
 class Tables(HTMLParser):
  def __init__(self):super().__init__();self.tables=[];self.table=None;self.row=None;self.cell=None
@@ -48,7 +52,7 @@ for e in entries:
  matches=[v for v in suppliers if norm(v)==en or norm(v)==alias or (len(norm(v))>=12 and (en.startswith(norm(v)) or (len(alias)>=12 and norm(v).startswith(alias))))]
  rs=[r for r in pos.values() if r['SUPPLIER'] in matches];during=[]
  for r in rs:
-  d=datetime.fromtimestamp(r['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).date().isoformat()
+  d=order_day(r['ORDEREDDATE'])
   if e['dates_valid'] and e['start']<=d<=e['end']:
    during.append({k:r[k] for k in ['PONUMBER','SUPPLIER','ORDEREDDATE','CREATEDATE','POTOTAL','STATUS','CONTRACTNUMBER','POTITLE','AGENCYCODE','AGENCY_NAME','REQUISTIONNUMBER']}|{'order_day':d,'version_suffix':bool(re.search(r'-V\d+$',r['PONUMBER']))})
  out.append(e|{'candidate_vendor_strings':matches,'all_period_po_count':len(rs),'during_period_po_count':len(during),'during_period_pos':during})
