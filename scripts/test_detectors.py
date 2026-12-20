@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from detectors import (ALL, card_awards, card_bunching, card_cap, card_food, card_identical, card_over_limit, card_splits,  # noqa: E402
-                       common, contract_ceilings, contract_series, contract_spend, contracts, order_digits, order_duplicates, order_outsize, order_council, order_labels, order_revisions, vendor_share, weekend_holiday)
+                       common, contract_ceilings, contract_series, contract_spend, contracts, order_digits, order_duplicates, order_outsize, rules, order_council, order_labels, order_revisions, vendor_share, weekend_holiday)
 import run_detectors  # noqa: E402
 
 
@@ -281,6 +281,19 @@ class ContractSynthetic(unittest.TestCase):
     def test_names_without_a_company_word_are_not_printed(self):
         self.assertEqual(contracts.public_name('FORT MYER CONSTRUCTION CORP'), 'FORT MYER CONSTRUCTION CORP')
         self.assertEqual(contracts.public_name('Jane Q. Roe', 7), 'Payee that may be an individual 7')
+
+    def test_thresholds_come_from_the_jurisdiction_file(self):
+        self.assertEqual((contracts.LINE, contracts.SMALL), (1_000_000, 100_000))
+        self.assertEqual([rules.amount('dc', 'card_single_purchase', d) for d in ('2013-06-01', '2024-06-01', '2025-10-29')], [2500, 5000, 10000])
+        self.assertEqual(rules.amount('us_federal_child_nutrition', 'small_purchase'), 250_000)   # same key, different government
+        self.assertEqual(rules.band_under(100_000), [90_000, 100_000])
+        with self.assertRaises(KeyError):
+            rules.amount('va', 'council_approval')           # no borrowed lines for a jurisdiction with no entry
+        with self.assertRaises(ValueError):
+            rules.amount('dc', 'quotes_required')            # recorded from a search summary only
+        self.assertEqual(card_cap.PARAMS['limits'][1][1], rules.amount('dc', 'card_single_purchase', '2024-06-01'))
+        self.assertEqual(card_splits.PARAMS['max_charge'], rules.amount('dc', 'card_single_purchase', '2024-06-01'))
+        self.assertEqual(order_council.PARAMS['line'], rules.amount('dc', 'council_approval'))
 
     def test_council_states(self):
         c = {'by_contract': {'CW1': [{'number': 'B1', 'introduced': '2024-01-02'}], 'CW2': []}, 'by_vendor': {}, 'vendor_of': {}}

@@ -85,7 +85,8 @@ Added `docs/dc-fraud-methods.html` (built by `scripts/dc_methods_page.py`) and s
 Open items:
 - The 14 contract-years with orders over $1 million, a listed amount under it and no Council filing found by number or vendor name have not been checked against contract files. A listed amount may be one period or one agency's ceiling.
 - 11 flagged contract-years were not searched at the Council because the lookup covers the first 60 rows.
-- Why 1,302 orders are between $9,900 and $9,999 is not checked. The rule that applies at $10,000 needs a source before the page says more.
+- Why 1,302 orders are between $9,900 and $9,999 is not checked. A search summary says 27 DCMR chapter 18 requires three written quotations over $10,000; the regulation text would not open, so it is recorded in `data/rules/thresholds.json` as unverified and no check uses it.
+- Thresholds are per jurisdiction in `data/rules/thresholds.json` (owner note, 2026-12-20: thresholds differ by jurisdiction). The six new checks read it; the older card and order checks keep their own numbers, and a test checks those match the file. Virginia, Maryland and Washington have no entries yet.
 - The Council vendor-name search matches the name in titles only; filings under another spelling are missed.
 - `public_name` hides supplier names with no company word. It also hides some organisations (for example names made only of ordinary words). That errs toward not printing a person's name.
 - Sources seen only as search summaries are listed on the page as not relied on. Justice Department pages block automated reading; cases that rest on them are left out of the case table.

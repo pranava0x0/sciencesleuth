@@ -3,11 +3,15 @@ Refresh with scripts/dc_contract_list_fetch.py and scripts/dc_orders_by_contract
 import re
 from datetime import date
 
+from . import rules
+
 LIST = 'data/evidence/dc-contract-list/contracts.json'
 ORDERS = 'data/evidence/dc-contract-list/orders-by-contract.json'
 COUNCIL = 'data/evidence/dc-contract-list/council.json'
 AMOUNTS = 'data/evidence/dc-contract-list/order-amounts.json'
-LINE = 1_000_000
+JURISDICTION = 'dc'
+LINE = rules.amount(JURISDICTION, 'council_approval')
+SMALL = rules.amount(JURISDICTION, 'small_purchase')
 RULE = ('The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded '
         '(D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it '
         'and whether work was divided to stay under it, which D.C. Code 2-352.02 forbids.')
