@@ -28,6 +28,14 @@ class MillionLine(unittest.TestCase):
   self.assertEqual({h['number'] for h in self.council['name_searches'] if h['search']=='samu-foundation'},{'B25-0458','PR25-0378'})
   self.assertIn('CW103879',self.council['samu_2023_act']['enrolled_excerpt'])
   cs=self.d['council_search'];self.assertEqual(cs['with_record']+cs['without_record'],cs['contract_numbers'])
+ def test_samu_contract_list(self):
+  rows=read(EVID/'samu-contracts.json')['rows'];cl=self.d['samu']['contract_list'];late=[c for c in rows if c['start']>='2023-10-01']
+  self.assertEqual(len(rows),cl['records']);self.assertEqual(len(late),cl['from_october_2023']['records']);self.assertEqual(sum(Decimal(c['amount']) for c in late),Decimal(cl['from_october_2023']['total']))
+  self.assertEqual([c['contract'] for c in rows if c['council_records']],['CW103879'])
+  self.assertEqual([c['contract'] for c in late if Decimal(c['amount'])>1000000],['CW113915'])
+  orders={o['po']:o for o in self.d['samu']['orders']}
+  for x in cl['not_listed_numbers_matched_by_amount']:
+   self.assertEqual(orders[x['po']]['contract'],'CW103897');self.assertEqual([c['contract'] for c in rows if c['amount']==x['amount']],[x['listed_contract']])
  def test_rebuild_is_stable(self):
   files=[ROOT/'docs/data/dc-million-line.json',ROOT/'docs/dc-million-line.html',ROOT/'docs/assets/dc-million-line.svg',ROOT/'docs/assets/dc-million-line-mobile.svg'];before=[p.read_bytes() for p in files]
   subprocess.run([sys.executable,'scripts/dc_million_line.py'],cwd=ROOT,stdout=subprocess.DEVNULL,check=True);self.assertEqual(before,[p.read_bytes() for p in files])

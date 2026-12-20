@@ -1,0 +1,499 @@
+{
+  "checked_on": "2026-12-19",
+  "title": "Spot check of 25 randomly chosen catalog entries (seed 20261219)",
+  "method": "15 entries from dc-history-library.json and 10 from dc-bega-history-library.json were opened at their official URLs; title and date were compared with the page or the document cover.",
+  "results": {
+    "exists": 25,
+    "title_ok": 25,
+    "date_ok": 19,
+    "checked": 25
+  },
+  "finding": "All 25 pages exist and all titles match. Six dates differ: all five OIG entries in the sample are one or two days off the date on the letter itself, and one DC Auditor entry (Comparative Analysis of Cash Collections, Q3 FY2006) is listed as 2007-12-05 though the page and cover say February 20, 2007. Catalog dates should not be cited as report dates without checking the document, and the OIG date source is worth rechecking. The library already labels these dates by basis ('OIG catalog date', 'WordPress publication timestamp'), so the entries are accurate to their stated basis; the gap is between catalog and document dates.",
+  "entries": [
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-bf85419218a1f914",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2000-05-25",
+      "note": "Page: Published May 25, 2000"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-00928a8048f39f33",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2015-02-20",
+      "note": "Scanned letter dated February 20, 2015 (Re: Significant Activity Report, T. Taylor plea/sentencing); catalog 2015-02-19. Title is descriptive, content matches"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-fdb9a254344c4e41",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "1999-09-29",
+      "note": "Page: Published September 29, 1999"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-77c198bf0c5bdb29",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2006-03-24",
+      "note": "Page: Published March 24, 2006"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-016f0a44eb7e52f8",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2007-02-20",
+      "note": "Page says Published February 20, 2007; catalog 2007-12-05. Scanned PDF cover also reads February 20, 2007 (Letter Report)"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-9d9fc440d55966ca",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2016-03-04",
+      "note": "Scanned letter dated March 4, 2016 re Audit of DGS Award and Administration of the City-Wide Security Contract (OIG No. 14-1-01PO/AM); catalog 2016-03-03"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-928d2296a8baf211",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2004-09-30",
+      "note": "Page: Published September 30, 2004"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-f9f15471368aab6d",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2021-08-09",
+      "note": "Page: Published August 9, 2021"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-64bafcf94cbf8f4c",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2021-01-29",
+      "note": "Transmittal letter dated January 29, 2021 (auditors' report Jan 6, 2021); catalog 2021-01-31"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-def7e24be9466751",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2020-01-31",
+      "note": "Transmittal letter dated January 31, 2020 (auditors' report Dec 26, 2019); catalog 2020-01-30. Title FY2019 and 2018 matches doc; URL filename says 2020"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-a6e178bbe4782d0b",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": false,
+      "source_date": "2014-07-11",
+      "note": "Transmittal letter dated July 11, 2014; catalog 2014-07-10"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-c0ffaf7141ee3160",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2011-04-14",
+      "note": "Page: Published April 14, 2011"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-07be5f56af8b4138",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2012-07-12",
+      "note": "Page: Published July 12, 2012"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-590e0e6799116cd2",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2008-09-30",
+      "note": "Page: Published September 30, 2008"
+    },
+    {
+      "file": "dc-history-library.json",
+      "id": "dc-h-feda10e156b81955",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2003-05-15",
+      "note": "Page: Published May 15, 2003"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-1aa4de8822ba8a87",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2015-05-06",
+      "note": "Page: Wednesday, May 6, 2015"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-d271325add0a439d",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2025-03-11",
+      "note": "Page: Tuesday, March 11, 2025 (attachment filename says 24-0064-V)"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-95292c38f869c93f",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2021-02-01",
+      "note": "Page: Monday, February 1, 2021"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-cf249e0843c9d0b9",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2016-11-28",
+      "note": "Page date Monday, November 28, 2016; page also lists Issued Date November 22, 2016"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-2305ee4d3f97ac1c",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2024-03-08",
+      "note": "Page: Friday, March 8, 2024"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-8922be2a0b041d9b",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2013-02-11",
+      "note": "Page: Monday, February 11, 2013"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-1540e5562098f046",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2019-06-05",
+      "note": "Page: Wednesday, June 5, 2019 (attachment is .xlsx)"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-9fccde44d0d4b148",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2022-09-08",
+      "note": "Page: Thursday, September 8, 2022"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-ed0151f2a6ab51b1",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2023-07-13",
+      "note": "Page: Thursday, July 13, 2023"
+    },
+    {
+      "file": "dc-bega-history-library.json",
+      "id": "dc-bega-d4b62ce1ddbdcd85",
+      "exists": true,
+      "title_ok": true,
+      "date_ok": true,
+      "source_date": "2017-09-07",
+      "note": "Page: Thursday, September 7, 2017"
+    }
+  ],
+  "possible_cause": "Checked 2026-12-19: the OIG listing itself shows the earlier date. The inspections and evaluations list (page 2) shows 'Inspection of the Child Care Subsidy Voucher Program' as 02/07/2021, the date in our catalog, while the report is dated February 8, 2021. So the parser copies the listing correctly and the one-day gap comes from the OIG site. Several of the early listing dates fall on a Sunday (2013-02-03, 2014-12-28, 2016-03-13, 2021-02-07), which fits a date stored one day early on the site, but that is our reading, not something the OIG states.",
+  "oig_date_sample": {
+    "method": "30 more random OIG entries (seed 7); the date printed on each document (cover or transmittal letter) was compared with the catalog date.",
+    "results": {
+      "same day": 17,
+      "catalog one day early": 11,
+      "catalog one day late": 1,
+      "catalog two days late": 1
+    },
+    "pattern": "Ten of the eleven one-day-early dates are reports from 2013 to 2021; every entry from 2024 on matches. About a third of older OIG catalog dates may be a day early.",
+    "entries": [
+      {
+        "id": "dc-h-4fe98e7f36629fa8",
+        "catalog_date": "2018-09-26",
+        "document_date": "2018-09-26",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Transmittal letter dated September 26, 2018"
+      },
+      {
+        "id": "dc-h-3445849b4992b409",
+        "catalog_date": "2023-02-01",
+        "document_date": "2023-01-31",
+        "difference_days": -1,
+        "where": "letter",
+        "note": "Transmittal letter January 31, 2023; cover shows January 2023 only"
+      },
+      {
+        "id": "dc-h-b9944d9a3b147b16",
+        "catalog_date": "2016-03-30",
+        "document_date": "2016-03-31",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Transmittal letter March 31, 2016; cover shows March 2016 only"
+      },
+      {
+        "id": "dc-h-b0641018afdc82f5",
+        "catalog_date": "2025-11-26",
+        "document_date": "2025-11-26",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover: OIG No. 2026-ES-02, November 26, 2025 (WebFetch stored copy)"
+      },
+      {
+        "id": "dc-h-39cc4cc1c6c2868c",
+        "catalog_date": "2025-03-17",
+        "document_date": "2025-03-17",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "First page of investigative summary: March 17, 2025"
+      },
+      {
+        "id": "dc-h-7e57eb91c806fff1",
+        "catalog_date": "2013-05-02",
+        "document_date": "2013-05-03",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover and transmittal letter May 3, 2013; enclosed KPMG letter dated Jan 25, 2013"
+      },
+      {
+        "id": "dc-h-367309674ac8ab40",
+        "catalog_date": "2025-01-31",
+        "document_date": "2025-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 31, 2025"
+      },
+      {
+        "id": "dc-h-e1f6618e4487ec78",
+        "catalog_date": "2017-03-09",
+        "document_date": "2017-03-09",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Transmittal letter page header March 9, 2017; cover not in extracted text"
+      },
+      {
+        "id": "dc-h-4b41ea034ad08c48",
+        "catalog_date": "2025-05-06",
+        "document_date": "2025-05-06",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Revised report: transmittal memo May 6, 2025; cover reads December 31, 2024 (Rev.), original publication Dec 31, 2024 (WebFetch stored copy)"
+      },
+      {
+        "id": "dc-h-4bbb9be171cb6574",
+        "catalog_date": "2014-01-09",
+        "document_date": "2014-01-10",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover and transmittal letter January 10, 2014"
+      },
+      {
+        "id": "dc-h-1bafeba84eb6482c",
+        "catalog_date": "2021-08-31",
+        "document_date": "2021-08-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover: FY 2022 Audit and Inspection Plan, August 31, 2021; letter undated"
+      },
+      {
+        "id": "dc-h-08c9503a70cf3866",
+        "catalog_date": "2026-01-30",
+        "document_date": "2026-01-30",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 30, 2026"
+      },
+      {
+        "id": "dc-h-f20801316d1c7196",
+        "catalog_date": "2025-01-31",
+        "document_date": "2025-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 31, 2025"
+      },
+      {
+        "id": "dc-h-614967adf8b5f28b",
+        "catalog_date": "2014-12-28",
+        "document_date": "2014-12-29",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Letter to Mayor Gray dated December 29, 2014"
+      },
+      {
+        "id": "dc-h-d77bdcd557fb3716",
+        "catalog_date": "2015-05-04",
+        "document_date": "2015-05-04",
+        "difference_days": 0,
+        "where": "other",
+        "note": "Press release dated Monday, May 4, 2015"
+      },
+      {
+        "id": "dc-h-d9f9b916eb1e800e",
+        "catalog_date": "2025-03-21",
+        "document_date": "2025-03-21",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover March 21, 2025 (Rev.); transmittal memo 'March 21, 2025 (Revised April 3, 2025)' (WebFetch stored copy)"
+      },
+      {
+        "id": "dc-h-64bafcf94cbf8f4c",
+        "catalog_date": "2021-01-31",
+        "document_date": "2021-01-29",
+        "difference_days": -2,
+        "where": "letter",
+        "note": "Transmittal letter page header January 29, 2021; cover January 2021 only; file name prefixed 'replaced_'"
+      },
+      {
+        "id": "dc-h-eadbc1cdc26f4326",
+        "catalog_date": "2025-01-31",
+        "document_date": "2025-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo January 31, 2025; enclosed auditor letter Jan 3, 2025"
+      },
+      {
+        "id": "dc-h-cc304b2e16dfab0c",
+        "catalog_date": "2013-03-14",
+        "document_date": "2013-03-15",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Transmittal letter header March 15, 2013; cover March 2013 only"
+      },
+      {
+        "id": "dc-h-48e8f2b4633a0489",
+        "catalog_date": "2015-03-31",
+        "document_date": "2015-04-01",
+        "difference_days": 1,
+        "where": "other",
+        "note": "Running header on page 2: April 1, 2015; cover April 2015 only; no transmittal letter"
+      },
+      {
+        "id": "dc-h-c2c4037b39e33350",
+        "catalog_date": "2025-05-05",
+        "document_date": "2025-05-05",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Significant Activity Report first page: May 5, 2025"
+      },
+      {
+        "id": "dc-h-82de6280556cf1f7",
+        "catalog_date": "2013-02-03",
+        "document_date": "2013-02-04",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover OIG No. 13-1-05MA and transmittal letter February 4, 2013"
+      },
+      {
+        "id": "dc-h-b1c27e14e2aeab77",
+        "catalog_date": "2024-01-31",
+        "document_date": "2024-01-31",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal letter January 31, 2024; auditor opinion Jan 5, 2024"
+      },
+      {
+        "id": "dc-h-607588813a26f310",
+        "catalog_date": "2021-02-07",
+        "document_date": "2021-02-08",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Transmittal letter February 8, 2021; cover February 2021 only"
+      },
+      {
+        "id": "dc-h-041f49060c26d643",
+        "catalog_date": "2025-04-25",
+        "document_date": "2025-04-25",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo April 25, 2025"
+      },
+      {
+        "id": "dc-h-4ed462841b93b3b6",
+        "catalog_date": "2016-03-13",
+        "document_date": "2016-03-14",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Management implication report letter dated March 14, 2016"
+      },
+      {
+        "id": "dc-h-9e6ec8467f276711",
+        "catalog_date": "2025-11-19",
+        "document_date": "2025-11-19",
+        "difference_days": 0,
+        "where": "cover",
+        "note": "Cover and transmittal memo November 19, 2025"
+      },
+      {
+        "id": "dc-h-f8868b510d5df822",
+        "catalog_date": "2021-02-22",
+        "document_date": "2021-02-23",
+        "difference_days": 1,
+        "where": "letter",
+        "note": "Management implication report letter dated February 23, 2021"
+      },
+      {
+        "id": "dc-h-d6340242444c4c09",
+        "catalog_date": "2026-01-26",
+        "document_date": "2026-01-26",
+        "difference_days": 0,
+        "where": "letter",
+        "note": "Memo header 'Date: January 26, 2026'"
+      },
+      {
+        "id": "dc-h-8b6f64bb4543aa6d",
+        "catalog_date": "2013-02-27",
+        "document_date": "2013-02-28",
+        "difference_days": 1,
+        "where": "cover",
+        "note": "Cover and transmittal letter February 28, 2013"
+      }
+    ]
+  },
+  "parser_ruled_out": {
+    "checked_on": "2026-12-19",
+    "listing_url": "https://www.oig.dc.gov/oig-services/reports/inspections-and-evaluations-reports?page=1",
+    "listed_date": "02/07/2021",
+    "document_date": "2021-02-08",
+    "catalog_date": "2021-02-07"
+  }
+}

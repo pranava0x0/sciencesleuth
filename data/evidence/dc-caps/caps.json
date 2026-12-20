@@ -1,0 +1,196 @@
+{
+ "retrieved": "2026-12-20",
+ "note": "Why each DC spending cap exists, how an agency can lawfully go past it, who approves that, and what past audits found. Source facts only; the detectors in scripts/detectors/ compute the counts. Figures from reports are as the report states them.",
+ "sources": {
+  "olg_2021": {
+   "name": "OCFO Office of Integrity and Oversight, purchase card audit 20-01-14",
+   "date": "1 February 2021",
+   "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+  },
+  "cfsa_pcard": {
+   "name": "CFSA purchase card procedure",
+   "date": "2010",
+   "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/GAP%20-%20Purchase%20Card%20%28final%29%28H%29_1.pdf"
+  },
+  "kpmg_2012": {
+   "name": "OIG 13-1-06MA, FY2012 management letter (KPMG)",
+   "date": "2013",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/13-1-06MA.pdf"
+  },
+  "odca_jonas": {
+   "name": "DC Auditor, Winter Storm Jonas spending",
+   "date": "11 January 2017",
+   "url": "https://dcauditor.org/wp-content/uploads/2023/08/Snow.Final_.Report.1.11.17.pdf"
+  },
+  "oig_covid": {
+   "name": "OIG 21-1-29MA(b), COVID-19 emergency procurement risk assessment",
+   "date": "23 May 2022",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%28b%29%20--%20COVID%2019%20Emergency%20Procurement%20Risk%20Assessment.pdf"
+  },
+  "gao_refreshments": {
+   "name": "GAO B-288266, light refreshments at conferences",
+   "date": "27 January 2003",
+   "url": "https://www.gao.gov/products/b-288266"
+  },
+  "awards_rule": {
+   "name": "DC personnel rules, chapter 19 (incentive awards), 6B DCMR 1905.2",
+   "date": "current",
+   "url": "https://edpm.dc.gov/chapter/19/"
+  },
+  "home_rule": {
+   "name": "D.C. Code § 1-204.51",
+   "date": "current",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+  },
+  "ppra": {
+   "name": "D.C. Code § 2-352.02",
+   "date": "current",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02"
+  },
+  "mir_2023": {
+   "name": "OIG Management Implication Report 23-R-002",
+   "date": "25 July 2023",
+   "url": "https://www.oig.dc.gov/sites/default/files/Documents/OIG%20Management%20Implication%20Report%2023-R-002%20--%20Contracts%20in%20Excess%20of%20%241%20Million%20Awarded%20Without%20Council%20Approval.pdf"
+  },
+  "oig_dcps_2025": {
+   "name": "OIG 23-E-09, Part I (DCPS)",
+   "date": "9 July 2025",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-E-09-PS0%28m%29%20-%20District%20Compliance%20with%20the%20Home%20Rule%20Act%2C%20PPRA%2C%20and%20District%20Code%20Evaluation%20Part%20I%20-%20DCPS.pdf"
+  },
+  "oig_dgs_2026": {
+   "name": "OIG 23-E-09, Part II (DGS and OCFO)",
+   "date": "21 January 2026",
+   "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_23-E-09-PS0%28m%29.pdf"
+  },
+  "ml_2025": {
+   "name": "OIG 25-1-01MA(a), FY2025 management recommendations",
+   "date": "30 January 2026",
+   "url": "https://oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf"
+  }
+ },
+ "caps": [
+  {
+   "id": "card_limit",
+   "cap": "Single card charge: $2,500 until 1 September 2014, then $5,000 for goods and $2,500 for services; an OCP attachment gives $10,000 from 29 October 2025 (not confirmed in a policy text we have read)",
+   "why": "A card buys without a purchase order, competition or a contracting officer. The limit keeps larger buys inside the purchase-order process, where those checks happen.",
+   "lawful_exceedance": "A cardholder can carry a higher single-purchase limit if the agency asks and the card program in the Office of Contracting and Procurement approves it. During a declared emergency the Chief Procurement Officer can raise limits or waive card rules.",
+   "who_approves": "The Office of Contracting and Procurement card program, under the Chief Procurement Officer",
+   "public_record": "Raised limits are not published, so a charge above the default limit cannot be matched to an approval from public data.",
+   "audits": [
+    [
+     "kpmg_2012",
+     "The FY2012 auditors found charges above single-purchase limits totaling $11,850 at the Office of the Mayor and the Metropolitan Police Department, and monthly limits exceeded at Fire and EMS and the Office of Tax and Revenue."
+    ],
+    [
+     "odca_jonas",
+     "After the January 2016 storm the auditor found at least $93,071.03 in card surcharges the card policy bars; OCP said the Chief Procurement Officer waived that policy for the emergency. Cards were briefly shut off after reaching their maximum limit."
+    ],
+    [
+     "oig_covid",
+     "About $244 million ($243,852,543) of COVID-19 expense was paid with emergency cards from March 2020 to 30 September 2021. “Hard limits on P-Card transactions were abolished, and flexible limits were established based on need”; charges reached $455,000."
+    ],
+    [
+     "olg_2021",
+     "The 2021 audit gives the $5,000 goods and $2,500 services limits under OCP Policy 9000.02 and Mayor's Order 2014-067."
+    ]
+   ],
+   "emergencies": [
+    {
+     "name": "Winter Storm Jonas",
+     "start": "2016-01-22",
+     "end": "2016-05-31",
+     "agency": "Office of Contracting & Procurement",
+     "source": "odca_jonas"
+    },
+    {
+     "name": "COVID-19 public health emergency",
+     "start": "2020-03-11",
+     "end": "2021-09-30",
+     "agency": "",
+     "source": "oig_covid",
+     "note": "Period of the inspector general count. The public card layer shows $13.7m in all charges for 2020 and $21.6m for 2021, so the emergency cards are not in it."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "cap": "No card or appropriated money for food for employees, unless an exception applies; DCPS requires prior authorization for food and catering",
+   "why": "Public money pays for the government's work; meals and refreshments for staff are a personal expense unless a law or a narrow exception covers them. The DC Auditor applies GAO's appropriations decisions to the District.",
+   "lawful_exceedance": "Food that is part of a program for residents (youth programs, community events), meals during a declared emergency, and training or award ceremonies that meet the exceptions. OCP has pointed to an annual emergency waiver held by HSEMA.",
+   "who_approves": "The agency, with OCP for card use; the exception must be documented case by case according to the DC Auditor",
+   "public_record": "The card data shows the seller's category, not who ate or why, so a food charge cannot be tested against the exceptions from public data.",
+   "audits": [
+    [
+     "gao_refreshments",
+     "“As a general proposition, an agency may not use appropriated funds to pay for light refreshments.”"
+    ],
+    [
+     "odca_jonas",
+     "$145,193.14 for food, catering and meal cards for employees during the 2016 storm; the auditor called it improper and OCP disagreed, citing the HSEMA waiver."
+    ],
+    [
+     "oig_covid",
+     "The inspector general questioned $426,638 in catering bought during the COVID-19 emergency."
+    ]
+   ]
+  },
+  {
+   "id": "awards",
+   "cap": "A tangible award to an employee: no more than $50 in total value (6B DCMR 1905.2)",
+   "why": "Awards are a management tool, and the cap keeps gifts to employees paid from public money small and comparable across agencies.",
+   "lawful_exceedance": "Monetary awards approved under the same chapter; trophies and plaques given to residents or teams rather than employees; honorary awards to residents can be combined with an item worth up to $50.",
+   "who_approves": "The agency head under chapter 19 of the personnel rules",
+   "public_record": "The card data shows the seller, not how many items or who received them, so the $50 cap cannot be tested from public data. A charge just under the card limit at an award seller is a question about order size, not proof of anything.",
+   "audits": [
+    [
+     "awards_rule",
+     "“An employee may be granted a tangible item or items with a total monetary value of no more than fifty dollars ($50).”"
+    ]
+   ]
+  },
+  {
+   "id": "council_1m",
+   "cap": "Contracts over $1 million in a 12-month period, and multiyear contracts, need Council approval before award; so do modifications that take a contract past that line",
+   "why": "The Home Rule Act gives the elected Council a check on the largest spending commitments the Mayor's agencies make.",
+   "lawful_exceedance": "Emergency contracts can start first if the Council is notified; the Council can also approve a contract or its modifications after the fact through an “Approval and Payment Authorization Emergency Act”, which pays for “goods and services received and to be received”.",
+   "who_approves": "The Council of the District of Columbia",
+   "public_record": "The Council's legislative system (LIMS) publishes each filing with its text, so a contract number can be searched. A search can miss filings that write the number differently.",
+   "audits": [
+    [
+     "mir_2023",
+     "In July 2023 the inspector general wrote that contracts over $1 million without Council approval were “pervasive across the District of Columbia government.”"
+    ],
+    [
+     "oig_dcps_2025",
+     "DCPS awarded 46 non-emergency contracts over $1 million, about $350 million, without pre-approval in FY2020 to FY2023; the Council later approved 22 of them, and 24 (about $217.8 million) still lacked approval in June 2024."
+    ],
+    [
+     "oig_dgs_2026",
+     "“DGS and OCFO generally followed the Council pre-approval rule for $1M+ and multi-year contracts”; one OCFO contract of $1.45 million did not."
+    ],
+    [
+     "ml_2025",
+     "In FY2025 DMV awarded or executed a contract over $1 million before Council approval: a 120-day emergency contract worth $5,156,650 for traffic ticket processing, after an earlier emergency contract with the same vendor."
+    ]
+   ]
+  },
+  {
+   "id": "splitting",
+   "cap": "No splitting one purchase into several charges to stay under the card limit",
+   "why": "Splitting defeats the limit and the competition it protects.",
+   "lawful_exceedance": "None for splitting itself; separate needs bought on one day are not a split.",
+   "who_approves": "Not applicable",
+   "public_record": "Same-day charges with one seller can be counted; whether they were one need cannot be seen.",
+   "audits": [
+    [
+     "olg_2021",
+     "The 2021 card audit tested for split purchases."
+    ]
+   ],
+   "detectors": [
+    "card_splits",
+    "card_bunching"
+   ]
+  }
+ ]
+}

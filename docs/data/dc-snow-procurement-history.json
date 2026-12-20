@@ -236,5 +236,69 @@
   ],
   "reproduce": [
     "python3 scripts/dc_history_snow_curate.py"
+  ],
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: OIG 2011 warning and ODCA 2013 snow procurement audit.",
+    "our_new_check": "We paired the later procurement finding with the agency response and 2014 recommendation follow-up, separating task-order ceilings from payments.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "OIG": "District of Columbia Office of the Inspector General, the District\u2019s independent inspector general.",
+    "ODCA": "Office of the District of Columbia Auditor, the District\u2019s independent auditing office.",
+    "DGS": "Department of General Services, which manages District facilities and construction.",
+    "DDOT": "District Department of Transportation.",
+    "OCP": "Office of Contracting and Procurement, the District procurement office.",
+    "DCSS": "DC Supply Schedule, a standing procurement arrangement.",
+    "NTE": "Not-to-exceed amount, a spending ceiling rather than proof of payment or loss."
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "method": "Key claims rechecked against the cited sources, by page view in a browser for scanned or Council PDFs and by PDF text otherwise.",
+      "results": {
+        "confirmed": 6
+      },
+      "claims": [
+        {
+          "claim": "Task order 3 NTE $758,550 (Jan 14 - Sep 30, 2012 after amendments), task order 4 NTE $840,000 (Oct 1, 2012 - Sep 30, 2013), combined $1,598,550; Figure 3 components $385,725 + $373,025 sum to $758,750, $200 off the printed total",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222013.pdf",
+          "pdf_page_checked": "17 (printed p.16)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "ODCA: no written quotations before task orders 3 and 4; officer relied on prior experience; officer was OPEFM contracting officer when OIG warning issued; 3-quotation rule above $25,000",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222013.pdf",
+          "pdf_page_checked": "17",
+          "result": "confirmed"
+        },
+        {
+          "claim": "DGS response (received 2013-09-20) agreed future DCSS procurements will follow quotation procedures (PDF p26)",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222013.pdf",
+          "pdf_page_checked": "26",
+          "result": "confirmed"
+        },
+        {
+          "claim": "OIG FY2011 annual summary (PDF p46, p114): OIG 09-2-28GM issued 2011-06-29; missing required DCSS quotations, services after schedule expiration, work without written agreement; partner was son-in-law of an OPEFM construction contractor executive",
+          "source_url": "https://dmv.dc.gov/sites/default/files/dc/sites/oig/publication/attachments/FY11-AnnualReport.pdf",
+          "pdf_page_checked": "46, 114",
+          "result": "confirmed"
+        },
+        {
+          "claim": "OIG 2014 follow-up: 8 of 9 recommendations closed, 1 open; open rec 8 on reassigning the partner or not awarding the firm further work",
+          "source_url": "https://oig.dc.gov/sites/default/files/Reports/OIGNo14202MA.pdf",
+          "pdf_page_checked": "text (Table 1; Attachment 16 of 24)",
+          "result": "confirmed"
+        },
+        {
+          "claim": "Four undocumented technical-score revisions did not alter the awards; Community Bridge still highest-scoring Group D after recalculation",
+          "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA222013.pdf",
+          "pdf_page_checked": "text (printed p.10, 12-13)",
+          "result": "confirmed"
+        }
+      ],
+      "notes": "The missing-quotations point in the OIG FY2011 annual report appears on PDF page 114 (Appendix F), not page 46. The chronology also lists the 20 September 2013 DGS response after the 27 September 2013 report entry."
+    }
   ]
 }

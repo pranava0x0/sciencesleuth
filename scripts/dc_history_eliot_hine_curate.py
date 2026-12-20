@@ -1,5 +1,6 @@
 """Pair interim recommendations with later actual credit and contract clarification."""
 import json
+from dc_history_case_context import annotate
 from dc_history_acquire import ROOT,RAW,write,now
 
 def main():
@@ -14,5 +15,5 @@ def main():
   if isinstance(x,str):
    for a,b in [('the2020','the 2020'),('Separate2022','Separate 2022'),('application36','application 36'),('application30','application 30'),('July18,2018','July 18,2018'),('August31,2021','August 31,2021'),('stipulated1.5','stipulated 1.5'),('The2020','The 2020')]:x=x.replace(a,b)
   return x
- write(ROOT/'docs/data/dc-eliot-hine-followup.json',readable(out));print('Paired interim recommendations with later credit and contract clarification')
+ write(ROOT/'docs/data/dc-eliot-hine-followup.json',annotate('dc-eliot-hine-followup.json',readable(out)));print('Paired interim recommendations with later credit and contract clarification')
 if __name__=='__main__':main()

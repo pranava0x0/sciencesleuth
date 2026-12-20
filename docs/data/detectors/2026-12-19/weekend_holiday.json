@@ -1,0 +1,414 @@
+{
+ "name": "weekend_holiday",
+ "category": "Weekend and holiday charges",
+ "question": "Which agencies have an unusual share of card charges on weekends and holidays?",
+ "run_date": "2026-12-19",
+ "params": {
+  "year": 2025,
+  "holidays": [
+   "01-01",
+   "01-20",
+   "02-17",
+   "04-16",
+   "05-26",
+   "06-19",
+   "07-04",
+   "09-01",
+   "10-13",
+   "11-11",
+   "11-27",
+   "12-25"
+  ],
+  "min_charges": 100,
+  "share_ratio": 1.5
+ },
+ "inputs": {
+  "all_days": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Rerun with --fetch to refresh.",
+   "query": "weekend_holiday/all_days"
+  },
+  "weekend": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Rerun with --fetch to refresh.",
+   "query": "weekend_holiday/weekend"
+  }
+ },
+ "queries": {
+  "weekend": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272025-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+TRANSACTION_DATE+IN+%28TIMESTAMP+%272025-01-01+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-04+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-05+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-11+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-12+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-18+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-19+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-20+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-25+00%3A00%3A00%27%2CTIMESTAMP+%272025-01-26+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-01+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-02+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-08+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-09+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-15+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-16+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-17+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-22+00%3A00%3A00%27%2CTIMESTAMP+%272025-02-23+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-01+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-02+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-08+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-09+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-15+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-16+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-22+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-23+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-29+00%3A00%3A00%27%2CTIMESTAMP+%272025-03-30+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-05+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-06+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-12+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-13+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-16+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-19+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-20+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-26+00%3A00%3A00%27%2CTIMESTAMP+%272025-04-27+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-03+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-04+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-10+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-11+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-17+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-18+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-24+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-25+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-26+00%3A00%3A00%27%2CTIMESTAMP+%272025-05-31+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-01+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-07+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-08+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-14+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-15+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-19+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-21+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-22+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-28+00%3A00%3A00%27%2CTIMESTAMP+%272025-06-29+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-04+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-05+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-06+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-12+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-13+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-19+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-20+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-26+00%3A00%3A00%27%2CTIMESTAMP+%272025-07-27+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-02+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-03+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-09+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-10+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-16+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-17+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-23+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-24+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-30+00%3A00%3A00%27%2CTIMESTAMP+%272025-08-31+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-01+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-06+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-07+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-13+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-14+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-20+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-21+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-27+00%3A00%3A00%27%2CTIMESTAMP+%272025-09-28+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-04+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-05+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-11+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-12+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-13+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-18+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-19+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-25+00%3A00%3A00%27%2CTIMESTAMP+%272025-10-26+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-01+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-02+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-08+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-09+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-11+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-15+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-16+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-22+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-23+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-27+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-29+00%3A00%3A00%27%2CTIMESTAMP+%272025-11-30+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-06+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-07+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-13+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-14+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-20+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-21+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-25+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-27+00%3A00%3A00%27%2CTIMESTAMP+%272025-12-28+00%3A00%3A00%27%29&returnGeometry=false&groupByFieldsForStatistics=AGENCY&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D",
+  "all_days": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272025-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D"
+ },
+ "result": {
+  "summary": "2,425 of 27,555 charges in 2025 (8.8%) are dated on a weekend or holiday; 6 agencies with 100 or more charges reach 1.5\u00d7 that share.",
+  "citywide_share": 0.088,
+  "days": 116,
+  "agencies": [
+   {
+    "agency": "Office of the Tenant Advocate",
+    "charges": 692,
+    "weekend_holiday": 123,
+    "share": 0.178,
+    "weekend_total": 201037.67
+   },
+   {
+    "agency": "DC Lottery & Charitable Games Control Board",
+    "charges": 122,
+    "weekend_holiday": 19,
+    "share": 0.156,
+    "weekend_total": 6362.06
+   },
+   {
+    "agency": "Office of the State Superintendent of Education",
+    "charges": 742,
+    "weekend_holiday": 113,
+    "share": 0.152,
+    "weekend_total": 45337.68
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "charges": 948,
+    "weekend_holiday": 134,
+    "share": 0.141,
+    "weekend_total": 83611.66
+   },
+   {
+    "agency": "DC Taxicab Commission",
+    "charges": 142,
+    "weekend_holiday": 20,
+    "share": 0.141,
+    "weekend_total": 4759.59
+   },
+   {
+    "agency": "DC Department of Human Resources",
+    "charges": 190,
+    "weekend_holiday": 26,
+    "share": 0.137,
+    "weekend_total": 4060.35
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "charges": 1578,
+    "weekend_holiday": 197,
+    "share": 0.125,
+    "weekend_total": 157752.25
+   },
+   {
+    "agency": "Public Service Commission",
+    "charges": 202,
+    "weekend_holiday": 25,
+    "share": 0.124,
+    "weekend_total": 8026.72
+   },
+   {
+    "agency": "Office of Justice Grants Administration",
+    "charges": 106,
+    "weekend_holiday": 13,
+    "share": 0.123,
+    "weekend_total": 12307.96
+   },
+   {
+    "agency": "Department of Human Services",
+    "charges": 568,
+    "weekend_holiday": 70,
+    "share": 0.123,
+    "weekend_total": 18455.78
+   },
+   {
+    "agency": "Office of Contracting & Procurement",
+    "charges": 227,
+    "weekend_holiday": 26,
+    "share": 0.115,
+    "weekend_total": 39533.52
+   },
+   {
+    "agency": "Board of Elections & Ethics",
+    "charges": 304,
+    "weekend_holiday": 32,
+    "share": 0.105,
+    "weekend_total": 35490.59
+   },
+   {
+    "agency": "Department of Property Management",
+    "charges": 463,
+    "weekend_holiday": 47,
+    "share": 0.102,
+    "weekend_total": 18306.71
+   },
+   {
+    "agency": "Unknown New Agency",
+    "charges": 1050,
+    "weekend_holiday": 106,
+    "share": 0.101,
+    "weekend_total": 68632.73
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "charges": 290,
+    "weekend_holiday": 29,
+    "share": 0.1,
+    "weekend_total": 25777.11
+   },
+   {
+    "agency": "Office of the Inspector General",
+    "charges": 201,
+    "weekend_holiday": 20,
+    "share": 0.1,
+    "weekend_total": 11795.3
+   },
+   {
+    "agency": "OFFICE OF PEOPLE'S COUNSEL",
+    "charges": 212,
+    "weekend_holiday": 21,
+    "share": 0.099,
+    "weekend_total": 13765.5
+   },
+   {
+    "agency": "Alcoholic Beverage Regulation Administration",
+    "charges": 161,
+    "weekend_holiday": 15,
+    "share": 0.093,
+    "weekend_total": 9871.51
+   },
+   {
+    "agency": "Department of Corrections",
+    "charges": 239,
+    "weekend_holiday": 22,
+    "share": 0.092,
+    "weekend_total": 8064.88
+   },
+   {
+    "agency": "DC BD OF ETHICS AND GOVT ACCOUNTABILITY",
+    "charges": 170,
+    "weekend_holiday": 15,
+    "share": 0.088,
+    "weekend_total": 5029.7
+   },
+   {
+    "agency": "Department on Disability Services",
+    "charges": 502,
+    "weekend_holiday": 44,
+    "share": 0.088,
+    "weekend_total": 12139.88
+   },
+   {
+    "agency": "Department of Mental Health",
+    "charges": 294,
+    "weekend_holiday": 25,
+    "share": 0.085,
+    "weekend_total": 15516.13
+   },
+   {
+    "agency": "Department of Public Works",
+    "charges": 638,
+    "weekend_holiday": 52,
+    "share": 0.082,
+    "weekend_total": 40760.9
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "charges": 8627,
+    "weekend_holiday": 701,
+    "share": 0.081,
+    "weekend_total": 439338.57
+   },
+   {
+    "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+    "charges": 335,
+    "weekend_holiday": 27,
+    "share": 0.081,
+    "weekend_total": 14927.78
+   },
+   {
+    "agency": "Office of the Mayor",
+    "charges": 446,
+    "weekend_holiday": 33,
+    "share": 0.074,
+    "weekend_total": 31849.31
+   },
+   {
+    "agency": "Homeland Security/Emergency Management",
+    "charges": 205,
+    "weekend_holiday": 15,
+    "share": 0.073,
+    "weekend_total": 10916.6
+   },
+   {
+    "agency": "Office of Unified Communications",
+    "charges": 152,
+    "weekend_holiday": 11,
+    "share": 0.072,
+    "weekend_total": 2712.41
+   },
+   {
+    "agency": "DC National Guard",
+    "charges": 224,
+    "weekend_holiday": 16,
+    "share": 0.071,
+    "weekend_total": 7816.5
+   },
+   {
+    "agency": "Department of Employment Services",
+    "charges": 659,
+    "weekend_holiday": 46,
+    "share": 0.07,
+    "weekend_total": 42668.2
+   },
+   {
+    "agency": "District Department of Transportation",
+    "charges": 496,
+    "weekend_holiday": 32,
+    "share": 0.065,
+    "weekend_total": 16517.75
+   },
+   {
+    "agency": "Department of Health",
+    "charges": 634,
+    "weekend_holiday": 40,
+    "share": 0.063,
+    "weekend_total": 20823.86
+   },
+   {
+    "agency": "Office of the Chief Technology Officer",
+    "charges": 143,
+    "weekend_holiday": 9,
+    "share": 0.063,
+    "weekend_total": 4022.78
+   },
+   {
+    "agency": "Office of the Chief Financial Officer",
+    "charges": 393,
+    "weekend_holiday": 24,
+    "share": 0.061,
+    "weekend_total": 9222.35
+   },
+   {
+    "agency": "Commission on Arts & Humanities",
+    "charges": 127,
+    "weekend_holiday": 7,
+    "share": 0.055,
+    "weekend_total": 8876.34
+   },
+   {
+    "agency": "Department of Motor Vehicles",
+    "charges": 311,
+    "weekend_holiday": 17,
+    "share": 0.055,
+    "weekend_total": 9667.59
+   },
+   {
+    "agency": "DC STATE BOARD OF EDUCATION",
+    "charges": 148,
+    "weekend_holiday": 8,
+    "share": 0.054,
+    "weekend_total": 3795.4
+   },
+   {
+    "agency": "Department of Youth Rehabilitation Services",
+    "charges": 1074,
+    "weekend_holiday": 57,
+    "share": 0.053,
+    "weekend_total": 29809.1
+   },
+   {
+    "agency": "Department of Consumer & Regulatory Affairs",
+    "charges": 132,
+    "weekend_holiday": 7,
+    "share": 0.053,
+    "weekend_total": 4308.05
+   },
+   {
+    "agency": "City Administrator/Deputy Mayor",
+    "charges": 105,
+    "weekend_holiday": 5,
+    "share": 0.048,
+    "weekend_total": 5935.05
+   },
+   {
+    "agency": "Department of Insurance, Securities & Banking",
+    "charges": 148,
+    "weekend_holiday": 6,
+    "share": 0.041,
+    "weekend_total": 2798.55
+   },
+   {
+    "agency": "Office of the Attorney General",
+    "charges": 333,
+    "weekend_holiday": 13,
+    "share": 0.039,
+    "weekend_total": 4581.37
+   },
+   {
+    "agency": "District Department of the Environment",
+    "charges": 808,
+    "weekend_holiday": 29,
+    "share": 0.036,
+    "weekend_total": 24494.04
+   },
+   {
+    "agency": "DC Public Library",
+    "charges": 341,
+    "weekend_holiday": 12,
+    "share": 0.035,
+    "weekend_total": 4910.56
+   },
+   {
+    "agency": "Child & Family Services Administration",
+    "charges": 188,
+    "weekend_holiday": 6,
+    "share": 0.032,
+    "weekend_total": 7045.17
+   },
+   {
+    "agency": "Office of the Chief Medical Examiner",
+    "charges": 100,
+    "weekend_holiday": 3,
+    "share": 0.03,
+    "weekend_total": 2124.11
+   }
+  ],
+  "flags": [
+   {
+    "agency": "Office of the Tenant Advocate",
+    "charges": 692,
+    "weekend_holiday": 123,
+    "share": 0.178,
+    "weekend_total": 201037.67
+   },
+   {
+    "agency": "DC Lottery & Charitable Games Control Board",
+    "charges": 122,
+    "weekend_holiday": 19,
+    "share": 0.156,
+    "weekend_total": 6362.06
+   },
+   {
+    "agency": "Office of the State Superintendent of Education",
+    "charges": 742,
+    "weekend_holiday": 113,
+    "share": 0.152,
+    "weekend_total": 45337.68
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "charges": 948,
+    "weekend_holiday": 134,
+    "share": 0.141,
+    "weekend_total": 83611.66
+   },
+   {
+    "agency": "DC Taxicab Commission",
+    "charges": 142,
+    "weekend_holiday": 20,
+    "share": 0.141,
+    "weekend_total": 4759.59
+   },
+   {
+    "agency": "DC Department of Human Resources",
+    "charges": 190,
+    "weekend_holiday": 26,
+    "share": 0.137,
+    "weekend_total": 4060.35
+   }
+  ]
+ }
+}

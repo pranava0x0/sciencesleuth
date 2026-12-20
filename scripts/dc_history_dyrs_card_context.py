@@ -92,6 +92,9 @@ def main():
             'The two PDF manifestations repeat the same underlying agency table and are not independent corroborating witnesses.'
         ]}
     assert total==Decimal('8574.5')
+    prev=ROOT/'docs/data/dc-dyrs-card-context.json'
+    if prev.exists() and 'independent_checks' in json.loads(prev.read_text()):
+        output['independent_checks']=json.loads(prev.read_text())['independent_checks']  # keep hand-recorded checks
     write(ROOT/'docs/data/dc-dyrs-card-context.json',output)
     print(output['updated_at'],float(total))
 

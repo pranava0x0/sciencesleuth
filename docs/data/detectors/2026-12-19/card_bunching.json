@@ -1,0 +1,117 @@
+{
+ "name": "card_bunching",
+ "category": "Charges just under the card limit",
+ "question": "Do card charges pile up just under the card limit?",
+ "run_date": "2026-12-19",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2025-10-29",
+  "limits": [
+   2500,
+   5000
+  ],
+  "baseline_bins": 8,
+  "ratio_flag": 2.0,
+  "agency_ratio_flag": 3.0,
+  "agency_min_near": 20
+ },
+ "inputs": {
+  "agency_near": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Charges 2022-01-01 to 2025-10-28: near = $4,900-$4,999.99; base = $4,000-$4,799.99 (eight $100 ranges). Groups with fewer than 5 charges are not returned.",
+   "query": "card_bunching/agency_near"
+  },
+  "bins": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Card charges from $1,000 to $5,499.99 dated 2022-01-01 to 2025-10-28, counted by $100 range (FLOOR(amount/100)).",
+   "query": "card_bunching/bins"
+  }
+ },
+ "queries": {
+  "bins": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E%3D+1000+AND+TRANSACTION_AMOUNT+%3C+5500&returnGeometry=false&groupByFieldsForStatistics=FLOOR%28TRANSACTION_AMOUNT%2F100%29&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D",
+  "agency_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+%28%28TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+4800%29+OR+%28TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000%29%29&returnGeometry=false&groupByFieldsForStatistics=AGENCY%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+THEN+%27near%27+ELSE+%27base%27+END&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+5"
+ },
+ "result": {
+  "summary": "1,509 charges fall in $4,900-$4,999, 4.94\u00d7 the average $100 bin from $4,000 to $4,799; 10 agencies pass the agency test.",
+  "limits": [
+   {
+    "limit": 2500,
+    "last_bin": "$2,400-$2,499",
+    "charges": 1507,
+    "baseline_per_bin": 1246.1,
+    "ratio": 1.21,
+    "flag": false
+   },
+   {
+    "limit": 5000,
+    "last_bin": "$4,900-$4,999",
+    "charges": 1509,
+    "baseline_per_bin": 305.2,
+    "ratio": 4.94,
+    "flag": true
+   }
+  ],
+  "flags": [
+   {
+    "agency": "District of Columbia Public Schools",
+    "near_4900_4999": 702,
+    "base_4000_4799": 822,
+    "ratio": 6.8
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "near_4900_4999": 122,
+    "base_4000_4799": 136,
+    "ratio": 7.2
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "near_4900_4999": 94,
+    "base_4000_4799": 134,
+    "ratio": 5.6
+   },
+   {
+    "agency": "Department of Employment Services",
+    "near_4900_4999": 56,
+    "base_4000_4799": 71,
+    "ratio": 6.3
+   },
+   {
+    "agency": "Unknown New Agency",
+    "near_4900_4999": 52,
+    "base_4000_4799": 122,
+    "ratio": 3.4
+   },
+   {
+    "agency": "Department of Public Works",
+    "near_4900_4999": 41,
+    "base_4000_4799": 69,
+    "ratio": 4.8
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "near_4900_4999": 38,
+    "base_4000_4799": 91,
+    "ratio": 3.3
+   },
+   {
+    "agency": "Office of the State Superintendent of Education",
+    "near_4900_4999": 36,
+    "base_4000_4799": 81,
+    "ratio": 3.6
+   },
+   {
+    "agency": "Office of the Mayor",
+    "near_4900_4999": 35,
+    "base_4000_4799": 67,
+    "ratio": 4.2
+   },
+   {
+    "agency": "District Department of Transportation",
+    "near_4900_4999": 31,
+    "base_4000_4799": 42,
+    "ratio": 5.9
+   }
+  ]
+ }
+}

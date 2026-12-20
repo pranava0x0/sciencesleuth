@@ -1,0 +1,173 @@
+{
+  "updated_at": "2026-12-18T19:49:01.088356-05:00",
+  "timezone": "America/New_York",
+  "title": "FEMS purchase-card splits: a named catering purchase and six equal clothing transactions",
+  "summary": "A 2004 OIG audit documents transaction-specific splitting at Fire and EMS, including a named catering purchase. Fire and EMS agreed and reported card reviews and blanket agreements. Those reported control changes do not establish repayment or later compliance.",
+  "review_scope": "Specific findings and all five pages of appended agency responses individually read; catering finding and original Fire and EMS response visually checked. Separate broader report findings are not asserted as fully reviewed.",
+  "agency": "Fire and Emergency Medical Services Department",
+  "historical_card_limit_usd": 2500,
+  "limit_source_pdf_page": 20,
+  "historical_rule_caution": "The cited draft purchase-card directive and program limit are historical; not a present-day universal procurement threshold.",
+  "documented_examples": [
+    {
+      "purpose": "Uniform blouses",
+      "date": "2000-12-12",
+      "transactions_usd": [
+        1705,
+        1860,
+        972.9
+      ],
+      "reported_group_total_usd": 4537.9,
+      "pdf_page": 20,
+      "vendor_name": null,
+      "identity_note": "The audit describes one vendor and one cardholder, without naming either."
+    },
+    {
+      "purpose": "Tee shirts and shorts",
+      "date": "2001-09-28",
+      "transaction_count": 6,
+      "each_transaction_usd": 2499.7,
+      "reported_group_total_usd": 14998.2,
+      "pdf_page": 20,
+      "vendor_name": null,
+      "identity_note": "Do not retroactively assign the later blanket-agreement vendor to these anonymous transactions."
+    },
+    {
+      "purpose": "EMS Week and annual picnic catering",
+      "date_scope": "May 2002",
+      "vendor_name_as_reported": "B & B Catering of Washington, D.C.",
+      "reported_amount_charged_usd": 12829,
+      "mechanism": "Payments divided into increments of $2,000 or less, with supervisor approval recorded.",
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "amount_scope": "Amount charged for the two events, not a quantified public loss or recovery demand. The audit critiques agency card use, not a proven vendor violation."
+    }
+  ],
+  "sample_finding": {
+    "sampled_cardholders": 22,
+    "cardholders_with_split_purchases": 15,
+    "pdf_pages": [
+      18,
+      19,
+      20
+    ],
+    "scope": "Audit sample, not a citywide prevalence estimate."
+  },
+  "agency_response": {
+    "agency": "Fire and EMS",
+    "date": "2004-04-19",
+    "pdf_pages": [
+      31,
+      32,
+      33
+    ],
+    "position": "Agreed with the findings and recommendations. Reported monthly card reviews and blanket purchasing agreements; spending-limit reductions were being prepared.",
+    "named_later_control": "Uniform blanket agreement with Jimmy Muscatello\u2019s, most recently initialed December 1,2003. This later control does not identify the anonymous uniform vendor in the finding.",
+    "discipline": "Future infractions were to be handled through the agency review team; no individual sanction or catering recovery verified.",
+    "oig_assessment_pdf_page": 23,
+    "oig_assessment": "Agency actions met the recommendations\u2019 intent.",
+    "status_scope": "Historical reported corrective steps; no independent later test of sustained effectiveness."
+  },
+  "other_response_cautions": {
+    "agency": "OCP",
+    "date": "2004-04-06",
+    "pdf_pages": [
+      34,
+      35
+    ],
+    "position": "Concurred with recordkeeping/sole-source controls but disputed reconstructing older files as the best use of limited resources and declined committing to semiannual reviews of all files.",
+    "separate_recovery": "Fire and EMS mentioned recouping separate imprest-fund business-card spending; this must not be described as recovery of these purchase-card examples."
+  },
+  "later_followup": {
+    "specific_later_status_established": false,
+    "scope": "Targeted searches for this report number and named catering example did not locate a later public collection or enforcement record; that search result does not establish absence of action."
+  },
+  "limits": [
+    "No aggregate loss, savings or unrecovered total is calculated.",
+    "No supplier wrongdoing, personal official-vendor tie or criminal intent is inferred beyond the OIG\u2019s agency-procurement finding.",
+    "Archived official-origin PDFs are a separate acquisition family, not part of the current 1,649 live catalog entries or a claim of additional distinct manually reviewed reports."
+  ],
+  "sources": [
+    {
+      "id": "audit",
+      "title": "Audit of Procurement Activities at the D.C. Fire and Emergency Medical Services Department",
+      "report_number": "02-1-03MA",
+      "issued_date": "2004-05-04",
+      "official_original_url": "http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf",
+      "archived_source_url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf",
+      "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf",
+      "raw_file": "data/raw/new/history/legacy-oig/pdfs/archive-e98002bda332a77e.pdf",
+      "native_text_file": "data/raw/new/history/legacy-oig/pdfs/archive-e98002bda332a77e.pages.json",
+      "priority_ocr_file": "data/raw/new/history/legacy-oig/pdfs/archive-e98002bda332a77e.priority.ocr.json",
+      "sha256": "41761434ff859626104bb812fba9e4d51aeae1e48c18086defdc9bad6042c6af",
+      "pdf_pages": 35,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=1"
+        },
+        {
+          "pdf_page": 18,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=18"
+        },
+        {
+          "pdf_page": 19,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=19"
+        },
+        {
+          "pdf_page": 20,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=20"
+        },
+        {
+          "pdf_page": 21,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=21"
+        },
+        {
+          "pdf_page": 22,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=22"
+        },
+        {
+          "pdf_page": 23,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=23"
+        },
+        {
+          "pdf_page": 31,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=31"
+        },
+        {
+          "pdf_page": 32,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=32"
+        },
+        {
+          "pdf_page": 33,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=33"
+        },
+        {
+          "pdf_page": 34,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=34"
+        },
+        {
+          "pdf_page": 35,
+          "url": "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf#page=35"
+        }
+      ],
+      "provenance": "Archived copy of an official-origin OIG PDF served from the retired news/PDF tree; not an independently certified or signed copy. Capture date is not report issuance date."
+    }
+  ],
+  "reproduce": "python3 scripts/dc_history_fems_split_curate.py",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: OIG 2004 Fire and EMS procurement audit, newly recovered here from the retired official archive.",
+    "our_new_check": "We recovered and read specific transaction findings and complete appended responses. This is new archival/source work, not newly discovered misconduct or proof of later noncompliance.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "OIG": "District of Columbia Office of the Inspector General, the District\u2019s independent inspector general.",
+    "FEMS": "Fire and Emergency Medical Services Department; called DCFEMS in the historical report.",
+    "OCP": "Office of Contracting and Procurement, the District procurement office.",
+    "DCSS": "DC Supply Schedule, a standing procurement arrangement."
+  }
+}
