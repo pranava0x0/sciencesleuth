@@ -3178,6 +3178,8 @@
     }
    ],
    "year_end_in_title": 1,
+   "no_payment_p_value": 0.52,
+   "no_payment_status_ordered": 2,
    "no_payment": [
     {
      "po": "PO695011",
@@ -3288,6 +3290,8 @@
     }
    ],
    "year_end_in_title": 0,
+   "no_payment_p_value": 2.5e-05,
+   "no_payment_status_ordered": 23,
    "no_payment": [
     {
      "po": "PO694632",
@@ -3566,6 +3570,8 @@
     }
    ],
    "year_end_in_title": 0,
+   "no_payment_p_value": 0.0051,
+   "no_payment_status_ordered": 9,
    "no_payment": [
     {
      "po": "PO694976",
@@ -3955,7 +3961,8 @@
   "The payment search lists vouchers by order number. A payment made under a different order number is not found by that search. The payment records show when the city paid, not when the work was done.",
   "Legitimate reasons for year-end orders include spending authority that must be committed by 30 September, grant deadlines, budget release timing, and (for DC Public Schools) the start of the school year in August.",
   "The contract field is typed by hand. “No contract number” here means the field holds no digit, for example blank, N/A, none or PO ONLY.",
-  "Only two agencies were checked against payment records, and only first orders. The other agencies in the ranking were not checked."
+  "Only three agencies were checked against payment records, and only first orders. They were chosen because they rank highest, so their gaps are not a sample of all agencies. The other agencies in the ranking were not checked.",
+  "Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (about 5% of orders). A rerun on 20 December 2026 with the dates moved back left the ranking of the three leading agencies unchanged and moved none of their shares by more than 0.2 points; the 77.5% and 54.8% revision shares became 77.6% and 54.7%."
  ],
  "next_records": [
   "For PO713764: the receiving record or delivery date for the Hetra mobile lifts, and whether PO721366 replaced it",

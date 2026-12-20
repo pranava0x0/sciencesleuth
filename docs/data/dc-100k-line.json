@@ -164,6 +164,10 @@
   ],
   "near_count": 315,
   "exact_count": 633,
+  "exact_canceling": [
+   "PO694811"
+  ],
+  "near_canceling": 0,
   "above_count": 61,
   "baseline_mean": 135.9,
   "baseline_rule": "Average of the nine $1,000 ranges from $90,000 to $98,999.99",
@@ -657,6 +661,7 @@
   "An order that cites a contract number may be a release under a contract or schedule that was competed earlier. The contract field is typed by hand, so we did not check each number against the contract record.",
   "The law counts one procurement requirement, not one order. Two orders for different needs can each be a valid small purchase. The records show amounts, dates and titles, not the requirement behind them.",
   "Orders are the current snapshot of the purchase-order file. A revised order (a PO number ending in a version such as -V2) shows its latest amount and date.",
+  "Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (12 of the 315 orders here; neither example pair is affected).",
   "Payment totals come from the city public payment search by order number and may lag. Purchases paid for with grants or by other agencies may follow other rules."
  ],
  "next_records": [
