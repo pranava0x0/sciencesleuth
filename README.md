@@ -7,7 +7,8 @@ Current investigations, with original images, numerical results and limits:
 - [DC procurement](https://pranava0x0.github.io/sciencesleuth/dc.html): ten $9,999.74 orders under one requisition; separate official findings document deliberate splitting and a friendship scheme. The new order patterns remain unresolved.
 - [V630 Cas](https://pranava0x0.github.io/sciencesleuth/stellar.html): three December 1982 plates support a possible earlier outburst, pending independent confirmation.
 - [PPP](https://pranava0x0.github.io/sciencesleuth/ppp.html): matching borrower records show multiple forgiven first-draw loans; common tax identity and impropriety are unproven.
-- [Shredded documents](https://pranava0x0.github.io/sciencesleuth/shredded.html): 28 physical strips placed with the original as a reference. Edge-only ordering failed; this recovered no unknown historical evidence.
+- [Papyrus fragments](https://pranava0x0.github.io/sciencesleuth/shredded.html): outline, texture and ink tests on Metropolitan Museum photographs of the Meketre and Lisht papyri. No join is confirmed and no text was recovered. The earlier shredded modern page is kept as a method test: 28 strips placed using the original as a reference, and edge-only ordering matched 0 of 27 neighbors.
+- [DC school laptops](https://pranava0x0.github.io/sciencesleuth/dc-school-laptops.html), [river oxygen monitoring](https://pranava0x0.github.io/sciencesleuth/river-oxygen.html) and [federal laboratory contracts](https://pranava0x0.github.io/sciencesleuth/federal.html) were added later; the [DC spending review](https://pranava0x0.github.io/sciencesleuth/dc-review.html) lists the other DC pages.
 - [Kepler K07833.01](https://pranava0x0.github.io/sciencesleuth/kepler.html): measured light curves and pixels retain an unresolved planet-versus-binary interpretation.
 
 [New investigation inputs and reproduction](docs/NEW-METHODS.md). Earlier museum, publication and literary checks remain under “Earlier investigations” on the site. No Astra execution is claimed.
@@ -23,7 +24,7 @@ python3 scripts/test_findings.py
 python3 -m http.server 8769 --directory docs
 ```
 
-Python 3 standard library suffices for the data rebuild. Frozen second-pass source responses are committed under `data/evidence/`; the main fetch caches larger first-pass datasets locally. `scripts/investigate.py` rebuilds `docs/findings.json` and `docs/audit.json`. The first-pass case files remain in `docs/pilots.json` and `docs/cases.json` for comparison; they are not shown on the homepage.
+Python 3 standard library suffices for the data rebuild. Frozen second-pass source responses are committed under `data/evidence/`; the main fetch caches larger first-pass datasets locally. `scripts/investigate.py` rebuilds `docs/findings.json` and `docs/audit.json`. The two test scripts skip, rather than fail, the checks that need the local `data/raw` cache when it is absent. `scripts/analyze.py` reads live Retraction Watch and NASA tables, so a fresh download changes its counts (5,661 image-duplication retractions on 17 December 2026; 5,665 on 20 December) and rewrites `docs/cases.json` and `docs/manifest.json`. The first-pass case files remain in `docs/pilots.json` and `docs/cases.json` for comparison; they are not shown on the homepage.
 
 The deeper Kepler analysis uses scientific Python in a separate environment. See [the method and reproduction commands](docs/KEPLER-METHOD.md), [measured results](docs/data/kepler-analysis.json), and [plotted data](docs/data/kepler-cutouts.json). It downloads 38 original FITS/calibration files with checksum verification. Figures are generated from those measurements, not from NASA report screenshots. The code does not claim a newly discovered or validated planet.
 
