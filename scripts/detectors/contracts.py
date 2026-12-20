@@ -6,6 +6,7 @@ from datetime import date
 LIST = 'data/evidence/dc-contract-list/contracts.json'
 ORDERS = 'data/evidence/dc-contract-list/orders-by-contract.json'
 COUNCIL = 'data/evidence/dc-contract-list/council.json'
+AMOUNTS = 'data/evidence/dc-contract-list/order-amounts.json'
 LINE = 1_000_000
 RULE = ('The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded '
         '(D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it '
@@ -61,3 +62,31 @@ COUNCIL_SOURCE = {'label': 'Council legislation search', 'url': 'https://lims.dc
 COUNCIL_LIMIT = ('Council filings were searched by contract number, then by vendor name where no filing names the number. '
                  'A filing that names the vendor can be for a different contract. A filing under another spelling is missed, '
                  'so no filing found is not proof that none exists.')
+
+
+def order_rows(frozen):
+    """Order rows with the supplier index replaced by the supplier name."""
+    names = frozen['suppliers']
+    return [dict(zip(frozen['fields'], r), supplier=names[r[1]]) for r in frozen['rows']]
+
+
+ORDER_SOURCE = {'label': 'DC purchase orders, Open Data DC', 'url': 'https://opendata.dc.gov/datasets/purchase-orders'}
+
+
+ORG_WORDS = re.compile(r"\b(INC|LLC|LLP|PLLC|LTD|CORP|CORPORATION|CO|COMPANY|GROUP|ASSOC|ASSOCIATES|ASSOCIATION|FOUNDATION|FUND|UNIVERSITY|COLLEGE|SCHOOL|CENTER|CENTRE|CTR|"
+                       r"SERVICES?|SYSTEMS?|TECHNOLOG(Y|IES)|SOLUTIONS|CONSULTING|CONSTRUCTION|ENTERPRISES?|PARTNERS(HIP)?|INSTITUTE|COUNCIL|COMMITTEE|SOCIETY|TRUST|BANK|HOTEL|INN|"
+                       r"HOSPITAL|HEALTH|MEDICAL|DC|USA|AMERICA|INTERNATIONAL|GLOBAL|NATIONAL|DISTRICT|WASHINGTON|SUPPLY|SUPPLIES|EQUIPMENT|PRODUCTS|INDUSTRIES|MANAGEMENT|"
+                       r"COMMUNICATIONS|MEDIA|THEAT(RE|ER)|MUSEUM|CHURCH|MINISTRIES|ACADEMY|LAB(S|ORATORIES)?|STUDIOS?|PROJECT|NETWORK|ALLIANCE|COALITION|AUTHORITY|AGENCY|"
+                       r"DEPARTMENT|OFFICE|BUILD|LANDSCAPE|SECURITY|TRAINING|FURNITURE|SALES|MOTORS|ENERGY|FOODS?|CATERING|PRESS|PUBLISHING|DESIGN|ARTS?|DANCE|MUSIC|"
+                       r"UNLIMITED|WORLDWIDE|HOLDINGS|VENTURES|RESOURCES|LOGISTICS|TRANSPORTATION|ENGINEERING|ARCHITECTS?|PC|PA|LP|NA|DBA)\b|[&0-9]")
+
+
+MASK = 'Payee that may be an individual'
+
+
+def public_name(supplier, number=None):
+    """Supplier names that carry no company word may be a person (grant recipients, sole traders); they are not saved or printed.
+    With a number, each such payee keeps a distinct placeholder so grouping still works."""
+    if supplier.startswith(MASK) or ORG_WORDS.search(supplier.upper().replace('.', ' ').replace(',', ' ')):
+        return supplier
+    return f'{MASK} (name not shown)' if number is None else f'{MASK} {number}'
