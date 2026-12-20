@@ -25,7 +25,7 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 
 ## Purchase cards near $5,000, 2026-12-19
 - Charges from $4,900 to $4,999.99 are 5.0 times the $4,000–$4,799.99 average. Heaping at a limit is expected when buyers spend up to approved amounts; it does not establish splitting.
-- ABC Technical Solution: 639 DCPS card charges, $1.71m, in 2022–2025; 123 same-day groups above $5,000 with each charge at or below it. The public layer has no cardholder or school, so these may be separate schools. No invoice, approval or audit finding has been located.
+- ABC Technical Solution: 639 DCPS card rows (629 charges, $1,729,433, and 10 refunds, −$20,515; $1.71m net) in 2022–2025; 123 same-day groups above $5,000 with each charge at or below it. The public layer has no cardholder or school, so these may be separate schools. No invoice, approval or audit finding has been located.
 - Bayne and MDM Office Systems have no card rows under those names. Their PASS order groups remain unresolved.
 - maps2.dcgis.dc.gov was unreachable from the sandbox shell; statistics were captured in a browser and transcribed. Rerun `--fetch` on a machine with direct access to confirm.
 
@@ -46,3 +46,21 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - Fire and EMS, General Services and the Chief Technology Officer tie within 0.2 points and none is steady across years. Do not describe any agency as a consistent year-end buyer.
 - 31 of 326 General Services year-end orders have no payment under their own number, against 6 of 326 other orders. A lead that needs receiving records, not a finding.
 - Fire and EMS PO713764 ("URGENT FY24 YEAR END", $84,408) has no payment; the same amount was paid under PO721366 on 20 February 2025. Whether one replaced the other is unknown. Delivery dates are not public.
+
+## Independent review, 2026-12-20
+Every investigation was rechecked; card and purchase-order figures were rerun by code against the live city layers for the first time. Open items:
+- Order dates: the purchase-order layer's timestamps appear to run four or five hours late, so about 5% of orders show the next day's date. Published effect is small (year-end revision share 77.5% to 77.6%; agency ranking unchanged). Three pages carry a limitation line. Fix once in a shared date helper, then re-freeze every order page and detector.
+- SAMU First Response: the city's contract list has 38 contracts. CW119312 is a one-month $677,000 contract, not a $6.3m one. CW113915 ($5,956,700.52, February 2024 to January 2025) is cited by no order and has no Council record found; whether it was used is unknown.
+- $1 million check should be rebuilt on contracts (amount and period from the contract list, summed per vendor per 12 months). The order's contract field is unreliable.
+- ABC Technical Solution: the 25 October 2023 same-day group (nine charges, $28,783) was followed by three refunds totalling $11,236.56 within 14 days. Same-day groups should net refunds before counting.
+- Card charges at $4,900 to $4,999.99 were already 2.8 times the baseline in 2009–2013, when the limit was $2,500. 450 charges are exactly $5,000.00 and are outside the pile-up count.
+- Card outliers page: the identical-charges table shows a chosen five of 125 groups, not the top five.
+- Detector queries must tolerate doubled spaces in the layer's agency and merchant text (this hid Youth Rehabilitation's 18 near-limit charges and half the gift-card total) and the 1,000-row cap on grouped results.
+- dc.html names Formost Advanced Creations as a possible match to an Inspector General finding that names no supplier. The amounts match ($9,110 + $9,828 = $18,938); the finding gives no order numbers. Owner to decide whether the name stays.
+- Federal page: ten orders to two Thermo Fisher affiliates are counted under other suppliers.
+- Loan page: only five of eight cross-lender groups have amounts within 3%; one non-profit group is 41% of the dollar total. Consider a title that does not name one borrower.
+- V630 Cas: single near-limit entries in 1902, 1919 and 1929 pass the same filter and were not examined; a Gaia neighbour 25 arcseconds away was not the injected contaminant.
+- River oxygen: summer 2024 supplies 45 of 87 low days and is the year both field checks disagreed with the sensor.
+- Shredded page: our own solver's held-out score is 10/93; 27/38, 23/26 and 19/22 are the published Liang and Li solver with its authors' per-page settings. Papyrus join tests have no usable false-match rate.
+- analyze.py rewrites docs/manifest.json from local files only, dropping Kepler entries on a fresh clone.
+- Not rechecked for lack of raw data in the cloud checkout: dc.html's 34,742-order screen, plate-image and long-term oxygen pipelines, papyrus measurements, the Liang and Li scores, school archive OCR, and about a dozen DC follow-up files (housing trust fund, homeless services, child welfare letter contracts, teacher cards and others).
