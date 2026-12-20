@@ -66,3 +66,14 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - analyze.py rewrites docs/manifest.json from local files only, dropping Kepler entries on a fresh clone.
 - Not rechecked for lack of raw data in the cloud checkout: dc.html's 34,742-order screen, plate-image and long-term oxygen pipelines, papyrus measurements, the Liang and Li scores, school archive OCR, and about a dozen DC follow-up files (housing trust fund, homeless services, child welfare letter contracts, teacher cards and others).
 - Pre-merge review, not fixed: revision bands use '%-V1_', which misses V20 and later; "under $5,000" and "at or under" are used for the same test in places; card_outliers figures and dc-review cards are typed but match their data; browser captures lack exact search URLs; dc_vendors year groups use the server's year, not the corrected order date (four-year totals are unaffected); four http:// links in dc-history-library.json; dc.html names a person from a Justice Department plea (on main before this PR); the dc-oah title is not a question.
+
+## Vendor profiles, 2026-12-20
+New page `dc-vendor-profiles.html` (13 vendors): order titles and purchase categories, the city contract list (title, period, amount, type, posted documents), notes from reading 56 contracts' documents, and sourced company background.
+- SAMU First Response: the posted documents do not say why migrant services were awarded as one-month emergency contracts. No written justification is posted for October 2023 to September 2024, including the three $992,874.51 contracts; CW116146 and CW113915 have no documents. A records request for those justifications is the next step.
+- Bayne: the three Kramer "classroom supplies" orders cite no contract, and none of its five schedule contracts covers school or office supplies.
+- Fort Myer: no Council filing found for DCKA-2018-C-0006 (PO584810, $101.5m after 12 revisions).
+- No public evaluation of delivered work was found for any vendor. The city's contractor performance evaluations are cited in responsibility findings but not posted.
+- Not checked for any vendor: the DC corporate registry (login), the certified-business directory (host unreachable), federal SAM registration (key needed), court dockets.
+- The contract list mostly omits contracts let by General Services (DCAM numbers) and DC Public Schools, so Blue Skye and Winmar have no list records; their Council filings are the source instead.
+- Four background sources were seen only as search results and are listed on the page as not relied on.
+- Add a vendor by adding an entry to `data/evidence/dc-vendor-profiles/vendors.json` and running `python3 scripts/dc_vendor_profiles.py --fetch --only <key>`; background and document notes are separate hand-gathered files.
