@@ -286,3 +286,11 @@ None of these has been run. Data access is from memory of the public sources and
 8. **Stars that vanished between 1950s sky-survey plates and modern surveys.** Take a few published candidates and check them on independent Harvard plates. Null: plate defects.
 
 Suggested order: 1, 2, 5 (data paths are known and work reuses existing code), then 3.
+
+## Seventh round: public context and case studies (20 Dec 2026)
+
+- Based on PR 2 head 7fe6f25 (the review session's live recheck); detector outputs reproduce unchanged.
+- `scripts/dc_pattern_context.py` builds `docs/dc-veic.html` and `docs/dc-case-studies.html` from `data/evidence/dc-pattern-context/` (veic-orders.json, veic-po650904-payments.json, veic.json, case-studies.json).
+- VEIC: one order per fiscal year under DOEE-2016-C-0002 (contract B.5.1); PO650904 ($57.7m) paid in 82 vouchers totaling $31,644,423.32, matching the Advisory Board's FY2022 spending; cost reimbursement plus 4% fixed fee, incentives deferred to after option year 5.
+- Explained or likely: Tenant Advocate hotels (Columbia Road explosion, 20 Sep 2024), catering (Salute to Public Service, 9 Apr 2025; charge 4 Apr), Stockbridge (DCPS classroom equipment supplier), Bound Tree (FEMS buys medical supplies from various vendors). Open: Public Works "Masters", police US Mint, EdConnective $2,500, DDOT Fort Myer DCKA-2018-C-0006, DYRS Children's National.
+- Context doc: https://claude.ai/artifact/EZ45rR4jCRWvtNMEo8Ksq9
