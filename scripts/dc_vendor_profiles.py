@@ -309,7 +309,8 @@ def vendor_html(s):
     # background
     if b:
         out.append('<h4>Who the vendor is</h4>')
-        facts = b.get('facts', [])
+        unopened = [f for f in b.get('facts', []) if f.get('confidence') == 'search-snippet-only']
+        facts = [f for f in b.get('facts', []) if f not in unopened]  # only sources that were opened and quoted go in the text
         for key, label in TOPIC:
             fs = [f for f in facts if f.get('topic') == key]
             if not fs:
@@ -317,8 +318,9 @@ def vendor_html(s):
             out.append(f'<p><b>{label}.</b> ' + ' '.join(
                 f'{e(f["statement"].rstrip("."))}. <a href="{e(f["source_url"])}">{e(f.get("source_title") or "Source")}</a>'
                 + (f' ({e(str(f["source_date"]))})' if f.get('source_date') else '')
-                + (' [search result only, page not opened]' if f.get('confidence') == 'search-snippet-only' else '') + '.' for f in fs) + '</p>')
+                + '.' for f in fs) + '</p>')
         nf = b.get('not_found', []) + b.get('could_not_check', [])
+        nf += [f'Seen only as a search result, page not opened, so not relied on: {f["source_title"]} ({f["source_url"]})' for f in unopened]
         if nf:
             out.append('<details><summary>Checks that found nothing or could not be run</summary><ul>' + ''.join(f'<li>{link(x)}</li>' for x in nf) + '</ul></details>')
     else:
