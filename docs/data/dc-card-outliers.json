@@ -1,0 +1,279 @@
+{
+  "retrieved": "2026-12-19",
+  "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "recheck": {
+    "date": "2026-12-20",
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+    "capture": "Queries sent by script (urllib) to the live layer on 2026-12-20; the layer's newest edit was dated 2026-12-02.",
+    "matched": [
+      "over-limit summary (87 charges, $2,438,729.91; 512 charges, $3,773,097.78)",
+      "six agency and seller pairs over $50,000",
+      "Masters and US Mint rows: record numbers, dates, amounts",
+      "identical-charge groups in the table (125 groups of three or more in all)",
+      "nine merchant categories ($358,554.36)",
+      "hotel-casino categories (208 charges, $106,562.10)",
+      "bar-category, cruise and timeshare examples"
+    ],
+    "added": {
+      "us_mint_credit": {
+        "agency": "Metropolitan Police Department",
+        "vendor": "US MINT COIN SALES-HQ",
+        "date": "2022-12-05",
+        "amount": -640.0,
+        "query": "VENDOR_NAME LIKE 'US MINT%', grouped by AGENCY, TRANSACTION_DATE, TRANSACTION_AMOUNT"
+      },
+      "over_10000_by_period": {
+        "before_2025-10-29": {
+          "count": 84,
+          "total": 2377591.41
+        },
+        "from_2025-10-29": {
+          "count": 3,
+          "total": 61138.5
+        }
+      },
+      "refunds_under_minus_10000_2022_2025": 0
+    },
+    "note": "Names in the layer carry doubled spaces in places (for example 'Department of  Youth Rehabilitation Services'); the frozen inputs use single spaces."
+  },
+  "over_limit": {
+    "summary": {
+      "over_10000": {
+        "count": 87,
+        "total": 2438729.91
+      },
+      "5000_to_10000": {
+        "count": 512,
+        "total": 3773097.78
+      }
+    },
+    "pairs": [
+      {
+        "agency": "Department of Public Works",
+        "vendor": "MASTERS",
+        "count": 11,
+        "total": 918320.0,
+        "largest": 88300.0
+      },
+      {
+        "agency": "Metropolitan Police Department",
+        "vendor": "US MINT COIN SALES-HQ",
+        "count": 10,
+        "total": 240640.0,
+        "largest": 24960.0
+      },
+      {
+        "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+        "vendor": "AMK WEW CC CATERING",
+        "count": 1,
+        "total": 148562.66,
+        "largest": 148562.66
+      },
+      {
+        "agency": "Department of Youth Rehabilitation Services",
+        "vendor": "CHILDRENS NATL.MEDICAL",
+        "count": 10,
+        "total": 128992.25,
+        "largest": 23442.0
+      },
+      {
+        "agency": "Department of Public Works",
+        "vendor": "APPLE FORD OF LYNCHBUR",
+        "count": 1,
+        "total": 66803.24,
+        "largest": 66803.24
+      },
+      {
+        "agency": "Department of Motor Vehicles",
+        "vendor": "S COMM INC",
+        "count": 1,
+        "total": 59680.0,
+        "largest": 59680.0
+      }
+    ],
+    "pairs_total": 1562998.15,
+    "masters": {
+      "count": 11,
+      "total": 918320.0,
+      "date": "2023-04-26",
+      "objectids": [
+        495699,
+        495700,
+        496089,
+        496090,
+        496091,
+        496092,
+        496093,
+        496094,
+        496095,
+        496096,
+        496097
+      ],
+      "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+    },
+    "mint": {
+      "count": 10,
+      "total": 240640.0,
+      "first": "2022-11-28",
+      "last": "2023-05-05"
+    },
+    "pass_check": "No purchase order from July 2022 to December 2023 names a Public Works supplier called Masters; the only matches are transportation department bridge-inspection orders with Modjeski and Masters and one library order."
+  },
+  "identical": {
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+    "retrieved": "2026-12-19",
+    "capture": "Server-side query responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host.",
+    "query": "2022-2025, TRANSACTION_AMOUNT >= 2000, grouped by AGENCY, VENDOR_NAME, TRANSACTION_DATE, TRANSACTION_AMOUNT, HAVING COUNT >= 3",
+    "largest": [
+      {
+        "agency": "Department of Public Works",
+        "vendor": "MASTERS",
+        "date": "2023-04-26",
+        "amount": 88300.0,
+        "count": 10
+      },
+      {
+        "agency": "Office of the Tenant Advocate",
+        "vendor": "HOTEL ARBORETUM",
+        "date": "2024-09-23",
+        "amount": 2646.0,
+        "count": 25
+      },
+      {
+        "agency": "Office of the Tenant Advocate",
+        "vendor": "HOTEL ARBORETUM",
+        "date": "2024-04-22",
+        "amount": 2646.0,
+        "count": 17
+      },
+      {
+        "agency": "Metropolitan Police Department",
+        "vendor": "US MINT COIN SALES-HQ",
+        "date": "2022-12-01",
+        "amount": 24960.0,
+        "count": 5
+      },
+      {
+        "agency": "District of Columbia Public Schools",
+        "vendor": "IN *EDCONNECTIVE",
+        "date": "2023-08-14",
+        "amount": 2500.0,
+        "count": 8
+      }
+    ],
+    "pattern": "Most groups are hotel nights on the Office of the Tenant Advocate's cards (emergency housing), conference or training registrations at one fee per person, and card-dispute rebills. Two groups are far larger than the rest: ten $88,300 charges at Public Works and five $24,960 charges at the police department."
+  },
+  "merchant_categories": {
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+    "retrieved": "2026-12-19",
+    "capture": "Server-side query responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host.",
+    "query": "2022-2025 positive charges whose merchant category matches personal-goods keywords (liquor, bars, jewelry, money transfer, betting, casino, cigar, gift, pawn, massage, tobacco, beauty, golf, timeshare, cruise, stored value, quasi cash), grouped by MCC_DESCRIPTION",
+    "by_category": [
+      {
+        "mcc": "GIFT CARD NOVELTY AND SOUVENIR SHOPS",
+        "count": 177,
+        "total": 181069.26
+      },
+      {
+        "mcc": "CLUBS-CNTRY MBRSHIP(ATHLET REC SPRTS PRIVATE GOLF",
+        "count": 103,
+        "total": 106195.9
+      },
+      {
+        "mcc": "BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS",
+        "count": 26,
+        "total": 35196.52
+      },
+      {
+        "mcc": "BARBER AND BEAUTY SHOPS",
+        "count": 9,
+        "total": 13040.33
+      },
+      {
+        "mcc": "HEALTH AND BEAUTY SPAS",
+        "count": 5,
+        "total": 8800.0
+      },
+      {
+        "mcc": "CLOCK JEWELRY WATCH AND SILVERWARE STORE",
+        "count": 1,
+        "total": 4926.0
+      },
+      {
+        "mcc": "CRUISE LINES",
+        "count": 1,
+        "total": 4772.43
+      },
+      {
+        "mcc": "TIMESHARES",
+        "count": 1,
+        "total": 3061.6
+      },
+      {
+        "mcc": "PACKAGE STORES BEER WINE LIQUOR",
+        "count": 2,
+        "total": 1492.32
+      }
+    ],
+    "casino_hotels": {
+      "note": "Hotel-casino brand codes (Bellagio, Venetian, Harrah's, Caesars and others) are lodging codes, mostly conference travel; 208 charges, $106,562.10 together.",
+      "count": 208,
+      "total": 106562.1
+    },
+    "bar_category_examples": [
+      {
+        "agency": "Commission on Arts & Humanities",
+        "vendor": "TST* BLUEJACKET",
+        "count": 2,
+        "total": 6480.0
+      },
+      {
+        "agency": "Office of the Mayor",
+        "vendor": "TST* PENN SOCIAL",
+        "count": 2,
+        "total": 6192.0
+      },
+      {
+        "agency": "Department of Parks & Recreation",
+        "vendor": "IVY CITY TAVERN",
+        "count": 1,
+        "total": 4889.78
+      },
+      {
+        "agency": "Department of Youth Rehabilitation Services",
+        "vendor": "SQ *GREENSPUR INC",
+        "count": 1,
+        "total": 4800.0
+      },
+      {
+        "agency": "Department of Parks & Recreation",
+        "vendor": "TST* UNION STAGE PRESE",
+        "count": 2,
+        "total": 4110.0
+      },
+      {
+        "agency": "Office of Administrative Hearings",
+        "vendor": "TAFFERS TAVERN- PENN C",
+        "count": 2,
+        "total": 2911.0
+      }
+    ],
+    "other_examples": [
+      {
+        "mcc": "CRUISE LINES",
+        "agency": "Metropolitan Police Department",
+        "vendor": "DCL RESERVATIONS",
+        "count": 1,
+        "total": 4772.43
+      },
+      {
+        "mcc": "TIMESHARES",
+        "agency": "District of Columbia Public Schools",
+        "vendor": "MASSANUTTEN ONLINE",
+        "count": 1,
+        "total": 3061.6
+      }
+    ],
+    "note": "Vendor names that look like individuals are left out of the published page."
+  }
+}

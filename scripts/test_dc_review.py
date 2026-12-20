@@ -11,6 +11,8 @@ class DCReviewTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json');cls.d=read(OUT/'dc-four-years.json')
+  # The raw downloads are not committed. Skip, rather than error, where they are absent.
+  if not (RAW/'dc-all-2022.json').exists():raise unittest.SkipTest('data/raw/new is not in this checkout; raw-record checks skipped')
   cls.raw=[r for y in range(2022,2026) for r in read(RAW/f'dc-all-{y}.json')];cls.pos={(r['PONUMBER'] or '').strip():r for r in cls.raw if (r['PONUMBER'] or '').strip()}
  def test_report_files_and_scope(self):
   for r in self.inv:
@@ -50,4 +52,33 @@ class DCReviewTests(unittest.TestCase):
  def test_no_unjustified_relay_join(self):
   rows=[r for r in self.pos.values() if 'RELAY' in (r['SUPPLIER'] or '').upper()]
   self.assertEqual(len(rows),30);self.assertFalse(any(money(r['POTOTAL'])==30000 for r in rows))
+class DCReviewPublishedTests(unittest.TestCase):
+ """Checks that need only the published files in docs/data."""
+ @classmethod
+ def setUpClass(cls):
+  cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json')
+ def test_inventory_scope(self):
+  self.assertEqual(sum(r['family']=='auditor' for r in self.inv),70)
+  for r in self.inv:self.assertTrue('2022'<=r['date'][:4]<='2025' or ('FY2025' in r.get('scope_note','') and r['date'].startswith('2026')),r['title'])
+ def test_published_payment_totals(self):
+  vs=[v for r in self.e['mvs_payments'] for v in r['vouchers']]
+  self.assertEqual(len(vs),10);self.assertEqual(len({v['voucherNumber'] for v in vs}),10)
+  for r in self.e['mvs_payments']:self.assertEqual(sum(money(v['voucherAmount']) for v in r['vouchers']),money(r['total']))
+  self.assertEqual(sum(money(v['voucherAmount']) for v in vs),Decimal('11412382.10'));self.assertEqual(money(self.e['mvs_total']),Decimal('11412382.10'))
+  self.assertEqual(sum(money(v['voucherAmount']) for v in self.e['bobb_named_vouchers']),Decimal('69940'))
+  self.assertEqual(sum(money(v['voucherAmount']) for v in self.e['bobb_payments']['vouchers']),money(self.e['bobb_payments']['total']))
+ def test_prior_investigations_are_labelled(self):
+  self.assertTrue(all(r['status']=='Previously investigated' and r['url'].startswith('https://') for r in self.e['report_priorities']))
+  self.assertTrue(all('unresolved' in g['status'].lower() or 'lead' in g['status'].lower() for g in self.e['order_priorities']),[g['status'] for g in self.e['order_priorities']])
+ def test_federal_cohort_counts(self):
+  import csv
+  f=read(OUT/'federal-epa-lab.json');rows=list(csv.DictReader((OUT/'federal-epa-lab.csv').read_text().splitlines()))
+  non=lambda r:r['extent_competed'].startswith('NOT COMPETED');mine=lambda r:r['recipient_uei']==f['recipient_uei']
+  self.assertEqual(len(rows),f['cohort_orders']);self.assertEqual(len({r['award_id_piid'] for r in rows}),len(rows));self.assertEqual(len(f['orders']),len(rows))
+  self.assertEqual(sum(mine(r) for r in rows),f['recipient_orders']);self.assertEqual(sum(mine(r) and non(r) for r in rows),f['recipient_noncompetitive'])
+  self.assertEqual(sum(not mine(r) for r in rows),f['other_orders']);self.assertEqual(sum(non(r) and not mine(r) for r in rows),f['other_noncompetitive'])
+  self.assertEqual((f['cohort_orders'],f['recipient_orders'],f['recipient_noncompetitive'],f['other_noncompetitive'],f['other_orders']),(218,60,55,130,158))
+  self.assertEqual(sum(c['prime_transactions'] for c in f['coverage']),48938)
+  html=(ROOT/'docs/federal.html').read_text()
+  for s in ('60 of 218','55 were recorded as noncompetitive','130 noncompetitive orders out of 158','48,938'):self.assertIn(s,html)
 if __name__=='__main__':unittest.main()

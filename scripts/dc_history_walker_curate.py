@@ -1,5 +1,6 @@
 """Curate signed Walker/Tyson admissions separately from charging allegations and payments."""
 import hashlib,json
+from dc_history_case_context import annotate
 from dc_history_acquire import ROOT,RAW,write,now
 
 def main():
@@ -15,5 +16,5 @@ def main():
  out['later_adjudication']={'decision_date':'2024-02-29','court':'District of Columbia Court of Appeals','case_numbers':['21-CV-0275','21-CV-0276'],'source_id':'dcca-2024','outcome':'Affirmed judgment upholding Walker’s removal.','holding_scope':'The court reached only the ALJ business-ethics ground; it found substantial evidence of continued participation in MKM Ventures and did not decide every other OEA ground.','holding_pdf_pages':[8,9,10,11],'settlement_admissions_confirmed_pdf_pages':[21,22],'counterevidence':'OEA rejected inability to resolve conflict within OAH as good cause (p7). Appellate affirmance does not adjudicate every original BEGA allegation, prove a TPM overpayment, or confirm fine receipts.','counterevidence_pdf_page':7}
  out['project_context']={'source_id':'dgs-project','project':'OAH buildout at One Judiciary Square,441 Fourth Street NW','general_contractor':'Consys Inc.','completed':'Summer 2011; Phase II space completed late July 2011','overall_project_budget_usd':2300000,'amount_scope':'DGS describes actual budget for the entire 36000-square-foot buildout; not TPM subcontract amount or public loss.','contract_number':None}
  out['counterevidence_and_limits'].append('The 2024 appellate judgment upheld removal on the ALJ business-ethics ground and expressly did not reach every other OEA ground. The underlying OEA rejected the office-conflict ground.')
- write(ROOT/'docs/data/dc-walker-tyson-history.json',out);print('Curated Walker/Tyson signed admissions, distinct fine schedules and reported closure dates')
+ write(ROOT/'docs/data/dc-walker-tyson-history.json',annotate('dc-walker-tyson-history.json',out));print('Curated Walker/Tyson signed admissions, distinct fine schedules and reported closure dates')
 if __name__=='__main__':main()

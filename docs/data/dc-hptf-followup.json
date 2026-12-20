@@ -1,0 +1,212 @@
+{
+  "generated_utc": "2026-12-18T23:52:43.307533+00:00",
+  "conclusion": "The OIG recovery recommendation became Closed-Unresolved; the public sources do not establish a refund or an outstanding enforceable balance.",
+  "finding": {
+    "report": "20-1-23DB",
+    "recommendation": 10,
+    "amount_usd": "2352000",
+    "attribution": "OIG calls this improper payments. DHCD disputes that characterization.",
+    "payment_basis": "PDF p16 reports PASS data showed approximately $9.4 million billed and received over five years; the published report does not provide an invoice-level derivation of the separate $2.352 million figure."
+  },
+  "contract": {
+    "number": "CW35134",
+    "contractor": "Tax Credit Asset Management",
+    "type": "Requirements contract with fixed unit prices",
+    "option_four_start": "2019-11-10",
+    "option_four_end": "2020-11-09",
+    "monitoring_clin": "4002",
+    "estimated_projects": 300,
+    "unit_price_usd": "7840",
+    "estimated_line_total_usd": "2352000",
+    "option_total_usd": "2861460",
+    "modification_8_usd": "953820",
+    "modification_10_usd": "1907640",
+    "qualification": "Estimated quantities are not a representation of quantities required or ordered. C.5.3 nevertheless requires monitoring and annual site visits; C.5.8 requires meetings. Equal estimate and recommended recovery does not prove the audit substituted a ceiling for actual payments.",
+    "audit_clin_discrepancy": "Recommendation 10 says CLIN 1002 during option four; signed contract page 5 identifies option-four monitoring as CLIN 4002. Footnote 16 correctly lists 4002."
+  },
+  "response": {
+    "pdf_page": 39,
+    "position": "DHCD agreed improper payments should be recovered but denied that payments were improper, asserting services were performed as directed.",
+    "report_date_dispute": "DHCD says monthly reports were produced in 2016 and furnished to OIG in July 2021. OIG says reports produced July 8, 2021 could not be relied upon and did not count HPTF compliance services."
+  },
+  "status": [
+    {
+      "year": 2024,
+      "status": "Open-Unresolved / Disagreed",
+      "pdf_page": 53
+    },
+    {
+      "year": 2025,
+      "status": "Closed-Unresolved",
+      "pdf_page": 43,
+      "legend_page": 7,
+      "meaning": "Closed without agency implementation. The general legend lists possible reasons; this source does not identify a case-specific reason.",
+      "page_note": "Corrected from 44 on 2026-12-19: the viewer shows recommendation 10 on PDF page 43; page 44 continues with recommendations 13 to 20."
+    }
+  ],
+  "voucher_groups": [
+    {
+      "po": "PO595380",
+      "voucher_count": 1,
+      "voucher_total_usd": "165295.00",
+      "po_total_usd": "165295.0",
+      "po_title": "FY19 Tax Credit Asset Management Phase 1",
+      "vouchers": [
+        {
+          "voucherNumber": "VOG70115",
+          "invoiceDate": "2/6/2019",
+          "paymentDate": "2/11/2019",
+          "voucherAmount": "$165,295.00"
+        }
+      ]
+    },
+    {
+      "po": "PO618300",
+      "voucher_count": 1,
+      "voucher_total_usd": "71983.73",
+      "po_total_usd": "71983.73",
+      "po_title": "FY20 Tax Credit Asset Management (TCAM) Phase I",
+      "vouchers": [
+        {
+          "voucherNumber": "VOH91005",
+          "invoiceDate": "12/16/2019",
+          "paymentDate": "12/20/2019",
+          "voucherAmount": "$71,983.73"
+        }
+      ]
+    },
+    {
+      "po": "PO623914",
+      "voucher_count": 6,
+      "voucher_total_usd": "1427815.24",
+      "po_total_usd": "1907640.0",
+      "po_title": "FY20 Tax Credit Asset Management (TCAM) Phase II",
+      "vouchers": [
+        {
+          "voucherNumber": "VOI91899",
+          "invoiceDate": "10/6/2020",
+          "paymentDate": "10/26/2020",
+          "voucherAmount": "$239,912.40"
+        },
+        {
+          "voucherNumber": "VOI74657",
+          "invoiceDate": "9/3/2020",
+          "paymentDate": "9/11/2020",
+          "voucherAmount": "$239,912.40"
+        },
+        {
+          "voucherNumber": "VOI64863",
+          "invoiceDate": "8/7/2020",
+          "paymentDate": "9/3/2020",
+          "voucherAmount": "$239,912.40"
+        },
+        {
+          "voucherNumber": "VOI47250",
+          "invoiceDate": "6/11/2020",
+          "paymentDate": "6/30/2020",
+          "voucherAmount": "$239,912.40"
+        },
+        {
+          "voucherNumber": "VOI37099",
+          "invoiceDate": "5/7/2020",
+          "paymentDate": "5/22/2020",
+          "voucherAmount": "$239,912.40"
+        },
+        {
+          "voucherNumber": "VOI34177",
+          "invoiceDate": "4/27/2020",
+          "paymentDate": "5/19/2020",
+          "voucherAmount": "$228,253.24"
+        }
+      ]
+    },
+    {
+      "po": "PO635585",
+      "voucher_count": 1,
+      "voucher_total_usd": "239912.36",
+      "po_total_usd": "249814.92",
+      "po_title": "TCAM Asset Management",
+      "vouchers": [
+        {
+          "voucherNumber": "VOJ43748",
+          "invoiceDate": "4/6/2021",
+          "paymentDate": "4/12/2021",
+          "voucherAmount": "$239,912.36"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Portal records contain payment headers, not invoices, service periods, CLIN allocations, deliverable acceptance, or bank confirmations.",
+    "Invoice dates cannot establish service periods. The February 2019 voucher precedes option four; the April 2021 voucher postdates it, but neither can be allocated solely by dates.",
+    "PO623914 matches modification 10 amount exactly. The other PO commitments and observed vouchers do not reconcile the full option-year value.",
+    "The nine vouchers are an incomplete public window compared with the audit five-year $9.4 million population; no missing amount is labeled unpaid or recovered.",
+    "No negative voucher in these matches is not proof no recovery, offset, settlement, or reclassification occurred.",
+    "The 2022 loan-servicing evaluation excludes asset management and concerns CW70389, not a resolution of CW35134 recommendation 10."
+  ],
+  "sources": [
+    {
+      "file": "data/raw/new/history/report-4e88a5babb58a973.pdf",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/replaced_OIG%20Final%20Report%20No.%2020-1-23DB%20--%20Audit%20of%20DHCD%20Use%20of%20HPTF.pdf",
+      "pdf_pages": [
+        16,
+        17,
+        18,
+        28,
+        39
+      ],
+      "sha256": "71192c389857c097f24b41ec207dfa39cea15999fe2270b449abf5d83fc7c149"
+    },
+    {
+      "file": "data/raw/new/history/report-9e6ec8467f276711.pdf",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01.pdf",
+      "pdf_pages": [
+        7,
+        43
+      ],
+      "sha256": "257125888ab6a489544daaf4ddbf0f63d106b6ea8bd9486b1868930317135621"
+    },
+    {
+      "file": "data/raw/new/history/astra-depth/cw35134-base-signed.pdf",
+      "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1czNTEzNMKmQmFzZSBQZXJpb2TCpnsyMDgyOEQ0NC1BM0NELTQ4RjMtOTEzNC0zNDI5Nzg4OUVEODF9",
+      "pdf_pages": [
+        2,
+        5,
+        11,
+        12,
+        16
+      ],
+      "sha256": "0d59f872364b234a2a8c1f7a3c9939c0a4c4feb132451178e3a6b13605b874ca"
+    },
+    {
+      "file": "data/raw/new/history/astra-depth/cw35134-b23-0711-original-packet.pdf",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/44442/Introduction/B23-0711-Introduction.pdf?Id=34533",
+      "pdf_pages": [
+        4,
+        7,
+        15,
+        37
+      ],
+      "sha256": "6f22cf546fff10d8745c6304b4e8bbe58c3b3c0afd9ed5645690b8f783c1814d"
+    },
+    {
+      "file": "data/raw/new/history/report-304fb39a58ae0401.pdf",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/FY%202024%20OIG%20Recommendation%20Follow-up%20Report%20%28OIG%20No.%2024-2-05MA%29.pdf",
+      "pdf_pages": [
+        53
+      ],
+      "sha256": "bbe92cb2f702d1ac5a6475f75a23a2c07d053484dc72192092a5fd1160d2c9bf"
+    }
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "OIG FY2025 recommendation follow-up report (2026-ES-01, 19 November 2025), read in a browser PDF viewer",
+      "url": "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01.pdf#page=43",
+      "confirms": "Recommendation 10 reads: recoup from the contractor $2,352,000 in improper payments for not conducting required ongoing multi-family asset monitoring and reporting services under CLIN 1002 during the option year 4 contract term. Its status is Closed with the warning-triangle symbol, which the legend (PDF page 7) defines as closed and unresolved: OIG closed it without agency implementation of the corrective action.",
+      "page_note": "The viewer's page anchor shows this row on PDF page 43; page 44 shows the continuation (recommendations 13 to 20). The status entry above was corrected to 43.",
+      "clin_note": "The OIG wording names CLIN 1002; the contract record above uses 4002 for the option-year-four line. These appear to be the same monitoring line under base and option numbering, which this check does not confirm.",
+      "adds": "Recommendations 9 (reconcile deliverables under CLINs 1002, 2002 and 3002 and recoup any excess payments), 11 (recoup $114,528 a year in unauthorized excess rent from a landlord) and 12 (recoup rent outside the audit period) carry the same closed-and-unresolved symbol."
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "title": "A 2023 sewer-diversion outage did not yield a conclusive oxygen comparison",
+  "classification": "Tested hypothesis; insufficient matched evidence",
+  "conclusion": "Only two storm pairs met the preset rainfall and water-temperature criteria, below the four-pair minimum. Their direction was opposite the proposed deterioration. This does not establish absence of an effect.",
+  "primary": {
+    "n_outage": 4,
+    "n_online": 4,
+    "unmatched_mean_difference": 0.9750000000000002,
+    "outage_response_mean": -0.0874999999999998,
+    "online_response_mean": -1.0625,
+    "matched_pairs": [
+      {
+        "outage_date": "2023-08-06",
+        "online_date": "2023-06-27",
+        "delta_response": 2.65,
+        "temperature_difference": 1.0104166666666643,
+        "rain_ratio": 0.985781990521327
+      },
+      {
+        "outage_date": "2023-08-25",
+        "online_date": "2023-06-21",
+        "delta_response": 2.7000000000000006,
+        "temperature_difference": 1.9607954545454511,
+        "rain_ratio": 1.0961538461538463
+      }
+    ],
+    "matched_count": 2,
+    "status": "Insufficient matched evidence",
+    "matched_mean_difference": 2.6750000000000003,
+    "matched_median_difference": 2.6750000000000003
+  },
+  "events": [
+    {
+      "date": "2023-05-29",
+      "outage": false,
+      "rain_mm": 21.8,
+      "temp_before": 22.464583333333334,
+      "flow_before": 12.81875,
+      "flow_after": 93.58749999999999,
+      "downstream_before": 4.8,
+      "downstream_after": 3.2,
+      "upstream_before": 6.8,
+      "upstream_after": 7.4,
+      "downstream_change": -1.5999999999999996,
+      "upstream_change": 0.6000000000000005,
+      "response": -2.2
+    },
+    {
+      "date": "2023-06-21",
+      "outage": false,
+      "rain_mm": 10.4,
+      "temp_before": 25.170454545454547,
+      "flow_before": 12.237499999999999,
+      "flow_after": 26.758333333333336,
+      "downstream_before": 5.3,
+      "downstream_after": 5.3,
+      "upstream_before": 3.8499999999999996,
+      "upstream_after": 6.25,
+      "downstream_change": 0.0,
+      "upstream_change": 2.4000000000000004,
+      "response": -2.4000000000000004
+    },
+    {
+      "date": "2023-06-27",
+      "outage": false,
+      "rain_mm": 21.1,
+      "temp_before": 25.635416666666668,
+      "flow_before": 18.708333333333332,
+      "flow_after": 106.93124999999999,
+      "downstream_before": 3.75,
+      "downstream_after": 3.5,
+      "upstream_before": 3.7,
+      "upstream_after": 5.3,
+      "downstream_change": -0.25,
+      "upstream_change": 1.5999999999999996,
+      "response": -1.8499999999999996
+    },
+    {
+      "date": "2023-07-14",
+      "outage": true,
+      "rain_mm": 33.8,
+      "temp_before": 29.40625,
+      "flow_before": 12.220833333333333,
+      "flow_after": 68.51875,
+      "downstream_before": 5.3,
+      "downstream_after": 4.65,
+      "upstream_before": 5.6,
+      "upstream_after": 6.6,
+      "downstream_change": -0.6499999999999995,
+      "upstream_change": 1.0,
+      "response": -1.6499999999999995
+    },
+    {
+      "date": "2023-08-06",
+      "outage": true,
+      "rain_mm": 20.8,
+      "temp_before": 26.645833333333332,
+      "flow_before": 15.170833333333333,
+      "flow_after": 256.33958333333334,
+      "downstream_before": 1.9,
+      "downstream_after": 3.2,
+      "upstream_before": 6.4,
+      "upstream_after": 6.9,
+      "downstream_change": 1.3000000000000003,
+      "upstream_change": 0.5,
+      "response": 0.8000000000000003
+    },
+    {
+      "date": "2023-08-14",
+      "outage": true,
+      "rain_mm": 22.9,
+      "temp_before": 28.275000000000002,
+      "flow_before": 16.579166666666666,
+      "flow_after": 122.31458333333335,
+      "downstream_before": 1.65,
+      "downstream_after": 2.2,
+      "upstream_before": 6.3,
+      "upstream_after": 6.65,
+      "downstream_change": 0.5500000000000003,
+      "upstream_change": 0.35000000000000053,
+      "response": 0.19999999999999973
+    },
+    {
+      "date": "2023-08-25",
+      "outage": true,
+      "rain_mm": 11.4,
+      "temp_before": 27.131249999999998,
+      "flow_before": 10.405624999999999,
+      "flow_after": 12.456249999999999,
+      "downstream_before": 2.45,
+      "downstream_after": 1.6,
+      "upstream_before": 5.7,
+      "upstream_after": 4.55,
+      "downstream_change": -0.8500000000000001,
+      "upstream_change": -1.1500000000000004,
+      "response": 0.30000000000000027
+    },
+    {
+      "date": "2023-09-23",
+      "outage": false,
+      "rain_mm": 34.5,
+      "temp_before": 22.754166666666666,
+      "flow_before": 9.957291666666666,
+      "flow_after": 704.6041666666666,
+      "downstream_before": 2.6,
+      "downstream_after": 6.2,
+      "upstream_before": 7.2,
+      "upstream_after": 8.6,
+      "downstream_change": 3.6,
+      "upstream_change": 1.3999999999999995,
+      "response": 2.2000000000000006
+    }
+  ],
+  "sensitivities": [
+    {
+      "threshold_mm": 5,
+      "endpoint_day": 1,
+      "coverage": 0.75,
+      "metric": "min",
+      "comparison": {
+        "n_outage": 4,
+        "n_online": 6,
+        "unmatched_mean_difference": 1.0375000000000005,
+        "outage_response_mean": -0.0874999999999998,
+        "online_response_mean": -1.1250000000000002,
+        "matched_pairs": [
+          {
+            "outage_date": "2023-08-06",
+            "online_date": "2023-06-27",
+            "delta_response": 2.65,
+            "temperature_difference": 1.0104166666666643,
+            "rain_ratio": 0.985781990521327
+          },
+          {
+            "outage_date": "2023-08-25",
+            "online_date": "2023-06-30",
+            "delta_response": -0.049999999999998934,
+            "temperature_difference": 0.9562499999999972,
+            "rain_ratio": 1.2808988764044944
+          }
+        ],
+        "matched_count": 2,
+        "status": "Insufficient matched evidence",
+        "matched_mean_difference": 1.3000000000000005,
+        "matched_median_difference": 1.3000000000000005
+      }
+    },
+    {
+      "threshold_mm": 20,
+      "endpoint_day": 1,
+      "coverage": 0.75,
+      "metric": "min",
+      "comparison": {
+        "n_outage": 3,
+        "n_online": 3,
+        "unmatched_mean_difference": 0.3999999999999999,
+        "outage_response_mean": -0.21666666666666648,
+        "online_response_mean": -0.6166666666666664,
+        "matched_pairs": [
+          {
+            "outage_date": "2023-08-06",
+            "online_date": "2023-06-27",
+            "delta_response": 2.65,
+            "temperature_difference": 1.0104166666666643,
+            "rain_ratio": 0.985781990521327
+          }
+        ],
+        "matched_count": 1,
+        "status": "Insufficient matched evidence",
+        "matched_mean_difference": 2.65,
+        "matched_median_difference": 2.65
+      }
+    },
+    {
+      "threshold_mm": 10,
+      "endpoint_day": 0,
+      "coverage": 0.75,
+      "metric": "min",
+      "comparison": {
+        "n_outage": 4,
+        "n_online": 4,
+        "unmatched_mean_difference": 0.7749999999999999,
+        "outage_response_mean": 0.8375000000000001,
+        "online_response_mean": 0.06250000000000022,
+        "matched_pairs": [
+          {
+            "outage_date": "2023-08-06",
+            "online_date": "2023-06-27",
+            "delta_response": 1.25,
+            "temperature_difference": 1.0104166666666643,
+            "rain_ratio": 0.985781990521327
+          },
+          {
+            "outage_date": "2023-08-25",
+            "online_date": "2023-06-21",
+            "delta_response": 0.4499999999999993,
+            "temperature_difference": 1.9607954545454511,
+            "rain_ratio": 1.0961538461538463
+          }
+        ],
+        "matched_count": 2,
+        "status": "Insufficient matched evidence",
+        "matched_mean_difference": 0.8499999999999996,
+        "matched_median_difference": 0.8499999999999996
+      }
+    },
+    {
+      "threshold_mm": 10,
+      "endpoint_day": 2,
+      "coverage": 0.75,
+      "metric": "min",
+      "comparison": {
+        "n_outage": 4,
+        "n_online": 4,
+        "unmatched_mean_difference": 0.9374999999999998,
+        "outage_response_mean": -0.3625000000000001,
+        "online_response_mean": -1.2999999999999998,
+        "matched_pairs": [
+          {
+            "outage_date": "2023-08-06",
+            "online_date": "2023-06-27",
+            "delta_response": 4.549999999999999,
+            "temperature_difference": 1.0104166666666643,
+            "rain_ratio": 0.985781990521327
+          },
+          {
+            "outage_date": "2023-08-25",
+            "online_date": "2023-06-21",
+            "delta_response": 2.7,
+            "temperature_difference": 1.9607954545454511,
+            "rain_ratio": 1.0961538461538463
+          }
+        ],
+        "matched_count": 2,
+        "status": "Insufficient matched evidence",
+        "matched_mean_difference": 3.6249999999999996,
+        "matched_median_difference": 3.6249999999999996
+      }
+    },
+    {
+      "threshold_mm": 10,
+      "endpoint_day": 1,
+      "coverage": 0.9,
+      "metric": "min",
+      "comparison": {
+        "n_outage": 4,
+        "n_online": 4,
+        "unmatched_mean_difference": 0.9750000000000002,
+        "outage_response_mean": -0.0874999999999998,
+        "online_response_mean": -1.0625,
+        "matched_pairs": [
+          {
+            "outage_date": "2023-08-06",
+            "online_date": "2023-06-27",
+            "delta_response": 2.65,
+            "temperature_difference": 1.0104166666666643,
+            "rain_ratio": 0.985781990521327
+          },
+          {
+            "outage_date": "2023-08-25",
+            "online_date": "2023-06-21",
+            "delta_response": 2.7000000000000006,
+            "temperature_difference": 1.9607954545454511,
+            "rain_ratio": 1.0961538461538463
+          }
+        ],
+        "matched_count": 2,
+        "status": "Insufficient matched evidence",
+        "matched_mean_difference": 2.6750000000000003,
+        "matched_median_difference": 2.6750000000000003
+      }
+    },
+    {
+      "threshold_mm": 10,
+      "endpoint_day": 1,
+      "coverage": 0.75,
+      "metric": "mean",
+      "comparison": {
+        "n_outage": 4,
+        "n_online": 4,
+        "unmatched_mean_difference": 1.1115530303030303,
+        "outage_response_mean": 1.2317708333333333,
+        "online_response_mean": 0.12021780303030294,
+        "matched_pairs": [
+          {
+            "outage_date": "2023-08-06",
+            "online_date": "2023-06-27",
+            "delta_response": 2.8791666666666655,
+            "temperature_difference": 1.0104166666666643,
+            "rain_ratio": 0.985781990521327
+          },
+          {
+            "outage_date": "2023-08-25",
+            "online_date": "2023-06-21",
+            "delta_response": 3.604545454545453,
+            "temperature_difference": 1.9607954545454511,
+            "rain_ratio": 1.0961538461538463
+          }
+        ],
+        "matched_count": 2,
+        "status": "Insufficient matched evidence",
+        "matched_mean_difference": 3.241856060606059,
+        "matched_median_difference": 3.241856060606059
+      }
+    }
+  ],
+  "units": {
+    "oxygen": "mg/L",
+    "rain": "mm/day",
+    "temperature": "degrees Celsius",
+    "flow": "cubic feet per second"
+  },
+  "method": "For each storm of at least 10 mm after two days below 2.5 mm, compare day+1 minus day-1 minimum hourly-median oxygen downstream, less the same upstream change. Match outage/online storms without replacement within 2 C and a rainfall ratio of 0.5\u20132. Require four pairs. At least 75% hourly coverage per day; approved unflagged observations only.",
+  "limits": [
+    "Observed associations do not identify a causal tunnel effect.",
+    "Upstream Riverdale is a nontidal tributary and is not an exchangeable control for the tidal mainstem.",
+    "Outage is seasonal; matching temperature and rainfall does not remove all confounding.",
+    "Regional daily rain is not actual CSO discharge or precise local storm timing.",
+    "Only one downstream sensor and one season are available."
+  ],
+  "validated_legacy_values": 8352,
+  "plot": "assets/anacostia-oxygen-outage.png",
+  "reproduce": [
+    "python3 scripts/environment_anacostia_fetch.py",
+    ".venv-kepler/bin/python scripts/environment_anacostia.py"
+  ],
+  "dependencies": [
+    "pandas",
+    "numpy",
+    "scipy",
+    "pyarrow",
+    "matplotlib"
+  ],
+  "sources": [
+    {
+      "file": "01651812.parquet",
+      "url": "https://api.waterdata.usgs.gov/stac-files/continuous/USGS-01651812/USGS-01651812.parquet",
+      "bytes": 903838,
+      "sha256": "3758c9e30b9ec72edd13856d0d1ce0ec1c62b53bf74caa615d50f2fe42c695f3"
+    },
+    {
+      "file": "01649500.parquet",
+      "url": "https://api.waterdata.usgs.gov/stac-files/continuous/USGS-01649500/USGS-01649500.parquet",
+      "bytes": 34961493,
+      "sha256": "2fb25791c6eb96fc32b0752c196b0267b2ae118d87196154136f01b1c31ed375"
+    },
+    {
+      "file": "01651000.parquet",
+      "url": "https://api.waterdata.usgs.gov/stac-files/continuous/USGS-01651000/USGS-01651000.parquet",
+      "bytes": 11067626,
+      "sha256": "327d28ffdee943e0683fc4a57db542ed3429d38791c96e8271b45ddf20591d08"
+    },
+    {
+      "file": "dca-daily-2023.json",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&startDate=2023-04-01&endDate=2023-10-31&dataTypes=PRCP,TMAX,TMIN&units=metric&includeAttributes=true&format=json",
+      "bytes": 35340,
+      "sha256": "460418ae776845af0dafce529898dbf8219f03d1762a280e5e6a4ef8da648b50"
+    },
+    {
+      "file": "probe.json",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=01651812%2C01649500%2C01651000&startDT=2023-07-01&endDT=2023-07-03&parameterCd=00300%2C00010%2C00060%2C00095%2C00065&siteStatus=all",
+      "bytes": 676498,
+      "sha256": "40c95e23d73d3ddadfba3a9c9f519ae9a6f449f10934650a4e332cd83bc77a58"
+    },
+    {
+      "file": "sites.rdb",
+      "url": "https://waterservices.usgs.gov/nwis/site/?format=rdb&sites=01651812%2C01649500%2C01651000%2C01651750&seriesCatalogOutput=true",
+      "bytes": 104368,
+      "sha256": "26f9b25c9cd6f0edb776b04ccc5aeb5d23d1e91199bb7acf97720688d68484a8"
+    },
+    {
+      "file": "dcwater-operations-2024-07-18.pdf",
+      "url": "https://www.dcwater.com/sites/default/files/event/2024-03/documents/Environmental%20Quality%20and%20Operations%20Committee%20Meeting%20Package%2007-18-24_0.pdf",
+      "bytes": 7762216,
+      "sha256": "070c03978d93a6b9f0aab98b5dce838f7b9af4ce7ff0d7d8eeb58614189b4d82"
+    },
+    {
+      "file": "cso-quarter3-2023.pdf",
+      "url": "https://www.dcwater.com/sites/default/files/document/2024-03/documents/SIGNED%20CSO%20Third%20Quarter%202023%20Report_0.pdf",
+      "bytes": 1120313,
+      "sha256": "8dfd3a72f4e3760074f256e20e016094cc581cdafd2e2dfa71e0cc99ae4d073d"
+    },
+    {
+      "file": "doee-five-year-report.pdf",
+      "url": "https://doee.dc.gov/sites/default/files/dc/sites/doee/service_content/attachments/DC%20WQ%20Five%20Year%20Report_PB%2012-21-23_0.pdf",
+      "bytes": 2211465,
+      "sha256": "c15b8bf86b744f8304e6ea0bc19a10719fcb058036429686a9164b47e4e34201"
+    }
+  ],
+  "source_pages": {
+    "dcwater-operations-2024-07-18.pdf": [
+      6
+    ],
+    "cso-quarter3-2023.pdf": [
+      65
+    ],
+    "doee-five-year-report.pdf": [
+      22
+    ]
+  },
+  "exposure_validation": "Quarter 3 operations report identifies metered CSO 019 discharge of 211.13 million gallons over 12 occurrences. No individual event dates are supplied; do not map each rain event to an overflow.",
+  "prior_work": "DOEE/Anacostia Riverkeeper already published a 2023 wet-week bacteria comparison. This oxygen test is separate; exhaustive novelty is not claimed."
+}

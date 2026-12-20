@@ -1,0 +1,173 @@
+{
+ "name": "card_over_limit",
+ "category": "Charges above the card limit",
+ "question": "Which card charges are far above the card limit?",
+ "run_date": "2026-12-19",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "threshold": 10000,
+  "pair_flag_total": 50000
+ },
+ "inputs": {
+  "pairs": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Charges over $10,000 dated 2022-2025, grouped by agency and seller.",
+   "query": "card_over_limit/pairs"
+  }
+ },
+ "queries": {
+  "pairs": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+10000&returnGeometry=false&groupByFieldsForStatistics=AGENCY%2CVENDOR_NAME&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22mx%22%7D%5D"
+ },
+ "result": {
+  "summary": "87 charges over $10,000 total $2,438,729.91; 6 agency and seller pairs reach $50,000.",
+  "charges": 87,
+  "total": 2438729.91,
+  "by_agency": [
+   [
+    "Department of Public Works",
+    14,
+    1034784.69
+   ],
+   [
+    "Metropolitan Police Department",
+    15,
+    305301.07
+   ],
+   [
+    "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    4,
+    217411.42
+   ],
+   [
+    "Unknown New Agency",
+    12,
+    177458.45
+   ],
+   [
+    "Department of Youth Rehabilitation Services",
+    13,
+    173734.37
+   ],
+   [
+    "Fire & Emergency Medical Services",
+    4,
+    82217.0
+   ],
+   [
+    "Office of the Secretary",
+    4,
+    74942.69
+   ],
+   [
+    "Department of Motor Vehicles",
+    1,
+    59680.0
+   ],
+   [
+    "DC Department of Human Resources",
+    3,
+    50807.0
+   ],
+   [
+    "Department of Parks & Recreation",
+    2,
+    44995.0
+   ],
+   [
+    "Office of the State Superintendent of Education",
+    3,
+    40354.67
+   ],
+   [
+    "Child & Family Services Administration",
+    2,
+    36561.25
+   ],
+   [
+    "Office of Contracting & Procurement",
+    2,
+    26079.77
+   ],
+   [
+    "District Department of Transportation",
+    2,
+    22803.0
+   ],
+   [
+    "Office of the Attorney General",
+    1,
+    22369.9
+   ],
+   [
+    "Statehood Initiatives Agency",
+    1,
+    21973.06
+   ],
+   [
+    "Office of the Tenant Advocate",
+    1,
+    14747.1
+   ],
+   [
+    "Commission on Arts & Humanities",
+    1,
+    11585.5
+   ],
+   [
+    "DEPARTMENT OF FORENSICS SCIENCES",
+    1,
+    10594.5
+   ],
+   [
+    "DC Taxicab Commission",
+    1,
+    10329.47
+   ]
+  ],
+  "flags": [
+   {
+    "agency": "Department of Public Works",
+    "vendor": "MASTERS",
+    "charges": 11,
+    "total": 918320.0,
+    "largest": 88300.0
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "charges": 10,
+    "total": 240640.0,
+    "largest": 24960.0
+   },
+   {
+    "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "vendor": "AMK WEW CC CATERING",
+    "charges": 1,
+    "total": 148562.66,
+    "largest": 148562.66
+   },
+   {
+    "agency": "Department of Youth Rehabilitation Services",
+    "vendor": "CHILDRENS NATL.MEDICAL",
+    "charges": 10,
+    "total": 128992.25,
+    "largest": 23442.0
+   },
+   {
+    "agency": "Department of Public Works",
+    "vendor": "APPLE FORD OF LYNCHBUR",
+    "charges": 1,
+    "total": 66803.24,
+    "largest": 66803.24
+   },
+   {
+    "agency": "Department of Motor Vehicles",
+    "vendor": "S COMM INC",
+    "charges": 1,
+    "total": 59680.0,
+    "largest": 59680.0
+   }
+  ]
+ }
+}

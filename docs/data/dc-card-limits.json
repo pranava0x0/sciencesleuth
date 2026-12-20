@@ -17,16 +17,21 @@
   "dcps_merchant_share": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
   "dcps_year_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
   "abc_dcps_category_2500": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E+2500+THEN+%27over2500%27+ELSE+%27upto2500%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
-  "abc_pass_dcps": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27GA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
+  "abc_pass_dcps": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27GA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
   "dcps_same_day_sellers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+IN+%28%27ABC+TECHNICAL+SOLUTION%27%2C%27IN+%2APRECISION+CAPITAL%27%2C%27METROPOLITAN%27%2C%27METROPOLITAN+OFFICE%27%2C%27METROPOLITAN+OFFICE+PR%27%2C%27U.S.+OFFICE+SOLUTIONS%27%2C%27BLUEBAY+OFFICE+INC%27%2C%27ABC+SUPPLY%27%2C%27TOTAL+OFFICE+PRODUCTS%2C%27%2C%27TOTAL+OFFICE+PRODUCTS%27%2C%27LASER+ART+INC%27%2C%27IN+%2AGENERAL+MERCHANDIS%27%2C%27IN+%2ABRISCOE+%26+WOODS+SE%27%29&groupByFieldsForStatistics=VENDOR_NAME%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=VENDOR_NAME&f=json",
   "limit_shift": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-29%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+10000&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_DATE+%3C+DATE+%272025-10-29%27+THEN+%27before%27+ELSE+%27after%27+END%2CCASE+WHEN+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+THEN+%27dcps%27+ELSE+%27other%27+END%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+4800+THEN+%27base5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near5%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9000+AND+TRANSACTION_AMOUNT+%3C+9800+THEN+%27base10%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+9900+AND+TRANSACTION_AMOUNT+%3C+10000+THEN+%27near10%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
   "limit_shift_agencies": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-29%27+AND+TRANSACTION_AMOUNT+%3E%3D+9000+AND+TRANSACTION_AMOUNT+%3C+10000&groupByFieldsForStatistics=AGENCY%2CCASE+WHEN+TRANSACTION_DATE+%3C+DATE+%272025-10-29%27+THEN+%27before%27+ELSE+%27after%27+END%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+9900+THEN+%27near10%27+ELSE+%27base10%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&orderByFields=AGENCY&f=json",
-  "abc_pass_ddot": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27KA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
-  "ddot_near10k_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=AGENCYCODE+%3D+%27KA0%27+AND+POTOTAL+%3E%3D+9500+AND+POTOTAL+%3C+10000+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CSUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%5D&orderByFields=SUPPLIER&f=json",
+  "abc_pass_ddot": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27ABC+TECHNICAL%25%27+AND+AGENCYCODE+%3D+%27KA0%27+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CCONTRACTNUMBER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22ordered%22%7D%5D&orderByFields=ordered&f=json",
+  "ddot_near10k_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=AGENCYCODE+%3D+%27KA0%27+AND+POTOTAL+%3E%3D+9500+AND+POTOTAL+%3C+10000+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&groupByFieldsForStatistics=PONUMBER%2CSUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22POTOTAL%22%2C+%22outStatisticFieldName%22%3A+%22amt%22%7D%5D&orderByFields=SUPPLIER&f=json",
+  "outside_dcps_near_pairs": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3C%3E+%27District+of+Columbia+Public+Schools%27+AND+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=VENDOR_NAME%2CAGENCY&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+7&orderByFields=n+DESC&f=json",
   "abc_2026": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
   "contract_c16077": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&groupByFieldsForStatistics=AGENCYCODE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22PONUMBER%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22first%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22ORDEREDDATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
   "contract_c16077_suppliers": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=CONTRACTNUMBER+%3D+%27C16077%27&outFields=SUPPLIER&returnDistinctValues=true&returnGeometry=false&f=json",
   "dcps_low_limit_categories": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+%28%28TRANSACTION_AMOUNT+%3E%3D+2400+AND+TRANSACTION_AMOUNT+%3C%3D+2500%29+OR+%28TRANSACTION_AMOUNT+%3E%3D+1900+AND+TRANSACTION_AMOUNT+%3C%3D+2000%29%29&groupByFieldsForStatistics=MCC_DESCRIPTION%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+2400+AND+TRANSACTION_AMOUNT+%3C%3D+2500+THEN+%27near2500%27+WHEN+TRANSACTION_AMOUNT+%3E%3D+1900+AND+TRANSACTION_AMOUNT+%3C%3D+2000+THEN+%27near2000%27+ELSE+%27x%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+40&orderByFields=n+DESC&f=json",
+  "limit_shift_months": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272025-01-01%27+AND+TRANSACTION_AMOUNT+%3E+5000+AND+TRANSACTION_AMOUNT+%3C%3D+10000+AND+AGENCY+%3C%3E+%27District+of+Columbia+Public+Schools%27&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2A100%2BEXTRACT%28MONTH+FROM+TRANSACTION_DATE%29&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+  "abc_dcps_sign": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3C+0+THEN+%27refund%27+ELSE+%27charge%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%5D&f=json",
+  "bins_wide": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+1000+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=FLOOR%28TRANSACTION_AMOUNT%2F100%29&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+  "youth_rehabilitation_near": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+AGENCY+LIKE+%27Department+of%25Youth+Rehabilitation+Services%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+5000&groupByFieldsForStatistics=AGENCY%2CCASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+THEN+%27near%27+WHEN+TRANSACTION_AMOUNT+%3C+4800+THEN+%27base%27+ELSE+%27mid%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
   "abc_same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=AGENCY%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22mx%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+2+AND+SUM%28TRANSACTION_AMOUNT%29+%3E+5000+AND+MAX%28TRANSACTION_AMOUNT%29+%3C%3D+5000&orderByFields=TRANSACTION_DATE&f=json"
  },
  "citywide": {
@@ -246,7 +251,19 @@
   "peak_range": "$4,900–$4,999.99",
   "peak_count": 1564,
   "peak_total": 7776633.53,
-  "ratio": 5.0
+  "ratio": 5.0,
+  "same_test_at_other_amounts": [
+   {
+    "range": "$2,900–$2,999.99",
+    "count": 572,
+    "ratio": 0.5
+   },
+   {
+    "range": "$3,900–$3,999.99",
+    "count": 373,
+    "ratio": 0.9
+   }
+  ]
  },
  "near_limit_merchants": [
   {
@@ -339,6 +356,10 @@
   "dcps": {
    "charges": 639,
    "total": 1708917.78,
+   "refund_rows": 10,
+   "refund_total": -20515.32,
+   "positive_charges": 629,
+   "positive_total": 1729433.1,
    "by_year": [
     {
      "year": 2022,
@@ -2691,6 +2712,15 @@
    "relevance": "Documented precedent: same-day, same-vendor charges that together exceed the limit were the pattern auditors found at DCPS."
   },
   {
+   "id": "dca-2005-followup",
+   "date": "2005-02-28",
+   "publisher": "DC Auditor (follow-up)",
+   "title": "Implementation status of Auditor recommendations, Committee on Finance and Revenue agencies",
+   "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf",
+   "finding": "OCP wrote on 31 January 2005 that it retrieved all DCPS purchase cards and closed the accounts in July 2003. DCPS wrote on 10 February 2005 that its interim superintendent at the time of the 2003 audit decided not to act on the recommendations, including recovery of the money.",
+   "relevance": "The earlier DCPS card program was shut down; recovery of the split purchases was not pursued. The research file docs/data/dc-dcps-card-splitting-history.json has the full case."
+  },
+  {
    "id": "oig-fy2023-ml",
    "date": "2024",
    "publisher": "OIG (independent auditor's management letter)",
@@ -2727,9 +2757,368 @@
    "relevance": "A current audit of the citywide card program; whether it covers DCPS cards is not stated."
   }
  ],
+ "policy_history": [
+  {
+   "id": "cfsa-2010-pcard-policy",
+   "date": "2010-05-04",
+   "publisher": "Child and Family Services Agency",
+   "title": "General Administrative Policy: Purchase Card",
+   "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/GAP%20-%20Purchase%20Card%20%28final%29%28H%29_1.pdf",
+   "limit_then": "Single purchase limit 'typically $2,500' (Procedure F); Attachment B: 'Single Purchase Limit of: $2,500'. The Chief Procurement Officer may set other limits (Procedure B).",
+   "splitting": "Defines splitting as intentionally breaking up a known requirement to stay under a threshold and makes avoiding it a cardholder and approver duty.",
+   "capture": "Read through a web reader on 2026-12-19."
+  }
+ ],
+ "limit_history": {
+  "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "retrieved": "2026-12-19",
+  "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Groups absent from a response had zero rows.",
+  "bands": {
+   "b25": "$2,000 to $2,399.99",
+   "n25": "$2,400 to $2,499.99",
+   "b50": "$4,000 to $4,899.99",
+   "n50": "$4,900 to $4,999.99"
+  },
+  "year_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=(TRANSACTION_AMOUNT >= 2000 AND TRANSACTION_AMOUNT < 2500) OR (TRANSACTION_AMOUNT >= 4000 AND TRANSACTION_AMOUNT < 5000)&groupByFieldsForStatistics=EXTRACT(YEAR FROM TRANSACTION_DATE),CASE WHEN TRANSACTION_AMOUNT < 2400 THEN 'b25' WHEN TRANSACTION_AMOUNT < 2500 THEN 'n25' WHEN TRANSACTION_AMOUNT < 4900 THEN 'b50' ELSE 'n50' END&outStatistics=[count OBJECTID as n]",
+  "by_year": [
+   {
+    "year": 2009,
+    "n25": 426,
+    "b50": 95,
+    "b25": 850,
+    "n50": 29
+   },
+   {
+    "year": 2010,
+    "n25": 477,
+    "b50": 52,
+    "n50": 9,
+    "b25": 888
+   },
+   {
+    "year": 2011,
+    "b25": 972,
+    "n25": 516,
+    "n50": 22,
+    "b50": 67
+   },
+   {
+    "year": 2012,
+    "b50": 68,
+    "n25": 457,
+    "b25": 995,
+    "n50": 28
+   },
+   {
+    "year": 2013,
+    "n50": 14,
+    "n25": 507,
+    "b25": 935,
+    "b50": 55
+   },
+   {
+    "year": 2014,
+    "b50": 168,
+    "n50": 36,
+    "n25": 493,
+    "b25": 931
+   },
+   {
+    "year": 2015,
+    "b50": 327,
+    "n25": 278,
+    "n50": 111,
+    "b25": 731
+   },
+   {
+    "year": 2016,
+    "b50": 587,
+    "n25": 385,
+    "b25": 1160,
+    "n50": 200
+   },
+   {
+    "year": 2017,
+    "n25": 330,
+    "b50": 554,
+    "b25": 1016,
+    "n50": 174
+   },
+   {
+    "year": 2018,
+    "b50": 486,
+    "n25": 223,
+    "b25": 880,
+    "n50": 154
+   },
+   {
+    "year": 2019,
+    "b50": 653,
+    "n25": 354,
+    "b25": 1089,
+    "n50": 294
+   },
+   {
+    "year": 2020,
+    "b50": 286,
+    "n50": 107,
+    "b25": 443,
+    "n25": 163
+   },
+   {
+    "year": 2021,
+    "b25": 776,
+    "b50": 508,
+    "n50": 228,
+    "n25": 303
+   },
+   {
+    "year": 2022,
+    "n25": 440,
+    "b25": 1029,
+    "b50": 772,
+    "n50": 338
+   },
+   {
+    "year": 2023,
+    "b25": 1161,
+    "n50": 385,
+    "n25": 409,
+    "b50": 772
+   },
+   {
+    "year": 2024,
+    "n25": 420,
+    "n50": 429,
+    "b25": 1092,
+    "b50": 769
+   },
+   {
+    "year": 2025,
+    "n25": 284,
+    "b50": 658,
+    "n50": 412,
+    "b25": 909
+   },
+   {
+    "year": 2026,
+    "b25": 984,
+    "b50": 647,
+    "n25": 306,
+    "n50": 340
+   }
+  ],
+  "month_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE in 2014-2015 AND same two ranges&groupByFieldsForStatistics=EXTRACT(YEAR),EXTRACT(MONTH),CASE WHEN TRANSACTION_AMOUNT >= 4000 THEN 'h' ELSE 'l' END",
+  "by_month": [
+   {
+    "year": 2014,
+    "month": 1,
+    "over4000": 5,
+    "from2000to2499": 104
+   },
+   {
+    "year": 2014,
+    "month": 2,
+    "over4000": 3,
+    "from2000to2499": 102
+   },
+   {
+    "year": 2014,
+    "month": 3,
+    "over4000": 8,
+    "from2000to2499": 109
+   },
+   {
+    "year": 2014,
+    "month": 4,
+    "over4000": 6,
+    "from2000to2499": 124
+   },
+   {
+    "year": 2014,
+    "month": 5,
+    "over4000": 4,
+    "from2000to2499": 132
+   },
+   {
+    "year": 2014,
+    "month": 6,
+    "over4000": 11,
+    "from2000to2499": 120
+   },
+   {
+    "year": 2014,
+    "month": 7,
+    "over4000": 7,
+    "from2000to2499": 142
+   },
+   {
+    "year": 2014,
+    "month": 8,
+    "over4000": 11,
+    "from2000to2499": 155
+   },
+   {
+    "year": 2014,
+    "month": 9,
+    "over4000": 60,
+    "from2000to2499": 167
+   },
+   {
+    "year": 2014,
+    "month": 10,
+    "over4000": 36,
+    "from2000to2499": 94
+   },
+   {
+    "year": 2014,
+    "month": 11,
+    "over4000": 26,
+    "from2000to2499": 98
+   },
+   {
+    "year": 2014,
+    "month": 12,
+    "over4000": 27,
+    "from2000to2499": 77
+   },
+   {
+    "year": 2015,
+    "month": 1,
+    "over4000": 35,
+    "from2000to2499": 85
+   },
+   {
+    "year": 2015,
+    "month": 2,
+    "over4000": 23,
+    "from2000to2499": 85
+   },
+   {
+    "year": 2015,
+    "month": 3,
+    "over4000": 34,
+    "from2000to2499": 98
+   },
+   {
+    "year": 2015,
+    "month": 4,
+    "over4000": 35,
+    "from2000to2499": 99
+   },
+   {
+    "year": 2015,
+    "month": 5,
+    "over4000": 35,
+    "from2000to2499": 74
+   },
+   {
+    "year": 2015,
+    "month": 6,
+    "over4000": 39,
+    "from2000to2499": 106
+   },
+   {
+    "year": 2015,
+    "month": 8,
+    "over4000": 66,
+    "from2000to2499": 141
+   },
+   {
+    "year": 2015,
+    "month": 9,
+    "over4000": 116,
+    "from2000to2499": 142
+   },
+   {
+    "year": 2015,
+    "month": 10,
+    "over4000": 23,
+    "from2000to2499": 73
+   },
+   {
+    "year": 2015,
+    "month": 11,
+    "over4000": 28,
+    "from2000to2499": 97
+   },
+   {
+    "year": 2015,
+    "month": 12,
+    "over4000": 4,
+    "from2000to2499": 9
+   }
+  ],
+  "note": "No rows in either range for July 2015; December 2015 has 13. Years before 2009 return no rows in these ranges.",
+  "documents": [
+   {
+    "id": "ocp-budget-fy2014",
+    "title": "OCP chapter, FY 2014 budget and financial plan",
+    "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/page_content/attachments/po_ocp_chapter_2014j.pdf",
+    "says": "Describes the purchase card as reducing cost and delivery time 'for purchases under $2,500'."
+   },
+   {
+    "id": "ocp-budget-fy2015",
+    "title": "OCP chapter, FY 2015 proposed budget and financial plan",
+    "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/po_ocp_chapter_2015a.pdf",
+    "says": "Describes the card as 'an alternative delegated procurement vehicle' for purchases within the non-competitive threshold, with no dollar figure."
+   },
+   {
+    "id": "ocp-testimony-2015-03-18",
+    "title": "OCP testimony on FY14 and FY15 performance, March 18, 2015",
+    "url": "https://ocp.dc.gov/release/testimony-nancy-hapeman-agency-performance-fy14-and-fy15-date",
+    "says": "'We updated our policies and procedures to reflect new limits and requirements since the last update in 2009.' No figures."
+   }
+  ],
+  "documents_capture": "Read through a web reader on 2026-12-19; quotes are short excerpts."
+ },
+ "boundtree_same_day": {
+  "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+  "retrieved": "2026-12-19",
+  "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed.",
+  "query": "VENDOR_NAME LIKE 'BOUND TREE%' AND TRANSACTION_AMOUNT > 0, 2022-2025, grouped by AGENCY and TRANSACTION_DATE, HAVING COUNT >= 2 AND SUM > 5000 AND MAX <= 5000",
+  "groups": [
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2023-08-08",
+    "charges": 5,
+    "total": 9352.04,
+    "largest": 4729.04
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2023-08-16",
+    "charges": 2,
+    "total": 9900.14,
+    "largest": 4992.0
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2023-10-24",
+    "charges": 3,
+    "total": 14909.48,
+    "largest": 4991.56
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2025-05-23",
+    "charges": 3,
+    "total": 8379.8,
+    "largest": 3919.9
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "date": "2025-12-23",
+    "charges": 3,
+    "total": 5484.45,
+    "largest": 4989.85
+   }
+  ],
+  "note": "The 2025-12-23 group falls after the late-October 2025 move to a $10,000 limit."
+ },
  "limit_shift": {
   "split_date": "2025-10-29",
-  "split_reason": "Date of a reported citywide card-limit change from $5,000 to $10,000 cited in other research notes from OCP oversight material; not independently confirmed.",
+  "split_reason": "OCP's FY2026 Performance Plan (section 5.6, page 12, https://oca.dc.gov/sites/default/files/dc/sites/oca/FY26%20Plan%20-%20OCP.pdf) lists raising the single-purchase threshold from $5,000 to $10,000 and the monthly cycle limit from $20,000 to $40,000. The 2025-10-29 effective date comes from an OCP oversight attachment cited in docs/data/dc-purchase-card-coverage.json; the signed policy has not been seen.",
   "periods": {
    "before": [
     "2024-10-29",
@@ -2844,6 +3233,34 @@
     "count": 0
    }
   ],
+  "other_agencies_5000_to_10000_by_month": {
+   "rule": "Charges above $5,000 and up to $10,000 by agencies other than DCPS, by month of transaction date, from January 2025.",
+   "months": {
+    "202501": 9,
+    "202502": 10,
+    "202503": 5,
+    "202504": 7,
+    "202505": 7,
+    "202506": 7,
+    "202507": 10,
+    "202508": 10,
+    "202509": 40,
+    "202510": 5,
+    "202511": 10,
+    "202512": 41,
+    "202601": 38,
+    "202602": 48,
+    "202603": 62,
+    "202604": 64,
+    "202605": 49,
+    "202606": 69,
+    "202607": 63,
+    "202608": 78,
+    "202609": 162,
+    "202610": 44,
+    "202611": 59
+   }
+  },
   "other_before": {
    "near5_ratio": 3.9,
    "near10": 12,
@@ -4091,6 +4508,468 @@
    }
   ]
  },
+ "ocp_portal_abc": {
+  "source": "https://contracts.ocp.dc.gov/contracts/search",
+  "rows": 35,
+  "contracts": 26,
+  "agencies": 16,
+  "dcps": 0,
+  "c16077_results": 0,
+  "council_catalog_hits": 0,
+  "list": [
+   {
+    "contract": "CW138222",
+    "title": "FY26 DYRS DCSS Delivery Order Authorized DELL Resellers Only",
+    "agency": "DYRS"
+   },
+   {
+    "contract": "CW106799",
+    "title": "DCSS - Information Technology Equipment and Software",
+    "agency": "OCP"
+   },
+   {
+    "contract": "CW100159",
+    "title": "DBH - Hardware and Accessories",
+    "agency": "DBH/DLCP"
+   },
+   {
+    "contract": "CW116801",
+    "title": "FY24 DELL Computers and Equipment",
+    "agency": "DOEE"
+   },
+   {
+    "contract": "CW133532",
+    "title": "FY26 - DCSS RFDO Dell Computers",
+    "agency": "DYRS"
+   },
+   {
+    "contract": "CW131780",
+    "title": "FY26 DYRS Dell Laptops",
+    "agency": "DYRS"
+   },
+   {
+    "contract": "CW127166",
+    "title": "Dell Servers for TMC Move",
+    "agency": "DDOT"
+   },
+   {
+    "contract": "CW126167",
+    "title": "Purchase of Equipment, task order under DC Supply Schedule CW106799",
+    "agency": "DDOT"
+   },
+   {
+    "contract": "CW125387",
+    "title": "Procurement of Dell IT Equipment and Accessories",
+    "agency": "DOH"
+   },
+   {
+    "contract": "CW121924",
+    "title": "FY25 IT BPA",
+    "agency": "DOES"
+   },
+   {
+    "contract": "CW120846",
+    "title": "DOB - Audio Video Equipment for Conference Rooms",
+    "agency": "DOB"
+   },
+   {
+    "contract": "CW117706",
+    "title": "FY24 DOES OIT Agency Information Technology Equipment",
+    "agency": "DOES"
+   },
+   {
+    "contract": "CW114999",
+    "title": "DHS Dell IT Equipment Caseload Increase",
+    "agency": "DHS"
+   },
+   {
+    "contract": "CW111063",
+    "title": "FY23 - Dell Equipment FEMS",
+    "agency": "FEMS"
+   },
+   {
+    "contract": "CW109112",
+    "title": "FY23 - DDS - IT Equipment",
+    "agency": "DDS"
+   },
+   {
+    "contract": "CW108291",
+    "title": "DLCP - DELL Laptops & Equipment",
+    "agency": "DLCP"
+   },
+   {
+    "contract": "CW106039",
+    "title": "Request For Proposals Technology One",
+    "agency": "OSSE"
+   },
+   {
+    "contract": "CW101085",
+    "title": "FY22 DOES IT Equipment BPA",
+    "agency": "DOES"
+   },
+   {
+    "contract": "CW102446",
+    "title": "DFS - IT Equipment",
+    "agency": "DFS"
+   },
+   {
+    "contract": "CW101985",
+    "title": "FY2022 DOES Laptops for Division of State Initiatives",
+    "agency": "DOES"
+   },
+   {
+    "contract": "CW101465",
+    "title": "Dell Mobile Precision Workstation",
+    "agency": "OCTO"
+   },
+   {
+    "contract": "CW101206",
+    "title": "FY22 DOES DSI 1717 H Street IT Equipment",
+    "agency": "DOES"
+   },
+   {
+    "contract": "CW99686",
+    "title": "DCRA - Laptops and Equipment",
+    "agency": "DLCP"
+   },
+   {
+    "contract": "CW99519",
+    "title": "FY22 Dell Laptops DDOT",
+    "agency": "DDOT"
+   },
+   {
+    "contract": "CW59406",
+    "title": "DCSS - IT Equipment & Software",
+    "agency": "OCP"
+   },
+   {
+    "contract": "CW98327",
+    "title": "Dell Laptops & Warranty (DISB)",
+    "agency": "DISB"
+   }
+  ]
+ },
+ "fy25_count": {
+  "retrieved": "2026-12-19",
+  "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272024-10-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272025-10-01%27&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22total%22%7D%5D&returnGeometry=false&f=pjson",
+  "layer_count": 28554,
+  "layer_total_usd": 25244400.82,
+  "ocp_stated_count": 33000,
+  "ocp_source": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/release_content/attachments/Testimony-OCP%20POH%20FY25-26_Final.pdf",
+  "ocp_quote": "OCP processed 33,000 P-Card transactions and issued more than 15,000 purchase orders.",
+  "ocp_context": "Chief Procurement Officer's performance oversight testimony to the Council, 18 February 2026, FY2025 highlights."
+ },
+ "abc_po_near10k_agencies": {
+  "retrieved": "2026-12-19",
+  "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+%3D+%27ABC+TECHNICAL+SOLUTIONS+INC%27+AND+ORDEREDDATE+%3E%3D+DATE+%272022-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272026-01-01%27+AND+AGENCY_ACRONYM+IS+NOT+NULL&groupByFieldsForStatistics=AGENCY_ACRONYM,CASE+WHEN+POTOTAL%3E%3D9500+AND+POTOTAL%3C10000+THEN+%27near10k%27+ELSE+%27other%27+END&havingClause=COUNT(OBJECT_ID)+%3E%3D+5",
+  "rule": "Order rows from $9,500 to $9,999.99 versus all other rows, per agency, 2022-2025; groups with fewer than five rows are not returned.",
+  "near_rows": {
+   "DDOT": [
+    45,
+    109
+   ],
+   "DCPS": [
+    29,
+    139
+   ],
+   "PSC": [
+    9,
+    36
+   ],
+   "DOES": [
+    7,
+    82
+   ]
+  },
+  "note": "Each pair is [rows from $9,500 to $9,999.99, all rows]. No other agency has five or more ABC order rows in that range."
+ },
+ "repeat_agencies": {
+  "retrieved": "2026-12-19",
+  "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+5000+AND+AGENCY+IN+(...)&groupByFieldsForStatistics=AGENCY,CASE+WHEN+TRANSACTION_AMOUNT%3E%3D4900+THEN+%27near%27+WHEN+TRANSACTION_AMOUNT%3C4800+THEN+%27base%27+ELSE+%27mid%27+END",
+  "rule": "near = $4,900 to $4,999.99; base = $4,000 to $4,799.99 (eight $100 ranges), 2022-2025.",
+  "rows": [
+   {
+    "agency": "District of Columbia Public Schools",
+    "short": "DCPS",
+    "near": 735,
+    "base": 855,
+    "finding": "2003 DC Auditor audit found DCPS purchases split to stay under the card limit; cards were withdrawn in July 2003.",
+    "finding_source": "card-audit-history.json (DCA 2003, printed page 11; 2005 follow-up)",
+    "verified_here": true,
+    "ratio": 6.9
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "short": "Fire and EMS",
+    "near": 128,
+    "base": 142,
+    "finding": "2004 OIG procurement audit described split card purchases (uniforms, clothing, catering).",
+    "finding_source": "dc-fems-card-splitting-history.json; only copy found is on web.archive.org, which could not be opened here",
+    "verified_here": false,
+    "ratio": 7.2
+   },
+   {
+    "agency": "Department of Human Services",
+    "short": "Human Services",
+    "near": 13,
+    "base": 26,
+    "finding": "OIG case 21-00708 (2025) substantiated an $18,938 requisition split into two under $10,000.",
+    "finding_source": "dc-dhs-po-crosscheck.json (OIG report 2026-ES-02, PDF page 34)",
+    "verified_here": true,
+    "ratio": 4.0
+   },
+   {
+    "agency": "Office on Asian/Pacific Affairs",
+    "short": "Asian and Pacific Islander Affairs",
+    "near": 7,
+    "base": 19,
+    "finding": "A 2025 Council committee draft questioned grouped 2024 card charges.",
+    "finding_source": "dc-purchase-card-context-checks.json (committee circulation draft)",
+    "verified_here": false,
+    "ratio": 2.9
+   },
+   {
+    "agency": "Child & Family Services Administration",
+    "short": "Child and Family Services",
+    "near": 8,
+    "base": 29,
+    "finding": "2008 DC Auditor audit found successive letter contracts that split service costs (contracts, not cards).",
+    "finding_source": "dc-cfsa-letter-contract-history.json (DCA082008, Table II)",
+    "verified_here": true,
+    "ratio": 2.2
+   }
+  ],
+  "note": "Youth Rehabilitation Services (four 2024 electrical charges an agency table says OCP approved splitting) has 18 near and 60 base charges in these years; see youth-rehabilitation-near.json. Corrected 2026-12-20: this note first said it had none, because the query used the agency name with one space and the layer spells it with two. Latino Affairs has 1 near and 2 base charges, too few to compare.",
+  "youth_rehabilitation": {
+   "near": 18,
+   "base": 60,
+   "ratio": 2.4,
+   "agency_names_in_layer": [
+    "Department of  Youth Rehabilitation Services"
+   ]
+  }
+ },
+ "outside_dcps_2500": {
+  "retrieved": "2026-12-19",
+  "window": "2022-01-01 to 2025-12-31",
+  "band_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query (group by amount band, 2300 <= amount < 2600, AGENCY <> or = 'District of Columbia Public Schools')",
+  "bands": {
+   "other_agencies": {
+    "2300_2399": 558,
+    "2400_2489": 813,
+    "2490_2499": 207,
+    "exactly_2500": 752,
+    "2500_01_2599": 346
+   },
+   "dcps": {
+    "2300_2399": 301,
+    "2400_2489": 417,
+    "2490_2499": 116,
+    "exactly_2500": 397,
+    "2500_01_2599": 185
+   }
+  },
+  "agencies_2490_2499_top": [
+   [
+    "Fire & Emergency Medical Services",
+    17
+   ],
+   [
+    "Department of Parks & Recreation",
+    15
+   ],
+   [
+    "Department of Property Management",
+    12
+   ],
+   [
+    "DC Public Library",
+    10
+   ],
+   [
+    "District Department of the Environment",
+    10
+   ],
+   [
+    "Office of Contracting & Procurement",
+    10
+   ]
+  ],
+  "same_day_groups": {
+   "rule": "Agency, card merchant name and transaction date with three or more charges each from $2,000 to $2,500, outside DCPS, 2022-2025.",
+   "groups": 54,
+   "tenant_advocate_hotel_groups": 20,
+   "tenant_advocate_other_groups": 1,
+   "largest": "Office of the Attorney General, DISPUTE REBILL, 29 December 2023, 9 charges ($19,786.95): a card-dispute rebill entry, not a purchase.",
+   "others_note": "Most other groups are registrations, memberships or travel paid through PayPal, ZoomGrants, US Conference of Mayors, Project Lead the Way and hotels."
+  },
+  "ota_program_source": "https://ota.dc.gov/service/emergency-housing",
+  "ota_program_quote": "OTA provides emergency housing to tenants displaced by fires, floods, or government closures",
+  "ratio_other": 3.7,
+  "ratio_dcps": 3.9
+ },
+ "monthly_counts": {
+  "months": {
+   "202310": 2425,
+   "202311": 3087,
+   "202312": 2939,
+   "202401": 3397,
+   "202402": 3522,
+   "202403": 3989,
+   "202404": 3463,
+   "202405": 4105,
+   "202406": 3650,
+   "202407": 4115,
+   "202408": 4579,
+   "202409": 5180,
+   "202410": 2691,
+   "202411": 2629,
+   "202412": 87,
+   "202501": 3205,
+   "202502": 3247,
+   "202503": 3131,
+   "202504": 1907,
+   "202505": 1859,
+   "202506": 2025,
+   "202507": 2078,
+   "202508": 2545,
+   "202509": 3150,
+   "202510": 1729,
+   "202511": 2015,
+   "202512": 2175,
+   "202601": 2319,
+   "202602": 2833,
+   "202603": 3074,
+   "202604": 3214,
+   "202605": 2946,
+   "202606": 2910,
+   "202607": 2869,
+   "202608": 3549,
+   "202609": 4624,
+   "202610": 1871,
+   "202611": 2090
+  },
+  "low_months_2019_2023": {
+   "201912": 113,
+   "202004": 1046,
+   "202005": 1250,
+   "202007": 72,
+   "202009": 137,
+   "202010": 1214,
+   "202011": 1094,
+   "202012": 55,
+   "202102": 155,
+   "202104": 116,
+   "202302": 201
+  }
+ },
+ "odca_fy25": {
+  "source": "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
+  "dashboard": "https://dcauditor.org/data-dashboard/23303/",
+  "retrieved": "2026-12-19",
+  "note": "Purchase-card charges are settled with the card issuer, so card totals for these suppliers are not part of these figures and should not be added to them.",
+  "rows": [
+   {
+    "supplier": "ABC TECHNICAL SOLUTIONS INC",
+    "rank": 316,
+    "cleared_usd": 6578158
+   },
+   {
+    "supplier": "METROPOLITAN OFFICE PRODUCTS",
+    "rank": 588,
+    "cleared_usd": 2813236
+   },
+   {
+    "supplier": "PRECISION CAPITAL PARTNERS, LLC",
+    "rank": 934,
+    "cleared_usd": 1405007
+   }
+  ],
+  "abc": {
+   "supplier": "ABC TECHNICAL SOLUTIONS INC",
+   "rank": 316,
+   "cleared_usd": 6578158
+  }
+ },
+ "outside_dcps_near": [
+  {
+   "merchant": "BOUND TREE MEDICAL LLC",
+   "agency": "Fire & Emergency Medical Services",
+   "near": 25,
+   "charges": 105,
+   "near_share": 0.238
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Department of Parks & Recreation",
+   "near": 19,
+   "charges": 491,
+   "near_share": 0.039
+  },
+  {
+   "merchant": "ULINE",
+   "agency": "Fire & Emergency Medical Services",
+   "near": 13,
+   "charges": 117,
+   "near_share": 0.111
+  },
+  {
+   "merchant": "PAYPAL",
+   "agency": "Office of the Mayor",
+   "near": 11,
+   "charges": 145,
+   "near_share": 0.076
+  },
+  {
+   "merchant": "SENODA INC",
+   "agency": "Office of the State Superintendent of Education",
+   "near": 9,
+   "charges": 106,
+   "near_share": 0.085
+  },
+  {
+   "merchant": "ABC TECHNICAL SOLUTION",
+   "agency": "District Department of Transportation",
+   "near": 9,
+   "charges": 18,
+   "near_share": 0.5
+  },
+  {
+   "merchant": "IN *ALL ABOUT SHOW GRO",
+   "agency": "Office of the Mayor",
+   "near": 7,
+   "charges": 18,
+   "near_share": 0.389
+  },
+  {
+   "merchant": "AMERICAN HEART SHOPCPR",
+   "agency": "Fire & Emergency Medical Services",
+   "near": 7,
+   "charges": 21,
+   "near_share": 0.333
+  },
+  {
+   "merchant": "SENODA INC",
+   "agency": "Unknown New Agency",
+   "near": 7,
+   "charges": 170,
+   "near_share": 0.041
+  },
+  {
+   "merchant": "DYNAMIC ADVERTISING",
+   "agency": "Department of Parks & Recreation",
+   "near": 7,
+   "charges": 25,
+   "near_share": 0.28
+  },
+  {
+   "merchant": "JTM SOLUTIONS",
+   "agency": "Department of Parks & Recreation",
+   "near": 7,
+   "charges": 48,
+   "near_share": 0.146
+  }
+ ],
  "dcps_low_limit_categories": [
   {
    "category": "SCHOOLS + EDUCATIONAL SVC-NOT ELSEWHERE CLASSIFIED",
@@ -4202,11 +5081,14 @@
   ]
  },
  "limitations": [
+  "The public layer does not hold every card charge. It has only 87 charges dated December 2024, against 1,729 to 5,180 in every other month from October 2023 on, and only 201 dated February 2023. Those months are mostly missing, and several months in 2019 to 2021 are thin in the same way. The December gap lowers the counts for the year before the limit change by roughly a twelfth and does not change the comparison. The city purchasing office told the Council it processed 33,000 card transactions in fiscal 2025; the layer has 28,554 for the same 12 months.",
+  "Some inputs are hand captures rather than scripted queries: the contracts portal search for the company, its fiscal 2025 payment total copied from the DC Auditor's published CSV, the purchasing office's stated fiscal 2025 transaction count, and the $2,500 counts and same-day groups outside DCPS, read from the map server in a browser. Both are saved with their source addresses in the frozen inputs.",
   "The public card layer has no cardholder, school, receipt or line-item field. Charges on one day may come from different cardholders or schools.",
   "Buying up to an approved limit is normal; a charge near $5,000 does not by itself indicate a divided purchase.",
   "DCPS describes a $5,000 limit for goods, $2,500 for services and $2,000 for construction. Other agencies and individual cards may have other limits.",
   "Merchant names are processor descriptors truncated to 22 characters; the card name ABC TECHNICAL SOLUTION and the purchase-order name ABC TECHNICAL SOLUTIONS INC are matched by name only.",
   "Year-band counts include refunds and other negative rows; the $100 bins and same-day screen count positive charges only.",
+  "ABC Technical Solution's DCPS counts by year include 10 refunds totaling $20,515; its positive charges number 629 and total $1,729,433.",
   "Same-day counts per seller were tallied from a grouped server response; ABC Technical Solution's tally matches a separate query.",
   "Seller comparisons use card merchant names as reported; one company can appear under several names, and one name (such as METROPOLITAN) can cover more than one company.",
   "Dates are the layer's transaction dates. The layer is refreshed monthly and may revise earlier rows."
@@ -4216,8 +5098,8 @@
   "Invoices or quotes showing whether each group was one requirement",
   "DCPS purchase-card reviews or exception approvals for these merchants",
   "Any DCPS or OCP contract or ordering agreement with ABC Technical Solutions, including what contract C16077 is",
-  "Receipts showing whether the card charges above $2,500 bought goods or services",
-  "The signed OCP policy that changed citywide card limits in October 2025, and the scope of the DC Auditor's current card audit"
+  "Receipts showing whether the card charges above $2,500 bought goods or services, and whether any bought computers, which DCPS restricts on cards",
+  "The signed OCP policy that raised citywide card limits (its plan lists the change; the effective date is not confirmed), and the scope of the DC Auditor's current card audit"
  ],
  "reproduce": "python3 scripts/dc_card_limits.py (frozen) or python3 scripts/dc_card_limits.py --fetch (live)"
 }

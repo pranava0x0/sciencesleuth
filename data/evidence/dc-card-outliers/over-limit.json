@@ -1,0 +1,257 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side query responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host.",
+ "summary_query": "2022-2025, TRANSACTION_AMOUNT > 5000, grouped by CASE over/under 10000",
+ "summary": {
+  "over_10000": {
+   "count": 87,
+   "total": 2438729.91
+  },
+  "5000_to_10000": {
+   "count": 512,
+   "total": 3773097.78
+  }
+ },
+ "pairs_query": "2022-2025, TRANSACTION_AMOUNT > 10000, grouped by AGENCY, VENDOR_NAME, HAVING SUM > 50000",
+ "pairs": [
+  {
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "count": 11,
+   "total": 918320.0,
+   "largest": 88300.0
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "count": 10,
+   "total": 240640.0,
+   "largest": 24960.0
+  },
+  {
+   "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+   "vendor": "AMK WEW CC CATERING",
+   "count": 1,
+   "total": 148562.66,
+   "largest": 148562.66
+  },
+  {
+   "agency": "Department of Youth Rehabilitation Services",
+   "vendor": "CHILDRENS NATL.MEDICAL",
+   "count": 10,
+   "total": 128992.25,
+   "largest": 23442.0
+  },
+  {
+   "agency": "Department of Public Works",
+   "vendor": "APPLE FORD OF LYNCHBUR",
+   "count": 1,
+   "total": 66803.24,
+   "largest": 66803.24
+  },
+  {
+   "agency": "Department of Motor Vehicles",
+   "vendor": "S COMM INC",
+   "count": 1,
+   "total": 59680.0,
+   "largest": 59680.0
+  }
+ ],
+ "rows_query": "TRANSACTION_AMOUNT > 10000 for the vendors above, all years, outFields OBJECTID, AGENCY, VENDOR_NAME, TRANSACTION_DATE, TRANSACTION_AMOUNT, MCC_DESCRIPTION",
+ "rows": [
+  {
+   "objectid": 495699,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 495700,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496089,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496090,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496091,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496092,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496093,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496094,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496095,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496096,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 496097,
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 35320.0,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 508013,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-11-28",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 497899,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-11-30",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 496269,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-11-30",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 497072,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-11-30",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 492561,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-01",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 493403,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-01",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 497911,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-01",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 497913,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-01",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 498305,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-01",
+   "amount": 24960.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 537641,
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2023-05-05",
+   "amount": 16000.0,
+   "mcc": "GOVERNMENT SERVICES-NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "objectid": 615646,
+   "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+   "vendor": "AMK WEW CC CATERING",
+   "date": "2025-04-04",
+   "amount": 148562.66,
+   "mcc": "CATERERS"
+  },
+  {
+   "objectid": 499028,
+   "agency": "Department of Public Works",
+   "vendor": "APPLE FORD OF LYNCHBUR",
+   "date": "2023-04-03",
+   "amount": 66803.24,
+   "mcc": "AUTO + TRUCK DLRS-SALES SVC REPRS PRTS + LEASING"
+  },
+  {
+   "objectid": 495786,
+   "agency": "Department of Motor Vehicles",
+   "vendor": "S COMM INC",
+   "date": "2023-01-26",
+   "amount": 59680.0,
+   "mcc": "DENTAL-LAB-MED-OPHTHALMIC HOSP EQUIP + SUPPLIES"
+  }
+ ],
+ "pass_check": "No purchase order from July 2022 to December 2023 names a Public Works supplier called Masters; the only matches are transportation department bridge-inspection orders with Modjeski and Masters and one library order."
+}

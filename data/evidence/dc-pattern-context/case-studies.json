@@ -1,0 +1,348 @@
+{
+ "retrieved": "2026-12-20",
+ "note": "Each source entry is what that page says, read on the retrieved date. 'fit' is our own judgment of how the source bears on the pattern.",
+ "cases": [
+  {
+   "id": "tenant-advocate",
+   "question": "Why did the Tenant Advocate's cards pay one hotel 25 times on one day?",
+   "status": "Explained",
+   "answer": "The day is 23 September 2024, three days after a gas explosion at 1433 Columbia Road displaced tenants the agency housed in hotels.",
+   "data": "25 charges of $2,646 with Hotel Arboretum on 23 September 2024; 27 of the 28 hotel groups of five or more identical charges in 2022–2025 are on the Tenant Advocate's cards; 17.8% of its 2025 charges fall on weekends and holidays, against 8.8% citywide.",
+   "ordinary": "Emergency hotel stays at one nightly rate for several households, paid by card and running through weekends.",
+   "problem": "Stays for people who were not displaced, or rooms paid twice.",
+   "sources": [
+    {
+     "name": "Tenant Advocate, emergency housing",
+     "url": "https://ota.dc.gov/service/emergency-housing",
+     "date": "undated",
+     "claim": "The program “provides emergency housing to tenants displaced by fires, floods, or government closures.”"
+    },
+    {
+     "name": "Tenant Advocate answers to the Council",
+     "url": "https://dccouncil.gov/wp-content/uploads/2025/02/OTA-Pre-Hearing-Responses-01.30.2025-1.pdf",
+     "date": "30 January 2025",
+     "claim": "Card purchases are “related to emergency housing or marketing materials”; the agency “temporarily housed 200 displaced tenants following the gas explosion at 1433 Columbia Road.”"
+    },
+    {
+     "name": "The 51st",
+     "url": "https://51st.news/gas-explosion-1433-columbia-tenants-housing-affordability/",
+     "date": "24 October 2024",
+     "claim": "The explosion was on 20 September 2024 and displaced 38 families; the District declined to extend a 33-day hotel stay."
+    }
+   ],
+   "records": "The agency's emergency housing log for September 2024.",
+   "why": "It is the largest group of identical charges by count in the card file, and the agency's weekend share is twice the city's.",
+   "norm": "Far from typical card use: 27 of the 28 hotel groups of five or more identical charges citywide are this agency's. But hotels are what its emergency housing program buys.",
+   "verdict": "Departs from the citywide norm for a documented reason. Each charge, $2,646, is under the $5,000 limit; we found no rule broken.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "No rule bars weekend purchases. GAO's audit guide says a weekend test “would not be effective if the organization's operations routinely involve weekend and holiday purchasing.”",
+     "url": "https://www.gao.gov/assets/a76724.html"
+    }
+   ],
+   "cap": {
+    "anchor": "card-limit",
+    "text": "Card limit. Hotel nights at one rate stay under it; 2025 had 145 charges citywide above the limit in effect, 0.53% of charges."
+   }
+  },
+  {
+   "id": "catering",
+   "question": "What was the $148,563 convention center catering charge?",
+   "status": "Likely",
+   "answer": "Most likely the Mayor's Salute to Public Service at the convention center on 9 April 2025; no source names the payment.",
+   "data": "One charge of $148,562.66 posted on 4 April 2025 on the Deputy Mayor for Public Safety and Justice's card to the convention center's caterer, five days before the event.",
+   "ordinary": "Catering paid ahead of a city event, on a card with a raised limit.",
+   "problem": "A charge above the cardholder's approved limit, or catering paid by card to avoid a contract.",
+   "sources": [
+    {
+     "name": "Mayor's office release",
+     "url": "https://mayor.dc.gov/node/1775366",
+     "date": "8 April 2025",
+     "claim": "The Mayor would host a “Salute to Public Service” at the Walter E. Washington Convention Center “to honor the dedication and service of District employees and local, regional, and federal partners.” The Deputy Mayor for Public Safety and Justice was listed as a speaker."
+    },
+    {
+     "name": "Mayor's public calendar",
+     "url": "https://mayor.dc.gov/release/mayor-bowser-public-calendar-wednesday-april-9-2025",
+     "date": "9 April 2025",
+     "claim": "The event was at 5:30 pm at the convention center."
+    }
+   ],
+   "records": "The card statement and the caterer's invoice.",
+   "why": "It is the largest single card charge in 2022–2025, about 30 times the $5,000 limit, and it is food.",
+   "norm": "No other card charge in 2022–2025 is larger; the next largest are the Public Works charges of $88,300.",
+   "verdict": "Departs from both the card limit and the food rule unless the card had a raised limit and OCP approved a food waiver; neither approval is public.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "OCP card policy lists food as prohibited unless OCP approves a waiver before the purchase.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    }
+   ],
+   "cap": {
+    "anchor": "food",
+    "text": "Card limit and food rule. It is the largest single food charge of 1,839 in 2022–2025 and one of five food charges of $10,000 or more; past audits questioned $145,193 in staff food in 2016 and $426,638 in COVID-19 catering."
+   }
+  },
+  {
+   "id": "stockbridge",
+   "question": "Why did DCPS make 15 charges with Stockbridge Consulting on one day?",
+   "status": "Likely",
+   "answer": "Stockbridge supplies classroom equipment to DCPS schools; charges by several schools on one day would look like this.",
+   "data": "15 charges totaling $35,205.94 on 5 December 2023, each at or under $5,000.",
+   "ordinary": "Separate schools buying equipment from the same supplier on the same day.",
+   "problem": "One school's single order divided into charges under $5,000. The card file names no school, so it cannot tell the two apart.",
+   "sources": [
+    {
+     "name": "DCPS sole-source notice",
+     "url": "https://dcps.dc.gov/node/1603966",
+     "date": "29 June 2022",
+     "claim": "“D&F Sole Source for Art, Music, and Performing Arts Classrooms,” vendor Stockbridge Consulting Inc., paid with federal relief (ESSER) funds."
+    },
+    {
+     "name": "DCPS sole-source determination",
+     "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/Sole%20Source%20-%20RK209819%20OTL%20Arts.pdf",
+     "date": "2022",
+     "claim": "Stockbridge is described as the only certified business enterprise able to fill an order of art, music and performing arts equipment for about 100 schools, estimated at $364,160."
+    }
+   ],
+   "records": "The schools and cardholders behind the 15 charges, and the invoices.",
+   "why": "It is the largest same-day group outside hotels, travel and online marketplaces.",
+   "norm": "20 of the 23 such groups are DCPS, so DCPS buys this way more than other agencies; DCPS is also the agency a 2003 audit found splitting card purchases.",
+   "verdict": "Each charge is under the $5,000 goods limit. It breaks the splitting rule only if the 15 charges were one school's single need, which the card file cannot show.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 2-354.07(b) and 27 DCMR § 1800.2: a purchase “shall not be parceled, split, divided, or purchased over a period of time” to stay under the limit.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07"
+    },
+    {
+     "rule": "DCPS card rules: up to $5,000 for goods, $2,500 for services, $2,000 for construction; food, catering and entertainment need prior authorization.",
+     "url": "https://dcps.dc.gov/node/1320606"
+    }
+   ],
+   "cap": {
+    "anchor": "splitting",
+    "text": "Splitting rule. It is the largest of 23 same-day groups outside hotels and travel."
+   }
+  },
+  {
+   "id": "edconnective",
+   "question": "Why was DCPS charged exactly $2,500 fourteen times by EdConnective?",
+   "status": "Open",
+   "answer": "No public record explains it; $2,500 is also the DCPS card limit for services.",
+   "data": "Eight charges of $2,500 on 14 August 2023 and six on 13 September 2023.",
+   "ordinary": "One fee per teacher for a coaching package.",
+   "problem": "One contract for coaching split into charges at the services limit.",
+   "sources": [
+    {
+     "name": "EAB coaching partner guide",
+     "url": "https://eab.com/wp-content/uploads/2019/08/Coaching-Partner-Organization-Guide_062518-3.pdf",
+     "date": "2018",
+     "claim": "EdConnective packages of four to six weeks were listed at $1,240, $1,370 and $1,500."
+    },
+    {
+     "name": "DCPS purchase card page",
+     "url": "https://dcps.dc.gov/node/1320606",
+     "date": "undated",
+     "claim": "Cardholders can make individual purchases “of up to $5,000 for goods, $2,500 for services, and $2,000 for construction.”"
+    }
+   ],
+   "records": "The invoices and whether DCPS had an agreement with EdConnective in 2023.",
+   "why": "Fourteen charges at exactly the DCPS services limit, with one supplier, is repeated buying at the limit, which a split-purchase review would look at first.",
+   "norm": "It is the only group of five or more identical charges in the card file at exactly $2,500.",
+   "verdict": "Each charge is at, not over, the $2,500 services limit. If the charges paid for one coaching contract, the splitting rule would apply; if each was one teacher's own package, they would not.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 2-354.07(b) and 27 DCMR § 1800.2: a purchase “shall not be parceled, split, divided, or purchased over a period of time” to stay under the limit.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07"
+    },
+    {
+     "rule": "DCPS card rules: up to $5,000 for goods, $2,500 for services, $2,000 for construction; food, catering and entertainment need prior authorization.",
+     "url": "https://dcps.dc.gov/node/1320606"
+    }
+   ],
+   "cap": {
+    "anchor": "splitting",
+    "text": "Splitting rule and the $2,500 services limit."
+   }
+  },
+  {
+   "id": "bound-tree",
+   "question": "Why did Fire and EMS make several Bound Tree Medical charges on the same days?",
+   "status": "Partly",
+   "answer": "Fire and EMS buys medical supplies from several vendors without a named contract, which fits routine card buying.",
+   "data": "Four days before the late-2025 limit change when two or more Bound Tree charges, each at or under $5,000, together passed $5,000; the largest was $14,909.48 on 24 October 2023.",
+   "ordinary": "Several stations restocking on the same day.",
+   "problem": "One order divided to stay under $5,000.",
+   "sources": [
+    {
+     "name": "Fire and EMS FY2026 contracts list",
+     "url": "https://dccouncil.gov/wp-content/uploads/2025/06/FB0-FY26-Attachment-I-Contracts-Grants.pdf",
+     "date": "June 2025",
+     "claim": "“Medical Suplies” from vendor “Various,” $1,616,070, marked competitive; Bound Tree is not named."
+    },
+    {
+     "name": "Fire and EMS FY2027 contracts list",
+     "url": "https://dccouncil.gov/wp-content/uploads/2026/04/FB0_FY27_Attachment-I.pdf",
+     "date": "April 2026",
+     "claim": "The same medical supplies line, plus “Medical Surgical & Lab” at $1,310,000; no contract numbers."
+    }
+   ],
+   "records": "The Bound Tree invoices for those days and the stations they shipped to.",
+   "why": "Several same-day charges with one supplier that together pass $5,000 are what a split-purchase test looks for; only the receipts show whether they were one purchase.",
+   "norm": "Only four days in the period qualify, and the largest day is $14,909.48, small next to DCPS groups.",
+   "verdict": "Each charge is under the limit. Several stations restocking would be normal; one order divided would break the splitting rule. Not shown either way.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 2-354.07(b) and 27 DCMR § 1800.2: a purchase “shall not be parceled, split, divided, or purchased over a period of time” to stay under the limit.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07"
+    },
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    }
+   ],
+   "cap": {
+    "anchor": "splitting",
+    "text": "Splitting rule."
+   }
+  },
+  {
+   "id": "us-mint",
+   "question": "What did the police department buy from US Mint coin sales?",
+   "status": "Open",
+   "answer": "Possibly bronze copies of the January 6 Congressional Gold Medal, but the first charges come before sales opened.",
+   "data": "Nine charges of $24,960 from 28 November to 1 December 2022 and one of $16,000 in May 2023, $240,640 in all; a $640 credit on 5 December 2022.",
+   "ordinary": "Medals or commemorative coins for officers. At $160 each, $24,960 is 156 medals and $16,000 is 100 (our arithmetic).",
+   "problem": "Souvenirs or gifts for personal use, or a purchase over the card limit without approval.",
+   "sources": [
+    {
+     "name": "Coin World",
+     "url": "https://www.coinworld.com/news/us-coins/congress-presents-gold-medals-for-jan-6-2021-heroism",
+     "date": "8 December 2022",
+     "claim": "Congressional Gold Medals for the 6 January 2021 response were presented on 6 December 2022; the police department received one for its headquarters."
+    },
+    {
+     "name": "US Mint product page",
+     "url": "https://www.usmint.gov/united-states-capitol-police-and-those-who-protected-the-us-capitol-on-january-6-2021-bronze-medal-MASTER_MDJ6.html",
+     "date": "undated",
+     "claim": "The bronze medal's reverse shows the badge of the Metropolitan Police Department; prices run from $45 to $160."
+    },
+    {
+     "name": "Coin World",
+     "url": "https://www.coinworld.com/news/us-coins/saga-of-jan-6-bronze-medals-an-unfinished-story",
+     "date": "7 April 2025",
+     "claim": "The Mint opened sales of the bronze copies after the ceremony, at $20 and $160."
+    }
+   ],
+   "records": "The card statement and the Mint's order confirmation.",
+   "why": "Ten charges far over the limit to a coin seller, filed as government services.",
+   "norm": "Police have the second-largest total of charges over $10,000 in 2022–2025 after Public Works.",
+   "verdict": "Each $24,960 charge is about five times the card limit and needed a raised limit. If the items were employee awards worth $160 each, they would exceed the $50 cap for tangible awards; that depends on what was bought.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "6B DCMR § 1905.2: a tangible employee award such as a pin or plaque may be worth no more than $50.",
+     "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/district-of-columbia-administrative-code/title-6-personnel/subtitle-6-b-government-personnel/chapter-6-b19-incentive-awards/rule-6-b1905-non-monetary-awards"
+    }
+   ],
+   "cap": {
+    "anchor": "awards",
+    "text": "Card limit and the $50 award cap. The coin purchases are $240,640 of the $676,586 that cards spent at award sellers in 2022–2025."
+   }
+  },
+  {
+   "id": "masters",
+   "question": "What did Public Works buy for $918,320 from a seller coded as an auto dealer?",
+   "status": "Open",
+   "answer": "No public record explains the eleven charges on 26 April 2023.",
+   "data": "Ten charges of $88,300 and one of $35,320 to “MASTERS” under the auto and truck dealer code, nine with consecutive record numbers; no purchase order names that seller.",
+   "ordinary": "A vehicle purchase on a card with a raised limit, or one charge recorded several times.",
+   "problem": "Vehicles bought on a card to avoid a contract, or a charge above the approved limit.",
+   "sources": [
+    {
+     "name": "Public Works budget testimony",
+     "url": "https://dpw.dc.gov/sites/default/files/dc/sites/dpw/release_content/attachments/DPW%20BOH_Acting%20Director%20Spriggs.pdf",
+     "date": "29 March 2023",
+     "claim": "FY2024 capital money for “tow trucks, sweepers, light plows, and utility trucks”; no vendors named."
+    },
+    {
+     "name": "Public Works answers to the Council",
+     "url": "https://dccouncil.gov/wp-content/uploads/2024/08/DPW-POH-Pre-Hearing-Questions.responses.FINAL_.pdf",
+     "date": "early 2024",
+     "claim": "No mention of a seller named Masters or of vehicles bought by card."
+    }
+   ],
+   "records": "The card statement for 26 April 2023 and the limit approval for that card.",
+   "why": "Eleven charges totaling $918,320 on one day, the largest agency total over $10,000 in the card file.",
+   "norm": "Public Works also has a $66,803 charge with Apple Ford of Lynchburg on 3 April 2023, so it was buying from vehicle dealers by card that month. No other agency has charges like this.",
+   "verdict": "Public Works is the agency the law lets buy vehicles, so who bought is within the statute. Each $88,300 charge is about 18 times the $5,000 card limit and needed an approved higher limit; none is public.",
+   "rules": [
+    {
+     "rule": "Mayor's Order 2014-067 and OCP Policy 9000.02 (effective 2 September 2014): card purchases up to $5,000 for goods and $2,500 for services; higher limits need approval.",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    {
+     "rule": "D.C. Code § 50-211.05: only the Public Works director (and exempt agencies such as police) may buy or lease vehicles for the District.",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/titles/50/chapters/2/index.full.html"
+    }
+   ],
+   "cap": {
+    "anchor": "card-limit",
+    "text": "Card limit. Public Works has the most money past the limit in effect of any agency in 2022–2025, $1.2m in 34 charges."
+   }
+  },
+  {
+   "id": "fort-myer",
+   "question": "Why is a $101.5m DDOT order with Fort Myer Construction on its twelfth version?",
+   "status": "Open",
+   "answer": "No Council filing found names its contract, DCKA-2018-C-0006: a search of Council filings with document text on 20 December 2026 found none, so the reason for the twelve versions is unknown from public records.",
+   "data": "PO584810-V12, $101,544,352.32. The order file keeps only the latest version, so the first amount is not known.",
+   "ordinary": "A multi-year construction program funded year by year through order revisions.",
+   "problem": "Growth beyond what the Council approved, or changes made without the approvals the law requires.",
+   "sources": [
+    {
+     "name": "Council legislative summary",
+     "url": "https://dccouncil.gov/week-7-2-7-6-2018/",
+     "date": "July 2018",
+     "claim": "A proposed contract with Fort Myer Construction for $9,936,230.10 “to improve the reliability and resiliency of the District of Columbia electric system” was deemed approved on 12 July 2018. Nothing ties it to this order."
+    },
+    {
+     "name": "DC Auditor, top District vendors",
+     "url": "https://dcauditor.org/wp-content/uploads/2026/06/Top.District.Vendors.Report.6.18.26.Web_-1.pdf",
+     "date": "18 June 2026",
+     "claim": "Fort Myer “received more than $426 million from the District” in fiscal 2020–2022."
+    },
+    {
+     "name": "Council act B24-0828",
+     "url": "https://lims.dccouncil.gov/Legislation/B24-0828",
+     "date": "July 2022",
+     "claim": "Approves Modification Nos. 1, 2 and 6 to Contract No. DCAM-21-CS-IFB-0001 with Fort Myer Construction, raising it from $9,976,624.90 to $11,378,319.55, and authorizes payment for services received and to be received. This is a different contract from the order above."
+    }
+   ],
+   "records": "The contract DCKA-2018-C-0006, its modifications and their Council approvals.",
+   "why": "It is the only order of $1 million or more on a twelfth version, and the largest revised order in the file.",
+   "norm": "Only 5 of 2,134 orders of $1 million or more in 2022–2025 reached a tenth version; the other four are $1.2m to $1.6m.",
+   "verdict": "Revisions are allowed and no rule caps them. Whether the increases had the Council approvals the law requires cannot be checked from the public file.",
+   "rules": [
+    {
+     "rule": "D.C. Code § 1-204.51: contracts over $1 million in 12 months, and modifications that take them there, need Council approval; the inspector general found in 2023 that contracts passing $1 million without approval were “pervasive across the District of Columbia government.”",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+    }
+   ],
+   "cap": {
+    "anchor": "council",
+    "text": "$1 million Council approval. Of the 15 most-revised orders of $1 million or more, it is one of three with no Council filing that names its contract."
+   }
+  }
+ ]
+}

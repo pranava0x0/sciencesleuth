@@ -9,3 +9,6 @@ __pycache__/
 .venv-shred-author/
 
 rawdata/
+
+# Local app context is not project source.
+.sessions/

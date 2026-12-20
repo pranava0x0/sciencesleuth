@@ -39,7 +39,7 @@
       "alt": "Publisher statement that the paper’s results and conclusions continue to be valid",
       "caption": "Publisher erratum, cropped excerpt · 10.33594/000000297",
       "visual": "status",
-      "detail": "We joined Retraction Watch records by valid DOI, excluding placeholders such as “unavailable”, then fetched the original paper and both notices from Crossref. DOI 10.1159/000443123 has one updated-by item: retraction DOI 10.33594/000000268. The reinstatement DOI 10.33594/000000297 is registered as an Erratum but its update-to field is absent. This demonstrates missing linkage in these responses, not that every database gets the status wrong. The notice and reinstatement are known; this cross-source linkage audit is the new result here.",
+      "detail": "We joined Retraction Watch records by valid DOI, excluding placeholders such as “unavailable”, then fetched the original paper and both notices from Crossref. DOI 10.1159/000443123 has one updated-by item: retraction DOI 10.33594/000000268. Crossref marks that link as supplied by Retraction Watch (record 24073), not by the publisher. The reinstatement DOI 10.33594/000000297 is registered as a journal article titled “Erratum for Cell Physiol Biochem. 2016;38(5):1851-9”, and its update-to field is absent. Retraction Watch dates the reinstatement 1 September 2020; Crossref gives the notice a publication date of 29 October 2020. This demonstrates missing linkage in these responses, not that every database gets the status wrong. The notice and reinstatement are known; this cross-source linkage audit is the new result here.",
       "sources": [
         [
           "Publisher correction",

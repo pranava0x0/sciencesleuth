@@ -24,6 +24,7 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from dc_dates import order_day
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = Path(os.environ.get('SLEUTH_RAW', ROOT / 'data/raw/new'))
@@ -34,6 +35,8 @@ PASS = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Ope
 LAW = 'https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51'
 CRITERIA = 'https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02'
 PAYMENTS = 'https://contracts.ocp.dc.gov/payments/search'
+CONTRACTS = 'https://contracts.ocp.dc.gov/contracts/search'
+MIGRANT_LAW = 'https://code.dccouncil.gov/us/dc/council/laws/24-234'
 LIMS = 'https://lims.dccouncil.gov/Legislation/'
 LOW, LINE, HIGH = 800_000, 1_000_000, 1_200_000
 SAMU = 'SAMU FOUNDATION'
@@ -50,6 +53,12 @@ def money(x, places=2):
 
 
 def day(r):
+    """Corrected order date: the layer's timestamps carry the Eastern offset twice (scripts/dc_dates.py)."""
+    return order_day(r['ORDEREDDATE'])
+
+
+def published_day(r):
+    """Order date as the layer publishes it, read in New York time. Used only to count rows the correction moves."""
     return datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ).strftime('%Y-%m-%d')
 
 
@@ -169,7 +178,31 @@ def analyze():
     big = by_contract['CW119312']
     samu_numbers = sorted({contract_key(r['CONTRACTNUMBER']) for r in samu if re.search(r'\d{3}', contract_key(r['CONTRACTNUMBER']))})
     samu_found = {c: [h for h in council['by_contract'].get(c, []) if 'SAMU' in h['title'].upper()] for c in samu_numbers}
-    assert all(not v for c, v in samu_found.items() if c != 'CW103897'), samu_found
+    # No contract number typed on a SAMU order has a Council record. Three orders cite CW103897; the act approved CW103879.
+    assert all(not v for v in samu_found.values()), samu_found
+    assert 'CW103897' in samu_numbers and 'CW103879' not in samu_numbers
+    portal = json.loads((EVID / 'samu-contracts.json').read_text())
+    pc = portal['rows']
+    assert len({c['contract'] for c in pc}) == len(pc)
+    by_number = {c['contract']: c for c in pc}
+    later = [c for c in pc if c['start'] >= '2023-10-01']
+    annual = by_number['CW113915']
+    assert [c['contract'] for c in pc if c['council_records']] == ['CW103879']
+    assert all(Decimal(c['amount']) < LINE for c in later if c is not annual) and Decimal(annual['amount']) > LINE
+    assert not any(contract_key(r['CONTRACTNUMBER']) == 'CW113915' for r in samu)
+    # Orders whose contract field is not in the contract list, matched to a listed contract by identical amount.
+    amount_match = []
+    for r in samu:
+        if contract_key(r['CONTRACTNUMBER']) == 'CW103897':
+            same = [c for c in pc if Decimal(c['amount']) == cents(r['POTOTAL'])]
+            assert len(same) == 1, r['PONUMBER']
+            amount_match.append(dict(po=r['PONUMBER'], contract_field='CW103897', amount=str(cents(r['POTOTAL'])), listed_contract=same[0]['contract'], listed_title=same[0]['title'], start=same[0]['start'], end=same[0]['end']))
+    assert len(amount_match) == 3
+    contract_list = dict(source=portal['source'], retrieved=portal['retrieved'], supplier_name='SAMU First Response', records=len(pc),
+                         from_october_2023=dict(records=len(later), total=str(sum(Decimal(c['amount']) for c in later)), largest_other=str(max(Decimal(c['amount']) for c in later if c is not annual)),
+                                                one_month_or_less=sum((datetime.strptime(c['end'], '%Y-%m-%d') - datetime.strptime(c['start'], '%Y-%m-%d')).days <= 31 for c in later),
+                                                with_council_record=sum(bool(c['council_records']) for c in later)),
+                         cw113915=annual, cw119312=by_number['CW119312'], cw103879=by_number['CW103879'], not_listed_numbers_matched_by_amount=amount_match)
     samu_named = [h for h in council['name_searches'] if h['search'] == 'samu-foundation']
     assert {h['number'] for h in samu_named} == {'B25-0458', 'PR25-0378'}
     excerpt = council['samu_2023_act']['enrolled_excerpt']
@@ -198,7 +231,7 @@ def analyze():
                   fiscal_years=fy,
                   cw119312=dict(orders=len(big), ordered=str(sum(cents(r['POTOTAL']) for r in big)), first=min(day(r) for r in big), last=max(day(r) for r in big),
                                 paid=str(sum(sp.get(r['PONUMBER'].split('-V')[0], Decimal(0)) for r in big))),
-                  contract_numbers_searched=len(samu_numbers), council_records_by_name=samu_named, act_2023=council['samu_2023_act'],
+                  contract_numbers_searched=len(samu_numbers), council_records_by_name=samu_named, contract_list=contract_list, act_2023=council['samu_2023_act'],
                   orders=[dict(po=r['PONUMBER'], date=day(r), fiscal_year=r['FISCALYEAR'], title=r['POTITLE'], contract=(r['CONTRACTNUMBER'] or '').strip(), amount=str(cents(r['POTOTAL'])),
                                paid=str(sp.get(r['PONUMBER'].split('-V')[0], Decimal(0)))) for r in samu]),
         humane_2023=dict(vendor='The Washington Humane Society (Humane Rescue Alliance)', agency='DC Health',
@@ -207,7 +240,9 @@ def analyze():
         near_orders=near_out,
         limitations=[
             'An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.',
-            'The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract.',
+            'The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract. The Council must also approve multiyear contracts and option years that pass the line.',
+            'The count just above $1 million is not a like-for-like baseline. Round ceilings attract amounts, and a contract above the line can be funded through several smaller orders.',
+            f'Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late. Each timestamp is moved back by the offset once more, which puts the busiest hours at 8 a.m. to 5 p.m. The correction moves {sum(day(r) != published_day(r) for r in near)} of the {len(near)} orders here to the previous day.',
             'The contract field in purchase-order records is typed by hand. It includes entries such as “TBD” and misspelled numbers.',
             'The Council search is a text search of titles and filed documents. A missing match can mean the filing used another number or scanned text that the search cannot read.',
             'This is the current snapshot of the purchase-order file. A revised order can show its revision date and amount instead of the original.',
@@ -215,7 +250,8 @@ def analyze():
         ],
         next_records=[
             'The contract files for CW115239, CW115321, CW116144 and CW116146, including the reason each month was a separate contract',
-            'Any Council transmittal or approval covering CW119312 and the other 2024–2025 migrant-services contract numbers',
+            'Any Council transmittal or approval covering CW113915 or the monthly 2024–2025 migrant-services contracts',
+            'The contract file for CW113915, including whether any payment was made under it',
             'The emergency or sole-source determinations behind the monthly contracts',
             'For other vendors: the definitized contract and Council filing that followed each letter contract',
         ],
@@ -248,6 +284,10 @@ def chart(d, wide):
     note = (f'<path d="M{px:.1f} {label_y + 4:.1f}V{y(peak["count"]) - 3:.1f}" stroke="#275441"/>'
             f'<text x="{px + 6:.1f}" y="{label_y:.1f}" text-anchor="end" font-size="14" font-weight="bold">$990,000–$999,999.99: {peak["count"]:,} orders</text>')
     t1, t2 = 'Purchase orders by amount, 2022–2025', '$10,000 ranges from $800,000 to $1,199,999.99'
+    legend_text = 'Dashed line: contracts above $1 million in 12 months need Council approval.'
+    legend = (f'<text x="{left}" y="{h - 12}" font-size="12" fill="#5b625d">{legend_text}</text>' if wide else
+              f'<text x="{left}" y="{h - 28}" font-size="12" fill="#5b625d">Dashed line: contracts above $1 million in</text>'
+              f'<text x="{left}" y="{h - 12}" font-size="12" fill="#5b625d">12 months need Council approval.</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
 <title id="t">{t1}</title>
 <desc id="d">Counts of DC purchase orders in $10,000 ranges. The range from $990,000 to $999,999.99 has {peak["count"]} orders, several times its neighbors. Counts fall sharply above $1 million.</desc>
@@ -260,7 +300,7 @@ def chart(d, wide):
 {line}
 {note}
 {xt}
-<text x="{left}" y="{h - 12}" font-size="12" fill="#5b625d">Dashed line: contracts above $1 million in 12 months need Council approval.</text>
+{legend}
 </g></svg>
 '''
 
@@ -275,6 +315,15 @@ def long_date(s):
 
 
 def page(d):
+    cx_path = DOCS / 'data/dc-million-council-catalog-crosscheck.json'
+    catalog_note = ''
+    if cx_path.exists():
+        cx = json.loads(cx_path.read_text())
+        found = [r for r in cx['rows'] if r.get('matched_filings')]
+        if 'finding' in cx and len(found) == 2:
+            catalog_note = (f"For {cx['orders_with_candidate_filing']} of the orders with no match, the Council's contract list has a filing naming the same vendor within about 13 months. "
+                            f"We read each of those filings: only two cover the order itself, Blue Skye Construction's on-call repair contract (<a href='{LIMS}CA25-1055'>CA25-1055</a>) and a $990,000 Winmar letter contract that reached the Council inside a larger roof contract (<a href='{LIMS}CA25-0571'>CA25-0571</a>). "
+                            f"The rest are other contracts with the same vendor (<a href=\"data/dc-million-council-catalog-crosscheck.json\">details</a>).")
     hp, s, cs = d['heaping'], d['samu'], d['council_search']
     f24, f25, big = s['fiscal_years']['2024'], s['fiscal_years']['2025'], s['cw119312']
     m = lambda x: money(x, 0)
@@ -286,6 +335,12 @@ def page(d):
                      [[o['date'], e(o['po']), e(o['title']), e(o['contract']), money(o['amount']), money(o['paid'])] for o in s['orders'] if o['fiscal_year'] in ('2024', '2025')])
     repeat = table(['Vendor', 'Agency', 'Orders', 'Contract numbers', 'Titles saying “letter”'],
                    [[e(r['vendor']), e(r['agency']), r['orders'], r['contract_numbers'], r['letter_contract_titles']] for r in d['repeat_vendors']])
+    cl = s['contract_list']
+    late, annual, aug = cl['from_october_2023'], cl['cw113915'], cl['cw119312']
+    contract_rows = table(['Contract', 'Title in the contract list', 'Start', 'End', 'Amount', 'Council record'],
+                          [[e(c['contract']), e(c['title']), c['start'], c['end'], money(c['amount']), ', '.join(lims(h['number']) for h in c['council_records']) or 'None found']
+                           for c in json.loads((EVID / 'samu-contracts.json').read_text())['rows']])
+    matched = '; '.join(f"{e(x['po'])} equals {e(x['listed_contract'])} ({e(x['listed_title'])})" for x in cl['not_listed_numbers_matched_by_amount'])
     hum = d['humane_2023']
     hum_rows = table(['Ordered', 'Order title', 'Contract', 'Amount'], [[o['date'], e(o['title']), e(o['contract']), money(o['amount'])] for o in hum['orders']])
     hum_ca = next(h for h in hum['council_records'] if h['number'] == 'CA25-0055')
@@ -301,17 +356,19 @@ def page(d):
 <p class="category">DC spending · Council review of large contracts</p>
 '''.format(title=e(d['title']))
     body = f'''<h2>{e(d['title'])}</h2>
-<p>DC law requires the Council to approve any contract that spends more than $1 million in 12 months. In purchase-order records for 2022–2025, {hp['near_count']} orders fall between $990,000 and $999,999.99. Only {hp['just_above_count']} fall in the $10,000 above the line, and {hp['exactly_1m']} are exactly $1 million.</p>
+<p>DC law requires the Council to approve any contract that spends more than $1 million in 12 months. The test applies to a contract, not to a single purchase order. In purchase-order records for 2022–2025, {hp['near_count']} orders fall between $990,000 and $999,999.99. Only {hp['just_above_count']} fall in the $10,000 above the line, and {hp['exactly_1m']} are exactly $1 million.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-million-line-mobile.svg"><img src="assets/dc-million-line.svg" alt="Bar chart of purchase orders in $10,000 ranges. Ranges from $800,000 to $950,000 hold about {hp['baseline_mean']:.0f} orders each; $990,000 to $999,999.99 holds {hp['near_count']}. Ranges above $1 million hold far fewer."></picture><figcaption>The bar just above the line includes the {hp['exactly_1m']} orders of exactly $1 million. <a href="data/dc-million-line.json">Counts</a> from the <a href="{PASS}">city's purchase-order records</a>; the rule is <a href="{LAW}">DC Code § 1-204.51(b)</a>.</figcaption></figure>
 <p><strong>New check.</strong> Most of these orders have an ordinary explanation. A letter contract lets work start before final terms are set, and <a href="{CRITERIA}">the law</a> lets the Council approve it later with the final contract; {hp['letter_contract_titles']} order titles say “letter contract”. The most common amounts are {amounts}. An order just under the line does not show that review was avoided.</p>
-<h3>Four monthly contracts at $992,874.51</h3>
+<h3>Why did one vendor get four monthly contracts at $992,874.51?</h3>
 <p>SAMU First Response is a nonprofit that ran reception and shelter services for migrants arriving in DC, for the Department of Human Services (DHS). Its services for January, February, March and April 2024 were bought under four separate contract numbers, each for the same amount, $7,125.49 under the line. All four were paid in full.</p>
 {monthly}
-<p>In fiscal year 2024, DHS placed {f24['orders']} orders with SAMU totaling {millions(f24['ordered'])}, under {f24['contract_entries']} different contract entries. No order reached $1 million. In fiscal year 2025 it placed {f25['orders']} more, totaling {millions(f25['ordered'])}; {big['orders']} of them, {millions(big['ordered'])}, cite one contract number, CW119312.</p>
-<p>The Council approved one SAMU contract, after the fact. An emergency act in September 2023 ({lims('B25-0458')}) approved contract CW103879 and payment of up to $2,964,514.56 for services from 6 March to 30 September 2023. Our search of Council records found no filing that names SAMU or any of its {s['contract_numbers_searched']} contract numbers after that.</p>
-<p><strong>What this does not show.</strong> We have not read the contracts, so we do not know why each month was bought separately or whether the purchases were emergency procurements. A Council filing may exist under a number or name our search missed. No audit or official finding about these contracts was located.</p>
-<details><summary>All SAMU migrant-services orders, fiscal years 2024–2025</summary>{samu_all}<p class="small">Paid amounts are from the city's <a href="{PAYMENTS}">payment search</a>. The contract field is typed by hand; “TBD” and “CW11932” are as entered. Fiscal year 2024 orders were paid {money(f24['paid'])}; fiscal year 2025 orders, {money(f25['paid'])}.</p></details>
-<details><summary>Council records for the other orders</summary><p>The {hp['near_count']} orders cite {cs['contract_numbers']} usable contract numbers. A search of Council records found a filing that contains {cs['with_record']} of them and none for the other {cs['without_record']}. The search reads titles and filed text, so a missing match is a question, not a finding.</p><p>Largest buyers: {agencies}. Vendors with three or more orders in this range:</p>{repeat}</details>
+<p>In fiscal year 2024, DHS placed {f24['orders']} orders with SAMU totaling {millions(f24['ordered'])}, under {f24['contract_entries']} different contract entries. No order reached $1 million. In fiscal year 2025 it placed {f25['orders']} more, totaling {millions(f25['ordered'])}; {big['orders']} of them, {millions(big['ordered'])}, cite one contract number, CW119312. The city's <a href="{CONTRACTS}">contract list</a> shows CW119312 as a one-month contract for August 2024 ({m(aug['amount'])}) and gives later months their own numbers, so the repeated number may be one entry reused in the order field rather than one {millions(big['ordered'])} contract.</p>
+<p>The contract list has {late['records']} SAMU contracts that start in October 2023 or later, {millions(late['total'])} in all. {late['one_month_or_less']} of them cover one month or less, and all but one are under $1 million; the largest of those is {money(late['largest_other'])}. The exception is {e(annual['contract'])}, “{e(annual['title'])}”, listed at {money(annual['amount'])} for {long_date(annual['start'])} to {long_date(annual['end'])}. No purchase order cites that number.</p>
+<p>The Council approved one SAMU contract, after the fact. An emergency act in September 2023 ({lims('B25-0458')}) approved contract CW103879 and payment of up to $2,964,514.56 for services from 6 March to 30 September 2023. Our search of Council records found no filing that names SAMU after that, and none containing any of the {s['contract_numbers_searched']} contract numbers on its orders or the {late['records']} later numbers in the contract list.</p>
+<p><strong>What this does not show.</strong> We have not read the contracts, so we do not know why each month was bought separately, whether the purchases were emergency procurements, or whether {e(annual['contract'])} was ever used. The 2022 <a href="{MIGRANT_LAW}">migrant-services law</a> let the Mayor buy these services without the usual contracting procedures, but it said it did not override the Home Rule Act, where the $1 million rule sits, and that section ended with the 2022 emergency act; the 2023 and 2024 extensions have no contracting section. A Council filing may exist under a number or name our search missed. No audit or official finding about these contracts was located.</p>
+<details><summary>All SAMU migrant-services orders, fiscal years 2024–2025</summary>{samu_all}<p class="small">Paid amounts are from the city's <a href="{PAYMENTS}">payment search</a>. The contract field is typed by hand; “TBD” and “CW11932” are as entered. Three orders cite CW103897, which is not in the contract list; each has the same amount as a listed contract: {matched}. Fiscal year 2024 orders were paid {money(f24['paid'])}; fiscal year 2025 orders, {money(f25['paid'])}.</p></details>
+<details><summary>All {cl['records']} SAMU contracts in the city's contract list</summary>{contract_rows}<p class="small">From the <a href="{CONTRACTS}">contract search</a> of the Office of Contracting and Procurement for the supplier name “{e(cl['supplier_name'])}”, read on {long_date(cl['retrieved'])}. Dates and amounts are as listed; two end dates in 2025 look like typing errors. The Council column is a search for each contract number.</p></details>
+<details><summary>Council records for the other orders</summary><p>The {hp['near_count']} orders cite {cs['contract_numbers']} usable contract numbers. A search of Council records found a filing that contains {cs['with_record']} of them and none for the other {cs['without_record']}. The search reads titles and filed text, so a missing match is a question, not a finding. {catalog_note}</p><p>Largest buyers: {agencies}. Vendors with three or more orders in this range:</p>{repeat}</details>
 <details><summary>Two $990,000 emergency contracts for the animal shelter</summary><p>The Humane Rescue Alliance runs DC's animal shelter for DC Health. In early 2023 it received two orders of exactly $990,000 under two contract numbers, one titled “2nd Emergency Contract”. A proposed contract with the alliance was sent to the Council on {long_date(hum_ca['introduced'])} ({lims('CA25-0055')}), between the two orders. The inspector general later <a href="dc-review.html#reports">questioned shelter costs outside the contract</a>; that audit is a separate matter.</p>{hum_rows}</details>
 <details><summary>All {hp['near_count']} orders from $990,000 to $999,999.99</summary>{all_rows}<p class="small">“None found” means the Council search returned no record containing that contract number. “—” means the contract field holds no usable number.</p></details>
 <details><summary>Records that would settle the question</summary><ul>{''.join(f'<li>{e(x)}</li>' for x in d['next_records'])}</ul></details>
