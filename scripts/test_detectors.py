@@ -60,6 +60,17 @@ class Synthetic(unittest.TestCase):
         self.assertEqual(order_revisions.revisions('PO584810-V12'), 12)
         self.assertEqual(order_revisions.revisions('PO1'), 1)
 
+    def test_revision_lists_prefer_fresh_fetch(self):
+        f = ['ponumber', 'pototal', 'ordereddate', 'agency', 'supplier', 'contract']
+        band = {'fields': ['revisions', 'size', 'n', 't'], 'rows': [['v10plus', '1m', 1, 2e6], ['v1', '1m', 9, 9e6]]}
+        old = {'fields': f, 'rows': [['PO1-V10', 2e6, 0, 'OLD', 'S', 'C']]}
+        new = {'fields': f, 'rows': [['PO2-V11', 3e6, 0, 'NEW', 'S', 'C']]}
+        empty = {'fields': f, 'rows': []}
+        out = order_revisions.analyze({'by_band': band, 'largest': old, 'largest_v10': new, 'largest_v5to9': empty}, order_revisions.PARAMS)
+        self.assertEqual([x['order'] for x in out['flags']], ['PO2-V11'])
+        out = order_revisions.analyze({'by_band': band, 'largest': old}, order_revisions.PARAMS)
+        self.assertEqual([x['order'] for x in out['flags']], ['PO1-V10'])
+
     def test_dedupe_mayor_offices(self):
         rows = [{'agency': a, 'n': 4, 't': 35308.13} for a in ['EOM', 'MONC', 'MOTA']] + [{'agency': 'DGS', 'n': 4, 't': 1.0}]
         out, groups = common.dedupe_identical(rows, ['agency'], ['n', 't'])
