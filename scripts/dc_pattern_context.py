@@ -133,6 +133,7 @@ def cases_page():
 <p><strong>Why it's worth a look:</strong> {e(x['why'])}</p>
 <p><strong>Compared with the norm:</strong> {e(x['norm'])}</p>
 <p><strong>Against the rules:</strong> {e(x['verdict'])}</p>
+<p><strong>The cap behind it:</strong> {e(x['cap']['text'])} <a href="dc-caps.html#{x['cap']['anchor']}">Why the cap exists and how often it is passed</a>.</p>
 <details><summary>Deep dive</summary><p>Rules that apply:</p><ul>{rules}</ul><ul><li><strong>What the data shows:</strong> {e(x['data'])}</li><li><strong>Ordinary explanation:</strong> {e(x['ordinary'])}</li><li><strong>What would make it a problem:</strong> {e(x['problem'])}</li><li><strong>Records that would settle it:</strong> {e(x['records'])}</li></ul><p>What public sources say:</p><ul>{src}</ul></details>''')
     page = HEAD.format(title='What do public records say about the patterns the checks flag?',
                        desc="Press releases, Council records, audits and news that explain or leave open the unusual DC card charges and purchase orders.") + f'''
@@ -140,6 +141,7 @@ def cases_page():
 <h2>What do public records say about the patterns the checks flag?</h2>
 <p>Public records give a likely explanation for five of the nine patterns and leave four open. For each one, this page says why it stood out, how it compares with other agencies and years, and which rule it is measured against. In no case does the public record show a rule broken; in three, a charge is far above the card limit and the approval that would allow it is not public. Each source line is that source's own claim; how it fits the record is our reading.</p>
 {table(['Pattern', 'Status'], summary)}
+<p>Each pattern is measured against a cap: the card limit, the food rule, the $50 award cap, the splitting rule or Council approval over $1 million. <a href="dc-caps.html">Spending caps</a> explains why each exists, how agencies lawfully pass it and how often they do.</p>
 {''.join(parts)}
 <p><strong>What this does not show.</strong> A matching date or event is not proof of what a charge paid for. The card file names no cardholder and no item.</p>
 <details><summary>Method, limits and sources</summary><p>Sources were searched and read on {long_date(c['retrieved'])}: agency pages and releases, Council records, inspector general and DC Auditor reports, news and vendor pages. Searches that found nothing are noted under each pattern. The patterns come from the <a href="dc-detectors.html">automated checks</a> and the <a href="dc-card-outliers.html">card outlier page</a>.</p><p><a href="{REPO}/blob/main/data/evidence/dc-pattern-context/case-studies.json">Sources file</a> · <a href="{REPO}/blob/main/scripts/dc_pattern_context.py">Reproduction code</a></p><p>This page was drafted with an AI assistant (Claude).</p></details>

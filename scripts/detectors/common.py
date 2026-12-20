@@ -21,7 +21,8 @@ PO_LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government
 PO_ID = 'OBJECT_ID'    # the order layer's id field; the card layer's is OBJECTID
 # An OCP oversight attachment gives 29 Oct 2025 as the date the single-purchase limit rose from $5,000 to
 # $10,000. In the layer, charges above $5,000 outside DCPS rise from December 2025 (5 in October, 10 in
-# November, 41 in December; data/evidence/dc-card-limits/limit-shift-months.json).
+# November, 41 in December; data/evidence/dc-card-limits/limit-shift-months.json). The OCP FY2027 plan and the
+# FY2025 performance report still describe the limit as under $5,000, so the date is not confirmed in a policy text.
 LIMIT_CHANGE = '2025-10-29'
 MAX_GROUPS = 1000    # the layers return at most this many rows per request, grouped results included
 

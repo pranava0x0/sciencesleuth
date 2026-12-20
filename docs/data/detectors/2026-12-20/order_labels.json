@@ -1,0 +1,666 @@
+{
+ "name": "order_labels",
+ "category": "Non-competitive and no-contract orders",
+ "question": "Which agencies place the most orders labeled sole source or emergency, or with no contract?",
+ "run_date": "2026-12-20",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "words": [
+   "SOLE SOURCE",
+   "EMERGENCY",
+   "LETTER CONTRACT"
+  ],
+  "keyword_min_total": 5000000,
+  "no_contract_values": [
+   "N/A",
+   "NA",
+   "NONE",
+   "PO",
+   "SEE PO",
+   "PO ISSUE",
+   "PO ISSUED",
+   "TBD",
+   "QUOTE",
+   " "
+  ],
+  "none_share_flag": 0.25,
+  "none_min_agency_total": 10000000
+ },
+ "inputs": {
+  "by_agency_raw": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/run_detectors.py --fetch on 2026-12-20. It replaces the 2026-12-19 browser capture, whose no-contract bucket used an unrecorded list of placeholder values; order counts and totals per agency are unchanged.",
+   "query": "order_labels/by_agency_raw"
+  },
+  "title_keywords": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Orders whose title says sole source, emergency or letter contract, 2022-2025, by agency.",
+   "query": "order_labels/title_keywords"
+  }
+ },
+ "queries": {
+  "title_keywords": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0+AND+%28UPPER%28POTITLE%29+LIKE+%27%25SOLE+SOURCE%25%27+OR+UPPER%28POTITLE%29+LIKE+%27%25EMERGENCY%25%27+OR+UPPER%28POTITLE%29+LIKE+%27%25LETTER+CONTRACT%25%27%29&returnGeometry=false&groupByFieldsForStatistics=AGENCY_ACRONYM&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D",
+  "by_agency_raw": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY_ACRONYM%2CCASE+WHEN+CONTRACTNUMBER+IS+NULL+OR+UPPER%28CONTRACTNUMBER%29+IN+%28%27N%2FA%27%2C%27NA%27%2C%27NONE%27%2C%27PO%27%2C%27SEE+PO%27%2C%27PO+ISSUE%27%2C%27PO+ISSUED%27%2C%27TBD%27%2C%27QUOTE%27%2C%27+%27%29+THEN+%27none%27+ELSE+%27k%27+END&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D"
+ },
+ "result": {
+  "summary": "777 orders worth $329.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
+  "duplicate_listings": [
+   [
+    "EOM",
+    "MOAA",
+    "MOAAA",
+    "MOCC",
+    "MOCRS",
+    "MOFMB",
+    "MOLGBTQ",
+    "MONC",
+    "MORA",
+    "MORCA",
+    "MOTA",
+    "MOWPI",
+    "OGVP",
+    "OPLA"
+   ]
+  ],
+  "keyword": [
+   {
+    "agency": "DGS",
+    "orders": 227,
+    "total": 98262496.53,
+    "share_of_agency": 0.0233,
+    "listed_under": null
+   },
+   {
+    "agency": "DHS",
+    "orders": 58,
+    "total": 85398267.52,
+    "share_of_agency": 0.0656,
+    "listed_under": null
+   },
+   {
+    "agency": "DDOT",
+    "orders": 65,
+    "total": 37071199.07,
+    "share_of_agency": 0.0168,
+    "listed_under": null
+   },
+   {
+    "agency": "FEMS",
+    "orders": 49,
+    "total": 12226183.27,
+    "share_of_agency": 0.0387,
+    "listed_under": null
+   },
+   {
+    "agency": "DPW",
+    "orders": 25,
+    "total": 11872761.78,
+    "share_of_agency": 0.0364,
+    "listed_under": null
+   },
+   {
+    "agency": "DCPS",
+    "orders": 22,
+    "total": 10765031.44,
+    "share_of_agency": 0.0133,
+    "listed_under": null
+   },
+   {
+    "agency": "DMV",
+    "orders": 2,
+    "total": 10239550.54,
+    "share_of_agency": 0.1173,
+    "listed_under": null
+   },
+   {
+    "agency": "DOH",
+    "orders": 26,
+    "total": 8135533.15,
+    "share_of_agency": 0.0167,
+    "listed_under": null
+   },
+   {
+    "agency": "OCP",
+    "orders": 5,
+    "total": 7314308.14,
+    "share_of_agency": 0.054,
+    "listed_under": null
+   },
+   {
+    "agency": "DBH",
+    "orders": 67,
+    "total": 6523003.47,
+    "share_of_agency": 0.0165,
+    "listed_under": null
+   },
+   {
+    "agency": "DACL",
+    "orders": 4,
+    "total": 6348902.05,
+    "share_of_agency": 0.0567,
+    "listed_under": null
+   },
+   {
+    "agency": "OUC",
+    "orders": 21,
+    "total": 5733137.21,
+    "share_of_agency": 0.0362,
+    "listed_under": null
+   },
+   {
+    "agency": "DYRS",
+    "orders": 28,
+    "total": 5591552.37,
+    "share_of_agency": 0.0473,
+    "listed_under": null
+   },
+   {
+    "agency": "MPD",
+    "orders": 20,
+    "total": 5024839.79,
+    "share_of_agency": 0.0186,
+    "listed_under": null
+   },
+   {
+    "agency": "OSSE",
+    "orders": 7,
+    "total": 4778487.65,
+    "share_of_agency": 0.0169,
+    "listed_under": null
+   },
+   {
+    "agency": "HSEMA",
+    "orders": 16,
+    "total": 3722221.89,
+    "share_of_agency": 0.1666,
+    "listed_under": null
+   },
+   {
+    "agency": "CFSA",
+    "orders": 7,
+    "total": 1463200.9,
+    "share_of_agency": 0.0093,
+    "listed_under": null
+   },
+   {
+    "agency": "DCPL",
+    "orders": 31,
+    "total": 1386148.36,
+    "share_of_agency": 0.0069,
+    "listed_under": null
+   },
+   {
+    "agency": "DPR",
+    "orders": 2,
+    "total": 1064415.6,
+    "share_of_agency": 0.0185,
+    "listed_under": null
+   },
+   {
+    "agency": "CJCC",
+    "orders": 1,
+    "total": 999402.67,
+    "share_of_agency": 0.1598,
+    "listed_under": null
+   },
+   {
+    "agency": "OCA",
+    "orders": 1,
+    "total": 988848.0,
+    "share_of_agency": 0.3449,
+    "listed_under": null
+   },
+   {
+    "agency": "ORE",
+    "orders": 1,
+    "total": 988848.0,
+    "share_of_agency": 0.3449,
+    "listed_under": null
+   },
+   {
+    "agency": "DOC",
+    "orders": 24,
+    "total": 760533.45,
+    "share_of_agency": 0.0029,
+    "listed_under": null
+   },
+   {
+    "agency": "DHCF",
+    "orders": 4,
+    "total": 431666.48,
+    "share_of_agency": 0.0006,
+    "listed_under": null
+   },
+   {
+    "agency": "DOEE",
+    "orders": 8,
+    "total": 349310.0,
+    "share_of_agency": 0.0009,
+    "listed_under": null
+   },
+   {
+    "agency": "DOB",
+    "orders": 1,
+    "total": 341186.09,
+    "share_of_agency": 0.0041,
+    "listed_under": null
+   },
+   {
+    "agency": "OSSE-DOT",
+    "orders": 1,
+    "total": 321740.0,
+    "share_of_agency": 0.0124,
+    "listed_under": null
+   },
+   {
+    "agency": "DFS",
+    "orders": 4,
+    "total": 192251.05,
+    "share_of_agency": 0.0034,
+    "listed_under": null
+   },
+   {
+    "agency": "OIG",
+    "orders": 3,
+    "total": 148480.0,
+    "share_of_agency": 0.007,
+    "listed_under": null
+   },
+   {
+    "agency": "EOM",
+    "orders": 6,
+    "total": 133911.13,
+    "share_of_agency": 0.0075,
+    "listed_under": [
+     "EOM",
+     "MOAA",
+     "MOAAA",
+     "MOCC",
+     "MOCRS",
+     "MOFMB",
+     "MOLGBTQ",
+     "MONC",
+     "MORA",
+     "MORCA",
+     "MOTA",
+     "MOWPI",
+     "OGVP",
+     "OPLA"
+    ]
+   },
+   {
+    "agency": "OAG",
+    "orders": 5,
+    "total": 133084.5,
+    "share_of_agency": 0.0013,
+    "listed_under": null
+   },
+   {
+    "agency": "DHCD",
+    "orders": 5,
+    "total": 105486.0,
+    "share_of_agency": 0.0001,
+    "listed_under": null
+   },
+   {
+    "agency": "DMPED",
+    "orders": 3,
+    "total": 99650.0,
+    "share_of_agency": 0.0001,
+    "listed_under": null
+   },
+   {
+    "agency": "OVSJG",
+    "orders": 2,
+    "total": 62000.0,
+    "share_of_agency": 0.0004,
+    "listed_under": null
+   },
+   {
+    "agency": "PSC",
+    "orders": 1,
+    "total": 59950.0,
+    "share_of_agency": 0.0072,
+    "listed_under": null
+   },
+   {
+    "agency": "OCFO",
+    "orders": 4,
+    "total": 57270.24,
+    "share_of_agency": 0.0001,
+    "listed_under": null
+   },
+   {
+    "agency": "DDS",
+    "orders": 4,
+    "total": 56482.3,
+    "share_of_agency": 0.0003,
+    "listed_under": null
+   },
+   {
+    "agency": "OCME",
+    "orders": 6,
+    "total": 53551.25,
+    "share_of_agency": 0.0041,
+    "listed_under": null
+   },
+   {
+    "agency": "ABCA",
+    "orders": 1,
+    "total": 49750.0,
+    "share_of_agency": 0.0089,
+    "listed_under": null
+   },
+   {
+    "agency": "DLCP",
+    "orders": 1,
+    "total": 19826.51,
+    "share_of_agency": 0.0006,
+    "listed_under": null
+   },
+   {
+    "agency": "BOE",
+    "orders": 1,
+    "total": 18714.24,
+    "share_of_agency": 0.001,
+    "listed_under": null
+   },
+   {
+    "agency": "OCTFME",
+    "orders": 2,
+    "total": 15127.47,
+    "share_of_agency": 0.0011,
+    "listed_under": null
+   },
+   {
+    "agency": "OLG",
+    "orders": 1,
+    "total": 14428.38,
+    "share_of_agency": 0.0001,
+    "listed_under": null
+   },
+   {
+    "agency": "ONSE",
+    "orders": 1,
+    "total": 10000.0,
+    "share_of_agency": 0.0002,
+    "listed_under": null
+   },
+   {
+    "agency": "ODR",
+    "orders": 1,
+    "total": 10000.0,
+    "share_of_agency": 0.0088,
+    "listed_under": null
+   },
+   {
+    "agency": "ORM",
+    "orders": 1,
+    "total": 9309.6,
+    "share_of_agency": 0.001,
+    "listed_under": null
+   },
+   {
+    "agency": "DCNG",
+    "orders": 1,
+    "total": 9248.0,
+    "share_of_agency": 0.0004,
+    "listed_under": null
+   },
+   {
+    "agency": "HBX",
+    "orders": 1,
+    "total": 4753.0,
+    "share_of_agency": 0.0001,
+    "listed_under": null
+   }
+  ],
+  "no_contract": [
+   {
+    "agency": "DHCD",
+    "orders": 724,
+    "total": 799452921.21,
+    "none_orders": 453,
+    "none_total": 755651113.21,
+    "none_share": 0.9452
+   },
+   {
+    "agency": "DOH",
+    "orders": 2083,
+    "total": 488174907.5,
+    "none_orders": 933,
+    "none_total": 223681181.37,
+    "none_share": 0.4582
+   },
+   {
+    "agency": "OVSJG",
+    "orders": 262,
+    "total": 174632546.22,
+    "none_orders": 258,
+    "none_total": 173694772.12,
+    "none_share": 0.9946
+   },
+   {
+    "agency": "DME",
+    "orders": 518,
+    "total": 84801664.68,
+    "none_orders": 455,
+    "none_total": 71885860.98,
+    "none_share": 0.8477
+   },
+   {
+    "agency": "DACL",
+    "orders": 211,
+    "total": 112034657.8,
+    "none_orders": 147,
+    "none_total": 63361141.05,
+    "none_share": 0.5655
+   },
+   {
+    "agency": "CAH",
+    "orders": 2310,
+    "total": 66153998.59,
+    "none_orders": 2271,
+    "none_total": 62184390.99,
+    "none_share": 0.94
+   },
+   {
+    "agency": "ONSE",
+    "orders": 272,
+    "total": 41619926.06,
+    "none_orders": 116,
+    "none_total": 28317857.45,
+    "none_share": 0.6804
+   },
+   {
+    "agency": "DPR",
+    "orders": 905,
+    "total": 57543561.7,
+    "none_orders": 555,
+    "none_total": 23870342.87,
+    "none_share": 0.4148
+   },
+   {
+    "agency": "DSLBD",
+    "orders": 277,
+    "total": 24927359.29,
+    "none_orders": 261,
+    "none_total": 23662689.34,
+    "none_share": 0.9493
+   },
+   {
+    "agency": "DFHV",
+    "orders": 267,
+    "total": 34698986.59,
+    "none_orders": 165,
+    "none_total": 17412510.16,
+    "none_share": 0.5018
+   },
+   {
+    "agency": "DCCOUNCIL",
+    "orders": 498,
+    "total": 14892217.66,
+    "none_orders": 498,
+    "none_total": 14892217.66,
+    "none_share": 1.0
+   },
+   {
+    "agency": "EOM",
+    "orders": 429,
+    "total": 17829970.53,
+    "none_orders": 364,
+    "none_total": 14237402.02,
+    "listed_under": [
+     "EOM",
+     "MOAA",
+     "MOAAA",
+     "MOCC",
+     "MOCRS",
+     "MOFMB",
+     "MOLGBTQ",
+     "MONC",
+     "MORA",
+     "MORCA",
+     "MOTA",
+     "MOWPI",
+     "OGVP",
+     "OPLA"
+    ],
+    "none_share": 0.7985
+   },
+   {
+    "agency": "MOLA",
+    "orders": 235,
+    "total": 10959504.2,
+    "none_orders": 234,
+    "none_total": 10947504.2,
+    "none_share": 0.9989
+   },
+   {
+    "agency": "OCTFME",
+    "orders": 278,
+    "total": 14314935.42,
+    "none_orders": 231,
+    "none_total": 9765050.18,
+    "none_share": 0.6822
+   },
+   {
+    "agency": "DCNG",
+    "orders": 1394,
+    "total": 23447183.51,
+    "none_orders": 117,
+    "none_total": 8748200.04,
+    "none_share": 0.3731
+   },
+   {
+    "agency": "OP",
+    "orders": 133,
+    "total": 15468912.7,
+    "none_orders": 80,
+    "none_total": 7601924.51,
+    "none_share": 0.4914
+   }
+  ],
+  "flags": [
+   {
+    "agency": "DGS",
+    "orders": 227,
+    "total": 98262496.53,
+    "share_of_agency": 0.0233,
+    "listed_under": null
+   },
+   {
+    "agency": "DHS",
+    "orders": 58,
+    "total": 85398267.52,
+    "share_of_agency": 0.0656,
+    "listed_under": null
+   },
+   {
+    "agency": "DDOT",
+    "orders": 65,
+    "total": 37071199.07,
+    "share_of_agency": 0.0168,
+    "listed_under": null
+   },
+   {
+    "agency": "FEMS",
+    "orders": 49,
+    "total": 12226183.27,
+    "share_of_agency": 0.0387,
+    "listed_under": null
+   },
+   {
+    "agency": "DPW",
+    "orders": 25,
+    "total": 11872761.78,
+    "share_of_agency": 0.0364,
+    "listed_under": null
+   },
+   {
+    "agency": "DCPS",
+    "orders": 22,
+    "total": 10765031.44,
+    "share_of_agency": 0.0133,
+    "listed_under": null
+   },
+   {
+    "agency": "DMV",
+    "orders": 2,
+    "total": 10239550.54,
+    "share_of_agency": 0.1173,
+    "listed_under": null
+   },
+   {
+    "agency": "DOH",
+    "orders": 26,
+    "total": 8135533.15,
+    "share_of_agency": 0.0167,
+    "listed_under": null
+   },
+   {
+    "agency": "OCP",
+    "orders": 5,
+    "total": 7314308.14,
+    "share_of_agency": 0.054,
+    "listed_under": null
+   },
+   {
+    "agency": "DBH",
+    "orders": 67,
+    "total": 6523003.47,
+    "share_of_agency": 0.0165,
+    "listed_under": null
+   },
+   {
+    "agency": "DACL",
+    "orders": 4,
+    "total": 6348902.05,
+    "share_of_agency": 0.0567,
+    "listed_under": null
+   },
+   {
+    "agency": "OUC",
+    "orders": 21,
+    "total": 5733137.21,
+    "share_of_agency": 0.0362,
+    "listed_under": null
+   },
+   {
+    "agency": "DYRS",
+    "orders": 28,
+    "total": 5591552.37,
+    "share_of_agency": 0.0473,
+    "listed_under": null
+   },
+   {
+    "agency": "MPD",
+    "orders": 20,
+    "total": 5024839.79,
+    "share_of_agency": 0.0186,
+    "listed_under": null
+   }
+  ]
+ }
+}

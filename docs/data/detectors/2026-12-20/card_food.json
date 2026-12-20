@@ -1,0 +1,752 @@
+{
+ "name": "card_food",
+ "category": "Food bought with cards",
+ "question": "How much do DC cards spend on food, where, and do any large charges have a public explanation?",
+ "run_date": "2026-12-20",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "categories": [
+   "CATERERS",
+   "EATING%PLACES%",
+   "FAST%FOOD%",
+   "BAKERIES",
+   "GROCERY%STORES%"
+  ],
+  "large": 5000,
+  "flag_charge": 10000,
+  "flag_agency_total": 100000
+ },
+ "inputs": {
+  "by_agency": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Food seller charges dated 2022-2025, by agency.",
+   "query": "card_food/by_agency"
+  },
+  "by_category": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Food seller categories, charges dated 2022-2025.",
+   "query": "card_food/by_category"
+  },
+  "large": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Single food charges of $5,000 or more dated 2022-2025. One seller name that is a person's name is replaced.",
+   "query": "card_food/large"
+  },
+  "caps": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  },
+  "context": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  }
+ },
+ "queries": {
+  "by_category": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+%28MCC_DESCRIPTION+LIKE+%27CATERERS%27+OR+MCC_DESCRIPTION+LIKE+%27EATING%25PLACES%25%27+OR+MCC_DESCRIPTION+LIKE+%27FAST%25FOOD%25%27+OR+MCC_DESCRIPTION+LIKE+%27BAKERIES%27+OR+MCC_DESCRIPTION+LIKE+%27GROCERY%25STORES%25%27%29&returnGeometry=false&groupByFieldsForStatistics=MCC_DESCRIPTION&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22mx%22%7D%5D",
+  "by_agency": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+%28MCC_DESCRIPTION+LIKE+%27CATERERS%27+OR+MCC_DESCRIPTION+LIKE+%27EATING%25PLACES%25%27+OR+MCC_DESCRIPTION+LIKE+%27FAST%25FOOD%25%27+OR+MCC_DESCRIPTION+LIKE+%27BAKERIES%27+OR+MCC_DESCRIPTION+LIKE+%27GROCERY%25STORES%25%27%29&returnGeometry=false&groupByFieldsForStatistics=AGENCY&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22mx%22%7D%5D",
+  "large": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E%3D+5000+AND+%28MCC_DESCRIPTION+LIKE+%27CATERERS%27+OR+MCC_DESCRIPTION+LIKE+%27EATING%25PLACES%25%27+OR+MCC_DESCRIPTION+LIKE+%27FAST%25FOOD%25%27+OR+MCC_DESCRIPTION+LIKE+%27BAKERIES%27+OR+MCC_DESCRIPTION+LIKE+%27GROCERY%25STORES%25%27%29&returnGeometry=false&outFields=OBJECTID%2CAGENCY%2CVENDOR_NAME%2CTRANSACTION_DATE%2CTRANSACTION_AMOUNT&orderByFields=TRANSACTION_AMOUNT+DESC&resultRecordCount=200"
+ },
+ "result": {
+  "summary": "1,839 food charges total $1,617,985.94; 35 are $5,000 or more and 5 reach $10,000; a public explanation was found for 1 of them.",
+  "charges": 1839,
+  "total": 1617985.94,
+  "categories": [
+   [
+    "CATERERS",
+    399,
+    879260.28,
+    148562.66
+   ],
+   [
+    "EATING PLACES RESTAURANTS",
+    542,
+    400364.4,
+    11585.5
+   ],
+   [
+    "FAST FOOD RESTAURANTS",
+    609,
+    248756.63,
+    6449.65
+   ],
+   [
+    "GROCERY STORES SUPERMARKETS",
+    272,
+    74858.24,
+    2790.39
+   ],
+   [
+    "BAKERIES",
+    17,
+    14746.39,
+    6990.0
+   ]
+  ],
+  "by_agency": [
+   [
+    "Department of Parks & Recreation",
+    216,
+    194635.28,
+    5000.0
+   ],
+   [
+    "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    12,
+    178931.27,
+    148562.66
+   ],
+   [
+    "Office of the Secretary",
+    40,
+    129148.18,
+    23638.5
+   ],
+   [
+    "Homeland Security/Emergency Management",
+    131,
+    127458.63,
+    7625.0
+   ],
+   [
+    "Office of the Mayor",
+    140,
+    109080.12,
+    8193.0
+   ],
+   [
+    "Metropolitan Police Department",
+    409,
+    93333.93,
+    4079.16
+   ],
+   [
+    "Unknown New Agency",
+    61,
+    91452.38,
+    20615.5
+   ],
+   [
+    "Department of Youth Rehabilitation Services",
+    306,
+    91292.23,
+    1971.75
+   ],
+   [
+    "Department on Disability Services",
+    48,
+    58884.9,
+    4154.6
+   ],
+   [
+    "Department of Employment Services",
+    31,
+    55931.8,
+    6772.78
+   ],
+   [
+    "Department of Human Services",
+    116,
+    44911.32,
+    6802.5
+   ],
+   [
+    "Office of Latino Affairs",
+    19,
+    31962.62,
+    3074.0
+   ],
+   [
+    "Fire & Emergency Medical Services",
+    21,
+    29849.3,
+    8503.0
+   ],
+   [
+    "Office of Disability Rights",
+    9,
+    29582.76,
+    5038.44
+   ],
+   [
+    "Office of the Attorney General",
+    51,
+    26240.36,
+    2265.82
+   ],
+   [
+    "Child & Family Services Administration",
+    24,
+    24804.55,
+    4181.5
+   ],
+   [
+    "DC Department of Human Resources",
+    11,
+    24741.36,
+    3550.0
+   ],
+   [
+    "Office of the State Superintendent of Education",
+    10,
+    24667.49,
+    8220.5
+   ],
+   [
+    "Office on Asian/Pacific Affairs",
+    7,
+    23299.01,
+    5000.0
+   ],
+   [
+    "Office of Human Rights",
+    14,
+    19012.34,
+    4836.0
+   ],
+   [
+    "DC Lottery & Charitable Games Control Board",
+    4,
+    17195.65,
+    9942.35
+   ],
+   [
+    "Office of Finance & Resource Management",
+    10,
+    16512.8,
+    2871.0
+   ],
+   [
+    "Department of Consumer & Regulatory Affairs",
+    5,
+    16396.56,
+    3726.54
+   ],
+   [
+    "District Department of the Environment",
+    8,
+    15002.13,
+    7410.0
+   ],
+   [
+    "Commission on Arts & Humanities",
+    7,
+    14719.28,
+    11585.5
+   ],
+   [
+    "Office of Contracting & Procurement",
+    9,
+    14179.13,
+    3935.0
+   ],
+   [
+    "Department of Public Works",
+    11,
+    14006.3,
+    6360.0
+   ],
+   [
+    "Office of the Chief Medical Examiner",
+    10,
+    12568.02,
+    3915.0
+   ],
+   [
+    "Department of Mental Health",
+    22,
+    12092.47,
+    6228.0
+   ],
+   [
+    "Office of the Chief Technology Officer",
+    17,
+    10441.51,
+    2545.0
+   ],
+   [
+    "DEPARTMENT OF FORENSICS SCIENCES",
+    1,
+    8440.85,
+    8440.85
+   ],
+   [
+    "Statehood Initiatives Agency",
+    1,
+    6990.0,
+    6990.0
+   ],
+   [
+    "Office of Municipal Planning",
+    7,
+    6371.92,
+    1565.6
+   ],
+   [
+    "DC STATE BOARD OF EDUCATION",
+    10,
+    5629.98,
+    1979.04
+   ],
+   [
+    "Department of Health",
+    6,
+    5160.97,
+    1747.2
+   ],
+   [
+    "District of Columbia Public Schools",
+    5,
+    4693.29,
+    2833.77
+   ],
+   [
+    "City Administrator/Deputy Mayor",
+    2,
+    4413.81,
+    3818.81
+   ],
+   [
+    "Office of Veterans Affairs",
+    2,
+    4260.0,
+    2660.0
+   ],
+   [
+    "District Department of Transportation",
+    3,
+    2777.68,
+    1518.5
+   ],
+   [
+    "Department of Small & Local Business Development",
+    3,
+    2769.97,
+    1416.32
+   ],
+   [
+    "DC Taxicab Commission",
+    1,
+    2580.0,
+    2580.0
+   ],
+   [
+    "Office of Administrative Hearings",
+    3,
+    2306.52,
+    1886.74
+   ],
+   [
+    "Office of the Chief Financial Officer",
+    1,
+    2064.25,
+    2064.25
+   ],
+   [
+    "Public Service Commission",
+    3,
+    1482.6,
+    575.0
+   ],
+   [
+    "Deputy Mayor for Economic Development",
+    1,
+    1290.0,
+    1290.0
+   ],
+   [
+    "DC National Guard",
+    2,
+    1242.73,
+    641.56
+   ],
+   [
+    "Department of Education",
+    3,
+    1158.5,
+    476.0
+   ],
+   [
+    "Department of Housing & Community Development",
+    1,
+    700.0,
+    700.0
+   ],
+   [
+    "Department of Motor Vehicles",
+    1,
+    507.45,
+    507.45
+   ],
+   [
+    "Department of Property Management",
+    1,
+    326.49,
+    326.49
+   ],
+   [
+    "Department of Insurance, Securities & Banking",
+    2,
+    319.77,
+    169.95
+   ],
+   [
+    "DC BD OF ETHICS AND GOVT ACCOUNTABILITY",
+    1,
+    165.48,
+    165.48
+   ]
+  ],
+  "large": [
+   [
+    615646,
+    "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "AMK WEW CC CATERING",
+    "2025-04-04",
+    148562.66
+   ],
+   [
+    612126,
+    "Office of the Secretary",
+    "AMK WEW CC CATERING",
+    "2025-12-17",
+    23638.5
+   ],
+   [
+    502694,
+    "Office of the Secretary",
+    "AMK WEW CC CATERING",
+    "2023-04-13",
+    23245.04
+   ],
+   [
+    607049,
+    "Unknown New Agency",
+    "IN *PINKE'S E.A.T.S LL",
+    "2025-08-27",
+    20615.5
+   ],
+   [
+    526446,
+    "Commission on Arts & Humanities",
+    "TST* RED ROOSTER - OVE",
+    "2024-01-23",
+    11585.5
+   ],
+   [
+    608460,
+    "DC Lottery & Charitable Games Control Board",
+    "FSP*TASTE GOURMET, LLC",
+    "2025-09-30",
+    9942.35
+   ],
+   [
+    610462,
+    "Office of the Secretary",
+    "DUTCH MILL CATERING",
+    "2025-12-11",
+    9288.98
+   ],
+   [
+    597403,
+    "Fire & Emergency Medical Services",
+    "FSP*TASTE GOURMET, LLC",
+    "2025-07-02",
+    8503.0
+   ],
+   [
+    526198,
+    "DEPARTMENT OF FORENSICS SCIENCES",
+    "DESIGN CUISINE",
+    "2024-05-08",
+    8440.85
+   ],
+   [
+    572415,
+    "Office of the Secretary",
+    "GREAT AMERICAN CORP",
+    "2025-01-10",
+    8326.89
+   ],
+   [
+    556876,
+    "Office of the State Superintendent of Education",
+    "WINDOWS CATERING COMPA",
+    "2023-09-13",
+    8220.5
+   ],
+   [
+    525721,
+    "Office of the Mayor",
+    "GREAT AMERICAN CORP",
+    "2024-05-01",
+    8193.0
+   ],
+   [
+    527345,
+    "Office of the Mayor",
+    "GREAT AMERICAN CORP",
+    "2024-05-01",
+    8104.0
+   ],
+   [
+    599091,
+    "Homeland Security/Emergency Management",
+    "IN *PINKE'S E.A.T.S LL",
+    "2025-07-09",
+    7625.0
+   ],
+   [
+    495649,
+    "Office of the Mayor",
+    "GREAT AMERICAN CORP",
+    "2023-04-24",
+    7419.75
+   ],
+   [
+    560274,
+    "District Department of the Environment",
+    "WPY*HENRYS SOUL CAFE I",
+    "2023-09-20",
+    7410.0
+   ],
+   [
+    567251,
+    "Office of the Secretary",
+    "TST* THE CARLYLE ROOM",
+    "2024-02-02",
+    7320.0
+   ],
+   [
+    613229,
+    "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "IN *CAPITAL CITY RESTA",
+    "2025-04-11",
+    7077.5
+   ],
+   [
+    587512,
+    "Statehood Initiatives Agency",
+    "SQ *GREENISLAND BAKERY",
+    "2024-08-26",
+    6990.0
+   ],
+   [
+    592471,
+    "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "OFFICE CATERING",
+    "2025-02-14",
+    6878.5
+   ],
+   [
+    577706,
+    "Department of Human Services",
+    "FOODA CNP",
+    "2024-10-18",
+    6802.5
+   ],
+   [
+    559507,
+    "Department of Employment Services",
+    "LA PRIMA FOOD GROUP IN",
+    "2023-09-25",
+    6772.78
+   ],
+   [
+    558989,
+    "Unknown New Agency",
+    "PANERA BREAD #607014 O",
+    "2023-09-19",
+    6449.65
+   ],
+   [
+    537762,
+    "Department of Public Works",
+    "RA CATERING QPS",
+    "2023-05-19",
+    6360.0
+   ],
+   [
+    603578,
+    "Department of Mental Health",
+    "IN * (a seller named for a person)",
+    "2025-07-11",
+    6228.0
+   ],
+   [
+    492654,
+    "Office of the Mayor",
+    "3LEVY@DCUNI",
+    "2022-12-16",
+    6174.3
+   ],
+   [
+    592777,
+    "Office of the Secretary",
+    "RSVP CATERING",
+    "2024-09-24",
+    6099.0
+   ],
+   [
+    579168,
+    "Fire & Emergency Medical Services",
+    "JBAB BOLLING CLUBALOHA",
+    "2024-07-18",
+    5110.5
+   ],
+   [
+    582300,
+    "Office of Disability Rights",
+    "IN *LOS HERMANOS INC",
+    "2024-10-31",
+    5038.44
+   ],
+   [
+    481984,
+    "Unknown New Agency",
+    "SQ *MAMA REACER'S CATE",
+    "2022-05-31",
+    5000.0
+   ],
+   [
+    511118,
+    "Office of the Mayor",
+    "AMK WEW CC CATERING",
+    "2022-08-22",
+    5000.0
+   ],
+   [
+    533220,
+    "Department of Parks & Recreation",
+    "SWINGERS CRAZY GOLF",
+    "2023-05-17",
+    5000.0
+   ],
+   [
+    571803,
+    "Office on Asian/Pacific Affairs",
+    "SQ *METRO CATERING & C",
+    "2024-11-21",
+    5000.0
+   ],
+   [
+    594400,
+    "Office on Asian/Pacific Affairs",
+    "SQ *BUN D UP",
+    "2024-09-24",
+    5000.0
+   ],
+   [
+    594788,
+    "Office on Asian/Pacific Affairs",
+    "PN RESTAURANT LLC",
+    "2024-09-24",
+    5000.0
+   ]
+  ],
+  "flags": [
+   {
+    "charge": 615646,
+    "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "vendor": "AMK WEW CC CATERING",
+    "date": "2025-04-04",
+    "amount": 148562.66,
+    "public_context": "Posted on 4 April 2025, five days before the city's Salute to Public Service event on 9 April 2025 (see the card outliers page)."
+   },
+   {
+    "charge": 612126,
+    "agency": "Office of the Secretary",
+    "vendor": "AMK WEW CC CATERING",
+    "date": "2025-12-17",
+    "amount": 23638.5,
+    "public_context": "none found"
+   },
+   {
+    "charge": 502694,
+    "agency": "Office of the Secretary",
+    "vendor": "AMK WEW CC CATERING",
+    "date": "2023-04-13",
+    "amount": 23245.04,
+    "public_context": "none found"
+   },
+   {
+    "charge": 607049,
+    "agency": "Unknown New Agency",
+    "vendor": "IN *PINKE'S E.A.T.S LL",
+    "date": "2025-08-27",
+    "amount": 20615.5,
+    "public_context": "none found"
+   },
+   {
+    "charge": 526446,
+    "agency": "Commission on Arts & Humanities",
+    "vendor": "TST* RED ROOSTER - OVE",
+    "date": "2024-01-23",
+    "amount": 11585.5,
+    "public_context": "none found"
+   }
+  ],
+  "agency_flags": [
+   {
+    "agency": "Department of Parks & Recreation",
+    "charges": 216,
+    "total": 194635.28
+   },
+   {
+    "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "charges": 12,
+    "total": 178931.27
+   },
+   {
+    "agency": "Office of the Secretary",
+    "charges": 40,
+    "total": 129148.18
+   },
+   {
+    "agency": "Homeland Security/Emergency Management",
+    "charges": 131,
+    "total": 127458.63
+   },
+   {
+    "agency": "Office of the Mayor",
+    "charges": 140,
+    "total": 109080.12
+   }
+  ],
+  "rule": {
+   "cap": "No card or appropriated money for food for employees, unless an exception applies; DCPS requires prior authorization for food and catering",
+   "why": "Public money pays for the government's work; meals and refreshments for staff are a personal expense unless a law or a narrow exception covers them. The DC Auditor applies GAO's appropriations decisions to the District.",
+   "lawful_exceedance": "Food that is part of a program for residents (youth programs, community events), meals during a declared emergency, and training or award ceremonies that meet the exceptions. OCP has pointed to an annual emergency waiver held by HSEMA.",
+   "who_approves": "The agency, with OCP for card use; the exception must be documented case by case according to the DC Auditor",
+   "public_record": "The card data shows the seller's category, not who ate or why, so a food charge cannot be tested against the exceptions from public data."
+  },
+  "audits": [
+   {
+    "source": {
+     "name": "GAO B-288266, light refreshments at conferences",
+     "date": "27 January 2003",
+     "url": "https://www.gao.gov/products/b-288266"
+    },
+    "finding": "\u201cAs a general proposition, an agency may not use appropriated funds to pay for light refreshments.\u201d"
+   },
+   {
+    "source": {
+     "name": "DC Auditor, Winter Storm Jonas spending",
+     "date": "11 January 2017",
+     "url": "https://dcauditor.org/wp-content/uploads/2023/08/Snow.Final_.Report.1.11.17.pdf"
+    },
+    "finding": "$145,193.14 for food, catering and meal cards for employees during the 2016 storm; the auditor called it improper and OCP disagreed, citing the HSEMA waiver."
+   },
+   {
+    "source": {
+     "name": "OIG 21-1-29MA(b), COVID-19 emergency procurement risk assessment",
+     "date": "23 May 2022",
+     "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%28b%29%20--%20COVID%2019%20Emergency%20Procurement%20Risk%20Assessment.pdf"
+    },
+    "finding": "The inspector general questioned $426,638 in catering bought during the COVID-19 emergency."
+   }
+  ]
+ }
+}
