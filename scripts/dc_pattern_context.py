@@ -49,6 +49,13 @@ def link(src, key):
     return f'<a href="{e(s["url"])}">{e(s["name"])}</a>'
 
 
+def veic_share():
+    """VEIC's share of DOEE order dollars, 2022-2025, from the latest vendor-share check."""
+    latest = json.loads((DOCS / 'data/detectors/latest.json').read_text())
+    res = json.loads((DOCS / 'data' / latest['folder'] / 'vendor_share.json').read_text())['result']
+    return next(f['share'] for f in res['flags'] if f['supplier'].startswith('VERMONT ENERGY'))
+
+
 def veic_numbers():
     orders = load('veic-orders.json')
     pays = load('veic-po650904-payments.json')
@@ -90,7 +97,7 @@ def veic_page():
                        desc="Vermont Energy Investment Corp runs DC's Sustainable Energy Utility: the law behind it, why it is paid in many vouchers, its limits and who has reviewed it.") + f'''
 <p class="category">DC spending · Case study</p>
 <h2>Why does one company hold most of Energy and Environment's purchase orders?</h2>
-<p>Because DC law requires one Sustainable Energy Utility, and Vermont Energy Investment Corp has run it under the same contract since 2017. Its orders in 2022–2025 total {money(n['window_total'])}, 58% of the agency's order dollars. Each order is a yearly ceiling, not a payment: the fiscal 2022 order was {money(po['pototal'])} and {money(paid)} was paid against it, in {len(n['payments'])} vouchers.</p>
+<p>Because DC law requires one Sustainable Energy Utility, and Vermont Energy Investment Corp has run it under the same contract since 2017. Its orders in 2022–2025 total {money(n['window_total'])}, {veic_share():.0%} of the agency's order dollars. Each order is a yearly ceiling, not a payment: the fiscal 2022 order was {money(po['pototal'])} and {money(paid)} was paid against it, in {len(n['payments'])} vouchers.</p>
 <h3>What does the law require?</h3>
 <p>The Clean and Affordable Energy Act of 2008 has DOEE contract with one Sustainable Energy Utility to cut energy use, add renewable energy, serve low-income buildings and create jobs, with “minimum performance benchmarks” for each ({link(s, 'code_01')}). The contract “shall be performance-based,” with “financial incentives” for beating benchmarks, “financial penalties” for missing them, and it is “revocable” if benchmarks are missed ({link(s, 'code_02')}). It is paid from an assessment on electricity use that the utility can pass on to customers ({link(s, 'code_10')}).</p>
 <h3>Why does the money show up as one order a year and many payments?</h3>

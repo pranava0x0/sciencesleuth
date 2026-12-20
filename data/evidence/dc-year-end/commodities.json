@@ -1,4 +1,6 @@
 {
+"source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+"capture": "Built by scripts/dc_year_end.py --freeze from the unfiltered purchase-order download for calendar 2022-2025 (data/raw/new/dc-all-YYYY.json, local only), downloaded 2026-12-19.",
 "rule": "First orders only (no revision suffix), fiscal years 2023-2025. Columns: final-14-day orders, final-14-day cents, other-day orders, other-day cents. Kept: the 30 largest categories by each of the first three columns. Order dates corrected on 2026-12-20 (scripts/dc_year_end_datefix.py).",
 "columns": [
 "category",

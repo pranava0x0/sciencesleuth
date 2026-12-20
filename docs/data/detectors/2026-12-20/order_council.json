@@ -17,7 +17,7 @@
  "inputs": {
   "lims": {
    "retrieved": "2026-12-20",
-   "capture": "Searched in a browser on 2026-12-20: each contract number in quotes, with document text included. Titles and figures copied from the result list; VEIC records come from the VEIC case study.",
+   "capture": "Searched in a browser on 2026-12-20: each contract number in quotes, with document text included. Titles and figures copied from the result list; VEIC records come from the VEIC case study. Reclassified on 2026-12-20 after review: three term notes relied on the date of an order's latest revision, which is not its award date.",
    "query": "order_council/lims"
   },
   "largest": {
@@ -43,7 +43,7 @@
  },
  "queries": {},
  "result": {
-  "summary": "Of 15 most-revised orders of $1 million or more, 4 have a filing for each step, 3 were approved after the work began, 4 run past the amount or term filed and 3 have no filing found.",
+  "summary": "Of 15 most-revised orders of $1 million or more, 4 have a filing for each step, 3 were approved after the work began, 1 is above the amount filed, 3 cannot be checked against the filed term because only the latest revision date is public, 1 is a grant-like number and 3 have no filing found.",
   "orders": [
    {
     "po": "PO584810-V12",
@@ -97,7 +97,7 @@
     "agency": "OCTO",
     "supplier": "SCIENCE APPLICATIONS INTERNATI",
     "contract": "CW82657",
-    "kind": "filed_amount_exceeded",
+    "kind": "term_unclear",
     "records": [
      [
       "CA23-0633",
@@ -130,7 +130,7 @@
       "Successor contract CW126113, approved"
      ]
     ],
-    "note": "Ordered 10 November 2025, after option year four ended on 26 July 2025; the successor contract has its own number."
+    "note": "The latest revision is dated 10 November 2025, after option year four ended on 26 July 2025; the successor contract has its own number. A revised order shows its revision date, so the original order may fall inside the filed term."
    },
    {
     "po": "PO652567-V10",
@@ -179,7 +179,7 @@
     "agency": "HBX",
     "supplier": "IDEACREW,INC",
     "contract": "DCHBX-2020-C-0002",
-    "kind": "filed_amount_exceeded",
+    "kind": "term_unclear",
     "records": [
      [
       "CA23-0364",
@@ -207,7 +207,7 @@
       "Modification M072, option year four, not to exceed $8,500,000, October 2023 to September 2024"
      ]
     ],
-    "note": "Ordered 27 September 2024; no filing for an option year from October 2024 was found."
+    "note": "The latest revision is dated 27 September 2024, the last week of option year four; no filing for an option year from October 2024 was found. A revised order shows its revision date, so this does not show work outside the filed term."
    },
    {
     "po": "PO601575-V7",
@@ -215,7 +215,7 @@
     "agency": "DCPL",
     "supplier": "SMOOT GILBANE III MLK A Joint Venture",
     "contract": "DCPL-2016-C-0005",
-    "kind": "filed_amount_exceeded",
+    "kind": "term_unclear",
     "records": [
      [
       "B21-0477",
@@ -233,7 +233,7 @@
       "Proposed contract filing"
      ]
     ],
-    "note": "The approved term ran through 2019; the order is dated January 2022 and no later filing names the number."
+    "note": "The approved term ran through 2019. The order is a seventh version whose latest revision is dated January 2022; a revised order shows its revision date, so the original order may fall inside the term. No later filing names the number."
    },
    {
     "po": "PO696915-V6",
@@ -342,7 +342,7 @@
       "Same contract, $9,597,662.40"
      ]
     ],
-    "note": "The order, $9,750,505.61, is $152,843.21 above the amount filed; no modification filing was found."
+    "note": "The order, $9,750,505.61, is $152,843.21 (1.6%) above the amount filed, and no modification filing was found. Whether an increase of this size needed its own filing was not checked."
    },
    {
     "po": "PO699863-V5",
@@ -431,14 +431,16 @@
   "counts": {
    "each_step": 4,
    "after_the_fact": 3,
-   "filed_amount_exceeded": 4,
+   "filed_amount_exceeded": 1,
+   "term_unclear": 3,
    "none_found": 3,
    "not_a_contract": 1
   },
   "kinds": {
    "each_step": "Each option or increase has a Council filing",
    "after_the_fact": "The Council approved the contract or its changes after the work began",
-   "filed_amount_exceeded": "A filing exists, but the order is larger than the amount filed or later than the term filed",
+   "filed_amount_exceeded": "A filing exists, but the order is larger than the amount filed",
+   "term_unclear": "The order file shows only the latest revision date, which falls near or after the end of the filed term, so whether work ran past the term cannot be told",
    "none_found": "No Council filing names the contract number",
    "not_a_contract": "The number looks like a grant or provider agreement"
   },
@@ -465,109 +467,6 @@
     "kind": "none_found",
     "records": [],
     "note": "No filing names this number; see the Fort Myer case study."
-   },
-   {
-    "po": "PO717492-V10",
-    "amount": 1422466.73,
-    "agency": "OCTO",
-    "supplier": "SCIENCE APPLICATIONS INTERNATI",
-    "contract": "CW82657",
-    "kind": "filed_amount_exceeded",
-    "records": [
-     [
-      "CA23-0633",
-      "2020-07-15",
-      "Base contract, not to exceed $13,000,000"
-     ],
-     [
-      "CA24-0144",
-      "2021-06-02",
-      "Option year one, July 2021 to July 2022"
-     ],
-     [
-      "CA24-0586",
-      "2022-06-28",
-      "Option year two"
-     ],
-     [
-      "CA25-0245",
-      "2023-06-05",
-      "Option year three"
-     ],
-     [
-      "CA25-0811",
-      "2024-06-07",
-      "Option year four, 27 July 2024 to 26 July 2025"
-     ],
-     [
-      "CA26-0281",
-      "2025-06-24",
-      "Successor contract CW126113, approved"
-     ]
-    ],
-    "note": "Ordered 10 November 2025, after option year four ended on 26 July 2025; the successor contract has its own number."
-   },
-   {
-    "po": "PO701471-V10",
-    "amount": 1190000.0,
-    "agency": "HBX",
-    "supplier": "IDEACREW,INC",
-    "contract": "DCHBX-2020-C-0002",
-    "kind": "filed_amount_exceeded",
-    "records": [
-     [
-      "CA23-0364",
-      "2019-12-13",
-      "Base year, not to exceed $7,000,000"
-     ],
-     [
-      "CA23-0623",
-      "2020-07-08",
-      "Option year one"
-     ],
-     [
-      "CA24-0177",
-      "2021-06-28",
-      "Option period October 2021 to September 2022, maximum $10,800,000"
-     ],
-     [
-      "CA24-0551",
-      "2022-06-10",
-      "Option year three"
-     ],
-     [
-      "CA25-0258",
-      "2023-06-12",
-      "Modification M072, option year four, not to exceed $8,500,000, October 2023 to September 2024"
-     ]
-    ],
-    "note": "Ordered 27 September 2024; no filing for an option year from October 2024 was found."
-   },
-   {
-    "po": "PO601575-V7",
-    "amount": 95977183.76,
-    "agency": "DCPL",
-    "supplier": "SMOOT GILBANE III MLK A Joint Venture",
-    "contract": "DCPL-2016-C-0005",
-    "kind": "filed_amount_exceeded",
-    "records": [
-     [
-      "B21-0477",
-      "2015-11-09",
-      "Emergency act approving the multiyear MLK Library construction-manager contract through 31 December 2019"
-     ],
-     [
-      "PR21-0420",
-      "2015-11-09",
-      "Emergency declaration"
-     ],
-     [
-      "CA22-0157",
-      "2017-06-02",
-      "Proposed contract filing"
-     ]
-    ],
-    "note": "The approved term ran through 2019; the order is dated January 2022 and no later filing names the number."
    },
    {
     "po": "PO606632-V8",
@@ -603,7 +502,7 @@
       "Same contract, $9,597,662.40"
      ]
     ],
-    "note": "The order, $9,750,505.61, is $152,843.21 above the amount filed; no modification filing was found."
+    "note": "The order, $9,750,505.61, is $152,843.21 (1.6%) above the amount filed, and no modification filing was found. Whether an increase of this size needed its own filing was not checked."
    },
    {
     "po": "PO654343-V5",

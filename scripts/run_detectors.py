@@ -23,7 +23,9 @@ def inputs(mod):
     """Frozen files for a detector: its own folder, plus any files it borrows from other detectors."""
     data = {f.stem: json.loads(f.read_text()) for f in sorted((EVIDENCE / mod.NAME).glob('*.json'))}
     for key, (other, qname) in getattr(mod, 'INPUTS', {}).items():
-        data[key] = json.loads((EVIDENCE / other / f'{qname}.json').read_text())
+        f = EVIDENCE / other / f'{qname}.json'
+        if f.exists():   # a borrowed file that only a later --fetch writes may be missing
+            data[key] = json.loads(f.read_text())
     for key, rel in getattr(mod, 'STATIC', {}).items():
         data[key] = json.loads((ROOT / rel).read_text())
     return data
@@ -46,7 +48,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--fetch', action='store_true', help='refresh inputs from the live layers before analyzing')
     ap.add_argument('--only', nargs='*', help='detector names to run')
-    ap.add_argument('--date', help='run date for the output folder (default today)')
+    ap.add_argument('--date', help='run date for the output folder (default: today with --fetch, else the latest run)')
     ap.add_argument('--list', action='store_true', help='list detectors and thresholds, then stop')
     a = ap.parse_args(argv)
     mods = [m for m in ALL if not a.only or m.NAME in a.only]
@@ -54,7 +56,13 @@ def main(argv=None):
         for m in mods:
             print(f'{m.NAME}: {m.QUESTION}\n  {json.dumps(m.PARAMS)}')
         return 0
-    run_date = a.date or date.today().isoformat()
+    latest = OUT / 'latest.json'
+    if a.date:
+        run_date = a.date
+    elif not a.fetch and latest.exists():   # a rerun on frozen inputs rebuilds the last run instead of starting a new dated folder
+        run_date = json.loads(latest.read_text())['run_date']
+    else:
+        run_date = date.today().isoformat()
     folder = OUT / run_date
     folder.mkdir(parents=True, exist_ok=True)
     index = []
