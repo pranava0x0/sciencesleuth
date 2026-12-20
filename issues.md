@@ -79,3 +79,10 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - Universities follow their own purchasing manuals; the check reads only the state agency manual.
 - The 2022 and 2024 amendments to Va. Code 2.2-4303 were not retrieved. Manual page numbers were read with a PDF library outside the standard-library pipeline.
 - Round-number controls at $5,000 (1.7 times) and $25,000 (1.4 times) are unexplained; the pile-up could partly be vendors pricing just under $10,000. The Veterans Services and Norfolk State examples have no documents explaining the amounts.
+
+## Washington contracts check (20 Dec 2026)
+
+- Procurement-type text has dozens of spellings across the four files. FY2022 does not separate sole-source-exempt from sole source and has no amendment column, so agency shares are not strictly comparable across years.
+- Contract amounts are agency-typed, sometimes a total and sometimes the added amount, so amendment increases are questions only.
+- The Sole Source Contracts Database needs a login and the public posting list is not published as a file, so no filing or justification was checked. A records request to the department is the next step.
+- The start date of the wording that sole-source contracts at or below the direct-buy limit need not be filed is not established. The statute has no dollar exemption.
