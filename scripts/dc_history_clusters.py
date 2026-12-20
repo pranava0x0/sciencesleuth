@@ -7,6 +7,10 @@ from datetime import datetime
 from decimal import Decimal
 from zoneinfo import ZoneInfo
 from dc_history_acquire import ROOT,RAW,write,now
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from dc_dates import order_day  # noqa: E402  (order timestamps carry the Eastern offset twice)
 
 def money(s):return Decimal(str(s or '0').replace('$','').replace(',','').replace('(','-').replace(')','').strip())
 def norm(s):return re.sub(r'\s+',' ',(s or '').strip()).upper()
@@ -23,7 +27,7 @@ def main():
  days=collections.defaultdict(list)
  for po,r in pos.items():
   if po in inconsistent or r['AGENCYCODE']=='FK0' or not 0<Decimal(str(r['POTOTAL']))<=10000 or (r.get('STATUS') or '').lower() in ['cancelled','canceled']:continue
-  day=datetime.fromtimestamp(r['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).date().isoformat();days[(norm(r['SUPPLIER']),r['AGENCYCODE'],day)].append(r)
+  day=order_day(r['ORDEREDDATE']);days[(norm(r['SUPPLIER']),r['AGENCYCODE'],day)].append(r)
  groups={}
  for (vendor,agency,day),a in days.items():
   for field in ['REQUISTIONNUMBER','POTITLE']:

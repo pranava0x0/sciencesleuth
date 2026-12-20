@@ -28,6 +28,7 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from dc_dates import order_time
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = Path(os.environ.get('SLEUTH_RAW', ROOT / 'data/raw/new'))
@@ -94,7 +95,7 @@ def load_orders():
     out = []
     for r in versions.values():
         if r['POTOTAL'] > 0 and r['STATUS'].lower() not in ('cancelled', 'canceled') and r['ORDEREDDATE']:
-            d = datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ)
+            d = order_time(r['ORDEREDDATE'])   # corrected local time (scripts/dc_dates.py)
             r = dict(r, d=d, fy=d.year + (d.month >= 10), final14=d.month == 9 and d.day >= 17,
                      revision=bool(re.search(r'-V\d+$', r['PONUMBER'])), agency=agency_key(r))
             out.append(r)
@@ -399,7 +400,7 @@ def analyze():
             'Legitimate reasons for year-end orders include spending authority that must be committed by 30 September, grant deadlines, budget release timing, and (for DC Public Schools) the start of the school year in August.',
             'The contract field is typed by hand. “No contract number” here means the field holds no digit, for example blank, N/A, none or PO ONLY.',
             'Only three agencies were checked against payment records, and only first orders. They were chosen because they rank highest, so their gaps are not a sample of all agencies. The other agencies in the ranking were not checked.',
-            'Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date (about 5% of orders). A rerun on 20 December 2026 with the dates moved back left the ranking of the three leading agencies unchanged and moved none of their shares by more than 0.2 points; the 77.5% and 54.8% revision shares became 77.6% and 54.7%.',
+            'Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late and an evening order shows the next day’s date. Each timestamp is moved back by the offset once more (scripts/dc_dates.py). The frozen inputs were corrected on 20 December 2026 from orders read again from the layer: 125 orders moved to an earlier month or out of the final 14 days. In the payment sample, 143 order dates moved back one day; three DGS orders that moved from 17 to 16 September left the sample, and three DGS comparison orders were dropped to keep the groups equal (scripts/dc_year_end_datefix.py).',
         ],
         next_records=[
             'For PO713764: the receiving record or delivery date for the Hetra mobile lifts, and whether PO721366 replaced it',
