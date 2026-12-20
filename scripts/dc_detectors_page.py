@@ -110,7 +110,7 @@ def sections(r):
     res = i['result']
     rows = [[ag(f['agency']), sel(f['vendor']), long_date(f['date']), f"{f['copies']} × ${f['amount']:,.2f}"] for f in res['flags']]
     out.append(f'''<h3 id="identical">Which agencies were charged the same amount several times by one seller on one day?</h3>
-<p>Hotels, mostly. Of {len(res['flags']) + res['lodging_groups']} groups of five or more identical charges of $2,000 or more, {res['lodging_groups']} are hotel rooms at one nightly rate, all but one on the Tenant Advocate's cards. The other {len(res['flags'])} include DCPS charges from EdConnective: eight for exactly $2,500 on 14 August 2023 and six more on 13 September 2023.</p>
+<p>Hotels, mostly. Of {len(res['flags']) + res['lodging_groups']} groups of five or more identical charges of $2,000 or more, {res['lodging_groups']} are hotel rooms at one nightly rate, all but one on the Tenant Advocate's cards. The largest, 25 charges on 23 September 2024, came three days after a gas explosion at 1433 Columbia Road; the agency told the Council it housed 200 displaced tenants after it (<a href="dc-case-studies.html#tenant-advocate">case study</a>). The other {len(res['flags'])} include DCPS charges from EdConnective: eight for exactly $2,500 on 14 August 2023 and six more on 13 September 2023.</p>
 {table(['Agency', 'Seller', 'Date', 'Charges'], rows)}
 {method(i, 'Groups charges of $2,000 or more by agency, seller, transaction date and amount, and keeps groups of five or more. Exact repeats can be one fee per person, such as a training seat, rather than a duplicate.')}''')
     m = r['card_merchant_categories']
@@ -156,7 +156,7 @@ def sections(r):
     res = vs['result']
     rows = [[ag(f['agency']), sel(f['supplier']), money(f['total']), f"{f['share']:.0%}"] for f in res['flags']]
     out.append(f'''<h3 id="vendor-share">Which suppliers hold the largest share of an agency's purchase orders?</h3>
-<p>In {len(res['flags'])} agencies, one supplier holds a quarter or more of 2022–2025 order dollars. Most are single large programs, such as the DC Arena order at the economic development office and the energy efficiency program at Energy and Environment.</p>
+<p>In {len(res['flags'])} agencies, one supplier holds a quarter or more of 2022–2025 order dollars. Most are single large programs, such as the DC Arena order at the economic development office and the energy efficiency program at Energy and Environment. Vermont Energy Investment Corp runs the Sustainable Energy Utility that DC law requires, under one cost-reimbursement contract with one order a year; in fiscal 2022 it was paid $31.6m against a $57.7m order (<a href="dc-veic.html">case study</a>).</p>
 {table(['Agency', 'Supplier', 'Orders 2022–2025', 'Share of agency'], rows)}
 {method(vs, 'Sums orders by agency and supplier, keeps pairs of $75 million or more, and divides by the agency total for the same years. A large share shows where one company matters most to an agency; it is not a sign of a problem by itself.')}''')
     return '\n'.join(out)
