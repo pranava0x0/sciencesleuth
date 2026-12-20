@@ -1,0 +1,217 @@
+{
+ "name": "order_revisions",
+ "category": "Orders that grow after award",
+ "question": "Which large purchase orders were revised many times?",
+ "run_date": "2026-12-20",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "large": 1000000,
+  "many": 5,
+  "top": 10
+ },
+ "inputs": {
+  "by_band": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host. Rerun with --fetch to refresh.",
+   "query": "order_revisions/by_band"
+  },
+  "largest": {
+   "retrieved": "2026-12-19",
+   "capture": "Two reads in a browser on 2026-12-19 (ten or more revisions; the ten largest with five to nine revisions), transcribed. Rerun with --fetch to refresh.",
+   "query": "order_revisions/largest"
+  }
+ },
+ "queries": {
+  "by_band": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0&returnGeometry=false&groupByFieldsForStatistics=CASE+WHEN+PONUMBER+LIKE+%27%25-V1_%27+THEN+%27v10plus%27+WHEN+PONUMBER+LIKE+%27%25-V5%27+OR+PONUMBER+LIKE+%27%25-V6%27+OR+PONUMBER+LIKE+%27%25-V7%27+OR+PONUMBER+LIKE+%27%25-V8%27+OR+PONUMBER+LIKE+%27%25-V9%27+THEN+%27v5to9%27+WHEN+PONUMBER+LIKE+%27%25-V2%27+OR+PONUMBER+LIKE+%27%25-V3%27+OR+PONUMBER+LIKE+%27%25-V4%27+THEN+%27v2to4%27+ELSE+%27v1%27+END%2CCASE+WHEN+POTOTAL+%3E%3D+1000000+THEN+%271m%27+ELSE+%27lt1m%27+END&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D",
+  "largest_v10": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0+AND+PONUMBER+LIKE+%27%25-V1_%27+AND+POTOTAL+%3E%3D+1000000&returnGeometry=false&outFields=PONUMBER%2CPOTOTAL%2CORDEREDDATE%2CAGENCY_ACRONYM%2CSUPPLIER%2CCONTRACTNUMBER&orderByFields=POTOTAL+DESC",
+  "largest_v5to9": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0+AND+POTOTAL+%3E%3D+1000000+AND+%28PONUMBER+LIKE+%27%25-V5%27+OR+PONUMBER+LIKE+%27%25-V6%27+OR+PONUMBER+LIKE+%27%25-V7%27+OR+PONUMBER+LIKE+%27%25-V8%27+OR+PONUMBER+LIKE+%27%25-V9%27%29&returnGeometry=false&outFields=PONUMBER%2CPOTOTAL%2CORDEREDDATE%2CAGENCY_ACRONYM%2CSUPPLIER%2CCONTRACTNUMBER&orderByFields=POTOTAL+DESC&resultRecordCount=10"
+ },
+ "result": {
+  "summary": "78 of 2,134 orders of $1,000,000 or more (3.7%) have 5 or more versions, against 1.5% of smaller orders.",
+  "large": {
+   "orders": 2134,
+   "heavily_revised": 78,
+   "heavily_revised_total": 514721135.87,
+   "share": 0.0366
+  },
+  "small": {
+   "orders": 73187,
+   "heavily_revised": 1086,
+   "heavily_revised_total": 165429408.61,
+   "share": 0.0148
+  },
+  "bands": [
+   {
+    "revisions": "v10plus",
+    "size": "lt1m",
+    "n": 25,
+    "t": 4407642.39
+   },
+   {
+    "revisions": "v5to9",
+    "size": "lt1m",
+    "n": 1061,
+    "t": 161021766.22
+   },
+   {
+    "revisions": "v1",
+    "size": "1m",
+    "n": 1155,
+    "t": 5988677873.06
+   },
+   {
+    "revisions": "v2to4",
+    "size": "lt1m",
+    "n": 17482,
+    "t": 2162025926.08
+   },
+   {
+    "revisions": "v10plus",
+    "size": "1m",
+    "n": 5,
+    "t": 107009594.6
+   },
+   {
+    "revisions": "v1",
+    "size": "lt1m",
+    "n": 54619,
+    "t": 4069243444.88
+   },
+   {
+    "revisions": "v2to4",
+    "size": "1m",
+    "n": 901,
+    "t": 4687198445.41
+   },
+   {
+    "revisions": "v5to9",
+    "size": "1m",
+    "n": 73,
+    "t": 407711541.27
+   }
+  ],
+  "flags": [
+   {
+    "order": "PO584810-V12",
+    "versions": 12,
+    "total": 101544352.32,
+    "agency": "DDOT",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "contract": "DCKA-2018-C-0006"
+   },
+   {
+    "order": "PO601575-V7",
+    "versions": 7,
+    "total": 95977183.76,
+    "agency": "DCPL",
+    "supplier": "SMOOT GILBANE III MLK A Joint Venture",
+    "contract": "DCPL-2016-C-0005"
+   },
+   {
+    "order": "PO696915-V6",
+    "versions": 6,
+    "total": 34363901.0,
+    "agency": "DOEE",
+    "supplier": "VERMONT ENERGY INVESTMENT CORP",
+    "contract": "DCOEE-2016-C-0002"
+   },
+   {
+    "order": "PO655453-V6",
+    "versions": 6,
+    "total": 30477997.62,
+    "agency": "DHS",
+    "supplier": "GREATER WASHINGTON URBAN LEAGUE",
+    "contract": "JA-FSA-PR-001-21/22"
+   },
+   {
+    "order": "PO606632-V8",
+    "versions": 8,
+    "total": 21913205.14,
+    "agency": "DDOT",
+    "supplier": "ARCHER WESTERN CONSTRUCTION LLC",
+    "contract": "DCKA-2017-C-0755"
+   },
+   {
+    "order": "PO694813-V5",
+    "versions": 5,
+    "total": 12470486.36,
+    "agency": "OUC",
+    "supplier": "CHIARAMONTE CONSTRUCTION COMP",
+    "contract": "DCAM-22-CS-RFP-0026"
+   },
+   {
+    "order": "PO643689-V5",
+    "versions": 5,
+    "total": 10428319.55,
+    "agency": "DGS",
+    "supplier": "FORT MYER CONSTRUCTION CORP",
+    "contract": "DCAM-21-CS-IFB-0001"
+   },
+   {
+    "order": "PO690000-V5",
+    "versions": 5,
+    "total": 9750505.61,
+    "agency": "DDOT",
+    "supplier": "CAPITOL PAVING OF DC INC",
+    "contract": "DCKA-2022-C-0069"
+   },
+   {
+    "order": "PO699863-V5",
+    "versions": 5,
+    "total": 9086440.0,
+    "agency": "CFSA",
+    "supplier": "MICROSOFT CORPORATION",
+    "contract": "DCRL-2023-F-0071"
+   },
+   {
+    "order": "PO654343-V5",
+    "versions": 5,
+    "total": 8577524.58,
+    "agency": "DOES",
+    "supplier": "CAPITOL BRIDGE LLC",
+    "contract": "CW84178"
+   },
+   {
+    "order": "PO726085-V6",
+    "versions": 6,
+    "total": 6991021.74,
+    "agency": "DMV",
+    "supplier": "Modaxo Traffic Management USA Inc.",
+    "contract": "CW125486"
+   },
+   {
+    "order": "PO651788-V10",
+    "versions": 10,
+    "total": 1642274.85,
+    "agency": "HBX",
+    "supplier": "IDEACREW,INC",
+    "contract": "DCHBX-2020-C-0002"
+   },
+   {
+    "order": "PO717492-V10",
+    "versions": 10,
+    "total": 1422466.73,
+    "agency": "OCTO",
+    "supplier": "SCIENCE APPLICATIONS INTERNATI",
+    "contract": "CW82657"
+   },
+   {
+    "order": "PO652567-V10",
+    "versions": 10,
+    "total": 1210500.7,
+    "agency": "OCTO",
+    "supplier": "SCIENCE APPLICATIONS INTERNATI",
+    "contract": "CW82657"
+   },
+   {
+    "order": "PO701471-V10",
+    "versions": 10,
+    "total": 1190000.0,
+    "agency": "HBX",
+    "supplier": "IDEACREW,INC",
+    "contract": "DCHBX-2020-C-0002"
+   }
+  ]
+ }
+}
