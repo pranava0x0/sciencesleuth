@@ -77,7 +77,11 @@ def main(argv=None):
         kept = [d for d in json.loads(old.read_text())['detectors'] if d['name'] not in {i['name'] for i in index}]
         index = sorted(kept + index, key=lambda d: [m.NAME for m in ALL].index(d['name']))
     (folder / 'index.json').write_text(json.dumps({'run_date': run_date, 'detectors': index}, indent=1) + '\n')
-    (OUT / 'latest.json').write_text(json.dumps({'run_date': run_date, 'folder': f'detectors/{run_date}/'}, indent=1) + '\n')
+    missing = [m.NAME for m in ALL if m.NAME not in {d['name'] for d in index}]
+    if missing:   # a partial run on a new date must not replace the complete run the page builds from
+        print(f"latest.json not updated: {run_date} lacks {', '.join(missing)}")
+    else:
+        (OUT / 'latest.json').write_text(json.dumps({'run_date': run_date, 'folder': f'detectors/{run_date}/'}, indent=1) + '\n')
     return 0
 
 
