@@ -34,9 +34,24 @@ research scripts and data, not another deployment.
    Pan-STARRS images do not exclude a close, faint eclipsing companion. The
    frozen recovery test failed at separations of one arcsecond and below.
    No Kepler-to-g/r color conversion or planet confirmation is justified.
-6. Review the completed shredded-paper benchmark scores. The sanitized replica
-   recovered 27/38 adjacent joins; the full development page recovered 23/26;
-   the missing-piece sensitivity recovered 19/22 testable original joins.
+6. Review the completed shredded-paper benchmark scores (Louisiana State
+   University DocDataset, three physically shredded pages). Two different
+   solvers were run and must not be mixed.
+   - Our own edge solver (`scripts/shred_blind_edges.py`): 19/26 adjacent joins
+     on the development page, where the best of eight settings was chosen with
+     the answers visible, then 10/93 on the two held-out pages with that
+     setting frozen (4/55 and 6/38). The earlier texture solver got 4/93 and
+     raw edge matching 3/93. A random order gets about 1 join per page. This
+     is the only held-out result. Rerun on 20 December 2026 from a fresh
+     download of the dataset: same counts.
+   - The published solver by Liang and Li (2019), ported and run here: 27/38
+     on the third page (sanitized replica), 23/26 on the development page, and
+     19/22 testable joins with two strips removed from that same page. These
+     are not our method and not a held-out test: the settings differ per page
+     and are the ones the authors report for these same three pages in their
+     README. The second page's run was interrupted and has no score. The
+     score files stayed under `data/raw` and are not in this checkout, so
+     these three numbers were not rechecked.
    These are benchmark results, not a newly reconstructed historical document.
    Preserve terminal-stage scoring rather than selecting a better earlier stage.
 

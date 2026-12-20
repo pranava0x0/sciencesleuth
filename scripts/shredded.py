@@ -103,6 +103,23 @@ def experiment():
     order=sorted(range(len(regs)),key=lambda i:regs[i]['x'])
     successor=dict(zip(order[:-1],order[1:]));chosen=np.argmin(costs,axis=1)
     baseline=sum(chosen[i]==j for i,j in successor.items())
+    # Review check, 20 December 2026. Where the true neighbour ranks among the 27
+    # choices shows whether 0/27 is chance or a systematic fault, and repeating
+    # the same cost with the three compared columns moved inward shows how much
+    # the outermost pixels matter. These reruns were made with the answer known;
+    # they describe the baseline's fragility and are not better scores.
+    true_ranks=sorted(int(np.where(np.argsort(costs[i])==j)[0][0])+1 for i,j in successor.items())
+    def inset_correct(inset):
+        c=np.full((len(ink),len(ink)),np.inf)
+        for i,a in enumerate(ink):
+            w=a.shape[1];right=ndimage.gaussian_filter1d(a[150:950,w-inset-3:w-inset].mean(axis=1),.7);right-=np.median(right);right/=max(np.linalg.norm(right),1e-9)
+            for j,b in enumerate(ink):
+                if i==j:continue
+                left=ndimage.gaussian_filter1d(b[150:950,inset:inset+3].mean(axis=1),.7);left-=np.median(left);left/=max(np.linalg.norm(left),1e-9)
+                c[i,j]=min(float(np.mean((right[6:-6]-np.roll(left,dy)[6:-6])**2)) for dy in range(-5,6))
+        pick=np.argmin(c,axis=1);return int(sum(pick[i]==j for i,j in successor.items()))
+    inset_check={str(k):inset_correct(k) for k in (0,1,2,3)}
+    assert inset_check['0']==int(baseline)
     # Withhold three actual fragments after registration, leaving visible gaps.
     withheld=[5,12,28]
     missing=canvas.copy()
@@ -128,7 +145,7 @@ def experiment():
     preview=Image.new('RGB',(sum(a.width for a in scans),max(a.height for a in scans)),'white');x=0
     for a in scans:preview.paste(a,(x,0));x+=a.width
     preview.save(OUT/'assets/shreds-scans.jpg',quality=90)
-    result=dict(source='https://github.com/RazvanRanca/UnShredder',scanned_strips=30,scored_strips=len(regs),registration_assistance='Known original supplies orientation, scale and vertical alignment. Edge matching uses only registered strip pixels; original x positions define scoring order. This is not blind page recovery.',excluded_ids=[r['id'] for r in json.loads((RAW/'shred-registration.json').read_text()) if r['score']<.4],correct_best_neighbors=int(baseline),total_testable_neighbors=len(successor),withheld_ids=withheld,erased_reference_ink_pixels=erased_ink,total_reference_ink_pixels=total_ink,erased_ink_percent=100*erased_ink/total_ink,example=dict(left_id=regs[i]['id'],true_right_id=regs[j]['id'],false_right_id=regs[alternative]['id']),registration=regs,input_sha256={name:hashlib.sha256((RAW/name).read_bytes()).hexdigest() for name in ['unshred-original.png','unshred-scanned.jpg','unshred-scanned1.jpg']},limits='One public benchmark page, not recovered criminal evidence. Threshold .4 is a registration selection, not calibrated confidence. The baseline failed on all tested neighbors. Cropping, residual skew and lost edge pixels can contribute; this does not evaluate the source author’s algorithm. No text has been invented to fill gaps.')
+    result=dict(source='https://github.com/RazvanRanca/UnShredder',scanned_strips=30,scored_strips=len(regs),registration_assistance='Known original supplies orientation, scale and vertical alignment. Edge matching uses only registered strip pixels; original x positions define scoring order. This is not blind page recovery.',excluded_ids=[r['id'] for r in json.loads((RAW/'shred-registration.json').read_text()) if r['score']<.4],correct_best_neighbors=int(baseline),total_testable_neighbors=len(successor),chance_expected_correct=len(successor)/(len(regs)-1),true_neighbor_median_rank=float(np.median(true_ranks)),posthoc_edge_inset_check=dict(note='Correct neighbours when the three compared columns start this many pixels inside each cut edge. Rerun after the result was known; not a replacement score.',correct_by_inset_pixels=inset_check),withheld_ids=withheld,erased_reference_ink_pixels=erased_ink,total_reference_ink_pixels=total_ink,erased_ink_percent=100*erased_ink/total_ink,example=dict(left_id=regs[i]['id'],true_right_id=regs[j]['id'],false_right_id=regs[alternative]['id']),registration=regs,input_sha256={name:hashlib.sha256((RAW/name).read_bytes()).hexdigest() for name in ['unshred-original.png','unshred-scanned.jpg','unshred-scanned1.jpg']},limits='One public benchmark page, not recovered criminal evidence. Threshold .4 is a registration selection, not calibrated confidence. The baseline failed on all tested neighbors, and ranked the expected neighbor worse than a random pick would on average, which points to the compared edge columns holding little page content. The expected order comes from this registration, not from an answer key supplied with the scans. Cropping, residual skew and lost edge pixels can contribute; this does not evaluate the source author’s algorithm. No text has been invented to fill gaps.')
     (OUT/'data/shredded.json').write_text(json.dumps(result,indent=2)+'\n')
     print({k:v for k,v in result.items() if not isinstance(v,(dict,list))})
 
