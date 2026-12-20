@@ -22,7 +22,7 @@
   },
   "largest": {
    "retrieved": "2026-12-19",
-   "capture": "Two reads in a browser on 2026-12-19 (ten or more revisions; the ten largest with five to nine revisions), transcribed. Rerun with --fetch to refresh.",
+   "capture": "Two reads in a browser on 2026-12-19 (ten or more revisions; the ten largest with five to nine revisions), transcribed. Rerun with --fetch to refresh. Order dates corrected on 2026-12-20: the date window now runs from 05:00 to 05:00 on the layer's published clock, which is local midnight (scripts/dc_dates.py). The layer has no orders published between 00:00 and 05:00 on 1 January 2022 or 1 January 2026 (checked in a browser on 2026-12-20), so these rows are the same under the corrected window.",
    "query": "order_revisions/largest"
   },
   "caps": {

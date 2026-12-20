@@ -24,6 +24,7 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from dc_dates import order_day
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = Path(os.environ.get('SLEUTH_RAW', ROOT / 'data/raw/new'))
@@ -52,13 +53,13 @@ def money(x, places=2):
 
 
 def day(r):
+    """Corrected order date: the layer's timestamps carry the Eastern offset twice (scripts/dc_dates.py)."""
+    return order_day(r['ORDEREDDATE'])
+
+
+def published_day(r):
+    """Order date as the layer publishes it, read in New York time. Used only to count rows the correction moves."""
     return datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ).strftime('%Y-%m-%d')
-
-
-def shifted_day(r):
-    """Order date if the published timestamp carries the Eastern offset twice (see the limitations). Used only to count affected rows."""
-    shown = datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ)
-    return shown.replace(tzinfo=ZoneInfo('UTC')).astimezone(TZ).strftime('%Y-%m-%d')
 
 
 def contract_key(s):
@@ -241,7 +242,7 @@ def analyze():
             'An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.',
             'The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract. The Council must also approve multiyear contracts and option years that pass the line.',
             'The count just above $1 million is not a like-for-like baseline. Round ceilings attract amounts, and a contract above the line can be funded through several smaller orders.',
-            f'Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date ({sum(day(r) != shifted_day(r) for r in near)} of the {len(near)} orders here).',
+            f'Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late. Each timestamp is moved back by the offset once more, which puts the busiest hours at 8 a.m. to 5 p.m. The correction moves {sum(day(r) != published_day(r) for r in near)} of the {len(near)} orders here to the previous day.',
             'The contract field in purchase-order records is typed by hand. It includes entries such as “TBD” and misspelled numbers.',
             'The Council search is a text search of titles and filed documents. A missing match can mean the filing used another number or scanned text that the search cannot read.',
             'This is the current snapshot of the purchase-order file. A revised order can show its revision date and amount instead of the original.',

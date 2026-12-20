@@ -23,6 +23,7 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from dc_dates import order_day
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = Path(os.environ.get('SLEUTH_RAW', ROOT / 'data/raw/new'))
@@ -53,13 +54,13 @@ def money(x, places=2):
 
 
 def day(r):
+    """Corrected order date: the layer's timestamps carry the Eastern offset twice (scripts/dc_dates.py)."""
+    return order_day(r['ORDEREDDATE'])
+
+
+def published_day(r):
+    """Order date as the layer publishes it, read in New York time. Used only to count rows the correction moves."""
     return datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ).strftime('%Y-%m-%d')
-
-
-def shifted_day(r):
-    """Order date if the published timestamp carries the Eastern offset twice (see the limitations). Used only to count affected rows."""
-    shown = datetime.fromtimestamp(r['ORDEREDDATE'] / 1000, TZ)
-    return shown.replace(tzinfo=ZoneInfo('UTC')).astimezone(TZ).strftime('%Y-%m-%d')
 
 
 def base_po(p):
@@ -263,7 +264,7 @@ def analyze():
             'An order that cites a contract number may be a release under a contract or schedule that was competed earlier. The contract field is typed by hand, so we did not check each number against the contract record.',
             'The law counts one procurement requirement, not one order. Two orders for different needs can each be a valid small purchase. The records show amounts, dates and titles, not the requirement behind them.',
             'Orders are the current snapshot of the purchase-order file. A revised order (a PO number ending in a version such as -V2) shows its latest amount and date.',
-            f'Order dates are converted from the layer’s timestamps as published. Hour-of-day and weekday patterns indicate the timestamps run four or five hours late, so an order placed in the evening can show the next day’s date ({sum(day(r) != shifted_day(r) for r in near)} of the {len(near)} orders here; neither example pair is affected).',
+            f'Order dates are corrected for a fault in the layer: its timestamps carry the Eastern time offset twice, so as published they run four or five hours late. Each timestamp is moved back by the offset once more, which puts the busiest hours at 8 a.m. to 5 p.m. The correction moves {sum(day(r) != published_day(r) for r in near)} of the {len(near)} orders here to the previous day; neither example pair is affected.',
             'Payment totals come from the city public payment search by order number and may lag. Purchases paid for with grants or by other agencies may follow other rules.',
         ],
         next_records=[

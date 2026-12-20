@@ -42,14 +42,14 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 - Not checked: quotations, sole-source findings, requisitions, and the other four repeat groups beyond payments.
 
 ## Year-end order timing, 2026-12-19
-- Revised orders carry their revision date, and 77.5% of final-14-day dollars are revisions. Any "placed at year end" count must use first orders. The citywide September dollar shares (13.9%, 15.8%, 14.9%) mix both.
+- Revised orders carry their revision date, and 77.6% of final-14-day dollars are revisions (77.5% before the order-date correction of 2026-12-20). Any "placed at year end" count must use first orders. The citywide September dollar shares (13.9%, 15.8%, 14.9%) mix both.
 - Fire and EMS, General Services and the Chief Technology Officer tie within 0.2 points and none is steady across years. Do not describe any agency as a consistent year-end buyer.
-- 31 of 326 General Services year-end orders have no payment under their own number, against 6 of 326 other orders. A lead that needs receiving records, not a finding.
+- 31 of 323 General Services year-end orders have no payment under their own number, against 6 of 323 other orders (326 and 326 before the order-date correction). A lead that needs receiving records, not a finding.
 - Fire and EMS PO713764 ("URGENT FY24 YEAR END", $84,408) has no payment; the same amount was paid under PO721366 on 20 February 2025. Whether one replaced the other is unknown. Delivery dates are not public.
 
 ## Independent review, 2026-12-20
 Every investigation was rechecked; card and purchase-order figures were rerun by code against the live city layers for the first time. Open items:
-- Order dates: the purchase-order layer's timestamps appear to run four or five hours late, so about 5% of orders show the next day's date. Published effect is small (year-end revision share 77.5% to 77.6%; agency ranking unchanged). Three pages carry a limitation line. Fix once in a shared date helper, then re-freeze every order page and detector.
+- Order dates: FIXED 2026-12-20. The layer's timestamps carry the Eastern offset twice (four or five hours late). scripts/dc_dates.py corrects them; the $100,000, $1 million, year-end, card-limit and case-study pages and the order detectors use it, and order queries now start and end at 05:00 on the published clock (local midnight). No orders fall in the early hours of 1 January 2022 to 2026, so detector inputs and population counts are unchanged. Year-end inputs were corrected from 125 boundary orders and 461 early-hour focus orders read again from the layer (data/evidence/dc-year-end/date-fix.json). Not regenerated, because their raw downloads are not in the repository: the four-year screen, the exclusion screen, the same-day history clusters and the purchases page. Their scripts now use the helper; rerun them from the raw downloads before relying on their dates.
 - SAMU First Response: the city's contract list has 38 contracts. CW119312 is a one-month $677,000 contract, not a $6.3m one. CW113915 ($5,956,700.52, February 2024 to January 2025) is cited by no order and has no Council record found; whether it was used is unknown.
 - $1 million check should be rebuilt on contracts (amount and period from the contract list, summed per vendor per 12 months). The order's contract field is unreliable.
 - ABC Technical Solution: the 25 October 2023 same-day group (nine charges, $28,783) was followed by three refunds totalling $11,236.56 within 14 days. Same-day groups should net refunds before counting.

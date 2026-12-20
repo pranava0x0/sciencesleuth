@@ -12,17 +12,17 @@
  "inputs": {
   "top_pairs": {
    "retrieved": "2026-12-19",
-   "capture": "Read in a browser on 2026-12-19 and transcribed. Agency and supplier pairs with $75 million or more in orders, 2022-2025.",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Agency and supplier pairs with $75 million or more in orders, 2022-2025. Order dates corrected on 2026-12-20: the date window now runs from 05:00 to 05:00 on the layer's published clock, which is local midnight (scripts/dc_dates.py). The layer has no orders published between 00:00 and 05:00 on 1 January 2022 or 1 January 2026 (checked in a browser on 2026-12-20), so these rows are the same under the corrected window.",
    "query": "vendor_share/top_pairs"
   },
   "by_agency_raw": {
    "retrieved": "2026-12-20",
-   "capture": "Fetched by scripts/run_detectors.py --fetch on 2026-12-20. It replaces the 2026-12-19 browser capture, whose no-contract bucket used an unrecorded list of placeholder values; order counts and totals per agency are unchanged.",
+   "capture": "Fetched by scripts/run_detectors.py --fetch on 2026-12-20. It replaces the 2026-12-19 browser capture, whose no-contract bucket used an unrecorded list of placeholder values; order counts and totals per agency are unchanged. Order dates corrected on 2026-12-20: the date window now runs from 05:00 to 05:00 on the layer's published clock, which is local midnight (scripts/dc_dates.py). The layer has no orders published between 00:00 and 05:00 on 1 January 2022 or 1 January 2026 (checked in a browser on 2026-12-20), so these rows are the same under the corrected window.",
    "query": "order_labels/by_agency_raw"
   }
  },
  "queries": {
-  "top_pairs": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY_ACRONYM%2CSUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D&havingClause=SUM%28POTOTAL%29+%3E%3D+75000000"
+  "top_pairs": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27+AND+AGENCY_ACRONYM+IS+NOT+NULL+AND+POTOTAL+%3E+0&returnGeometry=false&groupByFieldsForStatistics=AGENCY_ACRONYM%2CSUPPLIER&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECT_ID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22POTOTAL%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D&havingClause=SUM%28POTOTAL%29+%3E%3D+75000000"
  },
  "result": {
   "summary": "30 agency and supplier pairs reach $75m in 2022-2025 orders; in 5 the supplier holds 25% or more of the agency's order dollars.",
