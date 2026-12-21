@@ -253,7 +253,8 @@ def ad_near_check(merch):
 def refund_check(groups):
     """Net ABC's DCPS refunds against the same-day groups, from the row-level capture (abc-rows.json).
     A refund cannot be tied to a charge in the public layer, so two bounds are given: refunds on the group's own
-    day, and any refund dated up to 14 days after a group that alone would bring it to $5,000 or less."""
+    day, and every refund dated from the group's day to 14 days later taken out of that group together. The second counts a
+    refund against each group it could belong to, so it understates how many groups remain."""
     from datetime import timedelta
     src = load('abc-rows.json')
     f = src['fields']
@@ -265,11 +266,11 @@ def refund_check(groups):
     g = {k: v for k, v in charges.items() if len(v) >= 2 and sum(v) > 5000 and max(v) <= 5000}
     assert len(g) == groups, 'row-level capture and grouped query disagree on same-day groups'
     same = sorted(k for k in g if refunds.get(k))
-    could = sorted({k for rd, x in refunds.items() for k in g if k <= rd <= k + timedelta(days=14) and sum(g[k]) + x <= 5000})
-    return dict(rule='Refunds netted on the same day; and any refund within 14 days after a group that alone would bring it to $5,000 or less',
+    could = sorted(k for k in g if sum(g[k]) + sum(x for rd, x in refunds.items() if k <= rd <= k + timedelta(days=14)) <= 5000)
+    return dict(rule='Refunds netted on the same day; and, as a lower bound, all refunds from that day to 14 days later taken out of each group',
                 refunds=sum(1 for r in rows if r['amount'] < 0), refund_total=round(sum(r['amount'] for r in rows if r['amount'] < 0), 2),
                 groups_with_same_day_refund=[k.isoformat() for k in same], groups_after_same_day_netting=sum(1 for k, v in g.items() if sum(v) + refunds.get(k, 0) > 5000),
-                groups_a_later_refund_could_remove=[k.isoformat() for k in could], minimum_groups=len(g) - len(could), retrieved=src['retrieved'])
+                groups_refunds_could_remove=[k.isoformat() for k in could], minimum_groups=len(g) - len(could), retrieved=src['retrieved'])
 
 
 def build():
@@ -654,7 +655,7 @@ def page(d):
 <h3>How does one seller, ABC Technical Solution, appear at schools and DDOT?</h3>
 <p>DCPS card spending with this seller grew from {money(first['total'])} in {first['year']} to {money(last['total'])} in {last['year']}. Its positive charges in 2026 came to {money(a26['total'])} through {long_date(datetime.fromisoformat(a26['last_date']).date())}, with {a26['near']} of {a26['charges']} charges just under $5,000.</p>
 <div class="connection"><table><thead><tr><th>Year</th><th>Charges</th><th>Total</th><th>$4,900–$5,000</th></tr></thead><tbody>{year_rows}</tbody></table></div>
-<p>On {sd['days']} days, DCPS made two or more charges with it that together passed $5,000 while each stayed at or below the limit: {sd['charges']} charges, {millions(sd['total'])}, or {sd['share_of_dcps_total']:.0%} of its DCPS card total. That pattern is common with school office suppliers, though: {e(sd_top['seller'].split(' (')[0])} had {sd_top['days']} such days. Relative to its number of charges, ABC has more ({sd_abc['per_100']:.0f} per 100 charges, against {min(g['per_100'] for g in sd_rest):.0f} to {max(g['per_100'] for g in sd_rest):.0f} for the others), but what sets it apart is how many single charges sit just under $5,000. Netting its {sd['refunds']['refunds']} DCPS refunds ({money(-sd['refunds']['refund_total'])}) changes little: refunds on the same day leave all {sd['refunds']['groups_after_same_day_netting']} groups above $5,000, and if every later refund within 14 days belonged to a group, at least {sd['refunds']['minimum_groups']} would remain.</p>
+<p>On {sd['days']} days, DCPS made two or more charges with it that together passed $5,000 while each stayed at or below the limit: {sd['charges']} charges, {millions(sd['total'])}, or {sd['share_of_dcps_total']:.0%} of its DCPS card total. That pattern is common with school office suppliers, though: {e(sd_top['seller'].split(' (')[0])} had {sd_top['days']} such days. Relative to its number of charges, ABC has more ({sd_abc['per_100']:.0f} per 100 charges, against {min(g['per_100'] for g in sd_rest):.0f} to {max(g['per_100'] for g in sd_rest):.0f} for the others), but what sets it apart is how many single charges sit just under $5,000. Netting its {sd['refunds']['refunds']} DCPS refunds ({money(-sd['refunds']['refund_total'])}) changes little: refunds on the same day leave all {sd['refunds']['groups_after_same_day_netting']} groups above $5,000, and taking every refund in the following 14 days out of each group still leaves at least {sd['refunds']['minimum_groups']}.</p>
 <p>Other large DCPS office and supply sellers have {cmp_['others_min']:.0%} to {cmp_['others_max']:.0%} of their DCPS card charges in that range. ABC Technical Solution has {cmp_['abc']['near_share']:.0%}. Across all DCPS cards the share is {cmp_['dcps_near_limit_charges'] / cmp_['dcps_charges']:.1%}.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-card-limits-sellers-mobile.svg"><img src="assets/dc-card-limits-sellers.svg" alt="Horizontal bars: ABC Technical Solution {cmp_['abc']['near_share']:.0%}; {len([r for r in cmp_['rows'] if r['charges'] >= 150]) - 1} other DCPS sellers between {cmp_['others_min']:.0%} and {cmp_['others_max']:.0%}."></picture><figcaption>Card merchant names as the bank reports them. <a href="data/dc-card-limits.json">Counts by seller</a>.</figcaption></figure>
 <p>The same company appears in purchase-order records as ABC Technical Solutions Inc, where the site already flagged {len(a['purchase_order_groups'])} pairs or trios of orders each just under $10,000, the amount up to which <a href="dc.html">DC rules let buyers skip competing quotes</a>: {len(ddot_po)} at the District Department of Transportation and {len(dcps_po)} at DCPS. Several other DCPS office sellers show order groups near $10,000 too (listed under Other sellers below); on cards, ABC stands out.</p>

@@ -1440,7 +1440,7 @@
     }
    ],
    "refunds": {
-    "rule": "Refunds netted on the same day; and any refund within 14 days after a group that alone would bring it to $5,000 or less",
+    "rule": "Refunds netted on the same day; and, as a lower bound, all refunds from that day to 14 days later taken out of each group",
     "refunds": 10,
     "refund_total": -20515.32,
     "groups_with_same_day_refund": [
@@ -1449,14 +1449,19 @@
      "2025-11-12"
     ],
     "groups_after_same_day_netting": 123,
-    "groups_a_later_refund_could_remove": [
+    "groups_refunds_could_remove": [
      "2023-10-26",
+     "2023-10-30",
+     "2023-10-31",
+     "2023-11-01",
+     "2023-11-07",
      "2023-11-13",
      "2023-11-17",
      "2023-12-01",
-     "2025-09-08"
+     "2025-09-08",
+     "2025-10-30"
     ],
-    "minimum_groups": 118,
+    "minimum_groups": 113,
     "retrieved": "2026-12-21"
    }
   },
