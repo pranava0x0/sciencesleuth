@@ -3,14 +3,14 @@
 Apply user feedback to every investigation, including existing pages.
 
 - Open with the actual question or finding. Explain the subject and why the result matters in one short paragraph.
-- Give each investigation a recognizable category. Do not stack category, slogan, eyebrow, subheading and caption above the result.
+- Give each investigation a recognizable category title in normal sentence case, not small uppercase labels. Do not stack category, slogan, eyebrow, subheading and caption above the result.
 - State whether a case was already investigated, whether this is our new check, or whether a scientific result remains unconfirmed. Never present an old audit finding as a new discovery.
 - Explain acronyms on first use; prefer the ordinary name when an abbreviation saves little. Explain vendor names and technical terms that the reader needs.
 - Distinguish a documented finding, an unresolved lead and a failed experiment. Suspicious amounts alone establish neither improper splitting nor fraud.
 - Show the actual document, data or useful chart early. Captions identify the image or its necessary limitation; they do not repeat the surrounding text.
 - Put methods, record counts, coverage gaps and long source lists behind clearly named disclosures. Keep the evidence available.
-- Explain why the specific document or target was selected. A benchmark exercise is a method test, not a historical discovery.
+- Explain why the specific document or target was selected.
 - Use the same menu and category names on every page. Verify mobile navigation, image readability and overflow before publishing.
-- Avoid vague titles such as “seven dips, close to the target,” “28 shreds placed,” and phrases such as “separate, sourced shortlist.” Name the object and the unanswered question.
+- Avoid vague titles such as “seven dips, close to the target,” and phrases such as “separate, sourced shortlist.” Name the object and the unanswered question.
 
 These rules guide new work and revisions, not just the last screenshot the user sent.
