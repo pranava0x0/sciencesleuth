@@ -1,0 +1,157 @@
+"""Bounded discovery search. All hits are unvetted leads, never confirmed planets or misuse.
+
+Original public responses and FITS files are saved before parsing. Run 'planet'
+or 'spending'. Search outcomes are not used to redefine the input selection.
+"""
+from pathlib import Path
+import concurrent.futures, datetime as dt, hashlib, json, math, re, sys, urllib.parse, urllib.request
+ROOT=Path(__file__).resolve().parents[1]
+BASE=ROOT/'data/raw/new/novel-search'
+BASE.mkdir(parents=True,exist_ok=True)
+MANIFEST=[]
+def save(name,url,payload=None):
+    p=BASE/name;p.parent.mkdir(parents=True,exist_ok=True)
+    body=None if payload is None else urllib.parse.urlencode({'request':json.dumps(payload)}).encode()
+    if not p.exists():
+        req=urllib.request.Request(url,data=body,headers={'User-Agent':'Mozilla/5.0 ScienceSleuth research','Content-Type':'application/x-www-form-urlencoded'})
+        with urllib.request.urlopen(req,timeout=120) as response:
+            p.with_suffix(p.suffix+'.part').write_bytes(response.read())
+        p.with_suffix(p.suffix+'.part').replace(p)
+    MANIFEST.append(dict(file=name,url=url,request=payload,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size))
+    (BASE/'manifest.json').write_text(json.dumps(MANIFEST,indent=2)+'\n')
+    return p
+def emit(name,value):
+    (BASE/name).write_text(json.dumps(value,indent=2,allow_nan=False)+'\n')
+    print('SEARCH_RESULT '+name+' '+json.dumps(value,separators=(',',':'),allow_nan=False),flush=True)
+def mast(name,service,params):
+    req=dict(service=service,params=params,format='json',pagesize=10000,page=1)
+    result=json.loads(save(name,'https://mast.stsci.edu/api/v0/invoke',req).read_text())
+    if result.get('status')=='ERROR':raise RuntimeError(result)
+    return result
+def tap(name,query):
+    return json.loads(save(name,'https://exoplanetarchive.ipac.caltech.edu/TAP/sync?'+urllib.parse.urlencode(dict(query=query,format='json'))).read_text())
+def planet():
+    import numpy as np
+    from astropy.io import fits
+    from astropy.timeseries import BoxLeastSquares
+    from scipy.ndimage import median_filter
+    # Southern continuous-viewing region; selection is independent of transit statistics.
+    obs=mast('tess-observations.json','Mast.Caom.Filtered.Position',dict(columns='*',
+        filters=[dict(paramName='obs_collection',values=['TESS']),dict(paramName='provenance_name',values=['SPOC'])],
+        position='90,-66,3'))
+    if obs.get('paging',{}).get('pagesFiltered',1)>1:raise RuntimeError('Observation inventory truncated')
+    tois=tap('toi.json','select tid,toi,pl_orbper from toi')
+    confirmed=tap('confirmed.json','select distinct tic_id,pl_name,pl_orbper from pscomppars')
+    excluded={str(int(float(x['tid']))) for x in tois if x.get('tid') is not None}
+    excluded.update(re.sub(r'^TIC\\s*','',str(x.get('tic_id') or '')).strip() for x in confirmed)
+    usable=[r for r in obs.get('data',[]) if str(r.get('target_name','')).isdigit() and r.get('dataURL') and str(r['target_name']) not in excluded]
+    latest={}
+    for r in sorted(usable,key=lambda x:float(x.get('t_min') or 0),reverse=True):
+        latest.setdefault(str(r['target_name']),r)
+    pool=sorted(latest.values(),key=lambda x:(-float(x.get('t_min') or 0),str(x['target_name'])))
+    results=[];rejected=[];errors=[]
+    for r in pool[:120]:
+        tid=str(r['target_name']);uri=r['dataURL'];url='https://mast.stsci.edu/api/v0.1/Download/file?'+urllib.parse.urlencode(dict(uri=uri))
+        try:
+            p=save('tess/'+tid+'-'+uri.split('/')[-1],url)
+            with fits.open(p) as h:
+                head=h[0].header;d=h[1].data
+                radius=float(head.get('RADIUS',float('nan')));temp=float(head.get('TEFF',float('nan')));mag=float(head.get('TESSMAG',float('nan')))
+                if not(.4<=radius<=1.6 and 3500<=temp<=7000 and 7<=mag<=13.5):
+                    rejected.append(dict(tic=tid,reason='outside fixed stellar radius, temperature or magnitude bounds'));continue
+                names=d.names
+                if not all(k in names for k in ['TIME','PDCSAP_FLUX','PDCSAP_FLUX_ERR','QUALITY']):
+                    raise ValueError('No SPOC light curve columns')
+                good=(d['QUALITY']==0)&np.isfinite(d['TIME'])&np.isfinite(d['PDCSAP_FLUX'])&(d['PDCSAP_FLUX']>0)&(d['PDCSAP_FLUX_ERR']>0)
+                t=np.array(d['TIME'][good],float);f=np.array(d['PDCSAP_FLUX'][good],float);err=np.array(d['PDCSAP_FLUX_ERR'][good],float)
+                sector=int(head['SECTOR'])
+            if len(t)<1000 or np.ptp(t)<15:rejected.append(dict(tic=tid,reason='insufficient time coverage'));continue
+            idx=np.argsort(t);t,f,err=t[idx],f[idx],err[idx];segments=np.split(np.arange(len(t)),np.flatnonzero(np.diff(t)>.5)+1)
+            keep=[];flux=[];unc=[]
+            for ids in segments:
+                if len(ids)<100 or np.ptp(t[ids])<2:continue
+                cadence=float(np.median(np.diff(t[ids])));width=max(3,int(1/cadence)//2*2+1)
+                trend=median_filter(f[ids],size=width,mode='nearest')
+                inner=(t[ids]>t[ids[0]]+.5)&(t[ids]<t[ids[-1]]-.5)
+                keep.extend(t[ids][inner]);flux.extend((f[ids]/trend)[inner]);unc.extend((err[ids]/trend)[inner])
+            t=np.array(keep);f=np.array(flux);err=np.array(unc)
+            # Twenty-minute weighted bins; gaps remain gaps.
+            bins=np.floor((t-t.min())*72).astype(int);bt=[];bf=[];be=[]
+            for b in np.unique(bins):
+                m=bins==b;w=1/err[m]**2
+                bt.append(float(np.average(t[m],weights=w)));bf.append(float(np.average(f[m],weights=w)));be.append(float(1/np.sqrt(w.sum())))
+            t,f,err=map(np.asarray,[bt,bf,be])
+            robust=1.4826*np.median(np.abs(np.diff(f)-np.median(np.diff(f))))/np.sqrt(2)
+            err=np.maximum(err,robust)
+            model=BoxLeastSquares(t,f,err)
+            periods=1/np.linspace(1/13,1/.7,12000)[::-1]
+            durations=np.array([1,2,3,4])/24
+            power=model.power(periods,durations,objective='snr',oversample=5)
+            j=int(np.argmax(power.power));period=float(power.period[j]);duration=float(power.duration[j]);epoch=float(power.transit_time[j])
+            stats=model.compute_stats(period,duration,epoch)
+            valid_events=int(np.sum(np.array(stats['per_transit_count'])>=3))
+            row=dict(tic=tid,sector=sector,ra=float(r['s_ra']),dec=float(r['s_dec']),radius_solar=radius,teff=temp,tess_mag=mag,
+                period_days=period,duration_hours=duration*24,epoch_btjd=epoch,depth_ppm=float(power.depth[j]*1e6),
+                formal_snr=float(power.depth_snr[j]),observed_transits=valid_events,
+                odd_depth_ppm=float(stats['depth_odd'][0]*1e6),even_depth_ppm=float(stats['depth_even'][0]*1e6),
+                odd_even_sigma=float(abs(stats['depth_odd'][0]-stats['depth_even'][0])/math.hypot(stats['depth_odd'][1],stats['depth_even'][1])),
+                half_period_depth_ppm=float(stats['depth_half'][0]*1e6),
+                approximate_radius_earth=float(radius*np.sqrt(max(power.depth[j],0))*109.1),
+                source=url,input_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),file=str(p.relative_to(BASE)))
+            if not all(math.isfinite(v) for v in row.values() if isinstance(v,float)):raise ValueError('nonfinite statistic')
+            results.append(row)
+            np.savez_compressed(BASE/'tess'/(tid+'-processed.npz'),time=t,flux=f,error=err)
+            emit('planet-progress.json',dict(searched=len(results),last=row))
+            if len(results)>=48:break
+        except Exception as e:
+            errors.append(dict(tic=tid,error=str(e)));print('TARGET_ERROR',tid,type(e).__name__,str(e)[:180],flush=True)
+    ranked=sorted(results,key=lambda x:x['formal_snr'],reverse=True)
+    emit('planet-search.json',dict(selection=dict(cone='90,-66,3 degrees',observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
+        searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
+        caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
+def spending():
+    from collections import defaultdict
+    base='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?'
+    where="FISCALYEAR = '2026'"
+    fields='OBJECT_ID,PONUMBER,STATUS,CONTRACTNUMBER,SUPPLIER,POTOTAL,FISCALYEAR,AGENCY_ACRONYM,ORDEREDDATE,POTITLE,REQUISTIONNUMBER'
+    def query(name,**kw):
+        url=base+urllib.parse.urlencode(dict(f='json',where=where,returnGeometry='false',**kw))
+        data=json.loads(save(name,url).read_text())
+        if 'error' in data:raise RuntimeError(data['error'])
+        return data
+    expected=query('dc-count.json',returnCountOnly='true')['count'];rows=[]
+    for offset in range(0,expected,1000):
+        data=query('dc-orders-%06d.json'%offset,outFields=fields,orderByFields='OBJECT_ID ASC',resultOffset=offset,resultRecordCount=1000)
+        rows.extend(x['attributes'] for x in data['features'])
+    assert len(rows)==expected,(len(rows),expected)
+    unique={}
+    conflicts=[]
+    for r in rows:
+        key=r['PONUMBER']
+        if key in unique and any(unique[key].get(k)!=r.get(k) for k in ['POTOTAL','SUPPLIER','REQUISTIONNUMBER']):
+            conflicts.append(key);continue
+        unique[key]=r
+    blocked=set(conflicts)
+    clean=[r for k,r in unique.items() if k not in blocked and float(r.get('POTOTAL') or 0)>0 and not re.search('CANCEL',str(r.get('STATUS')),re.I)]
+    groups=defaultdict(list)
+    for r in clean:
+        req=str(r.get('REQUISTIONNUMBER') or '').strip()
+        if req and req.upper() not in {'N/A','NONE','NULL','0'}:
+            groups[(r.get('AGENCY_ACRONYM'),r.get('SUPPLIER'),req)].append(r)
+    known=re.compile('ABC TECH|BAYNE|MDM OFFICE|SAMU|CITYSCHOOLS|LASER ART|VISION SECURITY|MIDTOWN|SOIL AND LAND|IEM INTERNATIONAL',re.I)
+    findings=[]
+    for key,rs in groups.items():
+        if len(rs)<2 or known.search(str(key[1])):continue
+        amounts=[float(r['POTOTAL']) for r in rs]
+        for limit in [10000,100000,1000000]:
+            if max(amounts)<=limit and sum(amounts)>limit and sum(a>=.9*limit for a in amounts)>=2:
+                dates=[dt.datetime.fromtimestamp(r['ORDEREDDATE']/1000,dt.timezone.utc).date().isoformat() for r in rs if r.get('ORDEREDDATE')]
+                findings.append(dict(agency=key[0],supplier=key[1],requisition=key[2],orders=len(rs),total=round(sum(amounts),2),screen_amount=limit,
+                    dates=sorted(set(dates)),rows=rs))
+                break
+    findings.sort(key=lambda x:(-x['orders'],-x['total']))
+    emit('spending-search.json',dict(source=base,where=where,source_rows=expected,distinct_pos=len(unique),conflicting_pos=sorted(blocked),
+        kept_orders=len(clean),groups_screened=len(groups),matching_groups=len(findings),leads=findings[:20],
+        caveat='A shared requisition is stronger linkage than matching amounts. It does not prove the spending route, same requirement, missing approval or improper payment. Excluded named examples already discussed on the site.'))
+if __name__=='__main__':
+    {'planet':planet,'spending':spending}[sys.argv[1]]()
