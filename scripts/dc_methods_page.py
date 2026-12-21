@@ -6,6 +6,7 @@ data, which of them DC's public records support, and what six checks built on th
 Reads the latest detector results. Method and case notes are below with their sources; only sources
 that were opened and read are used. Standard library only."""
 import json
+import re
 from html import escape as e
 
 import dc_detectors_page as dp
@@ -141,7 +142,16 @@ def sections(r):
 {dp.table(['Agency', 'Supplier', 'Orders', 'Largest', 'Second largest', 'Ratio', 'Largest cites a contract'], rows)}
 <p>Nigrini’s use for this ratio is finding keying errors, such as an extra zero, and one inflated invoice. A system purchase followed by small maintenance orders gives the same ratio. Each row is an entry to compare with its contract.</p>
 {dp.method(ou, 'For each agency and supplier with five or more orders in fiscal 2022 to 2026, divides the largest order total by the second largest. This is new work by this site.')}''')
-    return '\n'.join(out)
+    folder = json.loads((DATA / 'detectors/latest.json').read_text())['folder'].rstrip('/')
+    cited = []
+    for name, section in zip(NAMES, out):
+        link = a('data/' + folder + '/' + name + '.json', 'Calculation and input records')
+        def cite(match):
+            paragraph = match.group(1)
+            return '<p>' + paragraph + ' ' + link + '.</p>' if re.search(r'\d', re.sub(r'<[^>]+>', '', paragraph)) and '<a ' not in paragraph else match.group(0)
+        section = re.sub(r'<p>(.*?)</p>', cite, section, flags=re.S)
+        cited.append(section.replace('<table>', '<table><caption>' + link + '</caption>'))
+    return '\n'.join(cited)
 
 
 def build():
