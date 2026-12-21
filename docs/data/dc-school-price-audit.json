@@ -25,7 +25,9 @@
         "part": "5MS1K09396",
         "unit_usd": "24.90",
         "quantity": 14576,
-        "extended_usd": "362924.40"
+        "extended_usd": "362924.40",
+        "calculated_extended_usd": "362942.40",
+        "arithmetic_note": "The signed PDF prints $362,924.40; 14,576 × $24.90 is $362,942.40. Preserve the printed figure. The $18 difference is an internal schedule discrepancy, not evidence of an overpayment."
       },
       {
         "item": "Factory deployment",
@@ -45,7 +47,10 @@
     "total_usd": "13478554.40",
     "zero_quantity_lines": "Dell laptops, Dell deployment, iPads and iPad installation have zero ordered quantities; quoted rates on those lines are not expenditure.",
     "receipt_status": "Eleven payment records reconcile to the contract total; physical delivery, itemized invoices, activated warranty and completed deployment are not verified.",
-    "quantity_question": "18,000 tags versus 14,576 ordered laptops leaves 3,424 tags ($856) not explained by the laptop count alone; spares or other devices may explain them. No overpayment conclusion."
+    "quantity_question": "18,000 tags versus 14,576 ordered laptops leaves 3,424 tags ($856) not explained by the laptop count alone; spares or other devices may explain them. No overpayment conclusion.",
+    "printed_line_sum_usd": "13478536.40",
+    "schedule_discrepancy_usd": "18.00",
+    "total_explanation": "The signed total equals the sum using quantity × unit price. Printed line totals sum to $18 less because the repair-service extension is inconsistent."
   },
   "dunbar": {
     "source_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-T-0233_Task%20Order_Dunbar%20HS_MVS_Fully%20Executed.pdf",

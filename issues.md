@@ -184,3 +184,5 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Linked-order deduplication: lower-version conflicts previously raised or disappeared depending on row order. Select maximum versions first, then validate only those versions. Current financial conflicts raise; contradictory nonempty agency labels are reported and excluded. Tests cover reordered obsolete conflicts, duplicate commodity rows and revisions.
 - Privacy regression: a public source URL containing /home/ was mistaken for a local filesystem path. Remove URL tokens before scanning for local paths; other privacy checks still run.
 - Evidence limit: order groups and contract-price schedules do not prove evasion, actual delivery or competitive procurement. The 2022 agreement, itemized invoices and receiving reports remain missing.
+
+- Signed laptop schedule: the repair-service line prints $362,924.40, but its quantity and unit price multiply to $362,942.40. Preserve both figures; the signed grand total matches the calculated extension. The price-audit test checks the exact $18 discrepancy rather than hiding it.
