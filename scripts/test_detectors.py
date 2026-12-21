@@ -281,6 +281,20 @@ class ContractSynthetic(unittest.TestCase):
     def test_names_without_a_company_word_are_not_printed(self):
         self.assertEqual(contracts.public_name('FORT MYER CONSTRUCTION CORP'), 'FORT MYER CONSTRUCTION CORP')
         self.assertEqual(contracts.public_name('Jane Q. Roe', 7), 'Payee that may be an individual 7')
+        self.assertEqual(contracts.public_name('218 Example St NW', 3), 'Payee that may be an individual 3')    # a bare street address used as a name
+        self.assertEqual(contracts.public_name('441 Example Street Kitchen LLC'), '441 Example Street Kitchen LLC')
+        self.assertEqual(contracts.no_phone('202-555-0100'), '')
+        self.assertEqual(contracts.no_phone('CW12345 call (202) 555-0100'), 'CW12345 call')
+        self.assertTrue(all(contracts.person_like(n) for n in ('Jane Q. Roe', 'Roe, Jane', 'MARY ROE', 'J Example Roe PhD')))
+        self.assertFalse(any(contracts.person_like(n) for n in ('Friendship Place', 'Samu First Response', 'ACME INC', 'Mary Roe Consulting LLC')))
+
+    def test_saved_contract_files_hold_no_phone_numbers_or_person_like_vendors(self):
+        import json
+        folder = run_detectors.ROOT / 'data/evidence/dc-contract-list'
+        for name in ('contracts.json', 'orders-by-contract.json', 'order-amounts.json'):
+            self.assertIsNone(contracts.PHONE.search((folder / name).read_text()), name)
+        rows = json.loads((folder / 'contracts.json').read_text())['rows']
+        self.assertFalse([r[3] for r in rows if contracts.person_like(r[3])])
 
     def test_thresholds_come_from_the_jurisdiction_file(self):
         self.assertEqual((contracts.LINE, contracts.SMALL), (1_000_000, 100_000))
