@@ -34,3 +34,11 @@ Implementation choice: use original tabular/image archives and publish computed 
 - [x] Publish itemized 2025 school equipment prices and a bounded independent monitor comparison.
 - [ ] Obtain the agreement effective for the 2022 Laser Art orders, itemized invoices, bill of materials, quotation/exception records and receiving reports. Public portal searches are exhausted for the tested identifiers; draft records request prepared, not sent.
 - [ ] Obtain comparable independent Lenovo quotes and verify delivery, warranty and deployment against invoices and receiving reports.
+
+## School quantities and repeated supplier awards
+- [ ] Reconcile contract quantities, order totals, voucher rows and available invoice identifiers; treat paid-unit calculations as inferred quantities, not receipts.
+- [ ] Run all existing spending checks on saved inputs and record coverage and unavailable tests.
+- [ ] Compare each supplier's annual share within every agency and fiscal year represented in the order snapshot; inspect underlying orders and contract terms for the leading cases.
+- [ ] Put document or worksheet links beside each new number and factual statement; use plain descriptions of patterns worth checking.
+
+Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no amount matching can substitute for serial numbers or receiving reports. Annual supplier shares use the saved agency-year denominator, keep supplier aliases separate, and do not count payments as awards. Original documents precede extraction; invoice API account fields are omitted before persistence.
