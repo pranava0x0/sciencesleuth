@@ -152,3 +152,11 @@ Open items:
 - River tunnels: the median sampling hour is frozen for all years together, not per period, so a shift in time of day is unchecked. The Potomac column is labelled from 2000 though its data start in 2001.
 - Tests for the Kepler, river and vanished-star pages rebuild their outputs before comparing and do not check page figures against the results files.
 - Phone layout: long case pages fold their sections; `dc-review.html` (7.8 screens) and the pages without the shared case layout (`kepler.html`, `kepler-two-more.html`, `ideas.html`) do not fold.
+
+## Gaia DR4 check (21 Dec 2026)
+
+- New page `gaia-dr4.html`: no companion signal (RUWE, multi-peak, blending, binary and planet tables) for K07833.01, K02770.01 and K03508.01; V630 Cas stayed within about half a magnitude of its median in 1,284 Gaia measurements.
+- Gaia senses only companions within a few magnitudes; the K07833.01 culprit can be 8.15 mag fainter. Not a planet confirmation.
+- Epoch time series were not downloaded (DataLink); the V630 Cas range uses DR4 summary columns. The RUWE 1.4 line is from EDR3 work.
+- Archive queries run in the owner's browser and transcribed; the cloud workspace cannot reach gea.esac.esa.int.
+- abctsi.com links stay http: its https certificate is for another name (checked 21 Dec 2026).
