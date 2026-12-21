@@ -10,7 +10,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("source-audit")
+ROOT = Path("source-audit") / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 SOURCES = [
   {
     "name": "laser-2023-agreement",
@@ -77,7 +77,7 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 def fetch(name, url, payload=None, pages=()):
-    record = dict(name=name, source_url=url, retrieved_utc=datetime.now(timezone.utc).isoformat(), ocr=False)
+    record = dict(name=name, source_url=url, retrieved_utc=datetime.now(timezone.utc).isoformat(), ocr=False, request_payload=payload)
     try:
         body = json.dumps(payload).encode() if payload is not None else None
         request = urllib.request.Request(url, data=body, headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"})
@@ -90,6 +90,8 @@ def fetch(name, url, payload=None, pages=()):
         path = ROOT / "original" / (name + ext)
         path.write_bytes(data)  # Preserve original bytes before any extraction.
         record.update(original=str(path.relative_to(ROOT)), original_sha256=sha(data), bytes=len(data))
+        if pages and ext != ".pdf":
+            record["error"] = "Expected PDF; saved response bytes for diagnosis"
         if ext == ".pdf":
             if not shutil.which("pdftotext"):
                 record["extraction_status"] = "not run: pdftotext unavailable; original retained"
@@ -99,15 +101,16 @@ def fetch(name, url, payload=None, pages=()):
                 record["extraction_command"] = "pdftotext -layout"
                 record["extraction_exit"] = result.returncode
                 record["engine_version"] = subprocess.run(["pdftotext", "-v"], capture_output=True, text=True).stderr.strip()
-                if textpath.exists():
+                if result.returncode == 0 and textpath.exists():
                     text = textpath.read_text()
                     record.update(extracted=str(textpath.relative_to(ROOT)), extracted_sha256=sha(textpath.read_bytes()), page_breaks=text.count("\f"))
-                    record["extraction_status"] = "text layer extracted; not OCR"
+                    record["extraction_status"] = "text layer extracted; not OCR" if len(text.strip()) >= 50 else "no usable text; OCR not run"
                     chunks = text.split("\f")
                     for p in pages:
                         if p <= len(chunks):
                             print("SOURCE_PAGE " + json.dumps(dict(name=name, page=p, text=chunks[p-1][:11000])))
                 if result.returncode:
+                    record["extraction_status"] = "failed; output is not validated text"
                     record["extraction_error"] = result.stderr[:1000]
         elif ext == ".json":
             obj = json.loads(data)
@@ -139,5 +142,9 @@ def main():
         "No OCR was run. Empty or failed extraction must not be treated as an empty document.\n"
         "manifest.json records retrieval failures, URLs, SHA-256 hashes and extraction metadata.\n"
         "These files are evidence captures, not a finding that a purchase was improper.\n")
+    required = records[:5]
+    if any(r.get("error") or r.get("extraction_status") != "text layer extracted; not OCR" for r in required):
+        raise SystemExit("Required source capture or text extraction incomplete; inspect preserved manifest")
+
 if __name__ == "__main__":
     main()

@@ -65,27 +65,18 @@ def apply(text):
 
 def main(check=False):
     index = DOCS / 'index.html'
-    old = index.read_text()
-    new = apply(old)
-    if check:
-        print('directory is current' if new == old else 'directory is out of date')
-        return new == old
-    index.write_text(new)
-    # Keep static fallbacks and the runtime menu identical after any page build.
-    menu = '<details class="site-menu"><summary>Menu</summary>' + block() + '</details>'
-    for path in pages():
-        text = path.read_text()
-        a = text.find('<details class="site-menu">')
-        b = text.find('</header>', a)
-        if a >= 0 and b >= 0:
-            text = text[:a] + menu + text[b:]
-        text = re.sub(r'navigation\.(css|js)\?v=\d+', r'navigation.\1?v=3', text)
-        path.write_text(text)
     js = DOCS / 'navigation.js'
+    old = index.read_text()
     script = js.read_text()
     a, b = script.index('// menu:start'), script.index('// menu:end')
-    script = script[:a] + '// menu:start\nconst subjectNavigation = ' + json.dumps(block(), ensure_ascii=False, separators=(',', ':')) + ';\n' + script[b:]
-    js.write_text(script)
+    expected_js = script[:a] + '// menu:start\nconst subjectNavigation = ' + json.dumps(block(), ensure_ascii=False, separators=(',', ':')) + ';\n' + script[b:]
+    outputs = [(index, old, apply(old)), (js, script, expected_js)]
+    if check:
+        stale = [path.name for path, before, after in outputs if before != after]
+        print('menu is current' if not stale else 'menu is out of date: ' + ', '.join(stale))
+        return not stale
+    for path, _, content in outputs:
+        path.write_text(content)
     print(f'{len(pages())} pages listed')
     return True
 
