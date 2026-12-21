@@ -13,3 +13,12 @@ rawdata/
 # Local app context is not project source.
 .sessions/
 .venv-roman/
+
+# Run logs, working notes and session records are private and never published.
+RUNLOG*
+runlog*
+*.runlog
+**/RUNLOG.md
+**/run-log*
+**/run_log*
+*.log

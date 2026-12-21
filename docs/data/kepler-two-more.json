@@ -810,16 +810,17 @@
     "skipped_events": 0
    },
    "verdict": {
-    "status": "on_target",
+    "status": "cannot_tell",
     "passed": [
      "transit recovered",
      "odd and even transits agree",
      "no secondary dip at phase 0.5",
-     "dimming within 3 sigma of the star",
      "nearest Gaia neighbors fit much worse"
     ],
     "failed": [],
-    "unclear": [],
+    "unclear": [
+     "the dimming is within 3 sigma of the star only narrowly (2.9 sigma), and the 3 sigma line was set after the first run"
+    ],
     "implied_radius_earth": 2.1962
    },
    "kepid": "10917043",
@@ -1645,11 +1646,11 @@
      "transit recovered",
      "odd and even transits agree",
      "no secondary dip at phase 0.5",
-     "dimming within 3 sigma of the star",
      "nearest Gaia neighbors fit much worse"
     ],
     "failed": [],
     "unclear": [
+     "the dimming is within 3 sigma of the star only narrowly (2.5 sigma), and the 3 sigma line was set after the first run",
      "the archive’s own out-of-transit offset is 4.8σ",
      "only 1/3 of the archive’s own difference images were usable"
     ],

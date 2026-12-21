@@ -1,7 +1,5 @@
 # Open limitations
-- Dot is absent from the available browser inventory; no prior idea list located in the project or targeted local markdown search. User clarification pending.
 - Astra 6.3 execution interface is not identified. These pilots run deterministic Python with assistant synthesis, not a claimed Astra run.
-- X review is a bounded sample: latest bookmark screen and Astra search through December 11, not the complete bookmark history. Associations remain private.
 
 - Source liveness: NASA and both Gutenberg pages returned 200; Met direct request returned 429 (page verified via web fetch); sampled DOI returned 403. These are access blocks, not dead-link findings.
 
@@ -139,7 +137,7 @@ Open items:
 
 - The phase scan is coarse (49 phases against 2,001 on the K07833.01 page), so the secondary-eclipse limit is only indicative.
 - The verdict thresholds were fixed after the first pixel-fit run, not before. The page says so.
-- K02770.01's offset is 2.6 standard errors by bootstrap or 2.9 by the chi-squared rise: a marginal pass.
+- K02770.01's offset is 2.6 standard errors by bootstrap or 2.9 by the chi-squared rise:: now reported as “cannot tell” (anything from 2.5 to 3 is treated as too close to call, since the 3 line was set after the first run). A second baseline in the script gives about 4.0; NASA's own centroid flags for this candidate are not yet printed on the page.
 - K03508.01 is unresolved. NASA's out-of-transit offset is 4.7 standard errors with 1 of 3 difference images usable; ours is 1.7 with 7 quarters. A 16th-magnitude neighbor at 4.9 arcseconds is in the aperture in 3 of 7 quarters. The meaning assumed for two archive centroid columns was inferred from report labels, not confirmed.
 
 ## Vanished-stars check (20 Dec 2026)
@@ -148,3 +146,9 @@ Open items:
 - Only 4 of 19 candidates have a Harvard plate within 3 years deep enough, and that test recovered 0 of 3 similar-brightness comparison stars, so the Harvard non-detections are weak. Most Harvard plates are blue-sensitive.
 - Plate dates for the 2020 list come from the survey plate covering each position, which may not be the plate the authors used. The gap between red and blue exposures was not confirmed from the scan headers.
 - The source test is a simple 5-sigma smoothed-peak rule, not validated by inserting artificial stars. One chart label overlaps a point on the phone chart.
+
+## Review of 21 December 2026 (open items)
+- Vanished stars: the Harvard test recovered none of its comparison stars, so the page now calls it inconclusive. The chance rate of a red-plate match in the 1952 field (34–40% at random positions) is in the results file but not on the page.
+- River tunnels: the median sampling hour is frozen for all years together, not per period, so a shift in time of day is unchecked. The Potomac column is labelled from 2000 though its data start in 2001.
+- Tests for the Kepler, river and vanished-star pages rebuild their outputs before comparing and do not check page figures against the results files.
+- Phone layout: long case pages fold their sections; `dc-review.html` (7.8 screens) and the pages without the shared case layout (`kepler.html`, `kepler-two-more.html`, `ideas.html`) do not fold.

@@ -29,7 +29,7 @@ CONE_DEG = 40 / 3600  # about ten Kepler pixels
 
 def raw_dir():
     env = os.environ.get('SLEUTH_RAW')
-    candidates = [Path(env)] if env else [ROOT / 'data/raw', ROOT.parent / 'sciencesleuthing/data/raw']
+    candidates = [Path(env)] if env else [ROOT / 'data/raw']
     base = next((c for c in candidates if c.exists()), candidates[0])
     path = base / 'new/kepler-two-more'
     path.mkdir(parents=True, exist_ok=True)
@@ -95,7 +95,7 @@ def main():
         list(pool.map(lambda j: download(*j), jobs))
     # The PDF has no text extractor here; reuse the text extracted earlier for the same two reports.
     for name in TARGETS:
-        for earlier in [ROOT / f'data/raw/{name}-pdf.txt', ROOT.parent / f'sciencesleuthing/data/raw/{name}-pdf.txt']:
+        for earlier in [ROOT / f'data/raw/{name}-pdf.txt']:
             if earlier.exists() and not (dest / f'{name}-dvs.txt').exists():
                 shutil.copy(earlier, dest / f'{name}-dvs.txt')
         text = dest / f'{name}-dvs.txt'
