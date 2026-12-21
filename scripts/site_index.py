@@ -1,4 +1,4 @@
-"""Rebuild the home page's directory of every page, so each one is one click away (standard library only).
+"""Rebuild the shared directory of active pages, so each one is one click away (standard library only).
 
 Usage: python3 scripts/site_index.py [--check]
 """
@@ -20,6 +20,7 @@ GROUPS = [
     ('Documents', 'documents', lambda stem, cat: cat.startswith('Documents')),
     ('About this site', 'all', lambda stem, cat: True),
 ]
+BACKLOG_PAGES = {"ppp.html"}
 FIRST = {'dc-review': 0, 'dc-archive': 1}
 
 
@@ -33,7 +34,7 @@ def describe(path):
 
 
 def pages():
-    return sorted(p for p in DOCS.glob('*.html') if p.name != 'index.html')
+    return sorted(p for p in DOCS.glob('*.html') if p.name != 'index.html' and p.name not in BACKLOG_PAGES)
 
 
 def block():

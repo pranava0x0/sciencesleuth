@@ -31,6 +31,10 @@ class Directory(unittest.TestCase):
         linked = set(re.findall(r'href="([^"#?]+\.html)"', si.block()))
         self.assertEqual(linked, {p.name for p in si.pages()})
 
+    def test_paused_ppp_is_available_from_backlog_not_active_menu(self):
+        self.assertNotIn('href="ppp.html"', si.block())
+        self.assertIn('href="ppp.html"', (si.DOCS / 'ideas.html').read_text())
+
     def test_each_page_is_listed_once_with_a_title(self):
         names = re.findall(r'<li><a href="([^"]+)">([^<]+)</a>', si.block())
         self.assertEqual(len(names), len({n for n, _ in names}))

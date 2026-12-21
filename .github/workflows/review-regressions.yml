@@ -24,6 +24,7 @@ jobs:
           python3 scripts/dc_methods_page.py
           python3 scripts/dc_detectors_page.py
           python3 scripts/site_index.py
+          python3 scripts/site_privacy.py
           python3 scripts/dc_school_reconciliation.py
           python3 scripts/dc_spending_followup_page.py
           python3 - <<'PY'
