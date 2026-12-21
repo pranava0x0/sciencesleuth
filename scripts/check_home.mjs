@@ -58,7 +58,7 @@ try {
     await call('Page.navigate',{url:origin+'/'});
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
     const count=await evaluate("document.querySelectorAll('#cases>article').length");
-    assert.equal(count,11);
+    assert.equal(count,12);
     assert.equal(await evaluate("document.querySelectorAll('#discovery-examples').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('#ppp').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
@@ -150,10 +150,14 @@ try {
   }
   await call('Page.navigate',{url:origin+'/contributions.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
-  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),43);
+  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),44);
   await evaluate("(()=>{const input=document.querySelector('#find-contribution');input.value='K07833';input.dispatchEvent(new Event('input'));})()");
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")>0);
-  assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<43);
+  assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<44);
+  assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
+  await call('Page.navigate',{url:origin+'/dc-hardware-orders.html'});
+  await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
+  assert.equal(await evaluate("document.querySelectorAll('.hardware-order').length"),5);
   assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
   // Also load the affected case page, whose optional measurements must render.
   await call('Page.navigate',{url:origin+'/kepler-two-more.html'});
