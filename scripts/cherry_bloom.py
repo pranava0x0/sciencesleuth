@@ -49,6 +49,17 @@ MONTHS = {m: i + 1 for i, m in enumerate('Jan Feb Mar Apr May Jun Jul Aug Sep Oc
 CUM = [0, 31, 59, 90, 120, 151]
 
 
+
+def _stable(o, nd):
+    """Round floats so results files match across platforms (float sums differ in the last digit)."""
+    if isinstance(o, float):
+        return round(o, nd)
+    if isinstance(o, dict):
+        return {k: _stable(v, nd) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [_stable(v, nd) for v in o]
+    return o
+
 def e(s):
     return html.escape(str(s), quote=False)
 
@@ -636,7 +647,7 @@ def main():
     if '--freeze' in sys.argv:
         freeze()
     d = analyze()
-    (DOCS / 'data/cherry-bloom.json').write_text(json.dumps(d, indent=1, ensure_ascii=False) + '\n')
+    (DOCS / 'data/cherry-bloom.json').write_text(json.dumps(_stable(d, 10), indent=1, ensure_ascii=False) + '\n')
     (DOCS / 'assets/cherry-bloom.svg').write_text(chart(d, True))
     (DOCS / 'assets/cherry-bloom-mobile.svg').write_text(chart(d, False))
     (DOCS / 'cherry-bloom.html').write_text(page(d))
