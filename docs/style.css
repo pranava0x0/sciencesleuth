@@ -37,3 +37,13 @@ footer{display:flex;justify-content:space-between;gap:20px;padding-top:25px;padd
 .story>h2{font:500 18px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:0;margin:0 0 8px}.story>h3{font:400 clamp(27px,3vw,39px)/1.13 Georgia,serif;margin:0 0 18px}
 
 .story h3 a{color:var(--ink);text-decoration:none}.story h3 a:hover{text-decoration:underline}.earlier{margin:30px 0}.earlier>summary{font-size:17px}.ideas-link{font-size:14px;margin:25px 0}
+
+/* 2026-12-21 refresh: warm paper, rounded tinted cards, bold sans headings. Tokens are reused by every page. */
+:root{--ink:#16181d;--muted:#5d6470;--line:#e4e1d8;--green:#1d6b4e;--paper:#fbf9f4;--card:#fff;--display:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--radius:16px;--spending:#ffedc7;--science:#dfe8ff;--documents:#ffe1ea;--spending-ink:#7a4b00;--science-ink:#23408f;--documents-ink:#8f2347}
+h1,h2,h3,h4,.story>h3{font-family:var(--display)!important;font-weight:700!important;letter-spacing:-.022em}
+h1{font-size:22px}h1 a:before{content:'';display:inline-block;width:.62em;height:.62em;margin-right:.42em;border-radius:50%;border:.17em solid var(--green);box-shadow:.36em .36em 0 -.2em var(--green)}
+a{text-decoration-thickness:1.5px}
+table{font-size:13px}th{color:var(--muted);font-weight:600}
+details>summary{font-weight:500}
+figure img{border-radius:10px}
+@media(prefers-reduced-motion:no-preference){a,button,article{transition:transform .15s,box-shadow .15s,background-color .15s}}

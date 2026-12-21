@@ -14,7 +14,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = Path(os.environ.get('SLEUTH_VA_RAW', ROOT.parent / 'sciencesleuthing/data/raw/new/virginia'))
+RAW = Path(os.environ.get('SLEUTH_VA_RAW', ROOT / 'data/raw/new/virginia'))
 D = 'https://data.virginia.gov/dataset/'
 FILES = {
     'eva2022.csv': D + '43416865-c358-4a19-8306-071a638cc5a2/resource/aeff9951-9359-41a2-a787-7ff53b79691c/download/rows.csv',

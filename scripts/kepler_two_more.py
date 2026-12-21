@@ -45,7 +45,7 @@ ARCHIVE_URL = 'https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TblView/nph-tbl
 
 def raw_dir():
     env = os.environ.get('SLEUTH_RAW')
-    candidates = [Path(env)] if env else [ROOT / 'data/raw', ROOT.parent / 'sciencesleuthing/data/raw']
+    candidates = [Path(env)] if env else [ROOT / 'data/raw']
     base = next((c for c in candidates if c.exists()), candidates[0])
     return base / 'new/kepler-two-more'
 
@@ -569,6 +569,8 @@ def verdict(lc, px, arch, dv):
     else:
         if px['offset_sigma'] >= 3 or px['chi2_sigma'] >= 3:
             reasons_fail.append('the dimming sits 3 sigma or more from the star')
+        elif max(px['offset_sigma'], px['chi2_sigma']) >= 2.5:
+            reasons_unclear.append(f"the dimming is within 3 sigma of the star only narrowly ({max(px['offset_sigma'], px['chi2_sigma']):.1f} sigma), and the 3 sigma line was set after the first run")
         else:
             reasons_pass.append('dimming within 3 sigma of the star')
         weak = [n for n in px['neighbors'] if n['delta_chi2'] < 25]
@@ -762,7 +764,7 @@ def status_text(t):
 
 
 def short_status(t):
-    return {'on_target': 'On the target star; planet-sized', 'cannot_tell': 'Cannot tell', 'not_on_target': 'Not on the target star'}[t['verdict']['status']]
+    return {'on_target': 'On the target star', 'cannot_tell': 'Cannot tell', 'not_on_target': 'Not on the target star'}[t['verdict']['status']]
 
 
 def page(d):

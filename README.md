@@ -12,6 +12,7 @@ Current investigations, with original images, numerical results and limits:
 - [Papyrus fragments](https://pranava0x0.github.io/sciencesleuth/shredded.html): outline, texture and ink tests on Metropolitan Museum photographs of the Meketre and Lisht papyri. No join is confirmed and no text was recovered. The earlier shredded modern page is kept as a method test: 28 strips placed using the original as a reference, and edge-only ordering matched 0 of 27 neighbors.
 - [DC school laptops](https://pranava0x0.github.io/sciencesleuth/dc-school-laptops.html), [river oxygen monitoring](https://pranava0x0.github.io/sciencesleuth/river-oxygen.html) and [federal laboratory contracts](https://pranava0x0.github.io/sciencesleuth/federal.html) were added later; the [DC spending review](https://pranava0x0.github.io/sciencesleuth/dc-review.html) lists the other DC pages.
 - [Kepler K07833.01](https://pranava0x0.github.io/sciencesleuth/kepler.html): measured light curves and pixels retain an unresolved planet-versus-binary interpretation.
+- [Roman image of K07833.01](https://pranava0x0.github.io/sciencesleuth/roman-kepler.html): two Roman commissioning exposures show no second star, with limits that are deep enough only from 1.25 arcseconds outward.
 
 [New investigation inputs and reproduction](docs/NEW-METHODS.md). Earlier museum, publication and literary checks remain under “Earlier investigations” on the site. No Astra execution is claimed.
 
@@ -30,6 +31,12 @@ Python 3 standard library suffices for the data rebuild. Frozen second-pass sour
 
 The deeper Kepler analysis uses scientific Python in a separate environment. See [the method and reproduction commands](docs/KEPLER-METHOD.md), [measured results](docs/data/kepler-analysis.json), and [plotted data](docs/data/kepler-cutouts.json). It downloads 38 original FITS/calibration files with checksum verification. Figures are generated from those measurements, not from NASA report screenshots. The code does not claim a newly discovered or validated planet.
 
+The Roman check uses a separate scientific Python environment (`.venv-roman`). See [the method and reproduction commands](docs/ROMAN-METHOD.md) and [results](docs/data/roman-kepler-field.json). `python3 scripts/roman_page.py` rebuilds the page from the results file with the standard library only. It does not claim a companion, a planet or a discovery.
+
 PDF figures were rendered from downloaded source PDFs using bundled Poppler/PDFium tools; no generative imagery. Re-rendering figures requires a PDF renderer, but rebuilding data does not. NASA source figures and Gutenberg text are public domain. Met photographs are linked from the museum's public-domain API. The publisher notice appears only as a 21-word cropped excerpt; the full notice is linked. The Sidney Paget illustration is public domain, with source attribution. Raw PDFs remain local.
 
 GitHub Pages serves `main:/docs`. No runtime API calls beyond loading static JSON, and no external JavaScript, fonts or package dependencies. Sources can change: these claims describe the captured responses, not perpetual status.
+
+## Privacy
+
+Everything here comes from public records, and each saved file names its source. Names on public contracts and orders are shown. Phone numbers and street addresses are not shown on the site: `python3 scripts/site_privacy.py` hides them in `docs/` and must run after any page or data build (`scripts/test_site_privacy.py` checks it). Requester, buyer and cardholder fields are never saved. Working notes are not published.
