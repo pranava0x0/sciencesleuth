@@ -103,7 +103,10 @@ def freeze():
         hits = []
         for r in json.loads(p.read_text())['searchResults']['results'] or []:
             text = (r['title'] or '') + ' ' + ' '.join(re.sub(r'<[^>]+>', '', s) for h in (r.get('documentHighlightValues') or []) for s in (h.get('item3') or []))
-            if c.replace(' ', '') in text.upper().replace(' ', ''):
+            text = html.unescape(re.sub(r'<[^>]+>', '', text)).upper()
+            # Permit line wraps inside the ID, but not another ID with this prefix.
+            pattern = r'(?<![A-Z0-9])' + r'\s*'.join(re.escape(ch) for ch in re.sub(r'\s+', '', c.upper())) + r'(?![A-Z0-9])'
+            if re.search(pattern, text):
                 hits.append(dict(number=r['legislationNumber'], introduced=r['introductionDate'][:10], title=r['title']))
         council[c] = hits
     named = []
