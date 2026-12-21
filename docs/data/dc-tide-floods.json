@@ -55,10 +55,10 @@
    "threshold_above_mhhw_m": 0.54,
    "datum_epoch": "1983-2001",
    "sea_level_trend_computed": {
-    "mm_per_year": 3.5350734035659377,
-    "se_mm_per_year": 0.1333060887431434,
-    "ci95_mm_per_year": 0.26127993393656107,
-    "lag1_autocorr": 0.38924422985961843,
+    "mm_per_year": 3.5350734036,
+    "se_mm_per_year": 0.1333060887,
+    "ci95_mm_per_year": 0.2612799339,
+    "lag1_autocorr": 0.3892442299,
     "months": 1124,
     "first": "1924-12",
     "last": "2025-12"
@@ -77,7 +77,7 @@
      ],
      "full_years": 29,
      "flood_days": 33,
-     "mean": 1.1379310344827587
+     "mean": 1.1379310345
     },
     "late": {
      "years": [
@@ -86,7 +86,7 @@
      ],
      "full_years": 28,
      "flood_days": 159,
-     "mean": 5.678571428571429
+     "mean": 5.6785714286
     },
     "recent": {
      "years": [
@@ -107,72 +107,72 @@
      2003,
      2004
     ],
-    "ratio_late_to_early": 4.990259740259741,
-    "ratio_recent_to_early": 7.909090909090908,
+    "ratio_late_to_early": 4.9902597403,
+    "ratio_recent_to_early": 7.9090909091,
     "flood_days_all_years": 251,
     "flagged_values_only": 1,
     "mk_all": {
      "s": 1286,
-     "z": 4.625455338447129,
-     "p_two_sided": 3.737763440792942e-06,
-     "tau": 0.3210986267166042
+     "z": 4.6254553384,
+     "p_two_sided": 3.7378e-06,
+     "tau": 0.3210986267
     },
-    "perm_p_late_vs_early": 4.999750012499375e-05,
+    "perm_p_late_vs_early": 4.99975e-05,
     "counterfactual_mk": {
      "s": -158,
-     "z": -0.6548529544349424,
-     "p_two_sided": 0.5125624325464435,
-     "tau": -0.03945068664169788
+     "z": -0.6548529544,
+     "p_two_sided": 0.5125624325,
+     "tau": -0.0394506866
     },
     "counterfactual_late_mean": 0.75,
-    "counterfactual_early_mean": 0.9655172413793104,
+    "counterfactual_early_mean": 0.9655172414,
     "river": {
      "90": {
       "early_river": 22,
       "late_river": 85,
       "recent_river": 39,
-      "early_nonriver_mean": 0.3793103448275862,
-      "late_nonriver_mean": 2.642857142857143,
+      "early_nonriver_mean": 0.3793103448,
+      "late_nonriver_mean": 2.6428571429,
       "recent_nonriver_mean": 5.1,
       "mk_nonriver": {
        "s": 1375,
-       "z": 5.268261875453833,
-       "p_two_sided": 1.37721543661005e-07,
-       "tau": 0.3433208489388265
+       "z": 5.2682618755,
+       "p_two_sided": 1.377e-07,
+       "tau": 0.3433208489
       },
-      "perm_p_nonriver_late_vs_early": 4.999750012499375e-05,
+      "perm_p_nonriver_late_vs_early": 4.99975e-05,
       "recent_river_at_1930s_level": 3
      },
      "95": {
       "early_river": 19,
       "late_river": 71,
       "recent_river": 31,
-      "early_nonriver_mean": 0.4827586206896552,
-      "late_nonriver_mean": 3.142857142857143,
+      "early_nonriver_mean": 0.4827586207,
+      "late_nonriver_mean": 3.1428571429,
       "recent_nonriver_mean": 5.9,
       "mk_nonriver": {
        "s": 1465,
-       "z": 5.449739743765733,
-       "p_two_sided": 5.0443582215462104e-08,
-       "tau": 0.365792759051186
+       "z": 5.4497397438,
+       "p_two_sided": 5.04e-08,
+       "tau": 0.3657927591
       },
-      "perm_p_nonriver_late_vs_early": 4.999750012499375e-05,
+      "perm_p_nonriver_late_vs_early": 4.99975e-05,
       "recent_river_at_1930s_level": 3
      },
      "99": {
       "early_river": 14,
       "late_river": 47,
       "recent_river": 17,
-      "early_nonriver_mean": 0.6551724137931034,
+      "early_nonriver_mean": 0.6551724138,
       "late_nonriver_mean": 4.0,
       "recent_nonriver_mean": 7.3,
       "mk_nonriver": {
        "s": 1368,
-       "z": 4.994309209767436,
-       "p_two_sided": 5.904673056417508e-07,
-       "tau": 0.3415730337078652
+       "z": 4.9943092098,
+       "p_two_sided": 5.905e-07,
+       "tau": 0.3415730337
       },
-      "perm_p_nonriver_late_vs_early": 4.999750012499375e-05,
+      "perm_p_nonriver_late_vs_early": 4.99975e-05,
       "recent_river_at_1930s_level": 2
      }
     }
@@ -183,7 +183,7 @@
      "days": 365,
      "observed_days": 260,
      "days_with_any_data": 261,
-     "coverage": 0.7123287671232876,
+     "coverage": 0.7123287671,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -1107,7 +1107,7 @@
      "days": 365,
      "observed_days": 334,
      "days_with_any_data": 334,
-     "coverage": 0.915068493150685,
+     "coverage": 0.9150684932,
      "full_year": true,
      "flood_days": 4,
      "flood_days_clean": 4,
@@ -1149,7 +1149,7 @@
      "days": 365,
      "observed_days": 334,
      "days_with_any_data": 334,
-     "coverage": 0.915068493150685,
+     "coverage": 0.9150684932,
      "full_year": true,
      "flood_days": 1,
      "flood_days_clean": 1,
@@ -1191,7 +1191,7 @@
      "days": 365,
      "observed_days": 349,
      "days_with_any_data": 351,
-     "coverage": 0.9561643835616438,
+     "coverage": 0.9561643836,
      "full_year": true,
      "flood_days": 6,
      "flood_days_clean": 6,
@@ -1212,7 +1212,7 @@
      "days": 366,
      "observed_days": 325,
      "days_with_any_data": 326,
-     "coverage": 0.8879781420765027,
+     "coverage": 0.8879781421,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -1233,7 +1233,7 @@
      "days": 365,
      "observed_days": 331,
      "days_with_any_data": 333,
-     "coverage": 0.9068493150684932,
+     "coverage": 0.9068493151,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -1275,7 +1275,7 @@
      "days": 365,
      "observed_days": 345,
      "days_with_any_data": 347,
-     "coverage": 0.9452054794520548,
+     "coverage": 0.9452054795,
      "full_year": true,
      "flood_days": 2,
      "flood_days_clean": 2,
@@ -1380,7 +1380,7 @@
      "days": 366,
      "observed_days": 354,
      "days_with_any_data": 356,
-     "coverage": 0.9672131147540983,
+     "coverage": 0.9672131148,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -1401,7 +1401,7 @@
      "days": 365,
      "observed_days": 319,
      "days_with_any_data": 320,
-     "coverage": 0.873972602739726,
+     "coverage": 0.8739726027,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -1695,7 +1695,7 @@
      "days": 365,
      "observed_days": 281,
      "days_with_any_data": 289,
-     "coverage": 0.7698630136986301,
+     "coverage": 0.7698630137,
      "full_year": false,
      "flood_days": 6,
      "flood_days_clean": 6,
@@ -1716,7 +1716,7 @@
      "days": 366,
      "observed_days": 61,
      "days_with_any_data": 62,
-     "coverage": 0.16666666666666666,
+     "coverage": 0.1666666667,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -1968,7 +1968,7 @@
      "days": 366,
      "observed_days": 348,
      "days_with_any_data": 351,
-     "coverage": 0.9508196721311475,
+     "coverage": 0.9508196721,
      "full_year": true,
      "flood_days": 6,
      "flood_days_clean": 6,
@@ -3453,10 +3453,10 @@
    "threshold_above_mhhw_m": 0.52,
    "datum_epoch": "1983-2001",
    "sea_level_trend_computed": {
-    "mm_per_year": 3.32365960838261,
-    "se_mm_per_year": 0.06206829651936974,
-    "ci95_mm_per_year": 0.12165386117796469,
-    "lag1_autocorr": 0.3515875372415849,
+    "mm_per_year": 3.3236596084,
+    "se_mm_per_year": 0.0620682965,
+    "ci95_mm_per_year": 0.1216538612,
+    "lag1_autocorr": 0.3515875372,
     "months": 1458,
     "first": "1902-07",
     "last": "2025-12"
@@ -3475,7 +3475,7 @@
      ],
      "full_years": 30,
      "flood_days": 20,
-     "mean": 0.6666666666666666
+     "mean": 0.6666666667
     },
     "late": {
      "years": [
@@ -3509,18 +3509,18 @@
     "flagged_values_only": 1,
     "mk_all": {
      "s": 1686,
-     "z": 5.943719761129835,
-     "p_two_sided": 2.7862577988654026e-09,
-     "tau": 0.4027711419015767
+     "z": 5.9437197611,
+     "p_two_sided": 2.8e-09,
+     "tau": 0.4027711419
     },
-    "perm_p_late_vs_early": 4.999750012499375e-05,
+    "perm_p_late_vs_early": 4.99975e-05,
     "counterfactual_mk": {
      "s": 13,
-     "z": 0.05268109038781087,
-     "p_two_sided": 0.957986005785559,
-     "tau": 0.003105590062111801
+     "z": 0.0526810904,
+     "p_two_sided": 0.9579860058,
+     "tau": 0.0031055901
     },
-    "counterfactual_late_mean": 0.5333333333333333,
+    "counterfactual_late_mean": 0.5333333333,
     "counterfactual_early_mean": 0.6
    },
    "years": [
@@ -3949,7 +3949,7 @@
      "days": 365,
      "observed_days": 335,
      "days_with_any_data": 339,
-     "coverage": 0.9178082191780822,
+     "coverage": 0.9178082192,
      "full_year": true,
      "flood_days": 2,
      "flood_days_clean": 2,
@@ -4222,7 +4222,7 @@
      "days": 366,
      "observed_days": 338,
      "days_with_any_data": 340,
-     "coverage": 0.9234972677595629,
+     "coverage": 0.9234972678,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -4306,7 +4306,7 @@
      "days": 366,
      "observed_days": 311,
      "days_with_any_data": 316,
-     "coverage": 0.8497267759562842,
+     "coverage": 0.849726776,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -4369,7 +4369,7 @@
      "days": 365,
      "observed_days": 289,
      "days_with_any_data": 293,
-     "coverage": 0.7917808219178082,
+     "coverage": 0.7917808219,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -4411,7 +4411,7 @@
      "days": 365,
      "observed_days": 334,
      "days_with_any_data": 334,
-     "coverage": 0.915068493150685,
+     "coverage": 0.9150684932,
      "full_year": true,
      "flood_days": 3,
      "flood_days_clean": 3,
@@ -4432,7 +4432,7 @@
      "days": 365,
      "observed_days": 290,
      "days_with_any_data": 295,
-     "coverage": 0.7945205479452054,
+     "coverage": 0.7945205479,
      "full_year": false,
      "flood_days": 2,
      "flood_days_clean": 2,
@@ -4474,7 +4474,7 @@
      "days": 366,
      "observed_days": 359,
      "days_with_any_data": 361,
-     "coverage": 0.9808743169398907,
+     "coverage": 0.9808743169,
      "full_year": true,
      "flood_days": 1,
      "flood_days_clean": 1,
@@ -4495,7 +4495,7 @@
      "days": 365,
      "observed_days": 332,
      "days_with_any_data": 334,
-     "coverage": 0.9095890410958904,
+     "coverage": 0.9095890411,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -4516,7 +4516,7 @@
      "days": 365,
      "observed_days": 357,
      "days_with_any_data": 360,
-     "coverage": 0.9780821917808219,
+     "coverage": 0.9780821918,
      "full_year": true,
      "flood_days": 1,
      "flood_days_clean": 1,
@@ -4537,7 +4537,7 @@
      "days": 365,
      "observed_days": 350,
      "days_with_any_data": 351,
-     "coverage": 0.958904109589041,
+     "coverage": 0.9589041096,
      "full_year": true,
      "flood_days": 2,
      "flood_days_clean": 2,
@@ -4579,7 +4579,7 @@
      "days": 365,
      "observed_days": 346,
      "days_with_any_data": 347,
-     "coverage": 0.947945205479452,
+     "coverage": 0.9479452055,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -4768,7 +4768,7 @@
      "days": 365,
      "observed_days": 339,
      "days_with_any_data": 341,
-     "coverage": 0.9287671232876712,
+     "coverage": 0.9287671233,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -5230,7 +5230,7 @@
      "days": 366,
      "observed_days": 359,
      "days_with_any_data": 361,
-     "coverage": 0.9808743169398907,
+     "coverage": 0.9808743169,
      "full_year": true,
      "flood_days": 5,
      "flood_days_clean": 5,
@@ -5537,10 +5537,10 @@
    "threshold_above_mhhw_m": 0.517,
    "datum_epoch": "1983-2001",
    "sea_level_trend_computed": {
-    "mm_per_year": 3.908559107127665,
-    "se_mm_per_year": 0.10163681080008911,
-    "ci95_mm_per_year": 0.19920814916817467,
-    "lag1_autocorr": 0.41846949783210885,
+    "mm_per_year": 3.9085591071,
+    "se_mm_per_year": 0.1016368108,
+    "ci95_mm_per_year": 0.1992081492,
+    "lag1_autocorr": 0.4184694978,
     "months": 1099,
     "first": "1928-09",
     "last": "2025-12"
@@ -5559,7 +5559,7 @@
      ],
      "full_years": 27,
      "flood_days": 13,
-     "mean": 0.48148148148148145
+     "mean": 0.4814814815
     },
     "late": {
      "years": [
@@ -5568,7 +5568,7 @@
      ],
      "full_years": 29,
      "flood_days": 166,
-     "mean": 5.724137931034483
+     "mean": 5.724137931
     },
     "recent": {
      "years": [
@@ -5593,25 +5593,25 @@
      1982,
      2000
     ],
-    "ratio_late_to_early": 11.888594164456235,
-    "ratio_recent_to_early": 22.223076923076924,
+    "ratio_late_to_early": 11.8885941645,
+    "ratio_recent_to_early": 22.2230769231,
     "flood_days_all_years": 202,
     "flagged_values_only": 0,
     "mk_all": {
      "s": 1496,
-     "z": 6.085487284335156,
-     "p_two_sided": 1.1613754207266542e-09,
-     "tau": 0.40930232558139534
+     "z": 6.0854872843,
+     "p_two_sided": 1.2e-09,
+     "tau": 0.4093023256
     },
-    "perm_p_late_vs_early": 4.999750012499375e-05,
+    "perm_p_late_vs_early": 4.99975e-05,
     "counterfactual_mk": {
      "s": -80,
-     "z": -0.44721598409782365,
-     "p_two_sided": 0.6547191215574011,
-     "tau": -0.02188782489740082
+     "z": -0.4472159841,
+     "p_two_sided": 0.6547191216,
+     "tau": -0.0218878249
     },
-    "counterfactual_late_mean": 0.3448275862068966,
-    "counterfactual_early_mean": 0.37037037037037035
+    "counterfactual_late_mean": 0.3448275862,
+    "counterfactual_early_mean": 0.3703703704
    },
    "years": [
     {
@@ -5724,7 +5724,7 @@
      "days": 366,
      "observed_days": 354,
      "days_with_any_data": 357,
-     "coverage": 0.9672131147540983,
+     "coverage": 0.9672131148,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -5745,7 +5745,7 @@
      "days": 365,
      "observed_days": 104,
      "days_with_any_data": 105,
-     "coverage": 0.28493150684931506,
+     "coverage": 0.2849315068,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -5766,7 +5766,7 @@
      "days": 365,
      "observed_days": 345,
      "days_with_any_data": 349,
-     "coverage": 0.9452054794520548,
+     "coverage": 0.9452054795,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -5829,7 +5829,7 @@
      "days": 365,
      "observed_days": 343,
      "days_with_any_data": 349,
-     "coverage": 0.9397260273972603,
+     "coverage": 0.9397260274,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -5913,7 +5913,7 @@
      "days": 365,
      "observed_days": 346,
      "days_with_any_data": 347,
-     "coverage": 0.947945205479452,
+     "coverage": 0.9479452055,
      "full_year": true,
      "flood_days": 1,
      "flood_days_clean": 1,
@@ -5934,7 +5934,7 @@
      "days": 365,
      "observed_days": 92,
      "days_with_any_data": 92,
-     "coverage": 0.25205479452054796,
+     "coverage": 0.2520547945,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6165,7 +6165,7 @@
      "days": 365,
      "observed_days": 354,
      "days_with_any_data": 357,
-     "coverage": 0.9698630136986301,
+     "coverage": 0.9698630137,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6186,7 +6186,7 @@
      "days": 365,
      "observed_days": 231,
      "days_with_any_data": 234,
-     "coverage": 0.6328767123287671,
+     "coverage": 0.6328767123,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6228,7 +6228,7 @@
      "days": 366,
      "observed_days": 332,
      "days_with_any_data": 336,
-     "coverage": 0.907103825136612,
+     "coverage": 0.9071038251,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6270,7 +6270,7 @@
      "days": 365,
      "observed_days": 347,
      "days_with_any_data": 353,
-     "coverage": 0.9506849315068493,
+     "coverage": 0.9506849315,
      "full_year": true,
      "flood_days": 2,
      "flood_days_clean": 2,
@@ -6417,7 +6417,7 @@
      "days": 365,
      "observed_days": 224,
      "days_with_any_data": 225,
-     "coverage": 0.6136986301369863,
+     "coverage": 0.6136986301,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6438,7 +6438,7 @@
      "days": 365,
      "observed_days": 323,
      "days_with_any_data": 326,
-     "coverage": 0.8849315068493151,
+     "coverage": 0.8849315068,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6459,7 +6459,7 @@
      "days": 365,
      "observed_days": 357,
      "days_with_any_data": 360,
-     "coverage": 0.9780821917808219,
+     "coverage": 0.9780821918,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6480,7 +6480,7 @@
      "days": 366,
      "observed_days": 348,
      "days_with_any_data": 361,
-     "coverage": 0.9508196721311475,
+     "coverage": 0.9508196721,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6501,7 +6501,7 @@
      "days": 365,
      "observed_days": 274,
      "days_with_any_data": 274,
-     "coverage": 0.7506849315068493,
+     "coverage": 0.7506849315,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6543,7 +6543,7 @@
      "days": 365,
      "observed_days": 341,
      "days_with_any_data": 347,
-     "coverage": 0.9342465753424658,
+     "coverage": 0.9342465753,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6564,7 +6564,7 @@
      "days": 366,
      "observed_days": 360,
      "days_with_any_data": 363,
-     "coverage": 0.9836065573770492,
+     "coverage": 0.9836065574,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6585,7 +6585,7 @@
      "days": 365,
      "observed_days": 313,
      "days_with_any_data": 317,
-     "coverage": 0.8575342465753425,
+     "coverage": 0.8575342466,
      "full_year": false,
      "flood_days": 1,
      "flood_days_clean": 1,
@@ -6606,7 +6606,7 @@
      "days": 365,
      "observed_days": 330,
      "days_with_any_data": 333,
-     "coverage": 0.9041095890410958,
+     "coverage": 0.904109589,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6627,7 +6627,7 @@
      "days": 365,
      "observed_days": 347,
      "days_with_any_data": 348,
-     "coverage": 0.9506849315068493,
+     "coverage": 0.9506849315,
      "full_year": true,
      "flood_days": 2,
      "flood_days_clean": 2,
@@ -6648,7 +6648,7 @@
      "days": 366,
      "observed_days": 362,
      "days_with_any_data": 364,
-     "coverage": 0.9890710382513661,
+     "coverage": 0.9890710383,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6690,7 +6690,7 @@
      "days": 365,
      "observed_days": 326,
      "days_with_any_data": 328,
-     "coverage": 0.8931506849315068,
+     "coverage": 0.8931506849,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -6921,7 +6921,7 @@
      "days": 365,
      "observed_days": 351,
      "days_with_any_data": 353,
-     "coverage": 0.9616438356164384,
+     "coverage": 0.9616438356,
      "full_year": true,
      "flood_days": 1,
      "flood_days_clean": 1,
@@ -6942,7 +6942,7 @@
      "days": 365,
      "observed_days": 352,
      "days_with_any_data": 353,
-     "coverage": 0.9643835616438357,
+     "coverage": 0.9643835616,
      "full_year": true,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -7068,7 +7068,7 @@
      "days": 366,
      "observed_days": 241,
      "days_with_any_data": 245,
-     "coverage": 0.6584699453551912,
+     "coverage": 0.6584699454,
      "full_year": false,
      "flood_days": 0,
      "flood_days_clean": 0,
@@ -7626,10 +7626,10 @@
  },
  "nws_threshold_check": {
   "threshold_ft": 9.85,
-  "early_mean": 0.7586206896551724,
-  "late_mean": 2.3214285714285716,
+  "early_mean": 0.7586206897,
+  "late_mean": 2.3214285714,
   "recent_mean": 3.1,
-  "ratio_late_to_early": 3.0600649350649354
+  "ratio_late_to_early": 3.0600649351
  },
  "decades_dc": [
   {
@@ -7709,8 +7709,8 @@
    "full_years": 6,
    "flood_days": 51,
    "per_year": 8.5,
-   "river_per_year": 1.3333333333333333,
-   "at_1930s_level_per_year": 0.3333333333333333
+   "river_per_year": 1.3333333333,
+   "at_1930s_level_per_year": 0.3333333333
   }
  ],
  "noaa_comparison": {
@@ -7718,7 +7718,7 @@
    "years_compared": 90,
    "ours_total": 245,
    "noaa_total": 246,
-   "mean_abs_diff": 0.34444444444444444,
+   "mean_abs_diff": 0.3444444444,
    "years_identical": 65,
    "years_differing_by_2_or_more": [
     {
@@ -7759,7 +7759,7 @@
    "years_compared": 92,
    "ours_total": 200,
    "noaa_total": 192,
-   "mean_abs_diff": 0.30434782608695654,
+   "mean_abs_diff": 0.3043478261,
    "years_identical": 72,
    "years_differing_by_2_or_more": [
     {
@@ -7795,7 +7795,7 @@
    "years_compared": 86,
    "ours_total": 201,
    "noaa_total": 192,
-   "mean_abs_diff": 0.3372093023255814,
+   "mean_abs_diff": 0.3372093023,
    "years_identical": 65,
    "years_differing_by_2_or_more": [
     {

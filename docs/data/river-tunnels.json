@@ -1,0 +1,1497 @@
+{
+ "title": "Did low-oxygen days in the Anacostia River fall after DC Water’s sewer tunnels opened?",
+ "tunnels": {
+  "anacostia_river_tunnel": {
+   "opened": "2018-03-28",
+   "url": "https://www.dcwater.com/whats-going-on/news/dc-water-delivers-cleaner-anacostia-river-opening-first-leg-massive-tunnel",
+   "note": null
+  },
+  "northeast_boundary_tunnel": {
+   "opened": "2023-09-15",
+   "url": "https://www.dcwater.com/projects/northeast-boundary-tunnel-project-0",
+   "note": null
+  },
+  "potomac_river_tunnel": {
+   "completion": "2030",
+   "url": "https://www.dcwater.com/projects/potomac-river-tunnel-project"
+  },
+  "quotes": {
+   "art_date": "March 28, 2018",
+   "art_commissioned": "Today, the District of Columbia Water and Sewer Authority (DC Water) commissioned its 7-mile-long tunnel segment that will substantially reduce combined sewer overflows to the Anacostia River, dramatically improving the river’s health.",
+   "art_80": "Combined with the new 225 million-gallon-per-day Wet Weather Treatment Facility at Blue Plains, this tunnel portion will reduce combined sewer overflows by more than 80 percent.",
+   "art_next": "The complete tunnel system will capture 98 percent of sewage overflows to the Anacostia.",
+   "nebt_operation": "The NEBT was placed in operation on September 15, 2023.",
+   "nebt_98": "It completes all the CSO controls required for the Anacostia River, providing a 98% reduction in CSO overflow volume in an average rainfall year.",
+   "prt_2030": "When completed in 2030, the tunnel will improve water quality and aesthetics of the Potomac River for the benefit of all."
+  }
+ },
+ "yearly": [
+  {
+   "year": 2000,
+   "weather": {
+    "air_c": 22.7963,
+    "ln_ne": 4.3432,
+    "ne_cfs": 76.9508,
+    "rain_mm": 485.9
+   },
+   "anacostia": {
+    "readings": 52,
+    "low": 23,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.4423,
+    "covered": true
+   },
+   "potomac": null,
+   "riverdale": null
+  },
+  {
+   "year": 2001,
+   "weather": {
+    "air_c": 23.6672,
+    "ln_ne": 4.4212,
+    "ne_cfs": 83.1992,
+    "rain_mm": 352.7
+   },
+   "anacostia": {
+    "readings": 42,
+    "low": 18,
+    "visits": 7,
+    "stations": 10,
+    "share": 0.4286,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 1,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0625,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2002,
+   "weather": {
+    "air_c": 25.4615,
+    "ln_ne": 3.3966,
+    "ne_cfs": 29.8633,
+    "rain_mm": 247.5
+   },
+   "anacostia": {
+    "readings": 52,
+    "low": 21,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.4038,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 1,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0625,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2003,
+   "weather": {
+    "air_c": 23.6824,
+    "ln_ne": 5.369,
+    "ne_cfs": 214.6434,
+    "rain_mm": 639.0
+   },
+   "anacostia": {
+    "readings": 49,
+    "low": 26,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.5306,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2004,
+   "weather": {
+    "air_c": 23.8246,
+    "ln_ne": 4.8344,
+    "ne_cfs": 125.7582,
+    "rain_mm": 524.8
+   },
+   "anacostia": {
+    "readings": 50,
+    "low": 9,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.18,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 14,
+    "low": 1,
+    "visits": 7,
+    "stations": 2,
+    "share": 0.0714,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2005,
+   "weather": {
+    "air_c": 25.4701,
+    "ln_ne": 4.0182,
+    "ne_cfs": 55.6025,
+    "rain_mm": 289.4,
+    "water_c": 23.6644
+   },
+   "anacostia": {
+    "readings": 48,
+    "low": 12,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.25,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2006,
+   "weather": {
+    "air_c": 24.3848,
+    "ln_ne": 4.5885,
+    "ne_cfs": 98.3466,
+    "rain_mm": 633.2
+   },
+   "anacostia": {
+    "readings": 52,
+    "low": 12,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.2308,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 1,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0625,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2007,
+   "weather": {
+    "air_c": 25.0152,
+    "ln_ne": 3.0369,
+    "ne_cfs": 20.8401,
+    "rain_mm": 199.6
+   },
+   "anacostia": {
+    "readings": 47,
+    "low": 11,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.234,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": null
+  },
+  {
+   "year": 2008,
+   "weather": {
+    "air_c": 25.3525,
+    "ln_ne": 4.0191,
+    "ne_cfs": 55.6538,
+    "rain_mm": 407.8,
+    "water_c": 23.6787
+   },
+   "anacostia": {
+    "readings": 50,
+    "low": 15,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.3,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 112,
+    "low_2h_days": 1,
+    "low_instant_days": 9,
+    "share_2h": 0.0089,
+    "covered": true
+   }
+  },
+  {
+   "year": 2009,
+   "weather": {
+    "air_c": 23.9984,
+    "ln_ne": 4.5681,
+    "ne_cfs": 96.3566,
+    "rain_mm": 322.6,
+    "water_c": 22.9025
+   },
+   "anacostia": {
+    "readings": 52,
+    "low": 15,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.2885,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 114,
+    "low_2h_days": 3,
+    "low_instant_days": 5,
+    "share_2h": 0.0263,
+    "covered": true
+   }
+  },
+  {
+   "year": 2010,
+   "weather": {
+    "air_c": 26.5775,
+    "ln_ne": 4.2632,
+    "ne_cfs": 71.0346,
+    "rain_mm": 397.9,
+    "water_c": 24.8059
+   },
+   "anacostia": {
+    "readings": 45,
+    "low": 10,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.2222,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 110,
+    "low_2h_days": 0,
+    "low_instant_days": 1,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2011,
+   "weather": {
+    "air_c": 25.925,
+    "ln_ne": 4.9244,
+    "ne_cfs": 137.6079,
+    "rain_mm": 571.2,
+    "water_c": 24.322
+   },
+   "anacostia": {
+    "readings": 49,
+    "low": 20,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.4082,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 1,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0625,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 113,
+    "low_2h_days": 6,
+    "low_instant_days": 8,
+    "share_2h": 0.0531,
+    "covered": true
+   }
+  },
+  {
+   "year": 2012,
+   "weather": {
+    "air_c": 25.7898,
+    "ln_ne": 3.6365,
+    "ne_cfs": 37.9587,
+    "rain_mm": 311.5,
+    "water_c": 24.421
+   },
+   "anacostia": {
+    "readings": 47,
+    "low": 24,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.5106,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 16,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 114,
+    "low_2h_days": 7,
+    "low_instant_days": 14,
+    "share_2h": 0.0614,
+    "covered": true
+   }
+  },
+  {
+   "year": 2013,
+   "weather": {
+    "air_c": 24.7615,
+    "ln_ne": 4.1043,
+    "ne_cfs": 60.6023,
+    "rain_mm": 430.9,
+    "water_c": 23.5942
+   },
+   "anacostia": {
+    "readings": 12,
+    "low": 8,
+    "visits": 5,
+    "stations": 3,
+    "share": 0.6667,
+    "covered": false
+   },
+   "potomac": {
+    "readings": 8,
+    "low": 0,
+    "visits": 4,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 109,
+    "low_2h_days": 0,
+    "low_instant_days": 8,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2014,
+   "weather": {
+    "air_c": 25.0332,
+    "ln_ne": 4.2089,
+    "ne_cfs": 67.282,
+    "rain_mm": 317.3,
+    "water_c": 23.1197
+   },
+   "anacostia": {
+    "readings": 50,
+    "low": 23,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.46,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 15,
+    "low": 0,
+    "visits": 8,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 104,
+    "low_2h_days": 0,
+    "low_instant_days": 8,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2015,
+   "weather": {
+    "air_c": 25.8107,
+    "ln_ne": 4.6704,
+    "ne_cfs": 106.7377,
+    "rain_mm": 514.8,
+    "water_c": 23.773
+   },
+   "anacostia": {
+    "readings": 41,
+    "low": 18,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.439,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 11,
+    "low": 0,
+    "visits": 6,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 112,
+    "low_2h_days": 3,
+    "low_instant_days": 9,
+    "share_2h": 0.0268,
+    "covered": true
+   }
+  },
+  {
+   "year": 2016,
+   "weather": {
+    "air_c": 26.3738,
+    "ln_ne": 4.0897,
+    "ne_cfs": 59.7197,
+    "rain_mm": 307.6,
+    "water_c": 24.8197
+   },
+   "anacostia": {
+    "readings": 28,
+    "low": 19,
+    "visits": 8,
+    "stations": 10,
+    "share": 0.6786,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 12,
+    "low": 0,
+    "visits": 7,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 115,
+    "low_2h_days": 0,
+    "low_instant_days": 0,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2017,
+   "weather": {
+    "air_c": 25.1504,
+    "ln_ne": 4.3634,
+    "ne_cfs": 78.5254,
+    "rain_mm": 413.9,
+    "water_c": 23.6279
+   },
+   "anacostia": {
+    "readings": 67,
+    "low": 40,
+    "visits": 13,
+    "stations": 10,
+    "share": 0.597,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 26,
+    "low": 0,
+    "visits": 13,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 114,
+    "low_2h_days": 3,
+    "low_instant_days": 5,
+    "share_2h": 0.0263,
+    "covered": true
+   }
+  },
+  {
+   "year": 2018,
+   "weather": {
+    "air_c": 25.7619,
+    "ln_ne": 5.2216,
+    "ne_cfs": 185.2221,
+    "rain_mm": 758.6,
+    "water_c": 24.0648
+   },
+   "anacostia": {
+    "readings": 73,
+    "low": 26,
+    "visits": 16,
+    "stations": 10,
+    "share": 0.3562,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 32,
+    "low": 0,
+    "visits": 16,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 121,
+    "low_2h_days": 1,
+    "low_instant_days": 2,
+    "share_2h": 0.0083,
+    "covered": true
+   }
+  },
+  {
+   "year": 2019,
+   "weather": {
+    "air_c": 25.9955,
+    "ln_ne": 3.921,
+    "ne_cfs": 50.4484,
+    "rain_mm": 330.7,
+    "water_c": 24.3869
+   },
+   "anacostia": {
+    "readings": 82,
+    "low": 44,
+    "visits": 18,
+    "stations": 10,
+    "share": 0.5366,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 36,
+    "low": 0,
+    "visits": 18,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 110,
+    "low_2h_days": 22,
+    "low_instant_days": 25,
+    "share_2h": 0.2,
+    "covered": true
+   }
+  },
+  {
+   "year": 2020,
+   "weather": {
+    "air_c": 25.4033,
+    "ln_ne": 4.9683,
+    "ne_cfs": 143.7836,
+    "rain_mm": 617.1,
+    "water_c": 23.9721
+   },
+   "anacostia": null,
+   "potomac": null,
+   "riverdale": {
+    "complete_days": 117,
+    "low_2h_days": 0,
+    "low_instant_days": 0,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2021,
+   "weather": {
+    "air_c": 25.5139,
+    "ln_ne": 4.5209,
+    "ne_cfs": 91.9213,
+    "rain_mm": 580.6,
+    "water_c": 24.1975
+   },
+   "anacostia": {
+    "readings": 43,
+    "low": 18,
+    "visits": 9,
+    "stations": 10,
+    "share": 0.4186,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 18,
+    "low": 0,
+    "visits": 9,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 117,
+    "low_2h_days": 0,
+    "low_instant_days": 0,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2022,
+   "weather": {
+    "air_c": 25.332,
+    "ln_ne": 4.7294,
+    "ne_cfs": 113.227,
+    "rain_mm": 388.0,
+    "water_c": 23.7992
+   },
+   "anacostia": {
+    "readings": 74,
+    "low": 49,
+    "visits": 17,
+    "stations": 10,
+    "share": 0.6622,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 32,
+    "low": 1,
+    "visits": 16,
+    "stations": 2,
+    "share": 0.0312,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 117,
+    "low_2h_days": 0,
+    "low_instant_days": 0,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  },
+  {
+   "year": 2023,
+   "weather": {
+    "air_c": 24.9848,
+    "ln_ne": 4.05,
+    "ne_cfs": 57.3989,
+    "rain_mm": 403.4,
+    "water_c": 23.5881
+   },
+   "anacostia": {
+    "readings": 78,
+    "low": 42,
+    "visits": 17,
+    "stations": 10,
+    "share": 0.5385,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 31,
+    "low": 1,
+    "visits": 16,
+    "stations": 2,
+    "share": 0.0323,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 108,
+    "low_2h_days": 16,
+    "low_instant_days": 31,
+    "share_2h": 0.1481,
+    "covered": true
+   }
+  },
+  {
+   "year": 2024,
+   "weather": {
+    "air_c": 26.0307,
+    "ln_ne": 3.6992,
+    "ne_cfs": 40.417,
+    "rain_mm": 327.0,
+    "water_c": 24.9563
+   },
+   "anacostia": {
+    "readings": 79,
+    "low": 37,
+    "visits": 17,
+    "stations": 10,
+    "share": 0.4684,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 34,
+    "low": 1,
+    "visits": 17,
+    "stations": 2,
+    "share": 0.0294,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 118,
+    "low_2h_days": 45,
+    "low_instant_days": 52,
+    "share_2h": 0.3814,
+    "covered": true
+   }
+  },
+  {
+   "year": 2025,
+   "weather": {
+    "air_c": 24.9225,
+    "ln_ne": 4.4088,
+    "ne_cfs": 82.1705,
+    "rain_mm": 328.8,
+    "water_c": 23.9664
+   },
+   "anacostia": {
+    "readings": 82,
+    "low": 42,
+    "visits": 18,
+    "stations": 10,
+    "share": 0.5122,
+    "covered": true
+   },
+   "potomac": {
+    "readings": 32,
+    "low": 0,
+    "visits": 17,
+    "stations": 2,
+    "share": 0.0,
+    "covered": true
+   },
+   "riverdale": {
+    "complete_days": 117,
+    "low_2h_days": 0,
+    "low_instant_days": 0,
+    "share_2h": 0.0,
+    "covered": true
+   }
+  }
+ ],
+ "periods": {
+  "anacostia": {
+   "before": {
+    "years": [
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2014,
+     2015,
+     2016,
+     2017
+    ],
+    "mean_share": 0.3885
+   },
+   "art": {
+    "years": [
+     2018,
+     2019,
+     2021,
+     2022,
+     2023
+    ],
+    "mean_share": 0.5024,
+    "mean_predicted": 0.415,
+    "mean_residual": 0.0874,
+    "years_outside_interval": []
+   },
+   "nebt": {
+    "years": [
+     2024,
+     2025
+    ],
+    "mean_share": 0.4903,
+    "mean_predicted": 0.4499,
+    "mean_residual": 0.0403,
+    "years_outside_interval": []
+   }
+  },
+  "potomac": {
+   "before": {
+    "years": [
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017
+    ],
+    "mean_share": 0.0189
+   },
+   "art": {
+    "years": [
+     2018,
+     2019,
+     2021,
+     2022,
+     2023
+    ],
+    "mean_share": 0.0127
+   },
+   "nebt": {
+    "years": [
+     2024,
+     2025
+    ],
+    "mean_share": 0.0147
+   }
+  },
+  "riverdale": {
+   "before": {
+    "years": [
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017
+    ],
+    "mean_share": 0.0203
+   },
+   "art": {
+    "years": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "mean_share": 0.0594,
+    "mean_predicted": 0.024,
+    "mean_residual": 0.0354,
+    "years_outside_interval": [
+     2019,
+     2023
+    ]
+   },
+   "nebt": {
+    "years": [
+     2024,
+     2025
+    ],
+    "mean_share": 0.1907,
+    "mean_predicted": 0.0204,
+    "mean_residual": 0.1703,
+    "years_outside_interval": [
+     2024
+    ]
+   }
+  }
+ },
+ "control_comparison": {
+  "art": {
+   "pre_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "post_years": [
+    2018,
+    2019,
+    2021,
+    2022,
+    2023
+   ],
+   "pre_mean_gap": 0.365,
+   "post_mean_gap": 0.4897,
+   "change_in_gap": 0.1247,
+   "boot95": [
+    0.0124,
+    0.238
+   ],
+   "boot_reps": 10000,
+   "seed": 20261221
+  },
+  "nebt": {
+   "pre_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "post_years": [
+    2024,
+    2025
+   ],
+   "pre_mean_gap": 0.365,
+   "post_mean_gap": 0.4756,
+   "change_in_gap": 0.1105,
+   "boot95": [
+    0.0176,
+    0.1995
+   ],
+   "boot_reps": 10000,
+   "seed": 20261221
+  }
+ },
+ "pre_trend": {
+  "years": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2014,
+   2015,
+   2016,
+   2017
+  ],
+  "slope_per_year": 0.0148,
+  "se": 0.0067,
+  "df": 14
+ },
+ "models": {
+  "anacostia": {
+   "label": "water temperature and flow",
+   "kind": "anacostia",
+   "predictors": [
+    "water_c",
+    "ln_ne"
+   ],
+   "fit_years": [
+    2005,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "n_fit": 10,
+   "r2": 0.0618,
+   "residual_sd": 0.167,
+   "coefficients": [
+    -0.7377,
+    0.0527,
+    -0.0253
+   ],
+   "rows": [
+    {
+     "year": 2018,
+     "observed": 0.3562,
+     "predicted": 0.3994,
+     "low": 0.0,
+     "high": 0.9405,
+     "residual": -0.0433,
+     "outside": false
+    },
+    {
+     "year": 2019,
+     "observed": 0.5366,
+     "predicted": 0.4494,
+     "low": 0.0108,
+     "high": 0.8879,
+     "residual": 0.0872,
+     "outside": false
+    },
+    {
+     "year": 2021,
+     "observed": 0.4186,
+     "predicted": 0.4242,
+     "low": 0.0,
+     "high": 0.8539,
+     "residual": -0.0056,
+     "outside": false
+    },
+    {
+     "year": 2022,
+     "observed": 0.6622,
+     "predicted": 0.3979,
+     "low": 0.0,
+     "high": 0.842,
+     "residual": 0.2643,
+     "outside": false
+    },
+    {
+     "year": 2023,
+     "observed": 0.5385,
+     "predicted": 0.404,
+     "low": 0.0,
+     "high": 0.8337,
+     "residual": 0.1345,
+     "outside": false
+    },
+    {
+     "year": 2024,
+     "observed": 0.4684,
+     "predicted": 0.485,
+     "low": 0.0,
+     "high": 0.9774,
+     "residual": -0.0167,
+     "outside": false
+    },
+    {
+     "year": 2025,
+     "observed": 0.5122,
+     "predicted": 0.4148,
+     "low": 0.0,
+     "high": 0.8321,
+     "residual": 0.0974,
+     "outside": false
+    }
+   ]
+  },
+  "anacostia_air": {
+   "label": "air temperature and rainfall",
+   "kind": "anacostia",
+   "predictors": [
+    "air_c",
+    "rain_mm"
+   ],
+   "fit_years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "n_fit": 17,
+   "r2": 0.0171,
+   "residual_sd": 0.1528,
+   "coefficients": [
+    -0.0809,
+    0.0184,
+    0.0
+   ],
+   "rows": [
+    {
+     "year": 2018,
+     "observed": 0.3562,
+     "predicted": 0.4119,
+     "low": 0.0,
+     "high": 0.8352,
+     "residual": -0.0558,
+     "outside": false
+    },
+    {
+     "year": 2019,
+     "observed": 0.5366,
+     "predicted": 0.4056,
+     "low": 0.0584,
+     "high": 0.7529,
+     "residual": 0.131,
+     "outside": false
+    },
+    {
+     "year": 2021,
+     "observed": 0.4186,
+     "predicted": 0.403,
+     "low": 0.0404,
+     "high": 0.7655,
+     "residual": 0.0156,
+     "outside": false
+    },
+    {
+     "year": 2022,
+     "observed": 0.6622,
+     "predicted": 0.3948,
+     "low": 0.0564,
+     "high": 0.7333,
+     "residual": 0.2673,
+     "outside": false
+    },
+    {
+     "year": 2023,
+     "observed": 0.5385,
+     "predicted": 0.3888,
+     "low": 0.0516,
+     "high": 0.726,
+     "residual": 0.1496,
+     "outside": false
+    },
+    {
+     "year": 2024,
+     "observed": 0.4684,
+     "predicted": 0.4062,
+     "low": 0.0582,
+     "high": 0.7542,
+     "residual": 0.0622,
+     "outside": false
+    },
+    {
+     "year": 2025,
+     "observed": 0.5122,
+     "predicted": 0.3858,
+     "low": 0.0446,
+     "high": 0.7271,
+     "residual": 0.1264,
+     "outside": false
+    }
+   ]
+  },
+  "riverdale": {
+   "label": "riverdale",
+   "kind": "riverdale",
+   "predictors": [
+    "water_c",
+    "ln_ne"
+   ],
+   "fit_years": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "n_fit": 10,
+   "r2": 0.0436,
+   "residual_sd": 0.0252,
+   "coefficients": [
+    -0.1459,
+    0.0049,
+    0.0114
+   ],
+   "rows": [
+    {
+     "year": 2018,
+     "observed": 0.0083,
+     "predicted": 0.0317,
+     "low": 0.0,
+     "high": 0.1138,
+     "residual": -0.0235,
+     "outside": false
+    },
+    {
+     "year": 2019,
+     "observed": 0.2,
+     "predicted": 0.0185,
+     "low": 0.0,
+     "high": 0.0849,
+     "residual": 0.1815,
+     "outside": true
+    },
+    {
+     "year": 2020,
+     "observed": 0.0,
+     "predicted": 0.0284,
+     "low": 0.0,
+     "high": 0.1018,
+     "residual": -0.0284,
+     "outside": false
+    },
+    {
+     "year": 2021,
+     "observed": 0.0,
+     "predicted": 0.0244,
+     "low": 0.0,
+     "high": 0.0893,
+     "residual": -0.0244,
+     "outside": false
+    },
+    {
+     "year": 2022,
+     "observed": 0.0,
+     "predicted": 0.0248,
+     "low": 0.0,
+     "high": 0.0919,
+     "residual": -0.0248,
+     "outside": false
+    },
+    {
+     "year": 2023,
+     "observed": 0.1481,
+     "predicted": 0.016,
+     "low": 0.0,
+     "high": 0.0811,
+     "residual": 0.1321,
+     "outside": true
+    },
+    {
+     "year": 2024,
+     "observed": 0.3814,
+     "predicted": 0.0188,
+     "low": 0.0,
+     "high": 0.0934,
+     "residual": 0.3626,
+     "outside": true
+    },
+    {
+     "year": 2025,
+     "observed": 0.0,
+     "predicted": 0.022,
+     "low": 0.0,
+     "high": 0.085,
+     "residual": -0.022,
+     "outside": false
+    }
+   ]
+  }
+ },
+ "tidal_continuous": {
+  "site": "USGS 01651812 Anacostia River at Anacostia Park boat ramp, DC",
+  "record_first": "2023-04-11",
+  "record_last": "2023-10-05",
+  "days_with_any_reading": 178,
+  "summer_days_possible": 122,
+  "summer_days_with_any_reading": 122,
+  "summer_complete_days": 120,
+  "summer_low_2h_days": 112,
+  "summer_low_instant_days": 113,
+  "complete_days_before_nebt": 104,
+  "low_2h_before_nebt": 98,
+  "low_instant_before_nebt": 99,
+  "complete_days_after_nebt": 20,
+  "low_2h_after_nebt": 18,
+  "low_instant_after_nebt": 18,
+  "morning_low_days": 98,
+  "morning_days": 120,
+  "any_data_after_2023": false,
+  "monthly": [
+   {
+    "month": "2023-04",
+    "complete_days": 17,
+    "low_2h": 14,
+    "low_instant": 15
+   },
+   {
+    "month": "2023-05",
+    "complete_days": 30,
+    "low_2h": 27,
+    "low_instant": 28
+   },
+   {
+    "month": "2023-06",
+    "complete_days": 29,
+    "low_2h": 26,
+    "low_instant": 26
+   },
+   {
+    "month": "2023-07",
+    "complete_days": 31,
+    "low_2h": 29,
+    "low_instant": 29
+   },
+   {
+    "month": "2023-08",
+    "complete_days": 30,
+    "low_2h": 29,
+    "low_instant": 30
+   },
+   {
+    "month": "2023-09",
+    "complete_days": 30,
+    "low_2h": 28,
+    "low_instant": 28
+   },
+   {
+    "month": "2023-10",
+    "complete_days": 4,
+    "low_2h": 4,
+    "low_instant": 4
+   }
+  ],
+  "qualifiers": {
+   "A": 50854
+  }
+ },
+ "catalog": {
+  "01651827": {
+   "name": "Anacostia River nr Buzzard Point at Washington, DC",
+   "oxygen_series": [],
+   "parameters": [
+    "00010",
+    "00060",
+    "00065",
+    "00095",
+    "63160",
+    "63680",
+    "72137"
+   ]
+  },
+  "01651812": {
+   "name": "ANACOSTIA RIVER AT ANACOSTIA PARK BOAT RAMP, DC",
+   "oxygen_series": [
+    [
+     "dv",
+     "2023-04-12",
+     "2023-10-04"
+    ],
+    [
+     "qw",
+     "2023-05-02",
+     "2023-10-02"
+    ],
+    [
+     "uv",
+     "2023-04-11",
+     "2023-10-05"
+    ]
+   ],
+   "parameters": [
+    "00010",
+    "00065",
+    "00095",
+    "00300",
+    "00400",
+    "63680"
+   ]
+  }
+ },
+ "sampling": {
+  "doee_rows_selected_stations": 9054,
+  "no_depth_in_id": 3,
+  "median_start_hour": 10.88,
+  "earliest_start_hour": 9.15,
+  "latest_start_hour": 12.9
+ },
+ "definitions": {
+  "low_day_continuous": "A day with 24 hourly medians in which two hours in a row had a median below 5 mg/L (the definition on the earlier river-oxygen page).",
+  "low_reading_grab": "A summer (June-September) surface reading, from 0 to 0.5 m depth, below 5 mg/L. One value per station and day: the lowest surface reading that day.",
+  "criterion_mg_l": 5.0,
+  "summer_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "min_readings": {
+   "anacostia": 25,
+   "potomac": 6
+  },
+  "min_days": 90,
+  "pre_end": 2017,
+  "anacostia_stations": [
+   "ANA01",
+   "ANA05",
+   "ANA08",
+   "ANA11",
+   "ANA14",
+   "ANA19",
+   "ANA21",
+   "ANA24",
+   "ANA29",
+   "ANA30"
+  ],
+  "potomac_stations": [
+   "PMS21",
+   "PMS29"
+  ]
+ },
+ "inputs": {
+  "grab-oxygen.csv": "23f70393233db6d27e4dde5bdd08adddd9d7d952f0d65dc962215376ff02351f",
+  "riverdale-days.csv": "25e4e19d5f184cfac1a9a54be9a4ee0a63fa2d9c656623d160031c0064b9b793",
+  "sources.json": "c938966de3ff61d52641231934403add13aa15f6d416c513de3cd5eacfb7a139",
+  "tidal-boat-ramp-days.csv": "967f9128ac0446c539a16829bb913e969e2ff25d45b939674139703ea8e5cb59",
+  "weather-days.csv": "3b1afdab5ba0787bb7daa0ecba073e7910c7a21f8b1a57dca5e72e20661f151f"
+ },
+ "retrieved": "2026-12-20"
+}

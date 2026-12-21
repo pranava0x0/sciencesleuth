@@ -47,6 +47,17 @@ RECENT = (2016, 2025)
 FIRST_YEAR = 1931       # analysis starts when the Washington hourly record is continuous
 
 
+
+def _stable(o, nd):
+    """Round floats so results files match across platforms (float sums differ in the last digit)."""
+    if isinstance(o, float):
+        return round(o, nd)
+    if isinstance(o, dict):
+        return {k: _stable(v, nd) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [_stable(v, nd) for v in o]
+    return o
+
 def e(s):
     return html.escape(str(s), quote=True)
 
@@ -547,7 +558,7 @@ def main():
     d = analyze()
     (DOCS / 'data').mkdir(exist_ok=True)
     (DOCS / 'assets').mkdir(exist_ok=True)
-    (DOCS / 'data/dc-tide-floods.json').write_text(json.dumps(d, indent=1, ensure_ascii=False) + '\n')
+    (DOCS / 'data/dc-tide-floods.json').write_text(json.dumps(_stable(d, 10), indent=1, ensure_ascii=False) + '\n')
     (DOCS / 'assets/dc-tide-floods.svg').write_text(chart(d, True))
     (DOCS / 'assets/dc-tide-floods-mobile.svg').write_text(chart(d, False))
     (DOCS / 'dc-tide-floods.html').write_text(page(d))

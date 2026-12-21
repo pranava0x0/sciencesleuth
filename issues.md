@@ -101,6 +101,12 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - The bloom sources are not independent: the EPA file draws on Park Service and festival records. The 70%-open call is a staff judgment whose consistency over a century was not checked. No Park Service page with the full series was found.
 - The degree-day model is weaker (5.4 days) and badly misdates warm-winter years (2017, 2023). There is one fixed split at 2000 and one site.
 
+## Anacostia tunnels check (20 Dec 2026)
+
+- No continuous tidal Anacostia oxygen record exists before 2023; the one tidal sensor covers April-October 2023 only. The check uses the city's mid-morning grab readings, which miss overnight lows.
+- Sampling visits per summer roughly doubled from 2017, and 2013 and 2020 are missing or thin, so the before and after periods are not sampled alike.
+- Only 2 summers follow the Northeast Boundary Tunnel. The weather model is weak (R-squared 0.06), so ranges are wide and no fall is not the same as no effect.
+- The Potomac control sits near 0%, so it says little about weather. Reading depth is taken from the sample ID suffix because the depth column is empty.
 ## Vendor profiles, 2026-12-20
 New page `dc-vendor-profiles.html` (13 vendors): order titles and purchase categories, the city contract list (title, period, amount, type, posted documents), notes from reading 56 contracts' documents, and sourced company background.
 - SAMU First Response: the posted documents do not say why migrant services were awarded as one-month emergency contracts. No written justification is posted for October 2023 to September 2024, including the three $992,874.51 contracts; CW116146 and CW113915 have no documents. A records request for those justifications is the next step.
@@ -128,3 +134,17 @@ Open items:
 - `public_name` hides supplier names with no company word. It also hides some organisations (for example names made only of ordinary words). That errs toward not printing a person's name.
 - Sources seen only as search summaries are listed on the page as not relied on. Justice Department pages block automated reading; cases that rest on them are left out of the case table.
 - Not possible from public files: supplier-to-employee matching, shared addresses or bank accounts, bid screens, invoice-level duplicates. A records request for bid tabulations and the vendor master file would be needed.
+
+## Two more Kepler candidates (20 Dec 2026)
+
+- The phase scan is coarse (49 phases against 2,001 on the K07833.01 page), so the secondary-eclipse limit is only indicative.
+- The verdict thresholds were fixed after the first pixel-fit run, not before. The page says so.
+- K02770.01's offset is 2.6 standard errors by bootstrap or 2.9 by the chi-squared rise: a marginal pass.
+- K03508.01 is unresolved. NASA's out-of-transit offset is 4.7 standard errors with 1 of 3 difference images usable; ours is 1.7 with 7 quarters. A 16th-magnitude neighbor at 4.9 arcseconds is in the aperture in 3 of 7 quarters. The meaning assumed for two archive centroid columns was inferred from report labels, not confirmed.
+
+## Vanished-stars check (20 Dec 2026)
+
+- Three of the nine 12 April 1950 transients have no published coordinates in the paper tables, so only six are tested.
+- Only 4 of 19 candidates have a Harvard plate within 3 years deep enough, and that test recovered 0 of 3 similar-brightness comparison stars, so the Harvard non-detections are weak. Most Harvard plates are blue-sensitive.
+- Plate dates for the 2020 list come from the survey plate covering each position, which may not be the plate the authors used. The gap between red and blue exposures was not confirmed from the scan headers.
+- The source test is a simple 5-sigma smoothed-peak rule, not validated by inserting artificial stars. One chart label overlaps a point on the phone chart.

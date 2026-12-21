@@ -63,6 +63,17 @@ PHARMACY DIGITAL DATA CLOUD ANALYTICS MANAGEMENT RESOURCES HOLDINGS DEVELOPMENT 
 LEARNING OF AND FOR THE'''.split())
 
 
+
+def _stable(o, nd):
+    """Round floats so results files match across platforms (float sums differ in the last digit)."""
+    if isinstance(o, float):
+        return round(o, nd)
+    if isinstance(o, dict):
+        return {k: _stable(v, nd) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [_stable(v, nd) for v in o]
+    return o
+
 def cents(x):
     return Decimal(str(x)).quantize(Decimal('.01'))
 
@@ -534,7 +545,7 @@ def main():
     if '--freeze' in sys.argv:
         freeze()
     d = analyze()
-    (DOCS / 'data/wa-sole-source.json').write_text(json.dumps(d, indent=1, ensure_ascii=False) + '\n')
+    (DOCS / 'data/wa-sole-source.json').write_text(json.dumps(_stable(d, 2), indent=1, ensure_ascii=False) + '\n')
     (DOCS / 'assets/wa-sole-source.svg').write_text(chart(d, True))
     (DOCS / 'assets/wa-sole-source-mobile.svg').write_text(chart(d, False))
     (DOCS / 'wa-sole-source.html').write_text(page(d))
