@@ -1,0 +1,989 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "Samu First Response"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "Samu First Response",
+   "results": 38
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW102995",
+   "results": 1
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW103897",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW11932",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW119390",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "CW103897",
+  "CW11932",
+  "CW119390"
+ ],
+ "rows": [
+  {
+   "contract": "CW102995",
+   "title": "FY23 Emergency Case Management for Migrants",
+   "vendor": "Catholic Charities Archdiocese of Washington DC",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2022-11-01",
+   "end": "2023-10-31",
+   "award": "2022-11-01",
+   "amount": 1576252.8,
+   "contract_type": "Labor Hour",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW102995-Base Period-Modifications-Executed. CW102995 M0001 - Migrant Families Increase from 200 to 500.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI5OTXCpkJhc2UgUGVyaW9kwqZ7RjNDMjkyMzktMjg0My00MTFCLUFGMzYtMjRDN0MwMTRBODA4fQ%3D%3D"
+    },
+    {
+     "name": "CW102995-Base Period-Modifications-Exhibit K. Modification M0003.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI5OTXCpkJhc2UgUGVyaW9kwqZ7MUU3QjY3RkYtOEJBNS00NzUyLTgzQjEtNUQyN0M1RTYzMzQwfQ%3D%3D"
+    },
+    {
+     "name": "CW102995-Base Period-Modifications-Executed CW102995 M0002 - To add Credit Card Fee CLIN .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI5OTXCpkJhc2UgUGVyaW9kwqZ7NzE4NjcwQ0YtRjQ2MS00QjM4LUEzRjYtMTI0QTVDMTFEOTI0fQ%3D%3D"
+    },
+    {
+     "name": "CW102995-Base Period-Contract Award-Executed CW102995 - FY23 Migrants Case Management Nov-Sept.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI5OTXCpkJhc2UgUGVyaW9kwqZ7Mzk1MUE5RjYtRTlEQS00QUQxLUI2NEUtMkU3MTU1OEM3NTMxfQ%3D%3D"
+    }
+   ],
+   "found_by": "number cited on an order"
+  },
+  {
+   "contract": "CW103879",
+   "title": "OMS Site Contract",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2022-12-01",
+   "end": "2023-09-30",
+   "award": "2022-11-18",
+   "amount": 2964514.56,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW103879-Base Period-D&Fs-Exhibit A. D&F for Emergency Procurement.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4NznCpkJhc2UgUGVyaW9kwqZ7QURGMkM4NEYtRDkwOS00MTc1LUI5QTctRjFDMkE0RkJGRUIwfQ%3D%3D"
+    },
+    {
+     "name": "CW103879-Base Period-Contract Award-Executed CW103879.AllServices.SAMU.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4NznCpkJhc2UgUGVyaW9kwqZ7NThFNUNFMDQtRkUzRC00Qjc5LTlGNTMtMkNDNUUwQURDREJGfQ%3D%3D"
+    },
+    {
+     "name": "CW103879-Base Period-Modifications-Executed - CW103879-M0001 - CA change.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4NznCpkJhc2UgUGVyaW9kwqZ7QTg0REU4RkItN0QxMC00M0E3LTkyRTctN0IyNTM5ODAxNEMzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW114269",
+   "title": "October 2023 Migrants Services Overall Operations",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-10-01",
+   "end": "2023-10-31",
+   "award": "2023-10-01",
+   "amount": 627573.64,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW114269-Base Period-Contract Award-Executed CW114269-October2023.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQyNjnCpkJhc2UgUGVyaW9kwqZ7QUI0RDhGQ0UtMEZDMi00Q0VBLTlGMzQtOEJBRjRDOTZCMzZDfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW114271",
+   "title": "November 2023 Migrants services overall operations",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-11-01",
+   "end": "2023-11-30",
+   "award": "2023-11-01",
+   "amount": 616650.81,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW114271-Base Period-Contract Award-Executed CW114271-November2023.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQyNzHCpkJhc2UgUGVyaW9kwqZ7MjQ0M0I3QzQtRDY3My00RTIyLUE5QzQtMzAzQzBCNzFDQjdDfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW114274",
+   "title": "December 2023 Migrants services overall operations",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-12-01",
+   "end": "2023-12-31",
+   "award": "2023-12-01",
+   "amount": 608868.35,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW114274-Base Period-Contract Award-Executed CW114274-December2023.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQyNzTCpkJhc2UgUGVyaW9kwqZ7ODNDNjczNTgtMzkzRC00OUE5LTkzOTQtRkFBREUxQzlGOTAwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115239",
+   "title": "January 2024 Migrants sites Operations Services",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-01-01",
+   "end": "2024-01-31",
+   "award": "2024-01-01",
+   "amount": 992874.51,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115239-Base Period-Contract Award-CW115239-Jan 2024- Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTUyMznCpkJhc2UgUGVyaW9kwqZ7NEU3MTBFNjAtNzUwNS00NDZCLUJBNjEtODY2MDk4OTYwODg1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115323",
+   "title": "Jan-Feb 2024 Migrants sites Staffing - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-01-01",
+   "end": "2024-02-29",
+   "award": "2024-01-01",
+   "amount": 852993.5,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115323-Base Period-Contract Award-CW115323-Jan&Feb 2024-Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTUzMjPCpkJhc2UgUGVyaW9kwqZ7MkZBOENFRjYtM0RFRS00OTQ4LTlDRTAtRDE5MzVCNjNENUIxfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW113915",
+   "title": "All Migrant Service",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-02-01",
+   "end": "2025-01-31",
+   "award": "2024-01-04",
+   "amount": 5956700.52,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115321",
+   "title": "February 2024 Migrants sites Operation services",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-02-01",
+   "end": "2024-02-29",
+   "award": "2024-02-01",
+   "amount": 992874.51,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115321-Base Period-Contract Award-CW115321-Feb 2024-Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTUzMjHCpkJhc2UgUGVyaW9kwqZ7OTRBNjlFQ0UtRTMyRi00NzgxLTgxREYtQTgzMURFNDk0NkREfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115392",
+   "title": "March 2024 Migrants sites staffing - IEM",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-03-01",
+   "end": "2024-03-31",
+   "award": "2024-02-28",
+   "amount": 859243.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW116144",
+   "title": "March 2024 Migrants sites operations - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-03-01",
+   "end": "2024-03-31",
+   "award": "2024-02-29",
+   "amount": 992874.51,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW116144-Base Period-Contract Award-Executed CW116144-March 2024.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTYxNDTCpkJhc2UgUGVyaW9kwqZ7N0VDRDA2ODAtQ0FERS00MjEwLTgxOTQtMjBGNjM5N0NGQUYwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW116149",
+   "title": "March-April 2024 Migrants sites surge staffing - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-03-01",
+   "end": "2024-04-30",
+   "award": "2024-02-29",
+   "amount": 852993.5,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW116149-Base Period-Contract Award-Executed CW116149-Mar&Apr 2024.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTYxNDnCpkJhc2UgUGVyaW9kwqZ7ODI1RkZCREEtNDU3OC00NjkxLTkwNEUtNzFGRTlBRkIxRDdFfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW116146",
+   "title": "April 2024 Migrants sites operations - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-04-01",
+   "end": "2024-04-30",
+   "award": "2024-03-26",
+   "amount": 992874.51,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW117789",
+   "title": "May 2024 Migrants sites operations - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-05-01",
+   "end": "2024-05-31",
+   "award": "2024-04-30",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW117789-Base Period-Contract Award-Executed CW117789-May 2024(Operations).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTc3ODnCpkJhc2UgUGVyaW9kwqZ7NTNFMUZFNkYtOTlDMy00Mjg5LUJEREQtQjU3OUZCNzE3NjA3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW117794",
+   "title": "May 2024 Staffing - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-05-01",
+   "end": "2024-05-31",
+   "award": "2024-04-30",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW117794-Base Period-Contract Award-Executed CW117794-May 2024(staffing).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTc3OTTCpkJhc2UgUGVyaW9kwqZ7Q0RENjU2OTYtMzE4NC00QTk0LTk2MkQtMkM0QTI3MTgzRDg2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW117791",
+   "title": "June 2024 - Migrants sites operations - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-06-01",
+   "end": "2024-06-30",
+   "award": "2024-05-24",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW117791-Base Period-Contract Award-SAMU CW117791-June 2024(Operations) Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTc3OTHCpkJhc2UgUGVyaW9kwqZ7NkM4NTVEOTMtODFDNy00QUY1LTk4NUQtM0JCNzA2RERBRDQ3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW117796",
+   "title": "June 2024 Staffing - SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-06-01",
+   "end": "2024-06-30",
+   "award": "2024-05-24",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW117796-Base Period-Contract Award-SAMU CW117796-June 2024(staffing) Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTc3OTbCpkJhc2UgUGVyaW9kwqZ7M0Q0OTk1MDgtQkJDOS00NEJELUJBM0ItREUwRTM2OUExMEJGfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW119257",
+   "title": "Untitled Contract Workspace (Procurement)",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-07-01",
+   "end": "2024-07-31",
+   "award": "2024-07-01",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW119257-Base Period-Contract Award-CW119257-July 2024(staffing)-Signed AG (003).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTkyNTfCpkJhc2UgUGVyaW9kwqZ7QzVEN0UyQzktMTA4RC00RDYzLUEyQjUtMDREMkI1NjM3QUI0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW119259",
+   "title": "Migrant Services Operations (July)",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-07-01",
+   "end": "2024-07-31",
+   "award": "2024-07-01",
+   "amount": 667000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW119259-Base Period-Contract Award-Fully Executed CW119259 -July 2024(Operations)-Signed AG.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTkyNTnCpkJhc2UgUGVyaW9kwqZ7NUU1RDJFNkUtRUJCMi00NEVBLThDQ0YtOTU2MjFDREM2NTYwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW119309",
+   "title": "Office of Migrant Services Staffing SAMU",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-08-01",
+   "end": "2024-08-31",
+   "award": "2024-07-23",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW119309-Base Period-Contract Award-Fully Executed CW119309-August2024(staffing) SAMU-Signed AG.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTkzMDnCpkJhc2UgUGVyaW9kwqZ7QTBDMjRCREItNERFQi00QzA2LTgwRDItQjY0QTg1RDVBNjVFfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW119312",
+   "title": "DHS Reception Center Intake and Respite",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-08-01",
+   "end": "2024-08-31",
+   "award": "2024-07-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW119312-Base Period-Contract Award-CW119312-August 2024(Operations)-Signed AG.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTkzMTLCpkJhc2UgUGVyaW9kwqZ7NDAxOEZDMkQtQzQ3Ny00RjRFLTg2OEYtNzdBQ0I0OUNBN0E2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120834",
+   "title": "SAMU_Migrant Services_September Operations_FY24",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-09-01",
+   "end": "2024-09-30",
+   "award": "2023-07-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW120834-Base Period-Contract Award-CW120834-September 2024(Operations) (Signed AG).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4MzTCpkJhc2UgUGVyaW9kwqZ7MTkyRjQyQTAtQkY3Ri00OTM0LUE3OTItRTExNTRDOTQ0QUIzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120881",
+   "title": "SAMU_Migrant Services September Staffing Services",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-09-01",
+   "end": "2024-09-30",
+   "award": "2024-07-23",
+   "amount": 520998.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW120881-Base Period-Contract Award-CW119309-September2024(staffing) SAMU (Signed AG) (003).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4ODHCpkJhc2UgUGVyaW9kwqZ7N0VCQ0UzNEEtMkExOS00Q0EzLTg2NjAtMkZEMDA3MkQzMkJFfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW121013",
+   "title": "SAMU_Migrant Services October Staffing Services",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-10-01",
+   "end": "2024-10-31",
+   "award": "2024-07-23",
+   "amount": 520998.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW121013-Base Period-D&Fs-CW121013 DF for Contractor Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTPCpkJhc2UgUGVyaW9kwqZ7MTYxMTQ2QTUtQ0U2OC00QTNFLUI0RjUtRjcxRDBCNUE0QUYwfQ%3D%3D"
+    },
+    {
+     "name": "CW121013-Base Period-D&Fs-CW121013 DF for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTPCpkJhc2UgUGVyaW9kwqZ7NzBDMUVCQ0EtMTY2Ri00N0FBLUEwRkUtNTQwQjg1MDRDMDU5fQ%3D%3D"
+    },
+    {
+     "name": "CW121013-Base Period-Contract Award-CW121013-October 2024(staffing) SAMU (Signed AG).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTPCpkJhc2UgUGVyaW9kwqZ7RDNBOTZBQjYtRjBGMy00NEFGLUI0MTMtNzAzMDAyMjk0NzlGfQ%3D%3D"
+    },
+    {
+     "name": "CW121013-Base Period-D&Fs-CW121013  DF Emerg Staffing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTPCpkJhc2UgUGVyaW9kwqZ7ODJBQTJDMjItRUM5NC00NEYxLTlGNUQtNUVGQTQ1MzM4MUE5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW121016",
+   "title": "SAMU_Migrant Services_October Operations_FY24",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-10-01",
+   "end": "2025-10-31",
+   "award": "2024-07-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW121016-Base Period-D&Fs-CW121016 DF for Contractor Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTbCpkJhc2UgUGVyaW9kwqZ7MENFNzhBMUItRkQ2MS00RTcyLUJDNzItMDgzQ0VGRkY1RjgwfQ%3D%3D"
+    },
+    {
+     "name": "CW121016-Base Period-Contract Award-CW121016-October 2024(Operations) (Signed AG).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTbCpkJhc2UgUGVyaW9kwqZ7M0E0NjdENTktN0FDRi00NkEzLThGQkQtNDAxRjYzQzZFODUzfQ%3D%3D"
+    },
+    {
+     "name": "CW121016-Base Period-D&Fs-CW121016 DF for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTbCpkJhc2UgUGVyaW9kwqZ7Mzk4OUU1NkQtOUE2Mi00RDZCLUEzQkEtMUFBQjI0OTZGQTczfQ%3D%3D"
+    },
+    {
+     "name": "CW121016-Base Period-D&Fs-CW121016  DF Emerg Staffing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjEwMTbCpkJhc2UgUGVyaW9kwqZ7QTgyNEQ0RUQtRUIxRS00MURELUJBRkItREI2NDhDQzkxRjBGfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW121946",
+   "title": "SAMU_Migrant Services November Staffing Services",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-11-01",
+   "end": "2024-11-30",
+   "award": "2024-07-23",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW121946-Base Period-Contract Award-CW121946- November 2024(staffing) SAMU (Signed AG).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjE5NDbCpkJhc2UgUGVyaW9kwqZ7QjZBOTE5OTktRDBBQy00OEI1LUJEN0QtQkUwQzYyODEyOTQ5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW121948",
+   "title": "SAMU_Migrant Services_November Operations_FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-11-01",
+   "end": "2024-11-30",
+   "award": "2024-07-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW121948-Base Period-Contract Award-CW121948-November 2024(Operations) (Signed AG).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjE5NDjCpkJhc2UgUGVyaW9kwqZ7M0E4Q0M5MkQtQjMzMy00MTcwLTg2MzEtNkE4RDJCNjM3QjhBfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW122716",
+   "title": "SAMU--Operations for the Migrant Services Program in December--FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-12-01",
+   "end": "2025-12-31",
+   "award": "2024-06-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW122716-Base Period-D&Fs-SAMU DF for Contractor Responsibility Dec.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjI3MTbCpkJhc2UgUGVyaW9kwqZ7QUU3NEIzNEEtRDFBQy00RDIzLUJGM0MtNkIxRjVFNzRCMzQxfQ%3D%3D"
+    },
+    {
+     "name": "CW122716-Base Period-D&Fs-SAMU DF Emer. Proc. -_ (003).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjI3MTbCpkJhc2UgUGVyaW9kwqZ7NkJENTlCQTctQkNCRS00QjFCLTg5MjctMjcyOEVCMTBERTlCfQ%3D%3D"
+    },
+    {
+     "name": "CW122716-Base Period-Contract Award-CW122716-December 2024(Operations) (Update 1 Signed AG).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjI3MTbCpkJhc2UgUGVyaW9kwqZ7MzlFQkI4NDYtRDlCQi00MkI0LUE2QzMtMjREQTg5ODk4NEUwfQ%3D%3D"
+    },
+    {
+     "name": "CW122716-Base Period-D&Fs-SAMU DF for Price Reasonableness Dec..pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjI3MTbCpkJhc2UgUGVyaW9kwqZ7QjkwN0M1OTEtMDY1MS00ODk0LTkyREUtRjk2RjUxQjIyN0YwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW122719",
+   "title": "SAMU--Staffing for Migrant Program Sites in December--FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-12-01",
+   "end": "2024-12-31",
+   "award": "2024-07-23",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW122719-Base Period-Contract Award-CW122719- December 2024(staffing) SAMU (Signed).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjI3MTnCpkJhc2UgUGVyaW9kwqZ7OEQyQTdFREItN0YxNy00RkQzLTk2MjgtMDhENUFENTRGMzQyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW123666",
+   "title": "SAMU_Migrant Services_FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-01-01",
+   "end": "2025-01-31",
+   "award": "2024-07-23",
+   "amount": 520998.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW123666-Base Period-Contract Award-CW123666- Jan 2025(staffing)executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjbCpkJhc2UgUGVyaW9kwqZ7QUE2QTg2NTMtOEQwQy00RDE0LTkwMzgtMTA0RjFCQkExNDc0fQ%3D%3D"
+    },
+    {
+     "name": "CW123666-Base Period-D&Fs-SAMU DF for Price Reasonableness January.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjbCpkJhc2UgUGVyaW9kwqZ7MEMyMjZDMUYtOUJCNS00NUM4LTk5RUEtNUI0OEUwMzY0NzE1fQ%3D%3D"
+    },
+    {
+     "name": "CW123666-Base Period-D&Fs-SAMU D&F Emer. Proc. - .1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjbCpkJhc2UgUGVyaW9kwqZ7RjBBNjEyRkEtNTJCOC00OTRELUI2N0ItNUZERjE4RjIwRDEyfQ%3D%3D"
+    },
+    {
+     "name": "CW123666-Base Period-D&Fs-SAMU D&F for Contractor Responsibility.1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjbCpkJhc2UgUGVyaW9kwqZ7QkE1MjQxMTctRTQ3Mi00NUYzLTlDMUYtQzlBQzM2RTdCRjA0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW123669",
+   "title": "SAMU Migrant Services FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-01-01",
+   "end": "2025-01-31",
+   "award": "2024-06-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW123669-Base Period-Contract Award-CW123669-Jan 2025 (Operations) executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjnCpkJhc2UgUGVyaW9kwqZ7MTgxMkZBNTYtQTgwNi00QzI5LTk2OTktODMyN0YzQjQ0M0ZEfQ%3D%3D"
+    },
+    {
+     "name": "CW123669-Base Period-D&Fs-SAMU D&F for Contractor Responsibility January.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjnCpkJhc2UgUGVyaW9kwqZ7RjE2NENGNzQtQThEQS00ODcwLTkzMzUtNEE0OTA5MTYzREE1fQ%3D%3D"
+    },
+    {
+     "name": "CW123669-Base Period-D&Fs-SAMU DF for Price Reasonableness_January.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjnCpkJhc2UgUGVyaW9kwqZ7OEEwMjFDRUYtNDQ5MC00NUQ4LUFCNDEtNzIxRkE3Q0EzQUYzfQ%3D%3D"
+    },
+    {
+     "name": "CW123669-Base Period-D&Fs-SAMU D&F Emer. Proc. - .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjM2NjnCpkJhc2UgUGVyaW9kwqZ7QURFMTc4ODItODY2NC00MEZGLUEyRjgtRDEyQUFBMDYzRjQ0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW124728",
+   "title": "Emergency Migrant Services- Operation",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-02-01",
+   "end": "2025-02-28",
+   "award": "2025-02-01",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW124728-Base Period-D&Fs-CW124728 SAMU DF Emerg Staffing executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3MjjCpkJhc2UgUGVyaW9kwqZ7MzkyNTc5MkYtOUJEQS00OTM3LTk1OTktNTE4OTFCMkYxQjE5fQ%3D%3D"
+    },
+    {
+     "name": "CW124728-Base Period-Contract Award-CW124728-Feb 2025 (Operations) (1).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3MjjCpkJhc2UgUGVyaW9kwqZ7MjE0MTRENjMtOTc4Qy00RDI1LUIxQzAtMUNGQTAxNzM0NUJFfQ%3D%3D"
+    },
+    {
+     "name": "CW124728-Base Period-D&Fs-Cw124728 SAMU DF for Contractor Responsibility executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3MjjCpkJhc2UgUGVyaW9kwqZ7MUM2NDdGNjQtODBGQy00QzRELTg2NTEtMDQ4RDQ2NUYyMjVGfQ%3D%3D"
+    },
+    {
+     "name": "CW124728-Base Period-D&Fs-CW124728 SAMU DF for Price Reasonableness executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3MjjCpkJhc2UgUGVyaW9kwqZ7NzY5MDk2NTQtQ0MwMS00OUFELTk1NzEtNDA3N0YzODBFMEQ5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW124741",
+   "title": "Emergency Migrant Services",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-02-01",
+   "end": "2025-02-28",
+   "award": "2025-02-01",
+   "amount": 520998.45,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW124741-Base Period-Contract Award-CW124741- Feb 2025(staffing) SAMU (1).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3NDHCpkJhc2UgUGVyaW9kwqZ7MTQ1NzM1OUUtMkZENi00MzM2LUIwQ0QtRjM3RUIzODREQzlCfQ%3D%3D"
+    },
+    {
+     "name": "CW124741-Base Period-D&Fs-CW124741 SAMU DF for Contractor Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3NDHCpkJhc2UgUGVyaW9kwqZ7QzFCQTgyMDctRDNFMi00MjA4LTg2NjUtRTgwRUI1NUI5MzNGfQ%3D%3D"
+    },
+    {
+     "name": "CW124741-Base Period-D&Fs-CW124741 SAMU DF for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3NDHCpkJhc2UgUGVyaW9kwqZ7MDMyOEVFRDYtRkY5RC00NTM1LUI5MzQtNDU0ODNCNkYxMUYwfQ%3D%3D"
+    },
+    {
+     "name": "CW124741-Base Period-D&Fs-CW124741 SAMU DF Emer. Proc_ executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ3NDHCpkJhc2UgUGVyaW9kwqZ7NEE3QzZBRUMtNjM4OC00QUM3LUFDQTUtMkE2QzAxNUY4RjAzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW124929",
+   "title": "SAMU_Migrant Services_March Staffing_FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-03-01",
+   "end": "2025-03-31",
+   "award": "2024-07-23",
+   "amount": 520998.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW124929-Base Period-D&Fs-CW124929 SAMU DF for Price Reasonableness Staffing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ5MjnCpkJhc2UgUGVyaW9kwqZ7RTMyREMzN0QtOEY2Ny00REU2LUFENkItNTAzQkREQTlCMDA4fQ%3D%3D"
+    },
+    {
+     "name": "CW124929-Base Period-Contract Award-CW124929- March 2025 (staffing) SAMU Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ5MjnCpkJhc2UgUGVyaW9kwqZ7RTk4MTc5MEYtRDQ3RC00RkRELTk5NUEtMkU3QjExMTNCREM4fQ%3D%3D"
+    },
+    {
+     "name": "CW124929-Base Period-D&Fs-CW124929 SAMU DF for Contractor Responsibility Staffing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjQ5MjnCpkJhc2UgUGVyaW9kwqZ7NjkyMzNDRjItMThFQS00OTI1LTlCRTEtQzEwODQyN0NGQzQ1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW124933",
+   "title": "SAMU_Migrant Services_March Operations__FY25",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-03-01",
+   "end": "2025-03-31",
+   "award": "2024-07-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW125467",
+   "title": "SAMU April Operations",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-04-01",
+   "end": "2025-04-30",
+   "award": "2024-06-23",
+   "amount": 677000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW125469",
+   "title": "SAMU April Staffing",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-04-01",
+   "end": "2025-04-30",
+   "award": "2024-07-23",
+   "amount": 345000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW126232",
+   "title": "SAMU Operations May - July",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-05-01",
+   "end": "2025-07-31",
+   "award": "2025-04-30",
+   "amount": 899250.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW126234",
+   "title": "SAMU Staffing May",
+   "vendor": "Samu First Response",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-05-01",
+   "end": "2025-07-31",
+   "award": "2025-04-30",
+   "amount": 214401.55,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW126234-Base Period-D&Fs-CW126234 SAMU D&F for Contractor Responsibility Staffing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYyMzTCpkJhc2UgUGVyaW9kwqZ7QTA4QzczQzUtNjVFMi00NkEzLUE5RTktODcxNkQzRjhBQkFBfQ%3D%3D"
+    },
+    {
+     "name": "CW126234-Base Period-Contract Award-CW126234 SAMU Staffing May  2025.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYyMzTCpkJhc2UgUGVyaW9kwqZ7Mzk4ODhFMkEtREIzRC00RkY5LUE5MEUtNUM4RkUyM0M1NkIzfQ%3D%3D"
+    },
+    {
+     "name": "CW126234-Base Period-D&Fs-CW126234 SAMU DF Emer. Proc Staffing_ (002).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYyMzTCpkJhc2UgUGVyaW9kwqZ7OUI2QkYxQzAtMzI2Ny00RTIwLUI5NTktMTg4RkVGQzI5QThBfQ%3D%3D"
+    },
+    {
+     "name": "CW126234-Base Period-D&Fs-CW126234 SAMU DF for Price Reasonableness Staffing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYyMzTCpkJhc2UgUGVyaW9kwqZ7REQ0MUU2M0UtNUE3MC00QUZFLTkzNTItNUVEQzk4OUNDRkYzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  }
+ ]
+}

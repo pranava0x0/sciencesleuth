@@ -1,0 +1,1651 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "ABC TECHNICAL SOLUTIONS INC"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "ABC TECHNICAL SOLUTIONS INC",
+   "results": 35
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-22-0003",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-24-0002",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-25-0002",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-25-0006",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-PS-24-0017",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPAPS240017",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C12289-V6",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15336-V6",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15346-V5",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15346-V6",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15691",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15708",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C16077",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C1650-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17524-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18339-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18505",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18505-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18770",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18770-V3",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18770-V5",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18904-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C19671-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C19931-V3",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW100519",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW106799 (task order CW122648)",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW110047",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW111009",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW115191",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW115191 - C16077",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW118712",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW118845",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW120129",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW126913",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW127647",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW62372",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW70088",
+   "results": 1
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW74778",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW92473",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW92520",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW93681",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW93976",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DC-RFQ-FR0-02-BY2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCCB-2024-T-0018B",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DOC-535908",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DOC707018",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc618570",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc645402",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc653227",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc727369",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc730201",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc732171",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc735723",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc736274",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc737226",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc737956",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc738201",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc738544",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc739303",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc791604",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc792158",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Doc792264",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "JM0-2021-A-0009-01",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "PO Issue",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "PO Issued",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Quote #ABC-10033",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Quote#ABC-10333",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK222778",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK235432",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK235457",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK245622",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "SEE FY23 PO#",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "VA- 190822-DELL",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "cw100159",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "BPA-22-0003",
+  "BPA-24-0002",
+  "BPA-25-0002",
+  "BPA-25-0006",
+  "BPA-PS-24-0017",
+  "BPAPS240017",
+  "C12289-V6",
+  "C15336-V6",
+  "C15346-V5",
+  "C15346-V6",
+  "C15691",
+  "C15708",
+  "C16077",
+  "C1650-V4",
+  "C17524-V2",
+  "C18339-V2",
+  "C18505",
+  "C18505-V2",
+  "C18770",
+  "C18770-V3",
+  "C18770-V5",
+  "C18904-V2",
+  "C19671-V4",
+  "C19931-V3",
+  "CW",
+  "CW100519",
+  "CW106799 (task order CW122648)",
+  "CW110047",
+  "CW111009",
+  "CW115191",
+  "CW115191 - C16077",
+  "CW118712",
+  "CW118845",
+  "CW120129",
+  "CW126913",
+  "CW127647",
+  "CW62372",
+  "CW74778",
+  "CW92473",
+  "CW92520",
+  "CW93681",
+  "CW93976",
+  "DC-RFQ-FR0-02-BY2",
+  "DCCB-2024-T-0018B",
+  "DOC-535908",
+  "DOC707018",
+  "Doc618570",
+  "Doc645402",
+  "Doc653227",
+  "Doc727369",
+  "Doc730201",
+  "Doc732171",
+  "Doc735723",
+  "Doc736274",
+  "Doc737226",
+  "Doc737956",
+  "Doc738201",
+  "Doc738544",
+  "Doc739303",
+  "Doc791604",
+  "Doc792158",
+  "Doc792264",
+  "JM0-2021-A-0009-01",
+  "PO Issue",
+  "PO Issued",
+  "Quote #ABC-10033",
+  "Quote#ABC-10333",
+  "RK222778",
+  "RK235432",
+  "RK235457",
+  "RK245622",
+  "SEE FY23 PO#",
+  "VA- 190822-DELL",
+  "cw100159"
+ ],
+ "rows": [
+  {
+   "contract": "CW70088",
+   "title": "Vocational Services (Verigreen, Inc.)",
+   "vendor": "Verigreen Inc",
+   "agencies": [
+    "Department on Disability Services (DDS)"
+   ],
+   "period": "Option 2",
+   "start": "2021-11-04",
+   "end": "2022-11-03",
+   "award": "2019-11-04",
+   "amount": 50000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW70088-Option 2-Modifications-M00004 Verigreen, Inc (OY2) only executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpntBMjMwODc1Qy1ERDQ2LTQ3NzQtQjMwRS1ERjlFMzc3NUE5RkR9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-D&F Price Reasonableness Verigreen, Inc (OY1) CO signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpntFRDVFMkQ2Ri1BQkI0LTQ4RDQtQjkxNy02QjM3RkUzN0I4RkF9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-Waive Set-Aside for less than 250k Vocational -Verigreen, Inc (OY1) CO signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpns5RTE1Qzc2RC1DMkQwLTRGMUMtQUI3NC04RThFRDI5NTM1NUV9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-D&F Price Resonablness D&F Verigreen -signed102819.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpns3RDAzMTU5Mi0wMTYwLTQ5RTgtQkMyQy05MDJEMTM0MEU3MDh9"
+    },
+    {
+     "name": "CW70088-Option 2-Modifications-M00003 Verigreen Inc (OYI) executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpns4MjdDOEQ4Qy1ENEZGLTRFNzktOUJBQS05QzREMkM1MzhGOEN9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-D&F Responsibility Verigreen -signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpntCNzNCQTQ1OS1GRDI4LTQzNjItODM0Qy03QzMyODY1MTQ0ODJ9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-D&F Contractor Responsibility Verigreen Inc (OY1) CO signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpns2NTFBRjI3My0xMTgyLTRENzMtODZCQi05OEREREUzNTdENEJ9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-D & F for use of HCA Vocational.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpns0QzUyQTg4Qy1EQUI5LTQ2OUItOTI0MS0xMjAzQUZCREVCNkZ9"
+    },
+    {
+     "name": "CW70088-Option 2-D&Fs-D&F Waive Set-Aside for less than 250K (vocational) - verigreen-signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c3MDA4OMKmT3B0aW9uIDLCpntCRDAwQ0VCQi1EMTk1LTQ0RTMtQTlBRS1FQTUyNDVBQUQxRjR9"
+    }
+   ],
+   "found_by": "number cited on an order"
+  },
+  {
+   "contract": "CW98327",
+   "title": "Dell Laptops & Warranty (DISB)",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Insurance, Securities and Banking (DISB)"
+   ],
+   "period": "Base Period",
+   "start": "2022-03-29",
+   "end": "2023-03-28",
+   "award": "2022-03-29",
+   "amount": 133905.6,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW98327-Base Period-D&Fs-CW98327 - DF for Price.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODMyN8KmQmFzZSBQZXJpb2TCpntDRUY2RjMwNi0yNzVELTQ0NDMtQjBGMC0zQzdCMkE5ODE5OUV9"
+    },
+    {
+     "name": "CW98327-Base Period-Contract Award-CW98327 - Dell Laptops and Warranty Contract executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODMyN8KmQmFzZSBQZXJpb2TCpntBQzQxNjZCNi04NjY1LTQyQUMtQTJBOC0wQkU1RjAzREZBRTB9"
+    },
+    {
+     "name": "CW98327-Base Period-D&Fs-CW98327 - D&F for Resposibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODMyN8KmQmFzZSBQZXJpb2TCpntGNkI3RDcyQS1FQUQyLTQzRDctQkVGNi00RUI0MURCMkZBNjR9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW59406",
+   "title": "DCSS- IT Equipment & Software - ABC Technical Solutions, Inc.",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 4",
+   "start": "2022-04-04",
+   "end": "2023-04-03",
+   "award": "2018-04-04",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW99519",
+   "title": "FY22 Dell Laptops DDOT",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2022-05-09",
+   "end": "2022-09-30",
+   "award": "2022-05-04",
+   "amount": 218000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW99519-Base Period-Contract Award-ABC Signed Award Notice.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5OTUxOcKmQmFzZSBQZXJpb2TCpns3Q0RDOEIzNC00NjY2LTQxRDYtQjJDRC00MTI5NTNBMTE4QTV9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW99686",
+   "title": "DCRA - Laptops and Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Base Period",
+   "start": "2022-05-19",
+   "end": "2022-09-30",
+   "award": "2022-05-19",
+   "amount": 210203.56,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW99686-Base Period-D&Fs-Signd - DF Contractor Responsibility - ABC Technical (CW99686).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5OTY4NsKmQmFzZSBQZXJpb2TCpntENTkxMUYwMC0xRThELTQxNTItQkFEMC0zNkE2MzJFNUJGOEN9"
+    },
+    {
+     "name": "CW99686-Base Period-D&Fs-Signed - DF Reasonableness. ABC Technical (CW99686).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5OTY4NsKmQmFzZSBQZXJpb2TCpns4QTE0MzA3My1CMTA1LTRBQjUtQTI3Ny01ODI2MEFENTFEMjN9"
+    },
+    {
+     "name": "CW99686-Base Period-Contract Award-Fully Executed Contract No. CW99686 - Laptops and Equipment.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5OTY4NsKmQmFzZSBQZXJpb2TCpns4QzAyRkNDOC02MjQ4LTQ2NTMtQTlGNC03OEY0ODdFNDdFM0Z9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW100159",
+   "title": "DBH - Hardware and Accessories",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Behavioral Health (DBH)",
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Base Period",
+   "start": "2022-07-21",
+   "end": "2023-07-20",
+   "award": "2022-07-21",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW100159-Base Period-D&Fs-D &F  Price Reasonableness -ABC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpkJhc2UgUGVyaW9kwqZ7QUZDN0Q4RjMtNjhBMy00RDExLTk0QzktNTMxQTdBRTRBQzc0fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Base Period-Contract Award-CW100159 Signed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpkJhc2UgUGVyaW9kwqZ7NDk5REVBODAtNDNDQy00NDZDLTlCMTktN0JFRTBCNjhEQTVBfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Base Period-D&Fs-D&F for Contractors Responsibility-ABC TECH.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpkJhc2UgUGVyaW9kwqZ7ODVEOTZGMzEtQUM0My00NzgzLThDOEItNEQ2RUNERTA1NjM0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW101206",
+   "title": "FY22-CF0-DOES-DSI 1717 H Street IT Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2022-08-03",
+   "end": "2022-09-30",
+   "award": "2021-08-03",
+   "amount": 112093.57,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW101206-Base Period-D&Fs-CW101206-ABC Technical Solutions-DF Resp-Reas.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDEyMDbCpkJhc2UgUGVyaW9kwqZ7MjVFMTYxNTYtNEU2MC00RUEwLThBNEQtNDE3NTk3NjY0NkJFfQ%3D%3D"
+    },
+    {
+     "name": "CW101206-Base Period-Contract Award-CW101206 - ABC Technical Solutions-Execuited Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDEyMDbCpkJhc2UgUGVyaW9kwqZ7QzlBMDA3NkMtMkYwRi00MjJELTlCMzgtMkU3MkE1OTExNzFFfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW101465",
+   "title": "Dell Mobile Precision Workstation",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Chief Technology Officer (OCTO)"
+   ],
+   "period": "Base Period",
+   "start": "2022-08-12",
+   "end": "2023-08-11",
+   "award": "2022-08-12",
+   "amount": 112907.65,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW101465-Base Period-D&Fs-Executed DF for Price.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE0NjXCpkJhc2UgUGVyaW9kwqZ7MDI5RDM0NUMtNzdFQS00NzMxLUFGOTQtQ0JGMUE3QjhGRkVCfQ%3D%3D"
+    },
+    {
+     "name": "CW101465-Base Period-D&Fs-Executed DF for Price.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE0NjXCpkJhc2UgUGVyaW9kwqZ7RkFCQjE1MUEtRTY0NC00NEM1LUI5QzUtOUEyNEI2MTM4OTRDfQ%3D%3D"
+    },
+    {
+     "name": "CW101465-Base Period-D&Fs-Executed DF for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE0NjXCpkJhc2UgUGVyaW9kwqZ7NTFGQzVBMjUtMkU5Ri00MUE5LUE0QUItQUJBNDYxQUIwN0NDfQ%3D%3D"
+    },
+    {
+     "name": "CW101465-Base Period-D&Fs-Executed DF for Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE0NjXCpkJhc2UgUGVyaW9kwqZ7RjgzNkMxOEYtMEM4RS00MjQ5LTk1RTctQTBBNDExMEFFNkRFfQ%3D%3D"
+    },
+    {
+     "name": "CW101465-Base Period-Contract Award-CW101465 FULLY SIGNED CONTRACT.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE0NjXCpkJhc2UgUGVyaW9kwqZ7OTFGMjE4NDktQUM5QS00QTU1LTkxRTctRTUyODQxMTcyNzQ2fQ%3D%3D"
+    },
+    {
+     "name": "CW101465-Base Period-Contract Award-CW101465 FULLY SIGNED CONTRACT.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE0NjXCpkJhc2UgUGVyaW9kwqZ7OEY4RENFNTEtNTBBQy00QThFLTkzOEUtRTA4MTE2N0MyQzgyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW101985",
+   "title": "FY2022-CF0-DOES-LAPTOPS FOR DIVISION OF STATE INITIATIVES",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2022-09-01",
+   "end": "2023-08-31",
+   "award": "2022-09-01",
+   "amount": 202624.8,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW101985-Base Period-Contract Award-CW101985 DOES-DSI-140 Laptops Task Order.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE5ODXCpkJhc2UgUGVyaW9kwqZ7NENDQzc0MDAtNTE4OS00QkFDLUEyODktRTNDMTNGQ0M0QzNDfQ%3D%3D"
+    },
+    {
+     "name": "CW101985-Base Period-D&Fs-CW101985-ABC Technical Solutions-DF Resp-Reas.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDE5ODXCpkJhc2UgUGVyaW9kwqZ7MDY2MUU4RDctMzlGNC00NzE5LUFERDgtMTdCRkFGMjBCMDlEfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW102446",
+   "title": "DFS- IT Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Forensic Sciences (DFS)"
+   ],
+   "period": "Base Period",
+   "start": "2022-09-19",
+   "end": "2023-09-18",
+   "award": "2022-09-19",
+   "amount": 97039.7,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW102446-Base Period-D&Fs-DF Price.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI0NDbCpkJhc2UgUGVyaW9kwqZ7RDI1OUIwMDQtMDUxQi00QjYxLTg0QTUtRjMxNjlCMTQ4OUQyfQ%3D%3D"
+    },
+    {
+     "name": "CW102446-Base Period-Contract Award-CW102446 - RFTOP - IT Equipment.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI0NDbCpkJhc2UgUGVyaW9kwqZ7NDU5NTNFRTAtNjZERS00QjE0LUIzN0QtQzAxQjM4MTNBRjE0fQ%3D%3D"
+    },
+    {
+     "name": "CW102446-Base Period-D&Fs-DF Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI0NDbCpkJhc2UgUGVyaW9kwqZ7M0FCOTM3NjgtREIxOC00QkRFLTg5QjYtRDI5OTE4REFGQjBEfQ%3D%3D"
+    },
+    {
+     "name": "CW102446-Base Period-Contract Award-CW102446 - RFTOP - IT Equipment.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI0NDbCpkJhc2UgUGVyaW9kwqZ7RDIwQ0EyODMtNjhGQy00NTJGLTk3RUYtOUEzRjAzNjQwMzcxfQ%3D%3D"
+    },
+    {
+     "name": "CW102446-Base Period-D&Fs-DF Price.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI0NDbCpkJhc2UgUGVyaW9kwqZ7N0E0QTkwNDYtQzM2My00Q0VCLUIyRjMtRUY1QTc1Qzk4MkRDfQ%3D%3D"
+    },
+    {
+     "name": "CW102446-Base Period-D&Fs-DF Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDI0NDbCpkJhc2UgUGVyaW9kwqZ7OUU0QkY4MDctOTJDNi00MkJFLUI0M0UtOUE0MzVFMDYwMkNFfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW101085",
+   "title": "FY22-CF0-DOES-IT Equipment BPA- ABC Technical Solutions Inc.",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2022-10-01",
+   "end": "2023-09-30",
+   "award": "2022-08-03",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW101085-Base Period-Contract Award-CW101085-ABC Technical Solutions-IT Equipment BPA-Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDEwODXCpkJhc2UgUGVyaW9kwqZ7QjVGMDBCQzMtOUNERS00ODRBLThFN0ItODg0NTQ2NDY3NjQxfQ%3D%3D"
+    },
+    {
+     "name": "CW101085-Base Period-D&Fs-CW101085-ABC Technical Solutions-DF Resp-Reas-Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDEwODXCpkJhc2UgUGVyaW9kwqZ7M0QwMkNBRUQtODE1NC00QkJCLUJGODEtNDQyOUU0REY0NjA0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW106039",
+   "title": "Request For Proposals Technology One",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "State Superintendent of Education (OSSE)"
+   ],
+   "period": "Base Period",
+   "start": "2023-02-21",
+   "end": "2024-02-20",
+   "award": "2023-02-17",
+   "amount": 139881.37,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW106039-Base Period-D&Fs-CW106039 - DF Responsibility executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDYwMznCpkJhc2UgUGVyaW9kwqZ7MUI5NTA1ODctRTQwMi00QjNFLTgxNjYtM0Y5MTlDODZGOUY2fQ%3D%3D"
+    },
+    {
+     "name": "CW106039-Base Period-Contract Award-CW106039 - Technology One Contract.executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDYwMznCpkJhc2UgUGVyaW9kwqZ7M0FENzdDMDctNjNCMy00Qjg2LUFFNTUtNUI0QTk3ODQ0QTZEfQ%3D%3D"
+    },
+    {
+     "name": "CW106039-Base Period-D&Fs-CW106039 - DF Price executed.doc.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDYwMznCpkJhc2UgUGVyaW9kwqZ7NzhEQUMwNjgtRjRBOC00NkM3LUE5ODQtMTA1MUZBNkU5MTcyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW108291",
+   "title": "DLCP - DELL Laptops & Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Base Period",
+   "start": "2023-05-29",
+   "end": "2023-09-30",
+   "award": "2023-05-25",
+   "amount": 131438.25,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW108291-Base Period-Contract Award-Fully Executed Contract No. CW108291- DLCP Dell Computer- ABC Technical Solutions.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDgyOTHCpkJhc2UgUGVyaW9kwqZ7NjdBRDZENEQtMUMwMS00MzM4LUJDRUItMzRFNDc0NzZDNzNCfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109112",
+   "title": "FY23- DDS- IT Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Department on Disability Services (DDS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-07-05",
+   "end": "2024-07-04",
+   "award": "2023-07-05",
+   "amount": 71554.08,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW100159",
+   "title": "DBH - Hardware and Accessories",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Behavioral Health (DBH)",
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Option 1",
+   "start": "2023-07-21",
+   "end": "2024-07-20",
+   "award": "2022-07-21",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW100159-Option 1-D&Fs-D &F  Price Reasonableness -ABC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7Q0RBMDhGQjItQUNCNC00MTY4LUFEQjYtRjgyQjY5MUQ2RjM5fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 1-Modifications-ABC Contract CW100159 Mod 001-Adding New CLIN.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7NDI1NDY3RjAtQzc5My00NUE3LUJFNTYtQUUyMjUzQjVGMTQyfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 1-D&Fs-Exhibit A2. D &F  Price Reasonableness - OY 1 ABC Tech.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7MjFBMkU0RDktMzk5MS00Rjc5LTlDMTktMEUzNzNBRTJFMjUzfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 1-Modifications-Contract CW100159 Mod 002- Exercise Option Period 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7Q0Y0NzQzMUQtMTBDOS00MDRELUJBRUYtNDFFQUZFOTlEN0Q4fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 1-Modifications-CW100159- Modification M0003 - Rider Clause.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7NDlFNEY1RDQtMEU2OS00MUIwLUIxMDktRDU0QTU1MUNEODIwfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 1-D&Fs-D&F for Contractors Responsibility-ABC TECH.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7QTNGNzg4QzctQTU4Ni00RkRCLUEzMTktOTlDNEQ4QkQ0RUVBfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 1-Contract Award-CW100159 Signed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAxwqZ7QzBGRTU0RDYtNTkyRi00NTU4LUJBRjgtMkRDMzdCN0NFMDEyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW106799",
+   "title": "DCSS - Information Technology Equipment and Software - ABC Technical Solutions Inc -",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Base Period",
+   "start": "2023-08-09",
+   "end": "2024-08-08",
+   "award": "2023-08-09",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW106799-Base Period-D&Fs-Determination and Findings - CW106799.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDY3OTnCpkJhc2UgUGVyaW9kwqZ7RkYyNURDNDEtQkQ0RC00MThFLTk5NTYtRjA4NzYyMzNCMDI5fQ%3D%3D"
+    },
+    {
+     "name": "CW106799-Base Period-Contract Award-Awarded Contract-CW106799 (2).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDY3OTnCpkJhc2UgUGVyaW9kwqZ7QjYwMkI2ODMtQjIzRi00QTJCLTg0RjctNTUyMDUxQUNERjI2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW111063",
+   "title": "FY23 - Dell Equipment FEMS",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Fire and Emergency Services Department (FEMS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-09-13",
+   "end": "2024-09-12",
+   "award": "2023-09-13",
+   "amount": 237774.3,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW111063-Base Period-D&Fs-Ex_6 DF Price Reasonableness CW111063.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwNjPCpkJhc2UgUGVyaW9kwqZ7NjBFQTU5MkYtRkI4Ny00NEZELUE4OTYtODQ3Nzg2QUMwOEY5fQ%3D%3D"
+    },
+    {
+     "name": "CW111063-Base Period-Contract Award-Ex_1 CW111063 ABC Task Order Award Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwNjPCpkJhc2UgUGVyaW9kwqZ7MTRBNkYzQ0YtOTczRi00MjUxLTg0N0MtNjdERTZENjUzN0UwfQ%3D%3D"
+    },
+    {
+     "name": "CW111063-Base Period-D&Fs-Ex_5 DF for Responsibility CW111063.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTEwNjPCpkJhc2UgUGVyaW9kwqZ7QkE0OERGMkEtNzMxNS00MTRGLTgyMEUtMDYzNjQxRjI0RUEwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW114999",
+   "title": "DHS Dell IT Equipment Caseload Increase",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2024-02-14",
+   "end": "2024-09-30",
+   "award": "2024-02-14",
+   "amount": 168027.5,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW117706",
+   "title": "FY24-CF0-DOES OIT-Agency Information Technology Equipment-ABC Technical Solutions, Inc.",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2024-05-29",
+   "end": "2024-09-30",
+   "award": "2024-05-29",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW117706-Base Period-D&Fs-CW117706-ABC Technical Solutions-FY24 IT Equipment BPA-DNF.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTc3MDbCpkJhc2UgUGVyaW9kwqZ7MjBCOEZBQzgtMjcwQy00OTZDLUE2RUMtODdENkFDQUFBNzgxfQ%3D%3D"
+    },
+    {
+     "name": "CW117706-Base Period-Contract Award-CW117706-ABC Technical Solutions-FY24 IT Equipment BPA.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTc3MDbCpkJhc2UgUGVyaW9kwqZ7NUI3MDgxQ0EtQ0M0OS00OTZFLUI3RkUtRDczQjI2NjYzNEMxfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW116801",
+   "title": "FY24 DELL Computers and Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Energy and Environment (DOEE)"
+   ],
+   "period": "Base Period",
+   "start": "2024-05-30",
+   "end": "2025-05-29",
+   "award": "2024-05-30",
+   "amount": 213279.46,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW116801-Base Period-D&Fs-CW116801 - DF Responsibility Dell Equipment - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7RDE3NkIwOTgtNDVGQi00MTZELThGOEUtMzI0Q0MxQUZEOTQ3fQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-D&Fs-CW116801 - DF Responsibility Dell Equipment - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7NkJFRDU1NUUtNzA2NS00NEEwLThGNTMtMzVENjI4M0ZBNjk1fQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Modifications-CW116801 - M0005 Fully Exercise OY1 - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7NjkyMzhBNDQtNkRENS00QjQ5LUE5NEMtNjQwRTQxOTFGQTdCfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Modifications-CW116801 - M0004 Admiistrative Correction - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7NTBCMjUyQjQtMDdCRS00NjA1LTlGNDQtQUVFMTg2Q0NCOERCfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Modifications-CW116801 - M0003 Administrative executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7MDQ2NTdDNjUtODA0NS00MUY2LTkxQkQtMDhGNkU1QTk4RjMwfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-D&Fs-CW116801 - DF Price Dell Equipment Executed v2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7RjI0Qjk5MzUtRDk3Ny00MDIyLTk0MTYtNEQzNDBCRjY2OUNEfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-D&Fs-CW116801 - OY1 D&F Contractor Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7MkRFNzg2NTctODcxQy00NDY0LTk1QzItMUJFQ0U2M0M0RUUxfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Modifications-CW116801 - M0002 Dell Equipment executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7OTJGRUM2MjAtNzk4Qi00OEE0LThDQzktMTA1OTY1NTgwMzJFfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Modifications-CW116801 - M0001 Dell Equipment Administrative Correction -Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7MTYwQTAxQjAtMTMyQi00RDFFLThFMUQtMjM4OThCMjc1NzE3fQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Contract Award-CW116801 - DELL Computers and Equipment Contract executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7NzNGMzFFRDYtRjcwNS00RUE1LUEzMTYtNjlCMTZEQzA4MkMxfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-D&Fs-CW116801 - DF Price Dell Equipment Executed v2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7RERENTVGN0ItMEU1NC00REZELTg1M0EtM0E4QUI2QzBGMDdCfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Base Period-Contract Award-CW116801 - DELL Computers and Equipment Contract executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpkJhc2UgUGVyaW9kwqZ7N0JDNDdFNzctNEFDNi00N0E1LUJFRjEtNkUwRDRGQTFFQTA5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW100159",
+   "title": "DBH - Hardware and Accessories",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Behavioral Health (DBH)",
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Option 2",
+   "start": "2024-07-21",
+   "end": "2025-07-20",
+   "award": "2022-07-21",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW106799",
+   "title": "DCSS - Information Technology Equipment and Software - ABC Technical Solutions Inc -",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 1",
+   "start": "2024-08-09",
+   "end": "2025-08-08",
+   "award": "2023-08-09",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120846",
+   "title": "DOB - Audio Video (AV) Equipment for Conference Rooms",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Department Of Buildings (DOB)"
+   ],
+   "period": "Base Period",
+   "start": "2024-09-20",
+   "end": "2025-03-19",
+   "award": "2024-09-19",
+   "amount": 125914.43,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW120846-Base Period-D&Fs-Signed -DF Contractor Responsibility- CW120846-ABC Technical Solution.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4NDbCpkJhc2UgUGVyaW9kwqZ7OUVDQUQ1QjYtRjcwOS00M0Y2LTlDMUQtMzNFMUYwOEE2MzQ1fQ%3D%3D"
+    },
+    {
+     "name": "CW120846-Base Period-Contract Award-Fully Executed Contract No. CW120846 - AV Equipment for Conference .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4NDbCpkJhc2UgUGVyaW9kwqZ7MDk4OTNGMjktNEY5MC00NzM5LUJFQ0MtRDI1QTM1REU0MDE1fQ%3D%3D"
+    },
+    {
+     "name": "CW120846-Base Period-D&Fs-Signed - DF Reasonableness ABC Technical DOB AV Equipment for Conference Rooms (CW120846).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4NDbCpkJhc2UgUGVyaW9kwqZ7RjM5QTEyMzUtMTQ2Ny00NTk4LThDM0UtNzBFODA4Nzc4RDA3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW121924",
+   "title": "ABC Technical Solutions Inc.- FY25 IT BPA",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2024-10-30",
+   "end": "2025-09-30",
+   "award": "2024-10-30",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW121924-Base Period-D&Fs-CW121924-ABC Technical Solutions-FY25 IT Equipment BPA-DNF-Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjE5MjTCpkJhc2UgUGVyaW9kwqZ7QjIwQkNFNzUtRDFGMy00NDVELTlCOTQtODBGRjRBQTU4QUJFfQ%3D%3D"
+    },
+    {
+     "name": "CW121924-Base Period-Contract Award-CW121924-ABC Technical Solutions-FY25 IT BPA-Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjE5MjTCpkJhc2UgUGVyaW9kwqZ7RTgzMThBNzItQkE0MC00Q0RFLUEyQzktN0MwRENFMzMxQjM3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW125387",
+   "title": "Procurement of Dell IT Equipment and Accessories",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Health (DOH)"
+   ],
+   "period": "Base Period",
+   "start": "2025-04-03",
+   "end": "2025-09-30",
+   "award": "2025-03-25",
+   "amount": 177211.11,
+   "contract_type": "Requirements",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW126167",
+   "title": "Purchase of Equipment The Task Order issued under DC supply schedule, Contract Number CW106799",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-04-24",
+   "end": "2026-04-24",
+   "award": "2025-04-24",
+   "amount": 118850.86,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW126167-Base Period-D&Fs-DF Price  Responsibility -signed (1).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYxNjfCpkJhc2UgUGVyaW9kwqZ7MUU2QTU2Q0YtNjE5OS00NzgwLUI2QTgtQzJFMTA2Q0M0QkJEfQ%3D%3D"
+    },
+    {
+     "name": "CW126167-Base Period-D&Fs-D&F_Responsibility_ABC TECHNICAL SOLUTION INC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYxNjfCpkJhc2UgUGVyaW9kwqZ7MDkxN0U0OTUtMzAzMy00MzZBLTlCRjMtMzI0OUVGNkE4NkMzfQ%3D%3D"
+    },
+    {
+     "name": "CW126167-Base Period-Contract Award-Task Order No.CW126167 -Purchase of Equipment  -signed Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjYxNjfCpkJhc2UgUGVyaW9kwqZ7OTk5QkFGNEUtRjQ0RS00NjY5LUJERjYtRUZBMkJGMDJFMzhDfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW116801",
+   "title": "FY24 DELL Computers and Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Energy and Environment (DOEE)"
+   ],
+   "period": "Option 1",
+   "start": "2025-05-30",
+   "end": "2026-05-29",
+   "award": "2024-05-30",
+   "amount": 273279.46,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW127166",
+   "title": "Dell Servers for TMC Move",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Transportation (DDOT)"
+   ],
+   "period": "Base Period",
+   "start": "2025-06-11",
+   "end": "2025-08-08",
+   "award": "2025-06-09",
+   "amount": 132633.45,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW127166-Base Period-D&Fs-12-D&F_Responsibility_ABC TECHNICAL SOLUTION INC--BScottSigned.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjcxNjbCpkJhc2UgUGVyaW9kwqZ7RThGNEVBMDYtRUJFNS00MTQzLUEyNEMtNTk2NDYwMTkzRjBFfQ%3D%3D"
+    },
+    {
+     "name": "CW127166-Base Period-Contract Award-14-ABC Task Order No.CW127166 -Purchase of Equipment.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjcxNjbCpkJhc2UgUGVyaW9kwqZ7OTE0NTFENzQtRDUzMi00MEQ1LUJDNTMtMTdCNzZCRDQzQUVFfQ%3D%3D"
+    },
+    {
+     "name": "CW127166-Base Period-D&Fs-13-DF Price  Responsibility--BScottSigne.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjcxNjbCpkJhc2UgUGVyaW9kwqZ7QTcxRDk4QzYtQTAxNS00NjU5LUJDNDktOEJGOUYwOTgxNEEwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW100159",
+   "title": "DBH - Hardware and Accessories",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Behavioral Health (DBH)",
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Option 3",
+   "start": "2025-07-21",
+   "end": "2026-07-20",
+   "award": "2022-07-21",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW100159-Option 3-D&Fs-D &F  Price Reasonableness -ABC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7NUVFN0I3ODQtMjEyQS00QjIwLTg4RDItRjYxMkVGMkE4NERFfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-Contract Award-CW100159 Signed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7OTEwRDUxQUMtQjk5OS00NTlGLThGNUQtNEJDQUM5OEYxQzdEfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-D&Fs-Exhibit A2. D &F  Price Reasonableness - OY 1 ABC Tech.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7RjNCREQ2RTAtODg5Qy00REU2LUFDNzUtRDZDODA3QjNFODgyfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-D&Fs-Exhibit A1. DF For Responsiblity OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7MDY4RkIwQjAtNTBDRi00RjRCLTk5NDMtQzNFMDg0NTRBOTgxfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-Modifications-CW100159- Modification M0003 - Rider Clause.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7MUI5NzY2RjMtNDlCMi00QzFCLUE4NkYtNjRERjhGOTBCMzNBfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-D&Fs-Exhibit A2. D&F for Price Reasonableness OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7MzZBN0JEMDMtQjUyNC00OEZELTgwRDItN0MyMjlGNkE4RDMzfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-Modifications-Contract CW100159 Mod 002- Exercise Option Period 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7Rjg0NUE3RkYtNDk3Ri00QjM5LUE0MDctNDcyODJDMzBCMDBGfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-D&Fs-D&F for Contractors Responsibility-ABC TECH.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7RTRGQ0I5QzUtRjEyRC00ODkyLTk5MUMtRkY1NDU5OEM3QUIyfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-Modifications-ABC Contract CW100159 Mod 001-Adding New CLIN.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7OUNENUZEQjgtMjZCMC00QkI3LTkxQTQtMDU2RDM2Q0QxMzU3fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 3-Modifications-Exhibit O. Mod M0005-Exercising OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiAzwqZ7QzMyNUE5MzktNDlBOS00MTlCLTgwQzMtOUMzRjZENjRDMDM0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW106799",
+   "title": "DCSS - Information Technology Equipment and Software - ABC Technical Solutions Inc -",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 2",
+   "start": "2025-08-09",
+   "end": "2026-08-08",
+   "award": "2023-08-09",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW131780",
+   "title": "FY26 DYRS Dell Laptops",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Youth Rehabilitation Services (DYRS)"
+   ],
+   "period": "Base Period",
+   "start": "2025-12-19",
+   "end": "2026-12-18",
+   "award": "2025-12-18",
+   "amount": 250783.5,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW131780-Base Period-D&Fs-CW131780 DYRS- FY26 - Dell Laptops D & F Price.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzE3ODDCpkJhc2UgUGVyaW9kwqZ7NEUyQkYzN0QtRUJBRi00NzYxLTk1MEMtOEQ2MERCM0QyQTk5fQ%3D%3D"
+    },
+    {
+     "name": "CW131780-Base Period-D&Fs-DYRS- FY26 - Dell Laptops DF Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzE3ODDCpkJhc2UgUGVyaW9kwqZ7ODI1MDIyMTMtNkVEOC00Qjk4LTg5NDItMTIyOTUwMTJBRkI2fQ%3D%3D"
+    },
+    {
+     "name": "CW131780-Base Period-Contract Award-CW131780 IFB DYRS- FY26 - Dell Laptops Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzE3ODDCpkJhc2UgUGVyaW9kwqZ7NzlCNzExN0QtMEY4MC00RUYwLUE0MUYtRDVDQkVERUVCQ0Q1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW133532",
+   "title": "FY26 - DCSS RFDO Dell Computers",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Youth Rehabilitation Services (DYRS)"
+   ],
+   "period": "Base Period",
+   "start": "2026-02-25",
+   "end": "2027-02-24",
+   "award": "2026-02-25",
+   "amount": 295000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW133532-Base Period-Contract Award-CW133532 ABC Technical Solutions Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzM1MzLCpkJhc2UgUGVyaW9kwqZ7MjhDRjlEOTAtOTMxMy00MUVFLTk4QjYtNDVCRDE2MUQwNEMyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW116801",
+   "title": "FY24 DELL Computers and Equipment",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Energy and Environment (DOEE)"
+   ],
+   "period": "Option 2",
+   "start": "2026-05-30",
+   "end": "2027-05-29",
+   "award": "2024-05-30",
+   "amount": 380485.46,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW116801-Option 2-D&Fs-CW116801 - OY1 D&F Contractor Responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7QkFFQTg4MDYtMzMxRC00OUI0LUFEMTMtQ0M4NDc3RTI3MDBDfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-D&Fs-CW116801 - DF Responsibility Dell Equipment - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7REI3QUJBRjctNjBDOS00NkI5LUE4NDEtRDM3MTRBNzNCQ0UxfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Modifications-CW116801 - M0006 Revised Price  Fully Exercise OY2 - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7QTVGODZDMTctNUM1Qy00QzE3LUJDRTItRENEQkJGMjE5OUI5fQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-D&Fs-CW116801 - DF Price Dell Equipment Executed v2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7RTQzODk0MUYtMDE3NS00MTQyLUIxQjctRjQ1OUJCMEJDNkREfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Modifications-CW116801 - M0001 Dell Equipment Administrative Correction -Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7QzM0MDREQTItM0U2RS00MzM5LThEQ0EtRUZCMjU4NEYyQjMxfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Modifications-CW116801 - M0002 Dell Equipment executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7Mjc1ODdEQUItN0FGOC00MDhELTlCM0UtQ0ZBM0RDRkIyMTQ0fQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Contract Award-CW116801 - DELL Computers and Equipment Contract executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7RjA2QzEwRjUtMzQzNC00QkU1LTg4NjMtRDAxMEYzMTBCRjgxfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Modifications-CW116801 - M0005 Fully Exercise OY1 - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7RUI4OTg2NUMtM0JBQy00QUVFLUJCRTYtQjIzNUQ4RkFERjU0fQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-D&Fs-CW116801 - OY2 D&F Contractor Responsibility - Doc No. DFCR-26-0175 - signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7NDQzRDgzNDMtRDBERC00MjNELTk5QzUtNkZBQzAzMUE2RkREfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Modifications-CW116801 - M0003 Administrative executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7NDBBMTJDRjYtMTg4NS00RUY0LUFFMDQtQzJBOTRCODNGQjBGfQ%3D%3D"
+    },
+    {
+     "name": "CW116801-Option 2-Modifications-CW116801 - M0004 Admiistrative Correction - Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTY4MDHCpk9wdGlvbiAywqZ7NjMwNUMxMEQtQ0M0Qi00MDMzLThEQTYtQjJFOEFBOUExMjMyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW100159",
+   "title": "DBH - Hardware and Accessories",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Behavioral Health (DBH)",
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Option 4",
+   "start": "2026-07-21",
+   "end": "2027-07-20",
+   "award": "2022-07-21",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW100159-Option 4-Modifications-Exhibit O. Mod M0006-Exercising OY3.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QThEQTE5OTYtRjkwRC00Qzk3LTkyNTYtQzg2RDJEM0NDMjUxfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MDQ5QzlFNzUtNzM4OC00QkNDLUExRkItMEE4QzFDRDVBNTlDfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. D&F for Price Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MTUzRjgxMEItODczOC00ODBGLUFGQkItOTIxMkQyREJFRjAzfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-ABC Contract CW100159 Mod 001-Adding New CLIN.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QzMzMjQyM0QtRjcyOC00MTRELTlBMTktRDY2QkY4NkZCRUFDfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-CW100159- Modification M0003 - Rider Clause.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MzYzRTU1MjUtQjg0NS00RjA2LTgxQTAtMjhEOTgyNjIzNDM4fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Contract CW100159 Mod 002- Exercise Option Period 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QTU5ODA2MUEtRkU5Ri00QTY3LTkzOUQtMDI3NDA1RjgxNzY4fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A1. DF For Responsiblity OY4.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7N0E5QjdCQTUtNUM2OS00OUEzLUE4MTUtRUM2N0FFRTZGODk1fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-D &F  Price Reasonableness -ABC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MjgxRDZDMDktRDc4OS00OTI4LTk4QjMtQUMzNjE1NkNCNkYxfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Modication M0004.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7NTQyODY4NjctM0Y3Qi00NEE1LUE2MzEtQjMwMzUxQkVFMjU1fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Contract Award-CW100159 Signed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QkIxRjNDREMtQzcyOC00NDg4LUE3NjgtREQ5MDQwNEJBQTZCfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Contract Award-CW100159 Signed Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7NzFCMkZBNEQtRDI4OC00RUU1LUJCQTgtMjcyMUIwRjNBQTNEfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-D&F for Contractors Responsibility-ABC TECH.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MDg0RjUyNkItMjBDOC00OTBDLTg1MTctOTI4MzAyMzM2RTBEfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. D&F for Price Reasonableness OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MzgzMDdGQkYtQTIxOC00NjlGLUE1MjUtOEJEREEwM0IyMjAwfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. D &F  Price Reasonableness - OY 1 ABC Tech.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MzJBMTYxMUQtOUM2My00Qjc2LTkwQjgtRjBFNzZGNjI2QjBEfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. DF for Price Reasonableness OY4.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MDVFODgwNjYtQzgzQS00REUyLUIzNTYtQUY3RTNCMjZGNDlDfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Contract CW100159 Mod 002- Exercise Option Period 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7N0NCRDUyM0MtNTE3Ri00NENBLUEzRTItMjhEMUMxOEE2MTgwfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A1. DF For Responsiblity OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7RUY3QUM2MjctMTY0Ri00QUVDLTg3OEMtMjg0MjZEOTM3M0VCfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. D&F for Price Reasonableness OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MjgwNzBDQUItQTVFMC00RjQ1LUE0QzQtOEE3QzNBQzAxNEQxfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Exhibit O. Mod M0008-Exercising OY4.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MDc0NjM5QkMtOUJBMS00Q0E1LTk3OTEtRjgzQzlENUJDQTJEfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A1. DF For Responsiblity OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7OUYzNEM2OTItOUVDNi00RkQxLUJEMkItQzFCNTk5QTQ0N0I4fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-D &F  Price Reasonableness -ABC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QkIzQTczODMtNTA3Mi00RDVDLTg5NDAtMkEyNzE0M0ZBMTgyfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Modication M0004.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7RTRCNDUyMTEtODhDOC00MzA2LTk4OUUtMkRCODM1MEVGMTk2fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-ABC Contract CW100159 Mod 001-Adding New CLIN.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QzQ3MjkzOEYtM0YyQS00RkMyLUJCQjEtMEQ3NTgzOTUxREE5fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A1. DF For Responsiblity.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7NEY2MDRDQTktODY4Mi00RDcwLTgzMDktQTJEREYxRUFDMjhCfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Modification M0007-Upgrade Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7NDU2MjU3MDItNTg0Ni00QTlFLTgyMTUtMUY5QzBGMjJDRTQzfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Exhibit O. Mod M0006-Exercising OY3.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7MDI4OUYwRDktNDQ5MS00MzA4LTlGOEItNTM1ODUyNDZFQzc2fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A2. D &F  Price Reasonableness - OY 1 ABC Tech.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7RkIzMDREMUYtRTFDQy00RjYxLUJCQTUtMDZBNTY2NjQyMDY1fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Exhibit O. Mod M0005-Exercising OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7OTg3NkNENzUtMjhGQi00REI2LUE3NTEtNkIyRjFEODg2MzIyfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-Exhibit O. Mod M0005-Exercising OY2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7OEM2MjlBRjgtODk3Qi00QUNCLUE4QkYtMzQ5MjhCMERGMTNBfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-Modifications-CW100159- Modification M0003 - Rider Clause.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7NEQwNUFENjUtQTc1RC00QTVDLUI0RjUtMzQ3M0RDOEFGMUM0fQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-D&F for Contractors Responsibility-ABC TECH.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7QTlDMkZGMzktMTgzQi00RDJCLUJERDktQzZENEJEODcxNjFFfQ%3D%3D"
+    },
+    {
+     "name": "CW100159-Option 4-D&Fs-Exhibit A1. DF For Responsiblity.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDAxNTnCpk9wdGlvbiA0wqZ7RDE2RDAxREEtNEQ3My00QTY4LUExMzctRDBEQzYyNDVCQjgzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW106799",
+   "title": "DCSS - Information Technology Equipment and Software - ABC Technical Solutions Inc -",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 3",
+   "start": "2026-08-09",
+   "end": "2027-08-08",
+   "award": "2023-08-09",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW138222",
+   "title": "FY26 DYRS DCSS Delivery Order Authorized DELL Resellers Only",
+   "vendor": "ABC TECHNICAL SOLUTIONS INC",
+   "agencies": [
+    "Youth Rehabilitation Services (DYRS)"
+   ],
+   "period": "Base Period",
+   "start": "2026-08-12",
+   "end": "2026-09-30",
+   "award": "2026-08-11",
+   "amount": 273439.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  }
+ ]
+}

@@ -107,3 +107,27 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - Sampling visits per summer roughly doubled from 2017, and 2013 and 2020 are missing or thin, so the before and after periods are not sampled alike.
 - Only 2 summers follow the Northeast Boundary Tunnel. The weather model is weak (R-squared 0.06), so ranges are wide and no fall is not the same as no effect.
 - The Potomac control sits near 0%, so it says little about weather. Reading depth is taken from the sample ID suffix because the depth column is empty.
+## Vendor profiles, 2026-12-20
+New page `dc-vendor-profiles.html` (13 vendors): order titles and purchase categories, the city contract list (title, period, amount, type, posted documents), notes from reading 56 contracts' documents, and sourced company background.
+- SAMU First Response: the posted documents do not say why migrant services were awarded as one-month emergency contracts. No written justification is posted for October 2023 to September 2024, including the three $992,874.51 contracts; CW116146 and CW113915 have no documents. A records request for those justifications is the next step.
+- Bayne: the three Kramer "classroom supplies" orders cite no contract, and none of its five schedule contracts covers school or office supplies.
+- Fort Myer: no Council filing found for DCKA-2018-C-0006 (PO584810, $101.5m after 12 revisions).
+- No public evaluation of delivered work was found for any vendor. The city's contractor performance evaluations are cited in responsibility findings but not posted.
+- Not checked for any vendor: the DC corporate registry (login), the certified-business directory (host unreachable), federal SAM registration (key needed), court dockets.
+- The contract list mostly omits contracts let by General Services (DCAM numbers) and DC Public Schools, so Blue Skye and Winmar have no list records; their Council filings are the source instead.
+- Four background sources were seen only as search results and are listed on the page as not relied on.
+- Add a vendor by adding an entry to `data/evidence/dc-vendor-profiles/vendors.json` and running `python3 scripts/dc_vendor_profiles.py --fetch --only <key>`; background and document notes are separate hand-gathered files.
+
+## Fraud methods and contract checks, 2026-12-20
+
+Added `docs/dc-fraud-methods.html` (built by `scripts/dc_methods_page.py`) and six detectors: `contract_ceilings`, `contract_series`, `contract_spend`, `order_digits`, `order_duplicates`, `order_outsize`. Inputs are in `data/evidence/dc-contract-list/`; refresh with `dc_contract_list_fetch.py`, `dc_orders_by_contract_fetch.py`, `dc_order_amounts_fetch.py`, then `run_detectors.py`, then `dc_contract_council_fetch.py`, then `run_detectors.py` again.
+
+Open items:
+- The 14 contract-years with orders over $1 million, a listed amount under it and no Council filing found by number or vendor name have not been checked against contract files. A listed amount may be one period or one agency's ceiling.
+- 11 flagged contract-years were not searched at the Council because the lookup covers the first 60 rows.
+- Why 1,302 orders are between $9,900 and $9,999 is not checked. A search summary says 27 DCMR chapter 18 requires three written quotations over $10,000; the regulation text would not open, so it is recorded in `data/rules/thresholds.json` as unverified and no check uses it.
+- Thresholds are per jurisdiction in `data/rules/thresholds.json` (owner note, 2026-12-20: thresholds differ by jurisdiction). The six new checks read it; the older card and order checks keep their own numbers, and a test checks those match the file. Virginia, Maryland and Washington have no entries yet.
+- The Council vendor-name search matches the name in titles only; filings under another spelling are missed.
+- `public_name` hides supplier names with no company word. It also hides some organisations (for example names made only of ordinary words). That errs toward not printing a person's name.
+- Sources seen only as search summaries are listed on the page as not relied on. Justice Department pages block automated reading; cases that rest on them are left out of the case table.
+- Not possible from public files: supplier-to-employee matching, shared addresses or bank accounts, bid screens, invoice-level duplicates. A records request for bid tabulations and the vendor master file would be needed.

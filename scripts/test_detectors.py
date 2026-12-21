@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from detectors import (ALL, card_awards, card_bunching, card_cap, card_food, card_identical, card_over_limit, card_splits,  # noqa: E402
-                       common, order_council, order_labels, order_revisions, vendor_share, weekend_holiday)
+                       common, contract_ceilings, contract_series, contract_spend, contracts, order_digits, order_duplicates, order_outsize, rules, order_council, order_labels, order_revisions, vendor_share, weekend_holiday)
 import run_detectors  # noqa: E402
 
 
@@ -196,6 +196,111 @@ class Synthetic(unittest.TestCase):
         self.assertEqual(r['line_comparison']['just_under'], {'orders': 1, 'searched': 1, 'found': 0})
 
 
+CF = ['contract', 'period', 'title', 'vendor', 'agency', 'start', 'end', 'award', 'amount']
+
+
+class ContractSynthetic(unittest.TestCase):
+    def test_keys(self):
+        self.assertEqual(contracts.contract_key('cw 119312 - Mod 2'), 'CW119312')
+        self.assertEqual(contracts.vendor_key('Acme Co., Inc.'), contracts.vendor_key('ACME'))
+        self.assertTrue(contracts.is_schedule('DCSS - IT equipment'))
+
+    def test_ceilings_count_the_pile_under_the_line(self):
+        rows = [[f'CW{i}', 'Base Period', 'Work', 'V', 'A', '2024-01-01', '2024-12-31', '2024-01-01', 300_000 + 25_000 * (i % 68)] for i in range(680)]
+        rows += [[f'CX{i}', 'Base Period', 'Work', 'V', 'A', '2024-01-01', '2024-12-31', '2024-01-01', 990_000] for i in range(100)]
+        r = contract_ceilings.analyze({'contracts': frozen(CF, rows)}, contract_ceilings.PARAMS)
+        self.assertGreater(r['bunching']['ratio'], 3)
+        self.assertEqual(r['repeated_amounts'][0]['amount'], 990_000)
+        self.assertTrue(all(pl['ratio'] < 2 for pl in r['placebos']))
+
+    def test_series_needs_three_contracts_inside_a_year(self):
+        def row(c, start, amount, vendor='Acme Inc', title='Shelter staffing'):
+            return [c, 'Base Period', title, vendor, 'A', start, start[:8] + '28', start, amount]
+        rows = [row('CW1', '2024-01-01', 400_000), row('CW2', '2024-02-01', 400_000), row('CW3', '2024-03-01', 400_000),
+                row('CW4', '2024-01-01', 600_000, 'Other LLC'), row('CW5', '2024-02-01', 600_000, 'Other LLC'),       # two contracts only
+                row('CW6', '2022-01-01', 400_000, 'Slow LLC'), row('CW7', '2023-06-01', 400_000, 'Slow LLC'), row('CW8', '2024-12-01', 400_000, 'Slow LLC'),  # too far apart
+                row('CW9', '2024-01-01', 400_000, 'Sched LLC', 'DCSS supplies'), row('CW10', '2024-02-01', 400_000, 'Sched LLC', 'DCSS supplies'), row('CW11', '2024-03-01', 400_000, 'Sched LLC', 'DCSS supplies')]
+        council = {'by_contract': {'CW1': [{'number': 'B1', 'introduced': '2024-01-02'}], 'CW2': [], 'CW3': []}, 'by_vendor': {}, 'vendor_of': {}}
+        r = contract_series.analyze({'contracts': frozen(CF, rows), 'council': council}, contract_series.PARAMS)
+        self.assertEqual([g['vendor'] for g in r['groups']], ['Acme Inc'])
+        g = r['groups'][0]
+        self.assertEqual((g['contracts'], g['total'], g['one_month_or_less'], g['contracts_with_council_filing_by_number']), (3, 1_200_000, 3, 1))
+        self.assertEqual(len(r['flags']), 1)
+
+    def test_spend_compares_one_fiscal_year_with_the_largest_listed_amount(self):
+        rows = [['CW10001', 'Base Period', 'Shelter', 'Acme', 'A', '2024-01-01', '2024-12-31', '2024-01-01', 800_000],
+                ['CW10002', 'Base Period', 'Big', 'Acme', 'A', '2024-01-01', '2024-12-31', '2024-01-01', 2_000_000],
+                ['CW10003', 'Base Period', 'Small', 'Acme', 'A', '2024-01-01', '2024-12-31', '2024-01-01', 800_000]]
+        orders = frozen(['contract', 'fiscal_year', 'supplier', 'agency', 'orders', 'total'],
+                        [['CW10001 mod 1', '2024', 'ACME', 'A', 3, 700_000.0], ['cw10001', '2024', 'ACME', 'A', 2, 600_000.0],   # 1.3m in one year
+                         ['CW10002', '2024', 'ACME', 'A', 1, 1_900_000.0],                                                  # listed over the line
+                         ['CW10003', '2024', 'ACME', 'A', 1, 600_000.0], ['CW10003', '2025', 'ACME', 'A', 1, 600_000.0]])      # never over in one year
+        council = {'by_contract': {'CW10001': []}, 'by_vendor': {'ACME': [{'number': 'CA1', 'introduced': '2023-01-01'}]}, 'vendor_of': {'CW10001': 'ACME'}}
+        r = contract_spend.analyze({'contracts': frozen(CF, rows), 'orders': orders, 'council': council}, contract_spend.PARAMS)
+        self.assertEqual([(x['contract'], x['fiscal_year'], x['orders'], x['orders_total'], x['council']) for x in r['rows']],
+                         [('CW10001', '2024', 5, 1_300_000.0, 'names the vendor only')])
+
+    def test_bootstrap_and_false_discovery(self):
+        self.assertEqual(contract_ceilings.benjamini_hochberg([0.001, 0.02, 0.04, 0.9], 0.05), {0, 1})
+        self.assertAlmostEqual(contract_ceilings.binom_upper(2, 2, 0.5), 0.25)
+        rows = [[f'CW{i}', 'Base Period', 'Work', 'V', 'A' if i % 2 else 'B', '2024-01-01', '2024-12-31', '2024-01-01', 600_000 + 20_000 * (i % 60)] for i in range(120)]
+        rows += [[f'CX{i}', 'Base Period', 'Work', 'V', 'A', '2024-01-01', '2024-12-31', '2024-01-01', 950_000] for i in range(40)]
+        r = contract_ceilings.analyze({'contracts': frozen(CF, rows)}, contract_ceilings.PARAMS)
+        self.assertEqual([a['agency'] for a in r['flags']], ['A'])
+        lo, hi = r['bunching']['interval_95']
+        self.assertLessEqual(lo, hi)
+
+    def orders(self, rows, names):
+        return {'fields': ['agency', 'supplier', 'fiscal_year', 'day', 'total', 'cites_contract'], 'suppliers': names, 'rows': rows}
+
+    def test_digits(self):
+        self.assertEqual([order_digits.first_two(x) for x in (99_500, 9.95, 1234.5, 0.5)], [99, 99, 12, 50])
+        rows = [['A', 0, '2024', '2024-01-01', float(f'{d}{k:03d}'), 1] for d in range(10, 100) for k in range(0, 1000, 37)]
+        rows += [['B', 0, '2024', '2024-01-01', 99_000.0 + k, 1] for k in range(1200)] + [['B', 0, '2024', '2024-01-01', 12_000.0 + k, 1] for k in range(300)]
+        r = order_digits.analyze({'orders': self.orders(rows, ['Acme Inc'])}, order_digits.PARAMS)
+        self.assertEqual(r['lead_pair'], 99)
+        self.assertEqual([a['agency'] for a in r['flags']], ['B'])
+
+    def test_duplicates_need_same_agency_supplier_day_and_total(self):
+        rows = [['A', 0, '2024', '2024-03-01', 950_000.0, 1], ['A', 0, '2024', '2024-03-01', 950_000.0, 1],   # a set, each just under the line
+                ['A', 0, '2024', '2024-03-02', 950_000.0, 1],                                               # another day
+                ['A', 1, '2024', '2024-03-01', 20_000.0, 0], ['A', 1, '2024', '2024-03-01', 20_000.0, 0],     # a set, not near a threshold
+                ['A', 1, '2024', '2024-03-05', 4_000.0, 0], ['A', 1, '2024', '2024-03-05', 4_000.0, 0]]       # under the minimum
+        r = order_duplicates.analyze({'orders': self.orders(rows, ['Acme Inc', 'Jane Roe'])}, order_duplicates.PARAMS)
+        self.assertEqual((r['sets'], r['orders'], r['flag_count']), (2, 4, 1))
+        self.assertEqual({x['supplier'] for x in r['rows']}, {'Acme Inc', 'Payee that may be an individual (name not shown)'})
+
+    def test_outsize_ratio(self):
+        rows = [['A', 0, '2024', '2024-03-01', 500_000.0, 0]] + [['A', 0, '2024', '2024-03-02', 10_000.0, 1]] * 4      # 50 times, no contract cited
+        rows += [['A', 1, '2024', '2024-03-01', 500_000.0, 1]] + [['A', 1, '2024', '2024-03-02', 100_000.0, 1]] * 4    # 5 times
+        rows += [['A', 2, '2024', '2024-03-01', 500_000.0, 1]] + [['A', 2, '2024', '2024-03-02', 10_000.0, 1]] * 3     # too few orders
+        r = order_outsize.analyze({'orders': self.orders(rows, ['Acme Inc', 'Beta LLC', 'Gamma Corp'])}, order_outsize.PARAMS)
+        self.assertEqual([(x['supplier'], x['ratio']) for x in r['rows']], [('Acme Inc', 50.0)])
+        self.assertEqual(r['flag_count'], 1)
+
+    def test_names_without_a_company_word_are_not_printed(self):
+        self.assertEqual(contracts.public_name('FORT MYER CONSTRUCTION CORP'), 'FORT MYER CONSTRUCTION CORP')
+        self.assertEqual(contracts.public_name('Jane Q. Roe', 7), 'Payee that may be an individual 7')
+
+    def test_thresholds_come_from_the_jurisdiction_file(self):
+        self.assertEqual((contracts.LINE, contracts.SMALL), (1_000_000, 100_000))
+        self.assertEqual([rules.amount('dc', 'card_single_purchase', d) for d in ('2013-06-01', '2024-06-01', '2025-10-29')], [2500, 5000, 10000])
+        self.assertEqual(rules.amount('us_federal_child_nutrition', 'small_purchase'), 250_000)   # same key, different government
+        self.assertEqual(rules.band_under(100_000), [90_000, 100_000])
+        with self.assertRaises(KeyError):
+            rules.amount('va', 'council_approval')           # no borrowed lines for a jurisdiction with no entry
+        with self.assertRaises(ValueError):
+            rules.amount('dc', 'quotes_required')            # recorded from a search summary only
+        self.assertEqual(card_cap.PARAMS['limits'][1][1], rules.amount('dc', 'card_single_purchase', '2024-06-01'))
+        self.assertEqual(card_splits.PARAMS['max_charge'], rules.amount('dc', 'card_single_purchase', '2024-06-01'))
+        self.assertEqual(order_council.PARAMS['line'], rules.amount('dc', 'council_approval'))
+
+    def test_council_states(self):
+        c = {'by_contract': {'CW1': [{'number': 'B1', 'introduced': '2024-01-02'}], 'CW2': []}, 'by_vendor': {}, 'vendor_of': {}}
+        self.assertEqual([contracts.council_state(contracts.council_filings(c, k)) for k in ('CW1', 'CW2', 'CW3')],
+                         ['names the contract', 'none found', 'not searched'])
+
+
 class Frozen(unittest.TestCase):
     """The frozen inputs reproduce the figures the pages quote."""
     @classmethod
@@ -247,6 +352,29 @@ class Frozen(unittest.TestCase):
     def test_council(self):
         self.assertEqual(self.out['order_council']['counts'],
                          {'each_step': 4, 'after_the_fact': 3, 'filed_amount_exceeded': 1, 'term_unclear': 3, 'none_found': 3, 'not_a_contract': 1})
+
+
+    def test_contract_ceilings(self):
+        r = self.out['contract_ceilings']
+        self.assertEqual((r['records'], r['near_line'], r['repeated_amounts'][0]['amount'], r['repeated_amounts'][0]['records']), (6743, 1281, 950000, 659))
+
+    def test_contract_series(self):
+        r = self.out['contract_series']
+        self.assertEqual((r['pairs'], r['with_three_or_more_short_contracts'], r['flags'][0]['contracts']), (68, 3, 23))
+
+    def test_contract_spend(self):
+        r = self.out['contract_spend']
+        self.assertEqual((r['contracts'], r['contract_years'], r['council_counts']['none found']), (59, 77, 14))
+
+    def test_order_amount_checks(self):
+        self.assertEqual((self.out['order_digits']['orders'], self.out['order_digits']['pairs'][0]['digits'], self.out['order_digits']['pairs'][0]['orders']), (83595, 99, 1992))
+        self.assertEqual((self.out['order_duplicates']['sets'], self.out['order_duplicates']['flag_count']), (716, 26))
+        self.assertEqual((self.out['order_outsize']['pairs_tested'], self.out['order_outsize']['pairs_listed']), (4082, 32))
+
+    def test_saved_order_files_hold_no_unmasked_person_like_names(self):
+        import json
+        names = json.loads((run_detectors.ROOT / 'data/evidence/dc-contract-list/order-amounts.json').read_text())['suppliers']
+        self.assertTrue(all(contracts.public_name(n) == n for n in names))
 
 
 if __name__ == '__main__':
