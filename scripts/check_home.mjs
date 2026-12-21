@@ -58,17 +58,19 @@ try {
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
     const count=await evaluate("document.querySelectorAll('#cases>article').length");
     assert.equal(count,11);
+    assert.equal(await evaluate("document.querySelectorAll('#discovery-examples article').length"),3);
+    assert.equal(await evaluate("document.querySelectorAll('#ppp').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
     assert.equal(await evaluate("document.querySelectorAll('.category-filters,#directory').length"),0);
     for(const category of ['spending','science','documents','all']){
       await evaluate("document.querySelector('.site-menu').open=true");
       if(category!=='all') await evaluate("document.querySelector('[data-subject=\""+category+"\"]').open=true");
       await evaluate("document.querySelector('.site-menu a[data-category=\""+category+"\"]').click()");
-      const data=JSON.parse(await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article,#other-investigations article')].filter(x=>!x.hidden).map(x=>x.dataset.category),current:document.querySelector('.site-menu a[aria-current=page]').dataset.category,otherOpen:document.querySelector('#other-investigations').open})"));
+      const data=JSON.parse(await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article,#other-investigations article,#discovery-examples article')].filter(x=>!x.hidden).map(x=>x.dataset.category),current:document.querySelector('.site-menu a[aria-current=page]').dataset.category,otherOpen:document.querySelector('#other-investigations').open})"));
       assert.equal(data.width,width);assert.ok(data.scroll<=width+1,JSON.stringify(data));
       assert.equal(data.current,category);assert.ok(data.shown.length>0);
       if(category!=='all')assert.ok(data.shown.every(x=>x===category));
-      if(category==='documents')assert.equal(data.otherOpen,true);
+      if(category==='documents')assert.equal(data.otherOpen,false);
     }
     for(const category of ['spending','science','documents']){
       await evaluate("document.querySelector('.site-menu').open=true;document.querySelector('[data-subject=\""+category+"\"]>summary').click()");
@@ -103,6 +105,8 @@ try {
       assert.ok(await evaluate("document.querySelectorAll('main table').length")>0);
       assert.equal(await evaluate("document.querySelectorAll('details.auto').length"),0);
       if(page==='dc-review.html'){
+        await evaluate("new Promise((resolve,reject)=>{const end=Date.now()+10000;const check=()=>{if(document.querySelector('#report-rows tr') && document.querySelector('#group-list .group'))resolve();else if(Date.now()>end)reject(Error('DC review data did not render'));else setTimeout(check,50)};check()})");
+        assert.ok(await evaluate("document.querySelector('#all-groups-label').textContent.includes('flagged groups')"));
         const widths=await evaluate("([...document.querySelectorAll('.investigation-card:not(:has(>img))')].map(x=>({row:x.clientWidth,text:x.querySelector('div').clientWidth})))");
         assert.ok(widths.length>0);assert.ok(widths.every(x=>x.text>x.row*.85),JSON.stringify(widths));
       }
@@ -129,7 +133,7 @@ try {
         assert.equal(await evaluate("document.querySelectorAll('#quantity-reconciliation tbody tr').length"),17);
         assert.equal(await evaluate("document.querySelectorAll('#quantity-reconciliation table caption a').length"),2);
         assert.ok(await evaluate("document.querySelector('#itemized-prices').textContent.includes('$13,478,554.40')"));
-        await evaluate("document.querySelector('#quantity-reconciliation details').open=true;document.querySelector('#quantity-reconciliation').scrollIntoView()");
+        await evaluate("document.querySelector('#quantity-reconciliation').scrollIntoView()");
         await evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
         const caseShot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
         for(let i=0;i<caseShot.data.length;i+=16000)console.log('CASE_SHOT '+width+' '+i+' '+caseShot.data.slice(i,i+16000));
@@ -137,6 +141,14 @@ try {
       }
       console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
     }
+  }
+  for(const page of ['fast-moving-star.html','scroll-recovery.html','methane-repairs.html']) {
+    await call('Emulation.setDeviceMetricsOverride',{width:375,height:812,deviceScaleFactor:1,mobile:true});
+    await call('Page.navigate',{url:origin+'/'+page});
+    await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
+    assert.ok(await evaluate("document.querySelectorAll('main h3').length")>=3);
+    assert.ok(await evaluate("document.querySelectorAll('.page-jumps a').length")>=3);
+    assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
   }
   // Also load the affected case page, whose optional measurements must render.
   await call('Page.navigate',{url:origin+'/kepler-two-more.html'});
