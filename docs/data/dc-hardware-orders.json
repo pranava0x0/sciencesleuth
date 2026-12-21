@@ -1,0 +1,336 @@
+{
+  "title": "Five FEMS hardware orders paid at exactly $100,000",
+  "classification": "New linked-record lead; not an established improper purchase",
+  "retrieved": "2026-12-21",
+  "order_source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER%20IN%20('PO743068'%2C'PO743070'%2C'PO743072'%2C'PO742898'%2C'PO742901')&outFields=PONUMBER%2CPOTOTAL%2CORDEREDDATE%2CPOTITLE%2CCONTRACTNUMBER%2CREQUISTIONNUMBER%2CAGENCY_ACRONYM%2CSTATUS&returnGeometry=false",
+  "total_order_amount": 500000,
+  "total_voucher_amount": 500000,
+  "records": [
+    {
+      "OBJECT_ID": 120421,
+      "PONUMBER": "PO742898",
+      "STATUS": "Received",
+      "CONTRACTNUMBER": "C14711-V2",
+      "SUPPLIER": "ANNIE'S HARDWARE  LLC",
+      "POTOTAL": 100000,
+      "FISCALYEAR": "2026",
+      "AGENCY_ACRONYM": "FEMS",
+      "ORDEREDDATE": 1785453341000,
+      "POTITLE": "FB0 FY26 Facilities - Fleet Shoreline Upgrades - Commercial Infrastructure, Materials and Supplies (",
+      "REQUISTIONNUMBER": "RK329867",
+      "corrected_order_time": "2026-07-30 15:15:41 Eastern",
+      "payment": {
+        "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+        "request": {
+          "PONumber": "PO742898"
+        },
+        "retrieved_utc": "2026-12-21T19:41:14.203441+00:00",
+        "source_sha256": "d4563b5bade57339adeab6111658320b166f442a7cdaca81f8a36e4aca1d3bfc",
+        "rows": [
+          {
+            "AgencyName": "FEMS",
+            "PONumber": "PO742898",
+            "InvoiceNumber": null,
+            "InvoiceDate": null,
+            "VoucherAmount": "$100,000.00",
+            "PaymentDate": "8/11/2026",
+            "VoucherNumber": "VOP90409",
+            "ContractNumber": "C14711-V2"
+          }
+        ],
+        "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+      }
+    },
+    {
+      "OBJECT_ID": 3106,
+      "PONUMBER": "PO742901",
+      "STATUS": "Received",
+      "CONTRACTNUMBER": "C14711-V2",
+      "SUPPLIER": "ANNIE'S HARDWARE  LLC",
+      "POTOTAL": 100000,
+      "FISCALYEAR": "2026",
+      "AGENCY_ACRONYM": "FEMS",
+      "ORDEREDDATE": 1785454457000,
+      "POTITLE": "FB0 FY26 Facilities - Fleet Shoreline Upgrades - Commercial Infrastructure, Materials and Supplies (",
+      "REQUISTIONNUMBER": "RK329869",
+      "corrected_order_time": "2026-07-30 15:34:17 Eastern",
+      "payment": {
+        "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+        "request": {
+          "PONumber": "PO742901"
+        },
+        "retrieved_utc": "2026-12-21T19:41:15.120422+00:00",
+        "source_sha256": "29151b2dd5069d4ef2cbd2e747372b4dd1f29b77c199e42593ac4278d1de6cc3",
+        "rows": [
+          {
+            "AgencyName": "FEMS",
+            "PONumber": "PO742901",
+            "InvoiceNumber": null,
+            "InvoiceDate": null,
+            "VoucherAmount": "$100,000.00",
+            "PaymentDate": "9/7/2026",
+            "VoucherNumber": "VOP96614",
+            "ContractNumber": "C14711-V2"
+          }
+        ],
+        "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+      }
+    },
+    {
+      "OBJECT_ID": 258089,
+      "PONUMBER": "PO743068",
+      "STATUS": "Received",
+      "CONTRACTNUMBER": "BPA-PS-26-0029",
+      "SUPPLIER": "ANNIE'S HARDWARE  LLC",
+      "POTOTAL": 100000,
+      "FISCALYEAR": "2026",
+      "AGENCY_ACRONYM": "FEMS",
+      "ORDEREDDATE": 1785885152000,
+      "POTITLE": "FB0 FY26 Facilites Firefighter Quality of Life - Commercial Building Materials, Equipment, and Suppl",
+      "REQUISTIONNUMBER": "RK329870",
+      "corrected_order_time": "2026-08-04 15:12:32 Eastern",
+      "payment": {
+        "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+        "request": {
+          "PONumber": "PO743068"
+        },
+        "retrieved_utc": "2026-12-21T19:41:10.706453+00:00",
+        "source_sha256": "4c733bca7c6bcad3f669a8e7357fc33e72d3dae4f2ae44809ba48a83ee265060",
+        "rows": [
+          {
+            "AgencyName": "FEMS",
+            "PONumber": "PO743068",
+            "InvoiceNumber": null,
+            "InvoiceDate": null,
+            "VoucherAmount": "$100,000.00",
+            "PaymentDate": "9/9/2026",
+            "VoucherNumber": "VOP97703",
+            "ContractNumber": "BPA-PS-26-0029"
+          }
+        ],
+        "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+      }
+    },
+    {
+      "OBJECT_ID": 96173,
+      "PONUMBER": "PO743070",
+      "STATUS": "Received",
+      "CONTRACTNUMBER": "BPA-PS-26-0029",
+      "SUPPLIER": "ANNIE'S HARDWARE  LLC",
+      "POTOTAL": 100000,
+      "FISCALYEAR": "2026",
+      "AGENCY_ACRONYM": "FEMS",
+      "ORDEREDDATE": 1785885337000,
+      "POTITLE": "FB0 FY26 Facilites Firefighter Quality of Life - Commercial Building Materials, Equipment, and Suppl",
+      "REQUISTIONNUMBER": "RK329874",
+      "corrected_order_time": "2026-08-04 15:15:37 Eastern",
+      "payment": {
+        "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+        "request": {
+          "PONumber": "PO743070"
+        },
+        "retrieved_utc": "2026-12-21T19:41:11.971742+00:00",
+        "source_sha256": "c3c8954ffc83498bb847f16ebd08610e5304da77de22766d6b4805f519cdff94",
+        "rows": [
+          {
+            "AgencyName": "FEMS",
+            "PONumber": "PO743070",
+            "InvoiceNumber": null,
+            "InvoiceDate": null,
+            "VoucherAmount": "$100,000.00",
+            "PaymentDate": "10/7/2026",
+            "VoucherNumber": "VOQ06420",
+            "ContractNumber": "BPA-PS-26-0029"
+          }
+        ],
+        "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+      }
+    },
+    {
+      "OBJECT_ID": 108215,
+      "PONUMBER": "PO743072",
+      "STATUS": "Received",
+      "CONTRACTNUMBER": "BPA-PS-26-0029",
+      "SUPPLIER": "ANNIE'S HARDWARE  LLC",
+      "POTOTAL": 100000,
+      "FISCALYEAR": "2026",
+      "AGENCY_ACRONYM": "FEMS",
+      "ORDEREDDATE": 1785885541000,
+      "POTITLE": "FB0 FY26 Facilites Firefighter Quality of Life - Commercial Building Materials, Equipment, and Suppl",
+      "REQUISTIONNUMBER": "RK329877",
+      "corrected_order_time": "2026-08-04 15:19:01 Eastern",
+      "payment": {
+        "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+        "request": {
+          "PONumber": "PO743072"
+        },
+        "retrieved_utc": "2026-12-21T19:41:12.831433+00:00",
+        "source_sha256": "62b861e8b7449c68b2b38eaa1b3365dac037cb27b3c5cc99cddbbcb58207e743",
+        "rows": [
+          {
+            "AgencyName": "FEMS",
+            "PONumber": "PO743072",
+            "InvoiceNumber": null,
+            "InvoiceDate": null,
+            "VoucherAmount": "$100,000.00",
+            "PaymentDate": "10/6/2026",
+            "VoucherNumber": "VOQ06415",
+            "ContractNumber": "BPA-PS-26-0029"
+          }
+        ],
+        "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+      }
+    }
+  ],
+  "contract_search": [
+    {
+      "number": "BPA-PS-26-0029",
+      "rows": []
+    },
+    {
+      "number": "C14711",
+      "rows": []
+    },
+    {
+      "number": "CW110259",
+      "rows": [
+        {
+          "id": "Q1cxMTAyNTnCpk9wdGlvbiAx",
+          "contractNumber": "CW110259",
+          "title": "FY23-RFTOB-FEMS-Hardware Supplies-Annie's Hardware, LLC",
+          "agencyNames": [
+            "Fire and Emergency Services Department (FEMS)"
+          ],
+          "currentOptionPeriod": "Option 1",
+          "startDate": "8/24/2024",
+          "endDate": "8/23/2025",
+          "awardDate": "8/24/2023",
+          "commodityCodes": [
+            "6506622"
+          ],
+          "vendor": "Annie's Hardware LLC",
+          "contractAmount": "$220,700.00"
+        },
+        {
+          "id": "Q1cxMTAyNTnCpkJhc2UgUGVyaW9k",
+          "contractNumber": "CW110259",
+          "title": "FY23-RFTOB-FEMS-Hardware Supplies-Annie's Hardware, LLC",
+          "agencyNames": [
+            "Fire and Emergency Services Department (FEMS)"
+          ],
+          "currentOptionPeriod": "Base Period",
+          "startDate": "8/24/2023",
+          "endDate": "8/23/2024",
+          "awardDate": "8/24/2023",
+          "commodityCodes": [
+            "6506622"
+          ],
+          "vendor": "Annie's Hardware LLC",
+          "contractAmount": "$220,700.00"
+        }
+      ]
+    },
+    {
+      "number": "CW106236",
+      "rows": [
+        {
+          "id": "Q1cxMDYyMzbCpk9wdGlvbiAz",
+          "contractNumber": "CW106236",
+          "title": "FY23 DCSS INDUSTRIAL SUPPLIES AND APPAREL",
+          "agencyNames": [
+            "Contracting and Procurement (OCP)"
+          ],
+          "currentOptionPeriod": "Option 3",
+          "startDate": "5/8/2026",
+          "endDate": "5/7/2027",
+          "awardDate": "5/8/2023",
+          "commodityCodes": [
+            "4850000"
+          ],
+          "vendor": "Annie's Hardware LLC",
+          "contractAmount": "$900,000.00"
+        },
+        {
+          "id": "Q1cxMDYyMzbCpk9wdGlvbiAx",
+          "contractNumber": "CW106236",
+          "title": "FY23 DCSS INDUSTRIAL SUPPLIES AND APPAREL",
+          "agencyNames": [
+            "Contracting and Procurement (OCP)"
+          ],
+          "currentOptionPeriod": "Option 1",
+          "startDate": "5/8/2024",
+          "endDate": "5/7/2025",
+          "awardDate": "5/8/2023",
+          "commodityCodes": [
+            "4850000"
+          ],
+          "vendor": "Annie's Hardware LLC",
+          "contractAmount": "$900,000.00"
+        },
+        {
+          "id": "Q1cxMDYyMzbCpk9wdGlvbiAy",
+          "contractNumber": "CW106236",
+          "title": "FY23 DCSS INDUSTRIAL SUPPLIES AND APPAREL",
+          "agencyNames": [
+            "Contracting and Procurement (OCP)"
+          ],
+          "currentOptionPeriod": "Option 2",
+          "startDate": "5/8/2024",
+          "endDate": "5/7/2025",
+          "awardDate": "5/8/2023",
+          "commodityCodes": [
+            "4850000"
+          ],
+          "vendor": "Annie's Hardware LLC",
+          "contractAmount": "$900,000.00"
+        },
+        {
+          "id": "Q1cxMDYyMzbCpkJhc2UgUGVyaW9k",
+          "contractNumber": "CW106236",
+          "title": "FY23 DCSS INDUSTRIAL SUPPLIES AND APPAREL",
+          "agencyNames": [
+            "Contracting and Procurement (OCP)"
+          ],
+          "currentOptionPeriod": "Base Period",
+          "startDate": "5/8/2023",
+          "endDate": "5/7/2024",
+          "awardDate": "5/8/2023",
+          "commodityCodes": [
+            "4850000"
+          ],
+          "vendor": "Annie's Hardware LLC",
+          "contractAmount": "$900,000.00"
+        }
+      ]
+    }
+  ],
+  "earlier_competitive_award": {
+    "number": "CW110259",
+    "source": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7RjRBNzkyQTQtNEVENy00RTEzLTg3REEtNDYzRjNCRjYyRDA0fQ%3D%3D",
+    "finding": "The price-reasonableness document reports five vendors invited and two bids for the 2023 hardware award.",
+    "limits": "This does not establish the route or authority for the 2026 orders."
+  },
+  "archive": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50883040466/artifacts/17473782234",
+  "novelty": {
+    "scope": "Own linkage of orders and vouchers. No claim of worldwide first discovery.",
+    "searched_queries": [
+      "\"Annie's Hardware\" \"100,000\" FEMS",
+      "\"PO743068\" OR \"PO743070\" OR \"PO743072\"",
+      "\"Annie's Hardware\" FEMS audit investigation",
+      "\"BPA-PS-26-0029\" OR \"C14711-V2\" OR \"RK329870\""
+    ],
+    "result": "These searches returned contract listings and background material, but no prior report explaining this specific five-order group.",
+    "limits": "Search coverage is incomplete; unindexed and unpublished investigations are unknown."
+  },
+  "unresolved": [
+    "Signed BPA-PS-26-0029 and the agreement behind C14711-V2",
+    "Itemized invoices, delivery/receiving records, and separate scopes",
+    "Whether an existing competitive agreement authorized each call-off"
+  ],
+  "screen": {
+    "source": "Two-year order inventory, then matching exact displayed titles within seven corrected calendar days",
+    "duplicate_policy": "Latest version per base PO; named agency preferred only when substantive fields agree; conflicts excluded",
+    "kept_orders": 28336,
+    "same_title_groups_found": 6
+  }
+}

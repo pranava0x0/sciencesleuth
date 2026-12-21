@@ -55,7 +55,9 @@ def planet():
     assert root.findtext('s:IsTruncated',namespaces=ns)=='false','Truncated sector inventory'
     prefixes=[e.text for e in root.findall('s:CommonPrefixes/s:Prefix',ns) if re.search(r'/s[0-9]{4}/$',e.text)]
     assert prefixes,'No TESS sector prefixes'
-    prefix=max(prefixes);sector=int(prefix.rstrip('/').split('/')[-1][1:])
+    # DRN 145 lists normal science sector 107. Sector 1751 is a short comet visit.
+    prefix='tess/public/tid/s0107/';sector=107
+    assert prefix in prefixes, 'Published sector absent from mirror'
     url='https://stpubdata.s3.amazonaws.com/?'+urllib.parse.urlencode(
         {'list-type':2,'prefix':prefix,'max-keys':1000})
     root=ET.fromstring(save('sector-files.xml',url).read_bytes());rows=[]
@@ -85,7 +87,7 @@ def planet():
             p=save('tess/'+tid+'-'+uri.split('/')[-1],url)
             with fits.open(p) as h:
                 head=h[0].header;d=h[1].data
-                radius=float(head.get('RADIUS',float('nan')));temp=float(head.get('TEFF',float('nan')));mag=float(head.get('TESSMAG',float('nan')))
+                radius=float(head.get('RADIUS') or 'nan');temp=float(head.get('TEFF') or 'nan');mag=float(head.get('TESSMAG') or 'nan')
                 if not(.4<=radius<=1.6 and 3500<=temp<=7000 and 7<=mag<=13.5):
                     rejected.append(dict(tic=tid,reason='outside fixed stellar radius, temperature or magnitude bounds'));continue
                 names=d.names
@@ -134,8 +136,11 @@ def planet():
             if len(results)>=48:break
         except Exception as e:
             errors.append(dict(tic=tid,error=str(e)));print('TARGET_ERROR',tid,type(e).__name__,str(e)[:180],flush=True)
+    if not results:
+        emit('planet-empty.json',dict(excluded=rejected,errors=errors))
+        raise RuntimeError('No eligible light curves searched; no planet result')
     ranked=sorted(results,key=lambda x:x['formal_snr'],reverse=True)
-    emit('planet-search.json',dict(selection=dict(inventory='First 1000 object keys in latest mirrored TESS sector; numerical TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
+    emit('planet-search.json',dict(selection=dict(inventory='First 1000 object keys in science sector 107 (DRN 145); numerical TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
         searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
         caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
 from dc_dates import order_day

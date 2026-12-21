@@ -25,4 +25,13 @@ for number in ['BPA-PS-26-0029','C14711','CW110259','CW106236']:
 for p in list((ROOT/'extracted').glob('*.txt'))+list((ROOT/'ocr').glob('*/combined.txt')):
     text=p.read_text()
     print('HARDWARE_TEXT '+json.dumps(dict(file=str(p.relative_to(ROOT)),text=text[:90000])),flush=True)
+print('HARDWARE_MANIFEST '+json.dumps(fetch.records),flush=True)
+import base64
+for folder in ['original','extracted','ocr']:
+    for p in (ROOT/folder).rglob('*'):
+        if not p.is_file() or p.suffix not in ['.pdf','.txt']:continue
+        if folder=='ocr' and p.name!='combined.txt':continue
+        data=base64.b64encode(p.read_bytes()).decode()
+        for offset in range(0,len(data),12000):
+            print('EVIDENCE_BLOB '+json.dumps(dict(path=str(p.relative_to(ROOT)),offset=offset,data=data[offset:offset+12000])),flush=True)
 print('HARDWARE_ARCHIVE',ROOT)
