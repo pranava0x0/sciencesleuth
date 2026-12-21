@@ -1,0 +1,409 @@
+{
+ "name": "order_outsize",
+ "category": "One order far larger than the rest for a supplier",
+ "question": "For which agency and supplier is the largest order at least ten times the second largest?",
+ "run_date": "2026-12-20",
+ "params": {
+  "min_orders": 5,
+  "min_ratio": 10,
+  "min_largest": 100000,
+  "list_top": 40
+ },
+ "inputs": {
+  "orders": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_order_amounts_fetch.py.",
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "Of 4,082 agency-and-supplier pairs with five or more orders, 32 have a largest order of $100,000 or more that is at least ten times the second largest. In 1 of them the largest order cites no contract number.",
+  "pairs_tested": 4082,
+  "pairs_listed": 32,
+  "rows": [
+   {
+    "agency": "DHS",
+    "supplier": "DELOITTE AND TOUCHE LLP",
+    "orders": 5,
+    "largest": 8835535.32,
+    "largest_day": "2022-04-01",
+    "largest_cites_contract": true,
+    "second": 82200.25,
+    "ratio": 107.5,
+    "median_of_rest": 75000.0
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "RHG Group, Inc.",
+    "orders": 15,
+    "largest": 500338.47,
+    "largest_day": "2026-05-13",
+    "largest_cites_contract": true,
+    "second": 7000.0,
+    "ratio": 71.5,
+    "median_of_rest": 2182.95
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "DIDAX, INC.",
+    "orders": 10,
+    "largest": 798837.2,
+    "largest_day": "2023-11-07",
+    "largest_cites_contract": true,
+    "second": 11366.69,
+    "ratio": 70.3,
+    "median_of_rest": 4503.0
+   },
+   {
+    "agency": "DOC",
+    "supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "orders": 8,
+    "largest": 430107.53,
+    "largest_day": "2026-09-25",
+    "largest_cites_contract": true,
+    "second": 8200.0,
+    "ratio": 52.5,
+    "median_of_rest": 6440.04
+   },
+   {
+    "agency": "OUC",
+    "supplier": "WATSON FURNITURE GROUP",
+    "orders": 6,
+    "largest": 1596330.78,
+    "largest_day": "2025-01-23",
+    "largest_cites_contract": true,
+    "second": 39463.6,
+    "ratio": 40.5,
+    "median_of_rest": 12494.34
+   },
+   {
+    "agency": "DPW",
+    "supplier": "PUBLIC PERFORMANCE MANAGEMENT",
+    "orders": 8,
+    "largest": 999382.0,
+    "largest_day": "2026-03-06",
+    "largest_cites_contract": true,
+    "second": 27440.96,
+    "ratio": 36.4,
+    "median_of_rest": 16931.77
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "GOVERNORS HIGHWAY SAFETY ASSOC",
+    "orders": 5,
+    "largest": 150000.0,
+    "largest_day": "2025-07-02",
+    "largest_cites_contract": true,
+    "second": 5274.0,
+    "ratio": 28.4,
+    "median_of_rest": 4883.0
+   },
+   {
+    "agency": "OUC",
+    "supplier": "EATON CORPORATION",
+    "orders": 7,
+    "largest": 684456.0,
+    "largest_day": "2021-11-10",
+    "largest_cites_contract": true,
+    "second": 24592.0,
+    "ratio": 27.8,
+    "median_of_rest": 11199.0
+   },
+   {
+    "agency": "DFS",
+    "supplier": "LINEAR SYSTEMS INC.",
+    "orders": 6,
+    "largest": 314414.97,
+    "largest_day": "2026-03-10",
+    "largest_cites_contract": true,
+    "second": 11617.0,
+    "ratio": 27.1,
+    "median_of_rest": 11617.0
+   },
+   {
+    "agency": "DOES",
+    "supplier": "1ST CDL TRAINING CTR OF NOVA",
+    "orders": 10,
+    "largest": 112500.0,
+    "largest_day": "2021-11-02",
+    "largest_cites_contract": true,
+    "second": 4500.0,
+    "ratio": 25.0,
+    "median_of_rest": 3150.0
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "ZANER-BLOSER, INC.",
+    "orders": 16,
+    "largest": 205918.44,
+    "largest_day": "2023-01-05",
+    "largest_cites_contract": true,
+    "second": 9020.0,
+    "ratio": 22.8,
+    "median_of_rest": 2262.84
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "INTERNATIONAL ROAD DYNAMICS CORPORTATION",
+    "orders": 5,
+    "largest": 5551002.15,
+    "largest_day": "2023-12-11",
+    "largest_cites_contract": true,
+    "second": 242940.0,
+    "ratio": 22.8,
+    "median_of_rest": 167822.0
+   },
+   {
+    "agency": "DHCF",
+    "supplier": "Advancing States, Inc.",
+    "orders": 8,
+    "largest": 250000.0,
+    "largest_day": "2024-03-25",
+    "largest_cites_contract": true,
+    "second": 11779.0,
+    "ratio": 21.2,
+    "median_of_rest": 10604.0
+   },
+   {
+    "agency": "CAH",
+    "supplier": "Payee that may be an individual 2263",
+    "orders": 7,
+    "largest": 250000.0,
+    "largest_day": "2022-12-12",
+    "largest_cites_contract": false,
+    "second": 12500.0,
+    "ratio": 20.0,
+    "median_of_rest": 7000.0
+   },
+   {
+    "agency": "OCP",
+    "supplier": "CDW GOVERNMENT LLC",
+    "orders": 7,
+    "largest": 978907.36,
+    "largest_day": "2023-08-08",
+    "largest_cites_contract": true,
+    "second": 52965.42,
+    "ratio": 18.5,
+    "median_of_rest": 29546.59
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "ARCHER WESTERN CONSTRUCTION LLC",
+    "orders": 6,
+    "largest": 21913205.14,
+    "largest_day": "2022-09-23",
+    "largest_cites_contract": true,
+    "second": 1245822.62,
+    "ratio": 17.6,
+    "median_of_rest": 690015.68
+   },
+   {
+    "agency": "OCFO",
+    "supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "orders": 17,
+    "largest": 732102.06,
+    "largest_day": "2026-07-14",
+    "largest_cites_contract": true,
+    "second": 42728.0,
+    "ratio": 17.1,
+    "median_of_rest": 8730.9
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "ANCHOR CONSTRUCTION CORPORATIO",
+    "orders": 5,
+    "largest": 16241613.5,
+    "largest_day": "2022-06-17",
+    "largest_cites_contract": true,
+    "second": 1014353.5,
+    "ratio": 16.0,
+    "median_of_rest": 943232.54
+   },
+   {
+    "agency": "DBH",
+    "supplier": "CAREFUSION SOLUTIONS, LLC",
+    "orders": 9,
+    "largest": 789840.0,
+    "largest_day": "2022-04-18",
+    "largest_cites_contract": true,
+    "second": 55921.0,
+    "ratio": 14.1,
+    "median_of_rest": 21084.0
+   },
+   {
+    "agency": "OCME",
+    "supplier": "THE COMPUTER SOLUTION COMPANY",
+    "orders": 11,
+    "largest": 688815.0,
+    "largest_day": "2022-09-23",
+    "largest_cites_contract": true,
+    "second": 49226.0,
+    "ratio": 14.0,
+    "median_of_rest": 31185.0
+   },
+   {
+    "agency": "DOES",
+    "supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "orders": 5,
+    "largest": 780356.01,
+    "largest_day": "2022-07-05",
+    "largest_cites_contract": true,
+    "second": 58358.16,
+    "ratio": 13.4,
+    "median_of_rest": 55577.29
+   },
+   {
+    "agency": "OAG",
+    "supplier": "PITNEY BOWES GLOBAL FINANCIA",
+    "orders": 5,
+    "largest": 115242.82,
+    "largest_day": "2022-11-30",
+    "largest_cites_contract": true,
+    "second": 8736.1,
+    "ratio": 13.2,
+    "median_of_rest": 8736.1
+   },
+   {
+    "agency": "DGS",
+    "supplier": "SPD CONTRACTING INC",
+    "orders": 24,
+    "largest": 13930962.22,
+    "largest_day": "2026-03-13",
+    "largest_cites_contract": true,
+    "second": 1107045.0,
+    "ratio": 12.6,
+    "median_of_rest": 233730.0
+   },
+   {
+    "agency": "DYRS",
+    "supplier": "PUBLIC PERFORMANCE MANAGEMENT",
+    "orders": 6,
+    "largest": 187652.89,
+    "largest_day": "2025-09-24",
+    "largest_cites_contract": true,
+    "second": 14836.2,
+    "ratio": 12.6,
+    "median_of_rest": 6307.4
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "McGraw Hill LLC",
+    "orders": 13,
+    "largest": 421561.9,
+    "largest_day": "2023-08-15",
+    "largest_cites_contract": true,
+    "second": 34192.0,
+    "ratio": 12.3,
+    "median_of_rest": 3553.2
+   },
+   {
+    "agency": "DDOT",
+    "supplier": "DANIEL CONSULTANTS, INC",
+    "orders": 6,
+    "largest": 2472742.58,
+    "largest_day": "2026-02-03",
+    "largest_cites_contract": true,
+    "second": 213658.98,
+    "ratio": 11.6,
+    "median_of_rest": 33567.7
+   },
+   {
+    "agency": "DCPL",
+    "supplier": "HRGM Corporation",
+    "orders": 10,
+    "largest": 899446.0,
+    "largest_day": "2023-09-08",
+    "largest_cites_contract": true,
+    "second": 80939.3,
+    "ratio": 11.1,
+    "median_of_rest": 64169.0
+   },
+   {
+    "agency": "DCPS",
+    "supplier": "ATTAINMENT COMPANY, INC.",
+    "orders": 11,
+    "largest": 114737.18,
+    "largest_day": "2022-08-03",
+    "largest_cites_contract": true,
+    "second": 10926.5,
+    "ratio": 10.5,
+    "median_of_rest": 4635.38
+   },
+   {
+    "agency": "DCCOUNCIL",
+    "supplier": "Payee that may be an individual 339",
+    "orders": 30,
+    "largest": 487735.16,
+    "largest_day": "2022-10-18",
+    "largest_cites_contract": true,
+    "second": 47500.25,
+    "ratio": 10.3,
+    "median_of_rest": 4426.68
+   },
+   {
+    "agency": "CFSA",
+    "supplier": "PUBLIC PERFORMANCE MANAGEMENT",
+    "orders": 5,
+    "largest": 175340.0,
+    "largest_day": "2024-10-24",
+    "largest_cites_contract": true,
+    "second": 17160.0,
+    "ratio": 10.2,
+    "median_of_rest": 14962.5
+   },
+   {
+    "agency": "OCTO",
+    "supplier": "Majorkey Technologies LLC",
+    "orders": 5,
+    "largest": 395954.0,
+    "largest_day": "2022-03-16",
+    "largest_cites_contract": true,
+    "second": 39200.0,
+    "ratio": 10.1,
+    "median_of_rest": 39200.0
+   },
+   {
+    "agency": "DGS",
+    "supplier": "Payee that may be an individual 583",
+    "orders": 23,
+    "largest": 13600000.0,
+    "largest_day": "2022-07-21",
+    "largest_cites_contract": true,
+    "second": 1359000.01,
+    "ratio": 10.0,
+    "median_of_rest": 290002.89
+   }
+  ],
+  "flags": [
+   {
+    "agency": "CAH",
+    "supplier": "Payee that may be an individual 2263",
+    "orders": 7,
+    "largest": 250000.0,
+    "largest_day": "2022-12-12",
+    "largest_cites_contract": false,
+    "second": 12500.0,
+    "ratio": 20.0,
+    "median_of_rest": 7000.0
+   }
+  ],
+  "flag_count": 1,
+  "sources": [
+   {
+    "label": "DC purchase orders, Open Data DC",
+    "url": "https://opendata.dc.gov/datasets/purchase-orders"
+   },
+   {
+    "label": "Nigrini\u2019s tests, summarised from Forensic Analytics chapter 11",
+    "url": "https://ideascripting.com/node/6"
+   }
+  ],
+  "limits": [
+   "A supplier can hold one large contract and many small ones. A system purchase followed by small maintenance orders gives a high ratio.",
+   "The test finds entries to check against the contract, not overpayments.",
+   "A revised order shows only its latest total.",
+   "Supplier names with no company word may be people, such as grant recipients; those names are not printed."
+  ]
+ }
+}

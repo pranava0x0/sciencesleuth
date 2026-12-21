@@ -98,6 +98,48 @@
    "question": "Which suppliers hold the largest share of an agency's purchase orders?",
    "summary": "30 agency and supplier pairs reach $75m in 2022-2025 orders; in 5 the supplier holds 25% or more of the agency's order dollars.",
    "flags": 5
+  },
+  {
+   "name": "contract_ceilings",
+   "category": "Contract amounts just under the $1 million Council line",
+   "question": "How many contracts in the city\u2019s list are set just under $1 million, and which amounts repeat?",
+   "summary": "1,281 of 6,743 contract records are from $900,000 up to $1 million, 11.6 times the 111 a smooth curve predicts (95% interval 7.4 to 17.6; windows just under $500,000, $750,000 and $1.5 million give 0.6, 0.6, 0.9); 1,077 of them sit at 6 repeated amounts, led by $950,000 (659). 596 are standing agreements that agencies order against. 4 of 16 agencies put a larger share of their own contracts just under the line than the other agencies do, after false-discovery control.",
+   "flags": 4
+  },
+  {
+   "name": "contract_series",
+   "category": "Strings of contracts under $1 million with one vendor",
+   "question": "Which vendors hold several contracts under $1 million with one agency that start within 12 months and together pass $1 million?",
+   "summary": "68 vendor-and-agency pairs hold 3 or more contracts under $1 million that start within 12 months and together pass $1 million. In 3 of them, three or more of the contracts run a month or less; the largest such group is Samu First Response at Human Services (DHS) (23 contracts, $16.1m).",
+   "flags": 3
+  },
+  {
+   "name": "contract_spend",
+   "category": "Orders past $1 million on contracts listed under $1 million",
+   "question": "Which contracts listed under $1 million have orders totalling more than $1 million in one fiscal year?",
+   "summary": "59 contracts whose listed amounts are all under $1 million have orders totalling more than $1 million in a fiscal year (77 contract-years). In 69 contract-years every order went to one supplier; 69 of those are not standing agreements. Among those 69, a Council filing names the contract number in 21, names only the vendor in 23, and none was found for 14.",
+   "flags": 60
+  },
+  {
+   "name": "order_digits",
+   "category": "Leading digits of purchase order totals",
+   "question": "Which leading digits appear more often in order totals than Benford\u2019s law predicts, and at which agencies?",
+   "summary": "Across 83,595 orders the first-two-digit mean absolute deviation is 0.0028 (does not conform on Nigrini\u2019s bands). Totals beginning 99 appear 1,992 times against 365 expected; the next are 50, 70, 90. 9 of 23 agencies with 1,000 or more orders use totals beginning 99 more than the other agencies do, after false-discovery control.",
+   "flags": 9
+  },
+  {
+   "name": "order_duplicates",
+   "category": "Orders repeated on the same day for the same amount",
+   "question": "Which agencies issued two or more orders to one supplier on one day for exactly the same total?",
+   "summary": "716 sets of two or more orders share an agency, supplier, day and total of $5,000 or more (1,684 orders, $179 million). In 26 sets each order is just under $100,000 or $1 million.",
+   "flags": 26
+  },
+  {
+   "name": "order_outsize",
+   "category": "One order far larger than the rest for a supplier",
+   "question": "For which agency and supplier is the largest order at least ten times the second largest?",
+   "summary": "Of 4,082 agency-and-supplier pairs with five or more orders, 32 have a largest order of $100,000 or more that is at least ten times the second largest. In 1 of them the largest order cites no contract number.",
+   "flags": 1
   }
  ]
 }

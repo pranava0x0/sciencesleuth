@@ -1,0 +1,92 @@
+{
+ "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+ "where": "(UPPER(SUPPLIER) LIKE 'CITYSCHOOLS%' OR UPPER(SUPPLIER) LIKE 'CITY SCHOOLS COLLAB%') AND ORDEREDDATE >= TIMESTAMP '2022-01-01 05:00:00' AND ORDEREDDATE < TIMESTAMP '2026-01-01 05:00:00'",
+ "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27CITYSCHOOLS%25%27+OR+UPPER%28SUPPLIER%29+LIKE+%27CITY+SCHOOLS+COLLAB%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
+ "retrieved": "2026-12-20",
+ "rows": [
+  {
+   "po": "PO722945-V2",
+   "status": "Received",
+   "date": "2025-08-28",
+   "fiscal_year": "2025",
+   "agency": "OSSE",
+   "agency_name": "Office of the State Superintendent of Education",
+   "title": "FY25-OSSE-HIT-ESSER III-High Impact Tutoring Professional Development-Use 4026 - City Tutor TO1 Bala",
+   "category": "9248080 : TUTORING SERVICES",
+   "contract": "CW120067",
+   "supplier": "CitySchools Collaborative",
+   "total": 326002.75,
+   "object_id": 75378
+  },
+  {
+   "po": "PO712860",
+   "status": "Received",
+   "date": "2024-09-04",
+   "fiscal_year": "2024",
+   "agency": "OSSE",
+   "agency_name": "Office of the State Superintendent of Education",
+   "title": "FY24 OSSE TAL- PD on Design Sprints for OSSE-LEA Staff - Local Funds - Ready for Approval (WPP) 9.4.",
+   "category": "9243559 : TRAINING, PROFESSIONAL DEVELOPMENT",
+   "contract": "N/A",
+   "supplier": "CitySchools Collaborative",
+   "total": 99900.0,
+   "object_id": 104676
+  },
+  {
+   "po": "PO713099",
+   "status": "Received",
+   "date": "2024-09-10",
+   "fiscal_year": "2024",
+   "agency": "DCPS",
+   "agency_name": "District of Columbia Public Schools",
+   "title": "OSEAD_FY24_Local Flex Scheduling_City Bridge_All Schools_EducatetheWholeChild",
+   "category": "9694400 : Professional Services, Subcontractor and Contractor >25000",
+   "contract": "GAGA-2024-C-0312",
+   "supplier": "CitySchools Collaborative",
+   "total": 200000.0,
+   "object_id": 120149
+  },
+  {
+   "po": "PO717433",
+   "status": "Receiving",
+   "date": "2024-11-04",
+   "fiscal_year": "2025",
+   "agency": "OSSE",
+   "agency_name": "Office of the State Superintendent of Education",
+   "title": "FY25-OSSE-HIT-ESSER III-High Impact Tutoring Professional Development-Use 4026 - City Tutor Task Ord",
+   "category": "9248080 : TUTORING SERVICES",
+   "contract": "CW120067",
+   "supplier": "CitySchools Collaborative",
+   "total": 45467.89,
+   "object_id": 124341
+  },
+  {
+   "po": "PO659894-V3",
+   "status": "Receiving",
+   "date": "2022-04-28",
+   "fiscal_year": "2022",
+   "agency": "OSSE",
+   "agency_name": "Office of the State Superintendent of Education",
+   "title": "FY22-OSSE-COS-High-Impact Tutoring Planning and Implementation Supports-Deobligation-Ready for Appro",
+   "category": "9183822 : EDUCATIONAL TRAINING CONSULTANT SERVICES",
+   "contract": "None",
+   "supplier": "CitySchools Collaborative",
+   "total": 244966.0,
+   "object_id": 156213
+  },
+  {
+   "po": "PO712808",
+   "status": "Received",
+   "date": "2024-09-03",
+   "fiscal_year": "2024",
+   "agency": "OSSE",
+   "agency_name": "Office of the State Superintendent of Education",
+   "title": "FY24 OSSE TAL - PD on Design Sprint Framework for LEA/Schools - Local Funds - Ready for Approval (WP",
+   "category": "9243559 : TRAINING, PROFESSIONAL DEVELOPMENT",
+   "contract": "N/A",
+   "supplier": "CitySchools Collaborative",
+   "total": 99900.0,
+   "object_id": 242305
+  }
+ ]
+}

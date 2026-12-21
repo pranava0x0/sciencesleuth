@@ -1,0 +1,2326 @@
+{
+ "source": "https://lims.dccouncil.gov",
+ "api": "https://lims.dccouncil.gov/api/Search/SearchResult",
+ "retrieved": "2026-12-20",
+ "rule": "Quoted contract number searched in titles and in document text; a record counts only when its title or summary contains the exact number. Where no record names the number, the vendor name without its legal suffix is searched in titles.",
+ "vendor_of": {
+  "CW100126": "MBI HEALTH SERVICES",
+  "CW100401": "WHEELER CREEK ESTATES CDC",
+  "CW100972": "MARK43",
+  "CW101231": "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC",
+  "CW101528": "THE COLES GROUP",
+  "CW101660": "MENTOR ABI",
+  "CW102232": "HAGERTY CONSULTING",
+  "CW102436": "THE COLES GROUP",
+  "CW102596": "MBI HEALTH SERVICES",
+  "CW102600": "BAMBOO HEALTH",
+  "CW102984": "THE COLES GROUP",
+  "CW103312": "MCWARD REAL ESTATE",
+  "CW103314": "HENRY'S SOUL CAFE",
+  "CW103327": "II KINGS CARPET CLEANING",
+  "CW103730": "BOUNDTREE MEDICAL",
+  "CW103865": "SAGE BUSINESS SERVICES",
+  "CW104889": "PURFOODS",
+  "CW105647": "PURFOODS",
+  "CW105979": "SCHOOL READINESS CONSULTING",
+  "CW106369": "EASTBANC TECHNOLOGIES",
+  "CW106753": "WHEELER CREEK ESTATES CDC",
+  "CW107008": "PURFOODS",
+  "CW107806": "MMP ENTERPRISES",
+  "CW108060": "NETWORKING FOR FUTURE",
+  "CW108327": "NETWORKING FOR FUTURE",
+  "CW108377": "PURFOODS",
+  "CW108830": "MBI HEALTH SERVICES",
+  "CW108854": "NETWORKING FOR FUTURE",
+  "CW108925": "NETWORKING FOR FUTURE",
+  "CW109692": "PURFOODS",
+  "CW110609": "BIOHABITATS",
+  "CW110755": "CARAHSOFT TECHNOLOGY",
+  "CW111056": "IMMEDIATE MAILING SERVICES",
+  "CW112197": "PURFOODS",
+  "CW112380": "PURFOODS",
+  "CW112546": "IEM INTERNATIONAL",
+  "CW112550": "IEM INTERNATIONAL",
+  "CW112590": "MIDTOWN PERSONNEL",
+  "CW113174": "NETWORKING FOR FUTURE",
+  "CW113404": "WHITSONS CULINARY GROUP",
+  "CW113549": "STRYKER SALES",
+  "CW113559": "IEM INTERNATIONAL",
+  "CW113581": "IEM INTERNATIONAL",
+  "CW113953": "NOMA HOSPITALITY",
+  "CW114369": "NETWORKING FOR FUTURE",
+  "CW114371": "NETWORKING FOR FUTURE",
+  "CW114593": "LIMNOTECH",
+  "CW114612": "IEM INTERNATIONAL",
+  "CW115239": "SAMU FIRST RESPONSE",
+  "CW115321": "SAMU FIRST RESPONSE",
+  "CW115323": "SAMU FIRST RESPONSE",
+  "CW115392": "SAMU FIRST RESPONSE",
+  "CW116144": "SAMU FIRST RESPONSE",
+  "CW116146": "SAMU FIRST RESPONSE",
+  "CW116149": "SAMU FIRST RESPONSE",
+  "CW116151": "IEM INTERNATIONAL",
+  "CW117057": "IEM INTERNATIONAL",
+  "CW117715": "OCTANE",
+  "CW117785": "NOMA HOSPITALITY",
+  "CW117787": "NOMA HOSPITALITY",
+  "CW117789": "SAMU FIRST RESPONSE",
+  "CW117791": "SAMU FIRST RESPONSE",
+  "CW117794": "SAMU FIRST RESPONSE",
+  "CW117796": "SAMU FIRST RESPONSE",
+  "CW117841": "IEM INTERNATIONAL",
+  "CW117843": "IEM INTERNATIONAL",
+  "CW119257": "SAMU FIRST RESPONSE",
+  "CW119259": "SAMU FIRST RESPONSE",
+  "CW119309": "SAMU FIRST RESPONSE",
+  "CW119312": "SAMU FIRST RESPONSE",
+  "CW120231": "HR&A ADVISORS",
+  "CW120245": "CARAHSOFT TECHNOLOGY",
+  "CW120834": "SAMU FIRST RESPONSE",
+  "CW120881": "SAMU FIRST RESPONSE",
+  "CW121013": "SAMU FIRST RESPONSE",
+  "CW121016": "SAMU FIRST RESPONSE",
+  "CW121064": "LIMBIC SYSTEMS",
+  "CW121132": "MBI HEALTH SERVICES",
+  "CW121292": "LIMBIC SYSTEMS",
+  "CW121946": "SAMU FIRST RESPONSE",
+  "CW121948": "SAMU FIRST RESPONSE",
+  "CW122015": "LIMBIC SYSTEMS",
+  "CW122716": "SAMU FIRST RESPONSE",
+  "CW122719": "SAMU FIRST RESPONSE",
+  "CW123716": "HR&A ADVISORS",
+  "CW124474": "CARAHSOFT TECHNOLOGY",
+  "CW124851": "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC",
+  "CW124853": "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC",
+  "CW124855": "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC",
+  "CW125157": "MIDTOWN PERSONNEL",
+  "CW126137": "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC",
+  "CW126237": "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC",
+  "CW127688": "STRYKER SALES",
+  "CW128054": "STRYKER SALES",
+  "CW128161": "OCEANPRO INDUSTRIES",
+  "CW128981": "HR&A ADVISORS",
+  "CW130160": "MIDTOWN PERSONNEL",
+  "CW130414": "MIDTOWN PERSONNEL",
+  "CW131736": "ERNST & YOUNG",
+  "CW131846": "72 HOUR",
+  "CW131848": "72 HOUR",
+  "CW132280": "THE TRIAGE GROUP",
+  "CW135729": "72 HOUR",
+  "CW136681": "ATLANTIC MACHINERY",
+  "CW137380": "ELECTION SYSTEMS & SOFTWARE",
+  "CW137899": "ATLANTIC MACHINERY",
+  "CW138032": "ATLANTIC MACHINERY",
+  "CW138287": "72 HOUR",
+  "CW138402": "72 HOUR",
+  "CW138406": "72 HOUR",
+  "CW138417": "72 HOUR",
+  "CW138641": "72 HOUR",
+  "CW138644": "72 HOUR",
+  "CW138929": "72 HOUR",
+  "CW139227": "ATLANTIC MACHINERY",
+  "CW139503": "ATLANTIC MACHINERY",
+  "CW59981": "NCS PEARSON",
+  "CW68847": "CONSTITUENT SERVICES WORLDWIDE PUBLIC BENEFIT",
+  "CW77676": "HFM ENTERPRISES",
+  "CW77854": "MAPHANTOM",
+  "CW78594": "CORE DC",
+  "CW78664": "FRIENDSHIP PLACE",
+  "CW82347": "BIOHABITATS",
+  "CW83797": "GEOGRAPHIC SOLUTIONS",
+  "CW87983": "CREATIVE INFORMATION TECHNOLOGY",
+  "CW88011": "MBI HEALTH SERVICES",
+  "CW91496": "MBI HEALTH SERVICES",
+  "CW92308": "UNIVERSAL HEALTHCARE MANAGEMENT",
+  "CW92444": "POWERSCHOOL GROUP",
+  "CW92965": "CORE DC",
+  "CW92968": "WHEELER CREEK ESTATES CDC",
+  "CW93586": "SAGE BUSINESS SERVICES",
+  "CW94469": "MBI HEALTH SERVICES",
+  "CW95945": "PROMESA CONSULTING GROUP",
+  "CW96388": "THE COLES GROUP",
+  "CW96958": "PROVEN OPTICS",
+  "CW97773": "MCKINSEY & COMPANY",
+  "CW98194": "ALL PRO ALL SERVICES",
+  "CW98753": "MIDTOWN PERSONNEL",
+  "CW98989": "BIOHABITATS"
+ },
+ "by_contract": {
+  "CW100126": [],
+  "CW100401": [
+   {
+    "number": "PR25-0219",
+    "title": "Human Care Agreement No. CW100401 Wheeler Creek Community Development Corporation Approval and Payment Authorization Emergency Declaration Resolution of 2023",
+    "introduced": "2023-04-26",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-0275",
+    "title": "Human Care Agreement No. CW100401 with Wheeler Creek Community Development Corporation Approval and Payment Authorization Emergency Act of 2023",
+    "introduced": "2023-04-26",
+    "category": "Bill"
+   },
+   {
+    "number": "PR26-0415",
+    "title": "Modification Nos. M0014 and M0015 to Contract No. CW100401 with Wheeler Creek Estates Community Development Corporation Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-11-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0504",
+    "title": "Modification Nos. M0014 and M0015 to Contract No. CW100401 with Wheeler Creek Estates Community Development Corporation Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-11-24",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0818",
+    "title": "Proposed Contract to Human Care Agreement No. CW100401 with Wheeler Creek Estates Community Development Corporation",
+    "introduced": "2026-06-05",
+    "category": "Contract"
+   }
+  ],
+  "CW100972": [
+   {
+    "number": "CA26-0319",
+    "title": "Proposed Contract with Mark43, Inc.to Contract No. CW100972",
+    "introduced": "2025-07-02",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0742",
+    "title": "Proposed Contract with Mark43, Inc. to Contract No. CW100972",
+    "introduced": "2026-05-13",
+    "category": "Contract"
+   }
+  ],
+  "CW101231": [
+   {
+    "number": "PR26-0125",
+    "title": "Modification Nos. M0008, M0009, M0010, M0011, M0012, and M0013 to Contract No. CW101231 with Catholic Charities of the Archdiocese of Washington Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-03-06",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0169",
+    "title": "Modification Nos. M0008, M0009, M0010, M0011, M0012, and M0013 to Contract No. CW101231 with Catholic Charities of the Archdiocese of Washington Approvaland Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-03-06",
+    "category": "Bill"
+   }
+  ],
+  "CW101528": [],
+  "CW101660": [
+   {
+    "number": "PR25-0889",
+    "title": "Modification Nos. 2, 3, 4, and 5 to Contract No. CW101660 with Mentor ABI, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2024",
+    "introduced": "2024-06-27",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-0877",
+    "title": "Modification Nos. 2, 3, 4, and 5 to Contract No. CW101660 with Mentor ABI, LLC Approval and Payment Authorization Emergency Act of 2024",
+    "introduced": "2024-06-27",
+    "category": "Bill"
+   }
+  ],
+  "CW102232": [],
+  "CW102436": [],
+  "CW102596": [],
+  "CW102600": [],
+  "CW102984": [],
+  "CW103312": [
+   {
+    "number": "PR25-0665",
+    "title": "Contract No. CW103312 with McWard Real Estate, LLC d/b/a The Family Laundromat Approval and Payment Authorization Emergency Declaration Resolution of 2024",
+    "introduced": "2024-02-28",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-0704",
+    "title": "Contract No. CW103312 with McWard Real Estate, LLC d/b/a The Family Laundromat Approval and Payment Authorization Emergency Act of 2024",
+    "introduced": "2024-02-28",
+    "category": "Bill"
+   },
+   {
+    "number": "PR25-0697",
+    "title": "Contract No. CW103312 with McWard Real Estate, LLC d/b/a The Family Laundromat Approval and Payment Authorization Emergency Declaration Resolution of 2024",
+    "introduced": "2024-03-26",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-0755",
+    "title": "Contract No. CW103312 with McWard Real Estate, LLC d/b/a The Family Laundromat Approval and Payment Authorization Emergency Act of 2024",
+    "introduced": "2024-03-26",
+    "category": "Bill"
+   }
+  ],
+  "CW103314": [
+   {
+    "number": "B25-0707",
+    "title": "Contract No. CW103314 with Henry\u2019s Soul Caf\u00e9, Inc. Approval and Payment Authorization Emergency Act of 2024",
+    "introduced": "2024-02-28",
+    "category": "Bill"
+   },
+   {
+    "number": "PR25-0668",
+    "title": "Contract No. CW103314 with Henry\u2019s Soul Caf\u00e9, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2024",
+    "introduced": "2024-02-28",
+    "category": "Resolution"
+   }
+  ],
+  "CW103327": [
+   {
+    "number": "B25-0706",
+    "title": "Contract No. CW103327 with II Kings Carpet Cleaning, LLC Approval and Payment Authorization Emergency Act of 2024",
+    "introduced": "2024-02-28",
+    "category": "Bill"
+   },
+   {
+    "number": "PR25-0667",
+    "title": "Contract No. CW103327 with II Kings Carpet Cleaning, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2024",
+    "introduced": "2024-02-28",
+    "category": "Resolution"
+   }
+  ],
+  "CW103730": [
+   {
+    "number": "B26-0290",
+    "title": "Contract No. CW103730 with Bound Tree Medical, LLC, Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-06-24",
+    "category": "Bill"
+   },
+   {
+    "number": "PR26-0241",
+    "title": "Contract No. CW103730 with Bound Tree Medical, LLC, Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-06-24",
+    "category": "Resolution"
+   }
+  ],
+  "CW103865": [],
+  "CW104889": [],
+  "CW105647": [],
+  "CW105979": [],
+  "CW106369": [],
+  "CW106753": [],
+  "CW107008": [],
+  "CW107806": [],
+  "CW108060": [],
+  "CW108327": [],
+  "CW108377": [],
+  "CW108830": [],
+  "CW108854": [],
+  "CW108925": [],
+  "CW109692": [],
+  "CW110609": [],
+  "CW110755": [],
+  "CW111056": [],
+  "CW112197": [],
+  "CW112380": [],
+  "CW112546": [],
+  "CW112550": [],
+  "CW112590": [],
+  "CW113174": [],
+  "CW113404": [],
+  "CW113549": [],
+  "CW113559": [],
+  "CW113581": [],
+  "CW113953": [],
+  "CW114369": [],
+  "CW114371": [],
+  "CW114593": [],
+  "CW114612": [],
+  "CW115239": [],
+  "CW115321": [],
+  "CW115323": [],
+  "CW115392": [],
+  "CW116144": [],
+  "CW116146": [],
+  "CW116149": [],
+  "CW116151": [],
+  "CW117057": [],
+  "CW117715": [],
+  "CW117785": [],
+  "CW117787": [],
+  "CW117789": [],
+  "CW117791": [],
+  "CW117794": [],
+  "CW117796": [],
+  "CW117841": [],
+  "CW117843": [],
+  "CW119257": [],
+  "CW119259": [],
+  "CW119309": [],
+  "CW119312": [],
+  "CW120231": [],
+  "CW120245": [],
+  "CW120834": [],
+  "CW120881": [],
+  "CW121013": [],
+  "CW121016": [],
+  "CW121064": [],
+  "CW121132": [],
+  "CW121292": [],
+  "CW121946": [],
+  "CW121948": [],
+  "CW122015": [],
+  "CW122716": [],
+  "CW122719": [],
+  "CW123716": [],
+  "CW124474": [],
+  "CW124851": [],
+  "CW124853": [],
+  "CW124855": [],
+  "CW125157": [],
+  "CW126137": [],
+  "CW126237": [],
+  "CW127688": [],
+  "CW128054": [],
+  "CW128161": [
+   {
+    "number": "CA26-0915",
+    "title": "Proposed Contract No. CW128161 with Ocean Pro Industries, Ltd.",
+    "introduced": "2026-06-29",
+    "category": "Contract"
+   },
+   {
+    "number": "PR26-0776",
+    "title": "Contract No. CW128161 with OceanPro Industries, Ltd. and Modification Nos. M001, M002, M003, M004 and M004a Approval and Payment Authorization Emergency Declaration Resolution of 2026",
+    "introduced": "2026-07-08",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0748",
+    "title": "Contract No. CW128161 with OceanPro Industries, Ltd. and Modification Nos. M001, M002, M003, M004 and M004a Approval and Payment Authorization Emergency Act of 2026",
+    "introduced": "2026-07-08",
+    "category": "Bill"
+   }
+  ],
+  "CW128981": [],
+  "CW130160": [],
+  "CW130414": [],
+  "CW131736": [],
+  "CW131846": [],
+  "CW131848": [],
+  "CW132280": [],
+  "CW135729": [],
+  "CW136681": [],
+  "CW137380": [
+   {
+    "number": "CA26-0942",
+    "title": "Proposed Contract No. CW137380 with Election Systems & Software LLC",
+    "introduced": "2026-08-27",
+    "category": "Contract"
+   }
+  ],
+  "CW137899": [],
+  "CW138032": [],
+  "CW138287": [],
+  "CW138402": [],
+  "CW138406": [],
+  "CW138417": [],
+  "CW138641": [],
+  "CW138644": [],
+  "CW138929": [],
+  "CW139227": [],
+  "CW139503": [],
+  "CW59981": [],
+  "CW68847": [
+   {
+    "number": "PR23-0477",
+    "title": "Modifications to Human Care Agreement No. CW68847 with Constituent Services Worldwide Public Benefit Corporation Approval and Payment Authorization Emergency Declaration Resolution of 2019",
+    "introduced": "2019-10-02",
+    "category": "Resolution"
+   },
+   {
+    "number": "B23-0462",
+    "title": "Modifications to Human Care Agreement No. CW68847 with Constituent Services Worldwide Public Benefit Corporation Approval and Payment Authorization Emergency Act of 2019",
+    "introduced": "2019-10-02",
+    "category": "Bill"
+   }
+  ],
+  "CW77676": [],
+  "CW77854": [],
+  "CW78594": [
+   {
+    "number": "PR24-0659",
+    "title": "Modification Nos. 16, 17, 18, and 19 to Contract No. CW78594 with CORE DC, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2022",
+    "introduced": "2022-03-28",
+    "category": "Resolution"
+   },
+   {
+    "number": "B24-0734",
+    "title": "Modification Nos. 16, 17, 18, and 19 to Contract No. CW78594 with CORE DC, LLC Approval and Payment Authorization Emergency Act of 2022",
+    "introduced": "2022-03-28",
+    "category": "Bill"
+   }
+  ],
+  "CW78664": [],
+  "CW82347": [],
+  "CW83797": [],
+  "CW87983": [],
+  "CW88011": [],
+  "CW91496": [],
+  "CW92308": [
+   {
+    "number": "PR25-1093",
+    "title": "Modification Nos. 14, 14A, 14b, 14c, and 15 to Contract No. CW92308 with Universal Healthcare Management Services, Inc., Approval and Payment Authorization Emergency Declaration Resolution of 2024",
+    "introduced": "2024-12-05",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-1068",
+    "title": "Modification Nos. 14, 14A, 14b, 14c, and 15 to Contract No. CW92308 with Universal Healthcare Management Services, Inc., Approval and Payment Authorization Emergency Act of 2024",
+    "introduced": "2024-12-05",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0263",
+    "title": "Proposed Contract with Universal Healthcare Management Services to Human Care Agreement No. CW92308",
+    "introduced": "2025-06-13",
+    "category": "Contract"
+   }
+  ],
+  "CW92444": [],
+  "CW92965": [],
+  "CW92968": [],
+  "CW93586": [
+   {
+    "number": "PR24-0658",
+    "title": "Contract No. CW93586 with Sage Business Services, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2022",
+    "introduced": "2022-03-28",
+    "category": "Resolution"
+   },
+   {
+    "number": "B24-0733",
+    "title": "Contract No. CW93586 with Sage Business Services, LLC Approval and Payment Authorization Emergency Act of 2022",
+    "introduced": "2022-03-28",
+    "category": "Bill"
+   }
+  ],
+  "CW94469": [],
+  "CW95945": [],
+  "CW96388": [],
+  "CW96958": [],
+  "CW97773": [],
+  "CW98194": [],
+  "CW98753": [],
+  "CW98989": []
+ },
+ "by_vendor": {
+  "MBI HEALTH SERVICES": [
+   {
+    "number": "CA20-0438",
+    "title": "Proposed Human Care Agreement modification between the Department of Behavioral Health and MBI Health Services, LLC to exercise Option Year Two",
+    "introduced": "2014-08-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0148",
+    "title": "Proposed contract modification to exercise Option Year Three (3) with MBI Health Services, LLC",
+    "introduced": "2015-07-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0201",
+    "title": "Proposed contract with MBI Health Services, Inc.",
+    "introduced": "2015-09-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0238",
+    "title": "Proposed contract between the Department of Behavioral Health and MBI Health Services, LLC",
+    "introduced": "2017-06-29",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0388",
+    "title": "Proposed Human Care Agreement between the Department of Behavioral Health (DBH) and MBI Health Services, LLC",
+    "introduced": "2018-01-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0527",
+    "title": "Proposed contract to exercise option period one (1) between the Department of Behavioral Health and MBI Health Services, LLC",
+    "introduced": "2018-06-14",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0537",
+    "title": "Proposed Human Care Agreement between the Department of Behavioral Health (DBH) and MBI Health Services, LLC",
+    "introduced": "2018-06-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0264",
+    "title": "Proposed contract for Option Period Three (3) with MBI Health Services, LLC",
+    "introduced": "2019-09-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0350",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2019-11-19",
+    "category": "Contract"
+   },
+   {
+    "number": "PR23-0607",
+    "title": "Modifications to Contract No. RM-17-C-032-BY4-JM with MBI Health Services, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2019",
+    "introduced": "2019-12-06",
+    "category": "Resolution"
+   },
+   {
+    "number": "B23-0574",
+    "title": "Modifications to Contract No. RM-17-C-032-BY4-JM with MBI Health Services, LLC Approval and Payment Authorization Emergency Act of 2019",
+    "introduced": "2019-12-06",
+    "category": "Bill"
+   },
+   {
+    "number": "CA23-0606",
+    "title": "Proposed contract to exercise option year one (1) with MBI Health Services, LLC",
+    "introduced": "2020-07-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0680",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2020-09-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0172",
+    "title": "Proposed Contract with MBI Health Services, LLC",
+    "introduced": "2021-06-23",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0268",
+    "title": "Proposed Contract with MBI Health Services, LLC",
+    "introduced": "2021-09-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0284",
+    "title": "Proposed Contract with MBI Health Services, LLC",
+    "introduced": "2021-09-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0662",
+    "title": "Proposed contract with MBI Health Services, LLC.",
+    "introduced": "2022-09-19",
+    "category": "Contract"
+   },
+   {
+    "number": "PR25-0074",
+    "title": "Modification No. 0002 to Human Care Agreement No. CW100369 with MBI Health Services, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2023",
+    "introduced": "2023-01-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-0065",
+    "title": "Modification No. 0002 to Human Care Agreement No. CW100369 with MBI Health Services, LLC Approval and Payment Authorization Emergency Act of 2023",
+    "introduced": "2023-01-24",
+    "category": "Bill"
+   },
+   {
+    "number": "CA25-0037",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2023-02-10",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0046",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2023-02-14",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0094",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2023-03-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0260",
+    "title": "Proposed Contract with MBI Health Services LLC",
+    "introduced": "2023-06-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0466",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2023-10-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0526",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2023-11-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0787",
+    "title": "Proposed contract with MBI Health Services, LLC",
+    "introduced": "2024-05-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1131",
+    "title": "Proposed Contract Human with MBI Health Services, LLC to Care Agreement No. CW104624",
+    "introduced": "2024-12-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0256",
+    "title": "Proposed Contract with MBI Health Services, LLC to Contract No. CW100369",
+    "introduced": "2025-06-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0541",
+    "title": "Proposed Contract with MBI Health Services, LLC, to Human Care Agreement No. CW104624",
+    "introduced": "2025-12-09",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0785",
+    "title": "Proposed Contract with MBI Health Services, LLC to Human Care Agreement No. CW100369",
+    "introduced": "2026-05-26",
+    "category": "Contract"
+   }
+  ],
+  "THE COLES GROUP": [
+   {
+    "number": "CA21-0548",
+    "title": "Proposed contract with The Coles Group, LLC",
+    "introduced": "2016-11-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0290",
+    "title": "Proposed contract modification to exercise Option Year One with The Coles Group, LLC",
+    "introduced": "2017-10-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0674",
+    "title": "Proposed contract modification to exercise Option Two (2) with The Coles Group, LLC",
+    "introduced": "2018-11-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0337",
+    "title": "Proposed contract modification to exercise Option Year Three (3) with The Coles Group, LLC",
+    "introduced": "2019-11-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0728",
+    "title": "Proposed contract with The Coles Group, LLC.",
+    "introduced": "2020-11-04",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0073",
+    "title": "Proposed contract with The Coles Group, LLC.",
+    "introduced": "2021-04-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0456",
+    "title": "Proposed contract with The Coles Group, LLC",
+    "introduced": "2022-04-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0117",
+    "title": "Proposed contract with The Coles Group, LLC",
+    "introduced": "2023-03-23",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0681",
+    "title": "Proposed contract with The Coles Group, LLC",
+    "introduced": "2024-04-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0085",
+    "title": "Proposed Contract with The Coles Group, LLC to Contract No. CW85514",
+    "introduced": "2025-03-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0819",
+    "title": "Proposed Contract No. CW132824 with The Coles Group LLC",
+    "introduced": "2026-06-08",
+    "category": "Contract"
+   }
+  ],
+  "HAGERTY CONSULTING": [],
+  "BAMBOO HEALTH": [],
+  "SAGE BUSINESS SERVICES": [
+   {
+    "number": "PR24-0658",
+    "title": "Contract No. CW93586 with Sage Business Services, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2022",
+    "introduced": "2022-03-28",
+    "category": "Resolution"
+   },
+   {
+    "number": "B24-0733",
+    "title": "Contract No. CW93586 with Sage Business Services, LLC Approval and Payment Authorization Emergency Act of 2022",
+    "introduced": "2022-03-28",
+    "category": "Bill"
+   }
+  ],
+  "PURFOODS": [
+   {
+    "number": "CA20-0361",
+    "title": "Proposed contract to exercise Option Year One with Purfoods LLC dba/ Mom's Meal",
+    "introduced": "2014-06-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0130",
+    "title": "Proposed contract modification for Option Period Two (2) with Purfoods LLC dba/ Mom's Meal",
+    "introduced": "2015-06-25",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0430",
+    "title": "Proposed contract with Purfoods LLC dba/ Mom's Meal in the amount of $3,340,002",
+    "introduced": "2016-06-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0427",
+    "title": "Proposed contract with Purfoods LLC d/b/a Mom's Meals",
+    "introduced": "2018-03-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0662",
+    "title": "Proposed contract to exercise Option Year One (1) with Purfoods LLC d/b/a Mom's Meals",
+    "introduced": "2018-10-19",
+    "category": "Contract"
+   },
+   {
+    "number": "PR23-0667",
+    "title": "Modification Nos. 7 and 8 to Contract No. CW56527 with Purfoods, LLC dba Mom's Meals Approval and Payment Authorization Emergency Declaration Resolution of 2020",
+    "introduced": "2020-01-28",
+    "category": "Resolution"
+   },
+   {
+    "number": "B23-0631",
+    "title": "Modification Nos. 7 and 8 to Contract No. CW56527 with Purfoods, LLC dba Mom's Meals Approval and Payment Authorization Emergency Act of 2020",
+    "introduced": "2020-01-28",
+    "category": "Bill"
+   },
+   {
+    "number": "PR24-0083",
+    "title": "Modifications to Contract No. CW56527 with Purfoods, LLC d/b/a Mom\u2019s Meals Approval and Payment Authorization Emergency Declaration Resolution of 2021",
+    "introduced": "2021-02-09",
+    "category": "Resolution"
+   },
+   {
+    "number": "B24-0069",
+    "title": "Modifications to Contract No. CW56527 with Purfoods, LLC d/b/a Mom\u2019s Meals Approval and Payment Authorization Emergency Act of 2021",
+    "introduced": "2021-02-09",
+    "category": "Bill"
+   },
+   {
+    "number": "PR24-0588",
+    "title": "Modification Nos. 13, 14, and 15 to Contract No. CW56527 with Purfoods, LLC dba Mom's Meals Approval and Payment Authorization Emergency Declaration Resolution of 2022",
+    "introduced": "2022-02-17",
+    "category": "Resolution"
+   },
+   {
+    "number": "B24-0670",
+    "title": "Modification Nos. 13, 14, and 15 to Contract No. CW56527 with Purfoods, LLC dba Mom\u2019s Meals Approval and Payment Authorization Emergency Act of 2022",
+    "introduced": "2022-02-17",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0190",
+    "title": "Proposed Contract with Purfoods, LLC to Contract No. CW121802",
+    "introduced": "2025-05-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0797",
+    "title": "Proposed Contract to Human Care Agreement No. CW121802 with PurFoods, LLC dba Mom\u2019s Meals",
+    "introduced": "2026-05-28",
+    "category": "Contract"
+   }
+  ],
+  "SCHOOL READINESS CONSULTING": [],
+  "EASTBANC TECHNOLOGIES": [],
+  "WHEELER CREEK ESTATES CDC": [],
+  "MMP ENTERPRISES": [],
+  "NETWORKING FOR FUTURE": [
+   {
+    "number": "CA15-0001",
+    "title": "CONTRACT SUMMARY FOR A CONTRACT MODIFICATION WITH NETWORKING FOR FUTURE, INC. IN THE AMOUNT OF $1,207,680.00 TO IMPROVE AND UPGRADE THE DISTRICT'S STATE-OF-THE-ART NETWORK SYSTEM.",
+    "introduced": "2003-01-10",
+    "category": "Contract"
+   },
+   {
+    "number": "CA17-0674",
+    "title": "PROPOSED CONTRACT WITH NETWORKING FOR FUTURE, INC. FOR $10,000,000.00.",
+    "introduced": "2008-11-17",
+    "category": "Contract"
+   },
+   {
+    "number": "PR17-1179",
+    "title": "PROPOSED CONTRACT WITH NETWORKING FOR FUTURE, INC. DISAPPROVAL RESOLUTION OF 2008.",
+    "introduced": "2008-11-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "CA21-0229",
+    "title": "Proposed contract to exercise Option Period Two (2) with Networking for Future, Inc.",
+    "introduced": "2015-10-27",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0276",
+    "title": "Proposed contract modifications with Networking for Future, Inc.",
+    "introduced": "2015-12-21",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0377",
+    "title": "Proposed contract with Networking For Future, Inc.",
+    "introduced": "2016-04-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0534",
+    "title": "Proposed contract to exercise Option Period Three (3) with Networking for Future, Inc.",
+    "introduced": "2016-10-24",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0580",
+    "title": "Proposed contract modification to exercise Option Year Three (3) with Networking for Future, Inc.",
+    "introduced": "2016-12-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0067",
+    "title": "Proposed contract to exercise Option Year One (1) with Networking for Future",
+    "introduced": "2017-04-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0293",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2017-10-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0349",
+    "title": "Proposed contract modification to exercise Option Year Four (4) with Networking for Future, Inc.",
+    "introduced": "2017-12-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0445",
+    "title": "Proposed contract to exercise Option Year Two (2) with Networking for Future",
+    "introduced": "2018-04-09",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0657",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2018-10-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0698",
+    "title": "Proposed contract between the University of the District of Columbia and Networking For Future, Inc. (NFF)",
+    "introduced": "2018-11-26",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0011",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2019-01-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0065",
+    "title": "Proposed contract to exercise Option Year Three (3) with Networking for Future",
+    "introduced": "2019-04-03",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0249",
+    "title": "Proposed contract with Networking for Future Inc.",
+    "introduced": "2019-08-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0314",
+    "title": "Proposed contract to exercise Option Year One (1) with Networking for Future, Inc.",
+    "introduced": "2019-10-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0398",
+    "title": "Proposed contract to exercise Option Year One (1) with Networking for Future, Inc.",
+    "introduced": "2020-01-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0490",
+    "title": "Proposed contract to exercise Option Year Four (4) with Networking for Future",
+    "introduced": "2020-04-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0635",
+    "title": "Proposed Contract with Networking for Future Inc.",
+    "introduced": "2020-07-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0706",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2020-10-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0763",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2020-12-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0232",
+    "title": "Proposed contract with Networking for Future Inc.",
+    "introduced": "2021-07-26",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0295",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2021-10-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0366",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2022-01-05",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0638",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2022-08-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0683",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2022-10-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0021",
+    "title": "Proposed contract for Networking for Future Inc.",
+    "introduced": "2023-01-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0290",
+    "title": "Proposed Contract with Networking for Future, Inc.",
+    "introduced": "2023-06-27",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0614",
+    "title": "Proposed contract with Networking For Future Inc.",
+    "introduced": "2024-02-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0699",
+    "title": "Proposed contract with Networking for Future, Inc.",
+    "introduced": "2024-04-23",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1083",
+    "title": "Proposed Contract with Networking for Future, Inc.to Contract No. CW118049",
+    "introduced": "2024-11-05",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0032",
+    "title": "Proposed Contract with Networking For Future, Inc. to Contract No. CW112165",
+    "introduced": "2025-01-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0147",
+    "title": "Proposed Contract with Networking for Future, Inc. to Contract No. CW108946",
+    "introduced": "2025-04-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0607",
+    "title": "Proposed Contract with Networking For Future Inc. to Contract No. CW112165",
+    "introduced": "2026-02-25",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0644",
+    "title": "Proposed Contract with Networking for Future, Inc. to Contract No. CW108946",
+    "introduced": "2026-03-17",
+    "category": "Contract"
+   },
+   {
+    "number": "PR26-0712",
+    "title": "Modification Nos. M0002, M0003, M0004 and M0005 to Contract No. CW118049 with Networking for Future, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2026",
+    "introduced": "2026-05-18",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0691",
+    "title": "Modification Nos. M0002, M003 , M0004 and M0005 to Contract No. CW118049 with Networking for Future, Inc. Approval and Payment Authorization Emergency Act of 2026",
+    "introduced": "2026-05-18",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0979",
+    "title": "Proposed Contract No. CW118049 with Networking for Future, Inc.",
+    "introduced": "2026-09-14",
+    "category": "Contract"
+   }
+  ],
+  "BIOHABITATS": [
+   {
+    "number": "CA22-0054",
+    "title": "Proposed multiyear contract with Biohabitats, Inc.",
+    "introduced": "2017-03-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0235",
+    "title": "Proposed contract with with Biohabitats, Inc.",
+    "introduced": "2021-07-28",
+    "category": "Contract"
+   }
+  ],
+  "CARAHSOFT TECHNOLOGY": [
+   {
+    "number": "CA24-0616",
+    "title": "Proposed contract with Carahsoft Technology Corporation",
+    "introduced": "2022-07-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0618",
+    "title": "Proposed contract with Carahsoft Technology Corporation",
+    "introduced": "2022-07-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0110",
+    "title": "Proposed contract with Carahsoft Technology Corporation",
+    "introduced": "2023-03-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0329",
+    "title": "Proposed contract with Carahsoft Technology Corporation",
+    "introduced": "2023-07-03",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0840",
+    "title": "Proposed contract with Carahsoft Technology Corporation",
+    "introduced": "2024-06-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1100",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CWl17814",
+    "introduced": "2024-11-14",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0071",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW123208",
+    "introduced": "2025-02-26",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0163",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW122440",
+    "introduced": "2025-05-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0377",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW128225",
+    "introduced": "2025-09-09",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0500",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW117814",
+    "introduced": "2025-11-13",
+    "category": "Contract"
+   },
+   {
+    "number": "PR26-0414",
+    "title": "Contract No. CW114997 with Carahsoft Technology Corporation Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-11-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0503",
+    "title": "Contract No. CW114997 with Carahsoft Technology Corporation Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-11-24",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0572",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW122785",
+    "introduced": "2026-01-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0591",
+    "title": "Proposed Contract with Carahsoft Technology Corporation, to Contract No. CW123208",
+    "introduced": "2026-02-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0632",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW131051",
+    "introduced": "2026-03-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0850",
+    "title": "Proposed Contract No. CW135248 with Carahsoft Technology Corporation",
+    "introduced": "2026-06-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0990",
+    "title": "Proposed Contract No. DCHBX-2027-TO-0003-1 with Carahsoft Technology Corporation",
+    "introduced": "2026-09-14",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-1063",
+    "title": "Proposed Contract No. CW131051 with Carahsoft Technology Corporation",
+    "introduced": "2026-11-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-1098",
+    "title": "Proposed Contract No. CW122440 with Carahsoft Technology Corporation",
+    "introduced": "2026-12-02",
+    "category": "Contract"
+   }
+  ],
+  "IMMEDIATE MAILING SERVICES": [
+   {
+    "number": "CA23-0693",
+    "title": "Proposed contract with Immediate Mailing Services, Inc.",
+    "introduced": "2020-09-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0240",
+    "title": "Proposed contract with Immediate Mailing Services, Inc.",
+    "introduced": "2021-09-01",
+    "category": "Contract"
+   },
+   {
+    "number": "B25-0101",
+    "title": "Modifications to Contract No. CW63174 with Immediate Mailing Services, Inc. Approval and Payment Authorization Emergency Act of 2023",
+    "introduced": "2023-01-31",
+    "category": "Bill"
+   },
+   {
+    "number": "PR25-0099",
+    "title": "Modifications to Contract No. CW63174 with Immediate Mailing Services, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2023",
+    "introduced": "2023-01-31",
+    "category": "Resolution"
+   },
+   {
+    "number": "PR26-0092",
+    "title": "Modification Nos. 1, 2, and 3 to Contract No. CW116019 with Immediate Mailing Services, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-02-26",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0145",
+    "title": "Modification Nos. 1, 2, and 3 to Contract No. CW116019 with Immediate Mailing Services, Inc. Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-02-26",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0365",
+    "title": "Proposed Contract with Immediate Mailing Services, Inc. to Contract No. CW116019",
+    "introduced": "2025-08-27",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0935",
+    "title": "Proposed Contract No. CW116019 with Immediate Mailing Services, Inc.",
+    "introduced": "2026-08-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0961",
+    "title": "Proposed Contract No. DCHBX-2025-C-0005 with Immediate Mailing Services, Inc.",
+    "introduced": "2026-09-11",
+    "category": "Contract"
+   }
+  ],
+  "IEM INTERNATIONAL": [],
+  "MIDTOWN PERSONNEL": [
+   {
+    "number": "PR15-1257",
+    "title": "SUPPLY SCHEDULE FOR TEMPORARY SUPPORT WITH NATIONAL ASSOCIATES, INC., STANDARD OFFICE SUPPLY, MIDTOWN PERSONNEL AND V-TECH SOLUTIONS, INC. SERVICESAPPROVAL AND PAYMENT AUTHORIZATION EMERGENCY DECLARATION RESOLUTION OF 2004.",
+    "introduced": "2004-12-17",
+    "category": "Resolution"
+   },
+   {
+    "number": "B15-1167",
+    "title": "SUPPLY SCHEDULE FOR TEMPORARY SUPPORT WITH NATIONAL ASSOCIATES, INC., STANDARD OFFICE SUPPLY, MIDTOWN PERSONNEL AND V-TECH SOLUTIONS, INC. SERVICES APPROVAL AND PAYMENT AUTHORIZATION EMERGENCY ACT OF 2004",
+    "introduced": "2004-12-20",
+    "category": "Bill"
+   },
+   {
+    "number": "CA16-0346",
+    "title": "PROPOSED CONTRACT AWARD WITH MIDTOWN PERSONNEL, INC. FOR $5,000,000.00.",
+    "introduced": "2006-07-25",
+    "category": "Contract"
+   },
+   {
+    "number": "CA16-0352",
+    "title": "PROPOSED CONTRACT WITH MIDTOWN PERSONNEL, INC. FOR $10,000,000.00.",
+    "introduced": "2006-08-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CA17-0185",
+    "title": "PROPOSED CONTRACT WITH MIDTOWN PERSONNEL, INC. FOR $10,000,000.00.",
+    "introduced": "2007-07-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA17-0195",
+    "title": "PROPOSED CONTRACT WITH MIDTOWN PERSONNEL, INC. FOR $10,000,000.00.",
+    "introduced": "2007-07-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CA17-0524",
+    "title": "PROPOSED CONTRACT WITH MIDTOWN PERSONNEL, INC. FOR $10,000,000.00.",
+    "introduced": "2008-06-25",
+    "category": "Contract"
+   },
+   {
+    "number": "CA17-0560",
+    "title": "PROPOSED CONTRACT WITH MIDTOWN PERSONNEL, INC. FOR $10,000,000.00.",
+    "introduced": "2008-07-09",
+    "category": "Contract"
+   },
+   {
+    "number": "CA19-0316",
+    "title": "PROPOSED CONTRACT WITH MIDTOWN PERSONNEL, INC. IN A NOT TO EXCEED AMOUNT OF $10,000,000.00.",
+    "introduced": "2012-04-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA20-0473",
+    "title": "Proposed contract with Midtown Personnel, Inc.",
+    "introduced": "2014-09-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0134",
+    "title": "Proposed contract with Midtown Personnel, Inc.",
+    "introduced": "2015-06-26",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0165",
+    "title": "Proposed contract with Midtown Personnel, Inc.",
+    "introduced": "2017-06-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0256",
+    "title": "Proposed contract modification to exercise Option Year Three (3) with Midtown Personnel, Inc.",
+    "introduced": "2017-09-14",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0624",
+    "title": "Proposed contract to exercise Option Year Four (4) with Midtown Personnel, Inc.",
+    "introduced": "2018-09-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0349",
+    "title": "Proposed contract with Midtown Personnel, Inc.",
+    "introduced": "2019-11-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0737",
+    "title": "Proposed Contract with Midtown Personnel, Inc.",
+    "introduced": "2020-11-09",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0330",
+    "title": "Proposed contract with Midtown Personnel, Inc.",
+    "introduced": "2021-11-18",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0737",
+    "title": "Proposed contract with Midtown Personnel, Inc.",
+    "introduced": "2022-11-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0524",
+    "title": "Proposed contract with Midtown Personnel, Inc",
+    "introduced": "2023-11-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0013",
+    "title": "Proposed Contract with Midtown Personnel, Inc. to Contract No. CW119531",
+    "introduced": "2025-01-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0569",
+    "title": "Proposed Contract with Midtown Personnel, Inc., to Contract No. CW119531",
+    "introduced": "2026-01-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-1011",
+    "title": "Proposed Contract No. CW119531 with Midtown Personnel, Inc.",
+    "introduced": "2026-09-21",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-1051",
+    "title": "Proposed Contract No. DCKA-2026-C-0039 with Midtown Personnel, Inc. dba The Midtown Group",
+    "introduced": "2026-10-29",
+    "category": "Contract"
+   }
+  ],
+  "WHITSONS CULINARY GROUP": [],
+  "STRYKER SALES": [
+   {
+    "number": "B23-0955",
+    "title": "Contract No. NFPHC-20-P Modifications between the Not-for-Profit Hospital Corporation and Stryker Sales Corp Approval and Payment Authorization Emergency Amendment Act of 2020",
+    "introduced": "2020-09-29",
+    "category": "Bill"
+   },
+   {
+    "number": "PR23-0979",
+    "title": "Contract No. NFPHC-20-P Modifications between the Not-for-Profit Hospital Corporation and Stryker Sales Corp Approval and Payment Authorization Emergency Declaration Resolution of 2020",
+    "introduced": "2020-09-29",
+    "category": "Resolution"
+   }
+  ],
+  "NOMA HOSPITALITY": [],
+  "LIMNOTECH": [
+   {
+    "number": "CA20-0207",
+    "title": "PROPOSED MULTIYEAR CONTRACT WITH LIMNOTECH, INC. FOR $3,532,485.00.",
+    "introduced": "2013-10-28",
+    "category": "Contract"
+   }
+  ],
+  "SAMU FIRST RESPONSE": [
+   {
+    "number": "B25-0458",
+    "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of 2023",
+    "introduced": "2023-09-18",
+    "category": "Bill"
+   },
+   {
+    "number": "PR25-0378",
+    "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Declaration Resolution of 2023",
+    "introduced": "2023-09-18",
+    "category": "Resolution"
+   }
+  ],
+  "OCTANE": [],
+  "HR&A ADVISORS": [],
+  "LIMBIC SYSTEMS": [
+   {
+    "number": "CA20-0446",
+    "title": "Proposed multiyear contract with Limbic Systems, Inc.",
+    "introduced": "2014-09-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0109",
+    "title": "Proposed contract with Limbic Systems",
+    "introduced": "2019-04-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0302",
+    "title": "Proposed contract with Limbic Systems, Inc.",
+    "introduced": "2019-09-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0505",
+    "title": "Proposed contract to exercise option year one (1) with Limbic Systems, Inc.",
+    "introduced": "2020-05-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0092",
+    "title": "Proposed contract with Limbic Systems, Inc.",
+    "introduced": "2021-05-03",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0491",
+    "title": "Proposed Contract with Limbic Systems, Inc.",
+    "introduced": "2022-04-29",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0166",
+    "title": "Proposed contract with Limbic Systems, Inc.",
+    "introduced": "2023-05-12",
+    "category": "Contract"
+   }
+  ],
+  "CATHOLIC CHARITIES ARCHDIOCESE OF WASHINGTON DC": [],
+  "ERNST & YOUNG": [],
+  "72 HOUR": [
+   {
+    "number": "CA24-0722",
+    "title": "Proposed contract with 72 Hour, LLC dba National Auto Fleet Group",
+    "introduced": "2022-10-31",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0426",
+    "title": "Proposed Contract with 72 Hour LLC dba National Auto Fleet Group to Contract No. CW125057",
+    "introduced": "2025-09-23",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0471",
+    "title": "Proposed Contract with 72 Hour LLC dba National Auto Fleet Group to Contract No. CW125016",
+    "introduced": "2025-10-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0566",
+    "title": "Proposed Contract with 72 Hour LLC, dba National Auto Fleet Group to Contract No. CW122064",
+    "introduced": "2025-12-17",
+    "category": "Contract"
+   }
+  ],
+  "THE TRIAGE GROUP": [
+   {
+    "number": "CA19-0486",
+    "title": "PROPOSED CONTRACT WITH THE TRIAGE GROUP LLC FOR $10,000,000.00.",
+    "introduced": "2012-12-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0021",
+    "title": "Proposed contract with The Triage Group, LLC",
+    "introduced": "2015-02-23",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0321",
+    "title": "Proposed contract with The Triage Group, LLC",
+    "introduced": "2016-02-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0026",
+    "title": "Proposed contract to exercise option year (4) with The Triage Group, LLC",
+    "introduced": "2017-02-15",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0593",
+    "title": "Proposed contract with The Triage Group, LLC",
+    "introduced": "2018-08-24",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0243",
+    "title": "Proposed contract to exercise Option Year One (1) with The Triage Group, LLC",
+    "introduced": "2019-08-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0612",
+    "title": "Proposed contract to exercise option year two (2) with The Triage Group, LLC",
+    "introduced": "2020-07-02",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0234",
+    "title": "Proposed contract with The Triage Group, LLC",
+    "introduced": "2021-07-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0497",
+    "title": "Proposed contract with The Triage Group, LLC.",
+    "introduced": "2022-05-03",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0622",
+    "title": "Proposed contract with The Triage Group, LLC",
+    "introduced": "2022-08-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0167",
+    "title": "Proposed contact with The Triage Group, LLC",
+    "introduced": "2023-05-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0458",
+    "title": "Proposed contract with The Triage Group, LLC",
+    "introduced": "2023-10-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0691",
+    "title": "Proposed contact with The Triage Group, LLC",
+    "introduced": "2024-04-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0971",
+    "title": "Proposed contract with the Triage Group, LLC, to Contract No. CW106558",
+    "introduced": "2024-09-03",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0165",
+    "title": "Proposed Contract with The Triage Group, LLC to Contract CW91989",
+    "introduced": "2025-05-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0432",
+    "title": "Proposed Contract with The Triage Group, LLC to Contract No. CW106558",
+    "introduced": "2025-09-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0693",
+    "title": "Proposed Contract with The Triage Group, LLC to Contract No. CW91989",
+    "introduced": "2026-04-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0998",
+    "title": "Proposed Contract No. CW106558 with The Triage Group, LLC",
+    "introduced": "2026-09-15",
+    "category": "Contract"
+   }
+  ],
+  "ATLANTIC MACHINERY": [],
+  "NCS PEARSON": [
+   {
+    "number": "CA22-0528",
+    "title": "Proposed contract with NCS Pearson, Inc.",
+    "introduced": "2018-06-14",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0566",
+    "title": "Proposed contract with NCS Pearson, Inc.",
+    "introduced": "2018-06-29",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0688",
+    "title": "Proposed contract to exercise Option Year One (1) with NCS Pearson, Inc.",
+    "introduced": "2018-11-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0157",
+    "title": "Proposed contract to exercise Option Year One with NCS Pearson, Inc.",
+    "introduced": "2019-05-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0354",
+    "title": "Proposed contract to exercise Option Year Two (2) with NCS Pearson, Inc.",
+    "introduced": "2019-11-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0549",
+    "title": "Proposed contract to exercise option year two (2) with NCS Pearson, Inc.",
+    "introduced": "2020-06-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0753",
+    "title": "Proposed contract with NCS Pearson, Inc.",
+    "introduced": "2020-11-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0145",
+    "title": "Proposed contract with NCS Pearson, Inc.",
+    "introduced": "2021-06-03",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0245",
+    "title": "Proposed contract with NCS Pearson, Inc.",
+    "introduced": "2021-09-01",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0035",
+    "title": "Proposed contract for NCS Pearson, Inc.",
+    "introduced": "2023-02-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0577",
+    "title": "Proposed contract with NCS Pearson, Inc.",
+    "introduced": "2024-01-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0009",
+    "title": "Proposed Contract with NCS Pearson, Inc. to Contract No. CW103084",
+    "introduced": "2025-01-10",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0575",
+    "title": "Proposed Contract with NCS Pearson, Inc. to contract CW103084",
+    "introduced": "2026-01-21",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-1046",
+    "title": "Proposed Contract No. CW103084 with NCS Pearson, Inc.",
+    "introduced": "2026-10-26",
+    "category": "Contract"
+   }
+  ],
+  "HFM ENTERPRISES": [],
+  "MAPHANTOM": [
+   {
+    "number": "CA25-0496",
+    "title": "Proposed contract with Maphantom, Inc.",
+    "introduced": "2023-11-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0306",
+    "title": "Proposed Contact with Maphantom, Inc.to Human Care Agreement (HCA) No. CW124387",
+    "introduced": "2025-06-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0647",
+    "title": "Proposed Contract with Maphantom, Inc. to Human Care Agreement No. CW124387",
+    "introduced": "2026-03-18",
+    "category": "Contract"
+   }
+  ],
+  "FRIENDSHIP PLACE": [
+   {
+    "number": "CA18-0321",
+    "title": "PROPOSED CONTRACT WITH COMMUNITY COUNCIL FOR THE HOMELESS AT FRIENDSHIP PLACE FOR $1,363,080.00.",
+    "introduced": "2010-06-14",
+    "category": "Contract"
+   },
+   {
+    "number": "PR18-0984",
+    "title": "PROPOSED CONTRACT WITH COMMUNITY COUNCIL FOR THE HOMELESS AT FRIENDSHIP PLACE DISAPPROVAL RESOLUTION OF 2010.",
+    "introduced": "2010-06-22",
+    "category": "Resolution"
+   },
+   {
+    "number": "B18-0978",
+    "title": "COMMUNITY COUNCIL FOR THE HOMELESS AT FRIENDSHIP PLACE EQUITABLE REAL PROPERTY TAX RELIEF ACT OF 2010",
+    "introduced": "2010-09-17",
+    "category": "Bill"
+   },
+   {
+    "number": "B19-0027",
+    "title": "COMMUNITY COUNCIL FOR THE HOMELESS AT FRIENDSHIP PLACE EQUITABLE REAL PROPERTY TAX RELIEF ACT OF 2011",
+    "introduced": "2011-01-13",
+    "category": "Bill"
+   },
+   {
+    "number": "CA19-0246",
+    "title": "PROPOSED CONTRACT MODIFICATION #14 WITH COMMUNITY COUNCIL FOR THE HOMELESS AT FRIENDSHIP PLACE FOR $721,696.50.",
+    "introduced": "2011-12-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA19-0358",
+    "title": "PROPOSED CONTRACT FOR THE EXERCISE OF OPTION YEAR FOUR WITH COMMUNITY COUNCIL FOR THE HOMELESS AT FRIENDSHIP PLACE FOR $1,274,616.00.",
+    "introduced": "2012-06-15",
+    "category": "Contract"
+   },
+   {
+    "number": "CA20-0474",
+    "title": "Proposed Human Care Agreement for Community Council for the Homeless at Friendship Place",
+    "introduced": "2014-09-22",
+    "category": "Contract"
+   },
+   {
+    "number": "CA21-0386",
+    "title": "Proposed contract to exercise Option Period Two (2) with Friendship Place",
+    "introduced": "2016-05-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0116",
+    "title": "Proposed contract to exercise Option Period Three (3) with Friendship Place",
+    "introduced": "2017-05-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA22-0495",
+    "title": "Proposed contract to exercise Option Period Four (4) with Friendship Place",
+    "introduced": "2018-05-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0272",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2019-09-17",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0528",
+    "title": "Proposed Human Care Agreement to exercise option year one (1) with Friendship Place",
+    "introduced": "2020-05-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0564",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2020-06-10",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0013",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2021-01-15",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0110",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2021-05-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0370",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2022-01-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CER24-0195",
+    "title": "Friendship Place Recognition Resolution of 2022",
+    "introduced": "2022-06-03",
+    "category": "Resolution"
+   },
+   {
+    "number": "CA25-0005",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2023-01-10",
+    "category": "Contract"
+   },
+   {
+    "number": "PR25-0069",
+    "title": "Modification No. 0003 to Human Care Agreement No. CW100388 with Friendship Place Approval and Payment Authorization Emergency Declaration Resolution of 2023",
+    "introduced": "2023-01-23",
+    "category": "Resolution"
+   },
+   {
+    "number": "B25-0061",
+    "title": "Modification No. 0003 to Human Care Agreement No. CW100388 with Friendship Place Approval and Payment Authorization Emergency Act of 2023",
+    "introduced": "2023-01-23",
+    "category": "Bill"
+   },
+   {
+    "number": "CA25-0269",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2023-06-15",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0574",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2024-01-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0795",
+    "title": "Proposed contract with Friendship Place",
+    "introduced": "2024-06-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1094",
+    "title": "Proposed Contract with Friendship Place to Contract No. CW119502",
+    "introduced": "2024-11-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0389",
+    "title": "Proposed Contract with Friendship Place to Human Care Agreement No. CW119502",
+    "introduced": "2025-09-11",
+    "category": "Contract"
+   },
+   {
+    "number": "B26-0513",
+    "title": "Modification Nos. M0011 and M0012 to Contract No. CW100388 with Friendship Place Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-11-24",
+    "category": "Bill"
+   },
+   {
+    "number": "PR26-0424",
+    "title": "Modification Nos. M0011 and M0012 to Contract No. CW100388 with Friendship Place Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-11-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "CA26-0777",
+    "title": "Proposed Contract with Friendship Place to Human Care Agreement No. CW100388",
+    "introduced": "2026-05-26",
+    "category": "Contract"
+   },
+   {
+    "number": "PR26-0755",
+    "title": "Modification Nos. M0006 and M0007 to Contract No. CW119502 with Friendship Place Approval and Payment Authorization Emergency Declaration Resolution of 2026",
+    "introduced": "2026-06-29",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0718",
+    "title": "Modification Nos. M0006 and M0007 to Contract No. CW119502 with Friendship Place Approval and Payment Authorization Emergency Act of 2026",
+    "introduced": "2026-06-29",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0988",
+    "title": "Proposed Human Care Agreement No. CW119502 with Friendship Place",
+    "introduced": "2026-09-14",
+    "category": "Contract"
+   }
+  ],
+  "GEOGRAPHIC SOLUTIONS": [
+   {
+    "number": "CA23-0419",
+    "title": "Proposed contract with Geographic Solutions, Inc.",
+    "introduced": "2020-01-29",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0705",
+    "title": "Proposed contract with Geographic Solutions",
+    "introduced": "2020-10-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0132",
+    "title": "Proposed contract for Geographic Solutions, Inc.",
+    "introduced": "2021-05-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0290",
+    "title": "Proposed contract with Geographic Solutions, Inc.",
+    "introduced": "2021-09-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0529",
+    "title": "Proposed contract with Geographic Solutions, Inc.",
+    "introduced": "2022-06-02",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0674",
+    "title": "Proposed contract with Geographic Solutions, Inc.",
+    "introduced": "2022-09-29",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0256",
+    "title": "Proposed Contract with Geographic Solutions Inc.",
+    "introduced": "2023-06-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0714",
+    "title": "Proposed contract with Geographic Solutions Inc.",
+    "introduced": "2024-05-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0007",
+    "title": "Proposed Contract with Geographic Solutions, Inc. to Contract No. CW119873",
+    "introduced": "2025-01-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0182",
+    "title": "Proposed Contract with Geographic Solutions, Inc. to Contract No. CW90729",
+    "introduced": "2025-05-15",
+    "category": "Contract"
+   },
+   {
+    "number": "PR26-0591",
+    "title": "Contract No. CW119873 with Geographic Solutions, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2026",
+    "introduced": "2026-03-20",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0638",
+    "title": "Contract No. CW119873 with Geographic Solutions, Inc. Approval and Payment Authorization Emergency Act of 2026",
+    "introduced": "2026-03-20",
+    "category": "Bill"
+   }
+  ],
+  "CREATIVE INFORMATION TECHNOLOGY": [
+   {
+    "number": "CA24-0046",
+    "title": "Proposed contract with Creative Information Technology, Inc.",
+    "introduced": "2021-02-26",
+    "category": "Contract"
+   }
+  ],
+  "POWERSCHOOL GROUP": [
+   {
+    "number": "CA22-0170",
+    "title": "Proposed contract to exercise Option Year Two (2) with PowerSchool Group LLC",
+    "introduced": "2017-06-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0357",
+    "title": "Proposed contract with PowerSchool Group, LLC",
+    "introduced": "2021-12-21",
+    "category": "Contract"
+   }
+  ],
+  "CORE DC": [
+   {
+    "number": "CA23-0139",
+    "title": "Proposed Human Care Agreement with Core DC, LLC",
+    "introduced": "2019-05-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0432",
+    "title": "Proposed Human Care Agreement to exercise Option Period One (1) with Core DC, LLC",
+    "introduced": "2020-02-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0534",
+    "title": "Proposed contract with Core DC, LLC",
+    "introduced": "2020-05-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA23-0760",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2020-12-07",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0030",
+    "title": "Proposed Human Care Agreement to exercise option year two (2) with Core DC, LLC",
+    "introduced": "2021-02-11",
+    "category": "Contract"
+   },
+   {
+    "number": "PR24-0091",
+    "title": "CORE DC, LLC Contract No. CW69397 Disapproval Resolution of 2021",
+    "introduced": "2021-02-19",
+    "category": "Resolution"
+   },
+   {
+    "number": "CA24-0178",
+    "title": "Proposed Contract with CORE DC, LLC",
+    "introduced": "2021-06-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0363",
+    "title": "Proposed contract with Core DC, LLC",
+    "introduced": "2022-01-05",
+    "category": "Contract"
+   },
+   {
+    "number": "CA24-0393",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2022-02-07",
+    "category": "Contract"
+   },
+   {
+    "number": "PR24-0659",
+    "title": "Modification Nos. 16, 17, 18, and 19 to Contract No. CW78594 with CORE DC, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2022",
+    "introduced": "2022-03-28",
+    "category": "Resolution"
+   },
+   {
+    "number": "B24-0734",
+    "title": "Modification Nos. 16, 17, 18, and 19 to Contract No. CW78594 with CORE DC, LLC Approval and Payment Authorization Emergency Act of 2022",
+    "introduced": "2022-03-28",
+    "category": "Bill"
+   },
+   {
+    "number": "CA24-0768",
+    "title": "Proposed Contract with CORE DC, LLC",
+    "introduced": "2022-12-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0004",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2023-01-10",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0039",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2023-02-10",
+    "category": "Contract"
+   },
+   {
+    "number": "B25-0274",
+    "title": "Human Care Agreement No. CW100360 with CORE DC, LLC Approval and Payment Authorization Emergency Act of 2023",
+    "introduced": "2023-04-26",
+    "category": "Bill"
+   },
+   {
+    "number": "PR25-0218",
+    "title": "Human Care Agreement No. CW100360 with CORE DC, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2023",
+    "introduced": "2023-04-26",
+    "category": "Resolution"
+   },
+   {
+    "number": "CA25-0194",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2023-05-19",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0247",
+    "title": "Proposed contract with CORE DC",
+    "introduced": "2023-06-05",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0371",
+    "title": "Proposed contact with CORE DC, LLC",
+    "introduced": "2023-09-05",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0540",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2023-11-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0575",
+    "title": "Proposed contract with Core DC, LLC",
+    "introduced": "2024-01-16",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0606",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2024-02-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0800",
+    "title": "Proposed contract with CORE DC, LLC",
+    "introduced": "2024-06-06",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1003",
+    "title": "Proposed contract with CORE DC, LLC to Contract No. CW101229",
+    "introduced": "2024-09-13",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1092",
+    "title": "Proposed Contract with CORE DC, LLC to Contract No. CW119504",
+    "introduced": "2024-11-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1093",
+    "title": "Proposed Contract with CORE DC, LLC to contract No. CW119474",
+    "introduced": "2024-11-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0396",
+    "title": "Proposed Contract with CORE DC, LLC to Human Care Agreement No. CW119504",
+    "introduced": "2025-09-12",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0419",
+    "title": "Proposed Contract with CORE DC, LLC to Human Care Agreement No. CW119474",
+    "introduced": "2025-09-17",
+    "category": "Contract"
+   },
+   {
+    "number": "B26-0512",
+    "title": "Modification Nos. M0012 and M0013 to Contract No. CW100360 with CORE DC, LLC Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-11-24",
+    "category": "Bill"
+   },
+   {
+    "number": "PR26-0423",
+    "title": "Modification Nos. M0012 and M0013 to Contract No. CW100360 with CORE DC, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-11-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "PR26-0613",
+    "title": "Modification Nos. M0005, M0006 and M0007 to Contract No. CW119504 with CORE DC, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2026",
+    "introduced": "2026-03-23",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0640",
+    "title": "Modification Nos. M0005, M0006 and M0007 to Contract No. CW119504 with CORE DC, LLC Approval and Payment Authorization Emergency Act of 2026",
+    "introduced": "2026-03-23",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0756",
+    "title": "Proposed Contract with CORE DC, LLC to Human Care Agreement No. CW100360",
+    "introduced": "2026-05-20",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0959",
+    "title": "Proposed Human Care Agreement No. CW119474 with CORE DC, LLC",
+    "introduced": "2026-09-11",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0967",
+    "title": "Proposed Human Care Agreement No. CW119504 with CORE DC, LLC",
+    "introduced": "2026-09-11",
+    "category": "Contract"
+   }
+  ],
+  "PROMESA CONSULTING GROUP": [],
+  "PROVEN OPTICS": [],
+  "ALL PRO ALL SERVICES": [
+   {
+    "number": "CA25-0503",
+    "title": "Proposed contract with All Pro All Services",
+    "introduced": "2023-11-09",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-0785",
+    "title": "Proposed contract with All Pro All Services",
+    "introduced": "2024-05-30",
+    "category": "Contract"
+   },
+   {
+    "number": "CA25-1072",
+    "title": "Proposed Contract with All Pro All Services to Contract No. DCRL-2024-D-0073",
+    "introduced": "2024-10-28",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0166",
+    "title": "Proposed Contract with All Pro All Services to Contract No. DCRL-2024-D-0073",
+    "introduced": "2025-05-08",
+    "category": "Contract"
+   },
+   {
+    "number": "CA26-0224",
+    "title": "Proposed Contract with All Pro All Services to Contract No. CWl10210",
+    "introduced": "2025-06-06",
+    "category": "Contract"
+   },
+   {
+    "number": "B26-0552",
+    "title": "Modification Nos. M004 and M008 to Contract No. DCRL-2024-D-0073 with the All Pro All Services Approval and Payment Authorization Emergency Act of 2025",
+    "introduced": "2025-12-16",
+    "category": "Bill"
+   },
+   {
+    "number": "PR26-0493",
+    "title": "Modification Nos. M004 and M008 to Contract No. DCRL-2024-D-0073 with the All Pro All Services Approval and Payment Authorization Emergency Declaration Resolution of 2025",
+    "introduced": "2025-12-16",
+    "category": "Resolution"
+   },
+   {
+    "number": "CA26-0745",
+    "title": "Proposed Contract with All Pro All Services to Contract No. DCRL-2024-D-0073",
+    "introduced": "2026-05-14",
+    "category": "Contract"
+   },
+   {
+    "number": "PR26-0749",
+    "title": "Modification Nos. M009, M011, M012, and M012A to Contract No. DCRL-2024-D-0073 with All Pro All Services Approval and Payment Authorization Emergency Declaration Resolution of 2026",
+    "introduced": "2026-06-24",
+    "category": "Resolution"
+   },
+   {
+    "number": "B26-0709",
+    "title": "Modification Nos. M009, M011, M012, and M012A to Contract No. DCRL-2024-D-0073 with All Pro All Services Approval and Payment Authorization Emergency Act of 2026",
+    "introduced": "2026-06-24",
+    "category": "Bill"
+   },
+   {
+    "number": "CA26-0883",
+    "title": "Proposed Contract No. CW110210 with All Pro All Services",
+    "introduced": "2026-06-25",
+    "category": "Contract"
+   }
+  ],
+  "MCKINSEY & COMPANY": []
+ }
+}
