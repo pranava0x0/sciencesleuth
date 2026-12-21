@@ -12,7 +12,8 @@ const mime = {'.html':'text/html', '.css':'text/css', '.js':'text/javascript',
 const server = createServer(async (req,res) => {
   const file = resolve(root, '.' + decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
   if (file !== root && !file.startsWith(root + '/')) {res.writeHead(403).end();return;}
-  try {const path = file === root ? join(root,'index.html') : file;
+  try {if(file.endsWith('/data/dc-review-evidence.json'))await new Promise(r=>setTimeout(r,300));
+    const path = file === root ? join(root,'index.html') : file;
     res.setHeader('Content-Type', mime[extname(path)] || 'application/octet-stream');
     res.end(await readFile(path));
   } catch {res.writeHead(404).end();}
@@ -95,7 +96,7 @@ try {
     }
   }
   assert.deepEqual(errors,[]);
-  for (const width of [375,1280]) {
+  for (const width of [800,375,1280]) {
     await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:false});
     for (const page of ['dc-review.html','federal.html','dc.html','dc-school-laptops.html','dc-case-studies.html','dc-fraud-methods.html']) {
       await call('Page.navigate',{url:origin+'/'+page});
@@ -109,6 +110,11 @@ try {
         assert.ok(await evaluate("document.querySelector('#all-groups-label').textContent.includes('flagged groups')"));
         const widths=await evaluate("([...document.querySelectorAll('.investigation-card:not(:has(>img))')].map(x=>({row:x.clientWidth,text:x.querySelector('div').clientWidth})))");
         assert.ok(widths.length>0);assert.ok(widths.every(x=>x.text>x.row*.85),JSON.stringify(widths));
+        await evaluate("document.querySelector('.investigation-card[href=\"dc-fraud-methods.html\"]').scrollIntoView()");
+        if(width!==800){
+          const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
+          for(let i=0;i<shot.data.length;i+=16000)console.log('CARD_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
+        }
       }
       if(page==='federal.html'){
         assert.ok(await evaluate("([...document.querySelectorAll('.reading-section>h3')].some(h=>h.textContent==='What the purchasing terms say'))"));
@@ -124,7 +130,7 @@ try {
         assert.ok(await evaluate("document.querySelector('.table-search output').textContent.startsWith('0 of ')"));
         await evaluate("(()=>{const input=document.querySelector('.table-search input');input.value='';input.dispatchEvent(new Event('input'));document.querySelector('#cases').scrollIntoView()})()");
         const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-        for(let i=0;i<shot.data.length;i+=16000)console.log('READING_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
+        for(let i=0;i<shot.data.length;i+=16000)if(width!==800)console.log('READING_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
       }
       const dimensions=await evaluate("({width:innerWidth,scroll:document.documentElement.scrollWidth})");
       assert.ok(dimensions.scroll<=width+1,JSON.stringify({page,...dimensions}));
@@ -136,7 +142,7 @@ try {
         await evaluate("document.querySelector('#quantity-reconciliation').scrollIntoView()");
         await evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
         const caseShot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-        for(let i=0;i<caseShot.data.length;i+=16000)console.log('CASE_SHOT '+width+' '+i+' '+caseShot.data.slice(i,i+16000));
+        for(let i=0;i<caseShot.data.length;i+=16000)if(width!==800)console.log('CASE_SHOT '+width+' '+i+' '+caseShot.data.slice(i,i+16000));
 
       }
       console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
