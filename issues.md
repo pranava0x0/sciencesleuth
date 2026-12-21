@@ -93,3 +93,10 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - Our counts use hourly values in local standard time and differ from NOAA's by 2 or more days in 6 years; NOAA's day boundary and data source are unverified.
 - The river rule is a flow percentile on one gauge, not a storm model. Storms can raise tide and river together.
 - The sea-level counterfactual uses one straight-line trend, which includes land sinking. Gauge benchmark history and the 1927-30 gap are unchecked. Baltimore and Annapolis are regional, not independent, controls.
+
+## Cherry blossom check (20 Dec 2026)
+
+- The February-March window includes days after bloom in 16 of 27 test years, so the 3.2-day miss is partly a hindsight fit. The 1 February to 14 March version misses by 4.6 days, still better than both baselines.
+- The temperature record is joined across two stations. Neither station's move or instrument history was checked, and the data cannot separate city warming from regional warming.
+- The bloom sources are not independent: the EPA file draws on Park Service and festival records. The 70%-open call is a staff judgment whose consistency over a century was not checked. No Park Service page with the full series was found.
+- The degree-day model is weaker (5.4 days) and badly misdates warm-winter years (2017, 2023). There is one fixed split at 2000 and one site.
