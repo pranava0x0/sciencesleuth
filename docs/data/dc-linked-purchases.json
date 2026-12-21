@@ -1,0 +1,129 @@
+{
+  "scope": "Four existing vendor histories, 2022–2025; not a citywide screen.",
+  "rule": "Same vendor history, agency, recorded date and exact title; distinct latest positive orders, each at or below the comparison amount, combined above it.",
+  "limits": "Titles can be generic or truncated. Dates on revised orders are revision dates. A missing contract field is not proof that no agreement exists. Categories can identify different purchases. No invoice, receipt, approval or intent is inferred.",
+  "vendors": [
+    {
+      "vendor": "bayne",
+      "retrieved": "2026-12-20",
+      "source_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27BAYNE%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
+      "input_rows": 91,
+      "distinct_orders": 87,
+      "groups": [
+        {
+          "agency": "DCPS",
+          "date": "2025-02-18",
+          "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+          "comparison_amount": 10000,
+          "combined_amount": "25000.00",
+          "orders": [
+            {
+              "po": "PO722484",
+              "status": "Received",
+              "date": "2025-02-18",
+              "fiscal_year": "2025",
+              "agency": "DCPS",
+              "agency_name": "District of Columbia Public Schools",
+              "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+              "category": "2075551 : PAPER, PLOTTER, PROOFING",
+              "contract": "N/A",
+              "supplier": "BAYNE LLC",
+              "total": 10000,
+              "object_id": 1241
+            },
+            {
+              "po": "PO722485",
+              "status": "Received",
+              "date": "2025-02-18",
+              "fiscal_year": "2025",
+              "agency": "DCPS",
+              "agency_name": "District of Columbia Public Schools",
+              "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+              "category": "2007040:SHIRTS, DRESS, CASUAL, POLY/COTTON BROADCLOTH, BUTTON FRONT",
+              "contract": "N/A",
+              "supplier": "BAYNE LLC",
+              "total": 6800,
+              "object_id": 95073
+            },
+            {
+              "po": "PO722492",
+              "status": "Received",
+              "date": "2025-02-18",
+              "fiscal_year": "2025",
+              "agency": "DCPS",
+              "agency_name": "District of Columbia Public Schools",
+              "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+              "category": "7150480 : VIDEOS, DIGITAL, PRE-LOADED, FOR ACADEMIC AND PUBLIC LIBRARIES",
+              "contract": "N/A",
+              "supplier": "BAYNE LLC",
+              "total": 8200,
+              "object_id": 30325
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vendor": "abc-technical",
+      "retrieved": "2026-12-20",
+      "source_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27ABC+TECHNICAL+SOLUTION%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
+      "input_rows": 753,
+      "distinct_orders": 732,
+      "groups": []
+    },
+    {
+      "vendor": "mdm-office",
+      "retrieved": "2026-12-20",
+      "source_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27MDM+OFFICE%25%27+OR+UPPER%28SUPPLIER%29+LIKE+%27STANDARD+OFFICE+SUPPLY%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
+      "input_rows": 390,
+      "distinct_orders": 371,
+      "groups": [
+        {
+          "agency": "DCPS",
+          "date": "2024-06-17",
+          "title": "C9-SWWHS_FY24_Local_SBF_Library Furniture_Operational Excellence",
+          "comparison_amount": 10000,
+          "combined_amount": "13332.02",
+          "orders": [
+            {
+              "po": "PO709220",
+              "status": "Receiving",
+              "date": "2024-06-17",
+              "fiscal_year": "2024",
+              "agency": "DCPS",
+              "agency_name": "District of Columbia Public Schools",
+              "title": "C9-SWWHS_FY24_Local_SBF_Library Furniture_Operational Excellence",
+              "category": "4205632 : FURNITURE, LIBRARY",
+              "contract": "C1776",
+              "supplier": "MDM OFFICE SYSTEMS INC",
+              "total": 3550.24,
+              "object_id": 44423
+            },
+            {
+              "po": "PO709221",
+              "status": "Received",
+              "date": "2024-06-17",
+              "fiscal_year": "2024",
+              "agency": "DCPS",
+              "agency_name": "District of Columbia Public Schools",
+              "title": "C9-SWWHS_FY24_Local_SBF_Library Furniture_Operational Excellence",
+              "category": "4205632 : FURNITURE, LIBRARY",
+              "contract": "C1776",
+              "supplier": "MDM OFFICE SYSTEMS INC",
+              "total": 9781.78,
+              "object_id": 49598
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vendor": "cityschools",
+      "retrieved": "2026-12-20",
+      "source_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27CITYSCHOOLS%25%27+OR+UPPER%28SUPPLIER%29+LIKE+%27CITY+SCHOOLS+COLLAB%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
+      "input_rows": 6,
+      "distinct_orders": 6,
+      "groups": []
+    }
+  ]
+}

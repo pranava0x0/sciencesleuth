@@ -1,9 +1,10 @@
-"""Save source documents unchanged, then extract their text separately. No OCR or installation.
+"""Save source documents unchanged, then extract text or OCR into separate files.
 Usage: python3 scripts/dc_school_source_check.py
 The resulting source-audit/ directory is archived by the manually dispatched workflow.
 """
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import urllib.request
@@ -71,6 +72,27 @@ SOURCES = [
       25,
       40
     ]
+  },
+  {
+    "name": "dell-west-chester-2025-quote",
+    "url": "https://www.westchesteroh.org/home/showpublisheddocument/15095/638942325912170000",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  {
+    "name": "dell-csuci-2025-quote",
+    "url": "https://www.csuci.edu/its/compquotes/documents/20251211-p2425h.pdf",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "linked-school-orders-live",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=PONUMBER%20IN%20('PO722484'%2C'PO722485'%2C'PO722492'%2C'PO712860'%2C'PO712808')&outFields=PONUMBER,POTOTAL,POTITLE,CONTRACTNUMBER,AGENCY_ACRONYM,SUPPLIER,ORDEREDDATE&f=pjson",
+    "pages": []
   }
 ]
 def sha(data):
@@ -105,10 +127,41 @@ def fetch(name, url, payload=None, pages=()):
                     text = textpath.read_text()
                     record.update(extracted=str(textpath.relative_to(ROOT)), extracted_sha256=sha(textpath.read_bytes()), page_breaks=text.count("\f"))
                     record["extraction_status"] = "text layer extracted; not OCR" if len(text.strip()) >= 50 else "no usable text; OCR not run"
+                    if len(text.strip()) < 50:
+                        if not shutil.which("tesseract"):
+                            record["extraction_error"] = "OCR required but tesseract unavailable"
+                        else:
+                            folder = ROOT / "ocr" / name
+                            folder.mkdir(parents=True)
+                            subprocess.run(["pdftoppm", "-r", "150", "-png", str(path), str(folder / "page")],
+                                           check=True, capture_output=True, timeout=180)
+                            images = sorted(folder.glob("page-*.png"))
+                            output = []
+                            record.update(ocr=True, ocr_dpi=150, ocr_language="eng",
+                                          ocr_engine=subprocess.run(["tesseract", "--version"], capture_output=True, text=True).stdout.splitlines()[0])
+                            record["ocr_pages"] = []
+                            for image in images:
+                                destination = image.with_suffix("")
+                                subprocess.run(["tesseract", str(image), str(destination), "-l", "eng"],
+                                               check=True, capture_output=True, timeout=45)
+                                page_text = destination.with_suffix(".txt")
+                                output.append(page_text.read_text())
+                                record["ocr_pages"].append(dict(image=str(image.relative_to(ROOT)), image_sha256=sha(image.read_bytes()),
+                                                                 text=str(page_text.relative_to(ROOT)), text_sha256=sha(page_text.read_bytes())))
+                            text = "\f".join(output)
+                            textpath = folder / "combined.txt"
+                            textpath.write_text(text)
+                            record.update(extracted=str(textpath.relative_to(ROOT)), extracted_sha256=sha(textpath.read_bytes()),
+                                          extraction_status="OCR extracted; needs page-image verification", page_breaks=len(images))
+                            if sha(path.read_bytes()) != record["original_sha256"]:
+                                raise ValueError("Original PDF changed during OCR")
                     chunks = text.split("\f")
                     for p in pages:
                         if p <= len(chunks):
                             print("SOURCE_PAGE " + json.dumps(dict(name=name, page=p, text=chunks[p-1][:11000])))
+                    for index, chunk in enumerate(chunks):
+                        if name == "laser-2023-agreement" and re.search(r"quotations|ordering clause|minimum order|ceiling", chunk, re.I):
+                            print("SOURCE_CLAUSE " + json.dumps(dict(name=name, page=index + 1, text=chunk[:9000])))
                 if result.returncode:
                     record["extraction_status"] = "failed; output is not validated text"
                     record["extraction_error"] = result.stderr[:1000]
@@ -139,11 +192,11 @@ def main():
                    {"FilterBy": [{"name": "ContractNumber", "value": number}], "OrderBy": []}))
     (ROOT / "README.txt").write_text(
         "Original source bytes are in original/. Separate text-layer extraction is in extracted/.\n"
-        "No OCR was run. Empty or failed extraction must not be treated as an empty document.\n"
+        "Text-layer extraction is attempted first. OCR page images and separate text are saved under ocr/ when needed.\n"
         "manifest.json records retrieval failures, URLs, SHA-256 hashes and extraction metadata.\n"
         "These files are evidence captures, not a finding that a purchase was improper.\n")
     required = records[:5]
-    if any(r.get("error") or r.get("extraction_status") != "text layer extracted; not OCR" for r in required):
+    if any(r.get("error") or r.get("extraction_status") not in ("text layer extracted; not OCR", "OCR extracted; needs page-image verification") for r in required):
         raise SystemExit("Required source capture or text extraction incomplete; inspect preserved manifest")
 
 if __name__ == "__main__":

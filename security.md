@@ -5,3 +5,4 @@ Fetched the user's compact advisory index before scaffolding. No packages, CDN l
 2026-12-18: re-fetched the compact advisory before installing Astropy, SciPy and Matplotlib wheels in .venv-kepler. No matching package advisory found in the index (including NumPy and the plotting/FITS dependencies). No browser dependencies added.
 
 2026-12-21: checked the compact advisory index before using Ubuntu's poppler-utils for PDF text extraction in the source-capture workflow. No Poppler or upload-artifact entry matched. The first-party upload-artifact action is pinned to commit ea165f8d65b6e75b540449e92b4886f43607fa02. This is an analysis-only dependency; site runtime remains dependency-free.
+The same index had no Tesseract entry before adding distribution tesseract-ocr and English language data for scanned pages. OCR renders and text are separate from immutable originals.
