@@ -186,3 +186,11 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Evidence limit: order groups and contract-price schedules do not prove evasion, actual delivery or competitive procurement. The 2022 agreement, itemized invoices and receiving reports remain missing.
 
 - Signed laptop schedule: the repair-service line prints $362,924.40, but its quantity and unit price multiply to $362,942.40. Preserve both figures; the signed grand total matches the calculated extension. The price-audit test checks the exact $18 discrepancy rather than hiding it.
+
+## Quantity and supplier follow-up review
+
+- Source failure handling: a failed alternate-payment query wrote an error into the success path and let acquisition finish successfully. Error captures now have separate filenames and the required acquisition fails after preserving diagnostics. Tests cover timeout and out-of-scope responses.
+- Funding-group identity: one mixed Capital/Local title could satisfy both sides of a pair. The check now requires distinct latest order roots with separate, unambiguous funding labels. Tests cover mixed labels, revisions and valid pairs.
+- Reconciliation display: initial prose asserted a match regardless of computed differences. Rendering now follows dollar and quantity comparisons; counterexamples cover extra payment dollars and changed deliverable quantities.
+- Repeated-amount detection: different decimal scales and date padding could split equivalent values into different groups. Group on Decimal amounts and parsed ISO dates. A regression checks $1,848.80 versus 1848.8.
+- Calculated bundle quantities now use the audited price field throughout, including the voucher table; no inferred quantity is described as a receipt.

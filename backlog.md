@@ -36,9 +36,14 @@ Implementation choice: use original tabular/image archives and publish computed 
 - [ ] Obtain comparable independent Lenovo quotes and verify delivery, warranty and deployment against invoices and receiving reports.
 
 ## School quantities and repeated supplier awards
-- [ ] Reconcile contract quantities, order totals, voucher rows and available invoice identifiers; treat paid-unit calculations as inferred quantities, not receipts.
-- [ ] Run all existing spending checks on saved inputs and record coverage and unavailable tests.
-- [ ] Compare each supplier's annual share within every agency and fiscal year represented in the order snapshot; inspect underlying orders and contract terms for the leading cases.
-- [ ] Put document or worksheet links beside each new number and factual statement; use plain descriptions of patterns worth checking.
+- [x] Reconcile contract quantities, order totals, voucher rows and available invoice identifiers; treat paid-unit calculations as inferred quantities, not receipts.
+- [x] Run all existing spending checks on saved inputs and record coverage and unavailable tests.
+- [x] Compare each supplier's annual share within every agency and fiscal year represented in the order snapshot; inspect underlying orders and contract terms for the leading cases.
+- [x] Put document or worksheet links beside each new number and factual statement; use plain descriptions of patterns worth checking.
 
 Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no amount matching can substitute for serial numbers or receiving reports. Annual supplier shares use the saved agency-year denominator, keep supplier aliases separate, and do not count payments as awards. Original documents precede extraction; invoice API account fields are omitted before persistence.
+
+- [ ] Obtain the missing school invoices, receiving records, serial numbers and warranty/deployment acceptance; reconcile actual items independently of payment arithmetic.
+- [ ] Obtain staffing assignments, accepted hours and funding allocations for the paired T016 orders; same role codes do not identify a person.
+- [ ] Extend the normalized order input beyond represented FY2022–2026 with order IDs and explicit completeness checks before claiming broader year coverage.
+- [ ] Acquire bid evaluations, task-order allocations and amendments for recurring supplier relationships; do not infer the award process from order share.
