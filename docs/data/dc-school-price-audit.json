@@ -1,0 +1,134 @@
+{
+  "reviewed": "2026-12-21",
+  "scope": "Signed school contract price schedules, payment-record reconciliation and one independent quoted hardware comparison. Invoices and delivery receipts were not obtained.",
+  "bulk": {
+    "source_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0142%20MVS.pdf",
+    "pdf_page": 3,
+    "quantity": 14576,
+    "items": [
+      {
+        "item": "Lenovo 13w Gen 3, Core 3 / 8 GB / 256 GB",
+        "part": "83MAS00H00",
+        "unit_usd": "720.00",
+        "quantity": 14576,
+        "extended_usd": "10494720.00"
+      },
+      {
+        "item": "Four-year depot warranty and accidental-damage protection",
+        "part": "5WS1H95239+5PS1H95250",
+        "unit_usd": "120.00",
+        "quantity": 14576,
+        "extended_usd": "1749120.00"
+      },
+      {
+        "item": "Post-warranty managed break-fix",
+        "part": "5MS1K09396",
+        "unit_usd": "24.90",
+        "quantity": 14576,
+        "extended_usd": "362924.40"
+      },
+      {
+        "item": "Factory deployment",
+        "part": "DEPLOY",
+        "unit_usd": "59.50",
+        "quantity": 14576,
+        "extended_usd": "867272.00"
+      },
+      {
+        "item": "Asset tags",
+        "unit_usd": "0.25",
+        "quantity": 18000,
+        "extended_usd": "4500.00"
+      }
+    ],
+    "bundle_usd": "924.40",
+    "total_usd": "13478554.40",
+    "zero_quantity_lines": "Dell laptops, Dell deployment, iPads and iPad installation have zero ordered quantities; quoted rates on those lines are not expenditure.",
+    "receipt_status": "Eleven payment records reconcile to the contract total; physical delivery, itemized invoices, activated warranty and completed deployment are not verified.",
+    "quantity_question": "18,000 tags versus 14,576 ordered laptops leaves 3,424 tags ($856) not explained by the laptop count alone; spares or other devices may explain them. No overpayment conclusion."
+  },
+  "dunbar": {
+    "source_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-T-0233_Task%20Order_Dunbar%20HS_MVS_Fully%20Executed.pdf",
+    "pdf_pages": [
+      8,
+      9,
+      11
+    ],
+    "items": [
+      {
+        "item": "Lenovo 13w Gen 3 with warranty and repair coverage",
+        "quantity": 74,
+        "unit_usd": "864.90",
+        "extended_usd": "64002.60"
+      },
+      {
+        "item": "Dell OptiPlex All-in-One 7420 with i7 and support",
+        "quantity": 20,
+        "unit_usd": "1539.90",
+        "extended_usd": "30798.00"
+      },
+      {
+        "item": "Laptop/desktop installation with cart configuration",
+        "quantity": 94,
+        "unit_usd": "57.50",
+        "extended_usd": "5405.00"
+      },
+      {
+        "item": "Dell P2425H monitor",
+        "quantity": 30,
+        "unit_usd": "139.97",
+        "extended_usd": "4199.10"
+      },
+      {
+        "item": "AVer B30 30-device charging cart",
+        "quantity": 1,
+        "unit_usd": "799.90",
+        "extended_usd": "799.90"
+      },
+      {
+        "item": "16-inch MacBook Pro, M4 Pro",
+        "quantity": 10,
+        "unit_usd": "3376.87",
+        "extended_usd": "33768.70"
+      }
+    ],
+    "total_usd": "138973.30"
+  },
+  "comparisons": [
+    {
+      "item": "Lenovo bundle",
+      "school_unit_usd": "864.90",
+      "comparison_unit_usd": "864.90",
+      "kind": "Same supplier, separate DCPS contract",
+      "result": "Hardware plus warranty plus repair coverage matches exactly. This is price consistency, not independent market competition.",
+      "excluded": "Deployment: $59.50 factory imaging/registration/etching versus $57.50 on-site installation and cart configuration; not an identical scope."
+    },
+    {
+      "item": "Dell P2425H monitor",
+      "school_unit_usd": "139.97",
+      "school_quantity": 30,
+      "comparison_unit_usd": "150.00",
+      "comparison_quantity": 37,
+      "source_url": "https://public.destinyhosted.com/wilcodocs/2025/COM/20251125_1944/38619_Dell_Q-3000195743414.1_FY26_Bulk_order_1_Redacted.pdf",
+      "pdf_pages": [
+        1,
+        2,
+        11
+      ],
+      "quote_date": "2025-10-27",
+      "customer": "Williamson County, Texas",
+      "vendor": "Dell Marketing LP",
+      "agreement": "DIR-CPO-5792",
+      "comparison_support": "Limited hardware warranty and three-year advanced exchange",
+      "difference_usd": "10.03",
+      "school_lower_percent": "6.69",
+      "result": "The school hardware price is below this independent government quote. One later quote under different contract terms does not establish best available price or savings against a bid DCPS could have accepted."
+    }
+  ],
+  "unverified": [
+    "No independent contemporaneous quote for the exact Lenovo configuration and 14,576-unit order was recovered.",
+    "No itemized invoice or receiving report for the ten 2022 Laser Art orders was recovered.",
+    "The full agreement corresponding to the reference entered on those 2022 orders remains missing; the recovered 2023 agreement is later.",
+    "Search-index candidates from West Chester and CSU Channel Islands were not relied on: direct document fetches returned 403 and 404."
+  ]
+}

@@ -7,6 +7,10 @@ Please provide existing electronic records for the following purchase orders:
 1. PO668159 through PO668168, requisition RK216601, supplier Laser Art, contract C1652-V5, ordered 1 August 2022, $99,997.40 combined.
 2. PO688517-V2 and PO688518-V2, requisitions RK245933-V2 and RK245939-V2, supplier 7 Pointe Planning, ordered 31 July 2023, $19,986.65 combined.
 
+3. PO722484, PO722485 and PO722492, supplier Bayne, dated 18 February 2025, Kramer classroom supplies, $25,000 combined.
+4. PO709220 and PO709221, supplier MDM Office Systems, dated 17 June 2024, school library furniture, $13,332.02 combined; contract reference C1776.
+5. The 2025 student/staff laptop contract GAGA-2025-C-0142 and Dunbar order GAGA-2025-T-0233: itemized invoices and receiving reports, laptop serial/asset lists with personal information removed, warranty activation records, deployment acceptance and the allocation of 18,000 tags against 14,576 bulk laptops.
+
 For each group, please provide:
 
 - Original requisitions and all revisions, approval history and system audit trail showing who created, changed and approved each order and when.
