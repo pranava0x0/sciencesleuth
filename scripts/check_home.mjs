@@ -95,7 +95,7 @@ try {
   assert.deepEqual(errors,[]);
   for (const width of [375,1280]) {
     await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:false});
-    for (const page of ['dc.html','dc-school-laptops.html','dc-case-studies.html']) {
+    for (const page of ['dc.html','dc-school-laptops.html','dc-case-studies.html','dc-fraud-methods.html']) {
       await call('Page.navigate',{url:origin+'/'+page});
       await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
       assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
@@ -105,6 +105,8 @@ try {
       assert.ok(dimensions.scroll<=width+1,JSON.stringify({page,...dimensions}));
       if(page==='dc-school-laptops.html') {
         assert.equal(await evaluate("document.querySelectorAll('#itemized-prices tbody tr').length"),11);
+        assert.equal(await evaluate("document.querySelectorAll('#quantity-reconciliation tbody tr').length"),17);
+        assert.equal(await evaluate("document.querySelectorAll('#quantity-reconciliation table caption a').length"),2);
         assert.ok(await evaluate("document.querySelector('#itemized-prices').textContent.includes('$13,478,554.40')"));
       }
       console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
