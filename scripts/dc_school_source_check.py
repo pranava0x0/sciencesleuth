@@ -117,6 +117,12 @@ SOURCES = [
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
+def needs_ocr(text):
+    """A substantial text layer can still be corrupt: unexpected control bytes
+    in an otherwise long extraction require OCR, while normal whitespace does not.
+    Keep the native extraction unchanged for comparison."""
+    return len(text.strip()) < 50 or sum(ord(c)<32 and c not in "\n\r\t\f" for c in text)>10
+
 def fetch(name, url, payload=None, pages=()):
     record = dict(name=name, source_url=url, retrieved_utc=datetime.now(timezone.utc).isoformat(), ocr=False, request_payload=payload)
     try:
@@ -144,9 +150,9 @@ def fetch(name, url, payload=None, pages=()):
                 record["engine_version"] = subprocess.run(["pdftotext", "-v"], capture_output=True, text=True).stderr.strip()
                 if result.returncode == 0 and textpath.exists():
                     text = textpath.read_text()
-                    record.update(extracted=str(textpath.relative_to(ROOT)), extracted_sha256=sha(textpath.read_bytes()), page_breaks=text.count("\f"))
+                    record.update(extracted=str(textpath.relative_to(ROOT)), extracted_sha256=sha(textpath.read_bytes()), native_text=str(textpath.relative_to(ROOT)), native_text_sha256=sha(textpath.read_bytes()), page_breaks=text.count("\f"))
                     record["extraction_status"] = "text layer extracted; not OCR" if len(text.strip()) >= 50 else "no usable text; OCR not run"
-                    if len(text.strip()) < 50:
+                    if needs_ocr(text):
                         if not shutil.which("tesseract"):
                             record["extraction_error"] = "OCR required but tesseract unavailable"
                         else:
