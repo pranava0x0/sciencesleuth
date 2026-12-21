@@ -4404,6 +4404,231 @@
    "council_records": []
   }
  ],
+ "contract_list": {
+  "source": "https://contracts.ocp.dc.gov/contracts/search",
+  "retrieved": "2026-12-20",
+  "periods": 6762,
+  "rule": "One row per contract period (base or option year); amount as listed",
+  "near_periods": 249,
+  "near_contracts": 154,
+  "exactly_1m": 158,
+  "just_above": 13,
+  "baseline_mean": 31.9,
+  "ratio": 7.8,
+  "common_amounts": [
+   {
+    "amount": 990000.0,
+    "periods": 140
+   },
+   {
+    "amount": 999999.0,
+    "periods": 19
+   },
+   {
+    "amount": 995000.0,
+    "periods": 13
+   }
+  ],
+  "unround": {
+   "near": 109,
+   "baseline_mean": 12.9,
+   "ratio": 8.4
+  },
+  "by_period": {
+   "Base Period": 131,
+   "Option 1": 60,
+   "Option 2": 37,
+   "Option 3": 14,
+   "Option 4": 5,
+   "3": 1,
+   "Option Year 2": 1
+  },
+  "by_agency": [
+   {
+    "agency": "State Superintendent of Education (OSSE)",
+    "periods": 56
+   },
+   {
+    "agency": "Deputy Mayor for Planning and Economic Development (DMPED)",
+    "periods": 49
+   },
+   {
+    "agency": "Human Services (DHS)",
+    "periods": 36
+   },
+   {
+    "agency": "Special Education Transportation (SET)",
+    "periods": 26
+   }
+  ],
+  "council": {
+   "contracts_searched": 23,
+   "with_record": 6,
+   "rule": "Council lookup from data/evidence/dc-contract-list/council.json; covers only contracts in that search"
+  },
+  "bins": [
+   {
+    "floor": 800000,
+    "count": 27
+   },
+   {
+    "floor": 810000,
+    "count": 12
+   },
+   {
+    "floor": 820000,
+    "count": 12
+   },
+   {
+    "floor": 830000,
+    "count": 8
+   },
+   {
+    "floor": 840000,
+    "count": 6
+   },
+   {
+    "floor": 850000,
+    "count": 43
+   },
+   {
+    "floor": 860000,
+    "count": 11
+   },
+   {
+    "floor": 870000,
+    "count": 12
+   },
+   {
+    "floor": 880000,
+    "count": 19
+   },
+   {
+    "floor": 890000,
+    "count": 23
+   },
+   {
+    "floor": 900000,
+    "count": 250
+   },
+   {
+    "floor": 910000,
+    "count": 9
+   },
+   {
+    "floor": 920000,
+    "count": 20
+   },
+   {
+    "floor": 930000,
+    "count": 13
+   },
+   {
+    "floor": 940000,
+    "count": 13
+   },
+   {
+    "floor": 950000,
+    "count": 671
+   },
+   {
+    "floor": 960000,
+    "count": 8
+   },
+   {
+    "floor": 970000,
+    "count": 26
+   },
+   {
+    "floor": 980000,
+    "count": 22
+   },
+   {
+    "floor": 990000,
+    "count": 249
+   },
+   {
+    "floor": 1000000,
+    "count": 171
+   },
+   {
+    "floor": 1010000,
+    "count": 3
+   },
+   {
+    "floor": 1020000,
+    "count": 11
+   },
+   {
+    "floor": 1030000,
+    "count": 4
+   },
+   {
+    "floor": 1040000,
+    "count": 8
+   },
+   {
+    "floor": 1050000,
+    "count": 2
+   },
+   {
+    "floor": 1060000,
+    "count": 1
+   },
+   {
+    "floor": 1070000,
+    "count": 1
+   },
+   {
+    "floor": 1080000,
+    "count": 4
+   },
+   {
+    "floor": 1090000,
+    "count": 3
+   },
+   {
+    "floor": 1100000,
+    "count": 11
+   },
+   {
+    "floor": 1110000,
+    "count": 1
+   },
+   {
+    "floor": 1120000,
+    "count": 1
+   },
+   {
+    "floor": 1130000,
+    "count": 2
+   },
+   {
+    "floor": 1140000,
+    "count": 0
+   },
+   {
+    "floor": 1150000,
+    "count": 1
+   },
+   {
+    "floor": 1160000,
+    "count": 1
+   },
+   {
+    "floor": 1170000,
+    "count": 3
+   },
+   {
+    "floor": 1180000,
+    "count": 1
+   },
+   {
+    "floor": 1190000,
+    "count": 8
+   }
+  ]
+ },
  "limitations": [
   "An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.",
   "The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract. The Council must also approve multiyear contracts and option years that pass the line.",
