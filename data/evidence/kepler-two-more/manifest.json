@@ -1,0 +1,504 @@
+{
+ "downloaded_utc": "2026-12-21",
+ "raw_dir": "data/raw/new/kepler-two-more",
+ "files": [
+  {
+   "file": "K02770.01-dvs.pdf",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/010/010917/010917043/dv/kplr010917043-001-20160209194854_dvs.pdf",
+   "bytes": 2576426,
+   "sha256": "aea071b6cdf6560d10ff77dbe14873d31ea25b949e23b5adbccc32012e534ccd"
+  },
+  {
+   "file": "K02770.01-dvs.txt",
+   "url": "text extracted from the report above",
+   "bytes": 2313,
+   "sha256": "b7557ca517a2746d3e1aaac456bb0eae91e2e7136491d02f4160f271ceda1a84"
+  },
+  {
+   "file": "K03508.01-dvs.pdf",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/006/006697/006697817/dv/kplr006697817-001-20160209194854_dvs.pdf",
+   "bytes": 3338459,
+   "sha256": "b7780a903614af787f16120fdd93a77365663b79733e951e0b15766c02ce9248"
+  },
+  {
+   "file": "K03508.01-dvs.txt",
+   "url": "text extracted from the report above",
+   "bytes": 2217,
+   "sha256": "bbd6d29ef71782cd7dfdddf5445f782daccf808a9d48ece76e597d648c281167"
+  },
+  {
+   "file": "gaia-dr3-K02770.01.csv",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cpmra%2Cpmdec%2Cparallax%2Cruwe+from+gaiadr3.gaia_source+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C290.253850%2C48.360821%2C0.011111%29%29+order+by+phot_g_mean_mag",
+   "bytes": 1815,
+   "sha256": "9095580d5fae4c07cc2ece4ef355a2d38bf6990ed85a04d027a067f9099ac0d7"
+  },
+  {
+   "file": "gaia-dr3-K03508.01.csv",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cpmra%2Cpmdec%2Cparallax%2Cruwe+from+gaiadr3.gaia_source+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C293.623570%2C42.129639%2C0.011111%29%29+order+by+phot_g_mean_mag",
+   "bytes": 3953,
+   "sha256": "676f4c1a65016dc8a955654607e1857034175e6bc29e480096b5ddb9ef9e99db"
+  },
+  {
+   "file": "koi-cumulative.csv",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+cumulative+where+kepoi_name+in+%28%27K02770.01%27%2C%27K03508.01%27%29&format=csv",
+   "bytes": 4550,
+   "sha256": "b64dbe2156831c6781864fe3de2082922b691d4cf3db35b303a26d364ed5a79c"
+  },
+  {
+   "file": "kplr006697817-2009166043257_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2009166043257_llc.fits",
+   "bytes": 192960,
+   "sha256": "30f768172949f0041916f28823885f23cf00b9d03e0688fc2c3b0ccfea4ed8b9"
+  },
+  {
+   "file": "kplr006697817-2009166043257_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2009166043257_lpd-targ.fits.gz",
+   "bytes": 625366,
+   "sha256": "56cd59ac54c7c2690f83aa1b8216473dc8f5e44f130703bd5e4287525dbb9cb2"
+  },
+  {
+   "file": "kplr006697817-2009259160929_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2009259160929_llc.fits",
+   "bytes": 466560,
+   "sha256": "5f1a8cfe5da3ccab08e598319c8f088cabba96682662451c27218324033035cf"
+  },
+  {
+   "file": "kplr006697817-2009259160929_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2009259160929_lpd-targ.fits.gz",
+   "bytes": 1695854,
+   "sha256": "1a55f4d33e9531b2f617542385ae8c466bc83cffe07d5e449c1fd9841393bd8d"
+  },
+  {
+   "file": "kplr006697817-2009350155506_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2009350155506_llc.fits",
+   "bytes": 466560,
+   "sha256": "7567b90f4da44df793d99c3a08882ce2b9ca6a74c303e247aeed9f977787f819"
+  },
+  {
+   "file": "kplr006697817-2009350155506_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2009350155506_lpd-targ.fits.gz",
+   "bytes": 1898463,
+   "sha256": "253ea14798684fe13048cc86a8c9b16ad2ea646215c2ae55d920623e53aeb5f6"
+  },
+  {
+   "file": "kplr006697817-2010078095331_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2010078095331_llc.fits",
+   "bytes": 469440,
+   "sha256": "12710f0dfe41be3830a93b6439eabdcaf8777ab930b935af2262fdd3854d4def"
+  },
+  {
+   "file": "kplr006697817-2010078095331_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2010078095331_lpd-targ.fits.gz",
+   "bytes": 2005723,
+   "sha256": "7594abf12849fa67d8c9b291357d4ab734a74a3bafcdfc762d3eab72025699de"
+  },
+  {
+   "file": "kplr006697817-2010174085026_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2010174085026_llc.fits",
+   "bytes": 492480,
+   "sha256": "4e112cc8e09a0c98117292587d4c3b8db50b5ab577e637fa679b28ae66eabdb2"
+  },
+  {
+   "file": "kplr006697817-2010174085026_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2010174085026_lpd-targ.fits.gz",
+   "bytes": 2154659,
+   "sha256": "8c2aad8c1983cf879a1321b59a63f8b9d77ddf5fe48ad932fa94627368b38a30"
+  },
+  {
+   "file": "kplr006697817-2010265121752_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2010265121752_llc.fits",
+   "bytes": 469440,
+   "sha256": "c1bbc9a13216ea18e4384b882150ec5155452fe388a11c07d3e982171de0b007"
+  },
+  {
+   "file": "kplr006697817-2010265121752_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2010265121752_lpd-targ.fits.gz",
+   "bytes": 1718923,
+   "sha256": "7c8a349c0b59077e54e1b74feb2ca0af7a8535aae62e6eff5acfa2f70e3f89c0"
+  },
+  {
+   "file": "kplr006697817-2010355172524_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2010355172524_llc.fits",
+   "bytes": 466560,
+   "sha256": "dc4c77cceed246510989d48ca9f429fbc981df3f0639c16738403800de89f7e9"
+  },
+  {
+   "file": "kplr006697817-2010355172524_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2010355172524_lpd-targ.fits.gz",
+   "bytes": 1923439,
+   "sha256": "d7dca9cbf08475f541ac68a14ddde15c39cfe3b0521c8b22c6de714e2460198c"
+  },
+  {
+   "file": "kplr006697817-2011073133259_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2011073133259_llc.fits",
+   "bytes": 357120,
+   "sha256": "8e72dba592b844e5b74fb63a9a4cf7c3a59e2270d607e69677bbccdf28c795f5"
+  },
+  {
+   "file": "kplr006697817-2011073133259_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2011073133259_lpd-targ.fits.gz",
+   "bytes": 1512080,
+   "sha256": "8a21c81bf0b6e03e30e0fcdc0c8b671644e0e76a59ebda1160522dde3e39bffe"
+  },
+  {
+   "file": "kplr006697817-2011177032512_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2011177032512_llc.fits",
+   "bytes": 506880,
+   "sha256": "ba5e6c0ec12c99de6d3cac3cc8776efbc2134cd4dd67d56b5d44883f3fcb9b68"
+  },
+  {
+   "file": "kplr006697817-2011177032512_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2011177032512_lpd-targ.fits.gz",
+   "bytes": 2217487,
+   "sha256": "dceb5537a83d2ba2dc4a07b4791c8a419bd4d668a0dca217ef6d3f5d4705f3b0"
+  },
+  {
+   "file": "kplr006697817-2011271113734_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2011271113734_llc.fits",
+   "bytes": 486720,
+   "sha256": "13b6ee3e8058288b58d5d8e1a5126afd90153878ddcd6bc1f79b61087753e6f1"
+  },
+  {
+   "file": "kplr006697817-2011271113734_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2011271113734_lpd-targ.fits.gz",
+   "bytes": 1785936,
+   "sha256": "91832d26d88de10c7ca6ddb08e22894ca3f8e39317699a93262160f584ac65f5"
+  },
+  {
+   "file": "kplr006697817-2012004120508_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2012004120508_llc.fits",
+   "bytes": 506880,
+   "sha256": "5edac8c74fe73fd932d88c5a119a81b910be11d4685936ac7075c48a71c1345e"
+  },
+  {
+   "file": "kplr006697817-2012004120508_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2012004120508_lpd-targ.fits.gz",
+   "bytes": 2049847,
+   "sha256": "ba9277a941d92510052412393fda4d2172781286cf6c9333088724465935218c"
+  },
+  {
+   "file": "kplr006697817-2012088054726_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2012088054726_llc.fits",
+   "bytes": 434880,
+   "sha256": "92f771ef6490c67744035124bc937d6daaf724e52fc1ee1fc2b248973dd88449"
+  },
+  {
+   "file": "kplr006697817-2012088054726_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2012088054726_lpd-targ.fits.gz",
+   "bytes": 1923104,
+   "sha256": "5a797af1cd982b98e0760156aaaaab9361f83e536f4083c7614648e0cb774aaa"
+  },
+  {
+   "file": "kplr006697817-2012179063303_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2012179063303_llc.fits",
+   "bytes": 472320,
+   "sha256": "541727543bdfa4327a0884e1328a2d68be3d5c2e6951265266a91c1856b0a7e0"
+  },
+  {
+   "file": "kplr006697817-2012179063303_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2012179063303_lpd-targ.fits.gz",
+   "bytes": 2058287,
+   "sha256": "0f60a7ae60e46ba872ab3c5fcf3dc1e79119510c1078d07c92d5ed20fee077c8"
+  },
+  {
+   "file": "kplr006697817-2012277125453_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2012277125453_llc.fits",
+   "bytes": 506880,
+   "sha256": "2d28e79488b06b86ad97d8d99a363a239ca0e23375252aed8225e6773deb5d06"
+  },
+  {
+   "file": "kplr006697817-2012277125453_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2012277125453_lpd-targ.fits.gz",
+   "bytes": 1755526,
+   "sha256": "83a4221ac38842ef7d471ef8303efadbdb4a25e1ad61038a48682cb6a98c329f"
+  },
+  {
+   "file": "kplr006697817-2013011073258_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2013011073258_llc.fits",
+   "bytes": 506880,
+   "sha256": "abec8ba7dac5ad9f80a472784f5415bee21f5b2236300c10b909db07d8c9c5a2"
+  },
+  {
+   "file": "kplr006697817-2013011073258_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2013011073258_lpd-targ.fits.gz",
+   "bytes": 2009543,
+   "sha256": "12debd02d0dfef0216b2638680f0af3d7ccc5d9a178da8d92ecc18576d5fac69"
+  },
+  {
+   "file": "kplr006697817-2013098041711_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2013098041711_llc.fits",
+   "bytes": 449280,
+   "sha256": "d237f3dc9732ea76b17dbcb63b2675c27eee43712c23a09507937d66d8a95db3"
+  },
+  {
+   "file": "kplr006697817-2013098041711_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2013098041711_lpd-targ.fits.gz",
+   "bytes": 1734157,
+   "sha256": "1485a5660636de01599201f332e84ad5e7bce61afc950f570c5043806d839396"
+  },
+  {
+   "file": "kplr006697817-2013131215648_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0066/006697817/kplr006697817-2013131215648_llc.fits",
+   "bytes": 187200,
+   "sha256": "4d4a488dc0806d60f799544c95e1faed5ac08ad74792be53c869dffe25df3f08"
+  },
+  {
+   "file": "kplr006697817-2013131215648_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0066/006697817/kplr006697817-2013131215648_lpd-targ.fits.gz",
+   "bytes": 499927,
+   "sha256": "978eb5e9b44dd8dea62cb10e41ac6ac68f96c2abcab5b12845e515f7da2c351f"
+  },
+  {
+   "file": "kplr010917043-2009166043257_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2009166043257_llc.fits",
+   "bytes": 192960,
+   "sha256": "8ad1f2798f12a1e61e27ce8f53556b6dbee403773ddfce8db44be18c8b79d503"
+  },
+  {
+   "file": "kplr010917043-2009166043257_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2009166043257_lpd-targ.fits.gz",
+   "bytes": 528269,
+   "sha256": "6dc9a6162ce67611b36bc25b6c96734e500044a457986a6f2cd4c6b87090a698"
+  },
+  {
+   "file": "kplr010917043-2009259160929_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2009259160929_llc.fits",
+   "bytes": 466560,
+   "sha256": "b2c4fcfb3696b8b4a192d1ef32a88cf19797ed4a3dc6bf0ecc1c02b9bdf9879d"
+  },
+  {
+   "file": "kplr010917043-2009259160929_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2009259160929_lpd-targ.fits.gz",
+   "bytes": 1626516,
+   "sha256": "5e5e50ea8aa52f341d9e19ddaa93130e869c2d75f83f8ad0b6b2ba1c36a3bf7b"
+  },
+  {
+   "file": "kplr010917043-2009350155506_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2009350155506_llc.fits",
+   "bytes": 466560,
+   "sha256": "616ef21d5442397d125110859c02ad22bcf6931b903ac346b6181d39a13ce852"
+  },
+  {
+   "file": "kplr010917043-2009350155506_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2009350155506_lpd-targ.fits.gz",
+   "bytes": 1677951,
+   "sha256": "f062a5e03b19b1640604c289bdd6d52c95fec70dce23889bfb138e55a5e872ef"
+  },
+  {
+   "file": "kplr010917043-2010078095331_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2010078095331_llc.fits",
+   "bytes": 469440,
+   "sha256": "a6dd833308b56001802d3d15c8d9ace714942e190724f78d040bfc752115baa1"
+  },
+  {
+   "file": "kplr010917043-2010078095331_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2010078095331_lpd-targ.fits.gz",
+   "bytes": 1881463,
+   "sha256": "e8e165ea6d659bc934bcba48881fa65c97ef00ed4ac98bf46367cddf45a74175"
+  },
+  {
+   "file": "kplr010917043-2010174085026_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2010174085026_llc.fits",
+   "bytes": 492480,
+   "sha256": "ecd550d551e8f5c75de9ea77e4f08558a5435bff96ad7964ed7466c0d30538c9"
+  },
+  {
+   "file": "kplr010917043-2010174085026_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2010174085026_lpd-targ.fits.gz",
+   "bytes": 1804393,
+   "sha256": "f4986ca38a4f9987189fb0e0cf66d99a51ea14c7203694489f44956fe7ac380e"
+  },
+  {
+   "file": "kplr010917043-2010265121752_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2010265121752_llc.fits",
+   "bytes": 469440,
+   "sha256": "edf29277abd97a3e10985c11783a5700610771b7b6f5963e7d59c6c99c029942"
+  },
+  {
+   "file": "kplr010917043-2010265121752_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2010265121752_lpd-targ.fits.gz",
+   "bytes": 1675955,
+   "sha256": "fa963067a67b0161327282f476c7f83e34661b65019950c1a96e68afcd16b143"
+  },
+  {
+   "file": "kplr010917043-2010355172524_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2010355172524_llc.fits",
+   "bytes": 466560,
+   "sha256": "aeec73f57cd0a36f03089c85473f388df5c814fddf993de86bb92e21bef26554"
+  },
+  {
+   "file": "kplr010917043-2010355172524_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2010355172524_lpd-targ.fits.gz",
+   "bytes": 1666270,
+   "sha256": "b6b3ec85723d80ee645d15a9d2583468b2b9f0594b3e2f429e30119ccf3dbfed"
+  },
+  {
+   "file": "kplr010917043-2011073133259_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2011073133259_llc.fits",
+   "bytes": 357120,
+   "sha256": "19f3f43b5be2eec0ec5e3ed966e97fdfc0254a2d722d665235c8d13dd3ad497b"
+  },
+  {
+   "file": "kplr010917043-2011073133259_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2011073133259_lpd-targ.fits.gz",
+   "bytes": 1415289,
+   "sha256": "b07f8dfce7ce2baa9dd574bf2748df75b1952912b7172f19cd2078fa90f4560e"
+  },
+  {
+   "file": "kplr010917043-2011177032512_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2011177032512_llc.fits",
+   "bytes": 506880,
+   "sha256": "bfc3eb2032af4b08a546019f06f0d72297f52911b29561a3b06b0cf021adfa1e"
+  },
+  {
+   "file": "kplr010917043-2011177032512_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2011177032512_lpd-targ.fits.gz",
+   "bytes": 1868376,
+   "sha256": "d01fa8171a451fdfc1bedc9809b1b87e638906a3fc8bf52ed9ccca9415ade375"
+  },
+  {
+   "file": "kplr010917043-2011271113734_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2011271113734_llc.fits",
+   "bytes": 486720,
+   "sha256": "6d52f1614e679ae60d1598b8e2229bcc7f9c22cfbcb32987fc17fcd47f32336a"
+  },
+  {
+   "file": "kplr010917043-2011271113734_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2011271113734_lpd-targ.fits.gz",
+   "bytes": 1744218,
+   "sha256": "dc7b937abf7b725f5af797a6b27a13894f984bdd393d191f5eca43cdfb394f33"
+  },
+  {
+   "file": "kplr010917043-2012004120508_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2012004120508_llc.fits",
+   "bytes": 506880,
+   "sha256": "caa69391f6f2096a4ea2bf503ccb2676cfc1e5ef1037d024a1ab8638255ffef1"
+  },
+  {
+   "file": "kplr010917043-2012004120508_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2012004120508_lpd-targ.fits.gz",
+   "bytes": 1777679,
+   "sha256": "273019bd4d9417d9cb2e4905c41f0d644d1d5a3ada1473d7ce5d011a3e72c03a"
+  },
+  {
+   "file": "kplr010917043-2012088054726_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2012088054726_llc.fits",
+   "bytes": 434880,
+   "sha256": "7503a6133e65bf55d296b89b4b2baa087ea30817916ecbd12fd81eb5673e46a8"
+  },
+  {
+   "file": "kplr010917043-2012088054726_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2012088054726_lpd-targ.fits.gz",
+   "bytes": 1789758,
+   "sha256": "0e15c5e0a72ffab15aa88d50f9be9d27e0bddfcd2b44efbf5e0b552972924700"
+  },
+  {
+   "file": "kplr010917043-2012179063303_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2012179063303_llc.fits",
+   "bytes": 472320,
+   "sha256": "ac9215d1ffeb9a1c631cb2d0d74e277c4fc283dd9e43ed128b0b5cc12e701db4"
+  },
+  {
+   "file": "kplr010917043-2012179063303_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2012179063303_lpd-targ.fits.gz",
+   "bytes": 1718303,
+   "sha256": "54f6122f3fa0dd137cf5f596e60fd95ed166ade509ddc25233b1f339a2b52a03"
+  },
+  {
+   "file": "kplr010917043-2012277125453_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2012277125453_llc.fits",
+   "bytes": 506880,
+   "sha256": "b0beb3d623ccf463c0c650bc2ce6b0d65bc0ae772bb4fffebdd7e7713b906b25"
+  },
+  {
+   "file": "kplr010917043-2012277125453_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2012277125453_lpd-targ.fits.gz",
+   "bytes": 1713636,
+   "sha256": "558e8695595a0f8078528e28e97d8d11d1058e791a94d12ba12adfcf16d62760"
+  },
+  {
+   "file": "kplr010917043-2013011073258_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2013011073258_llc.fits",
+   "bytes": 506880,
+   "sha256": "adaf381bbb513375c012f66670e4de5af6a6b81a6795b9fcec7a8eac6bf975e1"
+  },
+  {
+   "file": "kplr010917043-2013011073258_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2013011073258_lpd-targ.fits.gz",
+   "bytes": 1741795,
+   "sha256": "02f77333ac4d3bd08faa43b692607cc410426efa6daccbe4f543268f397283f4"
+  },
+  {
+   "file": "kplr010917043-2013098041711_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2013098041711_llc.fits",
+   "bytes": 449280,
+   "sha256": "3783322d835338c6bfdf3e3ed669930803f55ec19d98b9546bd1e278d2b3f1d4"
+  },
+  {
+   "file": "kplr010917043-2013098041711_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2013098041711_lpd-targ.fits.gz",
+   "bytes": 1619592,
+   "sha256": "b4ba125ad00768c21f3e99e5ecd15c2918f62d026470ae490ff3af4720117c2e"
+  },
+  {
+   "file": "kplr010917043-2013131215648_llc.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/lightcurves/0109/010917043/kplr010917043-2013131215648_llc.fits",
+   "bytes": 187200,
+   "sha256": "60e82fedfc9b2a9a89262096a74888ff50fac77ff231dbd418148e8048a0a9be"
+  },
+  {
+   "file": "kplr010917043-2013131215648_lpd-targ.fits.gz",
+   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0109/010917043/kplr010917043-2013131215648_lpd-targ.fits.gz",
+   "bytes": 425232,
+   "sha256": "8458a6e9714988c025732cbe502cbaa06c1ea75b54a3201fd04c6bd814ecab7c"
+  },
+  {
+   "file": "kplr07.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr07.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "ba12698848ee0c27b723bc7b1f7177a20b2ebb846196e2fdbe2973bdc8a3d718"
+  },
+  {
+   "file": "kplr08.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr08.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "12f22002251140b874a5cf8da8baaa68d0dc5ac49c71fc713fe9e1352c000725"
+  },
+  {
+   "file": "kplr09.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr09.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "6d2dd7337687c0eb2aa7d0f41a511e6113d82349c1e5cf46b280cef36fd43543"
+  },
+  {
+   "file": "kplr12.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr12.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "0c408d4fb61c1fc4d4532fa72dbccf66329a74d5885c6664e1c50c14b39d550f"
+  },
+  {
+   "file": "kplr14.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr14.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "67c7f857214ed9d8feb99bd62889296d0681e3e5f1a8ff7cdff81412b9c03295"
+  },
+  {
+   "file": "kplr17.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr17.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "7ab5c948bc508b9af855f9cb5d8cef39323e997aa38b541aa15c7cb2c6affac8"
+  },
+  {
+   "file": "kplr18.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr18.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "f880e09a98e8ee1b74ad0624a61f7fbbc73761dff46d1ca76041d550b4ca8112"
+  },
+  {
+   "file": "kplr19.3_2011265_prf.fits",
+   "url": "https://archive.stsci.edu/pub/kepler/fpc/prf/kplr19.3_2011265_prf.fits",
+   "bytes": 6079680,
+   "sha256": "6fda44d61fd9f72b22c27ffab4968895ffd60b1a27c10a249fca2bad70f05b02"
+  }
+ ]
+}

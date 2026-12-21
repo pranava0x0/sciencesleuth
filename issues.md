@@ -131,3 +131,10 @@ Open items:
 - `public_name` hides supplier names with no company word. It also hides some organisations (for example names made only of ordinary words). That errs toward not printing a person's name.
 - Sources seen only as search summaries are listed on the page as not relied on. Justice Department pages block automated reading; cases that rest on them are left out of the case table.
 - Not possible from public files: supplier-to-employee matching, shared addresses or bank accounts, bid screens, invoice-level duplicates. A records request for bid tabulations and the vendor master file would be needed.
+
+## Two more Kepler candidates (20 Dec 2026)
+
+- The phase scan is coarse (49 phases against 2,001 on the K07833.01 page), so the secondary-eclipse limit is only indicative.
+- The verdict thresholds were fixed after the first pixel-fit run, not before. The page says so.
+- K02770.01's offset is 2.6 standard errors by bootstrap or 2.9 by the chi-squared rise: a marginal pass.
+- K03508.01 is unresolved. NASA's out-of-transit offset is 4.7 standard errors with 1 of 3 difference images usable; ours is 1.7 with 7 quarters. A 16th-magnitude neighbor at 4.9 arcseconds is in the aperture in 3 of 7 quarters. The meaning assumed for two archive centroid columns was inferred from report labels, not confirmed.
