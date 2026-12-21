@@ -21,11 +21,19 @@ jobs:
           git checkout --detach FETCH_HEAD
       - name: Run offline failure-path regressions
         run: python3 scripts/test_review_regressions.py -v
-      - name: Run existing detector and vendor checks
+      - name: Run all standard-library test scripts
         run: |
-          python3 scripts/test_detectors.py
-          python3 scripts/test_dc_vendor_profiles.py
-          python3 scripts/test_site_privacy.py
+          result=0
+          for test in scripts/test*.py; do
+            case "$test" in
+              scripts/test_cases.py|scripts/test_kepler.py|scripts/test_roman.py)
+                echo "Not run here: $test requires the separate scientific Python environment."
+                continue
+                ;;
+            esac
+            python3 "$test" || result=1
+          done
+          exit "$result"
       - name: Check compiled Python
         run: python3 -m compileall -q scripts
 
