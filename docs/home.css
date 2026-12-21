@@ -35,8 +35,8 @@ main#latest{display:block}
   .directory.wide>summary::-webkit-details-marker{display:none}
 }
 @media(max-width:700px){
-  .category-filters{gap:18px;margin-top:16px;flex-wrap:nowrap}
-  .category-filters button{font-size:20px;min-height:48px;padding:8px 0 10px}
+  .category-filters{gap:12px;margin-top:16px;flex-wrap:nowrap}
+  .category-filters button{font-size:clamp(14px,4.5vw,20px);min-height:48px;padding:8px 0 10px}
   .category-filters button[data-category=all]{font-size:13px}
   .home-intro{font-size:14px;line-height:1.6;margin:18px 0 20px}
   .directory{margin-bottom:4px}
