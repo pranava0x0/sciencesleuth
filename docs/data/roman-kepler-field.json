@@ -2188,6 +2188,36 @@
   },
   "interpretation": "A single-exposure peak that is measurable but absent in the other exposure is counted as spurious (cosmic ray, residual, noise). Confirmed peaks around comparison stars are mostly real faint field stars: Roman reaches far below Gaia here, so a confirmed source near the target is not by itself a bound companion."
  },
+ "prior_work": {
+  "searched": "2026-12-20, arXiv export API (https://export.arxiv.org/api/query), sorted by submission date",
+  "queries": [
+   "all:Roman AND all:commissioning",
+   "abs:Roman AND abs:Kepler",
+   "abs:Roman AND abs:astrometry AND abs:Gaia",
+   "abs:Roman AND abs:\"planet host\"",
+   "abs:Roman AND abs:WFI AND abs:PSF",
+   "all:Roman AND all:\"first images\"",
+   "abs:Roman AND abs:\"eclipsing binar\""
+  ],
+  "relevant": [
+   {
+    "arxiv": "2612.19240",
+    "title": "The Roman GBTDS Commissioning Catalog",
+    "note": "PSF model across the focal plane, bulge fields; not the Kepler field"
+   },
+   {
+    "arxiv": "2612.25358",
+    "title": "Weak Lensing with the Nancy Grace Roman Space Telescope: Abell 3128",
+    "note": "PSF residuals in F158"
+   },
+   {
+    "arxiv": "2612.13605",
+    "title": "Pixel Clarity",
+    "note": "image viewer"
+   }
+  ],
+  "finding": "No paper found that uses program 1087, the Kepler field, KOI host imaging or Roman-Gaia astrometry of these tiles. Absence from arXiv does not rule out unpublished work."
+ },
  "target_sources_within_4arcsec": {
   "rule": "S/N >= 5 in both exposures within 0.15 arcsec at the same sky offset",
   "confirmed": [
@@ -2207,7 +2237,39 @@
      8.36,
      8.57
     ],
-    "comparison_stars_with_peak_within_0.15arcsec_of_same_offset": 0
+    "comparison_stars_with_peak_within_0.15arcsec_of_same_offset": 0,
+    "l1_l2_check": [
+     {
+      "exposure": "r0108702036001001010_0001_wfi05_f146",
+      "pixel": [
+       1746.7,
+       3691.9
+      ],
+      "dq_or_3x3": 0,
+      "ramp_increments_DN": [
+       102.0,
+       118.0,
+       156.0,
+       143.0
+      ],
+      "max_over_median_increment": 1.2
+     },
+     {
+      "exposure": "r0108702036001001010_0002_wfi05_f146",
+      "pixel": [
+       3293.3,
+       2096.2
+      ],
+      "dq_or_3x3": 0,
+      "ramp_increments_DN": [
+       173.0,
+       -10.0,
+       157.0,
+       105.0
+      ],
+      "max_over_median_increment": 1.32
+     }
+    ]
    },
    {
     "sep_arcsec": 3.147,
@@ -2225,7 +2287,39 @@
      9.4,
      9.68
     ],
-    "comparison_stars_with_peak_within_0.15arcsec_of_same_offset": 0
+    "comparison_stars_with_peak_within_0.15arcsec_of_same_offset": 0,
+    "l1_l2_check": [
+     {
+      "exposure": "r0108702036001001010_0001_wfi05_f146",
+      "pixel": [
+       1719.7,
+       3683.3
+      ],
+      "dq_or_3x3": 0,
+      "ramp_increments_DN": [
+       78.0,
+       161.0,
+       52.0,
+       88.0
+      ],
+      "max_over_median_increment": 1.94
+     },
+     {
+      "exposure": "r0108702036001001010_0002_wfi05_f146",
+      "pixel": [
+       3266.3,
+       2087.7
+      ],
+      "dq_or_3x3": 4096,
+      "ramp_increments_DN": [
+       88.0,
+       121.0,
+       87.0,
+       70.0
+      ],
+      "max_over_median_increment": 1.38
+     }
+    ]
    },
    {
     "sep_arcsec": 3.954,
@@ -2243,7 +2337,39 @@
      9.58,
      null
     ],
-    "comparison_stars_with_peak_within_0.15arcsec_of_same_offset": 0
+    "comparison_stars_with_peak_within_0.15arcsec_of_same_offset": 0,
+    "l1_l2_check": [
+     {
+      "exposure": "r0108702036001001010_0001_wfi05_f146",
+      "pixel": [
+       1718.0,
+       3652.0
+      ],
+      "dq_or_3x3": 0,
+      "ramp_increments_DN": [
+       110.0,
+       37.0,
+       107.0,
+       30.0
+      ],
+      "max_over_median_increment": 1.53
+     },
+     {
+      "exposure": "r0108702036001001010_0002_wfi05_f146",
+      "pixel": [
+       3264.7,
+       2056.1
+      ],
+      "dq_or_3x3": 0,
+      "ramp_increments_DN": [
+       127.0,
+       39.0,
+       90.0,
+       65.0
+      ],
+      "max_over_median_increment": 1.64
+     }
+    ]
    }
   ],
   "spurious_single_exposure": {
