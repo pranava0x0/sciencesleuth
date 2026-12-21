@@ -1,0 +1,21 @@
+{
+  "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+  "request": {
+    "PONumber": "PO742898"
+  },
+  "retrieved_utc": "2026-12-21T19:56:35.328059+00:00",
+  "source_sha256": "d4563b5bade57339adeab6111658320b166f442a7cdaca81f8a36e4aca1d3bfc",
+  "rows": [
+    {
+      "AgencyName": "FEMS",
+      "PONumber": "PO742898",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$100,000.00",
+      "PaymentDate": "8/11/2026",
+      "VoucherNumber": "VOP90409",
+      "ContractNumber": "C14711-V2"
+    }
+  ],
+  "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+}

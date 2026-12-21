@@ -51,11 +51,16 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 ## Readability and stronger results
 - [ ] Find itemized invoices and receiving evidence for PO726151, including the two matching vouchers. Check the contract administrator's file, daily shipping records and annual inventory, not payment arithmetic.
 - [x] Replace repeated article dropdowns with visible evidence, short answers and useful exploration controls; fix text-only rows and narrative tables.
-- [x] Select science and document work with a concrete observable outcome and accessible input, distinguishing published discoveries from this site's tests.
+- [x] Audit every investigation's contribution and remove summaries of other teams' discoveries from the highlights.
 - [x] PPP: moved out of the homepage and active menu into the backlog. Keep existing work for reference; do not feature or extend without a distinct question and borrower-level records.
 
 
-### Next independent experiments
-- [ ] Reproduce CWISE J1249+3621 motion from dated sky images and test escape classification against distance and Galactic potential uncertainty. The published discovery is not this site's result.
-- [ ] Vesuvius: run a small held-out ink/blank-region test with published scan data and independent transcription. The external recovery example is documented; no local decipherment is claimed.
-- [ ] Methane: obtain usable observations before and after a documented repair, with coverage and wind information. Do not treat missing detections as proof of repair.
+
+## Original investigations: completed work and remaining evidence
+- [x] Run a fresh two-year order screen, then trace the five FEMS hardware orders to distinct vouchers and related contracts. The linked scopes and authority remain unresolved.
+- [x] Search uncatalogued TESS targets in normal science sector 107, saving original FITS and all selected maxima. This is an executed search, not a planet discovery.
+- [x] Run additional oxygen-run and document-join sensitivity tests; retain the failed confidence test and all predictions.
+- [x] Review all 44 examples for what was already known, what we calculated and what remains unproven.
+- [ ] Obtain the hardware invoices, receiving reports, signed BPA-PS-26-0029 and C14711-V2 agreement; determine whether each order covers a separate authorized requirement.
+- [ ] Establish a new planet through independent observations and false-positive checks. Catalog absence and a periodogram maximum do not meet this requirement.
+- [ ] Recover previously unread document content from a suitable scan; the existing shred benchmark tests do not accomplish that.

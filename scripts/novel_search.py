@@ -46,7 +46,7 @@ def planet():
     from astropy.timeseries import BoxLeastSquares
     from scipy.ndimage import median_filter
     # MAST's public AWS mirror avoids the timed-out CAOM inventory services.
-    # Inspect the latest sector, in numeric TIC order, before seeing transit scores.
+    # Inspect the latest sector, in lexicographic TIC order, before seeing transit scores.
     import xml.etree.ElementTree as ET
     ns={'s':'http://s3.amazonaws.com/doc/2006-03-01/'}
     url='https://stpubdata.s3.amazonaws.com/?'+urllib.parse.urlencode(
@@ -140,7 +140,7 @@ def planet():
         emit('planet-empty.json',dict(excluded=rejected,errors=errors))
         raise RuntimeError('No eligible light curves searched; no planet result')
     ranked=sorted(results,key=lambda x:x['formal_snr'],reverse=True)
-    emit('planet-search.json',dict(selection=dict(inventory='First 1000 object keys in science sector 107 (DRN 145); numerical TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
+    emit('planet-search.json',dict(selection=dict(inventory='First 1000 object keys in science sector 107 (DRN 145); lexicographic TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
         searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
         caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
 from dc_dates import order_day

@@ -1,5 +1,5 @@
 {
-  "title": "Five FEMS hardware orders paid at exactly $100,000",
+  "title": "Five hardware orders, five $100,000 vouchers",
   "classification": "New linked-record lead; not an established improper purchase",
   "retrieved": "2026-12-21",
   "order_source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER%20IN%20('PO743068'%2C'PO743070'%2C'PO743072'%2C'PO742898'%2C'PO742901')&outFields=PONUMBER%2CPOTOTAL%2CORDEREDDATE%2CPOTITLE%2CCONTRACTNUMBER%2CREQUISTIONNUMBER%2CAGENCY_ACRONYM%2CSTATUS&returnGeometry=false",
@@ -24,7 +24,7 @@
         "request": {
           "PONumber": "PO742898"
         },
-        "retrieved_utc": "2026-12-21T19:41:14.203441+00:00",
+        "retrieved_utc": "2026-12-21T19:56:35.328059+00:00",
         "source_sha256": "d4563b5bade57339adeab6111658320b166f442a7cdaca81f8a36e4aca1d3bfc",
         "rows": [
           {
@@ -59,7 +59,7 @@
         "request": {
           "PONumber": "PO742901"
         },
-        "retrieved_utc": "2026-12-21T19:41:15.120422+00:00",
+        "retrieved_utc": "2026-12-21T19:56:36.357068+00:00",
         "source_sha256": "29151b2dd5069d4ef2cbd2e747372b4dd1f29b77c199e42593ac4278d1de6cc3",
         "rows": [
           {
@@ -94,7 +94,7 @@
         "request": {
           "PONumber": "PO743068"
         },
-        "retrieved_utc": "2026-12-21T19:41:10.706453+00:00",
+        "retrieved_utc": "2026-12-21T19:56:31.583319+00:00",
         "source_sha256": "4c733bca7c6bcad3f669a8e7357fc33e72d3dae4f2ae44809ba48a83ee265060",
         "rows": [
           {
@@ -129,7 +129,7 @@
         "request": {
           "PONumber": "PO743070"
         },
-        "retrieved_utc": "2026-12-21T19:41:11.971742+00:00",
+        "retrieved_utc": "2026-12-21T19:56:32.861679+00:00",
         "source_sha256": "c3c8954ffc83498bb847f16ebd08610e5304da77de22766d6b4805f519cdff94",
         "rows": [
           {
@@ -164,7 +164,7 @@
         "request": {
           "PONumber": "PO743072"
         },
-        "retrieved_utc": "2026-12-21T19:41:12.831433+00:00",
+        "retrieved_utc": "2026-12-21T19:56:34.086500+00:00",
         "source_sha256": "62b861e8b7449c68b2b38eaa1b3365dac037cb27b3c5cc99cddbbcb58207e743",
         "rows": [
           {
@@ -185,14 +185,22 @@
   "contract_search": [
     {
       "number": "BPA-PS-26-0029",
+      "returned_count": 0,
+      "rows": []
+    },
+    {
+      "number": "C14711-V2",
+      "returned_count": 0,
       "rows": []
     },
     {
       "number": "C14711",
+      "returned_count": 0,
       "rows": []
     },
     {
       "number": "CW110259",
+      "returned_count": 2,
       "rows": [
         {
           "id": "Q1cxMTAyNTnCpk9wdGlvbiAx",
@@ -232,6 +240,7 @@
     },
     {
       "number": "CW106236",
+      "returned_count": 4,
       "rows": [
         {
           "id": "Q1cxMDYyMzbCpk9wdGlvbiAz",
@@ -310,7 +319,7 @@
     "finding": "The price-reasonableness document reports five vendors invited and two bids for the 2023 hardware award.",
     "limits": "This does not establish the route or authority for the 2026 orders."
   },
-  "archive": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50883040466/artifacts/17473782234",
+  "archive": "https://github.com/pranava0x0/sciencesleuth/tree/codex/one-menu-linked-purchases/data/evidence/dc-hardware-orders",
   "novelty": {
     "scope": "Own linkage of orders and vouchers. No claim of worldwide first discovery.",
     "searched_queries": [
@@ -332,5 +341,6 @@
     "duplicate_policy": "Latest version per base PO; named agency preferred only when substantive fields agree; conflicts excluded",
     "kept_orders": 28336,
     "same_title_groups_found": 6
-  }
+  },
+  "source_capture_run": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50885854459"
 }
