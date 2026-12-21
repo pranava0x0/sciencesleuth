@@ -43,7 +43,7 @@ def planet():
     tois=tap('toi.json','select tid,toi,pl_orbper from toi')
     confirmed=tap('confirmed.json','select distinct tic_id,pl_name,pl_orbper from pscomppars')
     excluded={str(int(float(x['tid']))) for x in tois if x.get('tid') is not None}
-    excluded.update(re.sub(r'^TIC\\s*','',str(x.get('tic_id') or '')).strip() for x in confirmed)
+    excluded.update(re.sub(r'^TIC\s*','',str(x.get('tic_id') or '')).strip() for x in confirmed)
     usable=[r for r in obs.get('data',[]) if str(r.get('target_name','')).isdigit() and r.get('dataURL') and str(r['target_name']) not in excluded]
     latest={}
     for r in sorted(usable,key=lambda x:float(x.get('t_min') or 0),reverse=True):
@@ -112,7 +112,7 @@ def planet():
 def spending():
     from collections import defaultdict
     base='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?'
-    where="FISCALYEAR = '2026'"
+    where="FISCALYEAR IN ('2025','2026')"
     fields='OBJECT_ID,PONUMBER,STATUS,CONTRACTNUMBER,SUPPLIER,POTOTAL,FISCALYEAR,AGENCY_ACRONYM,ORDEREDDATE,POTITLE,REQUISTIONNUMBER'
     def query(name,**kw):
         url=base+urllib.parse.urlencode(dict(f='json',where=where,returnGeometry='false',**kw))
@@ -149,9 +149,31 @@ def spending():
                 findings.append(dict(agency=key[0],supplier=key[1],requisition=key[2],orders=len(rs),total=round(sum(amounts),2),screen_amount=limit,
                     dates=sorted(set(dates)),rows=rs))
                 break
+    titlegroups=defaultdict(list)
+    for r in clean:
+        title=' '.join(str(r.get('POTITLE') or '').upper().split())
+        if len(title)<15 or known.search(str(r.get('SUPPLIER'))):continue
+        titlegroups[(r.get('AGENCY_ACRONYM'),r.get('SUPPLIER'),title)].append(r)
+    related=[]
+    for key,rs in titlegroups.items():
+        ordered=sorted(rs,key=lambda r:r.get('ORDEREDDATE') or 0)
+        clusters=[]
+        for r in ordered:
+            if not r.get('ORDEREDDATE'):continue
+            if clusters and r['ORDEREDDATE']-clusters[-1][0]['ORDEREDDATE']<=7*86400000:clusters[-1].append(r)
+            else:clusters.append([r])
+        for group in clusters:
+            if len(group)<2:continue
+            amounts=[float(r['POTOTAL']) for r in group]
+            for limit in [10000,100000,1000000]:
+                if max(amounts)<=limit and sum(amounts)>limit and sum(a>=.9*limit for a in amounts)>=2:
+                    related.append(dict(agency=key[0],supplier=key[1],title=key[2],orders=len(group),
+                        total=round(sum(amounts),2),screen_amount=limit,rows=group))
+                    break
+    related.sort(key=lambda x:(-x['orders'],-x['total']))
     findings.sort(key=lambda x:(-x['orders'],-x['total']))
     emit('spending-search.json',dict(source=base,where=where,source_rows=expected,distinct_pos=len(unique),conflicting_pos=sorted(blocked),
-        kept_orders=len(clean),groups_screened=len(groups),matching_groups=len(findings),leads=findings[:20],
+        kept_orders=len(clean),groups_screened=len(groups),matching_groups=len(findings),leads=findings[:20],same_title_seven_day_groups=related[:20],same_title_groups_found=len(related),
         caveat='A shared requisition is stronger linkage than matching amounts. It does not prove the spending route, same requirement, missing approval or improper payment. Excluded named examples already discussed on the site.'))
 if __name__=='__main__':
     {'planet':planet,'spending':spending}[sys.argv[1]]()
