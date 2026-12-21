@@ -138,3 +138,7 @@ An interrupted time series from public data only. The outcome is the share of Ju
 ## Two more Kepler candidates (kepler-two-more)
 
 `scripts/kepler_two_more.py --freeze` (NumPy, SciPy, Astropy) reads cached MAST files and runs the unchanged `kepler_pixels.py` and `kepler_results.py` code with only the period, epoch, duration and folder replaced for each target. It stores per-quarter pixel images, light-curve windows around the transits and at half an orbit, and the position, bootstrap and Gaia-neighbor fit results as compact JSON. The default mode (standard library only) refits the light curves, checks them against the original NumPy results frozen alongside, applies fixed verdict rules and rebuilds the JSON, two charts and the page.
+
+## Vanished-star candidates on independent plates (vanished-stars)
+
+For each published position the script re-measures the Palomar red and blue Digitized Sky Survey cutouts, using a median and median-absolute-deviation background and a 3x3 smoothed peak of at least 5 sigma within 6 arcseconds. It matches Gaia DR3 at the plate position and with proper motion moved back to the plate date, and Pan-STARRS DR2 within 5 arcseconds. It lists Harvard DASCH exposures within three years of the Palomar plate and calls a plate deep enough when its limit is at least 0.5 magnitude fainter than the candidate, measures up to three such plates the same way, and checks whether similar-brightness Gaia stars are recovered in each stamp. Freezing needs NumPy and Astropy; the rebuild is standard library only.
