@@ -13,7 +13,7 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
-from detectors.contracts import public_name
+from detectors.contracts import no_phone, public_name
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'data/evidence/dc-contract-list/orders-by-contract.json'
@@ -45,12 +45,12 @@ def main():
         kept += 1
         name = ' '.join((a['SUPPLIER'] or '').split())
         name = public_name(name, masked.setdefault(name, len(masked) + 1))
-        g = groups[(' '.join((a['CONTRACTNUMBER'] or '').split()), a['FISCALYEAR'], name, (a['AGENCY_ACRONYM'] or '').strip())]
+        g = groups[(no_phone(a['CONTRACTNUMBER']), a['FISCALYEAR'], name, (a['AGENCY_ACRONYM'] or '').strip())]
         g[0] += 1
         g[1] += a['POTOTAL']
     rows = sorted([[c, fy, s, ag, n, round(t, 2)] for (c, fy, s, ag), (n, t) in groups.items()])
     body = {'source': LAYER, 'where': WHERE, 'retrieved': date.today().isoformat(), 'capture': 'Fetched by scripts/dc_orders_by_contract_fetch.py.',
-            'rule': 'One row per order number; cancelled and zero-amount orders left out; grouped by contract number as typed, fiscal year, supplier and agency. Supplier names with no company word are replaced by numbered placeholders.',
+            'rule': 'One row per order number; cancelled and zero-amount orders left out; grouped by contract number as typed, fiscal year, supplier and agency. Supplier names with no company word are replaced by numbered placeholders, and phone numbers typed in the contract field are removed.',
             'order_numbers': len(best), 'orders_kept': kept, 'fields': ['contract', 'fiscal_year', 'supplier', 'agency', 'orders', 'total'], 'rows': rows}
     OUT.write_text(json.dumps(body, separators=(',', ':')).replace('],[', '],\n[') + '\n')
     print(len(best), 'order numbers,', kept, 'kept,', len(rows), 'groups')
