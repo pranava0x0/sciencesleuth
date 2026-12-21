@@ -24,3 +24,8 @@
 - [x] Test DC purchase splitting below competition thresholds; verify any personal connections independently.
 
 Implementation choice: use original tabular/image archives and publish computed results with downloadable evidence. A literature-only recap would not answer this request; automated anomaly scores alone cannot establish fraud. Each page leads with measured results and figures, with methods collapsed. Numerical checks must reproduce source rows and distinguish known cases, newly measured patterns, and unresolved explanations.
+
+## Navigation and investigation priorities (21 December 2026)
+- [ ] Consolidate navigation into one subject menu with submenus; retain access to every investigation.
+- [ ] Lead highlights with documented findings and specific unresolved conduct, keeping inconclusive screens available below them.
+- [ ] Test linked purchases rather than treating threshold clustering as evidence of evasion; show identifiers, combined amounts, ordinary explanations and missing documents.

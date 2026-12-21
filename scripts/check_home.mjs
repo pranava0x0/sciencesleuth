@@ -57,23 +57,34 @@ try {
     await call('Page.navigate',{url:origin+'/'});
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
     const count=await evaluate("document.querySelectorAll('#cases>article').length");
-    assert.equal(count,15); // DOM before screenshots.
+    assert.equal(count,11);
+    assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
+    assert.equal(await evaluate("document.querySelectorAll('.category-filters,#directory').length"),0);
     for(const category of ['spending','science','documents','all']){
-      await evaluate("document.querySelector('[data-category=\""+category+"\"]').click()");
-      const state=await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article')].filter(x=>getComputedStyle(x).display!=='none').map(x=>x.dataset.category),pressed:document.querySelector('.category-filters [aria-pressed=true]').dataset.category})");
-      const data=JSON.parse(state);
+      await evaluate("document.querySelector('.site-menu').open=true");
+      if(category!=='all') await evaluate("document.querySelector('[data-subject=\""+category+"\"]').open=true");
+      await evaluate("document.querySelector('.site-menu a[data-category=\""+category+"\"]').click()");
+      const data=JSON.parse(await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article,#other-investigations article')].filter(x=>!x.hidden).map(x=>x.dataset.category),current:document.querySelector('.site-menu a[aria-current=page]').dataset.category,otherOpen:document.querySelector('#other-investigations').open})"));
       assert.equal(data.width,width);assert.ok(data.scroll<=width+1,JSON.stringify(data));
-      assert.equal(data.pressed,category);assert.ok(data.shown.length>0);
+      assert.equal(data.current,category);assert.ok(data.shown.length>0);
       if(category!=='all')assert.ok(data.shown.every(x=>x===category));
+      if(category==='documents')assert.equal(data.otherOpen,true);
     }
-    const layout=await evaluate("JSON.stringify({tabs:document.querySelector('.category-filters').getBoundingClientRect().top,intro:document.querySelector('.home-intro').getBoundingClientRect().top,labels:[...document.querySelectorAll('.card-category')].map(x=>x.textContent),clamp:getComputedStyle(document.querySelector('.story>p:last-child')).webkitLineClamp})");
-    const data=JSON.parse(layout);assert.ok(data.tabs<data.intro);assert.ok(data.labels.every(x=>!x.includes('·')));
-    assert.ok(!['1','2'].includes(data.clamp));
-    // Clipped filters do not widen the page, so check their edges directly.
-    assert.ok(await evaluate("[...document.querySelectorAll('.category-filters button')].every(b=>b.getBoundingClientRect().right<=innerWidth)"),'filter off screen at '+width);
-    await evaluate("document.querySelector('.category-filters button').focus()");
+    for(const category of ['spending','science','documents']){
+      await evaluate("document.querySelector('.site-menu').open=true;document.querySelector('[data-subject=\""+category+"\"]>summary').click()");
+      const bounds=await evaluate("(()=>{const r=document.querySelector('[data-subject=\""+category+"\"] .submenu').getBoundingClientRect();return {left:r.left,right:r.right}})()");
+      assert.ok(bounds.left>=0&&bounds.right<=width+1,JSON.stringify(bounds));
+      await call('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape'});
+      await call('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape'});
+      assert.equal(await evaluate("document.querySelector('[data-subject=\""+category+"\"]').open"),false);
+    }
+    if(width<1000)await evaluate("document.querySelector('.site-menu').open=false");
+    const labels=await evaluate("[...document.querySelectorAll('.card-category')].map(x=>x.textContent)");
+    assert.ok(labels.every(x=>!x.includes('·')));
+    assert.ok(!['1','2'].includes(await evaluate("getComputedStyle(document.querySelector('.story>p:last-child')).webkitLineClamp")));
+    await evaluate("document.querySelector('.site-menu').open=true;document.querySelector('.site-menu a').focus()");
     assert.notEqual(await evaluate("getComputedStyle(document.activeElement).outlineStyle"),'none');
-    await evaluate("document.activeElement.blur()");
+    await evaluate("document.activeElement.blur();if(innerWidth<1000)document.querySelector('.site-menu').open=false");
     await evaluate("Promise.all([...document.images].filter(x=>!x.loading||x.getBoundingClientRect().top<innerHeight).map(x=>x.complete?Promise.resolve():new Promise(r=>{x.onload=r;x.onerror=r})))");
     console.log('BROWSER '+JSON.stringify({width,height,cards:count,filters:'passed',overflow:0}));
     if(width===375||width===1280){

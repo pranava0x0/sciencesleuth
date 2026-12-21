@@ -3,6 +3,7 @@
 Usage: python3 scripts/site_index.py [--check]
 """
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -41,13 +42,19 @@ def block():
         title, cat = describe(path)
         i = next(i for i, g in enumerate(GROUPS) if g[2](path.stem, cat))
         groups[i].append((FIRST.get(path.stem, 9), title.lower(), path.name, title))
-    out = [f'<details class="directory" id="directory"><summary>All {len(pages())} pages</summary>']
+    out = ['<nav aria-label="Main menu"><a href="./" data-category="all">All investigations</a>']
+    for category, label in [('spending', 'Spending'), ('science', 'Science'), ('documents', 'Documents')]:
+        out.append(f'<details class="subject-menu" data-subject="{category}"><summary>{label}</summary><div class="submenu"><a href="./?category={category}" data-category="{category}">{label} highlights</a>')
+        for (heading, cat, _), rows in zip(GROUPS, groups):
+            if cat != category or not rows:
+                continue
+            links = ''.join(f'<li><a href="{html.escape(name)}">{html.escape(title)}</a></li>' for _, _, name, title in sorted(rows))
+            out.append(f'<section><h3>{heading}</h3><ul>{links}</ul></section>')
+        out.append('</div></details>')
     for (heading, category, _), rows in zip(GROUPS, groups):
-        if not rows:
-            continue
-        links = ''.join(f'<li><a href="{html.escape(name)}">{html.escape(title)}</a></li>' for _, _, name, title in sorted(rows))
-        out.append(f'<section data-category="{category}"><h3>{heading}</h3><ul>{links}</ul></section>')
-    out.append('</details>')
+        if category == 'all':
+            out.extend(f'<a href="{html.escape(name)}">{html.escape(title)}</a>' for _, _, name, title in sorted(rows))
+    out.append('</nav>')
     return ''.join(out)
 
 
@@ -64,6 +71,21 @@ def main(check=False):
         print('directory is current' if new == old else 'directory is out of date')
         return new == old
     index.write_text(new)
+    # Keep static fallbacks and the runtime menu identical after any page build.
+    menu = '<details class="site-menu"><summary>Menu</summary>' + block() + '</details>'
+    for path in pages():
+        text = path.read_text()
+        a = text.find('<details class="site-menu">')
+        b = text.find('</header>', a)
+        if a >= 0 and b >= 0:
+            text = text[:a] + menu + text[b:]
+        text = re.sub(r'navigation\.(css|js)\?v=\d+', r'navigation.\1?v=3', text)
+        path.write_text(text)
+    js = DOCS / 'navigation.js'
+    script = js.read_text()
+    a, b = script.index('// menu:start'), script.index('// menu:end')
+    script = script[:a] + '// menu:start\nconst subjectNavigation = ' + json.dumps(block(), ensure_ascii=False, separators=(',', ':')) + ';\n' + script[b:]
+    js.write_text(script)
     print(f'{len(pages())} pages listed')
     return True
 
