@@ -209,7 +209,7 @@ def build():
 <main class="case">
 <p class="category">DC spending · Automated checks</p>
 <h2>Card purchases and orders worth checking</h2>
-<p>{count} checks run on the city's public card transactions and purchase orders. Most follow a pattern named in audit guidance or past DC audits, and each has fixed thresholds, so anyone can rerun it and get the same list. A flag is a place to ask a question. None is a finding of misuse.</p>
+<p class="answer"><strong>Repeated school purchases are the first follow-up.</strong> The card records show same-day groups, but do not identify the individual school or cardholder. Invoices are needed to distinguish separate needs from one divided purchase. The broader checks below locate transactions to examine; they do not establish misuse. <a href="dc-card-limits.html">School purchases and refunds</a> · <a href="dc-case-studies.html">Specific transactions</a>.</p>
 {table(['Check', 'Flags'], rows)}
 {sections(r)}
 <p>Six more checks, on contract ceilings, contract series, orders past listed amounts, leading digits, repeated orders and outsize orders, are on the <a href="dc-fraud-methods.html">fraud methods page</a> with the published methods they come from.</p>

@@ -52,7 +52,7 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 - [ ] Find itemized invoices and receiving evidence for PO726151, including the two matching vouchers. Check the contract administrator's file, daily shipping records and annual inventory, not payment arithmetic.
 - [x] Replace repeated article dropdowns with visible evidence, short answers and useful exploration controls; fix text-only rows and narrative tables.
 - [x] Select science and document work with a concrete observable outcome and accessible input, distinguishing published discoveries from this site's tests.
-- [ ] PPP: paused. Keep existing work for reference; do not feature or extend without a distinct question and borrower-level records.
+- [x] PPP: moved out of the homepage and active menu into the backlog. Keep existing work for reference; do not feature or extend without a distinct question and borrower-level records.
 
 
 ### Next independent experiments

@@ -11,7 +11,7 @@ Findings, contract terms, comparisons and substantive follow-up stay expanded on
 Use a short “On this page” link list for long articles. Anchors clear the sticky header. Optional interactions should answer a question: filter transaction rows, compare documents or move through dated evidence. Essential findings work without JavaScript.
 
 ## One navigation system
-Spending, Science and Documents remain in one shared header menu. Submenus are for navigation, not for hiding article content. Keep full titles and summaries visible. Unresolved work remains accessible, while paused work is explicitly in the research backlog.
+Spending, Science and Documents remain in one shared header menu. Submenus are for navigation, not for hiding article content. Paused projects are linked from the research backlog, not the active subject menu. Keep full titles and summaries visible. Unresolved work remains accessible, while paused work is explicitly in the research backlog.
 
 ## Layout and tables
 Use consistent investigation rows. A row without an image occupies the full content width. Never leave text in an empty thumbnail column. Keep prose around 65–75 characters per line. Narrative case comparisons use stacked sections, not cramped tables. Quantitative tables wrap labels and scroll within their own labelled region on small screens.
