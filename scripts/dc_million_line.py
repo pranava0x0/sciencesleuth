@@ -103,7 +103,10 @@ def freeze():
         hits = []
         for r in json.loads(p.read_text())['searchResults']['results'] or []:
             text = (r['title'] or '') + ' ' + ' '.join(re.sub(r'<[^>]+>', '', s) for h in (r.get('documentHighlightValues') or []) for s in (h.get('item3') or []))
-            if c.replace(' ', '') in text.upper().replace(' ', ''):
+            text = html.unescape(re.sub(r'<[^>]+>', '', text)).upper()
+            # Permit line wraps inside the ID, but not another ID with this prefix.
+            pattern = r'(?<![A-Z0-9])' + r'\s*'.join(re.escape(ch) for ch in re.sub(r'\s+', '', c.upper())) + r'(?![A-Z0-9])'
+            if re.search(pattern, text):
                 hits.append(dict(number=r['legislationNumber'], introduced=r['introductionDate'][:10], title=r['title']))
         council[c] = hits
     named = []
@@ -122,6 +125,37 @@ def freeze():
 
 
 # ---------------------------------------------------------------- analysis
+
+def contract_list_check():
+    """The same pile-up test on the city's contract list, where amount and period are the contract's own,
+    not a hand-typed field on an order. Each row is one contract period (base or option year)."""
+    src = json.loads((ROOT / 'data/evidence/dc-contract-list/contracts.json').read_text())
+    council = json.loads((ROOT / 'data/evidence/dc-contract-list/council.json').read_text())['by_contract']
+    rows = [dict(zip(src['fields'], r)) for r in src['rows']]
+    amt = lambda r: r['amount'] or 0
+    band = [r for r in rows if LOW <= amt(r) < HIGH]
+    bins = Counter(int(amt(r) // 10_000) * 10_000 for r in band)
+    bins = [dict(floor=k, count=bins.get(k, 0)) for k in range(LOW, HIGH, 10_000)]
+    base = [b['count'] for b in bins if 800_000 <= b['floor'] < 950_000]
+    near = [r for r in band if 990_000 <= amt(r) < LINE]
+    common = Counter(amt(r) for r in near).most_common(3)
+    # Same baseline with round $10,000 amounts (for example $900,000) taken out of every range, so round ceilings
+    # do not drive the comparison.
+    unround = lambda rs: [r for r in rs if amt(r) % 10_000]
+    base_unround = [sum(1 for r in unround(band) if k <= amt(r) < k + 10_000) for k in range(800_000, 950_000, 10_000)]
+    near_unround = unround(near)
+    contracts = sorted({r['contract'] for r in near})
+    searched = [c for c in contracts if c in council]
+    with_record = [c for c in searched if council[c]]
+    return dict(source=src['source'], retrieved=src['retrieved'], periods=len(rows), rule='One row per contract period (base or option year); amount as listed',
+                near_periods=len(near), near_contracts=len(contracts), exactly_1m=sum(1 for r in band if amt(r) == LINE),
+                just_above=sum(1 for r in band if LINE < amt(r) <= 1_010_000), baseline_mean=round(sum(base) / len(base), 1), ratio=round(len(near) / (sum(base) / len(base)), 1),
+                common_amounts=[dict(amount=a, periods=n) for a, n in common],
+                unround=dict(near=len(near_unround), baseline_mean=round(sum(base_unround) / len(base_unround), 1), ratio=round(len(near_unround) / (sum(base_unround) / len(base_unround)), 1)),
+                by_period=dict(Counter(r['period'] for r in near).most_common()), by_agency=[dict(agency=a, periods=n) for a, n in Counter(r['agency'] for r in near).most_common(4)],
+                council=dict(contracts_searched=len(searched), with_record=len(with_record), rule='Council lookup from data/evidence/dc-contract-list/council.json; covers only contracts in that search'),
+                bins=bins)
+
 
 def analyze():
     src = json.loads((EVID / 'orders.json').read_text())
@@ -238,6 +272,7 @@ def analyze():
                          orders=[dict(po=r['PONUMBER'], date=day(r), title=r['POTITLE'], contract=r['CONTRACTNUMBER'], amount=str(cents(r['POTOTAL']))) for r in humane],
                          council_records=[h for h in council['name_searches'] if h['search'] == 'humane-rescue-alliance' and h['number'].startswith(('CA25', 'B25', 'PR25'))]),
         near_orders=near_out,
+        contract_list=contract_list_check(),
         limitations=[
             'An amount just under $1 million is common when an agency caps a first order, a letter contract or a partial-year payment. It does not show that review was avoided.',
             'The law counts a contract’s spending over 12 months. Purchase orders are funding documents; several orders can belong to one approved contract, and one order can cover part of a contract. The Council must also approve multiyear contracts and option years that pass the line.',
@@ -350,6 +385,11 @@ def page(d):
     amounts = ', '.join(f'{money(a["amount"], 0)} ({a["orders"]})' for a in hp['common_amounts'][:2])
     agencies = '; '.join(f'{e(a["agency"])} {a["orders"]}' for a in hp['by_agency'][:3])
     checked = long_date(d['retrieved'])
+    cl2 = d['contract_list']
+    cl_amounts = ', '.join(f"{money(a['amount'], 0)} ({a['periods']})" for a in cl2['common_amounts'])
+    cl_agencies = '; '.join(f"{e(a['agency'])} {a['periods']}" for a in cl2['by_agency'])
+    cc = cl2['council']
+    cl_council = (f"The Council lookup covers {cc['contracts_searched']} of these {cl2['near_contracts']} contracts; {cc['with_record']} have a filing that names the number." if cc['contracts_searched'] else 'These contracts were not in the Council lookup.')
     head = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="DC purchase orders pile up just below the $1 million line where Council approval starts. One migrant-services vendor had four monthly contracts at the same amount."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
@@ -368,6 +408,7 @@ def page(d):
 <p><strong>What this does not show.</strong> We have not read the contracts, so we do not know why each month was bought separately, whether the purchases were emergency procurements, or whether {e(annual['contract'])} was ever used. The 2022 <a href="{MIGRANT_LAW}">migrant-services law</a> let the Mayor buy these services without the usual contracting procedures, but it said it did not override the Home Rule Act, where the $1 million rule sits, and that section ended with the 2022 emergency act; the 2023 and 2024 extensions have no contracting section. A Council filing may exist under a number or name our search missed. No audit or official finding about these contracts was located.</p>
 <details><summary>All SAMU migrant-services orders, fiscal years 2024–2025</summary>{samu_all}<p class="small">Paid amounts are from the city's <a href="{PAYMENTS}">payment search</a>. The contract field is typed by hand; “TBD” and “CW11932” are as entered. Three orders cite CW103897, which is not in the contract list; each has the same amount as a listed contract: {matched}. Fiscal year 2024 orders were paid {money(f24['paid'])}; fiscal year 2025 orders, {money(f25['paid'])}.</p></details>
 <details><summary>All {cl['records']} SAMU contracts in the city's contract list</summary>{contract_rows}<p class="small">From the <a href="{CONTRACTS}">contract search</a> of the Office of Contracting and Procurement for the supplier name “{e(cl['supplier_name'])}”, read on {long_date(cl['retrieved'])}. Dates and amounts are as listed; two end dates in 2025 look like typing errors. The Council column is a search for each contract number.</p></details>
+<details><summary>The same test on the city's contract list</summary><p>The purchase-order contract field is typed by hand, so we repeated the count on the <a href="{CONTRACTS}">contract list</a>, where each row is one contract period with its own amount. Of {cl2['periods']:,} periods, {cl2['near_periods']} ({cl2['near_contracts']} contracts) are priced from $990,000 to $999,999.99, {cl2['ratio']:.1f} times the average $10,000 range from $800,000 to $949,999.99 ({cl2['baseline_mean']:.0f}). {cl2['exactly_1m']} are exactly $1 million and {cl2['just_above']} fall in the $10,000 above. The most common amounts are {cl_amounts}. Leaving out amounts in round $10,000s from every range, {cl2['unround']['near']} periods remain just under the line, {cl2['unround']['ratio']:.1f} times the average ({cl2['unround']['baseline_mean']:.0f}). Largest agencies: {cl_agencies}. Each option year is its own period, and the law counts spending per 12 months, so a series of option years each under $1 million is ordinary. {cl_council}</p></details>
 <details><summary>Council records for the other orders</summary><p>The {hp['near_count']} orders cite {cs['contract_numbers']} usable contract numbers. A search of Council records found a filing that contains {cs['with_record']} of them and none for the other {cs['without_record']}. The search reads titles and filed text, so a missing match is a question, not a finding. {catalog_note}</p><p>Largest buyers: {agencies}. Vendors with three or more orders in this range:</p>{repeat}</details>
 <details><summary>Two $990,000 emergency contracts for the animal shelter</summary><p>The Humane Rescue Alliance runs DC's animal shelter for DC Health. In early 2023 it received two orders of exactly $990,000 under two contract numbers, one titled “2nd Emergency Contract”. A proposed contract with the alliance was sent to the Council on {long_date(hum_ca['introduced'])} ({lims('CA25-0055')}), between the two orders. The inspector general later <a href="dc-review.html#reports">questioned shelter costs outside the contract</a>; that audit is a separate matter.</p>{hum_rows}</details>
 <details><summary>All {hp['near_count']} orders from $990,000 to $999,999.99</summary>{all_rows}<p class="small">“None found” means the Council search returned no record containing that contract number. “—” means the contract field holds no usable number.</p></details>

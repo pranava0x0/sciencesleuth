@@ -49,8 +49,8 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 Every investigation was rechecked; card and purchase-order figures were rerun by code against the live city layers for the first time. Open items:
 - Order dates: FIXED 2026-12-20. The layer's timestamps carry the Eastern offset twice (four or five hours late). scripts/dc_dates.py corrects them; the $100,000, $1 million, year-end, card-limit and case-study pages and the order detectors use it, and order queries now start and end at 05:00 on the published clock (local midnight). No orders fall in the early hours of 1 January 2022 to 2026, so detector inputs and population counts are unchanged. Year-end inputs were corrected from 125 boundary orders and 461 early-hour focus orders read again from the layer (data/evidence/dc-year-end/date-fix.json). Not regenerated, because their raw downloads are not in the repository: the four-year screen, the exclusion screen, the same-day history clusters and the purchases page. Their scripts now use the helper; rerun them from the raw downloads before relying on their dates.
 - SAMU First Response: the city's contract list has 38 contracts. CW119312 is a one-month $677,000 contract, not a $6.3m one. CW113915 ($5,956,700.52, February 2024 to January 2025) is cited by no order and has no Council record found; whether it was used is unknown.
-- $1 million check should be rebuilt on contracts (amount and period from the contract list, summed per vendor per 12 months). The order's contract field is unreliable.
-- ABC Technical Solution: the 25 October 2023 same-day group (nine charges, $28,783) was followed by three refunds totalling $11,236.56 within 14 days. Same-day groups should net refunds before counting.
+- $1 million check: DONE 2026-12-21 for the contract list (249 periods from $990,000 to $999,999.99, 7.8 times baseline; 8.4 times with round amounts removed), shown in a disclosure on the page. Vendor-per-12-month sums are the `contract_series` detector. Council lookup covers only 23 of the 154 near-line contracts.
+- ABC Technical Solution: the 25 October 2023 same-day group (nine charges, $28,783) was followed by three refunds totalling $11,236.56 within 14 days. Netting DONE 2026-12-21: same-day refunds remove none of the 123 groups; taking all refunds within 14 days out of each group leaves at least 113.
 - Card charges at $4,900 to $4,999.99 were already 2.8 times the baseline in 2009–2013, when the limit was $2,500. 450 charges are exactly $5,000.00 and are outside the pile-up count.
 - Card outliers page: the identical-charges table shows a chosen five of 125 groups, not the top five.
 - Detector queries must tolerate doubled spaces in the layer's agency and merchant text (this hid Youth Rehabilitation's 18 near-limit charges and half the gift-card total) and the 1,000-row cap on grouped results.
@@ -63,7 +63,7 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - Shredded page: our own solver's held-out score is 10/93; 27/38, 23/26 and 19/22 are the published Liang and Li solver with its authors' per-page settings. Papyrus join tests have no usable false-match rate.
 - analyze.py rewrites docs/manifest.json from local files only, dropping Kepler entries on a fresh clone.
 - Not rechecked for lack of raw data in the cloud checkout: dc.html's 34,742-order screen, plate-image and long-term oxygen pipelines, papyrus measurements, the Liang and Li scores, school archive OCR, and about a dozen DC follow-up files (housing trust fund, homeless services, child welfare letter contracts, teacher cards and others).
-- Pre-merge review, not fixed: revision bands use '%-V1_', which misses V20 and later; "under $5,000" and "at or under" are used for the same test in places; card_outliers figures and dc-review cards are typed but match their data; browser captures lack exact search URLs; dc_vendors year groups use the server's year, not the corrected order date (four-year totals are unaffected); four http:// links in dc-history-library.json; dc.html names a person from a Justice Department plea (on main before this PR); the dc-oah title is not a question.
+- Pre-merge review, not fixed: revision bands used '%-V1_', which missed V20 and later (FIXED 2026-12-21; rerun in a browser gave identical counts and lists, since V20+ orders fall outside 2022–2025); "under $5,000" and "at or under" are used for the same test in places; card_outliers figures and dc-review cards are typed but match their data; browser captures lack exact search URLs; dc_vendors year groups use the server's year, not the corrected order date (four-year totals are unaffected); four http:// links in dc-history-library.json; dc.html names a person from a Justice Department plea (on main before this PR); the dc-oah title is not a question.
 ## Maryland Board line check (20 Dec 2026)
 
 - Maryland publishes no award-level contract or purchase-order file. The payments file is annual agency-vendor totals, so the page tests a weaker question than the one asked.
@@ -152,3 +152,25 @@ Open items:
 - River tunnels: the median sampling hour is frozen for all years together, not per period, so a shift in time of day is unchecked. The Potomac column is labelled from 2000 though its data start in 2001.
 - Tests for the Kepler, river and vanished-star pages rebuild their outputs before comparing and do not check page figures against the results files.
 - Phone layout: long case pages fold their sections; `dc-review.html` (7.8 screens) and the pages without the shared case layout (`kepler.html`, `kepler-two-more.html`, `ideas.html`) do not fold.
+
+## Gaia DR4 check (21 Dec 2026)
+
+- New page `gaia-dr4.html`: no companion signal (RUWE, multi-peak, blending, binary and planet tables) for K07833.01, K02770.01 and K03508.01; V630 Cas stayed within about half a magnitude of its median in 1,284 Gaia measurements.
+- The DR4 flags are a non-detection, not a brightness exclusion: no contrast or orbital sensitivity limit was computed, and near-equal close pairs can pass. The K07833.01 culprit can be 8.15 mag fainter. Not a planet confirmation.
+- Epoch time series were not downloaded (DataLink); the V630 Cas range uses DR4 summary columns. The RUWE 1.4 line is from EDR3 work.
+- Archive queries run in the owner's browser and transcribed; the cloud workspace cannot reach gea.esac.esa.int.
+- abctsi.com links stay http: its https certificate is for another name (checked 21 Dec 2026).
+
+## Code review of PRs 1–6, 21 December 2026
+
+Regression tests: `scripts/test_review_regressions.py`. The baseline CI run reproduced these failures before the fixes.
+
+- PR 1, Council matching: a search for CW1234 also accepted CW12345 or XCW1234. Match the complete identifier, while allowing highlight tags and whitespace within it. Existing frozen Council matches have not been re-fetched.
+- PR 2, detector publication: a later failed detector could leave the latest folder partially overwritten with its old index. Complete analysis and serialization before writing selected results. This protects against acquisition/analysis failures; it is not a filesystem transaction.
+- PR 3, acquisitions: ArcGIS HTTP-200 error envelopes and malformed payloads were treated as empty results. Reject them before saving, honor continuing short pages, and reject pagination that makes no progress. Fetch both vendor orders and contracts before replacing either snapshot.
+- PR 3, Council refresh: cached negative results were never searched again despite a new retrieval date. Re-query current and retained targets, retain vendor mappings, and reject malformed search responses.
+- PR 5, missing measurements: empty off-transit scans and negative fitted depths crashed analysis or page rendering. Report unavailable measurements, omit impossible radius estimates, and do not treat an unmeasured secondary eclipse as a passing check.
+- PR 6, privacy: SVG figures were omitted from the scrub/check, and numbered or uppercase street names were missed. Include SVG and those address forms, retaining citation and year controls. Pattern checks remain bounded detection, not proof that arbitrary prose has no addresses.
+- PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
+
+Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.

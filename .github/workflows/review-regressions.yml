@@ -1,0 +1,42 @@
+name: Review regressions
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+permissions:
+  contents: read
+jobs:
+  regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact event commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Run offline failure-path regressions
+        run: python3 scripts/test_review_regressions.py -v
+      - name: Run all standard-library test scripts
+        run: |
+          result=0
+          for test in scripts/test*.py; do
+            case "$test" in
+              scripts/test_cases.py|scripts/test_kepler.py|scripts/test_roman.py)
+                echo "Not run here: $test requires the separate scientific Python environment."
+                continue
+                ;;
+            esac
+            python3 "$test" || result=1
+          done
+          exit "$result"
+      - name: Check compiled Python
+        run: python3 -m compileall -q scripts
+
+      - name: Check responsive homepage in Chrome
+        if: always()
+        run: node scripts/check_home.mjs

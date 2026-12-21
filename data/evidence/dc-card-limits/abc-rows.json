@@ -1,0 +1,5587 @@
+{
+"source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+"query": "TRANSACTION_DATE >= DATE '2022-01-01' AND TRANSACTION_DATE < DATE '2026-01-01' AND VENDOR_NAME LIKE 'ABC TECHNICAL%'",
+"retrieved": "2026-12-21",
+"capture": "Row-level query run in a browser on the owner's computer (the map server is unreachable from the cloud workspace); rows transcribed unchanged",
+"fields": [
+"objectid",
+"agency",
+"vendor_name",
+"transaction_date_ms",
+"amount"
+],
+"rows": [
+[
+442462,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1641790800000,
+128.79
+],
+[
+442852,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1641790800000,
+4006.4
+],
+[
+465936,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1643173200000,
+4998.4
+],
+[
+467138,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1642136400000,
+763.23
+],
+[
+467518,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1641963600000,
+4987.62
+],
+[
+468747,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1641963600000,
+1856.68
+],
+[
+469222,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1642741200000,
+1973.12
+],
+[
+470382,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1642050000000,
+2156.3
+],
+[
+470791,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1642050000000,
+2244.36
+],
+[
+471216,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1642050000000,
+4966.36
+],
+[
+471314,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1643346000000,
+4988.38
+],
+[
+471621,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1642050000000,
+2643.06
+],
+[
+472020,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1642136400000,
+4992.98
+],
+[
+472098,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1643173200000,
+2474.9
+],
+[
+476922,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1643691600000,
+1088.56
+],
+[
+477735,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1643691600000,
+2999.36
+],
+[
+518552,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1703048400000,
+287.56
+],
+[
+519465,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702616400000,
+343.82
+],
+[
+519753,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702875600000,
+914.52
+],
+[
+519836,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702443600000,
+4942.5
+],
+[
+520242,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702443600000,
+3793.6
+],
+[
+520254,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1702443600000,
+4963.78
+],
+[
+520276,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702616400000,
+1986.62
+],
+[
+520578,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702875600000,
+625.42
+],
+[
+520600,
+"DEPARTMENT OF FORENSICS SCIENCES",
+"ABC TECHNICAL SOLUTION",
+1702875600000,
+3258.8
+],
+[
+520629,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702011600000,
+2511.76
+],
+[
+520635,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702011600000,
+4991.08
+],
+[
+520673,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702443600000,
+4980.96
+],
+[
+520991,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702875600000,
+2619.7
+],
+[
+521406,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702962000000,
+1090.36
+],
+[
+521465,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702270800000,
+2935
+],
+[
+521482,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1702530000000,
+1555.32
+],
+[
+521822,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702962000000,
+872
+],
+[
+522656,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1703048400000,
+4617.06
+],
+[
+523141,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1702530000000,
+1558.44
+],
+[
+523142,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1702530000000,
+165.36
+],
+[
+523573,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1702616400000,
+1913.11
+],
+[
+524820,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1702962000000,
+795.19
+],
+[
+525178,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1705035600000,
+4992.29
+],
+[
+525369,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715313600000,
+3877.68
+],
+[
+525617,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1705554000000,
+4991.6
+],
+[
+525672,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1706504400000,
+1140.28
+],
+[
+525673,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1706504400000,
+512.48
+],
+[
+525685,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1706504400000,
+3673.15
+],
+[
+525778,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715313600000,
+1030.56
+],
+[
+525779,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715313600000,
+298.9
+],
+[
+525798,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715140800000,
+977.5
+],
+[
+526074,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706158800000,
+2879.48
+],
+[
+526080,
+"DEPARTMENT OF FORENSICS SCIENCES",
+"ABC TECHNICAL SOLUTION",
+1706504400000,
+4188.17
+],
+[
+526161,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1714968000000,
+145.75
+],
+[
+526169,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1714968000000,
+2592.68
+],
+[
+526274,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1711425600000,
+543.2
+],
+[
+526296,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715227200000,
+753.44
+],
+[
+526387,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1705035600000,
+1646.86
+],
+[
+526421,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1705554000000,
+4861.45
+],
+[
+526528,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1714536000000,
+4778.08
+],
+[
+526591,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1714968000000,
+1781.3
+],
+[
+526625,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710820800000,
+4996.94
+],
+[
+527236,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1705554000000,
+4600.26
+],
+[
+527849,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710907200000,
+4185.9
+],
+[
+527956,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1704430800000,
+1052.06
+],
+[
+527957,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1704430800000,
+171.88
+],
+[
+527993,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1704862800000,
+4985.96
+],
+[
+528038,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1705554000000,
+2779.8
+],
+[
+528078,
+"Department of Public Works",
+"ABC TECHNICAL SOLUTION",
+1705986000000,
+1648.46
+],
+[
+528265,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710820800000,
+1664.26
+],
+[
+528631,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715054400000,
+597.8
+],
+[
+528683,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710820800000,
+2462.18
+],
+[
+528819,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1704690000000,
+4277.42
+],
+[
+528946,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706590800000,
+4964.94
+],
+[
+529151,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1711512000000,
+2497.11
+],
+[
+529158,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1711512000000,
+2200.86
+],
+[
+529181,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1703912400000,
+1979.7
+],
+[
+529198,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1704344400000,
+3957.68
+],
+[
+529206,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1704344400000,
+2457.5
+],
+[
+529692,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1705381200000,
+363.52
+],
+[
+529745,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706072400000,
+773.82
+],
+[
+529783,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1711598400000,
+4700.82
+],
+[
+529950,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1711080000000,
+1485.84
+],
+[
+530098,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1705467600000,
+678.72
+],
+[
+530167,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706072400000,
+222.24
+],
+[
+530298,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1710475200000,
+4957.6
+],
+[
+530856,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1704430800000,
+2436.18
+],
+[
+531095,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715140800000,
+348.8
+],
+[
+531116,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1710475200000,
+86.05
+],
+[
+531117,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1710475200000,
+316.34
+],
+[
+531118,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1710475200000,
+535.3
+],
+[
+531366,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706158800000,
+2490.1
+],
+[
+531370,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706158800000,
+2569.98
+],
+[
+538264,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700197200000,
+435.6
+],
+[
+538490,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+2000.28
+],
+[
+538568,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698811200000,
+3508.28
+],
+[
+538894,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+1880.63
+],
+[
+538896,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+4985.48
+],
+[
+538907,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+2923.26
+],
+[
+538985,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698811200000,
+4983.86
+],
+[
+538986,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698811200000,
+-3508.28
+],
+[
+539321,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+3984.8
+],
+[
+539583,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701406800000,
+4865.18
+],
+[
+539733,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698292800000,
+2072.7
+],
+[
+539749,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+4238.9
+],
+[
+539752,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+1065.86
+],
+[
+539764,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698292800000,
+2501.06
+],
+[
+539768,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698292800000,
+2416.98
+],
+[
+539781,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698811200000,
+2372.5
+],
+[
+539875,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700024400000,
+4790.1
+],
+[
+539881,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700197200000,
+2010.38
+],
+[
+539890,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700197200000,
+1772.58
+],
+[
+540180,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+940.4
+],
+[
+540181,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+99.74
+],
+[
+540317,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700197200000,
+1196.68
+],
+[
+540329,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701061200000,
+4758.3
+],
+[
+540763,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1701147600000,
+649.37
+],
+[
+540775,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701147600000,
+2469.1
+],
+[
+540820,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701752400000,
+170
+],
+[
+541033,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698897600000,
+4979.26
+],
+[
+541239,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701752400000,
+3799.24
+],
+[
+541246,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701752400000,
+261.6
+],
+[
+541398,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+4220
+],
+[
+541399,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+4850
+],
+[
+541400,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+-4220
+],
+[
+541470,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699419600000,
+4938.72
+],
+[
+541491,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699851600000,
+3147.4
+],
+[
+541550,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700456400000,
+470
+],
+[
+541882,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699419600000,
+-3508.28
+],
+[
+542226,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1698638400000,
+2457.5
+],
+[
+542362,
+"Public Service Commission",
+"ABC TECHNICAL SOLUTION",
+1700542800000,
+3511.76
+],
+[
+542592,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1697688000000,
+3997.67
+],
+[
+542629,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698379200000,
+4545.1
+],
+[
+542650,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698897600000,
+4958.06
+],
+[
+542685,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698724800000,
+2814.98
+],
+[
+542804,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700542800000,
+1772.58
+],
+[
+543104,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698724800000,
+1460.86
+],
+[
+543131,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699246800000,
+2810
+],
+[
+543176,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699851600000,
+2497.82
+],
+[
+543216,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700110800000,
+1217.36
+],
+[
+543235,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700542800000,
+-1772.58
+],
+[
+543256,
+"Department of Insurance, Securities & Banking",
+"ABC TECHNICAL SOLUTION",
+1701234000000,
+3721.8
+],
+[
+543320,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701666000000,
+-2490.1
+],
+[
+543509,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698724800000,
+457.8
+],
+[
+543525,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699246800000,
+1270.9
+],
+[
+543633,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700542800000,
+1050.24
+],
+[
+543856,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+1065.86
+],
+[
+543858,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+1738.4
+],
+[
+543923,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698724800000,
+4194.16
+],
+[
+544025,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1700110800000,
+2056.8
+],
+[
+544121,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701666000000,
+4986.82
+],
+[
+544254,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+4958.26
+],
+[
+544353,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699333200000,
+4996.14
+],
+[
+544366,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699333200000,
+4458.4
+],
+[
+544425,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699938000000,
+4897.12
+],
+[
+544426,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1699938000000,
+2490.1
+],
+[
+544503,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1702011600000,
+1344.4
+],
+[
+544520,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1701406800000,
+2002.44
+],
+[
+544669,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+4655.16
+],
+[
+544674,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1698206400000,
+2471.3
+],
+[
+544847,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716350400000,
+1377.41
+],
+[
+544856,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716350400000,
+247.8
+],
+[
+544900,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1717041600000,
+3221.5
+],
+[
+544936,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717387200000,
+4989.09
+],
+[
+545011,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717992000000,
+4954.94
+],
+[
+545018,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717992000000,
+4984
+],
+[
+545090,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1718942400000,
+4999.72
+],
+[
+545170,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719288000000,
+2487.92
+],
+[
+545306,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1717041600000,
+498.42
+],
+[
+545324,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1716955200000,
+588
+],
+[
+545410,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717992000000,
+2851
+],
+[
+545480,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1718596800000,
+2771
+],
+[
+545532,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719288000000,
+556.34
+],
+[
+545648,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716177600000,
+4994.7
+],
+[
+545949,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1719374400000,
+134.89
+],
+[
+545964,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719374400000,
+4976.4
+],
+[
+546053,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716177600000,
+3333.92
+],
+[
+546118,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716436800000,
+4681.11
+],
+[
+546119,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716436800000,
+2190.88
+],
+[
+546205,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717646400000,
+753.84
+],
+[
+546498,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716436800000,
+4415.26
+],
+[
+546914,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716436800000,
+2943
+],
+[
+546915,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716436800000,
+597.8
+],
+[
+547101,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1718683200000,
+4983.41
+],
+[
+547561,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719374400000,
+4993.75
+],
+[
+547951,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719374400000,
+473.68
+],
+[
+547956,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719374400000,
+1427.94
+],
+[
+548099,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1716177600000,
+4838.78
+],
+[
+548103,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1716264000000,
+4322.62
+],
+[
+548161,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716955200000,
+3724.5
+],
+[
+548354,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1718683200000,
+4618.6
+],
+[
+548584,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716955200000,
+511.2
+],
+[
+548707,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1718078400000,
+408.75
+],
+[
+548938,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716436800000,
+2986.62
+],
+[
+548982,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1716955200000,
+37.49
+],
+[
+549023,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1717128000000,
+4931
+],
+[
+549278,
+"DC Department of Human Resources",
+"ABC TECHNICAL SOLUTION",
+1715313600000,
+3093.72
+],
+[
+549308,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715745600000,
+1690
+],
+[
+549368,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716868800000,
+3990.12
+],
+[
+549373,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716868800000,
+1673
+],
+[
+549429,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717128000000,
+61.74
+],
+[
+549482,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717560000000,
+1206.74
+],
+[
+549538,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1718164800000,
+3250
+],
+[
+549680,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715313600000,
+914
+],
+[
+549833,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717128000000,
+4998
+],
+[
+550019,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719201600000,
+4279.56
+],
+[
+550114,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715745600000,
+2377.22
+],
+[
+550320,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717732800000,
+209.72
+],
+[
+550337,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1717732800000,
+2332
+],
+[
+550394,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1718856000000,
+1820.76
+],
+[
+550569,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1716350400000,
+597.8
+],
+[
+550887,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719806400000,
+4986.08
+],
+[
+558026,
+"Department of  Youth Rehabilitation Services",
+"ABC TECHNICAL SOLUTION",
+1712203200000,
+2982.72
+],
+[
+558049,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1712548800000,
+4948.62
+],
+[
+558813,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712116800000,
+4958.38
+],
+[
+559205,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1715140800000,
+800.06
+],
+[
+559247,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712203200000,
+370.3
+],
+[
+559379,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1713931200000,
+162.4
+],
+[
+559573,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1714104000000,
+2883.24
+],
+[
+560099,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712635200000,
+4992.12
+],
+[
+560810,
+"Department of Consumer & Regulatory Affairs",
+"ABC TECHNICAL SOLUTION",
+1703221200000,
+1555.5
+],
+[
+560849,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712116800000,
+2477.06
+],
+[
+561205,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1714104000000,
+2383.53
+],
+[
+562991,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712721600000,
+4959.46
+],
+[
+563000,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712721600000,
+915.75
+],
+[
+563001,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712721600000,
+732.81
+],
+[
+563002,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712721600000,
+19.25
+],
+[
+563669,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1713931200000,
+4926.41
+],
+[
+563733,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712030400000,
+561
+],
+[
+563848,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1713153600000,
+2454.78
+],
+[
+564145,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712030400000,
+566.96
+],
+[
+564164,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1712116800000,
+4364.5
+],
+[
+564197,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1712548800000,
+453.9
+],
+[
+564552,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1708664400000,
+544.08
+],
+[
+564882,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707800400000,
+4319.64
+],
+[
+564916,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1708491600000,
+2211.76
+],
+[
+564955,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1708664400000,
+557.8
+],
+[
+564956,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1708664400000,
+70.98
+],
+[
+564957,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1708664400000,
+757.5
+],
+[
+564968,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1709269200000,
+1281.25
+],
+[
+565299,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707800400000,
+675.12
+],
+[
+565694,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707800400000,
+466.14
+],
+[
+565764,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1708578000000,
+4994.56
+],
+[
+565810,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1709269200000,
+660.8
+],
+[
+566002,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707109200000,
+912.28
+],
+[
+566183,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1709010000000,
+410.6
+],
+[
+566357,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710129600000,
+4996
+],
+[
+566429,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1707109200000,
+514.7
+],
+[
+566703,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1709614800000,
+827.04
+],
+[
+566783,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710388800000,
+551.25
+],
+[
+566862,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707109200000,
+1360
+],
+[
+566871,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1707109200000,
+4792.58
+],
+[
+566874,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707109200000,
+4985.48
+],
+[
+566905,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707886800000,
+1283.6
+],
+[
+567011,
+"District Department of the Environment",
+"ABC TECHNICAL SOLUTION",
+1709010000000,
+2039.9
+],
+[
+567431,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1709010000000,
+1398.16
+],
+[
+568193,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1708405200000,
+474
+],
+[
+568234,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1708664400000,
+709.76
+],
+[
+568611,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1708405200000,
+600.64
+],
+[
+569094,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1709182800000,
+4993.45
+],
+[
+569665,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1710302400000,
+4486.04
+],
+[
+569774,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707800400000,
+990.6
+],
+[
+569890,
+"Department of Human Services",
+"ABC TECHNICAL SOLUTION",
+1708923600000,
+169.95
+],
+[
+570018,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1709787600000,
+946.8
+],
+[
+570107,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1706677200000,
+702.8
+],
+[
+570329,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1709269200000,
+376.5
+],
+[
+570415,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1709614800000,
+1588.04
+],
+[
+570508,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1706677200000,
+780.92
+],
+[
+570802,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1709614800000,
+4996.8
+],
+[
+570825,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1709614800000,
+2632.96
+],
+[
+571027,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1707800400000,
+928.78
+],
+[
+571069,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1708491600000,
+858.8
+],
+[
+571208,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1735621200000,
+1969.38
+],
+[
+571395,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732078800000,
+4501.1
+],
+[
+571428,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732510800000,
+4980.56
+],
+[
+571750,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730955600000,
+4839.32
+],
+[
+571761,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731387600000,
+1583
+],
+[
+571899,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1737608400000,
+4996
+],
+[
+571945,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738558800000,
+4814.32
+],
+[
+571953,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1738731600000,
+1329.72
+],
+[
+571954,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1738731600000,
+43.08
+],
+[
+572017,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1736398800000,
+561.1
+],
+[
+572018,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1736398800000,
+210.48
+],
+[
+572031,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736830800000,
+1506.5
+],
+[
+572169,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731474000000,
+980.5
+],
+[
+572576,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731474000000,
+1688.22
+],
+[
+572729,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738040400000,
+1138.69
+],
+[
+572754,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738558800000,
+2480
+],
+[
+572813,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1735794000000,
+4909.48
+],
+[
+573180,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1738731600000,
+609.29
+],
+[
+573382,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731906000000,
+1587.7
+],
+[
+573428,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1732165200000,
+54.54
+],
+[
+573451,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732597200000,
+2736.39
+],
+[
+573523,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1737694800000,
+582.64
+],
+[
+573704,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736830800000,
+2299.5
+],
+[
+573723,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730782800000,
+4991.41
+],
+[
+573902,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1737694800000,
+-1143
+],
+[
+574058,
+"Department of Consumer & Regulatory Affairs",
+"ABC TECHNICAL SOLUTION",
+1736226000000,
+267.57
+],
+[
+574165,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731042000000,
+4964.92
+],
+[
+574189,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731474000000,
+4997.18
+],
+[
+574229,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1732251600000,
+677.72
+],
+[
+574238,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732251600000,
+3302.86
+],
+[
+574252,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732597200000,
+2748
+],
+[
+574410,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738731600000,
+1180.7
+],
+[
+574411,
+"Department of Consumer & Regulatory Affairs",
+"ABC TECHNICAL SOLUTION",
+1738731600000,
+670.1
+],
+[
+574430,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1735794000000,
+882
+],
+[
+574522,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736917200000,
+837.5
+],
+[
+574604,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731560400000,
+4987.24
+],
+[
+574608,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731992400000,
+4383.24
+],
+[
+574691,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1737090000000,
+1729.1
+],
+[
+574765,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738126800000,
+178.5
+],
+[
+574840,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1735794000000,
+3746.91
+],
+[
+574938,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736917200000,
+4750.05
+],
+[
+574941,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730869200000,
+1127.3
+],
+[
+574997,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731560400000,
+1288.6
+],
+[
+575024,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1731992400000,
+4799.96
+],
+[
+575137,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1737522000000,
+4990.22
+],
+[
+575179,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738126800000,
+1026.96
+],
+[
+575279,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736312400000,
+3434.16
+],
+[
+575290,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736312400000,
+4990.42
+],
+[
+575329,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736917200000,
+4911.02
+],
+[
+576281,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732078800000,
+320
+],
+[
+576289,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1732078800000,
+545.92
+],
+[
+576451,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738645200000,
+2084.51
+],
+[
+576492,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1735880400000,
+4812.59
+],
+[
+576496,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1735880400000,
+4772.14
+],
+[
+576570,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1736917200000,
+2322.52
+],
+[
+577027,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730955600000,
+4258.7
+],
+[
+577986,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721966400000,
+4898.8
+],
+[
+578186,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1730088000000,
+4998.42
+],
+[
+578205,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1730347200000,
+753.71
+],
+[
+578344,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721707200000,
+2470.99
+],
+[
+578553,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729742400000,
+3847.27
+],
+[
+578560,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729742400000,
+2892.66
+],
+[
+578676,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720670400000,
+4971.48
+],
+[
+578941,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729742400000,
+961.6
+],
+[
+579016,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730433600000,
+3115.52
+],
+[
+579238,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1722139200000,
+4976.14
+],
+[
+579243,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721966400000,
+1492.76
+],
+[
+579382,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730088000000,
+1712.75
+],
+[
+579387,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730088000000,
+4410
+],
+[
+579424,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730260800000,
+4880.86
+],
+[
+579466,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720497600000,
+2234.64
+],
+[
+579538,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721188800000,
+4992.36
+],
+[
+579559,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721361600000,
+4962.1
+],
+[
+579827,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730260800000,
+4942.6
+],
+[
+580236,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730260800000,
+2646.68
+],
+[
+580579,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729569600000,
+4967.85
+],
+[
+580638,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730174400000,
+199
+],
+[
+580650,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1730260800000,
+4842.82
+],
+[
+580743,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720497600000,
+2032.58
+],
+[
+580793,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+4908
+],
+[
+580802,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721275200000,
+1478.98
+],
+[
+580803,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721275200000,
+1303.2
+],
+[
+580848,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1721361600000,
+215.86
+],
+[
+580890,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1721966400000,
+119.95
+],
+[
+581017,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729569600000,
+2306.12
+],
+[
+581190,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+2589.06
+],
+[
+581191,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+1375.25
+],
+[
+581192,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+381.44
+],
+[
+581426,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729569600000,
+1749.06
+],
+[
+581430,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729569600000,
+4565
+],
+[
+581486,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1730433600000,
+4405.17
+],
+[
+582011,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+4762.36
+],
+[
+582251,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1729656000000,
+448.4
+],
+[
+582256,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729656000000,
+586.56
+],
+[
+582373,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720584000000,
+1001.69
+],
+[
+582389,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720584000000,
+1091.8
+],
+[
+582529,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722225600000,
+2612.24
+],
+[
+582909,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721620800000,
+1865
+],
+[
+583149,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719547200000,
+896.08
+],
+[
+583245,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+611.05
+],
+[
+583247,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1721102400000,
+2111.45
+],
+[
+583278,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721275200000,
+4990
+],
+[
+583611,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720584000000,
+3316.5
+],
+[
+583617,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720584000000,
+3192
+],
+[
+583890,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1729656000000,
+1786.05
+],
+[
+583942,
+"Department of Insurance, Securities & Banking",
+"ABC TECHNICAL SOLUTION",
+1730347200000,
+1379.75
+],
+[
+583984,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1720411200000,
+676.02
+],
+[
+584080,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1721188800000,
+751.44
+],
+[
+584097,
+"Office of the Attorney General",
+"ABC TECHNICAL SOLUTION",
+1721361600000,
+918.49
+],
+[
+584164,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723608000000,
+1300
+],
+[
+584383,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1725940800000,
+3549.38
+],
+[
+584439,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722484800000,
+1600
+],
+[
+584916,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723089600000,
+3558.04
+],
+[
+584919,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723089600000,
+4981.02
+],
+[
+585087,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1724385600000,
+4932.36
+],
+[
+585274,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722398400000,
+4974.21
+],
+[
+585470,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724212800000,
+1416.18
+],
+[
+585540,
+"Metropolitan Police Department",
+"ABC TECHNICAL SOLUTION",
+1724990400000,
+2252.78
+],
+[
+585559,
+"Office of the Attorney General",
+"ABC TECHNICAL SOLUTION",
+1725336000000,
+2493.69
+],
+[
+585576,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1725336000000,
+4974.91
+],
+[
+585683,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722398400000,
+90.14
+],
+[
+585798,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723694400000,
+4624.04
+],
+[
+586572,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1723176000000,
+2778.51
+],
+[
+586678,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724299200000,
+2827.04
+],
+[
+586683,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724385600000,
+5000
+],
+[
+586756,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724817600000,
+4295.44
+],
+[
+586913,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722916800000,
+462
+],
+[
+587306,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1722484800000,
+4987.83
+],
+[
+587374,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1723521600000,
+4109.89
+],
+[
+587559,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724904000000,
+4997.15
+],
+[
+587561,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724904000000,
+1912.26
+],
+[
+587670,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726027200000,
+4997.94
+],
+[
+587820,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723694400000,
+2981.88
+],
+[
+587859,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1723694400000,
+1085.92
+],
+[
+587943,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724904000000,
+1598.42
+],
+[
+588028,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1725508800000,
+349.32
+],
+[
+588225,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723521600000,
+4979.52
+],
+[
+588318,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724299200000,
+4936.1
+],
+[
+588388,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1724990400000,
+2987.65
+],
+[
+588390,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1724990400000,
+904.78
+],
+[
+588544,
+"DEPARTMENT OF FORENSICS SCIENCES",
+"ABC TECHNICAL SOLUTION",
+1722398400000,
+3800
+],
+[
+588550,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722398400000,
+3020.9
+],
+[
+588636,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1723608000000,
+4109.89
+],
+[
+588658,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723608000000,
+834.6
+],
+[
+588957,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1722398400000,
+557.8
+],
+[
+589094,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723780800000,
+4980.95
+],
+[
+589188,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724904000000,
+926.96
+],
+[
+589199,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724904000000,
+2156.02
+],
+[
+589287,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1725854400000,
+976.15
+],
+[
+589449,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1723176000000,
+24
+],
+[
+589454,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1723176000000,
+4990.89
+],
+[
+589515,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724126400000,
+2007.64
+],
+[
+589552,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724299200000,
+619.6
+],
+[
+589647,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1725422400000,
+996
+],
+[
+589858,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723435200000,
+284
+],
+[
+589898,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723608000000,
+4620.9
+],
+[
+589955,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724212800000,
+4994.77
+],
+[
+590112,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1725854400000,
+4704.15
+],
+[
+590176,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722484800000,
+4980.44
+],
+[
+590183,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722484800000,
+3806.58
+],
+[
+590210,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722916800000,
+4979.52
+],
+[
+590384,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1724731200000,
+2294.56
+],
+[
+590440,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1724990400000,
+1353.6
+],
+[
+590495,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1725595200000,
+3157.54
+],
+[
+590578,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722484800000,
+2439.04
+],
+[
+590618,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1722916800000,
+4938.46
+],
+[
+590678,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1723435200000,
+1061.2
+],
+[
+590840,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1739163600000,
+420.36
+],
+[
+590976,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741064400000,
+4990.52
+],
+[
+591056,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726632000000,
+859.42
+],
+[
+591216,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738818000000,
+4986.32
+],
+[
+591218,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738818000000,
+2400
+],
+[
+591737,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1740546000000,
+1243.42
+],
+[
+591838,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726200000000,
+645
+],
+[
+591905,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+245.25
+],
+[
+592044,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1739250000000,
+4125.3
+],
+[
+592045,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1739250000000,
+2306.08
+],
+[
+592153,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740546000000,
+2503.99
+],
+[
+592484,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1739941200000,
+1579.8
+],
+[
+592630,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726113600000,
+2480
+],
+[
+592715,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+4996.15
+],
+[
+592787,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1727409600000,
+2951.47
+],
+[
+592963,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1740718800000,
+2865
+],
+[
+593100,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+142
+],
+[
+593138,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+1021.16
+],
+[
+593417,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719547200000,
+4995
+],
+[
+593418,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1719547200000,
+4975.5
+],
+[
+593902,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726545600000,
+1558.58
+],
+[
+594120,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740027600000,
+1268.5
+],
+[
+594184,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740632400000,
+4590.62
+],
+[
+594196,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740718800000,
+639.5
+],
+[
+594396,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1727150400000,
+6082.27
+],
+[
+594409,
+"Fire & Emergency Medical Services",
+"ABC TECHNICAL SOLUTION",
+1727236800000,
+4998.92
+],
+[
+594563,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1740459600000,
+4490.52
+],
+[
+594588,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740632400000,
+2977.02
+],
+[
+594616,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740978000000,
+4981.96
+],
+[
+594674,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726200000000,
+1997.77
+],
+[
+594699,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726459200000,
+386.56
+],
+[
+594761,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1726804800000,
+4975
+],
+[
+594762,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1726804800000,
+2751.88
+],
+[
+594825,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1727323200000,
+293.4
+],
+[
+594826,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1727323200000,
+1042.15
+],
+[
+594957,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740027600000,
+3073.29
+],
+[
+595136,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726632000000,
+4949.71
+],
+[
+595159,
+"Department of Insurance, Securities & Banking",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+2325.11
+],
+[
+595343,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1739854800000,
+3377.24
+],
+[
+595411,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740632400000,
+2030.5
+],
+[
+595477,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726200000000,
+4949.71
+],
+[
+595486,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726200000000,
+1886.19
+],
+[
+595541,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726632000000,
+4200.36
+],
+[
+595547,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726632000000,
+209.72
+],
+[
+595570,
+"Department of Motor Vehicles",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+3228.14
+],
+[
+595649,
+"Fire & Emergency Medical Services",
+"ABC TECHNICAL SOLUTION",
+1727323200000,
+4998.92
+],
+[
+595972,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726718400000,
+4520.66
+],
+[
+596091,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1738731600000,
+143.01
+],
+[
+596143,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1739422800000,
+2762.63
+],
+[
+596145,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1739422800000,
+706.94
+],
+[
+596187,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1739854800000,
+3773
+],
+[
+596236,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1740459600000,
+151.96
+],
+[
+596272,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741064400000,
+238.66
+],
+[
+596411,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1726804800000,
+235
+],
+[
+596761,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726632000000,
+4999.82
+],
+[
+596916,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738818000000,
+1312.8
+],
+[
+596917,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1738818000000,
+604.5
+],
+[
+597039,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1740546000000,
+2481.84
+],
+[
+597191,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1726632000000,
+4991.4
+],
+[
+597461,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752465600000,
+850.76
+],
+[
+597545,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1762318800000,
+4896
+],
+[
+597550,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762146000000,
+3221.72
+],
+[
+597830,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1751428800000,
+4768.3
+],
+[
+597862,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752465600000,
+4972.9
+],
+[
+597863,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752465600000,
+196.04
+],
+[
+597870,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752552000000,
+3568.32
+],
+[
+597927,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753416000000,
+71.16
+],
+[
+597938,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762318800000,
+4242.24
+],
+[
+598041,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763701200000,
+1717.56
+],
+[
+598310,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753070400000,
+4926.16
+],
+[
+598384,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762232400000,
+786
+],
+[
+598681,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752033600000,
+2475.26
+],
+[
+598761,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762405200000,
+2620
+],
+[
+598791,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762232400000,
+4953.52
+],
+[
+598806,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762232400000,
+1310
+],
+[
+598856,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763528400000,
+2809.38
+],
+[
+599178,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762405200000,
+1300
+],
+[
+599179,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762405200000,
+-1310
+],
+[
+599191,
+"Department of Insurance, Securities & Banking",
+"ABC TECHNICAL SOLUTION",
+1762405200000,
+4581.2
+],
+[
+599206,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762232400000,
+4488.4
+],
+[
+599226,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763010000000,
+2993.32
+],
+[
+599285,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763960400000,
+4720.06
+],
+[
+599461,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1751256000000,
+2580.42
+],
+[
+599637,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763010000000,
+4210.28
+],
+[
+599917,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752638400000,
+4921.87
+],
+[
+599923,
+"City Administrator/Deputy Mayor",
+"ABC TECHNICAL SOLUTION",
+1752638400000,
+2271.12
+],
+[
+599934,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752638400000,
+4972.9
+],
+[
+599947,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753156800000,
+675
+],
+[
+600021,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761883200000,
+4948.08
+],
+[
+600302,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752120000000,
+1919
+],
+[
+600401,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762491600000,
+2914.8
+],
+[
+600403,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762491600000,
+4971.04
+],
+[
+600466,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762491600000,
+3552.38
+],
+[
+600700,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1751342400000,
+4949.98
+],
+[
+600803,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753329600000,
+4160.84
+],
+[
+600819,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762491600000,
+1369
+],
+[
+600826,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762405200000,
+639.12
+],
+[
+600914,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763614800000,
+4509.48
+],
+[
+600921,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763614800000,
+1888.86
+],
+[
+601180,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753329600000,
+4995
+],
+[
+601182,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753329600000,
+3015.48
+],
+[
+601288,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1763355600000,
+2747.12
+],
+[
+601294,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763355600000,
+1202.96
+],
+[
+601331,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763614800000,
+4984.18
+],
+[
+601553,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752206400000,
+4995.7
+],
+[
+601696,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763355600000,
+1716.8
+],
+[
+601742,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1763614800000,
+369.4
+],
+[
+602459,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762232400000,
+1736.18
+],
+[
+602742,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1752120000000,
+4986.32
+],
+[
+603127,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1751342400000,
+2888.18
+],
+[
+603201,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1753329600000,
+4523.47
+],
+[
+603311,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762923600000,
+-1369
+],
+[
+603563,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1751860800000,
+1771.52
+],
+[
+603688,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762146000000,
+4833.86
+],
+[
+603699,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762146000000,
+4988.1
+],
+[
+603703,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762146000000,
+1980.38
+],
+[
+603714,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762923600000,
+4995.7
+],
+[
+603715,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762923600000,
+1369
+],
+[
+603721,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1762923600000,
+492.98
+],
+[
+603736,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755662400000,
+3101
+],
+[
+603737,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755662400000,
+135
+],
+[
+603782,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756094400000,
+4269.73
+],
+[
+603798,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761019200000,
+4965.92
+],
+[
+603885,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747108800000,
+398
+],
+[
+603920,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747368000000,
+4968.94
+],
+[
+604301,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746590400000,
+2071.4
+],
+[
+604465,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754366400000,
+1804
+],
+[
+604708,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+1176.98
+],
+[
+604716,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746158400000,
+4998.76
+],
+[
+604851,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761019200000,
+4804.5
+],
+[
+604865,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754366400000,
+2025
+],
+[
+604868,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754366400000,
+1007
+],
+[
+604974,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755662400000,
+2843.48
+],
+[
+604981,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755748800000,
+2630.71
+],
+[
+605195,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748318400000,
+2527.32
+],
+[
+605465,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761796800000,
+3426.36
+],
+[
+605517,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746676800000,
+689.24
+],
+[
+605541,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746158400000,
+335
+],
+[
+605542,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746158400000,
+996.57
+],
+[
+605590,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747800000000,
+4968.38
+],
+[
+605657,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+4996.04
+],
+[
+605675,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761192000000,
+4981.32
+],
+[
+605742,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754971200000,
+4582.02
+],
+[
+605813,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756180800000,
+-114.18
+],
+[
+605836,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761537600000,
+2221.72
+],
+[
+605873,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761710400000,
+651.7
+],
+[
+606104,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754452800000,
+4915.78
+],
+[
+606153,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754971200000,
+824.62
+],
+[
+606402,
+"Department of Public Works",
+"ABC TECHNICAL SOLUTION",
+1747886400000,
+1794
+],
+[
+606481,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761278400000,
+2323.2
+],
+[
+606492,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761278400000,
+3644.58
+],
+[
+606561,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754971200000,
+1126.36
+],
+[
+606562,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754971200000,
+1599.54
+],
+[
+606632,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756267200000,
+2499.6
+],
+[
+606642,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756267200000,
+4997.8
+],
+[
+606679,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761796800000,
+3825.2
+],
+[
+606789,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747281600000,
+754.2
+],
+[
+606809,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747886400000,
+295.52
+],
+[
+606810,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747886400000,
+1620.9
+],
+[
+606817,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747886400000,
+421.6
+],
+[
+606881,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761278400000,
+4572.86
+],
+[
+607012,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755748800000,
+4968.66
+],
+[
+607016,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755748800000,
+4989.5
+],
+[
+607145,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746763200000,
+2199
+],
+[
+607157,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746417600000,
+1912
+],
+[
+607167,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746504000000,
+2967.81
+],
+[
+607284,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+4520.14
+],
+[
+607307,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+4999.68
+],
+[
+607382,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754971200000,
+640.8
+],
+[
+607615,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747627200000,
+833.8
+],
+[
+607617,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747627200000,
+1992.47
+],
+[
+607628,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747627200000,
+4972.89
+],
+[
+607657,
+"Department on Disability Services",
+"ABC TECHNICAL SOLUTION",
+1759204800000,
+-515.52
+],
+[
+607692,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+4975.82
+],
+[
+607701,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+4966.6
+],
+[
+607865,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756267200000,
+4020.84
+],
+[
+607956,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746763200000,
+4943.48
+],
+[
+607999,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747108800000,
+4991.86
+],
+[
+608110,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+2030.4
+],
+[
+608183,
+"Homeland Security/Emergency Management",
+"ABC TECHNICAL SOLUTION",
+1755057600000,
+3267.47
+],
+[
+608295,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761624000000,
+4999.62
+],
+[
+608369,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+357.2
+],
+[
+608377,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+989.56
+],
+[
+608448,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748404800000,
+1514.5
+],
+[
+608527,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761105600000,
+2600
+],
+[
+608764,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+4950.3
+],
+[
+608779,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+4199.04
+],
+[
+608937,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761192000000,
+4995.76
+],
+[
+608998,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755057600000,
+4979.58
+],
+[
+609037,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755576000000,
+1022.74
+],
+[
+609074,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756353600000,
+4999.9
+],
+[
+609108,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761624000000,
+779.9
+],
+[
+609177,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+4925.25
+],
+[
+609180,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+931.38
+],
+[
+609182,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+1938.09
+],
+[
+609186,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746072000000,
+4946.74
+],
+[
+609251,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748404800000,
+4098.76
+],
+[
+609323,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761192000000,
+1947.82
+],
+[
+609510,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761624000000,
+4988.1
+],
+[
+609587,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1746504000000,
+4680.34
+],
+[
+609607,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747195200000,
+923.92
+],
+[
+609628,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747195200000,
+1212.05
+],
+[
+609675,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748491200000,
+616
+],
+[
+609752,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1761192000000,
+2600.22
+],
+[
+609767,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1754366400000,
+4888.83
+],
+[
+609803,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755144000000,
+4999.58
+],
+[
+610019,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747281600000,
+4420.16
+],
+[
+610035,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747281600000,
+762
+],
+[
+610036,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1747281600000,
+872
+],
+[
+610220,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1755662400000,
+2540
+],
+[
+610247,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756094400000,
+4963.64
+],
+[
+610357,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744171200000,
+4939.6
+],
+[
+610441,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764651600000,
+4950.5
+],
+[
+610509,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766379600000,
+854.9
+],
+[
+610518,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766379600000,
+397.12
+],
+[
+610723,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743566400000,
+4311.24
+],
+[
+610964,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1741237200000,
+1307.46
+],
+[
+610986,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741237200000,
+5.21
+],
+[
+611030,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1741924800000,
+1393
+],
+[
+611081,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742788800000,
+99.28
+],
+[
+611173,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744257600000,
+4922.93
+],
+[
+611334,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766379600000,
+769.04
+],
+[
+611341,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766379600000,
+858.72
+],
+[
+611416,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741665600000,
+262
+],
+[
+611439,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1741924800000,
+1091.31
+],
+[
+611491,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742788800000,
+1171.06
+],
+[
+611507,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743134400000,
+335
+],
+[
+611644,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764910800000,
+4958.42
+],
+[
+611667,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764738000000,
+3612.62
+],
+[
+611676,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764738000000,
+2711.04
+],
+[
+611678,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764738000000,
+553.72
+],
+[
+611685,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765429200000,
+2686
+],
+[
+611792,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741323600000,
+1443.1
+],
+[
+611843,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741924800000,
+837.5
+],
+[
+611878,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742356800000,
+4997.94
+],
+[
+611911,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742875200000,
+1467.94
+],
+[
+611931,
+"Department on Disability Services",
+"ABC TECHNICAL SOLUTION",
+1743134400000,
+2590.94
+],
+[
+612092,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764738000000,
+1180.38
+],
+[
+612502,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764738000000,
+3921.46
+],
+[
+612614,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741665600000,
+2991.56
+],
+[
+612643,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741924800000,
+4838
+],
+[
+612680,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742443200000,
+1159.38
+],
+[
+612727,
+"Department of Mental Health",
+"ABC TECHNICAL SOLUTION",
+1743134400000,
+621.15
+],
+[
+612764,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743652800000,
+1191.91
+],
+[
+612818,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744257600000,
+579.52
+],
+[
+612904,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1764824400000,
+2462.07
+],
+[
+612905,
+"Unknown New Agency",
+"ABC TECHNICAL SOLUTION",
+1764824400000,
+2498
+],
+[
+613309,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764824400000,
+4999.46
+],
+[
+613534,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743134400000,
+3826.67
+],
+[
+613652,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744344000000,
+537.4
+],
+[
+613735,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765515600000,
+4495.78
+],
+[
+613754,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765515600000,
+4875.64
+],
+[
+613764,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766034000000,
+4959.22
+],
+[
+613869,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741752000000,
+4939.79
+],
+[
+613955,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742961600000,
+1772.08
+],
+[
+614016,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744084800000,
+2970
+],
+[
+614110,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765170000000,
+4964.92
+],
+[
+614112,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765170000000,
+4972.32
+],
+[
+614159,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765256400000,
+500
+],
+[
+614186,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1765515600000,
+4962.5
+],
+[
+614215,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766034000000,
+4934.34
+],
+[
+614298,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1741924800000,
+88.51
+],
+[
+614299,
+"Office of Unified Communications",
+"ABC TECHNICAL SOLUTION",
+1741924800000,
+631.61
+],
+[
+614368,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742961600000,
+4954.22
+],
+[
+614389,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743480000000,
+4863.84
+],
+[
+614455,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744344000000,
+195
+],
+[
+614606,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766034000000,
+1581.7
+],
+[
+614612,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766034000000,
+2333.3
+],
+[
+614648,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1741237200000,
+785
+],
+[
+614729,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742184000000,
+1023.92
+],
+[
+614797,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743480000000,
+436
+],
+[
+614798,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743480000000,
+737
+],
+[
+614866,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744344000000,
+762.5
+],
+[
+614896,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1745812800000,
+883.6
+],
+[
+614912,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765170000000,
+1781.4
+],
+[
+614950,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764565200000,
+5000
+],
+[
+615039,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741237200000,
+1057.46
+],
+[
+615073,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741579200000,
+530.72
+],
+[
+615127,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1742184000000,
+4965.74
+],
+[
+615463,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1741237200000,
+1712
+],
+[
+615503,
+"Department of Employment Services",
+"ABC TECHNICAL SOLUTION",
+1741838400000,
+3905.8
+],
+[
+615576,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743048000000,
+2306.27
+],
+[
+615750,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1764651600000,
+586
+],
+[
+615842,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766120400000,
+4994.46
+],
+[
+615862,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741237200000,
+1155.8
+],
+[
+615908,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741838400000,
+1337.44
+],
+[
+616012,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1743566400000,
+4966.14
+],
+[
+616102,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1744603200000,
+103.34
+],
+[
+616175,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1765342800000,
+4987.02
+],
+[
+616292,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1741579200000,
+4909
+],
+[
+616322,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1741838400000,
+4997.31
+],
+[
+616531,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1745899200000,
+1486.5
+],
+[
+616645,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1766120400000,
+564.44
+],
+[
+617150,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+4989.7
+],
+[
+617162,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+832.26
+],
+[
+617192,
+"Fire & Emergency Medical Services",
+"ABC TECHNICAL SOLUTION",
+1757649600000,
+3976
+],
+[
+617233,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1757995200000,
+4836
+],
+[
+617564,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+1373.88
+],
+[
+617639,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1757995200000,
+3766.46
+],
+[
+617640,
+"Office of the State Superintendent of Education",
+"ABC TECHNICAL SOLUTION",
+1757995200000,
+1637.96
+],
+[
+617724,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1759118400000,
+4121
+],
+[
+617830,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749441600000,
+1999.92
+],
+[
+617860,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749787200000,
+2661.34
+],
+[
+618028,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757908800000,
+4906.98
+],
+[
+618125,
+"Department on Disability Services",
+"ABC TECHNICAL SOLUTION",
+1759118400000,
+515.52
+],
+[
+618300,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750651200000,
+4960.48
+],
+[
+618320,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750996800000,
+4563.88
+],
+[
+618397,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757476800000,
+2244.75
+],
+[
+618636,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749096000000,
+4979.86
+],
+[
+618645,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749096000000,
+1543
+],
+[
+618777,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756958400000,
+4958.46
+],
+[
+618779,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756872000000,
+4995.3
+],
+[
+619037,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749096000000,
+313.67
+],
+[
+619094,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749700800000,
+4995.7
+],
+[
+619107,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749700800000,
+2442.96
+],
+[
+619112,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749528000000,
+4977
+],
+[
+619200,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+4030.86
+],
+[
+619204,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+2811.86
+],
+[
+619206,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+4949.4
+],
+[
+619501,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749528000000,
+221.64
+],
+[
+619607,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756872000000,
+4973.84
+],
+[
+619619,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756872000000,
+1440.88
+],
+[
+619926,
+"Office of the Attorney General",
+"ABC TECHNICAL SOLUTION",
+1749614400000,
+4899.07
+],
+[
+620270,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749182400000,
+1652.8
+],
+[
+620363,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750737600000,
+4986.42
+],
+[
+620462,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757563200000,
+3176.23
+],
+[
+620704,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748836800000,
+4985.47
+],
+[
+620719,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748836800000,
+4999.92
+],
+[
+620734,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749614400000,
+3405.64
+],
+[
+620787,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750824000000,
+3225.17
+],
+[
+620964,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1758254400000,
+572.54
+],
+[
+620997,
+"Office of the Secretary",
+"ABC TECHNICAL SOLUTION",
+1758772800000,
+9848.6
+],
+[
+621138,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749441600000,
+486.4
+],
+[
+621147,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749441600000,
+173.22
+],
+[
+621202,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750824000000,
+1871.62
+],
+[
+621254,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756440000000,
+1603.4
+],
+[
+621261,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757304000000,
+113.76
+],
+[
+621270,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757304000000,
+1034.3
+],
+[
+621351,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1758081600000,
+773.98
+],
+[
+621395,
+"Department on Disability Services",
+"ABC TECHNICAL SOLUTION",
+1758772800000,
+515.52
+],
+[
+621399,
+"District Department of Transportation",
+"ABC TECHNICAL SOLUTION",
+1758772800000,
+1935
+],
+[
+621666,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756440000000,
+2068.32
+],
+[
+621729,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757995200000,
+1079.9
+],
+[
+621760,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1758168000000,
+-1079.9
+],
+[
+621901,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748577600000,
+930.58
+],
+[
+621910,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748577600000,
+183.75
+],
+[
+621933,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749528000000,
+1115.5
+],
+[
+622084,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757304000000,
+3947.08
+],
+[
+622319,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748836800000,
+2098.8
+],
+[
+622322,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1748836800000,
+4924.22
+],
+[
+622391,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750737600000,
+106.86
+],
+[
+622410,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1750824000000,
+4388.68
+],
+[
+622552,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757995200000,
+15.73
+],
+[
+622583,
+"Board of Elections & Ethics",
+"ABC TECHNICAL SOLUTION",
+1758513600000,
+8550.02
+],
+[
+622889,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757390400000,
+4428.7
+],
+[
+622936,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757995200000,
+1147.4
+],
+[
+622952,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1758168000000,
+1599.24
+],
+[
+623160,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1749700800000,
+503.4
+],
+[
+623273,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1756785600000,
+4999.2
+],
+[
+623280,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757390400000,
+4990.34
+],
+[
+623283,
+"District of Columbia Public Schools",
+"ABC TECHNICAL SOLUTION",
+1757390400000,
+764.68
+]
+]
+}
