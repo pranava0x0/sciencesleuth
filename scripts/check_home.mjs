@@ -59,7 +59,7 @@ try {
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
     const count=await evaluate("document.querySelectorAll('#cases>article').length");
     assert.equal(count,11);
-    assert.equal(await evaluate("document.querySelectorAll('#discovery-examples article').length"),3);
+    assert.equal(await evaluate("document.querySelectorAll('#discovery-examples').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('#ppp').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
     assert.equal(await evaluate("document.querySelectorAll('.category-filters,#directory').length"),0);
@@ -67,11 +67,11 @@ try {
       await evaluate("document.querySelector('.site-menu').open=true");
       if(category!=='all') await evaluate("document.querySelector('[data-subject=\""+category+"\"]').open=true");
       await evaluate("document.querySelector('.site-menu a[data-category=\""+category+"\"]').click()");
-      const data=JSON.parse(await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article,#other-investigations article,#discovery-examples article')].filter(x=>!x.hidden).map(x=>x.dataset.category),current:document.querySelector('.site-menu a[aria-current=page]').dataset.category,otherOpen:document.querySelector('#other-investigations').open})"));
+      const data=JSON.parse(await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article,#other-investigations article')].filter(x=>!x.hidden).map(x=>x.dataset.category),current:document.querySelector('.site-menu a[aria-current=page]').dataset.category,otherOpen:document.querySelector('#other-investigations').open})"));
       assert.equal(data.width,width);assert.ok(data.scroll<=width+1,JSON.stringify(data));
       assert.equal(data.current,category);assert.ok(data.shown.length>0);
       if(category!=='all')assert.ok(data.shown.every(x=>x===category));
-      if(category==='documents')assert.equal(data.otherOpen,false);
+      if(category==='documents')assert.equal(data.otherOpen,true);
     }
     for(const category of ['spending','science','documents']){
       await evaluate("document.querySelector('.site-menu').open=true;document.querySelector('[data-subject=\""+category+"\"]>summary').click()");
@@ -148,14 +148,13 @@ try {
       console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
     }
   }
-  for(const page of ['fast-moving-star.html','scroll-recovery.html','methane-repairs.html']) {
-    await call('Emulation.setDeviceMetricsOverride',{width:375,height:812,deviceScaleFactor:1,mobile:true});
-    await call('Page.navigate',{url:origin+'/'+page});
-    await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
-    assert.ok(await evaluate("document.querySelectorAll('main h3').length")>=3);
-    assert.ok(await evaluate("document.querySelectorAll('.page-jumps a').length")>=3);
-    assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
-  }
+  await call('Page.navigate',{url:origin+'/contributions.html'});
+  await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
+  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),43);
+  await evaluate("(()=>{const input=document.querySelector('#find-contribution');input.value='K07833';input.dispatchEvent(new Event('input'));})()");
+  assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")>0);
+  assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<43);
+  assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
   // Also load the affected case page, whose optional measurements must render.
   await call('Page.navigate',{url:origin+'/kepler-two-more.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
