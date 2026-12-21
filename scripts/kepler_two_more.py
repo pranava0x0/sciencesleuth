@@ -442,8 +442,8 @@ def lc_analysis(name, arch, dv, lc, ref):
                                   upper_3sigma=max(0, s['depth']) + 3 * s['error'], events=len(s['events'])))
     scan = [r for p in SCAN_PHASES if (r := L.phase(p))]
     zs = sorted(r['z'] for r in scan)
-    med = zs[len(zs) // 2]
-    mad = sorted(abs(z - med) for z in zs)[len(zs) // 2]
+    med = zs[len(zs) // 2] if zs else None
+    mad = sorted(abs(z - med) for z in zs)[len(zs) // 2] if zs else None
     best = max(scan, key=lambda r: r['z']) if scan else None
     checks = []
     for w, dg in [(.6, 2), (1., 2), (1., 3)]:
@@ -460,7 +460,7 @@ def lc_analysis(name, arch, dv, lc, ref):
         archive_depth=arch_depth, archive_depth_err=arch_err,
         depth_vs_archive_sigma=(prim['depth'] - arch_depth) / math.hypot(prim['error'], arch_err),
         depth_ratio_to_archive=prim['depth'] / arch_depth,
-        secondary=secondary, secondary_scan=dict(phases=len(scan), robust_z_scatter=1.4826 * mad,
+        secondary=secondary, secondary_scan=dict(phases=len(scan), robust_z_scatter=1.4826 * mad if mad is not None else None,
                                                    max_z=best['z'] if best else None, max_z_phase=best['phase'] if best else None,
                                                    max_depth=best['depth'] if best else None,
                                                    fraction_at_least_as_deep_as_half_phase=(sum(r['depth'] >= secondary[1]['depth'] for r in scan) / len(scan)) if scan and len(secondary) > 1 else None),
@@ -538,6 +538,8 @@ def pixel_analysis(name, arch, dv, px, lc):
 
 
 def radius_if_on_target(depth_ppm, arch):
+    if depth_ppm is None or not math.isfinite(depth_ppm) or depth_ppm <= 0:
+        return None
     return math.sqrt(depth_ppm / 1e6) * float(arch['koi_srad']) * 109.076
 
 
@@ -560,7 +562,10 @@ def verdict(lc, px, arch, dv):
             reasons_fail.append('a secondary dip at phase 0.5 reaches 4 sigma')
             break
     else:
-        reasons_pass.append('no secondary dip at phase 0.5')
+        if lc.get('secondary'):
+            reasons_pass.append('no secondary dip at phase 0.5')
+        else:
+            reasons_unclear.append('the secondary dip at phase 0.5 could not be measured')
     r = radius_if_on_target(lc['depth'], arch) if lc.get('depth') else None
     if r is not None and r > 15:
         reasons_fail.append('the implied size is larger than any planet')
@@ -758,8 +763,9 @@ def table(head, rows):
 def status_text(t):
     s = t['verdict']['status']
     r = t['verdict']['implied_radius_earth']
-    return {'on_target': f'we find it on the target star, with a depth that fits a planet-sized object (about {r:.1f} Earth radii if the star is the source)',
-            'cannot_tell': 'we cannot tell where it comes from',
+    if s == 'on_target':
+        return f'we find it on the target star, with a depth that fits a planet-sized object (about {r:.1f} Earth radii if the star is the source)'
+    return {'cannot_tell': 'we cannot tell where it comes from',
             'not_on_target': 'it does not look as if it comes from the target star'}[s]
 
 
@@ -785,9 +791,24 @@ def page(d):
         edge = f"; {worst:.1f} by a second measure" if t['verdict']['status'] == 'on_target' and worst >= 2.5 else ''
         return (f"<strong>{n}</strong> dips by {lc['depth']:,.0f} ± {lc['error']:,.0f} {unit}, NASA says {lc['archive_depth']:,.0f}. "
                 f"The dimming sits {px['radius_arcsec']:.1f} arcseconds from the star ({px['offset_sigma']:.1f} standard errors{edge}), and {status_text(t)}.")
-    sec = lambda t: t['lightcurve']['secondary'][1]
+    def sec(t):
+        lc = t['lightcurve']
+        return next((s for s in lc['secondary']
+                     if math.isclose(s['duration_hours'], lc['duration_hours'])), None)
+    def row_limit(t):
+        s = sec(t)
+        return f"{s['upper_3sigma']:,.0f} ppm" if s else 'Not measured'
+    def row_scan(t, scatter=False):
+        scan = t['lightcurve']['secondary_scan']
+        if scatter:
+            value = scan['robust_z_scatter']
+            return f"{value:.2f}" if value is not None else 'Not measured'
+        return (f"{scan['max_z']:.1f}σ at phase {scan['max_z_phase']:.2f}"
+                if scan['max_z'] is not None else 'Not measured')
     def row_secondary(t):
         s = sec(t)
+        if s is None:
+            return 'Not measured'
         return f"{n0(s['depth'])} ± {n0(s['error'])} ppm ({s['z']:.1f}σ)".replace('(-', '(−')
     def row_neighbors(t):
         ns = t['pixels']['neighbors']
@@ -862,9 +883,9 @@ def page(d):
         ['Odd transits (1st, 3rd, …)', f"{lc_a['odd']['depth']:,.0f} ± {lc_a['odd']['error']:,.0f} ppm ({lc_a['odd']['events']} transits)", f"{lc_b['odd']['depth']:,.0f} ± {lc_b['odd']['error']:,.0f} ppm ({lc_b['odd']['events']} transits)"],
         ['Even transits (2nd, 4th, …)', f"{lc_a['even']['depth']:,.0f} ± {lc_a['even']['error']:,.0f} ppm ({lc_a['even']['events']} transits)", f"{lc_b['even']['depth']:,.0f} ± {lc_b['even']['error']:,.0f} ppm ({lc_b['even']['events']} transits)"],
         ['NASA’s odd/even figure', f"{a['dv']['odd_even_sigma']}σ", f"{b['dv']['odd_even_sigma']}σ"],
-        ['Upper limit, equal-length dip at half orbit', f"{sec(a)['upper_3sigma']:,.0f} ppm", f"{sec(b)['upper_3sigma']:,.0f} ppm"],
-        ['Strongest dip in the phase scan', f"{lc_a['secondary_scan']['max_z']:.1f}σ at phase {lc_a['secondary_scan']['max_z_phase']:.2f}", f"{lc_b['secondary_scan']['max_z']:.1f}σ at phase {lc_b['secondary_scan']['max_z_phase']:.2f}"],
-        ['Scan scatter (1.0 = pure noise)', f"{lc_a['secondary_scan']['robust_z_scatter']:.2f}", f"{lc_b['secondary_scan']['robust_z_scatter']:.2f}"],
+        ['Upper limit, equal-length dip at half orbit', row_limit(a), row_limit(b)],
+        ['Strongest dip in the phase scan', row_scan(a), row_scan(b)],
+        ['Scan scatter (1.0 = pure noise)', row_scan(a, True), row_scan(b, True)],
         ['Depth, other baselines', ', '.join(f"{c['depth']:,.0f}" for c in lc_a['baseline_checks']) + ' ppm', ', '.join(f"{c['depth']:,.0f}" for c in lc_b['baseline_checks']) + ' ppm'],
         ['Depth vs NASA', f"{lc_a['depth_vs_archive_sigma']:+.1f}σ ({lc_a['depth_ratio_to_archive']:.0%})", f"{lc_b['depth_vs_archive_sigma']:+.1f}σ ({lc_b['depth_ratio_to_archive']:.0%})"],
     ])}<p>Odd and even are counted from the first listed transit. “Dip half an orbit later” is a box fit at phase 0.5 with a duration equal to the transit. A dip at that time would suggest two similar stars eclipsing each other. The phase scan repeats the fit at {lc_a['secondary_scan']['phases']} other phases to show how large noise-only dips are for this star.</p></details>

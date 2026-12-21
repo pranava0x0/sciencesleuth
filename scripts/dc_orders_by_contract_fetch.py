@@ -14,6 +14,7 @@ from datetime import date
 from pathlib import Path
 
 from detectors.contracts import no_phone, public_name
+from detectors.common import query_features
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'data/evidence/dc-contract-list/orders-by-contract.json'
@@ -29,10 +30,13 @@ def main():
             'where': f'({WHERE}) AND OBJECT_ID > {last}', 'outFields': 'OBJECT_ID,PONUMBER,STATUS,CONTRACTNUMBER,SUPPLIER,POTOTAL,FISCALYEAR,AGENCY_ACRONYM',
             'orderByFields': 'OBJECT_ID', 'resultRecordCount': 2000, 'f': 'json'})
         with urllib.request.urlopen(q, timeout=120) as r:
-            feats = [f['attributes'] for f in json.load(r).get('features', [])]
+            feats = [f['attributes'] for f in query_features(json.load(r), LAYER)]
         if not feats:
             break
-        last = feats[-1]['OBJECT_ID']
+        ids = [a['OBJECT_ID'] for a in feats]
+        if ids[0] <= last or any(b <= a for a, b in zip(ids, ids[1:])):
+            raise RuntimeError('Order pagination did not advance in OBJECT_ID order')
+        last = ids[-1]
         for a in feats:
             k = a['PONUMBER']
             if k not in best or (not (best[k]['AGENCY_ACRONYM'] or '').strip() and (a['AGENCY_ACRONYM'] or '').strip()):

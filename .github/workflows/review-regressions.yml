@@ -1,0 +1,30 @@
+name: Review regressions
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+permissions:
+  contents: read
+jobs:
+  regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact event commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Run offline failure-path regressions
+        run: python3 scripts/test_review_regressions.py -v
+      - name: Run existing detector and vendor checks
+        run: |
+          python3 scripts/test_detectors.py
+          python3 scripts/test_dc_vendor_profiles.py
+          python3 scripts/test_site_privacy.py
+      - name: Check compiled Python
+        run: python3 -m compileall -q scripts

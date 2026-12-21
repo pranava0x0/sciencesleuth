@@ -64,11 +64,11 @@ def main(argv=None):
     else:
         run_date = date.today().isoformat()
     folder = OUT / run_date
-    folder.mkdir(parents=True, exist_ok=True)
     index = []
+    pending = {}
     for m in mods:
         out = run(m, a.fetch, run_date)
-        (folder / f'{m.NAME}.json').write_text(json.dumps(out, indent=1) + '\n')
+        pending[f'{m.NAME}.json'] = json.dumps(out, indent=1) + '\n'
         flags = out['result'].get('flags', [])
         index.append({'name': m.NAME, 'category': m.CATEGORY, 'question': m.QUESTION, 'summary': out['result']['summary'], 'flags': len(flags)})
         print(f"{m.NAME}: {out['result']['summary']}")
@@ -76,7 +76,12 @@ def main(argv=None):
     if old.exists() and a.only:   # keep detectors that this partial run skipped
         kept = [d for d in json.loads(old.read_text())['detectors'] if d['name'] not in {i['name'] for i in index}]
         index = sorted(kept + index, key=lambda d: [m.NAME for m in ALL].index(d['name']))
-    (folder / 'index.json').write_text(json.dumps({'run_date': run_date, 'detectors': index}, indent=1) + '\n')
+    pending['index.json'] = json.dumps({'run_date': run_date, 'detectors': index}, indent=1) + '\n'
+    # Finish every selected analysis and serialization before replacing published output.
+    # In particular, a failed rerun of the latest date must leave its old files intact.
+    folder.mkdir(parents=True, exist_ok=True)
+    for name, content in pending.items():
+        (folder / name).write_text(content)
     missing = [m.NAME for m in ALL if m.NAME not in {d['name'] for d in index}]
     if missing:   # a partial run on a new date must not replace the complete run the page builds from
         print(f"latest.json not updated: {run_date} lacks {', '.join(missing)}")

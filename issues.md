@@ -160,3 +160,17 @@ Open items:
 - Epoch time series were not downloaded (DataLink); the V630 Cas range uses DR4 summary columns. The RUWE 1.4 line is from EDR3 work.
 - Archive queries run in the owner's browser and transcribed; the cloud workspace cannot reach gea.esac.esa.int.
 - abctsi.com links stay http: its https certificate is for another name (checked 21 Dec 2026).
+
+## Code review of PRs 1–6, 21 December 2026
+
+Regression tests: `scripts/test_review_regressions.py`. The baseline CI run reproduced these failures before the fixes.
+
+- PR 1, Council matching: a search for CW1234 also accepted CW12345 or XCW1234. Match the complete identifier, while allowing highlight tags and whitespace within it. Existing frozen Council matches have not been re-fetched.
+- PR 2, detector publication: a later failed detector could leave the latest folder partially overwritten with its old index. Complete analysis and serialization before writing selected results. This protects against acquisition/analysis failures; it is not a filesystem transaction.
+- PR 3, acquisitions: ArcGIS HTTP-200 error envelopes and malformed payloads were treated as empty results. Reject them before saving, honor continuing short pages, and reject pagination that makes no progress. Fetch both vendor orders and contracts before replacing either snapshot.
+- PR 3, Council refresh: cached negative results were never searched again despite a new retrieval date. Re-query current and retained targets, retain vendor mappings, and reject malformed search responses.
+- PR 5, missing measurements: empty off-transit scans and negative fitted depths crashed analysis or page rendering. Report unavailable measurements, omit impossible radius estimates, and do not treat an unmeasured secondary eclipse as a passing check.
+- PR 6, privacy: SVG figures were omitted from the scrub/check, and numbered or uppercase street names were missed. Include SVG and those address forms, retaining citation and year controls. Pattern checks remain bounded detection, not proof that arbitrary prose has no addresses.
+- PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
+
+Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
