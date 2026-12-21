@@ -21,3 +21,6 @@ Distinguish this site's measurements from published discoveries by other teams. 
 
 ## Verification
 Check tablet, phone and desktop widths. Count rendered content first. Open the affected views and test keyboard navigation, anchors, disclosures and filters. Check table cells and card text widths, not just page overflow. A page can have no overflow and still be unreadable.
+
+## Describe the contribution
+Separate our measurements and follow-ups from previously reported findings. A catalog absence does not establish a new planet. A screen flag does not establish a new case. Keep negative controls and failed tests available, but do not fill the highlights with outside discoveries presented as substitutes for our work.
