@@ -14,13 +14,15 @@ DOCS = Path(__file__).resolve().parent.parent / 'docs'
 TYPES = ('.html', '.json', '.csv', '.md', '.js', '.txt', '.svg')
 PHONE = re.compile(r'(?<![\d.\-/#=])(?:\(\d{3}\) ?|\b[2-9]\d{2}[-.])\d{3}[-.]\d{4}\b(?![\d\-])')
 STREET = r'(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Place|Pl|Lane|Ln|Boulevard|Blvd|Way|Terrace|Court|Ct)'
-ADDRESS = re.compile(r"(?<![\w.,-])(\d{1,5}) ((?:(?:[A-Z][A-Za-z'’-]*[.,]?|\d+(?i:st|nd|rd|th)) ){1,4}(?i:" + STREET + r'))\b(?:\.?,? (?:N\.W\.|N\.E\.|S\.W\.|S\.E\.|(?:NW|NE|SW|SE)\b))?')
+# Linking words show that a number belongs to a clause ("OPTION YEAR 2 WITH COATES AND LANE"), not a street.
+LINK = r'(?!(?i:with|and|for|to|from|between|by)\b)'
+ADDRESS = re.compile(r"(?<![\w.,-])(\d{1,5}) ((?:" + LINK + r"(?:[A-Z][A-Za-z'’-]*[.,]?|\d+(?i:st|nd|rd|th)) ){1,4}(?i:" + STREET + r'))\b(?:\.?,? (?:N\.W\.|N\.E\.|S\.W\.|S\.E\.|(?:NW|NE|SW|SE)\b))?')
 PHONE_OUT, ADDRESS_OUT = '[phone not shown]', '[address not shown]'
 
 
 def address(m):
-    # A project phase number is not a street number.
-    if re.search(r'\bphase\s*$', m.string[max(0, m.start() - 20):m.start()], re.I):
+    # A project phase or contract option year is not a street number.
+    if re.search(r'\b(?:phase|option year)\s*$', m.string[max(0, m.start() - 20):m.start()], re.I):
         return m[0]
     # "in 2017 Superior Court ruled" is a year and a court, not an address
     if 1900 <= int(m[1]) <= 2100 and re.search(r'Court$|Ct$', m[2], re.I):

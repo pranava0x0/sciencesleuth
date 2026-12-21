@@ -215,7 +215,7 @@ class PrivacyCoverage(unittest.TestCase):
         for value in ('In 2017 Superior Court ruled', 'KIC 7300182', 'D.C. Code 1-204.51',
                       'A $165,000 ethics fine went to court', 'Phase 4 13th Street Roadway',
                       'Contract 2018-20 with St. Elizabeths I LP',
-                      '12 orders on the way', '2 cases went to court'):
+                      'CONTRACT FOR OPTION YEAR 2 WITH COATES AND LANE ENTERPRISES', '12 orders on the way', '2 cases went to court'):
             self.assertEqual(privacy.scrub(value), value)
 
     def test_served_svg_is_checked_and_scrubbed(self):
