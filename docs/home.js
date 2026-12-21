@@ -21,7 +21,7 @@ window.addEventListener('popstate', () => chooseCategory(new URLSearchParams(loc
 // On wide screens the directory of every page stays open beside the cards.
 const directory = document.getElementById('directory');
 if (directory) {
-  const wideHome = matchMedia('(min-width: 1000px)');
+  const wideHome = matchMedia('(min-width: 1200px)');
   const syncDirectory = () => { directory.open = wideHome.matches; directory.classList.toggle('wide', wideHome.matches); };
   syncDirectory();
   wideHome.addEventListener('change', syncDirectory);

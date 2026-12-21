@@ -1,9 +1,9 @@
 main.case{max-width:1050px;padding-top:35px;padding-bottom:35px}.category{font:500 18px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;margin:0 0 10px}.case h2{font-size:clamp(28px,4vw,42px);max-width:900px}.case h3{font:400 27px/1.2 Georgia,serif;margin:35px 0 14px}.case>p{max-width:780px;font-size:17px}.case figure{margin:30px 0}.case figure img{width:100%;height:auto;max-height:none}.case figcaption{font-size:12px}.case details{border-top:1px solid var(--line);padding-top:16px}.case .pair{display:grid;grid-template-columns:1fr 1fr;gap:25px}.case .pair figure{margin:10px 0}.case blockquote{border-left:3px solid var(--green);margin:25px 0;padding:5px 22px;font:25px/1.4 Georgia,serif}.case .data-link{font-size:14px}.case .connection{max-width:100%;overflow:auto}@media(max-width:700px){main.case{padding-top:25px}.case .pair{grid-template-columns:1fr}.case h3{font-size:25px}.case>p{font-size:16px}.case blockquote{font-size:22px}.case figure{margin:22px 0}}
 
-/* 2026-12-21 refresh */
-.case .category{display:inline-block;font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;background:var(--science);color:var(--science-ink)}
-.case .category.spending{background:var(--spending);color:var(--spending-ink)}.case .category.documents{background:var(--documents);color:var(--documents-ink)}
-.case h2{letter-spacing:-.03em}.case h3{font-size:24px}
-.case details:not(.auto){border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:4px 16px;margin-top:12px}
-.case details:not(.auto) details{border:0;padding:0;background:none}
-.case blockquote{font-family:var(--display);font-weight:600;border-radius:0 var(--radius) var(--radius) 0;background:var(--card)}
+
+/* Keep subject labels and methods readable without decorative badges or cards. */
+.case .category{display:block;font-size:15px;font-weight:500;padding:0;border:0;border-radius:0;background:none;color:var(--muted)}
+.case h2{letter-spacing:-.025em}
+.case details:not(.auto){border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:12px 0;margin-top:18px}
+.case details:not(.auto) details{border:0;padding:0}
+.case blockquote{font-family:Georgia,serif;font-weight:400;border-radius:0;background:none}

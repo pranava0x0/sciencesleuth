@@ -16,3 +16,8 @@ Apply user feedback to every investigation, including existing pages.
 - Keep mobile descriptions and earlier results collapsible.
 
 These rules guide new work and revisions, not just the last screenshot the user sent.
+
+
+- Home summaries name what was examined and what the records showed, in one or two sentences. Put the material uncertainty in the summary; do not clip it on phones.
+- Do not label a card “New lead”, “New check”, “New analysis” or “Experiment”. Explain the actual result instead. Subject labels such as “Maryland spending” or “Astronomy” are enough.
+- Replace vague assurances such as “price and payments checked out” with the comparison actually made. Avoid self-praise such as “our addition is a strict test” and filler such as “this one does”.
