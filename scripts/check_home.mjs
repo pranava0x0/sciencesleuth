@@ -93,6 +93,23 @@ try {
     }
   }
   assert.deepEqual(errors,[]);
+  for (const width of [375,1280]) {
+    await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:false});
+    for (const page of ['dc.html','dc-school-laptops.html','dc-case-studies.html']) {
+      await call('Page.navigate',{url:origin+'/'+page});
+      await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
+      assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
+      assert.equal(await evaluate("document.querySelectorAll('.subject-menu').length"),3);
+      assert.ok(await evaluate("document.querySelectorAll('main table').length")>0);
+      const dimensions=await evaluate("({width:innerWidth,scroll:document.documentElement.scrollWidth})");
+      assert.ok(dimensions.scroll<=width+1,JSON.stringify({page,...dimensions}));
+      if(page==='dc-school-laptops.html') {
+        assert.equal(await evaluate("document.querySelectorAll('#itemized-prices tbody tr').length"),11);
+        assert.ok(await evaluate("document.querySelector('#itemized-prices').textContent.includes('$13,478,554.40')"));
+      }
+      console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
+    }
+  }
   // Also load the affected case page, whose optional measurements must render.
   await call('Page.navigate',{url:origin+'/kepler-two-more.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
