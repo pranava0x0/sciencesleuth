@@ -23,3 +23,26 @@ For each group, please provide:
 - Procurement-related correspondence about splitting, combining or allocating these specific orders, between requisition creation and final payment.
 
 Please distinguish records that do not exist from records withheld. If another office holds a category, please identify that office. A rolling electronic production is welcome. This request seeks records, not a conclusion about wrongdoing.
+
+## School quantity follow-up — draft, not submitted
+
+For bulk order PO726151 under GAGA-2025-C-0142, provide:
+
+- The itemized invoices underlying all payment vouchers, especially VOO94780 and VOO94783, each recorded at $1,848.80 on 22 September 2025.
+- Item identifiers, quantities and unit prices on each invoice; credits, replacements and returns; receiving reports; asset/serial lists; delivery allocation by school; warranty activation and deployment acceptance.
+- Reconciliation of the 18,000 asset tags with 14,576 laptops, including the disposition of the additional 3,424 tags and any approved change in quantities.
+- The document explaining the repair-service line's printed extension versus its quantity × unit price, and which figure was invoiced.
+- The receipt and closeout history explaining the current “Receiving” order status.
+
+For Dunbar order GAGA-2025-T-0233, provide the purchase-order identifier, invoices and receiving records, school asset inventory, deployment acceptance, and the CW105702 terms and amendments effective when the order was issued. Identify whether any items were also allocated under the separate bulk order; do not treat the two agreements as one purchase without a document establishing that relationship.
+
+## Staffing allocation follow-up — separate draft for OCFO, not submitted
+
+For contract CFOPD-22-C-021 and these T016 orders:
+
+- Fiscal 2025: PO715199 and PO715212.
+- Fiscal 2026: PO732310 and PO731137.
+
+Provide the task orders and revisions, authorized positions and hours, applicable hourly rates and fees, invoices and credits, accepted timesheets and deliverables, and allocation between Capital and Local funding. A stable anonymized worker identifier is sufficient to test whether the same person and hours were billed to more than one order; personal contact information, bank details and tax identifiers are not requested. Distinguish separate workers from split funding for one worker and show how total hours are reconciled across funding sources.
+
+The public order titles share a role label and amount. They do not establish that the same worker or hours were billed twice. [Order worksheet and original query](data/dc-repeated-role-orders.json).

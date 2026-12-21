@@ -108,6 +108,11 @@ try {
         assert.equal(await evaluate("document.querySelectorAll('#quantity-reconciliation tbody tr').length"),17);
         assert.equal(await evaluate("document.querySelectorAll('#quantity-reconciliation table caption a').length"),2);
         assert.ok(await evaluate("document.querySelector('#itemized-prices').textContent.includes('$13,478,554.40')"));
+        await evaluate("document.querySelector('#quantity-reconciliation details').open=true;document.querySelector('#quantity-reconciliation').scrollIntoView()");
+        await evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
+        const caseShot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
+        for(let i=0;i<caseShot.data.length;i+=16000)console.log('CASE_SHOT '+width+' '+i+' '+caseShot.data.slice(i,i+16000));
+
       }
       console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
     }

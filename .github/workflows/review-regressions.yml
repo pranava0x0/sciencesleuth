@@ -34,6 +34,7 @@ jobs:
               page.main()
           assert before == [hashlib.sha256(p.read_bytes()).hexdigest() for p in files], 'Follow-up build is not idempotent'
           PY
+          git diff --exit-code -- docs/data/dc-school-reconciliation.json docs/dc-school-laptops.html docs/dc-fraud-methods.html
       - name: Run offline failure-path regressions
         run: python3 scripts/test_review_regressions.py -v
       - name: Run all standard-library test scripts
