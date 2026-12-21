@@ -12,5 +12,7 @@ Apply user feedback to every investigation, including existing pages.
 - Explain why the specific document or target was selected.
 - Use the same menu and category names on every page. Verify mobile navigation, image readability and overflow before publishing.
 - Avoid vague titles such as “seven dips, close to the target,” and phrases such as “separate, sourced shortlist.” Name the object and the unanswered question.
+- Use literal questions and subject names. No poetic comma headlines, citation boasts, self-praise or process adjectives.
+- Keep mobile descriptions and earlier results collapsible.
 
 These rules guide new work and revisions, not just the last screenshot the user sent.

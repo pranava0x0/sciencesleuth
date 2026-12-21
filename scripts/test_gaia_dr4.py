@@ -23,6 +23,10 @@ class GaiaDR4(unittest.TestCase):
             self.assertFalse(t['companion_signal'])
         self.assertEqual(d['targets']['V630 Cas']['variable_class'], 'CV')
 
+    def test_period_fits_66_months(self):
+        # 66 months from mid-2014 ends in January 2020.
+        self.assertNotIn('2025', (ROOT / 'docs/gaia-dr4.html').read_text())
+
 
 if __name__ == '__main__':
     unittest.main()
