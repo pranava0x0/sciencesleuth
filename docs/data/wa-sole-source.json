@@ -1,0 +1,1189 @@
+{
+ "retrieved": "2026-12-20",
+ "title": "Why do 1,107 Washington state contracts cost exactly $30,000?",
+ "status": "New check of public records. No finding of improper purchasing.",
+ "sources": {
+  "datasets": [
+   {
+    "fiscal_year": 2022,
+    "id": "pwse-3zea",
+    "url": "https://data.wa.gov/d/pwse-3zea",
+    "rows": 67931,
+    "rows_updated": "2023-05-12",
+    "sha256": "1b34da349869bfba72596f8792d7c0122a782aaa9a43749755d1de7249c140ef"
+   },
+   {
+    "fiscal_year": 2023,
+    "id": "mz6y-pfem",
+    "url": "https://data.wa.gov/d/mz6y-pfem",
+    "rows": 74495,
+    "rows_updated": "2023-12-14",
+    "sha256": "6cae1259b21573cc4c2eca8ebc233fc99128da73b3c2f762fae3d5f08370c147"
+   },
+   {
+    "fiscal_year": 2024,
+    "id": "s8d5-pj78",
+    "url": "https://data.wa.gov/d/s8d5-pj78",
+    "rows": 79329,
+    "rows_updated": "2025-01-02",
+    "sha256": "c93d923d3c1aa5482a233c5a4e9ac3dc79f4afff859c727ad01b64399441073d"
+   },
+   {
+    "fiscal_year": 2025,
+    "id": "6fx9-ncas",
+    "url": "https://data.wa.gov/d/6fx9-ncas",
+    "rows": 91421,
+    "rows_updated": "2025-11-12",
+    "sha256": "b5b5215a8f084950ade8459fdc3e5745bce54df99a674042f747e7581d71aa10"
+   }
+  ],
+  "sole_source_law": "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.140",
+  "exceptions_law": "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.125",
+  "reporting_law": "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.210",
+  "direct_buy_policy": "https://des.wa.gov/policies-legal/policies-laws-rules-search/direct-buy-procurementspurchases-des-125-03",
+  "sole_source_policy": "https://des.wa.gov/policies-legal/policies-laws-rules-search/sole-source-contracts-des-140-00",
+  "sole_source_database": "https://des.wa.gov/purchase/washington-state-procurement-manual/access-sole-source-contracts-database"
+ },
+ "population": {
+  "rows_per_year": {
+   "2022": 67931,
+   "2023": 74495,
+   "2024": 79329,
+   "2025": 91421
+  },
+  "rows": 313176,
+  "families": {
+   "above_cap": 10073,
+   "families": 149986,
+   "in_histogram": 47721,
+   "no_positive_amount": 44628,
+   "start_outside_window_or_missing": 47564
+  },
+  "histogram_contracts": 47721,
+  "histogram_direct_buy": 19273
+ },
+ "heaping": {
+  "width": 1000,
+  "bins": [
+   {
+    "lo": 15000,
+    "hi": 16000,
+    "all": 457,
+    "db": 158
+   },
+   {
+    "lo": 16000,
+    "hi": 17000,
+    "all": 410,
+    "db": 136
+   },
+   {
+    "lo": 17000,
+    "hi": 18000,
+    "all": 419,
+    "db": 141
+   },
+   {
+    "lo": 18000,
+    "hi": 19000,
+    "all": 298,
+    "db": 84
+   },
+   {
+    "lo": 19000,
+    "hi": 20000,
+    "all": 930,
+    "db": 343
+   },
+   {
+    "lo": 20000,
+    "hi": 21000,
+    "all": 286,
+    "db": 95
+   },
+   {
+    "lo": 21000,
+    "hi": 22000,
+    "all": 342,
+    "db": 95
+   },
+   {
+    "lo": 22000,
+    "hi": 23000,
+    "all": 309,
+    "db": 89
+   },
+   {
+    "lo": 23000,
+    "hi": 24000,
+    "all": 322,
+    "db": 111
+   },
+   {
+    "lo": 24000,
+    "hi": 25000,
+    "all": 696,
+    "db": 233
+   },
+   {
+    "lo": 25000,
+    "hi": 26000,
+    "all": 262,
+    "db": 117
+   },
+   {
+    "lo": 26000,
+    "hi": 27000,
+    "all": 272,
+    "db": 97
+   },
+   {
+    "lo": 27000,
+    "hi": 28000,
+    "all": 255,
+    "db": 83
+   },
+   {
+    "lo": 28000,
+    "hi": 29000,
+    "all": 232,
+    "db": 90
+   },
+   {
+    "lo": 29000,
+    "hi": 30000,
+    "all": 1451,
+    "db": 852
+   },
+   {
+    "lo": 30000,
+    "hi": 31000,
+    "all": 155,
+    "db": 15
+   },
+   {
+    "lo": 31000,
+    "hi": 32000,
+    "all": 182,
+    "db": 23
+   },
+   {
+    "lo": 32000,
+    "hi": 33000,
+    "all": 179,
+    "db": 28
+   },
+   {
+    "lo": 33000,
+    "hi": 34000,
+    "all": 174,
+    "db": 22
+   },
+   {
+    "lo": 34000,
+    "hi": 35000,
+    "all": 245,
+    "db": 36
+   },
+   {
+    "lo": 35000,
+    "hi": 36000,
+    "all": 172,
+    "db": 28
+   },
+   {
+    "lo": 36000,
+    "hi": 37000,
+    "all": 138,
+    "db": 19
+   },
+   {
+    "lo": 37000,
+    "hi": 38000,
+    "all": 172,
+    "db": 24
+   },
+   {
+    "lo": 38000,
+    "hi": 39000,
+    "all": 140,
+    "db": 33
+   },
+   {
+    "lo": 39000,
+    "hi": 40000,
+    "all": 955,
+    "db": 485
+   },
+   {
+    "lo": 40000,
+    "hi": 41000,
+    "all": 108,
+    "db": 11
+   },
+   {
+    "lo": 41000,
+    "hi": 42000,
+    "all": 139,
+    "db": 8
+   },
+   {
+    "lo": 42000,
+    "hi": 43000,
+    "all": 117,
+    "db": 7
+   },
+   {
+    "lo": 43000,
+    "hi": 44000,
+    "all": 123,
+    "db": 5
+   },
+   {
+    "lo": 44000,
+    "hi": 45000,
+    "all": 206,
+    "db": 11
+   },
+   {
+    "lo": 45000,
+    "hi": 46000,
+    "all": 132,
+    "db": 8
+   },
+   {
+    "lo": 46000,
+    "hi": 47000,
+    "all": 133,
+    "db": 8
+   },
+   {
+    "lo": 47000,
+    "hi": 48000,
+    "all": 130,
+    "db": 7
+   },
+   {
+    "lo": 48000,
+    "hi": 49000,
+    "all": 109,
+    "db": 5
+   },
+   {
+    "lo": 49000,
+    "hi": 50000,
+    "all": 707,
+    "db": 22
+   },
+   {
+    "lo": 50000,
+    "hi": 51000,
+    "all": 127,
+    "db": 7
+   },
+   {
+    "lo": 51000,
+    "hi": 52000,
+    "all": 89,
+    "db": 5
+   },
+   {
+    "lo": 52000,
+    "hi": 53000,
+    "all": 106,
+    "db": 3
+   },
+   {
+    "lo": 53000,
+    "hi": 54000,
+    "all": 101,
+    "db": 12
+   },
+   {
+    "lo": 54000,
+    "hi": 55000,
+    "all": 142,
+    "db": 5
+   },
+   {
+    "lo": 55000,
+    "hi": 56000,
+    "all": 96,
+    "db": 5
+   },
+   {
+    "lo": 56000,
+    "hi": 57000,
+    "all": 96,
+    "db": 4
+   },
+   {
+    "lo": 57000,
+    "hi": 58000,
+    "all": 103,
+    "db": 5
+   },
+   {
+    "lo": 58000,
+    "hi": 59000,
+    "all": 85,
+    "db": 0
+   },
+   {
+    "lo": 59000,
+    "hi": 60000,
+    "all": 296,
+    "db": 14
+   }
+  ],
+  "ladder_all": [
+   {
+    "amount": 20000,
+    "exact": 600,
+    "at_or_under": 930,
+    "just_above": 286,
+    "ratio": 3.3
+   },
+   {
+    "amount": 25000,
+    "exact": 487,
+    "at_or_under": 696,
+    "just_above": 262,
+    "ratio": 2.7
+   },
+   {
+    "amount": 30000,
+    "exact": 1107,
+    "at_or_under": 1451,
+    "just_above": 155,
+    "ratio": 9.4
+   },
+   {
+    "amount": 35000,
+    "exact": 126,
+    "at_or_under": 245,
+    "just_above": 172,
+    "ratio": 1.4
+   },
+   {
+    "amount": 40000,
+    "exact": 732,
+    "at_or_under": 955,
+    "just_above": 108,
+    "ratio": 8.8
+   },
+   {
+    "amount": 45000,
+    "exact": 107,
+    "at_or_under": 206,
+    "just_above": 132,
+    "ratio": 1.6
+   },
+   {
+    "amount": 50000,
+    "exact": 567,
+    "at_or_under": 707,
+    "just_above": 127,
+    "ratio": 5.6
+   },
+   {
+    "amount": 55000,
+    "exact": 53,
+    "at_or_under": 142,
+    "just_above": 96,
+    "ratio": 1.5
+   },
+   {
+    "amount": 60000,
+    "exact": 181,
+    "at_or_under": 296,
+    "just_above": 80,
+    "ratio": 3.7
+   },
+   {
+    "amount": 65000,
+    "exact": 69,
+    "at_or_under": 134,
+    "just_above": 63,
+    "ratio": 2.1
+   },
+   {
+    "amount": 70000,
+    "exact": 122,
+    "at_or_under": 201,
+    "just_above": 82,
+    "ratio": 2.5
+   },
+   {
+    "amount": 75000,
+    "exact": 161,
+    "at_or_under": 216,
+    "just_above": 60,
+    "ratio": 3.6
+   }
+  ],
+  "ladder_direct_buy": [
+   {
+    "amount": 20000,
+    "exact": 230,
+    "at_or_under": 343,
+    "just_above": 95,
+    "ratio": 3.6
+   },
+   {
+    "amount": 25000,
+    "exact": 166,
+    "at_or_under": 233,
+    "just_above": 117,
+    "ratio": 2.0
+   },
+   {
+    "amount": 30000,
+    "exact": 677,
+    "at_or_under": 852,
+    "just_above": 15,
+    "ratio": 56.8
+   },
+   {
+    "amount": 35000,
+    "exact": 21,
+    "at_or_under": 36,
+    "just_above": 28,
+    "ratio": 1.3
+   },
+   {
+    "amount": 40000,
+    "exact": 414,
+    "at_or_under": 485,
+    "just_above": 11,
+    "ratio": 44.1
+   },
+   {
+    "amount": 45000,
+    "exact": 7,
+    "at_or_under": 11,
+    "just_above": 8,
+    "ratio": 1.4
+   },
+   {
+    "amount": 50000,
+    "exact": 14,
+    "at_or_under": 22,
+    "just_above": 7,
+    "ratio": 3.1
+   },
+   {
+    "amount": 55000,
+    "exact": 1,
+    "at_or_under": 5,
+    "just_above": 5,
+    "ratio": 1.0
+   },
+   {
+    "amount": 60000,
+    "exact": 11,
+    "at_or_under": 14,
+    "just_above": 3,
+    "ratio": 4.7
+   },
+   {
+    "amount": 65000,
+    "exact": 1,
+    "at_or_under": 3,
+    "just_above": 4,
+    "ratio": 0.8
+   },
+   {
+    "amount": 70000,
+    "exact": 5,
+    "at_or_under": 8,
+    "just_above": 1,
+    "ratio": 8.0
+   },
+   {
+    "amount": 75000,
+    "exact": 3,
+    "at_or_under": 6,
+    "just_above": 2,
+    "ratio": 3.0
+   }
+  ],
+  "limits": {
+   "30000": {
+    "amount": 30000,
+    "exact": 1107,
+    "at_or_under": 1451,
+    "just_above": 155,
+    "ratio": 9.4
+   },
+   "40000": {
+    "amount": 40000,
+    "exact": 732,
+    "at_or_under": 955,
+    "just_above": 108,
+    "ratio": 8.8
+   }
+  },
+  "limits_direct_buy": {
+   "30000": {
+    "amount": 30000,
+    "exact": 677,
+    "at_or_under": 852,
+    "just_above": 15,
+    "ratio": 56.8
+   },
+   "40000": {
+    "amount": 40000,
+    "exact": 414,
+    "at_or_under": 485,
+    "just_above": 11,
+    "ratio": 44.1
+   }
+  },
+  "placebo": {
+   "values": [
+    20000,
+    25000,
+    35000,
+    45000,
+    50000,
+    55000,
+    60000,
+    65000,
+    70000,
+    75000
+   ],
+   "median_ratio": 2.6,
+   "max_ratio": 5.6,
+   "max_at": 50000,
+   "median_exact": 143.5,
+   "max_exact": 600,
+   "max_exact_at": 20000,
+   "median_ratio_db": 2.5,
+   "above_limit_ratio_beaten": 0
+  },
+  "flags": {
+   "up_to_30k": {
+    "flagged": 1481,
+    "not_flagged": 16726,
+    "total": 18207
+   },
+   "from_30k_to_40k": {
+    "flagged": 322,
+    "not_flagged": 391,
+    "total": 713
+   },
+   "above_40k": {
+    "flagged": 40,
+    "not_flagged": 313,
+    "total": 353
+   }
+  },
+  "top_agencies": [
+   {
+    "code": "307",
+    "agency": "Department of Children, Youth, and Families",
+    "db_at_30000": 84,
+    "db_at_40000": 36,
+    "db_total": 278,
+    "n": 1127
+   },
+   {
+    "code": "300",
+    "agency": "Department of Social and Health Services",
+    "db_at_30000": 76,
+    "db_at_40000": 21,
+    "db_total": 743,
+    "n": 2608
+   },
+   {
+    "code": "303",
+    "agency": "Department of Health",
+    "db_at_30000": 68,
+    "db_at_40000": 48,
+    "db_total": 669,
+    "n": 2843
+   },
+   {
+    "code": "225",
+    "agency": "Washington State Patrol",
+    "db_at_30000": 58,
+    "db_at_40000": 7,
+    "db_total": 602,
+    "n": 1167
+   },
+   {
+    "code": "490",
+    "agency": "Department of Natural Resources",
+    "db_at_30000": 49,
+    "db_at_40000": 6,
+    "db_total": 525,
+    "n": 2262
+   },
+   {
+    "code": "227",
+    "agency": "Washington State Criminal Justice Training Commission",
+    "db_at_30000": 25,
+    "db_at_40000": 89,
+    "db_total": 304,
+    "n": 379
+   }
+  ],
+  "example": {
+   "code": "307",
+   "agency": "Department of Children, Youth, and Families",
+   "db_at_30000": 84,
+   "db_at_40000": 36,
+   "db_total": 278,
+   "n": 1127,
+   "vendors_at_30000": 31,
+   "top_vendors": [
+    {
+     "vendor": "First 5 FUNdamentals",
+     "contracts": 3
+    },
+    {
+     "vendor": "First Step Family Support Center",
+     "contracts": 3
+    },
+    {
+     "vendor": "Health and Justice Recovery Alliance",
+     "contracts": 3
+    }
+   ],
+   "share_of_all_exact_30000": 12.4,
+   "share_of_own_direct_buys": 30.2,
+   "purposes": [
+    {
+     "purpose": "NB - Payments to Providers for Direct Client Services",
+     "contracts": 63
+    },
+    {
+     "purpose": "CZ - Other Professional Services",
+     "contracts": 15
+    }
+   ]
+  },
+  "share_direct_buy_at_30000": 3.5,
+  "share_direct_buy_at_25000": 0.9
+ },
+ "sole_source": {
+  "totals": {
+   "all_usd": 45731971564,
+   "ss_usd": 2496444732,
+   "em_usd": 692072620,
+   "ss_exempt_usd": 180076633,
+   "families": 149986,
+   "ss_families": 5661,
+   "em_families": 605,
+   "ss_exempt_families": 867,
+   "share_ss": 5.5,
+   "share_em": 1.51,
+   "share_both": 7.0,
+   "agencies": 155
+  },
+  "agencies_over_50m": 41,
+  "by_share": [
+   {
+    "code": "085",
+    "agency": "Office of the Secretary of State",
+    "total": 57618678,
+    "sole_emergency": 26438651,
+    "share": 45.9,
+    "n_ss": 62,
+    "n_em": 1,
+    "n": 1312,
+    "usd_em": 50000
+   },
+   {
+    "code": "240",
+    "agency": "Department of Licensing",
+    "total": 245070954,
+    "sole_emergency": 94413500,
+    "share": 38.5,
+    "n_ss": 67,
+    "n_em": 0,
+    "n": 3060,
+    "usd_em": 0
+   },
+   {
+    "code": "360",
+    "agency": "University of Washington",
+    "total": 4046886294,
+    "sole_emergency": 1047607204,
+    "share": 25.9,
+    "n_ss": 2104,
+    "n_em": 4,
+    "n": 4356,
+    "usd_em": 9866534
+   },
+   {
+    "code": "375",
+    "agency": "Central Washington University",
+    "total": 53015503,
+    "sole_emergency": 9869261,
+    "share": 18.6,
+    "n_ss": 80,
+    "n_em": 0,
+    "n": 1035,
+    "usd_em": 0
+   },
+   {
+    "code": "365",
+    "agency": "Washington State University",
+    "total": 248454842,
+    "sole_emergency": 44386736,
+    "share": 17.9,
+    "n_ss": 539,
+    "n_em": 1,
+    "n": 3639,
+    "usd_em": 60000
+   },
+   {
+    "code": "540",
+    "agency": "Department of Employment Security",
+    "total": 224519823,
+    "sole_emergency": 38469489,
+    "share": 17.1,
+    "n_ss": 24,
+    "n_em": 1,
+    "n": 853,
+    "usd_em": 400000
+   },
+   {
+    "code": "340",
+    "agency": "Student Achievement Council",
+    "total": 66878733,
+    "sole_emergency": 8806800,
+    "share": 13.2,
+    "n_ss": 14,
+    "n_em": 0,
+    "n": 775,
+    "usd_em": 0
+   },
+   {
+    "code": "467",
+    "agency": "Recreation and Conservation Funding Board",
+    "total": 129973945,
+    "sole_emergency": 16237445,
+    "share": 12.5,
+    "n_ss": 7,
+    "n_em": 0,
+    "n": 220,
+    "usd_em": 0
+   }
+  ],
+  "by_dollars": [
+   {
+    "code": "360",
+    "agency": "University of Washington",
+    "total": 4046886294,
+    "sole_emergency": 1047607204,
+    "share": 25.9,
+    "n_ss": 2104,
+    "n_em": 4,
+    "n": 4356,
+    "usd_em": 9866534
+   },
+   {
+    "code": "303",
+    "agency": "Department of Health",
+    "total": 5694612558,
+    "sole_emergency": 554159424,
+    "share": 9.7,
+    "n_ss": 205,
+    "n_em": 444,
+    "n": 12803,
+    "usd_em": 495288117
+   },
+   {
+    "code": "300",
+    "agency": "Department of Social and Health Services",
+    "total": 6467732814,
+    "sole_emergency": 406771829,
+    "share": 6.3,
+    "n_ss": 137,
+    "n_em": 4,
+    "n": 24468,
+    "usd_em": 140520424
+   },
+   {
+    "code": "107",
+    "agency": "Washington State Health Care Authority",
+    "total": 6832389618,
+    "sole_emergency": 250949336,
+    "share": 3.7,
+    "n_ss": 379,
+    "n_em": 3,
+    "n": 8644,
+    "usd_em": 0
+   },
+   {
+    "code": "307",
+    "agency": "Department of Children, Youth, and Families",
+    "total": 1869799008,
+    "sole_emergency": 182374443,
+    "share": 9.8,
+    "n_ss": 188,
+    "n_em": 2,
+    "n": 4353,
+    "usd_em": 328380
+   },
+   {
+    "code": "350",
+    "agency": "Superintendent of Public Instruction",
+    "total": 1819318011,
+    "sole_emergency": 150189216,
+    "share": 8.3,
+    "n_ss": 233,
+    "n_em": 0,
+    "n": 2945,
+    "usd_em": 0
+   },
+   {
+    "code": "240",
+    "agency": "Department of Licensing",
+    "total": 245070954,
+    "sole_emergency": 94413500,
+    "share": 38.5,
+    "n_ss": 67,
+    "n_em": 0,
+    "n": 3060,
+    "usd_em": 0
+   },
+   {
+    "code": "405",
+    "agency": "Department of Transportation",
+    "total": 1012916851,
+    "sole_emergency": 72327088,
+    "share": 7.1,
+    "n_ss": 82,
+    "n_em": 1,
+    "n": 3205,
+    "usd_em": 287500
+   }
+  ],
+  "emergency": {
+   "by_agency": [
+    {
+     "agency": "Department of Health",
+     "n": 444,
+     "usd": 495288117
+    },
+    {
+     "agency": "Department of Social and Health Services",
+     "n": 4,
+     "usd": 140520424
+    },
+    {
+     "agency": "Department of Agriculture",
+     "n": 97,
+     "usd": 29493225
+    },
+    {
+     "agency": "University of Washington",
+     "n": 4,
+     "usd": 9866534
+    },
+    {
+     "agency": "Western Washington University",
+     "n": 10,
+     "usd": 5810725
+    }
+   ],
+   "by_start_year": {
+    "2018": 2,
+    "2019": 3,
+    "2020": 12,
+    "2021": 211,
+    "2022": 328,
+    "2023": 19,
+    "2024": 14,
+    "2025": 7
+   }
+  },
+  "repeat_pairs": {
+   "count": 44,
+   "named_count": 38,
+   "total": 306844242.12999994,
+   "top": [
+    {
+     "code": "300",
+     "agency": "Department of Social and Health Services",
+     "payee": "Kyndryl, Inc.",
+     "key": "KYNDRYL",
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "contracts": 4,
+     "total": 125082929,
+     "named": true,
+     "purpose": "ACES Maintenance Contract"
+    },
+    {
+     "code": "307",
+     "agency": "Department of Children, Youth, and Families",
+     "payee": "The Imagine Institute",
+     "key": "IMAGINE INSTITUTE",
+     "years": [
+      2022,
+      2024,
+      2025
+     ],
+     "contracts": 11,
+     "total": 28730748.159999996,
+     "named": true,
+     "purpose": "CZ - Other Professional Services"
+    },
+    {
+     "code": "360",
+     "agency": "University of Washington",
+     "payee": "BOSTON SCIENTIFIC",
+     "key": "BOSTON SCIENTIFIC",
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "contracts": 17,
+     "total": 20679830.660000004,
+     "named": true,
+     "purpose": "17 - Medical Equipment, Supplies, and Services"
+    },
+    {
+     "code": "350",
+     "agency": "Superintendent of Public Instruction",
+     "payee": "Washington School Principals Education Foundation",
+     "key": "WASHINGTON SCHOOL PRINCIPALS EDUCATION FOUNDATION",
+     "years": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "contracts": 16,
+     "total": 17427721,
+     "named": true,
+     "purpose": "Outdoor learning and overnight camp"
+    },
+    {
+     "code": "085",
+     "agency": "Office of the Secretary of State",
+     "payee": "Washington Public Affairs Netwrk",
+     "key": "WASHINGTON PUBLIC AFFAIRS NETWRK",
+     "years": [
+      2022,
+      2024,
+      2025
+     ],
+     "contracts": 3,
+     "total": 16207000,
+     "named": true,
+     "purpose": "CH - Communications Services"
+    },
+    {
+     "code": "300",
+     "agency": "Department of Social and Health Services",
+     "payee": "WorkForce Software, LLC",
+     "key": "WORKFORCE SOFTWARE",
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "contracts": 11,
+     "total": 12228524.25,
+     "named": true,
+     "purpose": "WorkForce Time Implementation"
+    },
+    {
+     "code": "303",
+     "agency": "Department of Health",
+     "payee": "American Indian Health Commission",
+     "key": "AMERICAN INDIAN HEALTH COMMISSION",
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "contracts": 11,
+     "total": 6453743,
+     "named": true,
+     "purpose": "FPHS Tribal Health"
+    },
+    {
+     "code": "300",
+     "agency": "Department of Social and Health Services",
+     "payee": "Healthcare Management Solutions LLC",
+     "key": "HEALTHCARE MANAGEMENT SOLUTIONS",
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "contracts": 5,
+     "total": 5900000,
+     "named": true,
+     "purpose": "Nursing Home Surveys"
+    },
+    {
+     "code": "300",
+     "agency": "Department of Social and Health Services",
+     "payee": "WA State Coalition Against Domestic Violence",
+     "key": "WA STATE COALITION AGAINST DOMESTIC VIOLENCE",
+     "years": [
+      2022,
+      2023,
+      2025
+     ],
+     "contracts": 4,
+     "total": 5462194,
+     "named": true,
+     "purpose": "Domestic Violence"
+    },
+    {
+     "code": "307",
+     "agency": "Department of Children, Youth, and Families",
+     "payee": "Teaching Strategies, LLC",
+     "key": "TEACHING STRATEGIES",
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "contracts": 5,
+     "total": 5193308.98,
+     "named": true,
+     "purpose": "ECEAP Child Assessment Training and Implementation"
+    }
+   ]
+  },
+  "amendments": {
+   "count": 157,
+   "excess": 168516341.70000005,
+   "top": [
+    {
+     "code": "360",
+     "agency": "University of Washington",
+     "payee": "WL GORE AND ASSOCIATES INC",
+     "contract": "UWM22309",
+     "first": 3165186,
+     "peak": 11017281,
+     "rows": 2,
+     "start": "2022-03-26",
+     "purpose": "17 - Medical Equipment, Supplies, and Services"
+    },
+    {
+     "code": "300",
+     "agency": "Department of Social and Health Services",
+     "payee": "Washington Information Network 211",
+     "contract": "1943-62822",
+     "first": 5200000,
+     "peak": 11200000,
+     "rows": 11,
+     "start": "2019-07-01",
+     "purpose": "WIN 2-1-1 Information Services"
+    },
+    {
+     "code": "360",
+     "agency": "University of Washington",
+     "payee": "MEDTRONIC CARDIAC AND VASCULAR GROUP",
+     "contract": "UWMC20312",
+     "first": 3103651,
+     "peak": 9044576,
+     "rows": 2,
+     "start": "2020-06-04",
+     "purpose": "17 - Medical Equipment, Supplies, and Services"
+    },
+    {
+     "code": "360",
+     "agency": "University of Washington",
+     "payee": "VIZIENT INC",
+     "contract": "UWM18-003",
+     "first": 4560968.74,
+     "peak": 10235766.05,
+     "rows": 2,
+     "start": "2017-12-01",
+     "purpose": "CZ - Other Professional Services"
+    },
+    {
+     "code": "360",
+     "agency": "University of Washington",
+     "payee": "THORATEC CORP",
+     "contract": "UWM22215",
+     "first": 3758895.63,
+     "peak": 9232082.42,
+     "rows": 2,
+     "start": "2022-05-02",
+     "purpose": "17 - Medical Equipment, Supplies, and Services"
+    },
+    {
+     "code": "405",
+     "agency": "Department of Transportation",
+     "payee": "SHI International Corp",
+     "contract": "K529",
+     "first": 1656724,
+     "peak": 6230138.69,
+     "rows": 147,
+     "start": "2011-10-01",
+     "purpose": "2011 - 2014 Microsoft Enterprise Agreement"
+    },
+    {
+     "code": "360",
+     "agency": "University of Washington",
+     "payee": "ST JUDE MEDICAL",
+     "contract": "UWM20320",
+     "first": 3228642.22,
+     "peak": 7567623.37,
+     "rows": 2,
+     "start": "2020-07-13",
+     "purpose": "17 - Medical Equipment, Supplies, and Services"
+    },
+    {
+     "code": "540",
+     "agency": "Department of Employment Security",
+     "payee": "Deloitte Consulting Llp",
+     "contract": "K7170",
+     "first": 3560000,
+     "peak": 7300000,
+     "rows": 8,
+     "start": "2021-07-01",
+     "purpose": "Sole Source Agreement to support PFML/LTSS and HB1073 and SB5097 requi"
+    }
+   ],
+   "withheld": 29
+  },
+  "example": {
+   "code": "300",
+   "agency": "Department of Social and Health Services",
+   "payee": "Kyndryl, Inc.",
+   "key": "KYNDRYL",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "contracts": 4,
+   "total": 125082929,
+   "named": true,
+   "purpose": "ACES Maintenance Contract"
+  }
+ },
+ "limitations": [
+  "The reports list contracts active in a fiscal year, as the agencies reported them. Agencies type the fields by hand: procurement type has dozens of spellings, and amounts are sometimes the total, the annual cost or the amount added by an amendment.",
+  "A contract is counted once per agency number and contract number across the four years. Amounts for part A are the first-reported amount of the original row; dollars in part B are the largest amount reported on any row for that contract, never added together.",
+  "Direct buy is a label the agency chooses. A contract labelled direct buy that is above the limit may be a mislabel, a small-business purchase, or a multi-year contract that restarted.",
+  "The small-business and veteran flags in the reports are the agency’s entries. They may not match the legal test, so the flag check shows a question, not a violation.",
+  "Fiscal year 2022 does not separate “sole source exempt from filing” from sole source; later years do. Shares from different years are not strictly comparable.",
+  "The state’s Sole Source Contracts Database requires a login and its public posting list is not published as a file, so filings and justifications could not be checked.",
+  "Payee names that do not look like organizations are withheld."
+ ],
+ "next_records": [
+  "The filed justification and DES approval for the example sole-source contracts, from the Sole Source Contracts Database or a public records request to DES",
+  "For direct buy contracts from $30,000.01 to $40,000: the agency’s record that the vendor met the small-business or veteran test",
+  "The agency purchase documents that set each exactly-$30,000 amount, and whether later work was added by amendment"
+ ],
+ "reproduce": "python3 scripts/wa_sole_source.py"
+}
