@@ -1,5 +1,5 @@
 """Build the case-study pages from data/evidence/dc-pattern-context/: docs/dc-veic.html (the
-Sustainable Energy Utility deep dive) and docs/dc-case-studies.html (public context for the other
+Sustainable Energy Utility contract) and docs/dc-case-studies.html (public context for the other
 patterns the checks flag). Inputs were read in a browser on the dates they carry. Standard library
 only. Run: python3 scripts/dc_pattern_context.py"""
 import html
@@ -120,7 +120,7 @@ def veic_page():
 <h3>Has anyone looked into it?</h3>
 <p>Yes. The inspector general, the DC Auditor and the program's own advisory board have each reviewed it, mostly on oversight and benchmarks rather than payments. We found no news coverage and no record of incentives paid or penalties applied.</p>
 {table(['Review', 'What it found'], review_rows)}
-<details><summary>Deep dive: questions the records leave open</summary><ul>{''.join(f'<li>{e(q)}</li>' for q in v['open'])}</ul><p>The records that would answer them are DOEE's incentive and penalty determinations for option years 1 to 5, the independent evaluator contract, and the invoices behind the fiscal 2022 vouchers.</p></details>
+<details><summary>Questions the records leave open</summary><ul>{''.join(f'<li>{e(q)}</li>' for q in v['open'])}</ul><p>The records that would answer them are DOEE's incentive and penalty determinations for option years 1 to 5, the independent evaluator contract, and the invoices behind the fiscal 2022 vouchers.</p></details>
 <p><strong>What this does not show.</strong> A large share for one supplier here follows from the law, not from a choice among bidders each year. We have not seen invoices, the evaluator's reports or DOEE's benchmark determinations.</p>
 <details><summary>Method, limits and sources</summary><p>Orders were read from the city's {link(s, 'orders')} (supplier name starting “VERMONT ENERGY”) on {long_date(n['orders_retrieved'])}; the layer keeps only the latest version of each order, dated by that version. Payments for PO650904 were read from the {link(s, 'payments')} on {long_date(n['payments_retrieved'])} and summed here; the portal masks bank numbers. Contract clauses were read in DOEE's posted copies, which show modifications through M23. Quotes are each source's own words. Other sources: {link(s, 'res2018')}.</p><p><a href="data/dc-veic.json">Results file</a> · <a href="{REPO}/tree/main/data/evidence/dc-pattern-context">Frozen inputs</a> · <a href="{REPO}/blob/main/scripts/dc_pattern_context.py">Reproduction code</a></p><p>This page was drafted with an AI assistant (Claude).</p></details>
 ''' + FOOT.format(date=long_date(v['retrieved']))
@@ -145,7 +145,7 @@ def cases_page():
 <p><strong>Compared with the norm:</strong> {e(x['norm'])}</p>
 <p><strong>Against the rules:</strong> {e(x['verdict'])}</p>
 <p><strong>The cap behind it:</strong> {e(x['cap']['text'])} <a href="dc-caps.html#{x['cap']['anchor']}">Why the cap exists and how often it is passed</a>.</p>
-<details><summary>Deep dive</summary><p>Rules that apply:</p><ul>{rules}</ul><ul><li><strong>What the data shows:</strong> {e(x['data'])}</li><li><strong>Ordinary explanation:</strong> {e(x['ordinary'])}</li><li><strong>What would make it a problem:</strong> {e(x['problem'])}</li><li><strong>Records that would settle it:</strong> {e(x['records'])}</li></ul><p>What public sources say:</p><ul>{src}</ul></details>''')
+<details><summary>Rules, records and remaining questions</summary><p>Rules that apply:</p><ul>{rules}</ul><ul><li><strong>What the data shows:</strong> {e(x['data'])}</li><li><strong>Ordinary explanation:</strong> {e(x['ordinary'])}</li><li><strong>What would make it a problem:</strong> {e(x['problem'])}</li><li><strong>Records that would settle it:</strong> {e(x['records'])}</li></ul><p>What public sources say:</p><ul>{src}</ul></details>''')
     page = HEAD.format(title='What do public records say about the patterns the checks flag?',
                        desc="Press releases, Council records, audits and news that explain or leave open the unusual DC card charges and purchase orders.") + f'''
 <p class="category">DC spending · Case studies</p>

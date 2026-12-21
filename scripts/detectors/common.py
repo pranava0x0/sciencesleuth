@@ -88,6 +88,20 @@ def rows_from_features(q, features):
     return rows
 
 
+def query_features(data, source):
+    """Reject failed, malformed or stalled responses before any snapshot is saved."""
+    if not isinstance(data, dict) or 'error' in data:
+        raise RuntimeError(f'{source}: invalid query response: {data}')
+    features = data.get('features')
+    if not isinstance(features, list) or any(
+            not isinstance(f, dict) or not isinstance(f.get('attributes'), dict)
+            for f in features):
+        raise RuntimeError(f'{source}: query response has no valid features list')
+    if not features and data.get('exceededTransferLimit'):
+        raise RuntimeError(f'{source}: query reports more records but returned an empty page')
+    return features
+
+
 def fetch(q, page=2000):
     """Ask the layer for every row of q, paging plain queries; grouped queries return in one call."""
     rows, offset = [], 0
@@ -100,7 +114,7 @@ def fetch(q, page=2000):
             data = json.load(r)
         if 'error' in data:
             raise RuntimeError(f"{q.layer}: {data['error']}")
-        got = rows_from_features(q, data.get('features', []))
+        got = rows_from_features(q, query_features(data, q.layer))
         if q.stats and not q.limit and (len(got) >= MAX_GROUPS or data.get('exceededTransferLimit')):
             raise RuntimeError(f'{q.where[:60]}...: grouped result hit the {MAX_GROUPS}-row limit; narrow the query before trusting it')
         rows += got

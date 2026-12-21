@@ -42,3 +42,4 @@ details.auto[open]>summary:after{content:'–'}
 details.auto>summary h3{margin:0!important;font-size:19px!important;line-height:1.25}
 .fold-note{font-size:13px;color:var(--muted);margin:14px 0 6px}
 @media(max-width:1420px){.site-menu.inline nav{font-size:13px;gap:0}.site-menu.inline nav a{padding:7px 8px}}
+@media(max-width:360px){header.site-header{gap:8px;padding-left:16px;padding-right:16px}.site-header h1{font-size:19px}}

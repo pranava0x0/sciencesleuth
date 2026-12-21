@@ -34,6 +34,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dc_dates as dd  # noqa: E402
+from detectors.common import query_features  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 EV = ROOT / 'data/evidence/dc-vendor-profiles'
@@ -69,11 +70,15 @@ def fetch_orders(v):
     rows, offset = [], 0
     while True:
         d = get(order_query(where) + f'&resultOffset={offset}&resultRecordCount=1000')
-        feats = [f['attributes'] for f in d.get('features', [])]
+        feats = [f['attributes'] for f in query_features(d, LAYER)]
+        ids = [r['OBJECT_ID'] for r in feats]
+        if ids and ((rows and ids[0] <= rows[-1]['OBJECT_ID'])
+                    or any(b <= a for a, b in zip(ids, ids[1:]))):
+            raise RuntimeError('Order pagination did not advance in OBJECT_ID order')
         rows += feats
-        if len(feats) < 1000:
+        if len(feats) < 1000 and not d.get('exceededTransferLimit'):
             break
-        offset += 1000
+        offset += len(feats)
     out = []
     for r in rows:
         out.append({
@@ -139,8 +144,9 @@ def fetch(only):
         d = EV / v['key']
         d.mkdir(parents=True, exist_ok=True)
         orders = fetch_orders(v)
-        (d / 'orders.json').write_text(json.dumps(orders, indent=1) + '\n')
         contracts = fetch_contracts(v, orders['rows'], suppliers)
+        # Keep the previous pair if either acquisition fails.
+        (d / 'orders.json').write_text(json.dumps(orders, indent=1) + '\n')
         (d / 'contracts.json').write_text(json.dumps(contracts, indent=1) + '\n')
         print(v['key'], len(orders['rows']), 'order rows,', len(contracts['rows']), 'contract records')
 

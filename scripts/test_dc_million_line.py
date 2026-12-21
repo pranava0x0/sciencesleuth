@@ -36,6 +36,11 @@ class MillionLine(unittest.TestCase):
   orders={o['po']:o for o in self.d['samu']['orders']}
   for x in cl['not_listed_numbers_matched_by_amount']:
    self.assertEqual(orders[x['po']]['contract'],'CW103897');self.assertEqual([c['contract'] for c in rows if c['amount']==x['amount']],[x['listed_contract']])
+ def test_contract_list_check(self):
+  src=read(ROOT/'data/evidence/dc-contract-list/contracts.json');a=[r[-1] or 0 for r in src['rows']];c=self.d['contract_list']
+  self.assertEqual(sum(990000<=x<1000000 for x in a),c['near_periods']);self.assertEqual(sum(x==1000000 for x in a),c['exactly_1m'])
+  self.assertEqual(sum(1000000<x<=1010000 for x in a),c['just_above']);self.assertEqual(sum(b['count'] for b in c['bins']),sum(800000<=x<1200000 for x in a))
+  self.assertEqual(sum(1 for x in a if 990000<=x<1000000 and x%10000),c['unround']['near'])
  def test_rebuild_is_stable(self):
   files=[ROOT/'docs/data/dc-million-line.json',ROOT/'docs/dc-million-line.html',ROOT/'docs/assets/dc-million-line.svg',ROOT/'docs/assets/dc-million-line-mobile.svg'];before=[p.read_bytes() for p in files]
   subprocess.run([sys.executable,'scripts/dc_million_line.py'],cwd=ROOT,stdout=subprocess.DEVNULL,check=True);self.assertEqual(before,[p.read_bytes() for p in files])

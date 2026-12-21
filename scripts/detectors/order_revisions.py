@@ -14,7 +14,7 @@ PARAMS = {
     'many': 5,           # five or more versions counts as heavily revised
     'top': 10,           # how many of the largest 5-9 version orders to list (all 10+ version large orders are listed)
 }
-BAND = ("CASE WHEN PONUMBER LIKE '%-V1_' THEN 'v10plus' WHEN PONUMBER LIKE '%-V5' OR PONUMBER LIKE '%-V6' OR PONUMBER LIKE '%-V7' "
+BAND = ("CASE WHEN (PONUMBER LIKE '%-V__' OR PONUMBER LIKE '%-V___') THEN 'v10plus' WHEN PONUMBER LIKE '%-V5' OR PONUMBER LIKE '%-V6' OR PONUMBER LIKE '%-V7' "
         "OR PONUMBER LIKE '%-V8' OR PONUMBER LIKE '%-V9' THEN 'v5to9' WHEN PONUMBER LIKE '%-V2' OR PONUMBER LIKE '%-V3' "
         "OR PONUMBER LIKE '%-V4' THEN 'v2to4' ELSE 'v1' END")
 
@@ -26,7 +26,7 @@ def queries(p):
     f = ['ponumber', 'pototal', 'ordereddate', 'agency', 'supplier', 'contract']
     return {'by_band': Query(PO_LAYER, u, ['revisions', 'size', 'n', 't'], [BAND, size],
                              [('count', 'OBJECT_ID', 'n'), ('sum', 'POTOTAL', 't')]),
-            'largest_v10': Query(PO_LAYER, f"{u} AND PONUMBER LIKE '%-V1_' AND POTOTAL >= {p['large']}", f, out_fields=cols,
+            'largest_v10': Query(PO_LAYER, f"{u} AND (PONUMBER LIKE '%-V__' OR PONUMBER LIKE '%-V___') AND POTOTAL >= {p['large']}", f, out_fields=cols,
                                  order_by='POTOTAL DESC'),
             'largest_v5to9': Query(PO_LAYER, f"{u} AND POTOTAL >= {p['large']} AND (PONUMBER LIKE '%-V5' OR PONUMBER LIKE '%-V6' OR "
                                    "PONUMBER LIKE '%-V7' OR PONUMBER LIKE '%-V8' OR PONUMBER LIKE '%-V9')", f, out_fields=cols,

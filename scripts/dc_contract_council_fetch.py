@@ -53,7 +53,12 @@ def search(model, text, docs=False):
     p['documentSearch'] = docs
     p['pagination']['pageSize'] = 100
     time.sleep(0.3)
-    return (call('Search/SearchResult', p).get('searchResults') or {}).get('results') or []
+    data = call('Search/SearchResult', p)
+    result = data.get('searchResults') if isinstance(data, dict) and 'error' not in data else None
+    if not isinstance(result, dict) or 'results' not in result or (
+            result['results'] is not None and not isinstance(result['results'], list)):
+        raise RuntimeError('LIMS returned no valid search results')
+    return result['results'] or []
 
 
 def record(x):
@@ -66,10 +71,11 @@ def main():
     by, by_vendor = dict(saved.get('by_contract', {})), dict(saved.get('by_vendor', {}))
     model = call('search/GetSearch/')
     model.pop('masterData', None)
-    want = wanted()
+    # Recheck saved targets as well as new ones: the retrieval date must not
+    # imply that an old negative search has just been repeated when it has not.
+    want = {c: saved.get('vendor_of', {}).get(c, '') for c in by}
+    want.update(wanted())
     for c in want:
-        if c in by:
-            continue
         hits = {}
         for docs in (False, True):
             for x in search(model, c, docs):
@@ -78,10 +84,10 @@ def main():
         by[c] = sorted(hits.values(), key=lambda h: h['introduced'])
         print(c, len(by[c]))
     # Older filings name the vendor and not the number ("Proposed contract with PowerSchool Group, LLC").
-    for c, vendor in want.items():
-        phrase = name_phrase(vendor)
-        if by[c] or len(phrase) < 5 or phrase.upper() in by_vendor:
-            continue
+    phrases = set(by_vendor)
+    phrases.update(name_phrase(v).upper() for c, v in want.items()
+                   if not by[c] and len(name_phrase(v)) >= 5)
+    for phrase in sorted(phrases):
         hits = [record(x) for x in search(model, phrase) if phrase.upper() in ' '.join((x.get('title') or '').upper().replace(',', ' ').replace('.', ' ').split())]
         by_vendor[phrase.upper()] = sorted(hits, key=lambda h: h['introduced'])
         print(phrase, len(hits))
