@@ -28,7 +28,7 @@ from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = Path(os.environ.get('SLEUTH_VA_RAW', ROOT.parent / 'sciencesleuthing/data/raw/new/virginia'))
+RAW = Path(os.environ.get('SLEUTH_VA_RAW', ROOT / 'data/raw/new/virginia'))
 EVID = ROOT / 'data/evidence/va-purchase-limits'
 DOCS = ROOT / 'docs'
 FY_FIRST, FY_LAST = 2022, 2025

@@ -24,5 +24,32 @@ class Rules(unittest.TestCase):
         self.assertFalse((sp.DOCS / 'RUNLOG.md').exists())
 
 
+class Repository(unittest.TestCase):
+    def tracked(self):
+        import subprocess
+        root = sp.DOCS.parent
+        names = subprocess.run(['git', 'ls-files'], cwd=root, capture_output=True, text=True).stdout.split('\n')
+        return root, [n for n in names if n]
+
+    def test_no_run_log_is_tracked_and_the_pattern_is_ignored(self):
+        root, names = self.tracked()
+        self.assertEqual([n for n in names if 'runlog' in n.lower().replace('-', '').replace('_', '')], [])
+        self.assertIn('RUNLOG*', (root / '.gitignore').read_text())
+
+    def test_no_local_home_path_in_tracked_text(self):
+        import re
+        root, names = self.tracked()
+        local = re.compile(r'/Users/[A-Za-z]|/home/(?!user/)[a-z]\w*/|[A-Z]:\\\\Users')
+        hits = []
+        for n in names:
+            if n.endswith(('.py', '.md', '.html', '.json', '.csv', '.js', '.css', '.txt', '.svg')) and n != 'scripts/test_site_privacy.py':
+                try:
+                    if local.search((root / n).read_text(errors='ignore')):
+                        hits.append(n)
+                except FileNotFoundError:
+                    pass
+        self.assertEqual(hits, [])
+
+
 if __name__ == '__main__':
     unittest.main()

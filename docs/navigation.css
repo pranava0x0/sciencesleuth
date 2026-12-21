@@ -23,3 +23,22 @@ header.site-header{position:sticky;top:0;z-index:30;display:flex;align-items:cen
 .case button:focus-visible,button:focus-visible{outline:3px solid #843f22;outline-offset:3px}
 [hidden]{display:none!important}
 @media(max-width:700px){header.site-header{padding:9px 18px;min-height:62px}.site-header h1{font-size:23px}main.case{padding-top:22px}.case .category{font-size:13px}.case>p{font-size:16px}.case h2{font-size:30px}.case details{font-size:15px}.case figure img{max-height:70vh;object-fit:contain}footer{font-size:12px}}
+
+/* 2026-12-21 refresh: translucent header; on wide screens the menu becomes a row of links (one click). */
+header.site-header{background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);max-width:none;padding-left:max(20px,calc((100vw - 1280px)/2 + 40px));padding-right:max(20px,calc((100vw - 1280px)/2 + 40px))}
+.site-menu>summary{border-radius:999px;background:var(--card)}
+.site-menu nav{border-radius:var(--radius)}
+.site-menu.inline>summary{display:none}
+.site-menu.inline nav{position:static;display:flex;flex-wrap:nowrap;gap:2px;width:auto;max-width:none;padding:0;border:0;box-shadow:none;background:none;font-size:14px}
+.site-menu.inline nav a{padding:8px 11px;min-height:0;border-radius:999px;white-space:nowrap;color:var(--ink)}
+.site-menu.inline nav a:last-child{border:0;margin:0;border-radius:999px}
+.site-menu.inline nav a:hover,.site-menu.inline nav a[aria-current=page]{background:#e7efe9}
+/* Long pages on phones: each section folds under its heading (added by navigation.js). */
+details.auto{border-top:1px solid var(--line);margin:0;padding:0}
+details.auto>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0;list-style:none;color:var(--ink)}
+details.auto>summary::-webkit-details-marker{display:none}
+details.auto>summary:after{content:'+';font:400 24px/1 var(--display);color:var(--green);flex:none}
+details.auto[open]>summary:after{content:'–'}
+details.auto>summary h3{margin:0!important;font-size:19px!important;line-height:1.25}
+.fold-note{font-size:13px;color:var(--muted);margin:14px 0 6px}
+@media(max-width:1420px){.site-menu.inline nav{font-size:13px;gap:0}.site-menu.inline nav a{padding:7px 8px}}
