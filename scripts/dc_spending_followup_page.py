@@ -1,5 +1,6 @@
 """Render quantity reconciliation and repeated-supplier follow-up with nearby source links."""
 import html,json,re
+from datetime import datetime
 from pathlib import Path
 from decimal import Decimal
 ROOT=Path(__file__).resolve().parents[1]
@@ -12,23 +13,24 @@ def table(headers,rows,url,label):
 def school_block():
     d=read("dc-school-reconciliation.json");p=read("dc-school-price-audit.json");b=d["bulk"];q=d["dunbar"]
     worksheet="data/dc-school-reconciliation.json";bulk=p["bulk"]["source_url"];dunbar=p["dunbar"]["source_url"]
-    out='<section id="quantity-reconciliation"><h3>Do the quantities match?</h3>'
+    out='<section id="quantity-reconciliation" style="scroll-margin-top:6rem"><h3>Do the quantities match?</h3>'
     totals=('Contract, order and voucher totals all equal '+money(b["contract_total_usd"])+'.') if b["totals_equal"] else ('The totals differ: contract '+money(b["contract_total_usd"])+', orders '+money(b["order_total_usd"])+', vouchers '+money(b["voucher_total_usd"])+'.')
-    out+='<p>The captured records show '+str(len(b["purchase_orders"]))+' bulk purchase order(s), '+e(', '.join(b["purchase_orders"]))+', and '+str(b["voucher_count"])+' payment vouchers. '+totals+' Voucher counts do not establish separate itemized orders. '+a(worksheet,"Order and voucher worksheet")+'.</p>'
+    order_label="purchase order " if len(b["purchase_orders"])==1 else "purchase orders "
+    out+='<p>The records show '+order_label+e(', '.join(b["purchase_orders"]))+' and '+str(b["voucher_count"])+' payment vouchers. '+totals+' The vouchers record payments against the order. '+a(worksheet,"Order and voucher worksheet")+'.</p>'
     out+='<p>The contract specifies '+format(b["contract_laptops"],",")+' laptops and the same number of warranty, repair-coverage and deployment units. It also specifies '+format(b["tag_quantity"],",")+' tags to be affixed to devices, '+format(b["tags_above_laptop_count"],",")+' more than the laptop count. The allocation of those extra tags needs explaining. '+a(bulk+"#page=3","Price schedule, page 3")+'; '+a(bulk+"#page=10","Tag deliverable, page 10")+'.</p>'
     rows=[]
     for r in sorted(d["payment_rows"],key=lambda r:r["VoucherNumber"]):
         amount=Decimal(r["VoucherAmount"].replace("$","").replace(",",""))
         equivalent=amount/Decimal(p["bulk"]["bundle_usd"])
-        units="Tag allocation assumed" if amount==Decimal(p["bulk"]["items"][-1]["extended_usd"]) else str(int(equivalent)) if equivalent==equivalent.to_integral_value() else "Not whole bundles"
+        units="Matches tag total" if amount==Decimal(p["bulk"]["items"][-1]["extended_usd"]) else str(int(equivalent)) if equivalent==equivalent.to_integral_value() else "Not whole bundles"
         rows.append([r["VoucherNumber"],r["PaymentDate"],money(amount),units])
     equivalent_match=b["hypothetical_bundle_units"] is not None and Decimal(b["hypothetical_bundle_units"])==b["contract_laptops"]
     equivalent_text="That reproduces the authorized laptop count." if equivalent_match else "That does not reproduce the authorized laptop count."
     out+='<details><summary>Payment amounts and calculated laptop equivalents</summary><p>After allocating '+money(p["bulk"]["items"][-1]["extended_usd"])+' to tags, the other voucher dollars equal '+(format(int(b["hypothetical_bundle_units"]),",") if b["hypothetical_bundle_units"] is not None else 'a non-integer number of')+' bundles at '+money(p["bulk"]["bundle_usd"])+'. '+equivalent_text+' This does not measure invoiced or delivered units. '+a(worksheet,"Calculation and original payment rows")+'.</p>'
-    out+=table(["Voucher","Payment date","Amount","Calculated bundle equivalents"],rows,worksheet,"Payment rows and calculation assumption")
+    out+=table(["Voucher","Payment date","Amount","Laptops implied by amount"],rows,worksheet,"Payment rows and calculation assumption")
     out+='</details>'
     for group in d["duplicate_amount_candidates"]:
-        out+='<p>Vouchers '+e(', '.join(group["vouchers"]))+' each record '+money(group["amount_usd"])+' on '+e(group["date"])+'. Different deliveries could explain the matching amounts; invoices and receiving reports are needed to assess a repeated charge. '+a(worksheet,"Matching payment rows")+'.</p>'
+        out+='<p>Vouchers '+e(', '.join(group["vouchers"]))+' each record '+money(group["amount_usd"])+' on '+datetime.fromisoformat(group["date"]).strftime("%d %B %Y").lstrip("0")+'. Different deliveries could explain the matching amounts; invoices and receiving reports are needed to assess a repeated charge. '+a(worksheet,"Matching payment rows")+'.</p>'
     out+='<p>'+str(d["invoice_check"]["missing_invoice_numbers"])+' of '+str(b["voucher_count"])+' invoice-number fields are blank. Recorded order status: '+e('; '.join(k+': '+v for k,v in b["order_statuses"].items()))+'. A portal status may be outdated and does not prove receipt. '+a(worksheet,"Invoice fields and order status")+'.</p>'
     quantity_text="The deliverables table and price schedule list the same quantities for each line." if q["quantities_equal"] else "The deliverables table and price schedule disagree on quantities."
     installation_text="equal the Lenovo and Dell count" if q["installation_units"]==q["windows_devices"] else "differ from the Lenovo and Dell count"
@@ -42,7 +44,7 @@ def school_block():
 def methods_block():
     run=read("dc-spending-playbook-run.json");years=read("dc-supplier-years.json");roles=read("dc-repeated-role-orders.json")
     worksheet="data/dc-supplier-years.json";rolefile="data/dc-repeated-role-orders.json"
-    out='<section id="spending-followup"><h3>Repeated orders worth checking</h3>'
+    out='<section id="spending-followup" style="scroll-margin-top:6rem"><h3>Repeated orders worth checking</h3>'
     out+='<p>All '+str(len(run["checks"]))+' automated checks were rerun on their saved inputs. The separate yearly comparison covers '+format(years["coverage"]["input_orders"],",")+' order records from fiscal years 2022–2026. These are represented years, not a certified complete expenditure ledger. '+a("data/dc-spending-playbook-run.json","Run results and coverage")+'; '+a(worksheet,"Yearly order counts")+'.</p>'
     school=read("dc-school-reconciliation.json")
     conclusion="Payment dollars match the bulk contract." if school["bulk"]["totals_equal"] else "Payment dollars differ from the bulk contract."
