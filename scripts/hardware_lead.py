@@ -22,7 +22,7 @@ for number in ['BPA-PS-26-0029','C14711','CW110259','CW106236']:
             url='https://contracts.ocp.dc.gov/contracts/attachments/'+urllib.parse.quote(doc['id'],safe='')
             record=capture.fetch(number+'-document-'+str(i)+'-'+str(j),url,pages=())
             fetch.records.append(record);fetch.save_manifest()
-for p in (ROOT/'extracted').glob('*.txt'):
+for p in list((ROOT/'extracted').glob('*.txt'))+list((ROOT/'ocr').glob('*/combined.txt')):
     text=p.read_text()
-    print('HARDWARE_TEXT '+json.dumps(dict(file=p.name,text=text[:60000])),flush=True)
+    print('HARDWARE_TEXT '+json.dumps(dict(file=str(p.relative_to(ROOT)),text=text[:90000])),flush=True)
 print('HARDWARE_ARCHIVE',ROOT)
