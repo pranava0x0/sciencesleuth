@@ -8,6 +8,8 @@ import re
 import shutil
 import subprocess
 import urllib.request
+import urllib.parse
+import base64
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -93,6 +95,23 @@ SOURCES = [
     "name": "linked-school-orders-live",
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=PONUMBER%20IN%20('PO722484'%2C'PO722485'%2C'PO722492'%2C'PO712860'%2C'PO712808')&outFields=PONUMBER,POTOTAL,POTITLE,CONTRACTNUMBER,AGENCY_ACRONYM,SUPPLIER,ORDEREDDATE&f=pjson",
     "pages": []
+  },
+  {
+    "name": "dell-williamson-2025-quote",
+    "url": "https://public.destinyhosted.com/wilcodocs/2025/COM/20251125_1944/38619_Dell_Q-3000195743414.1_FY26_Bulk_order_1_Redacted.pdf",
+    "pages": [
+      1,
+      2,
+      11
+    ]
+  },
+  {
+    "name": "dell-weatherford-2025-quote",
+    "url": "https://wc.edu/about/administration-departments/board-of-trustees/files/FInal%20Board%20Packet%20May%202025.pdf",
+    "pages": [
+      12,
+      13
+    ]
   }
 ]
 def sha(data):
@@ -170,7 +189,7 @@ def fetch(name, url, payload=None, pages=()):
             if "search" in name:
                 rows = obj.get("results") if isinstance(obj, dict) else None
                 record["result_count"] = len(rows) if isinstance(rows, list) else None
-                print("SOURCE_QUERY " + json.dumps(dict(name=name, response=obj))[:14000])
+                print("SOURCE_QUERY " + json.dumps(dict(name=name, response=obj if name != "supplier-directory" else {"count": len(obj)}))[:14000])
             else:
                 print("SOURCE_QUERY " + json.dumps(dict(name=name, response=obj))[:14000])
     except Exception as exc:
@@ -190,6 +209,33 @@ def main():
     for number in ["C1652", "C1652-V5"]:
         save(fetch("search-" + number, "https://contracts.ocp.dc.gov/api/contracts/search",
                    {"FilterBy": [{"name": "ContractNumber", "value": number}], "OrderBy": []}))
+    # Search the supplier's complete catalogue as well as the order's reference.
+    save(fetch("supplier-directory", "https://contracts.ocp.dc.gov/api/contracts/suppliers"))
+    directory = ROOT / "original/supplier-directory.json"
+    if directory.exists():
+        names = json.loads(directory.read_text())
+        if isinstance(names, list):
+            for index, name in enumerate([n for n in names if isinstance(n, str) and "LASER ART" in n.upper()][:4]):
+                key = "search-laser-supplier-" + str(index)
+                save(fetch(key, "https://contracts.ocp.dc.gov/api/contracts/search",
+                           {"FilterBy": [{"name": "Supplier", "value": name}], "OrderBy": []}))
+                saved = ROOT / "original" / (key + ".json")
+                if saved.exists():
+                    result = json.loads(saved.read_text())
+                    rows = result.get("results", [])
+                    print("SUPPLIER_CONTRACTS " + json.dumps([{"number": r.get("contractNumber"), "start": r.get("startDate"), "end": r.get("endDate"), "id": r.get("id"), "title": r.get("title")} for r in rows]))
+                    for count, row in enumerate(rows[:12]):
+                        if not re.search(r"/20(?:1\d|2[0-2])$", row.get("startDate") or ""):
+                            continue
+                        detailkey = "laser-prior-detail-" + str(index) + "-" + str(count)
+                        save(fetch(detailkey, "https://contracts.ocp.dc.gov/api/contracts/details?id=" + urllib.parse.quote(row["id"])))
+    # The two cited OCR pages are also emitted as images for visual verification.
+    for number in [2, 3]:
+        candidates = sorted((ROOT / "ocr/laser-2023-agreement").glob("page-*.png"))
+        if len(candidates) >= number:
+            encoded = base64.b64encode(candidates[number - 1].read_bytes()).decode()
+            for offset in range(0, len(encoded), 16000):
+                print("OCR_IMAGE " + str(number) + " " + str(offset) + " " + encoded[offset:offset + 16000])
     (ROOT / "README.txt").write_text(
         "Original source bytes are in original/. Separate text-layer extraction is in extracted/.\n"
         "Text-layer extraction is attempted first. OCR page images and separate text are saved under ocr/ when needed.\n"
