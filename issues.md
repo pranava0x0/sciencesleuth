@@ -100,3 +100,10 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 - The temperature record is joined across two stations. Neither station's move or instrument history was checked, and the data cannot separate city warming from regional warming.
 - The bloom sources are not independent: the EPA file draws on Park Service and festival records. The 70%-open call is a staff judgment whose consistency over a century was not checked. No Park Service page with the full series was found.
 - The degree-day model is weaker (5.4 days) and badly misdates warm-winter years (2017, 2023). There is one fixed split at 2000 and one site.
+
+## Anacostia tunnels check (20 Dec 2026)
+
+- No continuous tidal Anacostia oxygen record exists before 2023; the one tidal sensor covers April-October 2023 only. The check uses the city's mid-morning grab readings, which miss overnight lows.
+- Sampling visits per summer roughly doubled from 2017, and 2013 and 2020 are missing or thin, so the before and after periods are not sampled alike.
+- Only 2 summers follow the Northeast Boundary Tunnel. The weather model is weak (R-squared 0.06), so ranges are wide and no fall is not the same as no effect.
+- The Potomac control sits near 0%, so it says little about weather. Reading depth is taken from the sample ID suffix because the depth column is empty.
