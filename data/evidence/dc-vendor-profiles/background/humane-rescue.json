@@ -1,0 +1,200 @@
+{
+ "key": "humane-rescue",
+ "name": "Humane Rescue Alliance",
+ "retrieved": "2026-12-20",
+ "summary": "The Washington Humane Society, which operates as the Humane Rescue Alliance, is a Washington, DC animal-welfare charity that ran the city's animal shelter and animal control service under contract for more than four decades. The contract ended on 31 December 2024 and the Brandywine Valley SPCA took over on 1 January 2025. In August 2025 the DC Auditor reported that DC Health had not adequately monitored the contract and that the Alliance had not provided all deliverables.",
+ "facts": [
+  {
+   "topic": "identity",
+   "statement": "The organisation's audited accounts say it is a not-for-profit founded in 1870 that has run the District's animal control programme under contract since 1980.",
+   "source_title": "Humane Rescue Alliance audited financial statements, year ended September 30, 2022 (hosted by St. Hubert's Animal Welfare Center)",
+   "source_url": "https://www.sthuberts.org/s/Humane-Rescue-Alliance-9302022-Audited-Financial-Statements.pdf",
+   "source_date": "2022-09-30",
+   "quote": "is a not-for-profit organization founded in 1870 to provide and promote animal welfare in the District of Columbia",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "identity",
+   "statement": "It merged with St. Hubert's Animal Welfare Center of New Jersey in August 2019.",
+   "source_title": "Humane Rescue Alliance audited financial statements, year ended September 30, 2022",
+   "source_url": "https://www.sthuberts.org/s/Humane-Rescue-Alliance-9302022-Audited-Financial-Statements.pdf",
+   "source_date": "2022-09-30",
+   "quote": "On August 27, 2019, the Alliance and New Jersey based St. Hubert's Giralda d/b/a St. Hubert's Animal Welfare Center (St. Hubert's) merged",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "The Internal Revenue Service lists the Washington Humane Society (EIN 53-0219724) in Washington, DC as a 501(c)(3) organisation with a ruling date of 1937.",
+   "source_title": "ProPublica Nonprofit Explorer API, Washington Humane Society",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/530219724",
+   "source_date": "1937",
+   "quote": "\"ruling_date\":\"1937-06-01\"",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "Its tax return for the year ending September 2024 reported revenue of $23,841,638 and expenses of $31,147,775.",
+   "source_title": "ProPublica Nonprofit Explorer API (Form 990 extracts)",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/530219724",
+   "source_date": "2024",
+   "quote": "\"totrevenue\":23841638",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "Contract CW104540 was signed on 25 March 2023 for animal control, disease prevention and shelter services for the Department of Health, at up to $3,441,342 for April to September 2023.",
+   "source_title": "Council of the District of Columbia, emergency declaration resolution for Modifications 4 and 5 to Contract CW104540",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2024/09/WF-Attachment-2206730-Humane-Rescue-Alliance-Emer-Decl_.pdf",
+   "source_date": "2024-09",
+   "quote": "to provide comprehensive animal control, disease prevention, and shelter services to DOH, in the not-to-exceed amount of $3,441,342 for the period April 1, 2023, through September 30, 2023",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "The first option year (October 2023 to September 2024) was raised to $5,900,000, and the final extension covered only October to December 2024 for up to $2,044,191.",
+   "source_title": "Council of the District of Columbia, emergency declaration resolution for Modifications 4 and 5 to Contract CW104540",
+   "source_url": "https://dccouncil.gov/wp-content/uploads/2024/09/WF-Attachment-2206730-Humane-Rescue-Alliance-Emer-Decl_.pdf",
+   "source_date": "2024-09",
+   "quote": "exercise option year two of the contract in the not-to-exceed amount of $2,044,191 for the period October 1, 2024, through December 31, 2024",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "DC Health's account of the separation: the Alliance told the agency in December 2023 that it intended to stop several functions of the contract, and later said it would end shelter services on 31 December 2024.",
+   "source_title": "DC Department of Health statement, reproduced by PoPville, 'DC Health and Humane Rescue Alliance Separation: Official Statement'",
+   "source_url": "https://www.popville.com/2024/09/dc-health-and-humane-rescue-alliance-separation-official-statement/",
+   "source_date": "2024-09-13",
+   "quote": "In December 2023, the Humane Rescue Alliance (HRA) notified DC Health of their intention to discontinue several key functions of the long-standing animal care and control contract with the District",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "The Alliance's account: after months of talks in which it proposed four models, the District told it the city would take on all the contract services; its chief operating officer cited tight finances on both sides.",
+   "source_title": "WTOP News, 'From dog bites to shelters, DC's Health Department and Humane Rescue Alliance prepare for changeover'",
+   "source_url": "https://wtop.com/dc/2024/09/from-dog-bites-to-cruelty-cases-dcs-health-department-and-the-humane-rescue-alliance-prepare-for-changing-roles",
+   "source_date": "2024-09-11",
+   "quote": "the District notified us a couple of weeks ago that they would be taking on all of the contract-related services",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The DC Auditor states that DC Health terminated the contract on 31 December 2024 and contracted with the Brandywine SPCA in October 2024 (the report gives both 19 and 29 October).",
+   "source_title": "Office of the DC Auditor, 'DC Health Did Not Adequately Monitor Animal Shelter Contract'",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/ODCA_AnimalShelter_Web_v6.pdf",
+   "source_date": "2025-08-20",
+   "quote": "DC Health terminated its contract with HRA on December 31, 2024, and contracted with the Brandywine Society for the Prevention of Cruelty to Animals (SPCA) on October 19, 2024",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "DC Health announced that the Brandywine Valley SPCA replaced the Alliance from 1 January 2025.",
+   "source_title": "DC Health, 'DC Health Partners with Brandywine Valley SPCA to Enhance Animal Services in the District'",
+   "source_url": "https://dchealth.dc.gov/release/dc-health-partners-brandywine-valley-spca-enhance-animal-services",
+   "source_date": "2025-01-10",
+   "quote": "the Humane Rescue Alliance (HRA) will conclude its partnership with DC Health. In its place as of January 1, 2025, DC Health is proud to announce a new collaboration with Brandywine Valley SPCA",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The audit was of DC Health's oversight. Its headline finding was that the agency did not adequately monitor the contract, and that the Alliance did not provide all deliverables. The audit covered March 2023 to September 2024.",
+   "source_title": "Office of the DC Auditor, press release, 'DC Health Did Not Adequately Monitor Animal Shelter Contract'",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+   "source_date": "2025-08-20",
+   "quote": "Audit finds Humane Rescue Alliance did not provide all deliverables and deviated from contract terms for animal care, reporting, fines",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "performance",
+   "statement": "The auditor found that DC Health reimbursed $53,084 of expenses the contract did not permit, spread across 17 of 19 invoices totalling $911,348.",
+   "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+   "source_date": "2025-08-20",
+   "quote": "Seventeen of those invoices contained $53,084 in reimbursed expenses that were not permitted in the contract",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "performance",
+   "statement": "Four of the contract's eight required reports were not produced, were incomplete or came on the wrong schedule, and DC Health formally inspected each shelter once in 18 months.",
+   "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+   "source_date": "2025-08-20",
+   "quote": "Of the contract's eight required reports, four reports were not generated, were missing required sections, or provided on the incorrect schedule",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "performance",
+   "statement": "On site visits the audit team saw faeces in the cages of 25 of 77 dogs and could not confirm from the shelters' records that every animal was exercised.",
+   "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+   "source_date": "2025-08-20",
+   "quote": "the audit team observed dog feces in the cages of 25 out of 77 dogs, some with multiple instances of feces",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The audit began after volunteers and former employees made public allegations about animal care in 2023 and contacted the auditor. DC Health agreed with the findings.",
+   "source_title": "Office of the DC Auditor, press release, August 20, 2025",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/HRA.Animal.Shelter.Contract.Press_.Release.8.20.25.pdf",
+   "source_date": "2025-08-20",
+   "quote": "The group contacted ODCA to report potential contract violations prompting the discretionary audit",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "oversight",
+   "statement": "The auditor's comparison says the replacement contract with Brandywine costs more and requires fewer reports.",
+   "source_title": "Office of the DC Auditor, 'DC Health Did Not Adequately Monitor Animal Shelter Contract', Appendix A",
+   "source_url": "https://dcauditor.org/wp-content/uploads/2025/08/ODCA_AnimalShelter_Web_v6.pdf",
+   "source_date": "2025-08-20",
+   "quote": "Compared to the contract with HRA, the contract with Brandywine is more expensive, but requires fewer reports",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "When volunteers raised the conditions in August 2023, the Alliance denied being understaffed and rejected the claim that dogs went days without leaving their kennels.",
+   "source_title": "DCist/WAMU, report on conditions at the New York Avenue shelter",
+   "source_url": "https://dcist.com/story/23/08/18/dc-humane-rescue-alliance-dogs-conditions",
+   "source_date": "2023-08-18",
+   "quote": "broadly denies that the agency is understaffed, and rejects allegations that dogs are going days without a break from their kennel or crate",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "Former volunteers told NBC4 in March 2024 that they were dismissed after raising concerns; the Alliance said dismissals were for conduct and policy reasons.",
+   "source_title": "NBC4 Washington, 'Former HRA volunteers claim they were let go after raising concerns about shelter conditions'",
+   "source_url": "https://www.nbcwashington.com/news/local/former-hra-volunteers-claim-they-were-let-go-after-raising-concerns-about-shelter-conditions/3561034/",
+   "source_date": "2024-03-06",
+   "quote": "HRA's responsibility extends not only to the welfare of animals, but also to the safety and wellbeing of our dedicated staff and volunteers",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "news",
+   "statement": "The Alliance gave Fox 5 a statement in response to the audit; the text of that statement did not load and is not summarised here.",
+   "source_title": "FOX 5 DC, 'New audit says DC Health did not monitor Humane Rescue Alliance closely enough'",
+   "source_url": "https://www.fox5dc.com/news/new-audit-says-dc-health-did-not-monitor-humane-rescue-alliance-closely-enough",
+   "source_date": "2025-08-20",
+   "quote": "The Humane Rescue Alliance provided FOX 5 with a statement Wednesday night",
+   "confidence": "read-source"
+  }
+ ],
+ "not_found": [
+  "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"Humane\" (https://ocp.dc.gov/page/excluded-parties-list)",
+  "DC Inspector General site search for \"Humane Rescue\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=Humane+Rescue). This searches page titles and summaries, not the full text of every report.",
+  "USAspending award search returned no federal prime contracts or grants for 'HUMANE RESCUE ALLIANCE' or 'WASHINGTON HUMANE SOCIETY', 2007-10-01 to 2026-12-20 (https://api.usaspending.gov/api/v2/search/spending_by_award/). A similarly named Miami organisation in the results is a different entity.",
+  "No lawsuit over the contract or the volunteers' dismissal was found by news search on 2026-12-20; court dockets were not searched.",
+  "No termination for default or cure notice was found. DC Health and the Alliance give different accounts of who ended the arrangement (see the two news facts).",
+  "Council approval numbers CA25-0055 and CA25-0403 were not opened; only the September 2024 emergency resolution for Modifications 4 and 5 was read."
+ ],
+ "could_not_check": [
+  "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+  "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+  "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+  "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+  "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+  "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+  "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+  "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+  "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run",
+  "Humane Rescue Alliance website returned HTTP 403 (https://www.humanerescuealliance.org/)",
+  "Axios report of 4 September 2024 on the end of the contract returned HTTP 403 (https://www.axios.com/local/washington-dc/2024/09/04/humane-rescue-alliance-contract-ends-dc)"
+ ]
+}

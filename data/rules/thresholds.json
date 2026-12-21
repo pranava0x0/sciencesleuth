@@ -1,0 +1,36 @@
+{
+ "note": "Dollar thresholds by jurisdiction. Detectors read their lines from here so that a check written for one government is not run on another with the wrong number. Each entry has the rule's citation, the dates it applied, and whether the text was opened and read. Add a jurisdiction by adding a block; do not reuse another jurisdiction's amounts.",
+ "jurisdictions": {
+  "dc": {
+   "name": "District of Columbia",
+   "thresholds": [
+    {"key": "council_approval", "amount": 1000000, "from": null, "to": null, "compare": "more than, in a 12-month period",
+     "rule": "The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded.",
+     "cite": "D.C. Code 1-204.51(b)(1)", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51", "verified": true},
+    {"key": "small_purchase", "amount": 100000, "from": null, "to": null, "compare": "at or under",
+     "rule": "Small purchase procedures may be used up to $100,000.",
+     "cite": "D.C. Code 2-354.07", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07", "verified": true},
+    {"key": "quotes_required", "amount": 10000, "from": null, "to": null, "compare": "more than",
+     "rule": "Reported: purchases over $10,000 and up to $100,000 need at least three written quotations (27 DCMR chapter 18). Seen only in a search summary; the regulation text was not opened.",
+     "cite": "27 DCMR 1800 series", "url": null, "verified": false},
+    {"key": "card_single_purchase", "amount": 2500, "from": "2009-01-01", "to": "2014-09-01", "compare": "at or under",
+     "rule": "Default single-purchase limit on city purchase cards.", "cite": "See docs/dc-caps.html", "url": null, "verified": true},
+    {"key": "card_single_purchase", "amount": 5000, "from": "2014-09-02", "to": "2025-10-28", "compare": "at or under",
+     "rule": "Default single-purchase limit on city purchase cards.", "cite": "See docs/dc-caps.html", "url": null, "verified": true},
+    {"key": "card_single_purchase", "amount": 10000, "from": "2025-10-29", "to": null, "compare": "at or under",
+     "rule": "Default single-purchase limit on city purchase cards.", "cite": "See docs/dc-caps.html", "url": null, "verified": true}
+   ]
+  },
+  "us_federal_child_nutrition": {
+   "name": "Federal rule as applied to DC charter and private school meal sponsors",
+   "thresholds": [
+    {"key": "micro_purchase", "amount": 10000, "from": null, "to": null, "compare": "at or under",
+     "rule": "Quotes not required at or under $10,000.", "cite": "OSSE micro and small purchase guide",
+     "url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf", "verified": true},
+    {"key": "small_purchase", "amount": 250000, "from": null, "to": null, "compare": "at or under",
+     "rule": "Federal small purchase threshold of $250,000 for charter and private school sponsors; DCPS and DYRS use the District's $100,000.", "cite": "OSSE micro and small purchase guide",
+     "url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf", "verified": true}
+   ]
+  }
+ }
+}

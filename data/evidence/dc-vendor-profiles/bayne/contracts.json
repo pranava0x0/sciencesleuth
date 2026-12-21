@@ -1,0 +1,1190 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "Bayne LLC"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "Bayne LLC",
+   "results": 41
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA 24-0038",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPAPS240030",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C13499-V10",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C16868-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17583-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17583-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18101-V3",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18101-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C19892",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW100545",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW116375",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW122803",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW74562",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW83223",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCPL-2024-C-0027B",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "GAGA-2023-P-0115",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "SEE PO",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "cw97084",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "BPA 24-0038",
+  "BPAPS240030",
+  "C13499-V10",
+  "C16868-V4",
+  "C17583-V2",
+  "C17583-V4",
+  "C18101-V3",
+  "C18101-V4",
+  "C19892",
+  "CW100545",
+  "CW116375",
+  "CW122803",
+  "CW74562",
+  "CW83223",
+  "DCPL-2024-C-0027B",
+  "GAGA-2023-P-0115",
+  "SEE PO",
+  "cw97084"
+ ],
+ "rows": [
+  {
+   "contract": "CW81914",
+   "title": "DCSS - Temporary Support Services - Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 1",
+   "start": "2021-11-10",
+   "end": "2022-11-09",
+   "award": "2020-11-10",
+   "amount": 10000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW81914-Option 1-Modifications-M0002- Exercise Option Year 1- CW81914.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MTkxNMKmT3B0aW9uIDHCpntEQTRDRDBBMC03NkI2LTRDQUItOUYzRS05OTFGRjM5RDA0MTR9"
+    },
+    {
+     "name": "CW81914-Option 1-Contract Award-Award & Contract - Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MTkxNMKmT3B0aW9uIDHCpns3QzdGRTI3Ri1CN0I5LTRGOTEtOUREQy1GQTVEQUExOEEzQkJ9"
+    },
+    {
+     "name": "CW81914-Option 1-Modifications-M0001 - Way to Work - CW81914.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MTkxNMKmT3B0aW9uIDHCpntFM0FFQ0RDMS1EQzRELTRDM0ItQjIzNC1DMDE1RkQxMDkzNkF9"
+    },
+    {
+     "name": "CW81914-Option 1-D&Fs-D & F .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MTkxNMKmT3B0aW9uIDHCpnsyQUJDRTgzOS03MTA2LTQ2NEMtQjE1Mi02QTAzMzMyOTE3Q0N9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW96185",
+   "title": "DCSS-MOBIS- Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Base Period",
+   "start": "2022-01-14",
+   "end": "2023-01-13",
+   "award": "2021-12-10",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW96185-Base Period-D&Fs-D&F fully executed Bayne, LLC _.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpntCNUZBQjc4Ni1GMEExLTQ2MjQtODNGNi1FNjJDMTZGMEQxMDV9"
+    },
+    {
+     "name": "CW96185-Base Period-Contract Award-Contract Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW97084",
+   "title": "FY2022-CFO-DOES-WFFP-OUTREACH AND ENGAGEMENT SERVICES",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2022-02-24",
+   "end": "2023-02-23",
+   "award": "2022-02-24",
+   "amount": 200000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW97084-Base Period-Task Orders-CW97084- Outreach and Engagement Task Order SIGNED.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NzA4NMKmQmFzZSBQZXJpb2TCpns1ODQ3Qzc5NC1BQ0NELTRCRjUtODE5Qy0xQUQ4REM4NkNEQkR9"
+    },
+    {
+     "name": "CW97084-Base Period-D&Fs-DF for Award to Other than Low Bid SIGNED.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NzA4NMKmQmFzZSBQZXJpb2TCpns1Q0Q0MDU1NS04QkUzLTQzOTEtQjYzNC1DREQyMEJFQzY3Q0J9"
+    },
+    {
+     "name": "CW97084-Base Period-D&Fs-CW97084-DF Responsibility - Bayne LLC SIGNED.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NzA4NMKmQmFzZSBQZXJpb2TCpntERkM0M0MzQy0xRjE2LTRENzgtODRDQy1BQThCOTRBMEQwQTR9"
+    },
+    {
+     "name": "CW97084-Base Period-D&Fs-DF for Price Reasonableness SIGNED.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NzA4NMKmQmFzZSBQZXJpb2TCpntCOUU0NDNGMi1GOTE3LTRENjctQTQ2Ny1GRDRBQTMyNUJBNTF9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW98239",
+   "title": "Strategic Communications Plan",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Commission on Arts and Humanities (CAH)"
+   ],
+   "period": "Base Period",
+   "start": "2022-04-01",
+   "end": "2023-03-31",
+   "award": "2022-04-01",
+   "amount": 302500.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW98239-Base Period-D&Fs-TRI 4-8 CW98239 DF Responsibility and Price Bayne-.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODIzOcKmQmFzZSBQZXJpb2TCpnsyMThEMkMxMS05OEE4LTQ5NzYtODU0MS0yODkyMUMwM0EyNEF9"
+    },
+    {
+     "name": "CW98239-Base Period-Contract Award-Executed) CW98239 BAYNE.   Blanket Purchase Agreement .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODIzOcKmQmFzZSBQZXJpb2TCpnsxMjY3QkU1MS1CM0VBLTRFOTYtQjg4Mi1DMzg3OTQ1NkI2ODR9"
+    },
+    {
+     "name": "CW98239-Base Period-Contract Award-Executed) CW98239 BAYNE.   Blanket Purchase Agreement .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODIzOcKmQmFzZSBQZXJpb2TCpns2MDc0MjFDNy1FOTEyLTRBRUItODRBQi03Q0I4MzREODlBM0J9"
+    },
+    {
+     "name": "CW98239-Base Period-Modifications-Mod 1 CW98239 (003).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODIzOcKmQmFzZSBQZXJpb2TCpntEQUJCNkQ1NC01NTZFLTQ5REYtQkRCRC04NTUyQ0ZFNEYxODR9"
+    },
+    {
+     "name": "CW98239-Base Period-D&Fs-TRI 4-8 CW98239 DF Responsibility and Price Bayne-.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODIzOcKmQmFzZSBQZXJpb2TCpns0QzEyRjdDQy0yODZGLTQxNzMtQkVCNS1GRkRBQ0IzRkZDNTh9"
+    },
+    {
+     "name": "CW98239-Base Period-Modifications-Mod 1 CW98239 (003).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODIzOcKmQmFzZSBQZXJpb2TCpnszQ0IwQjc0MS1CREY2LTQzRTAtQkQwQy02RDE0RTZDMzIxODh9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW98981",
+   "title": "Strategic and Implement Communications Plan",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Campaign Finance (OCF)"
+   ],
+   "period": "Base Period",
+   "start": "2022-04-21",
+   "end": "2023-04-20",
+   "award": "2022-04-21",
+   "amount": 339680.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW98981-Base Period-Contract Award-Executed Work space cw98981.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODk4McKmQmFzZSBQZXJpb2TCpntGRTc2RkIxQy1BNjFELTQ2RkEtQUI3My00NjFCMzlCRTNERjF9"
+    },
+    {
+     "name": "CW98981-Base Period-D&Fs-TRI 4-8  CW98981 DF Responsibility and Price Bayne- executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5ODk4McKmQmFzZSBQZXJpb2TCpntBRjVFQkU1My1BNzRDLTQ3NjAtOTdERC03OEQ2RTg0RTYwN0F9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW91064",
+   "title": "FY21 DCSS MARKETING MEDIA AND PUBLIC INFORMATION",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 1",
+   "start": "2022-04-23",
+   "end": "2023-04-22",
+   "award": "2021-04-23",
+   "amount": 900000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW91064-Option 1-D&Fs-DF - New DF Bayne LLC CW91064.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpns3NUM3RTY1QS04RDlBLTQwMUQtOEM1OC0zMjJDQTE5OTc0RkJ9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0009-Modification Option 3 CW91064 Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpnsxQUU4QTI1My0xNDc1LTRFM0QtQTI1Qi04MUY2MTM2MUI1Nzl9"
+    },
+    {
+     "name": "CW91064-Option 1-Contract Award-Contract-Bayne.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntCQkMzQkY4Mi04Q0U5LTQ2N0MtQjlBNS1DMDYzMERENDhEMEF9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0006-Changing CO-CW91064 Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntDQ0U4OUUyRi1EQUUyLTRCNDEtQTg3Ri04MTAwOENGODUyREZ9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0002  2022 Living Wage MOD Template.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpns1RjU5MUUyQS05OTQwLTQwMDAtQTZDMy00QTdBNDU3QkY1OUZ9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0003  Exercise Option One CW91064 Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpnsyNTc2NDIyMS01MkI4LTQxOEUtQTQxNy0yMDU2NzMyNDI2RTJ9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0001 Changing CO BAYNE LLC CW91064.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntCMTUxQUYyNi1GMEE4LTRDMDktQUZENC1CQURENEE2MTQxOEZ9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0008- 2024  Way to Work BAYNE LLC CW91064.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntGQkExODc0NC1EQzlCLTQ3MjAtOERGMy03ODMyQzNFM0MzN0F9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0005 Exercise Option Two CW91064 Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntGRjdBOUNDMC0yQjIxLTQwNkUtOTRFRi0yRUY1MDZCOTlFMzd9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0007-Changing CO-CW91064 Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntENzE4RjE1QS1BRTcwLTQwNzMtOEI5QS0wRUY3ODBGQUE0MjZ9"
+    },
+    {
+     "name": "CW91064-Option 1-Modifications-M0004 - Way to Work Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5MTA2NMKmT3B0aW9uIDHCpntGNjc3RUI3Mi1GMTczLTQ4QjktQTIwNy0xODVBNzMwRTgxRkJ9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW72085",
+   "title": "FY19-CFO-OYP-HCA-ONE-WEEK CAREER EXPLORATION PROGRM",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 3",
+   "start": "2022-06-21",
+   "end": "2023-06-20",
+   "award": "2019-06-21",
+   "amount": 100000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW93773",
+   "title": "DCHR Gender Identity Study",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Human Resources (DCHR)"
+   ],
+   "period": "Option 1",
+   "start": "2022-08-29",
+   "end": "2023-08-28",
+   "award": "2021-08-29",
+   "amount": 63092.91,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW93773-Option 1-Contract Award-CW93773 DCHR Gender Identity Study-FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5Mzc3M8KmT3B0aW9uIDHCpns3NzFDM0FGRC1ERkY0LTRDMDktQTI2Qy0zMTJGQkEzMzg2OUZ9"
+    },
+    {
+     "name": "CW93773-Option 1-Modifications-CW93773-MOD-1-Bayne M0002 OP1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5Mzc3M8KmT3B0aW9uIDHCpnswRTE2MjlCOC02QTBDLTQ2QTgtQkE5OC05QTMzODRGNjQ0RkV9"
+    },
+    {
+     "name": "CW93773-Option 1-Modifications-CW93773-MOD-1-Bayne M0001 WD.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5Mzc3M8KmT3B0aW9uIDHCpnsyNzMxNEFBMS01M0RGLTQzNEItQkQzRC1EMEI1M0FFMkUxMzJ9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW102058",
+   "title": "DCRA ? Kustomer CRM Licenses for its the existing CRM",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Licensing & Consumer Protection (DLCP)"
+   ],
+   "period": "Base Period",
+   "start": "2022-09-05",
+   "end": "2023-09-04",
+   "award": "2022-09-01",
+   "amount": 999648.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW102058-Base Period-Modifications-Signed - Mod No. M0001 to Contract No. CW102058 - Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDIwNTjCpkJhc2UgUGVyaW9kwqZ7QkI4NTExQzMtMjZEMy00QkQ0LTlFQjEtMjczMkY0Qjg5MjE3fQ%3D%3D"
+    },
+    {
+     "name": "CW102058-Base Period-D&Fs-Sigened - DF Contractor Responsibility - DCRA- Kustomer CRM Licenses (CW102058).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDIwNTjCpkJhc2UgUGVyaW9kwqZ7OTBCMzAwMzUtQTYwMS00NTJBLTkwQkItMzg0RTdFMEExODAzfQ%3D%3D"
+    },
+    {
+     "name": "CW102058-Base Period-Contract Award-Fully Executed CW102058 - DCRA- Kustomer CRM Licenses _.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDIwNTjCpkJhc2UgUGVyaW9kwqZ7MDgwRDE1MEEtMTc5Qi00RjA1LUI0NEMtMkE5M0UxMkZDRURBfQ%3D%3D"
+    },
+    {
+     "name": "CW102058-Base Period-D&Fs-Signed - DF Reasonableness - DCRA- Kustomer CRM Licenses (CW102058) (002).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDIwNTjCpkJhc2UgUGVyaW9kwqZ7QUI2M0M0NEYtOTZGQS00MjAwLUFBRkItMkQ4MEI3QUE0MEM1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW81914",
+   "title": "DCSS - Temporary Support Services - Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 2",
+   "start": "2022-11-10",
+   "end": "2023-11-09",
+   "award": "2021-11-10",
+   "amount": 10000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW103881",
+   "title": "DCHR Employee Residency Study",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Human Resources (DCHR)"
+   ],
+   "period": "Base Period",
+   "start": "2022-12-20",
+   "end": "2023-12-19",
+   "award": "2022-12-20",
+   "amount": 200000.0,
+   "contract_type": "Requirements",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW103881-Base Period-Modifications-CW103881-MOD-0-Bayne M0002 SOW FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpkJhc2UgUGVyaW9kwqZ7Q0FDNDdDMTgtQTIzQy00NzFELUJDRkEtRDcxMkNCMjREMjE1fQ%3D%3D"
+    },
+    {
+     "name": "CW103881-Base Period-Contract Award-CW103881-CON-0-Bayne Residency Study FE (RED).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpkJhc2UgUGVyaW9kwqZ7OEE2MkE4NUUtMjBBQy00RjNCLUIxQUEtM0E3MjAwRTYwMTZGfQ%3D%3D"
+    },
+    {
+     "name": "CW103881-Base Period-Modifications-CW103881-MOD-0-Bayne M0001 LWA WD FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpkJhc2UgUGVyaW9kwqZ7OUE5MkU3RTEtQ0JBQi00QTc1LTlGNjktQ0Y1QTUwMzM2OTYzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW96185",
+   "title": "DCSS-MOBIS- Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Option 1",
+   "start": "2023-01-14",
+   "end": "2024-01-13",
+   "award": "2021-12-10",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW105745",
+   "title": "FY23-Communications-OUC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2023-02-15",
+   "end": "2024-02-14",
+   "award": "2023-02-15",
+   "amount": 340000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW105745-Base Period-D&Fs-CW105745-Bayne-D&F -Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDU3NDXCpkJhc2UgUGVyaW9kwqZ7NzczODk2RkMtNzY3Ri00RDkwLThCRkUtMEIwRjJDMkRGNzRFfQ%3D%3D"
+    },
+    {
+     "name": "CW105745-Base Period-Contract Award-CW105745-Bayne-Executed Award-Pages 1-13.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDU3NDXCpkJhc2UgUGVyaW9kwqZ7NDZFNzk3NjQtMjNCNC00RTIwLUEzNkYtNUEwMTgyMTcyNzQ5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW97084",
+   "title": "FY2022-CFO-DOES-WFFP-OUTREACH AND ENGAGEMENT SERVICES",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 1",
+   "start": "2023-02-24",
+   "end": "2024-02-23",
+   "award": "2022-02-24",
+   "amount": 200000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW72085",
+   "title": "FY19-CFO-OYP-HCA-ONE-WEEK CAREER EXPLORATION PROGRM",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 4",
+   "start": "2023-06-21",
+   "end": "2024-06-20",
+   "award": "2019-06-21",
+   "amount": 100000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109370",
+   "title": "FY23-CF0-DOES-OWH-ASSLA Audit",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2023-07-28",
+   "end": "2024-07-27",
+   "award": "2023-07-28",
+   "amount": 72000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW109370-Base Period-Contract Award-CW109370-Bayne LLC-FY23 ASSLA Study Task Order.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkzNzDCpkJhc2UgUGVyaW9kwqZ7N0RCQjdEMjgtRkMwMS00NTRDLUFCRjMtQjgyQjNERUE3NThCfQ%3D%3D"
+    },
+    {
+     "name": "CW109370-Base Period-D&Fs-CW109370-Bayne LLC-ASSLA Study-D&F Responsibility and Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkzNzDCpkJhc2UgUGVyaW9kwqZ7MjNFQUZDOUQtMEM4MS00OTAyLThDMEEtMkYyNzZEMzdDRjJBfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW110015",
+   "title": "FY2023_DOES All Staff Event",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2023-08-23",
+   "end": "2023-09-30",
+   "award": "2023-08-23",
+   "amount": 220842.8,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW110015-Base Period-D&Fs-RESPONSIBILITY.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7Mjk0ODI1RkUtNkFBRS00MUYxLUE2NTAtRTUyMkExNjRGQTE4fQ%3D%3D"
+    },
+    {
+     "name": "CW110015-Base Period-D&Fs-RESPONSIBILITY.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7MjJERDcwQjUtODM1Qy00MzIwLTk4MTYtRkEyMUIzNEIzQUUyfQ%3D%3D"
+    },
+    {
+     "name": "CW110015-Base Period-D&Fs-PRICE REASONABLENESS.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7RjJBOEIwMkYtRjE2Ni00NzlCLUI4MTMtQTA1RjE1RTM2MDFCfQ%3D%3D"
+    },
+    {
+     "name": "CW110015-Base Period-D&Fs-PRICE REASONABLENESS.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7QjVDRjIyQUQtNzMxNy00ODhFLTlCRkEtQzA0RjEyRDY5NTE0fQ%3D%3D"
+    },
+    {
+     "name": "CW110015-Base Period-Contract Award-Bayne-Contract-Executed-CO Signature.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7NkNGNzZGNEYtMkU3NS00MjJGLUI1OTUtNDI5NUE3RkZBMzRGfQ%3D%3D"
+    },
+    {
+     "name": "CW110015-Base Period-Contract Award-Bayne-Contract-Executed-CO Signature.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7MEMyM0MzMkYtQjQ3RC00RDNDLTkyMDUtODRGQzc1QTIzNjJEfQ%3D%3D"
+    },
+    {
+     "name": "CW110015-Base Period-Modifications-CW110015-Bayne LLC-Modification-M0001-Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAwMTXCpkJhc2UgUGVyaW9kwqZ7OTE1REQ1QkUtODkzRi00RDc4LUIxMDYtM0MwM0VCOTEzN0ExfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW81914",
+   "title": "DCSS - Temporary Support Services - Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 3",
+   "start": "2023-11-10",
+   "end": "2024-11-09",
+   "award": "2021-11-10",
+   "amount": 10000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW113130",
+   "title": "FY24-DOES Urinalysis & Tuberculosis Testing",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Base Period",
+   "start": "2023-12-12",
+   "end": "2024-12-11",
+   "award": "2023-12-11",
+   "amount": 250000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW113130-Base Period-Contract Award-CW113130.FY24 DOES Urinalysis & Tuberculosis Testing-Executed..pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpkJhc2UgUGVyaW9kwqZ7MUQxMEU1MzUtNkMzMC00Nzg1LTlGQ0QtQTFFNzNDNUM2MDU3fQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Base Period-D&Fs-CW113130-Determination and Findings for Responsibility - signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpkJhc2UgUGVyaW9kwqZ7REY4Q0E1NEUtMjhEQS00MjBFLTg5MTctOERBQzk4OTMxMDdCfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW103881",
+   "title": "DCHR Employee Residency Study",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Human Resources (DCHR)"
+   ],
+   "period": "Option 1",
+   "start": "2023-12-20",
+   "end": "2024-12-19",
+   "award": "2022-12-20",
+   "amount": 175000.0,
+   "contract_type": "Requirements",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW103881-Option 1-Contract Award-CW103881-CON-0-Bayne Residency Study FE (RED).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpk9wdGlvbiAxwqZ7NjFEQTkwNjctNjg0OS00NEVBLUI2QjEtMDMzOUI0N0QyNjYyfQ%3D%3D"
+    },
+    {
+     "name": "CW103881-Option 1-Modifications-CW103881-MOD-1-Bayne M0003 OP1 FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpk9wdGlvbiAxwqZ7RTk3MTNDRUQtMzc5My00QkRCLTkyMUYtQjZGQkIzRUVGNkRDfQ%3D%3D"
+    },
+    {
+     "name": "CW103881-Option 1-Modifications-CW103881-MOD-0-Bayne M0002 SOW FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpk9wdGlvbiAxwqZ7MDlENDJDRjctMzA0OC00NEM3LTk0RDItRjQ1MjY0OEUxNzE1fQ%3D%3D"
+    },
+    {
+     "name": "CW103881-Option 1-D&Fs-CW103881-DET-1-Bayne D&F Responsibility FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpk9wdGlvbiAxwqZ7NjEwNTk0NzQtRjBCOC00MkY1LUJBNEMtM0U1RUNGQTFFOEIyfQ%3D%3D"
+    },
+    {
+     "name": "CW103881-Option 1-Modifications-CW103881-MOD-0-Bayne M0001 LWA WD FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDM4ODHCpk9wdGlvbiAxwqZ7NjFFRkJGRDUtMTQ3MS00NTRFLUE5OEMtNEZBRjA1NkNDQUExfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW96185",
+   "title": "DCSS-MOBIS- Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Option 2",
+   "start": "2024-01-14",
+   "end": "2025-01-13",
+   "award": "2021-12-10",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW105745",
+   "title": "FY23-Communications-OUC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 1",
+   "start": "2024-02-15",
+   "end": "2024-03-14",
+   "award": "2023-02-15",
+   "amount": 340000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW97084",
+   "title": "FY2022-CFO-DOES-WFFP-OUTREACH AND ENGAGEMENT SERVICES",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 2",
+   "start": "2024-02-24",
+   "end": "2025-02-23",
+   "award": "2022-02-24",
+   "amount": 200000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115193",
+   "title": "FY24 - DCSS INFORMATION TECHNOLOGY EQUIPMENT AND SOFTWARE",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Base Period",
+   "start": "2024-03-22",
+   "end": "2025-03-21",
+   "award": "2024-03-22",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115193-Base Period-D&Fs-D&F - New DF BAYNE LLC CW115193.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTUxOTPCpkJhc2UgUGVyaW9kwqZ7RjdEQkE1ODQtM0Y0MS00NzlGLUEzRTktRjc1QzRBRjc1NkMzfQ%3D%3D"
+    },
+    {
+     "name": "CW115193-Base Period-Contract Award-Awarded Contract Bayne LLC CW115193 3.27.24.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTUxOTPCpkJhc2UgUGVyaW9kwqZ7RDBGRkM1RTEtOTk3RS00Mjk4LTkzNDMtNUNFMkEzMTk5QjFCfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW117216",
+   "title": "FY 24 strategic communications plan",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Campaign Finance (OCF)"
+   ],
+   "period": "Base Period",
+   "start": "2024-03-29",
+   "end": "2025-03-28",
+   "award": "2024-03-29",
+   "amount": 236100.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW117216-Base Period-Contract Award-tia Task Order_OCF CW98981 Bayne Executed).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTcyMTbCpkJhc2UgUGVyaW9kwqZ7NEIyQThEMUMtREE4NS00NEI0LUJCMEUtMDAyNUY2OTNCMzZEfQ%3D%3D"
+    },
+    {
+     "name": "CW117216-Base Period-Modifications-CW117216  CW98981 to CW117216 MOD 001.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTcyMTbCpkJhc2UgUGVyaW9kwqZ7MUI4NkNCOUItMDNFRC00MUFFLUE2N0MtNDYyQTJCRDUyNUU5fQ%3D%3D"
+    },
+    {
+     "name": "CW117216-Base Period-Modifications-CW117216 MOD 002 Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTcyMTbCpkJhc2UgUGVyaW9kwqZ7MkMwODhBNDEtOTBGNS00QTNCLTg1Q0MtMjVDODlDQzY2ODk1fQ%3D%3D"
+    },
+    {
+     "name": "CW117216-Base Period-D&Fs-CW98981   DF Responsibility and Price FY24 Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTcyMTbCpkJhc2UgUGVyaW9kwqZ7MkE3RkY4NEYtRkMyOC00MzkxLUE3RDUtQTA4NUEzNjdERUQyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109370",
+   "title": "FY23-CF0-DOES-OWH-ASSLA Audit",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 1",
+   "start": "2024-07-28",
+   "end": "2025-07-27",
+   "award": "2023-07-28",
+   "amount": 72000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW109370-Option 1-Modifications-CW109370 Mod1 OY1-Bayne LLC-ASSLA Atudy.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkzNzDCpk9wdGlvbiAxwqZ7NkIzN0YxNzQtREM3Qi00OEVBLTg0NUMtNUM0RkYyNTA1QTJCfQ%3D%3D"
+    },
+    {
+     "name": "CW109370-Option 1-D&Fs-CW109370 Mod 1 OY1-Bayne LLC-ASSLA Study-D&F Responsibility and Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkzNzDCpk9wdGlvbiAxwqZ7RTE2MjRCRjYtQTcyMy00NTY0LUIzOTAtMTkxOTQ4OEQ5NDA4fQ%3D%3D"
+    },
+    {
+     "name": "CW109370-Option 1-Contract Award-CW109370-Bayne LLC-FY23 ASSLA Study Task Order.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkzNzDCpk9wdGlvbiAxwqZ7RTBCRjkzRTgtNjBCRS00QTFBLUE4REEtOTdEN0FGRDkxRkZEfQ%3D%3D"
+    },
+    {
+     "name": "CW109370-Option 1-D&Fs-CW109370-Bayne LLC-ASSLA Study-D&F Responsibility and Reasonableness.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkzNzDCpk9wdGlvbiAxwqZ7MzUwOTBDREUtQzAwOC00MjBGLTk3NTktQTRGNkMyQUYyNjZGfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120281",
+   "title": "DOB - Kustomer Enterprise Licenses",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Department Of Buildings (DOB)"
+   ],
+   "period": "Base Period",
+   "start": "2024-09-05",
+   "end": "2025-09-04",
+   "award": "2024-08-29",
+   "amount": 864672.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW120281-Base Period-D&Fs-SIGNED -DF Reasonableness - Kustomer Enterprise License - Bayne (CW120281).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAyODHCpkJhc2UgUGVyaW9kwqZ7MTIzNDgzMTgtOEY2Ni00MTgzLUJCNTQtQkFFRDlFMkJBQ0FDfQ%3D%3D"
+    },
+    {
+     "name": "CW120281-Base Period-D&Fs-Signed - DF Responsibilty - Kustomer Enterprise License - Bayne (CW120281).pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAyODHCpkJhc2UgUGVyaW9kwqZ7RTMzMTJFRjQtM0I3Qy00QjgzLTlCNTktRTM3QjlGRDE5MTE5fQ%3D%3D"
+    },
+    {
+     "name": "CW120281-Base Period-Contract Award-Fully Executed -CW120281 - DOB Kustomer Enterprise Licenses - Bayne LLC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAyODHCpkJhc2UgUGVyaW9kwqZ7ODBCQzUwQTctRDMzNy00NENDLTg5MTAtQkNGMjAyMjkyM0VGfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW81914",
+   "title": "DCSS - Temporary Support Services - Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 4",
+   "start": "2024-11-10",
+   "end": "2024-11-10",
+   "award": "2021-11-10",
+   "amount": 10000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW113130",
+   "title": "FY24-DOES Urinalysis & Tuberculosis Testing",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 1",
+   "start": "2024-12-12",
+   "end": "2025-12-11",
+   "award": "2023-12-11",
+   "amount": 250000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW113130-Option 1-Modifications-CW113130- Mod2 OY 1 Bayne LLC - .docx-2.pdf-Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7OTJBQTdGN0UtM0JBRC00NUU4LTlCNzgtREZFRDkzOTI0OUMyfQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-Modifications-CW113130- Mod M1 CA Change-.pdf-Signed..pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7NjVFODNDNUItRUVCNi00NjE1LUIyMTYtNTNDRDg5MkRCRkM1fQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-D&Fs-CW113130-Determination and Findings for Responsibility - signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7MTYzQTNCOUItQkI5Ri00Mjg1LTkyRTItQzdCODc3RjUxMTMwfQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-Contract Award-CW113130.FY24 DOES Urinalysis & Tuberculosis Testing-Executed..pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7NjIyQTk2NDMtOTFBMC00NDlDLTg0NDAtMjAxNTMxMzI4QjY2fQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-Modifications-MODIFICATION OF CONTRACT.pdf-Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7OTZFOUYwODUtM0MzMC00QzBFLUJDNkEtNTMwNjhGMTNEQ0VDfQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-Contract Award-CW113130.FY24 DOES Urinalysis & Tuberculosis Testing-Executed..pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7NEY0NkIxM0UtMDY5RS00OUI1LUEzMDctNTdGODA5MjI4NzZBfQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-Modifications-CW113130- Mod M1 CA Change-.pdf-Signed..pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7MzlDRTFCOUEtNjk5NC00MDk3LTk1QUMtRThBNDZGMjIwN0E5fQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-D&Fs-CW113130-Determination and Findings for Responsibility - signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7MjA5NTAyRjItNUFCNy00REE4LUE0N0ItNDNCOTZCNEQwRTFEfQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-Modifications-CW113130- Mod2 OY 1 Bayne LLC - .docx-2.pdf-Signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7NzQ5MUM3RDItRUJGQi00NUI4LTlCNzYtNzA5ODU0RTJERjlFfQ%3D%3D"
+    },
+    {
+     "name": "CW113130-Option 1-D&Fs-DF For Contractor Responsibility for Co...0 and Document Number DFCR-26-0029.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTMxMzDCpk9wdGlvbiAxwqZ7NDRCMDI0OEQtMzUxRi00ODM3LTkzNTItMTQ2NjBDQkU3NkI0fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW96185",
+   "title": "DCSS-MOBIS- Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Option 3",
+   "start": "2025-01-14",
+   "end": "2026-01-13",
+   "award": "2021-12-10",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115193",
+   "title": "FY24 - DCSS INFORMATION TECHNOLOGY EQUIPMENT AND SOFTWARE",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 1",
+   "start": "2025-03-22",
+   "end": "2026-03-21",
+   "award": "2024-03-22",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW91064",
+   "title": "FY21 DCSS MARKETING MEDIA AND PUBLIC INFORMATION",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 4",
+   "start": "2025-04-23",
+   "end": "2026-04-22",
+   "award": "2021-04-23",
+   "amount": 900000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109370",
+   "title": "FY23-CF0-DOES-OWH-ASSLA Audit",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 2",
+   "start": "2025-07-28",
+   "end": "2026-07-27",
+   "award": "2023-07-28",
+   "amount": 72000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120281",
+   "title": "DOB - Kustomer Enterprise Licenses",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Department Of Buildings (DOB)"
+   ],
+   "period": "Option 1",
+   "start": "2025-09-05",
+   "end": "2026-09-04",
+   "award": "2024-08-29",
+   "amount": 753600.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW113130",
+   "title": "FY24-DOES Urinalysis & Tuberculosis Testing",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 2",
+   "start": "2025-12-12",
+   "end": "2026-12-11",
+   "award": "2023-12-11",
+   "amount": 250000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW96185",
+   "title": "DCSS-MOBIS- Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Option 4",
+   "start": "2026-01-14",
+   "end": "2027-01-13",
+   "award": "2021-12-10",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW132993",
+   "title": "DCSS - Temporary Support Services - Bayne , LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Base Period",
+   "start": "2026-02-25",
+   "end": "2027-02-24",
+   "award": "2026-02-25",
+   "amount": 1000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW132993-Base Period-Contract Award-Awarded Contract 2.24.26.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI5OTPCpkJhc2UgUGVyaW9kwqZ7NDhCNzk0QTQtQkY3MS00MUMzLThFQUUtMTNCRDhGRUI1MkE5fQ%3D%3D"
+    },
+    {
+     "name": "CW132993-Base Period-D&Fs-DF - CW132993.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI5OTPCpkJhc2UgUGVyaW9kwqZ7OEFFQ0MwRjMtREU2NC00RkZBLThDRkMtNDM2OTY0OUJBMDE2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW132905",
+   "title": "Bayne, LLC DCSS Training Services",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Base Period",
+   "start": "2026-03-12",
+   "end": "2027-03-11",
+   "award": "2026-03-12",
+   "amount": 500000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW132905-Base Period-Contract Award-Contract No. CW132905 - Bayne LLC .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI5MDXCpkJhc2UgUGVyaW9kwqZ7REQ3MDk4MjgtRDA0My00MjM3LThDRjYtNUJDODAzQzk0Njk0fQ%3D%3D"
+    },
+    {
+     "name": "CW132905-Base Period-D&Fs-D&F.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzI5MDXCpkJhc2UgUGVyaW9kwqZ7RTUyOTAzRDYtQUJGMy00OURFLTg0QjYtOTBGMzk3ODY1OEEzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115193",
+   "title": "FY24 - DCSS INFORMATION TECHNOLOGY EQUIPMENT AND SOFTWARE",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 2",
+   "start": "2026-03-22",
+   "end": "2027-03-21",
+   "award": "2024-03-22",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW136842",
+   "title": "DCSS-Marketing, Media, and Public Information-Bayne, LLC",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    null
+   ],
+   "period": "Base Period",
+   "start": "2026-07-21",
+   "end": "2027-07-20",
+   "award": "2026-07-21",
+   "amount": 1000000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW136842-Base Period-Contract Award-CW136842-Bayne LLC- Executed Award Contract for signature.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzY4NDLCpkJhc2UgUGVyaW9kwqZ7OUZDMkY5MEItQTcwRi00MzM2LTk0QUQtQUQ4Q0QxMzQzRjE1fQ%3D%3D"
+    },
+    {
+     "name": "CW136842-Base Period-D&Fs-D&F-CW136842.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMzY4NDLCpkJhc2UgUGVyaW9kwqZ7NDhGNjc1OEItNTg5Ny00RTYyLTlEMEYtQjc0MUQ2N0JDREY5fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109370",
+   "title": "FY23-CF0-DOES-OWH-ASSLA Audit",
+   "vendor": "Bayne LLC",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 3",
+   "start": "2026-07-28",
+   "end": "2027-07-27",
+   "award": "2023-07-28",
+   "amount": 72000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  }
+ ]
+}
