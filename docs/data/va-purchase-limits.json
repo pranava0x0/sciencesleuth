@@ -1,0 +1,2544 @@
+{
+ "retrieved": "2026-12-20",
+ "title": "Do Virginia state purchase orders pile up just under the $10,000 limit?",
+ "status": "New check of public records. A count near a limit does not show misconduct.",
+ "sources": {
+  "dataset": "https://data.virginia.gov/dataset/eva-procurement-data-2024",
+  "statute": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/",
+  "manual_2022": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/apspm-2022.pdf",
+  "manual_2025": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/apspm_2025_pim45_final.pdf",
+  "pim37": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/pim37-7-1-2020.pdf",
+  "memo_2020": "https://www.co.rockbridge.va.us/DocumentCenter/View/2263/changesmemo-vppa-july-2020-final"
+ },
+ "population": {
+  "rows_by_file": {
+   "eva2022.csv": 1712914,
+   "eva2023.csv": 1719880,
+   "eva2024.csv": 1948265,
+   "eva2025.csv": 2037263
+  },
+  "rows": 7418322,
+  "distinct_order_numbers": 2775222,
+  "orders_after_versions": 2454907,
+  "state_orders": 2349426,
+  "excluded": {
+   "zero or cancelled total": 64971,
+   "first version not in the files (order began before July 2021)": 31768
+  },
+  "window": [
+   "2021-07-01",
+   "2025-07-01"
+  ]
+ },
+ "thresholds": {
+  "checked": "2026-12-20",
+  "statute": {
+   "citation": "Code of Virginia § 2.2-4303(G)",
+   "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/",
+   "text_g": "G. A public body may establish purchase procedures, if adopted in writing, not requiring competitive sealed bids or competitive negotiation for single or term contracts for: 1. Goods and services other than professional services, if the aggregate or the sum of all phases is not expected to exceed $200,000, and non-transportation-related construction, if the aggregate or the sum of all phases is not expected to exceed $300,000; and 2. Transportation-related construction, if the aggregate or sum of all phases is not expected to exceed $25,000. However, such small purchase procedures shall provide for competition wherever practicable. Such purchase procedures may allow for single or term contracts for professional services without requiring competitive negotiation, provided the aggregate or the sum of all phases is not expected to exceed $80,000. Where small purchase procedures are adopted for construction, the procedures shall not waive compliance with the Uniform State Building Code. For state public bodies, informal solicitations conducted under this subsection shall require the posting of a public notice on the Department of General Services' central electronic procurement website. Local public bodies are encouraged to utilize the Department of General Services' central electronic procurement website to provide the public with centralized visibility and access to the Commonwealth's procurement opportunities.",
+   "history": "1982, c. 647, § 11-41; 1985, c. 164; 1986, cc. 332, 559; 1987, c. 456; 1988, cc. 40, 640; 1989, c. 296; 1991, c. 73; 1993, c. 242; 1996, cc. 827, 965, 1019 ; 1999, c. 178 ; 2000, cc. 637, 647, 664, 692 ; 2001, cc. 395, 844 ; 2003, cc. 644, 895 ; 2004, cc. 706, 874, 906 ; 2005, c. 394 ; 2006, cc. 464, 510 ; 2008, c. 78 ; 2009, c. 123 ; 2010, c. 567 ; 2011, cc. 332, 594, 612, 681 ; 2012, cc. 805, 836 ; 2013, cc. 502, 583 ; 2015, cc. 760, 776 ; 2016, cc. 228, 604 ; 2017, cc. 699, 704 ; 2018, c. 461 ; 2020, cc. 44, 104 ; 2022, c. 360 ; 2024, cc. 438, 544.",
+   "goods_and_nonprofessional_services": 200000,
+   "nontransportation_construction": 300000,
+   "transportation_construction": 25000,
+   "professional_services": 80000,
+   "note": "Text read from the Code of Virginia on 20 December 2026. A public body may adopt written small-purchase procedures without sealed bids or competitive negotiation up to these amounts."
+  },
+  "statute_history": [
+   {
+    "date": "2020-07-01",
+    "change": "Small-purchase ceiling raised from $100,000 to $200,000.",
+    "source": "Department of General Services memorandum, 5 July 2020",
+    "url": "https://www.co.rockbridge.va.us/DocumentCenter/View/2263/changesmemo-vppa-july-2020-final",
+    "page": "1",
+    "quote": "Increased small purchases threshold from $100,000 to $200,000."
+   },
+   {
+    "date": "2022 and 2024",
+    "change": "The history line lists amendments in 2022 (c. 360) and 2024 (cc. 438, 544). We could not retrieve those session laws. The current text keeps the same goods and professional-service figures as the 2020 change, and the November 2022 and July 2025 state manuals show the same figures.",
+    "source": "Code of Virginia history note",
+    "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/",
+    "page": "",
+    "quote": ""
+   }
+  ],
+  "apspm": [
+   {
+    "id": "single_quote",
+    "amount": 10000,
+    "label": "Single quotation",
+    "rule": "Goods or nonprofessional services estimated at up to and including $10,000 may be bought with one written or oral quotation.",
+    "quote": "Single Quotation. (Up to and including $10,000)",
+    "section": "APSPM 5.3",
+    "pdf_page": {
+     "2022-11": 107,
+     "2025-07": 107
+    }
+   },
+   {
+    "id": "posting",
+    "amount": 10000,
+    "label": "Public posting and informal solicitation",
+    "rule": "Small purchases expected to exceed $10,000 need a public notice in eVA, and an informal solicitation (for example a Quick Quote) up to $100,000.",
+    "quote": "Small purchases that are expected to exceed $10,000 shall require the posting of a public notice in eVA.",
+    "section": "APSPM 5 (General), 5.6",
+    "pdf_page": {
+     "2022-11": 106,
+     "2025-07": 106
+    }
+   },
+   {
+    "id": "small_purchase",
+    "amount": 100000,
+    "label": "Small-purchase ceiling in the state manual",
+    "rule": "The manual sets small-purchase procedures for goods, printing, nonprofessional services and non-transportation construction at up to and including $100,000, with small-business set-asides. Above that, sealed bids or competitive negotiation.",
+    "quote": "up to and including $100,000 shall be set-aside exclusively for award to DSBSD-certified small business",
+    "section": "APSPM 5.1",
+    "pdf_page": {
+     "2022-11": 106,
+     "2025-07": 106
+    }
+   },
+   {
+    "id": "professional",
+    "amount": 80000,
+    "label": "Professional services",
+    "rule": "The small-purchase threshold for professional services is $80,000; $10,000 and under is set aside for micro businesses.",
+    "quote": "The small purchase threshold for the procurement of professional services is $80,000.",
+    "section": "APSPM 14.6.f",
+    "pdf_page": {
+     "2022-11": 90,
+     "2025-07": 90
+    }
+   },
+   {
+    "id": "delegation",
+    "amount": 50000,
+    "label": "Delegated authority for goods",
+    "rule": "Agencies may buy goods themselves up to a delegated limit; above it, requisitions go to the Department of General Services. The November 2022 edition says $50,000 (agencies could ask for $100,000). The July 2025 edition says $100,000. We did not establish the date of the change.",
+    "quote": "The general delegation threshold for the purchase of goods including printing is up to and including $50,000.",
+    "section": "APSPM 1.5.a",
+    "pdf_page": {
+     "2022-11": 17,
+     "2025-07": 17
+    }
+   },
+   {
+    "id": "splitting",
+    "amount": null,
+    "label": "Order splitting",
+    "rule": "The manual lists \"order splitting to avoid bidding\" among the signs of procurement fraud for buyers to watch for.",
+    "quote": "Order splitting to avoid bidding ($27,000 house repair in under $10,000 increments).",
+    "section": "APSPM 4 (red flags)",
+    "pdf_page": {
+     "2022-11": 105,
+     "2025-07": 105
+    }
+   },
+   {
+    "id": "pim37",
+    "amount": 100000,
+    "label": "Small purchases raised to $100,000 (PIM 98-037)",
+    "rule": "The 1 July 2020 update raised the exception to competitive requirements to $100,000. The $10,000 and $100,000 tiers already appear in that update.",
+    "quote": "Raises the exception to competitive requirement to $100,000",
+    "section": "PIM 98-037 summary",
+    "pdf_page": {
+     "pim37-2020-07": 37
+    }
+   }
+  ],
+  "apspm_files": [
+   {
+    "key": "pim37-2020-07",
+    "title": "Procurement Information Memorandum 98-037, effective 1 July 2020",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/pim37-7-1-2020.pdf"
+   },
+   {
+    "key": "2022-11",
+    "title": "Agency Procurement and Surplus Property Manual, includes PIM 98-041, effective 1 November 2022",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/apspm-2022.pdf"
+   },
+   {
+    "key": "2025-07",
+    "title": "Agency Procurement and Surplus Property Manual, includes PIM 98-045, effective 7 July 2025",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/apspm_2025_pim45_final.pdf"
+   }
+  ],
+  "pdf_note": "Quotes and page numbers were read with a PDF text extractor (not part of this standard-library pipeline) from the files listed in the frozen population.json; page numbers are PDF pages. The statute text above is checked by the script on every freeze."
+ },
+ "limits": [
+  {
+   "limit": 10000,
+   "under": 2616,
+   "exact": 1749,
+   "over": 448,
+   "base_mean": 953.9,
+   "above_mean": 435.9,
+   "ratio": 2.74,
+   "over_ratio": 0.47,
+   "excess": 1662.1,
+   "all_orders": {
+    "under": 4039,
+    "exact": 2836,
+    "over": 924,
+    "base_mean": 1804.4,
+    "above_mean": 903.6,
+    "ratio": 2.24,
+    "over_ratio": 0.51,
+    "excess": 2234.6
+   },
+   "fresh_orig": {
+    "under": 2572,
+    "exact": 1752,
+    "over": 411,
+    "base_mean": 925.6,
+    "above_mean": 394.4,
+    "ratio": 2.78,
+    "over_ratio": 0.44,
+    "excess": 1646.4
+   },
+   "professional_only": {
+    "under": 173,
+    "exact": 191,
+    "over": 36,
+    "base_mean": 54.4,
+    "above_mean": 34.1,
+    "ratio": 3.18,
+    "over_ratio": 0.66,
+    "excess": 118.6
+   }
+  },
+  {
+   "limit": 50000,
+   "under": 351,
+   "exact": 689,
+   "over": 191,
+   "base_mean": 287.5,
+   "above_mean": 198.6,
+   "ratio": 1.22,
+   "over_ratio": 0.66,
+   "excess": 63.5,
+   "all_orders": {
+    "under": 799,
+    "exact": 1038,
+    "over": 414,
+    "base_mean": 592.1,
+    "above_mean": 409.2,
+    "ratio": 1.35,
+    "over_ratio": 0.7,
+    "excess": 206.9
+   },
+   "fresh_orig": {
+    "under": 336,
+    "exact": 713,
+    "over": 173,
+    "base_mean": 263.2,
+    "above_mean": 177.1,
+    "ratio": 1.28,
+    "over_ratio": 0.66,
+    "excess": 72.8
+   },
+   "professional_only": {
+    "under": 39,
+    "exact": 93,
+    "over": 13,
+    "base_mean": 27.0,
+    "above_mean": 20.0,
+    "ratio": 1.44,
+    "over_ratio": 0.48,
+    "excess": 12.0
+   }
+  },
+  {
+   "limit": 80000,
+   "under": 162,
+   "exact": 152,
+   "over": 160,
+   "base_mean": 210.0,
+   "above_mean": 143.1,
+   "ratio": 0.77,
+   "over_ratio": 0.76,
+   "excess": -48.0,
+   "all_orders": {
+    "under": 338,
+    "exact": 212,
+    "over": 286,
+    "base_mean": 403.8,
+    "above_mean": 294.1,
+    "ratio": 0.84,
+    "over_ratio": 0.71,
+    "excess": -65.8
+   },
+   "fresh_orig": {
+    "under": 148,
+    "exact": 146,
+    "over": 144,
+    "base_mean": 190.6,
+    "above_mean": 125.9,
+    "ratio": 0.78,
+    "over_ratio": 0.76,
+    "excess": -42.6
+   },
+   "professional_only": {
+    "under": 25,
+    "exact": 23,
+    "over": 17,
+    "base_mean": 24.8,
+    "above_mean": 17.6,
+    "ratio": 1.01,
+    "over_ratio": 0.69,
+    "excess": 0.2
+   }
+  },
+  {
+   "limit": 100000,
+   "under": 261,
+   "exact": 299,
+   "over": 100,
+   "base_mean": 164.0,
+   "above_mean": 116.8,
+   "ratio": 1.59,
+   "over_ratio": 0.61,
+   "excess": 97.0,
+   "all_orders": {
+    "under": 500,
+    "exact": 469,
+    "over": 200,
+    "base_mean": 333.1,
+    "above_mean": 230.4,
+    "ratio": 1.5,
+    "over_ratio": 0.6,
+    "excess": 166.9
+   },
+   "fresh_orig": {
+    "under": 256,
+    "exact": 305,
+    "over": 90,
+    "base_mean": 146.2,
+    "above_mean": 103.5,
+    "ratio": 1.75,
+    "over_ratio": 0.62,
+    "excess": 109.8
+   },
+   "professional_only": {
+    "under": 32,
+    "exact": 39,
+    "over": 9,
+    "base_mean": 18.9,
+    "above_mean": 10.5,
+    "ratio": 1.7,
+    "over_ratio": 0.48,
+    "excess": 13.1
+   }
+  },
+  {
+   "limit": 200000,
+   "under": 121,
+   "exact": 171,
+   "over": 61,
+   "base_mean": 111.0,
+   "above_mean": 67.2,
+   "ratio": 1.09,
+   "over_ratio": 0.55,
+   "excess": 10.0,
+   "all_orders": {
+    "under": 246,
+    "exact": 285,
+    "over": 120,
+    "base_mean": 210.2,
+    "above_mean": 135.6,
+    "ratio": 1.17,
+    "over_ratio": 0.57,
+    "excess": 35.8
+   },
+   "fresh_orig": {
+    "under": 120,
+    "exact": 173,
+    "over": 51,
+    "base_mean": 98.8,
+    "above_mean": 59.9,
+    "ratio": 1.22,
+    "over_ratio": 0.52,
+    "excess": 21.2
+   },
+   "professional_only": {
+    "under": 24,
+    "exact": 26,
+    "over": 4,
+    "base_mean": 14.2,
+    "above_mean": 8.6,
+    "ratio": 1.68,
+    "over_ratio": 0.28,
+    "excess": 9.8
+   }
+  }
+ ],
+ "fresh_bins_10000": [
+  1341,
+  851,
+  848,
+  815,
+  936,
+  1020,
+  842,
+  914,
+  865,
+  844,
+  1319,
+  772,
+  874,
+  820,
+  774,
+  1100,
+  1034,
+  938,
+  1238,
+  2616,
+  1749,
+  448,
+  443,
+  412,
+  467,
+  436,
+  462,
+  362,
+  422,
+  496,
+  430,
+  468,
+  402,
+  458,
+  412,
+  375,
+  407,
+  351,
+  429,
+  367,
+  403
+ ],
+ "all_bins_10000": [
+  2488,
+  1678,
+  1644,
+  1630,
+  1788,
+  1965,
+  1665,
+  1788,
+  1664,
+  1676,
+  2325,
+  1500,
+  1680,
+  1569,
+  1533,
+  2096,
+  1942,
+  1790,
+  2181,
+  4039,
+  2836,
+  924,
+  900,
+  862,
+  963,
+  906,
+  1002,
+  803,
+  871,
+  945,
+  877,
+  922,
+  833,
+  860,
+  811,
+  775,
+  908,
+  738,
+  894,
+  806,
+  846
+ ],
+ "bins_10000_by_kind": {
+  "fresh": [
+   1341,
+   851,
+   848,
+   815,
+   936,
+   1020,
+   842,
+   914,
+   865,
+   844,
+   1319,
+   772,
+   874,
+   820,
+   774,
+   1100,
+   1034,
+   938,
+   1238,
+   2616,
+   1749,
+   448,
+   443,
+   412,
+   467,
+   436,
+   462,
+   362,
+   422,
+   496,
+   430,
+   468,
+   402,
+   458,
+   412,
+   375,
+   407,
+   351,
+   429,
+   367,
+   403
+  ],
+  "contract": [
+   369,
+   323,
+   264,
+   311,
+   304,
+   314,
+   318,
+   319,
+   264,
+   293,
+   349,
+   243,
+   290,
+   246,
+   250,
+   321,
+   279,
+   254,
+   277,
+   331,
+   239,
+   231,
+   213,
+   175,
+   205,
+   182,
+   253,
+   189,
+   201,
+   197,
+   184,
+   192,
+   200,
+   173,
+   165,
+   188,
+   239,
+   190,
+   200,
+   208,
+   194
+  ],
+  "import": [
+   778,
+   504,
+   532,
+   504,
+   548,
+   631,
+   505,
+   555,
+   535,
+   539,
+   657,
+   485,
+   516,
+   503,
+   509,
+   675,
+   629,
+   598,
+   666,
+   1092,
+   848,
+   245,
+   244,
+   275,
+   291,
+   288,
+   287,
+   252,
+   248,
+   252,
+   263,
+   262,
+   231,
+   229,
+   234,
+   212,
+   262,
+   197,
+   265,
+   231,
+   249
+  ]
+ },
+ "kinds": {
+  "fresh": {
+   "label": "No contract number",
+   "under": 2616,
+   "exact": 1749,
+   "over": 448,
+   "base_mean": 953.9,
+   "above_mean": 435.9,
+   "ratio": 2.74,
+   "over_ratio": 0.47,
+   "excess": 1662.1
+  },
+  "contract": {
+   "label": "Against a contract",
+   "under": 331,
+   "exact": 239,
+   "over": 231,
+   "base_mean": 279.0,
+   "above_mean": 198.2,
+   "ratio": 1.19,
+   "over_ratio": 0.83,
+   "excess": 52.0
+  },
+  "import": {
+   "label": "Imported orders",
+   "under": 1092,
+   "exact": 848,
+   "over": 245,
+   "base_mean": 571.5,
+   "above_mean": 269.5,
+   "ratio": 1.91,
+   "over_ratio": 0.43,
+   "excess": 520.5
+  }
+ },
+ "groups": {
+  "agency": {
+   "under": 1357,
+   "exact": 878,
+   "over": 212,
+   "base_mean": 476.5,
+   "above_mean": 204.0,
+   "ratio": 2.85,
+   "over_ratio": 0.44,
+   "excess": 880.5
+  },
+  "highered": {
+   "under": 1259,
+   "exact": 871,
+   "over": 236,
+   "base_mean": 477.4,
+   "above_mean": 231.9,
+   "ratio": 2.64,
+   "over_ratio": 0.49,
+   "excess": 781.6
+  }
+ },
+ "years": {
+  "2022": {
+   "under": 470,
+   "exact": 306,
+   "over": 62,
+   "base_mean": 151.8,
+   "above_mean": 57.8,
+   "ratio": 3.1,
+   "over_ratio": 0.41,
+   "excess": 318.2
+  },
+  "2023": {
+   "under": 606,
+   "exact": 426,
+   "over": 107,
+   "base_mean": 242.9,
+   "above_mean": 127.2,
+   "ratio": 2.5,
+   "over_ratio": 0.44,
+   "excess": 363.1
+  },
+  "2024": {
+   "under": 780,
+   "exact": 487,
+   "over": 143,
+   "base_mean": 283.6,
+   "above_mean": 122.4,
+   "ratio": 2.75,
+   "over_ratio": 0.5,
+   "excess": 496.4
+  },
+  "2025": {
+   "under": 760,
+   "exact": 530,
+   "over": 136,
+   "base_mean": 275.6,
+   "above_mean": 128.5,
+   "ratio": 2.76,
+   "over_ratio": 0.49,
+   "excess": 484.4
+  }
+ },
+ "controls": [
+  {
+   "amount": 2000,
+   "under": 1931,
+   "base_mean": 1656.8,
+   "ratio": 1.17,
+   "over_ratio": 0.75
+  },
+  {
+   "amount": 3000,
+   "under": 1401,
+   "base_mean": 1337.4,
+   "ratio": 1.05,
+   "over_ratio": 0.73
+  },
+  {
+   "amount": 4000,
+   "under": 1285,
+   "base_mean": 1213.2,
+   "ratio": 1.06,
+   "over_ratio": 0.78
+  },
+  {
+   "amount": 5000,
+   "under": 2112,
+   "base_mean": 1237.5,
+   "ratio": 1.71,
+   "over_ratio": 0.61
+  },
+  {
+   "amount": 6000,
+   "under": 953,
+   "base_mean": 913.1,
+   "ratio": 1.04,
+   "over_ratio": 0.76
+  },
+  {
+   "amount": 7000,
+   "under": 872,
+   "base_mean": 892.0,
+   "ratio": 0.98,
+   "over_ratio": 0.85
+  },
+  {
+   "amount": 7500,
+   "under": 760,
+   "base_mean": 894.8,
+   "ratio": 0.85,
+   "over_ratio": 0.75
+  },
+  {
+   "amount": 8000,
+   "under": 829,
+   "base_mean": 875.2,
+   "ratio": 0.95,
+   "over_ratio": 0.7
+  },
+  {
+   "amount": 9000,
+   "under": 735,
+   "base_mean": 806.8,
+   "ratio": 0.91,
+   "over_ratio": 0.8
+  },
+  {
+   "amount": 12000,
+   "under": 476,
+   "base_mean": 509.4,
+   "ratio": 0.93,
+   "over_ratio": 0.81
+  },
+  {
+   "amount": 15000,
+   "under": 485,
+   "base_mean": 471.6,
+   "ratio": 1.03,
+   "over_ratio": 0.75
+  },
+  {
+   "amount": 20000,
+   "under": 419,
+   "base_mean": 424.8,
+   "ratio": 0.99,
+   "over_ratio": 0.67
+  },
+  {
+   "amount": 25000,
+   "under": 470,
+   "base_mean": 363.9,
+   "ratio": 1.29,
+   "over_ratio": 0.83
+  },
+  {
+   "amount": 30000,
+   "under": 455,
+   "base_mean": 346.0,
+   "ratio": 1.32,
+   "over_ratio": 0.9
+  },
+  {
+   "amount": 40000,
+   "under": 318,
+   "base_mean": 313.9,
+   "ratio": 1.01,
+   "over_ratio": 0.73
+  },
+  {
+   "amount": 60000,
+   "under": 227,
+   "base_mean": 225.2,
+   "ratio": 1.01,
+   "over_ratio": 0.84
+  },
+  {
+   "amount": 70000,
+   "under": 189,
+   "base_mean": 191.4,
+   "ratio": 0.99,
+   "over_ratio": 0.82
+  },
+  {
+   "amount": 75000,
+   "under": 198,
+   "base_mean": 196.1,
+   "ratio": 1.01,
+   "over_ratio": 0.84
+  },
+  {
+   "amount": 90000,
+   "under": 138,
+   "base_mean": 163.2,
+   "ratio": 0.85,
+   "over_ratio": 0.64
+  },
+  {
+   "amount": 150000,
+   "under": 111,
+   "base_mean": 115.1,
+   "ratio": 0.96,
+   "over_ratio": 0.7
+  },
+  {
+   "amount": 250000,
+   "under": 118,
+   "base_mean": 84.1,
+   "ratio": 1.4,
+   "over_ratio": 0.83
+  },
+  {
+   "amount": 300000,
+   "under": 66,
+   "base_mean": 59.5,
+   "ratio": 1.11,
+   "over_ratio": 0.72
+  },
+  {
+   "amount": 500000,
+   "under": 51,
+   "base_mean": 34.5,
+   "ratio": 1.48,
+   "over_ratio": 0.93
+  }
+ ],
+ "control_summary": {
+  "n": 23,
+  "min": 0.85,
+  "median": 1.01,
+  "max": 1.71,
+  "highest": [
+   5000,
+   500000,
+   250000
+  ]
+ },
+ "entities_names": {
+  "A117": "Virginia State Bar",
+  "A119": "Lieutenant Governor",
+  "A121": "Office of the Governor",
+  "A122": "Department of Planning and Budget",
+  "A123": "Department of Military Affairs",
+  "A127": "Virginia Department of Emergency Management",
+  "A128": "Virginia Veterans Care Center",
+  "A129": "Department of Human Resource Management",
+  "A132": "Department of Elections",
+  "A133": "Auditor of Public Accounts",
+  "A136": "Virginia Information Technologies Agency",
+  "A140": "Department of Criminal Justice Services",
+  "A141": "Office of the Attorney General",
+  "A146": "Science Museum of Virginia",
+  "A147": "Office of the State Inspector General",
+  "A148": "Commission for the Arts",
+  "A151": "Department of Accounts",
+  "A152": "Department of Treasury",
+  "A154": "Department of Motor Vehicles",
+  "A156": "Virginia State Police",
+  "A157": "State Compensation Board",
+  "A158": "Virginia Retirement System",
+  "A161": "Department of Taxation",
+  "A165": "Department of Housing and Community Development",
+  "A166": "Secretary of the Commonwealth",
+  "A171": "State Corporation Commission",
+  "A172": "Virginia State Lottery",
+  "A180": "Secretary of Administration",
+  "A181": "Department of Labor and Industry",
+  "A182": "Virginia Employment Commission",
+  "A183": "Secretary of Natural Resources",
+  "A185": "Secretary of Education",
+  "A186": "Secretary of Transportation",
+  "A187": "Secretary of Public Safety",
+  "A188": "Secretary of Health and Human Resources",
+  "A190": "Secretary of Finance",
+  "A191": "Workers Compensation Commission",
+  "A192": "Secretary of Commerce and Trade",
+  "A193": "Secretary of Agriculture & Forestry",
+  "A194": "Department of General Services",
+  "A195": "Secretary of Labor",
+  "A199": "Department of Conservation and Recreation",
+  "A200": "Office of Childrens Services",
+  "A201": "Department of Education",
+  "A202": "Library of Virginia",
+  "A203": "Wilson Workforce and Rehabilitation Center",
+  "A204": "College of William & Mary",
+  "A207": "University of Virginia",
+  "A208": "Virginia Polytechnic Institute and State University",
+  "A211": "Virginia Military Institute",
+  "A212": "Virginia State University",
+  "A213": "Norfolk State University",
+  "A214": "Longwood University",
+  "A215": "University of Mary Washington",
+  "A216": "James Madison University",
+  "A217": "Radford University",
+  "A218": "Virginia School for the Deaf and the Blind",
+  "A221": "Old Dominion University",
+  "A222": "Dept of Professional and Occupational Regulation",
+  "A223": "Department of Health Professions",
+  "A226": "Board of Accountancy",
+  "A234": "Cooperative Extension",
+  "A236": "Virginia Commonwealth University",
+  "A238": "Virginia Museum of Fine Arts",
+  "A239": "Frontier Culture Museum",
+  "A241": "Richard Bland College",
+  "A242": "Christopher Newport University",
+  "A245": "State Council of Higher Education",
+  "A247": "George Mason University",
+  "A261": "Virginia Community College System - System Office",
+  "A262": "Department for Aging and Rehabilitative Services",
+  "A263": "Virginia Rehabilitation Center for the Blind",
+  "A270": "Virginia Community College Shared Services Center",
+  "A275": "New River Community College",
+  "A276": "Southside Virginia Community College",
+  "A277": "Camp Community College",
+  "A278": "Rappahannock Community College",
+  "A279": "Danville Community College",
+  "A280": "Northern Virginia Community College",
+  "A282": "Piedmont VA Community College",
+  "A283": "Reynolds Community College",
+  "A284": "Eastern Shore Community College",
+  "A285": "Patrick & Henry Community College",
+  "A286": "Virginia Western Community College",
+  "A287": "Mountain Gateway Community College",
+  "A288": "Wytheville Community College",
+  "A290": "Brightpoint Community College",
+  "A291": "Blue Ridge Community College",
+  "A292": "Central Virginia Community College",
+  "A293": "Virginia Peninsula Community College",
+  "A294": "Southwest Virginia Community College",
+  "A295": "Tidewater Community College",
+  "A296": "Virginia Highlands Community College",
+  "A297": "Germanna Community College",
+  "A298": "Laurel Ridge Community College",
+  "A299": "Mountain Empire Community College",
+  "A301": "Virginia Department of Agriculture and Consumer Services",
+  "A310": "Virginia Economic Development Partnership",
+  "A320": "Virginia Tourism Corporation",
+  "A327": "Department of Workforce Advancement",
+  "A350": "Department of Small Business and Supplier Diversity",
+  "A402": "Marine Resources Commission",
+  "A403": "Virginia Department of Wildlife Resources",
+  "A405": "Virginia Racing Commission",
+  "A407": "Virginia Port Authority",
+  "A409": "Virginia Department of Energy",
+  "A411": "Department of Forestry",
+  "A413": "Commission on VASAP",
+  "A417": "Gunston Hall",
+  "A423": "Department of Historic Resources",
+  "A425": "Jamestown-Yorktown Foundation",
+  "A440": "Department of Environmental Quality",
+  "A454": "Secretary of Veterans and Defense Affairs",
+  "A501": "Virginia Department of Transportation",
+  "A505": "Department of Rail and Public Transportation",
+  "A506": "Motor Vehicle Dealer Board",
+  "A601": "Virginia Department of Health",
+  "A602": "Department of Medical Assistance Services",
+  "A606": "Virginia Board for People with Disabilities",
+  "A701": "Department of Corrections",
+  "A702": "Department of Blind and Vision Impaired",
+  "A703": "Central State Hospital",
+  "A704": "Eastern State Hospital",
+  "A705": "Southwestern VA Mental Health Institute",
+  "A706": "Western State Hospital",
+  "A711": "Correctional Enterprises",
+  "A716": "Virginia Correctional Center for Women",
+  "A718": "Bland Correctional Center",
+  "A720": "Department of Behavioral Health and Developmental Services",
+  "A723": "Southeastern Virginia Training Center",
+  "A724": "Catawba Hospital",
+  "A728": "Northern Virginia Mental Health Institute",
+  "A729": "Piedmont Geriatric Hospital",
+  "A733": "Sussex Correctional Center I",
+  "A734": "Sussex State Prison II",
+  "A735": "Wallens Ridge Correctional Center",
+  "A737": "St. Brides Correctional Center",
+  "A739": "Southern Virginia Mental Health Institute",
+  "A741": "Red Onion Correctional Center",
+  "A742": "Department of Corrections - Academy",
+  "A743": "Fluvanna Correctional Center",
+  "A745": "Nottoway Correctional Center",
+  "A747": "Marion Correctional Treatment Center",
+  "A749": "Buckingham Correctional Center",
+  "A751": "Virginia Department for the Deaf and Hard-of-Hearing",
+  "A752": "State Farm Correctional Center",
+  "A753": "Deerfield Correctional Center",
+  "A754": "Augusta Correctional Center",
+  "A756": "DOC - Division of Institutions",
+  "A757": "Western Region Correctional Field Units",
+  "A760": "Central Region Correctional Field Units",
+  "A761": "Baskerville Correctional Center",
+  "A765": "Department of Social Services",
+  "A766": "Virginia Parole Board",
+  "A767": "Division of Community Corrections",
+  "A768": "Keen Mountain Correctional Center",
+  "A769": "Greensville Correctional Center",
+  "A770": "Dillwyn Correctional Center",
+  "A771": "Indian Creek Correctional Center",
+  "A772": "Haynesville Correctional Center",
+  "A773": "Coffeewood Correctional Center",
+  "A774": "Lunenburg Correctional Center",
+  "A775": "Pocahantas State Correctional Center",
+  "A776": "Green Rock Correctional Center",
+  "A777": "Department of Juvenile Justice",
+  "A778": "Department of Forensic Science",
+  "A779": "Sussex I and Sussex II State Prisons Complex",
+  "A784": "Lawrenceville Correctional Center",
+  "A785": "River North Correctional Center",
+  "A794": "VA Center for Behavioral Rehabilitation",
+  "A799": "DOC - Architecture and Engineering",
+  "A841": "Department of Aviation",
+  "A848": "Indigent Defense Commission",
+  "A851": "Tobacco Region Revitalization Commission",
+  "A902": "Puller Veterans Care Center",
+  "A903": "Jones & Cabacoy Veterans Care Center",
+  "A912": "Virginia Department for Veterans Services",
+  "A913": "Veterans Services Foundation",
+  "A922": "Sitter-Barfoot Veterans Care Center",
+  "A937": "Southern Virginia Higher Education",
+  "A938": "New College Institute",
+  "A942": "Virginia Museum of Natural History",
+  "A957": "Commonwealth's Attorneys' Services Council",
+  "A960": "Department of Fire Programs",
+  "A999": "Virginia Alcoholic Beverage Control Authority"
+ },
+ "entities_top": [
+  {
+   "code": "A236",
+   "name": "Virginia Commonwealth University",
+   "group": "highered",
+   "fresh_orders": 166091,
+   "under": 269,
+   "base_mean": 88.8,
+   "excess": 180.2,
+   "ratio": 3.03,
+   "over": 28
+  },
+  {
+   "code": "A199",
+   "name": "Department of Conservation and Recreation",
+   "group": "agency",
+   "fresh_orders": 28155,
+   "under": 123,
+   "base_mean": 28.9,
+   "excess": 94.1,
+   "ratio": 4.26,
+   "over": 8
+  },
+  {
+   "code": "A213",
+   "name": "Norfolk State University",
+   "group": "highered",
+   "fresh_orders": 10202,
+   "under": 124,
+   "base_mean": 30.8,
+   "excess": 93.2,
+   "ratio": 4.03,
+   "over": 8
+  },
+  {
+   "code": "A280",
+   "name": "Northern Virginia Community College",
+   "group": "highered",
+   "fresh_orders": 19787,
+   "under": 118,
+   "base_mean": 26.8,
+   "excess": 91.2,
+   "ratio": 4.41,
+   "over": 10
+  },
+  {
+   "code": "A601",
+   "name": "Virginia Department of Health",
+   "group": "agency",
+   "fresh_orders": 44704,
+   "under": 112,
+   "base_mean": 32.1,
+   "excess": 79.9,
+   "ratio": 3.49,
+   "over": 11
+  },
+  {
+   "code": "A212",
+   "name": "Virginia State University",
+   "group": "highered",
+   "fresh_orders": 13084,
+   "under": 109,
+   "base_mean": 29.4,
+   "excess": 79.6,
+   "ratio": 3.71,
+   "over": 12
+  },
+  {
+   "code": "A912",
+   "name": "Virginia Department for Veterans Services",
+   "group": "agency",
+   "fresh_orders": 4019,
+   "under": 75,
+   "base_mean": 1.8,
+   "excess": 73.2,
+   "ratio": 42.86,
+   "over": 0
+  },
+  {
+   "code": "A216",
+   "name": "James Madison University",
+   "group": "highered",
+   "fresh_orders": 73122,
+   "under": 116,
+   "base_mean": 58.5,
+   "excess": 57.5,
+   "ratio": 1.98,
+   "over": 54
+  },
+  {
+   "code": "A156",
+   "name": "Virginia State Police",
+   "group": "agency",
+   "fresh_orders": 15422,
+   "under": 83,
+   "base_mean": 28.1,
+   "excess": 54.9,
+   "ratio": 2.95,
+   "over": 11
+  },
+  {
+   "code": "A211",
+   "name": "Virginia Military Institute",
+   "group": "highered",
+   "fresh_orders": 14154,
+   "under": 52,
+   "base_mean": 10.5,
+   "excess": 41.5,
+   "ratio": 4.95,
+   "over": 6
+  },
+  {
+   "code": "A501",
+   "name": "Virginia Department of Transportation",
+   "group": "agency",
+   "fresh_orders": 29834,
+   "under": 70,
+   "base_mean": 35.8,
+   "excess": 34.2,
+   "ratio": 1.96,
+   "over": 25
+  },
+  {
+   "code": "A711",
+   "name": "Correctional Enterprises",
+   "group": "agency",
+   "fresh_orders": 19928,
+   "under": 56,
+   "base_mean": 24.8,
+   "excess": 31.2,
+   "ratio": 2.26,
+   "over": 17
+  }
+ ],
+ "pairs": [
+  {
+   "entity": "A280",
+   "vendor": "DESIGNCREATESHOP LLC",
+   "under": 17,
+   "base": 6,
+   "orders": 137,
+   "dollars": 692478,
+   "first": "2022-03-11",
+   "last": "2025-05-05"
+  },
+  {
+   "entity": "A711",
+   "vendor": "B W WILSON PAPER CO INC",
+   "under": 17,
+   "base": 28,
+   "orders": 830,
+   "dollars": 6251259,
+   "first": "2021-07-06",
+   "last": "2025-06-30"
+  },
+  {
+   "entity": "A501",
+   "vendor": "MANSFIELD OIL COMPANY",
+   "under": 16,
+   "base": 100,
+   "orders": 1609,
+   "dollars": 15740778,
+   "first": "2022-10-26",
+   "last": "2025-06-11"
+  },
+  {
+   "entity": "A213",
+   "vendor": "LAI ENTERPRISES LLC",
+   "under": 14,
+   "base": 22,
+   "orders": 324,
+   "dollars": 1309102,
+   "first": "2023-02-28",
+   "last": "2025-06-10"
+  },
+  {
+   "entity": "A280",
+   "vendor": "L A CUSTOM PAINTING INC",
+   "under": 14,
+   "base": 3,
+   "orders": 68,
+   "dollars": 376553,
+   "first": "2021-07-08",
+   "last": "2024-11-21"
+  },
+  {
+   "entity": "A213",
+   "vendor": "MONARCH MOVERS",
+   "under": 13,
+   "base": 5,
+   "orders": 59,
+   "dollars": 358293,
+   "first": "2022-06-01",
+   "last": "2025-06-12"
+  },
+  {
+   "entity": "A236",
+   "vendor": "DENTSPLY SIRONA INC",
+   "under": 10,
+   "base": 0,
+   "orders": 27,
+   "dollars": 125631,
+   "first": "2023-03-27",
+   "last": "2025-04-21"
+  },
+  {
+   "entity": "A769",
+   "vendor": "ONESOURCE MARKETING INC",
+   "under": 10,
+   "base": 0,
+   "orders": 14,
+   "dollars": 107900,
+   "first": "2021-07-15",
+   "last": "2025-04-24"
+  },
+  {
+   "entity": "A156",
+   "vendor": "DIVERSITY GRAPHIC SOLUTIONS LLC",
+   "under": 9,
+   "base": 7,
+   "orders": 42,
+   "dollars": 304829,
+   "first": "2021-07-15",
+   "last": "2025-05-22"
+  },
+  {
+   "entity": "A216",
+   "vendor": "VERIZON",
+   "under": 9,
+   "base": 0,
+   "orders": 223,
+   "dollars": 580659,
+   "first": "2022-11-08",
+   "last": "2025-06-12"
+  },
+  {
+   "entity": "A280",
+   "vendor": "VISION RESTORATION & CONTRACTING",
+   "under": 9,
+   "base": 6,
+   "orders": 66,
+   "dollars": 410215,
+   "first": "2021-07-07",
+   "last": "2025-05-13"
+  },
+  {
+   "entity": "A711",
+   "vendor": "SAN MAR CORPORATION",
+   "under": 9,
+   "base": 19,
+   "orders": 944,
+   "dollars": 3519683,
+   "first": "2021-07-01",
+   "last": "2025-06-30"
+  },
+  {
+   "entity": "A213",
+   "vendor": "SUPERIOR GLOBAL SOLUTIONS INC",
+   "under": 8,
+   "base": 8,
+   "orders": 425,
+   "dollars": 1015045,
+   "first": "2021-07-19",
+   "last": "2025-06-18"
+  },
+  {
+   "entity": "A236",
+   "vendor": "STOKER CONSTRUCTION",
+   "under": 8,
+   "base": 3,
+   "orders": 35,
+   "dollars": 2287779,
+   "first": "2021-12-20",
+   "last": "2025-06-16"
+  },
+  {
+   "entity": "A280",
+   "vendor": "R & A ECO ALTERNATIVE",
+   "under": 8,
+   "base": 7,
+   "orders": 38,
+   "dollars": 284731,
+   "first": "2021-08-12",
+   "last": "2025-04-24"
+  },
+  {
+   "entity": "A745",
+   "vendor": "RELIABLE PARTS AND SUPPLY LLC",
+   "under": 8,
+   "base": 0,
+   "orders": 18,
+   "dollars": 122993,
+   "first": "2021-08-19",
+   "last": "2024-11-21"
+  },
+  {
+   "entity": "A912",
+   "vendor": "CLINICAL & FORENSIC CONSULTATION PLC",
+   "under": 8,
+   "base": 0,
+   "orders": 8,
+   "dollars": 79962,
+   "first": "2021-10-22",
+   "last": "2024-05-01"
+  },
+  {
+   "entity": "A199",
+   "vendor": "RX FIRE EFFECTS",
+   "under": 7,
+   "base": 2,
+   "orders": 45,
+   "dollars": 360522,
+   "first": "2021-12-20",
+   "last": "2025-06-17"
+  },
+  {
+   "entity": "A213",
+   "vendor": "CARPE DIEM INC",
+   "under": 7,
+   "base": 3,
+   "orders": 27,
+   "dollars": 418779,
+   "first": "2022-08-03",
+   "last": "2025-06-03"
+  },
+  {
+   "entity": "A280",
+   "vendor": "COMPLETE FACILITIES SUPPLY INC",
+   "under": 7,
+   "base": 10,
+   "orders": 626,
+   "dollars": 1207295,
+   "first": "2021-07-07",
+   "last": "2025-06-11"
+  },
+  {
+   "entity": "A742",
+   "vendor": "PERFORMANCE FOODSERVICE VA",
+   "under": 7,
+   "base": 12,
+   "orders": 36,
+   "dollars": 309561,
+   "first": "2023-01-18",
+   "last": "2023-09-22"
+  },
+  {
+   "entity": "A156",
+   "vendor": "PAISLEY KERR LLC",
+   "under": 6,
+   "base": 5,
+   "orders": 55,
+   "dollars": 423625,
+   "first": "2021-07-26",
+   "last": "2025-06-10"
+  },
+  {
+   "entity": "A212",
+   "vendor": "I&L'S DJING",
+   "under": 6,
+   "base": 3,
+   "orders": 42,
+   "dollars": 306875,
+   "first": "2021-07-30",
+   "last": "2025-04-21"
+  },
+  {
+   "entity": "A213",
+   "vendor": "FRESH LOOKS DESIGN",
+   "under": 6,
+   "base": 2,
+   "orders": 35,
+   "dollars": 165532,
+   "first": "2021-09-30",
+   "last": "2025-04-29"
+  },
+  {
+   "entity": "A213",
+   "vendor": "ONE TOUCH SOLUTIONS LLC",
+   "under": 6,
+   "base": 3,
+   "orders": 69,
+   "dollars": 262482,
+   "first": "2021-08-12",
+   "last": "2025-06-03"
+  },
+  {
+   "entity": "A236",
+   "vendor": "FISHER SCIENTIFIC COMPANY LLC",
+   "under": 6,
+   "base": 27,
+   "orders": 10346,
+   "dollars": 14304431,
+   "first": "2021-07-08",
+   "last": "2025-06-30"
+  },
+  {
+   "entity": "A295",
+   "vendor": "VMI FURNITURE SOLUTIONS",
+   "under": 6,
+   "base": 0,
+   "orders": 23,
+   "dollars": 114995,
+   "first": "2021-08-17",
+   "last": "2024-02-23"
+  },
+  {
+   "entity": "A742",
+   "vendor": "AMERICAN HEART ASSOCIATION",
+   "under": 6,
+   "base": 0,
+   "orders": 7,
+   "dollars": 59960,
+   "first": "2021-07-16",
+   "last": "2022-01-12"
+  },
+  {
+   "entity": "A756",
+   "vendor": "VIRGINIA DISTRIBUTION CENTER - VDC - DGS",
+   "under": 6,
+   "base": 9,
+   "orders": 448,
+   "dollars": 14987520,
+   "first": "2022-11-14",
+   "last": "2025-06-13"
+  }
+ ],
+ "categories": [
+  {
+   "category": "Routine",
+   "under": 2364,
+   "base_mean": 833.0
+  },
+  {
+   "category": "Exempt from fees",
+   "under": 180,
+   "base_mean": 80.6
+  },
+  {
+   "category": "Technology routine",
+   "under": 46,
+   "base_mean": 24.5
+  },
+  {
+   "category": "Sole source",
+   "under": 20,
+   "base_mean": 12.2
+  },
+  {
+   "category": "Emergency",
+   "under": 5,
+   "base_mean": 1.9
+  },
+  {
+   "category": "Proprietary",
+   "under": 1,
+   "base_mean": 1.6
+  },
+  {
+   "category": "Other",
+   "under": 0,
+   "base_mean": 0.0
+  }
+ ],
+ "types": [
+  {
+   "type": "Nonprofessional services",
+   "under": 1087,
+   "base_mean": 390.2,
+   "ratio": 2.79
+  },
+  {
+   "type": "Supplies",
+   "under": 773,
+   "base_mean": 300.2,
+   "ratio": 2.57
+  },
+  {
+   "type": "Non-procurement or other",
+   "under": 280,
+   "base_mean": 93.8,
+   "ratio": 2.99
+  },
+  {
+   "type": "Equipment",
+   "under": 270,
+   "base_mean": 106.0,
+   "ratio": 2.55
+  },
+  {
+   "type": "Professional services",
+   "under": 162,
+   "base_mean": 48.2,
+   "ratio": 3.36
+  },
+  {
+   "type": "Printing",
+   "under": 32,
+   "base_mean": 7.2,
+   "ratio": 4.41
+  },
+  {
+   "type": "Construction",
+   "under": 12,
+   "base_mean": 6.1,
+   "ratio": 1.96
+  },
+  {
+   "type": "Other",
+   "under": 0,
+   "base_mean": 2.0,
+   "ratio": 0.0
+  }
+ ],
+ "split": {
+  "5000": {
+   "groups": 636065,
+   "multi": 97944,
+   "crossing": 11566,
+   "two_near": 344,
+   "rate": 0.1181,
+   "near_rate": 0.0035
+  },
+  "8000": {
+   "groups": 668513,
+   "multi": 102204,
+   "crossing": 8188,
+   "two_near": 170,
+   "rate": 0.0801,
+   "near_rate": 0.0017
+  },
+  "10000": {
+   "groups": 686627,
+   "multi": 104288,
+   "crossing": 7651,
+   "two_near": 251,
+   "rate": 0.0734,
+   "near_rate": 0.0024
+  },
+  "12000": {
+   "groups": 693362,
+   "multi": 105129,
+   "crossing": 6267,
+   "two_near": 102,
+   "rate": 0.0596,
+   "near_rate": 0.001
+  },
+  "15000": {
+   "groups": 701764,
+   "multi": 106237,
+   "crossing": 5248,
+   "two_near": 190,
+   "rate": 0.0494,
+   "near_rate": 0.0018
+  },
+  "20000": {
+   "groups": 711370,
+   "multi": 107537,
+   "crossing": 4226,
+   "two_near": 113,
+   "rate": 0.0393,
+   "near_rate": 0.0011
+  }
+ },
+ "split_examples": [
+  {
+   "entity": "A742",
+   "vendor": "PERFORMANCE FOOD GROUP INC",
+   "date": "2023-10-14",
+   "amounts": [
+    9799.7,
+    9660.26,
+    9594.26,
+    9412.58,
+    9214.28
+   ]
+  },
+  {
+   "entity": "A742",
+   "vendor": "PERFORMANCE FOODSERVICE VA",
+   "date": "2023-07-20",
+   "amounts": [
+    9937.22,
+    9843.43,
+    9690.63,
+    9604.42,
+    8143.5
+   ]
+  },
+  {
+   "entity": "A742",
+   "vendor": "PERFORMANCE FOODSERVICE VA",
+   "date": "2023-09-22",
+   "amounts": [
+    9982.1,
+    9891.0,
+    9843.12,
+    9612.85,
+    6643.42
+   ]
+  },
+  {
+   "entity": "A501",
+   "vendor": "MANSFIELD OIL COMPANY",
+   "date": "2024-12-16",
+   "amounts": [
+    9776.08,
+    9776.08,
+    9776.08,
+    8910.07,
+    6606.38
+   ]
+  },
+  {
+   "entity": "A601",
+   "vendor": "22ND CENTURY TECHNOLOGIES INC",
+   "date": "2023-10-11",
+   "amounts": [
+    9982.5,
+    9323.6,
+    9323.6,
+    8366.0,
+    7361.2
+   ]
+  },
+  {
+   "entity": "A501",
+   "vendor": "MANSFIELD OIL COMPANY",
+   "date": "2024-01-29",
+   "amounts": [
+    9642.21,
+    9338.97,
+    8585.82,
+    7834.29,
+    6778.28
+   ]
+  },
+  {
+   "entity": "A216",
+   "vendor": "REGIONAL MARKETING CONCEPTS INC",
+   "date": "2024-12-04",
+   "amounts": [
+    9833.55,
+    9740.15,
+    9079.2,
+    6723.43,
+    6669.73
+   ]
+  },
+  {
+   "entity": "A601",
+   "vendor": "22ND CENTURY TECHNOLOGIES INC",
+   "date": "2022-11-09",
+   "amounts": [
+    9940.78,
+    9282.0,
+    7768.8,
+    6596.4,
+    6166.8
+   ]
+  },
+  {
+   "entity": "A298",
+   "vendor": "DIVERSIFIED BUSINESS COMMUNICATIONS",
+   "date": "2022-03-29",
+   "amounts": [
+    9765.0,
+    9765.0,
+    9765.0,
+    9765.0
+   ]
+  },
+  {
+   "entity": "A501",
+   "vendor": "MANSFIELD OIL COMPANY",
+   "date": "2024-03-06",
+   "amounts": [
+    9776.08,
+    9776.08,
+    9487.41,
+    7431.66,
+    1856.91
+   ]
+  }
+ ],
+ "split_small_groups": 198,
+ "cliff": 0.47,
+ "dvs": {
+  "name": "Virginia Department for Veterans Services",
+  "orders_just_under": 75,
+  "distinct_vendors": 54,
+  "amounts": [
+   [
+    9995.0,
+    53
+   ],
+   [
+    9996.0,
+    15
+   ],
+   [
+    9932.4,
+    1
+   ],
+   [
+    9946.25,
+    1
+   ],
+   [
+    9950.0,
+    1
+   ],
+   [
+    9960.0,
+    1
+   ]
+  ],
+  "all_orders": 5836,
+  "types": [
+   [
+    "10",
+    2
+   ],
+   [
+    "20",
+    1
+   ],
+   [
+    "30",
+    5
+   ],
+   [
+    "40",
+    67
+   ]
+  ],
+  "categories": [
+   [
+    "R01",
+    8
+   ],
+   [
+    "X02",
+    67
+   ]
+  ],
+  "by_year": [
+   [
+    2022,
+    17
+   ],
+   [
+    2023,
+    16
+   ],
+   [
+    2024,
+    41
+   ],
+   [
+    2025,
+    1
+   ]
+  ],
+  "entity": {
+   "code": "A912",
+   "name": "Virginia Department for Veterans Services",
+   "group": "agency",
+   "fresh_orders": 4019,
+   "under": 75,
+   "base_mean": 1.8,
+   "excess": 73.2,
+   "ratio": 42.86,
+   "over": 0
+  },
+  "company_orders": [
+   {
+    "order": "EP3396818",
+    "date": "2021-10-22",
+    "original": 9996.0,
+    "final": 9996.0,
+    "versions": 1,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "EP3483705",
+    "date": "2022-05-16",
+    "original": 9995.0,
+    "final": 9995.0,
+    "versions": 2,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "EP3529173",
+    "date": "2022-08-26",
+    "original": 9996.0,
+    "final": 9996.0,
+    "versions": 1,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "PO04203411",
+    "date": "2023-01-26",
+    "original": 9995.0,
+    "final": 9995.0,
+    "versions": 2,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "PO04399484",
+    "date": "2023-08-15",
+    "original": 9995.0,
+    "final": 9995.0,
+    "versions": 1,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "PO04409605",
+    "date": "2023-08-24",
+    "original": 9995.0,
+    "final": 9995.0,
+    "versions": 1,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "PO04516643",
+    "date": "2023-12-18",
+    "original": 9995.0,
+    "final": 9995.0,
+    "versions": 1,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   },
+   {
+    "order": "PO04649749",
+    "date": "2024-05-01",
+    "original": 9995.0,
+    "final": 9995.0,
+    "versions": 1,
+    "category": "X02",
+    "type": "40",
+    "contract": ""
+   }
+  ],
+  "company_total": 79962.0
+ },
+ "monarch": {
+  "name": "Norfolk State University",
+  "vendor": "Monarch Movers",
+  "orders": 59,
+  "total": 358293.32,
+  "just_under": 13,
+  "by_fiscal_year": {
+   "2022": 1,
+   "2023": 13,
+   "2024": 28,
+   "2025": 17
+  },
+  "same_day_dates": 6,
+  "first": "2022-06-01",
+  "last": "2025-06-12",
+  "entity": {
+   "code": "A213",
+   "name": "Norfolk State University",
+   "group": "highered",
+   "fresh_orders": 10202,
+   "under": 124,
+   "base_mean": 30.8,
+   "excess": 93.2,
+   "ratio": 4.03,
+   "over": 8
+  },
+  "rows": [
+   {
+    "order": "EP3490362",
+    "date": "2022-06-01",
+    "original": 6608.0,
+    "final": 6608.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04253894",
+    "date": "2023-03-15",
+    "original": 3785.0,
+    "final": 3785.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04255162",
+    "date": "2023-03-16",
+    "original": 5406.0,
+    "final": 5406.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04255457",
+    "date": "2023-03-16",
+    "original": 4888.32,
+    "final": 4888.32,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04270894",
+    "date": "2023-03-31",
+    "original": 1680.0,
+    "final": 1680.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04271632",
+    "date": "2023-04-03",
+    "original": 2024.0,
+    "final": 2024.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04273674",
+    "date": "2023-04-04",
+    "original": 1592.0,
+    "final": 1592.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04274576",
+    "date": "2023-04-05",
+    "original": 6560.0,
+    "final": 6560.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04291877",
+    "date": "2023-04-21",
+    "original": 9920.0,
+    "final": 9920.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04305550",
+    "date": "2023-05-05",
+    "original": 9328.0,
+    "final": 9328.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04311791",
+    "date": "2023-05-11",
+    "original": 1300.0,
+    "final": 1300.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04314325",
+    "date": "2023-05-15",
+    "original": 3150.0,
+    "final": 3150.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04324768",
+    "date": "2023-05-24",
+    "original": 6120.0,
+    "final": 6120.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04342313",
+    "date": "2023-06-14",
+    "original": 3380.0,
+    "final": 3380.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04384691",
+    "date": "2023-07-31",
+    "original": 6500.0,
+    "final": 6500.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04413370",
+    "date": "2023-08-29",
+    "original": 9255.0,
+    "final": 9255.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04427869",
+    "date": "2023-09-13",
+    "original": 9490.0,
+    "final": 9490.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04437645",
+    "date": "2023-09-22",
+    "original": 9920.0,
+    "final": 9920.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04464190",
+    "date": "2023-10-18",
+    "original": 2448.0,
+    "final": 2448.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04485694",
+    "date": "2023-11-10",
+    "original": 1890.0,
+    "final": 1890.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04485916",
+    "date": "2023-11-10",
+    "original": 9980.0,
+    "final": 9980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04485962",
+    "date": "2023-11-10",
+    "original": 21750.0,
+    "final": 21750.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04490096",
+    "date": "2023-11-16",
+    "original": 5808.0,
+    "final": 5808.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04490106",
+    "date": "2023-11-16",
+    "original": 6053.0,
+    "final": 6053.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04491431",
+    "date": "2023-11-17",
+    "original": 9980.0,
+    "final": 9980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04500536",
+    "date": "2023-11-30",
+    "original": 5988.0,
+    "final": 5988.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04500801",
+    "date": "2023-11-30",
+    "original": 9980.0,
+    "final": 9980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04511169",
+    "date": "2023-12-12",
+    "original": 9920.0,
+    "final": 9920.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04511185",
+    "date": "2023-12-12",
+    "original": 3767.0,
+    "final": 3767.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04511747",
+    "date": "2023-12-12",
+    "original": 9925.0,
+    "final": 9925.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04547015",
+    "date": "2024-01-26",
+    "original": 8994.0,
+    "final": 8994.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04552821",
+    "date": "2024-02-01",
+    "original": 9562.0,
+    "final": 9562.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04556588",
+    "date": "2024-02-05",
+    "original": 9980.0,
+    "final": 9980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04557265",
+    "date": "2024-02-06",
+    "original": 1350.0,
+    "final": 1350.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04577159",
+    "date": "2024-02-23",
+    "original": 8364.0,
+    "final": 8364.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04592571",
+    "date": "2024-03-07",
+    "original": 7728.0,
+    "final": 7728.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04593282",
+    "date": "2024-03-08",
+    "original": 8895.0,
+    "final": 8895.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04653872",
+    "date": "2024-05-03",
+    "original": 1925.0,
+    "final": 1925.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04655014",
+    "date": "2024-05-06",
+    "original": 9495.0,
+    "final": 9495.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04668247",
+    "date": "2024-05-17",
+    "original": 6098.0,
+    "final": 6098.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04696317",
+    "date": "2024-06-17",
+    "original": 9980.0,
+    "final": 9980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04696849",
+    "date": "2024-06-18",
+    "original": 1472.0,
+    "final": 1472.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04746318",
+    "date": "2024-08-09",
+    "original": 2000.0,
+    "final": 2600.0,
+    "versions": 2,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04752126",
+    "date": "2024-08-15",
+    "original": 9925.0,
+    "final": 9925.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04754227",
+    "date": "2024-08-19",
+    "original": 9950.0,
+    "final": 9950.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04784670",
+    "date": "2024-09-17",
+    "original": 1632.0,
+    "final": 1632.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04803990",
+    "date": "2024-10-04",
+    "original": 1950.0,
+    "final": 1950.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04803999",
+    "date": "2024-10-04",
+    "original": 3304.0,
+    "final": 3304.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04837499",
+    "date": "2024-11-08",
+    "original": 9950.0,
+    "final": 9950.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04862909",
+    "date": "2024-12-09",
+    "original": 4624.0,
+    "final": 4624.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04863464",
+    "date": "2024-12-10",
+    "original": 9980.0,
+    "final": 9980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04887878",
+    "date": "2025-01-14",
+    "original": 1300.0,
+    "final": 1300.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04893027",
+    "date": "2025-01-17",
+    "original": 6510.0,
+    "final": 6510.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04897789",
+    "date": "2025-01-23",
+    "original": 4086.0,
+    "final": 4086.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04909470",
+    "date": "2025-02-04",
+    "original": 3980.0,
+    "final": 3980.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO04987824",
+    "date": "2025-04-22",
+    "original": 1184.0,
+    "final": 1184.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO05002931",
+    "date": "2025-05-07",
+    "original": 1640.0,
+    "final": 1640.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO05026168",
+    "date": "2025-05-30",
+    "original": 1640.0,
+    "final": 1640.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   },
+   {
+    "order": "PO05038583",
+    "date": "2025-06-12",
+    "original": 1800.0,
+    "final": 1800.0,
+    "versions": 1,
+    "category": "R01",
+    "type": "30",
+    "contract": ""
+   }
+  ]
+ },
+ "limitations": [
+  "The data are purchase orders, not payments. A final amount can differ from the amount paid, and an order can be cancelled after it appears.",
+  "eVA lists order lines. We sum the lines of each order number, keep the latest version of an order, and drop cancelled and denied lines. Orders amended after the fiscal year files were cut may show an older total.",
+  "Universities and colleges have their own purchasing manuals. We checked the state agency manual only, so we cannot say which limit a given university applied.",
+  "An order with a contract number may be a release against a larger contract that was competed. Orders with no contract number can still be covered by quotes we cannot see.",
+  "Quotes, solicitations, justifications and contracts are not in the open data. A single order cannot show whether a buyer had a choice.",
+  "Vendor names are as typed in eVA. Agency and vendor lists show counts, not conduct."
+ ],
+ "next_records": [
+  "Norfolk State University: the quotes or solicitations behind each Monarch Movers order, and any term contract or small-business set-aside for moving services",
+  "Department for Veterans Services: the program rule that sets a yearly counseling authorization, and whether $9,995 is a rate-table amount",
+  "Whether any other agency sets an internal cap at $9,995 or $9,999 for single-quote buying",
+  "A list of eVA public postings (Virginia Business Opportunities) over $10,000 for the same buyers and vendors"
+ ],
+ "reproduce": "python3 scripts/va_purchase_limits.py"
+}
