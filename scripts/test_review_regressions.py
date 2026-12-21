@@ -1,5 +1,4 @@
 """Failure-path regressions from the review of PRs 1–6. Offline, standard library only."""
-import copy
 import io
 import json
 import sys
@@ -212,7 +211,9 @@ class PrivacyCoverage(unittest.TestCase):
         for value in ('123 4th Street NW', '123 MAIN STREET NW'):
             with self.subTest(value=value):
                 self.assertEqual(privacy.scrub(value), '[address not shown]')
-        for value in ('In 2017 Superior Court ruled', 'KIC 7300182', 'D.C. Code 1-204.51'):
+        for value in ('In 2017 Superior Court ruled', 'KIC 7300182', 'D.C. Code 1-204.51',
+                      'A $165,000 ethics fine went to court', 'Phase 4 13th Street Roadway',
+                      'Contract 2018-20 with St. Elizabeths I LP'):
             self.assertEqual(privacy.scrub(value), value)
 
     def test_served_svg_is_checked_and_scrubbed(self):
