@@ -23,6 +23,17 @@ jobs:
         run: |
           python3 scripts/dc_school_reconciliation.py
           python3 scripts/dc_spending_followup_page.py
+          python3 - <<'PY'
+          import contextlib, hashlib, io, sys
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import dc_spending_followup_page as page
+          files = [Path('docs/dc-school-laptops.html'), Path('docs/dc-fraud-methods.html')]
+          before = [hashlib.sha256(p.read_bytes()).hexdigest() for p in files]
+          with contextlib.redirect_stdout(io.StringIO()):
+              page.main()
+          assert before == [hashlib.sha256(p.read_bytes()).hexdigest() for p in files], 'Follow-up build is not idempotent'
+          PY
       - name: Run offline failure-path regressions
         run: python3 scripts/test_review_regressions.py -v
       - name: Run all standard-library test scripts

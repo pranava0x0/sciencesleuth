@@ -6,6 +6,7 @@ invoice, receiving and serial-number tests as unavailable when those records are
 """
 from collections import defaultdict
 from decimal import Decimal
+from datetime import datetime
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -24,8 +25,8 @@ def analyze(source,prices):
         key=r.get("VoucherNumber")
         if not key or key in seen:raise ValueError("Missing or repeated voucher identifier")
         seen.add(key);amount=money(r["VoucherAmount"])
-        repeats[(r["PaymentDate"],str(amount))].append(key)
-        if r.get("InvoiceNumber"):invoice[str(r["InvoiceNumber"]).strip()].append(key)
+        repeats[(datetime.strptime(r["PaymentDate"],"%m/%d/%Y").date().isoformat(),amount)].append(key)
+        if str(r.get("InvoiceNumber") or "").strip():invoice[str(r["InvoiceNumber"]).strip()].append(key)
     paid=sum(money(r["VoucherAmount"]) for r in rows)
     bulk=prices["bulk"];tags=bulk["items"][-1]
     tag_total=money(tags["extended_usd"]);bundle=money(bulk["bundle_usd"])
@@ -36,6 +37,7 @@ def analyze(source,prices):
     for r in orders:
         if r["PONUMBER"] in distinct and distinct[r["PONUMBER"]]!=r:raise ValueError("Conflicting order rows")
         distinct[r["PONUMBER"]]=r
+    if not distinct:raise ValueError("No matching purchase orders")
     order_total=sum(money(r["POTOTAL"]) for r in distinct.values())
     dunbar=prices["dunbar"]["items"]
     return dict(
@@ -50,10 +52,10 @@ def analyze(source,prices):
                   hypothetical_bundle_units=str(units) if exact else None,
                   allocation_assumption="Allocate the contract's $4,500 tag amount to tags and all other voucher dollars to $924.40 laptop bundles. These are calculated equivalents, not invoice or receiving quantities.",
                   tag_quantity=tags["quantity"],tags_above_laptop_count=tags["quantity"]-bulk["quantity"],
-                  tag_difference_usd=str((money(tags["unit_usd"])*(tags["quantity"]-bulk["quantity"])).quantize(Decimal(".01"))),
+                  tag_difference_usd=str((money(tags["unit_usd"])*(tags["quantity"]-bulk["quantity"])).quantize(Decimal(".01")))),
         payment_rows=rows,order_rows=list(distinct.values()),
-        duplicate_amount_candidates=[dict(date=k[0],amount_usd=k[1],vouchers=v) for k,v in sorted(repeats.items()) if len(v)>1],
-        invoice_check=dict(missing_invoice_numbers=sum(not r.get("InvoiceNumber") for r in rows),
+        duplicate_amount_candidates=[dict(date=k[0],amount_usd=str(k[1].quantize(Decimal(".01"))),vouchers=v) for k,v in sorted(repeats.items()) if len(v)>1],
+        invoice_check=dict(missing_invoice_numbers=sum(not str(r.get("InvoiceNumber") or "").strip() for r in rows),
                            status="unavailable" if not invoice else "partial",
                            repeated_identifiers={k:v for k,v in invoice.items() if len(v)>1}),
         actual_quantity_check=dict(invoice_quantities=None,received_quantities=None,asset_serials=None,warranty_activations=None,

@@ -22,7 +22,31 @@ class Citations(unittest.TestCase):
             self.assertEqual(parsed.tables,parsed.captions)
     def test_missing_receipts_not_reported_as_verified_delivery(self):
         text=school_block()
-        self.assertIn("not invoice or receiving quantities",text)
-        self.assertIn("still marked",text)
+        self.assertIn("does not measure invoiced or delivered units",text)
+        self.assertIn("Recorded order status",text)
         self.assertIn("different deliveries",text.lower())
+    def test_discrepancies_are_not_rendered_as_success(self):
+        import copy
+        from unittest.mock import patch
+        import dc_spending_followup_page as page
+        original=page.read
+        result=copy.deepcopy(original("dc-school-reconciliation.json"))
+        result["bulk"].update(totals_equal=False,voucher_total_usd="13478555.40",hypothetical_bundle_units=None)
+        result["dunbar"]["quantities_equal"]=False
+        with patch.object(page,"read",side_effect=lambda name: result if name=="dc-school-reconciliation.json" else original(name)):
+            text=page.school_block()
+        self.assertIn("The totals differ",text)
+        self.assertIn("does not reproduce",text)
+        self.assertIn("disagree on quantities",text)
+        self.assertNotIn("totals all equal",text)
+    def test_voucher_equivalents_use_the_price_record(self):
+        import copy
+        from unittest.mock import patch
+        import dc_spending_followup_page as page
+        original=page.read
+        prices=copy.deepcopy(original("dc-school-price-audit.json"))
+        prices["bulk"]["bundle_usd"]="1848.80"
+        with patch.object(page,"read",side_effect=lambda name: prices if name=="dc-school-price-audit.json" else original(name)):
+            text=page.school_block()
+        self.assertIn("$1,848.80</td><td>1</td>",text)
 if __name__=="__main__":unittest.main()

@@ -16,6 +16,14 @@ class Reconciliation(unittest.TestCase):
     def test_duplicate_voucher_is_not_silently_added_or_dropped(self):
         s=copy.deepcopy(self.source);s["payment_snapshot"]["rows"].append(s["payment_snapshot"]["rows"][0])
         with self.assertRaises(ValueError):analyze(s,self.prices)
+    def test_equal_values_with_different_formatting_are_grouped(self):
+        s=copy.deepcopy(self.source)
+        for row in s["payment_snapshot"]["rows"]:
+            if row["VoucherNumber"]=="VOO94783":
+                row["VoucherAmount"]="1848.8";row["PaymentDate"]="09/22/2025"
+        groups=analyze(s,self.prices)["duplicate_amount_candidates"]
+        self.assertEqual(len(groups),1)
+        self.assertEqual(set(groups[0]["vouchers"]),{"VOO94780","VOO94783"})
     def test_quantity_mismatch_is_reported(self):
         s=copy.deepcopy(self.source);s["dunbar_deliverables"][0]-=1
         self.assertFalse(analyze(s,self.prices)["dunbar"]["quantities_equal"])
