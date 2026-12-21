@@ -52,7 +52,7 @@ try {
     if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));
     return r.result.value;
   };
-  for(const [width,height] of [[800,900],[375,812],[1280,800]]) {
+  for(const [width,height] of [[800,900],[375,812],[320,640],[1280,800]]) {
     await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<600});
     await call('Page.navigate',{url:origin+'/'});
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
@@ -69,6 +69,8 @@ try {
     const layout=await evaluate("JSON.stringify({tabs:document.querySelector('.category-filters').getBoundingClientRect().top,intro:document.querySelector('.home-intro').getBoundingClientRect().top,labels:[...document.querySelectorAll('.card-category')].map(x=>x.textContent),clamp:getComputedStyle(document.querySelector('.story>p:last-child')).webkitLineClamp})");
     const data=JSON.parse(layout);assert.ok(data.tabs<data.intro);assert.ok(data.labels.every(x=>!x.includes('·')));
     assert.ok(!['1','2'].includes(data.clamp));
+    // Clipped filters do not widen the page, so check their edges directly.
+    assert.ok(await evaluate("[...document.querySelectorAll('.category-filters button')].every(b=>b.getBoundingClientRect().right<=innerWidth)"),'filter off screen at '+width);
     await evaluate("document.querySelector('.category-filters button').focus()");
     assert.notEqual(await evaluate("getComputedStyle(document.activeElement).outlineStyle"),'none');
     await evaluate("document.activeElement.blur()");
