@@ -171,6 +171,8 @@ def build():
 <p><a href="dc-detectors.html">Automated checks on cards and orders</a> · <a href="dc-review.html">← DC spending investigations</a></p>
 </main><footer><a href="./">Science Sleuth</a><span>Data checked {dp.long_date(run_date)}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
+    from dc_spending_followup_page import augment_methods
+    page = augment_methods(page)
     (ROOT / 'docs/dc-fraud-methods.html').write_text(page)
     print('wrote docs/dc-fraud-methods.html')
 
