@@ -1,0 +1,48 @@
+{
+ "USW00013743.csv": {
+  "bytes": 2759687,
+  "retrieved": "2026-12-20",
+  "sha256": "9ba9a98fd2103ed3ce3dd5bcc12b86bfcd10c9fca30b35d55f6fab1b23974287",
+  "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&dataTypes=TMAX%2CTMIN%2CPRCP&format=csv&units=standard&includeStationName=true&startDate=1941-01-01&endDate=2026-12-19",
+  "what": "NOAA daily summaries, Washington Reagan National Airport (from 1941)"
+ },
+ "USW00093725.csv": {
+  "bytes": 1620364,
+  "retrieved": "2026-12-20",
+  "sha256": "2cc5bf1cd0c88f192372bc253736c3516b8c937dc785ca8653226c4a2f8b62fd",
+  "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093725&dataTypes=TMAX%2CTMIN%2CPRCP&format=csv&units=standard&includeStationName=true&startDate=1915-01-01&endDate=1966-12-31",
+  "what": "NOAA daily summaries, Washington DC Weather Bureau City office (to 1965)"
+ },
+ "USW00093738.csv": {
+  "bytes": 2200642,
+  "retrieved": "2026-12-20",
+  "sha256": "0c7b1bfb742d4c54875d107d551fdd929856d9d3a950f9f7f675fca3b5f44285",
+  "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093738&dataTypes=TMAX%2CTMIN%2CPRCP&format=csv&units=standard&includeStationName=true&startDate=1962-01-01&endDate=2026-12-19",
+  "what": "NOAA daily summaries, Washington Dulles International Airport (from 1962)"
+ },
+ "epa.csv": {
+  "bytes": 6045,
+  "retrieved": "2026-12-20",
+  "sha256": "ef55c7b822833aefafb76acbe814582d65f3bb01391678fcf9be0c0bc0c01f85",
+  "url": "https://www.epa.gov/system/files/other-files/2022-07/cherry-blossoms_fig-1.csv",
+  "what": "EPA climate indicator \"Cherry Blossom Bloom Dates in Washington, D.C.\" (Figure 1 data)"
+ },
+ "gmu_washingtondc.csv": {
+  "bytes": 6338,
+  "last_commit": {
+   "date": "2026-03-26T13:26:27Z",
+   "sha": "ce10de88ee7c518d51cf0087ffbfdab77309b6b9"
+  },
+  "retrieved": "2026-12-20",
+  "sha256": "872008addfce6706a1b88dbd743d1246a83ec781013258d241b534f97bec0aec",
+  "url": "https://raw.githubusercontent.com/GMU-CherryBlossomCompetition/peak-bloom-prediction/main/data/washingtondc.csv",
+  "what": "George Mason University cherry-blossom prediction competition: Washington, DC peak-bloom dates"
+ },
+ "nps_bloomwatch.html": {
+  "bytes": 68876,
+  "retrieved": "2026-12-20",
+  "sha256": "f32353eaf442f10d7b366aa57336e0046ee56ced32575b1a641a4b1013a1477e",
+  "url": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+  "what": "National Park Service Bloom Watch page (stage dates, 2004 onward)"
+ }
+}
