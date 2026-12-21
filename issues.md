@@ -194,3 +194,8 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Reconciliation display: initial prose asserted a match regardless of computed differences. Rendering now follows dollar and quantity comparisons; counterexamples cover extra payment dollars and changed deliverable quantities.
 - Repeated-amount detection: different decimal scales and date padding could split equivalent values into different groups. Group on Decimal amounts and parsed ISO dates. A regression checks $1,848.80 versus 1848.8.
 - Calculated bundle quantities now use the audited price field throughout, including the voucher table; no inferred quantity is described as a receipt.
+
+## Reading layout follow-up
+- Text-only investigation links inherited the thumbnail grid, squeezing headings into the first column. Use a full-width row when no image is present.
+- Narrative tables inherited a nonwrapping first column and forced widths. Use stacked case descriptions and allow quantitative-table labels to wrap.
+- Automatic phone accordions hid the evidence and created inconsistent reading across devices. Keep substantive sections visible and use section links; retain optional methods and downloads.

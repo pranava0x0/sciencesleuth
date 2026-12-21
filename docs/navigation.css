@@ -45,3 +45,21 @@ details.auto>summary:after{content:'+';font:400 24px/1 var(--display);color:var(
 details.auto[open]>summary:after{content:'–'}
 details.auto>summary h3{margin:0!important;font-size:19px!important;line-height:1.25}
 .fold-note{font-size:13px;color:var(--muted);margin:14px 0 6px}
+
+/* Reading controls stay separate from the site navigation. */
+.case :is(h3,h4,section,details)[id]{scroll-margin-top:90px}
+.case p,.case li{max-width:74ch;overflow-wrap:break-word}
+.case :is(h3,h4){max-width:38ch}
+.case .reading-section{margin:32px 0;padding-top:8px;border-top:1px solid var(--line)}
+.case .reading-section>h3{margin-top:18px}
+.case .page-jumps{display:flex;flex-wrap:wrap;gap:6px 18px;margin:24px 0;padding:14px 0;border-block:1px solid var(--line);font-size:14px;max-width:100%;overflow:visible}
+.page-jumps strong{flex-basis:100%;font-size:13px;color:var(--muted)}
+.case .page-jumps a{padding:6px 0;max-width:35ch;line-height:1.4}
+.case details.reference>summary{font-size:15px;color:var(--green)}
+.case .answer{font-size:18px;line-height:1.55;max-width:68ch;margin:18px 0 24px}
+.case .answer strong{font-weight:650}
+.table-search{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:20px 0 8px;font-size:14px}
+.table-search input{font:inherit;max-width:100%;width:240px;padding:9px 11px;background:var(--paper);border:1px solid var(--muted);border-radius:4px;color:var(--ink)}
+.table-search input:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.table-search output{font-size:13px;color:var(--muted)}
+@media(max-width:700px){.case .answer{font-size:17px}.case .page-jumps{margin:18px 0;gap:4px 14px}.case .reading-section{margin:24px 0}.case .connection td:first-child{font-size:inherit}}

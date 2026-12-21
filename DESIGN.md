@@ -1,8 +1,23 @@
-# Visual system
-Warm paper, restrained green accents and system fonts; serif investigation titles. No remote fonts, gradients, decorative images or runtime dependencies. Use ruled investigation rows with evidence thumbnails, plain subject labels and full summaries on phones. No status pills or pastel cards.
+# Reading and exploring investigations
 
-One shared navigation menu contains Spending, Science and Documents, with grouped links to every page in submenus. It is inline on desktop and behind Menu on phones. Do not add a second category bar or a parallel directory beside the homepage. The subject menu appears before the brief site explanation. Visible focus, Escape to close, and no horizontal overflow at 320px.
+Use warm paper, dark ink and restrained green, with a generous reading measure and clear type hierarchy. Titles may use a serif; controls and body text use system fonts. Avoid decorative status pills, invented scores and unrelated illustrations.
 
-The homepage leads with documented results and concrete unresolved concerns. Broad screens and inconclusive checks remain under Other investigations and in the same menu. Identify historical findings as such; do not imply the site discovered them.
+## Start with the answer
+Each case opens with the question, a short answer, the concrete result and the unresolved point. Put a source beside the claim. Show the most useful record, comparison or timeline next. Do not open with a methods catalogue or a list of flags.
 
-Case pages lead with the substantive question, a short result and evidence. Methods, limits and earlier results sit in named disclosures. Preserve signed difference images and their scales; use portrait plots on phones. Long case pages may fold their sections on phones, and anchor links open the containing section.
+## Keep the evidence visible
+Findings, contract terms, comparisons and substantive follow-up stay expanded on phones and desktops. Never automatically turn headings into accordions. Reserve disclosures for long methods, full downloads and earlier attempts; label what they contain. Do not nest disclosures.
+
+Use a short “On this page” link list for long articles. Anchors clear the sticky header. Optional interactions should answer a question: filter transaction rows, compare documents or move through dated evidence. Essential findings work without JavaScript.
+
+## One navigation system
+Spending, Science and Documents remain in one shared header menu. Submenus are for navigation, not for hiding article content. Keep full titles and summaries visible. Unresolved work remains accessible, while paused work is explicitly in the research backlog.
+
+## Layout and tables
+Use consistent investigation rows. A row without an image occupies the full content width. Never leave text in an empty thumbnail column. Keep prose around 65–75 characters per line. Narrative case comparisons use stacked sections, not cramped tables. Quantitative tables wrap labels and scroll within their own labelled region on small screens.
+
+## Evidence and attribution
+Distinguish this site's measurements from published discoveries by other teams. Feature results, not novelty claims. Original images and extracted text remain separate; diagrams must identify themselves as diagrams. Controls never imply a source proves more than it does.
+
+## Verification
+Check tablet, phone and desktop widths. Count rendered content first. Open the affected views and test keyboard navigation, anchors, disclosures and filters. Check table cells and card text widths, not just page overflow. A page can have no overflow and still be unreadable.

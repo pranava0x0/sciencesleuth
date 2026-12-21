@@ -95,12 +95,33 @@ try {
   assert.deepEqual(errors,[]);
   for (const width of [375,1280]) {
     await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:false});
-    for (const page of ['dc.html','dc-school-laptops.html','dc-case-studies.html','dc-fraud-methods.html']) {
+    for (const page of ['dc-review.html','federal.html','dc.html','dc-school-laptops.html','dc-case-studies.html','dc-fraud-methods.html']) {
       await call('Page.navigate',{url:origin+'/'+page});
       await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
       assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
       assert.equal(await evaluate("document.querySelectorAll('.subject-menu').length"),3);
       assert.ok(await evaluate("document.querySelectorAll('main table').length")>0);
+      assert.equal(await evaluate("document.querySelectorAll('details.auto').length"),0);
+      if(page==='dc-review.html'){
+        const widths=await evaluate("([...document.querySelectorAll('.investigation-card:not(:has(>img))')].map(x=>({row:x.clientWidth,text:x.querySelector('div').clientWidth})))");
+        assert.ok(widths.length>0);assert.ok(widths.every(x=>x.text>x.row*.85),JSON.stringify(widths));
+      }
+      if(page==='federal.html'){
+        assert.ok(await evaluate("([...document.querySelectorAll('.reading-section>h3')].some(h=>h.textContent==='What the purchasing terms say'))"));
+        assert.ok(await evaluate("document.querySelectorAll('.page-jumps a').length")>=2);
+      }
+      if(page==='dc-fraud-methods.html'){
+        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'Suspicious transactions in DC spending');
+        assert.equal(await evaluate("document.querySelectorAll('.case-examples>section').length"),7);
+        await evaluate("document.querySelector('.case-examples').closest('details').open=true");
+        const filter=await evaluate("document.querySelector('.table-search input')!==null");
+        assert.ok(filter);
+        await evaluate("(()=>{const input=document.querySelector('.table-search input');input.value='no-such-record-zzz';input.dispatchEvent(new Event('input'))})()");
+        assert.ok(await evaluate("document.querySelector('.table-search output').textContent.startsWith('0 of ')"));
+        await evaluate("(()=>{const input=document.querySelector('.table-search input');input.value='';input.dispatchEvent(new Event('input'));document.querySelector('#cases').scrollIntoView()})()");
+        const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
+        for(let i=0;i<shot.data.length;i+=16000)console.log('READING_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
+      }
       const dimensions=await evaluate("({width:innerWidth,scroll:document.documentElement.scrollWidth})");
       assert.ok(dimensions.scroll<=width+1,JSON.stringify({page,...dimensions}));
       if(page==='dc-school-laptops.html') {
