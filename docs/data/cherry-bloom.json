@@ -147,95 +147,95 @@
  "models": {
   "a": {
    "name": "Mean February-March temperature, straight line",
-   "slope_days_per_F": -1.9915411100250227,
-   "intercept": 178.00030073799036,
-   "r2_in_sample": 0.670125420455849,
-   "se_slope": 0.15923564507186772
+   "slope_days_per_F": -1.99154111,
+   "intercept": 178.000300738,
+   "r2_in_sample": 0.6701254205,
+   "se_slope": 0.1592356451
   },
   "b": {
    "base_F": 40,
    "threshold_F_days": 415,
-   "mae_in_sample": 4.658227848101266,
+   "mae_in_sample": 4.6582278481,
    "name": "Growing degree days from 1 January"
   },
   "a_early": {
    "name": "Mean 1 Feb-14 Mar temperature, straight line",
-   "slope_days_per_F": -1.30241824245502,
-   "r2_in_sample": 0.37804489564828025
+   "slope_days_per_F": -1.3024182425,
+   "r2_in_sample": 0.3780448956
   },
   "mean": {
    "name": "Pre-2000 average date",
-   "value": 94.37974683544304
+   "value": 94.3797468354
   },
   "trend": {
    "name": "Year trend fitted before 2000",
-   "slope_days_per_decade": -0.3843719571567672,
-   "r2_in_sample": 0.015262338711099277
+   "slope_days_per_decade": -0.3843719572,
+   "r2_in_sample": 0.0152623387
   }
  },
  "mae_in_sample": {
-  "a": 3.2390943808606467,
-  "b": 4.658227848101266,
-  "mean": 5.703573145329274,
-  "trend": 5.596516830389609,
-  "a_early": 4.513533030759228
+  "a": 3.2390943809,
+  "b": 4.6582278481,
+  "mean": 5.7035731453,
+  "trend": 5.5965168304,
+  "a_early": 4.5135330308
  },
  "mae_out_of_sample": {
-  "a": 3.1675220835544753,
-  "b": 5.444444444444445,
-  "mean": 7.655414908579465,
-  "trend": 6.489486638537272,
-  "a_early": 4.593997738498469
+  "a": 3.1675220836,
+  "b": 5.4444444444,
+  "mean": 7.6554149086,
+  "trend": 6.4894866385,
+  "a_early": 4.5939977385
  },
  "bias_out_of_sample": {
-  "a": 0.9374342745161257,
-  "b": -2.3333333333333335,
-  "mean": 5.972339428035634,
-  "trend": 3.9351680551047656,
-  "a_early": 2.484634133679691
+  "a": 0.9374342745,
+  "b": -2.3333333333,
+  "mean": 5.972339428,
+  "trend": 3.9351680551,
+  "a_early": 2.4846341337
  },
  "closer": {
   "a_vs_mean": {
    "years_closer": 22,
    "years_farther": 5,
    "years_tied": 0,
-   "mean_gain_days": 4.487892825024994,
-   "se": 1.0296350211580467
+   "mean_gain_days": 4.487892825,
+   "se": 1.0296350212
   },
   "a_vs_trend": {
    "years_closer": 21,
    "years_farther": 6,
    "years_tied": 0,
-   "mean_gain_days": 3.3219645549827965,
-   "se": 0.9265050468952252
+   "mean_gain_days": 3.321964555,
+   "se": 0.9265050469
   },
   "b_vs_mean": {
    "years_closer": 17,
    "years_farther": 10,
    "years_tied": 0,
-   "mean_gain_days": 2.2109704641350243,
-   "se": 1.465524930013833
+   "mean_gain_days": 2.2109704641,
+   "se": 1.46552493
   },
   "b_vs_trend": {
    "years_closer": 15,
    "years_farther": 12,
    "years_tied": 0,
-   "mean_gain_days": 1.0450421940928274,
-   "se": 1.4697777787339765
+   "mean_gain_days": 1.0450421941,
+   "se": 1.4697777787
   },
   "a_early_vs_mean": {
    "years_closer": 20,
    "years_farther": 7,
    "years_tied": 0,
-   "mean_gain_days": 3.0614171700809987,
-   "se": 0.9165073725767272
+   "mean_gain_days": 3.0614171701,
+   "se": 0.9165073726
   },
   "a_early_vs_trend": {
    "years_closer": 20,
    "years_farther": 7,
    "years_tied": 0,
-   "mean_gain_days": 1.895488900038802,
-   "se": 0.8104859484421969
+   "mean_gain_days": 1.8954889,
+   "se": 0.8104859484
   }
  },
  "best_model": "a",
@@ -1516,47 +1516,47 @@
  "trend": {
   "years": "1921–2026",
   "n": 106,
-  "days_per_decade": -0.8486787414666096,
+  "days_per_decade": -0.8486787415,
   "ci95_days_per_decade": [
-   -1.2977601370533018,
-   -0.39959734587991735
+   -1.2977601371,
+   -0.3995973459
   ],
-  "r2": 0.11907617419323624,
-  "total_shift_days": -8.9111267853994,
-  "feb_mar_temp_F_per_decade": 0.41658595443509167,
+  "r2": 0.1190761742,
+  "total_shift_days": -8.9111267854,
+  "feb_mar_temp_F_per_decade": 0.4165859544,
   "feb_mar_temp_ci95": [
-   0.23331224181544274,
-   0.5998596670547406
+   0.2333122418,
+   0.5998596671
   ],
-  "model_a_trend_days_per_decade": -0.8296480541164952,
-  "model_b_trend_days_per_decade": -1.3888203138776234,
-  "share_a": 0.97757609985938,
-  "share_b": 1.6364499851588012,
-  "residual_a_trend_days_per_decade": -0.019030687350114112,
-  "pre_cut_trend_days_per_decade": -0.3843719571567672,
-  "mean_pre": 94.37974683544304,
-  "mean_post": 88.4074074074074
+  "model_a_trend_days_per_decade": -0.8296480541,
+  "model_b_trend_days_per_decade": -1.3888203139,
+  "share_a": 0.9775760999,
+  "share_b": 1.6364499852,
+  "residual_a_trend_days_per_decade": -0.0190306874,
+  "pre_cut_trend_days_per_decade": -0.3843719572,
+  "mean_pre": 94.3797468354,
+  "mean_post": 88.4074074074
  },
  "halves": {
   "first": "1921–1973",
   "second": "1974–2026",
-  "slope_first": -2.0360247443642194,
-  "se_first": 0.20279600480265939,
-  "r2_first": 0.6640248303791769,
+  "slope_first": -2.0360247444,
+  "se_first": 0.2027960048,
+  "r2_first": 0.6640248304,
   "n_first": 53,
-  "slope_second": -1.9192973478609408,
-  "se_second": 0.17922587519182373,
-  "r2_second": 0.6921754461757874,
+  "slope_second": -1.9192973479,
+  "se_second": 0.1792258752,
+  "r2_second": 0.6921754462,
   "n_second": 53,
-  "diff": 0.11672739650327868,
-  "diff_se": 0.270643924561767,
-  "tfm_mean_first": 41.39540332707654,
-  "tfm_mean_second": 43.86824432363286,
-  "z": 0.431295092591812
+  "diff": 0.1167273965,
+  "diff_se": 0.2706439246,
+  "tfm_mean_first": 41.3954033271,
+  "tfm_mean_second": 43.8682443236,
+  "z": 0.4312950926
  },
  "full_record_fit": {
-  "slope_days_per_F": -2.02632910453944,
-  "r2": 0.7202387230509408
+  "slope_days_per_F": -2.0263291045,
+  "r2": 0.7202387231
  },
  "big_misses": [
   {
@@ -1568,8 +1568,8 @@
    "error": 8.1,
    "other_model_pred": 74.0,
    "tfm": 47.2,
-   "feb_anom_F": 4.379624745567213,
-   "mar_anom_F": 5.873762294420999,
+   "feb_anom_F": 4.3796247456,
+   "mar_anom_F": 5.8737622944,
    "coldest_min_F": 33.0,
    "coldest_date": "Mar 13",
    "days_at_or_below_28F": 0
@@ -1583,8 +1583,8 @@
    "error": 7.9,
    "other_model_pred": 87.0,
    "tfm": 39.7,
-   "feb_anom_F": -6.923946683004214,
-   "mar_anom_F": 1.922149391195191,
+   "feb_anom_F": -6.923946683,
+   "mar_anom_F": 1.9221493912,
    "coldest_min_F": 28.0,
    "coldest_date": "Mar 19",
    "days_at_or_below_28F": 1
@@ -1598,8 +1598,8 @@
    "error": 5.6,
    "other_model_pred": 73.0,
    "tfm": 48.4,
-   "feb_anom_F": 6.683196174138644,
-   "mar_anom_F": 6.131826810550031,
+   "feb_anom_F": 6.6831961741,
+   "mar_anom_F": 6.1318268106,
    "coldest_min_F": 40.0,
    "coldest_date": "Mar 10",
    "days_at_or_below_28F": 0
@@ -1613,8 +1613,8 @@
    "error": -5.5,
    "other_model_pred": 89.0,
    "tfm": 44.4,
-   "feb_anom_F": 7.540339031281498,
-   "mar_anom_F": -2.1746248023532004,
+   "feb_anom_F": 7.5403390313,
+   "mar_anom_F": -2.1746248024,
    "coldest_min_F": 31.0,
    "coldest_date": "Mar 10",
    "days_at_or_below_28F": 0
@@ -1628,8 +1628,8 @@
    "error": 4.9,
    "other_model_pred": 102.0,
    "tfm": 40.7,
-   "feb_anom_F": -4.138232397289926,
-   "mar_anom_F": 1.2931171331306714,
+   "feb_anom_F": -4.1382323973,
+   "mar_anom_F": 1.2931171331,
    "coldest_min_F": 26.0,
    "coldest_date": "Mar 10",
    "days_at_or_below_28F": 1
@@ -1643,8 +1643,8 @@
    "error": 4.9,
    "other_model_pred": 80.0,
    "tfm": 46.7,
-   "feb_anom_F": 4.861767602710074,
-   "mar_anom_F": 4.647955842808095,
+   "feb_anom_F": 4.8617676027,
+   "mar_anom_F": 4.6479558428,
    "coldest_min_F": 21.0,
    "coldest_date": "Mar 13",
    "days_at_or_below_28F": 2
@@ -1656,16 +1656,16 @@
    "actual_date": "Mar 25",
    "predicted_date": "Mar 1",
    "error": -24.0,
-   "jan_mean_F": 42.145161290322584,
-   "jan_mean_pre_F": 35.69892043322294
+   "jan_mean_F": 42.1451612903,
+   "jan_mean_pre_F": 35.6989204332
   },
   {
    "year": 2023,
    "actual_date": "Mar 23",
    "predicted_date": "Mar 2",
    "error": -21.0,
-   "jan_mean_F": 45.16129032258065,
-   "jan_mean_pre_F": 35.69892043322294
+   "jan_mean_F": 45.1612903226,
+   "jan_mean_pre_F": 35.6989204332
   }
  ],
  "warmest_test_years": {
@@ -1676,7 +1676,7 @@
    2023,
    2025
   ],
-  "mean_error_a": 0.19621710173514656,
+  "mean_error_a": 0.1962171017,
   "mean_error_b": -8.6
  },
  "freeze_days_by_year": {
@@ -1713,19 +1713,19 @@
   "n": 65,
   "train_years": 38,
   "test_years": 27,
-  "feb_mar_dulles_minus_reagan_F": -3.3365058670143433,
-  "year_correlation": 0.9421624716399499,
-  "dulles_trend_F_per_decade": 0.9294106317411404,
-  "reagan_trend_F_per_decade": 0.7158535320611588,
-  "mae_out_dulles_model": 2.631524846134148,
-  "mae_out_reagan_model": 3.3726199930535494,
-  "mae_out_mean": 7.342105263157896,
-  "mae_out_trend": 5.573216941638007,
-  "slope_dulles": -1.844895888002632,
-  "slope_reagan_same_years": -1.8811482247280602
+  "feb_mar_dulles_minus_reagan_F": -3.336505867,
+  "year_correlation": 0.9421624716,
+  "dulles_trend_F_per_decade": 0.9294106317,
+  "reagan_trend_F_per_decade": 0.7158535321,
+  "mae_out_dulles_model": 2.6315248461,
+  "mae_out_reagan_model": 3.3726199931,
+  "mae_out_mean": 7.3421052632,
+  "mae_out_trend": 5.5732169416,
+  "slope_dulles": -1.844895888,
+  "slope_reagan_same_years": -1.8811482247
  },
  "sensitivity": {
-  "unadjusted_join_mae_out_a": 3.20104350725965,
-  "unadjusted_join_slope_a": -2.0209543329848008
+  "unadjusted_join_mae_out_a": 3.2010435073,
+  "unadjusted_join_slope_a": -2.020954333
  }
 }

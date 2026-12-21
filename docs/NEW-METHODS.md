@@ -130,3 +130,15 @@ Counts days with any hourly NOAA water level above the station's minor-flood lev
 ## Cherry blossom peak and temperature (cherry-bloom)
 
 Peak-bloom dates (George Mason contest file, checked against the EPA indicator file and the Park Service table) are set against NOAA daily temperatures. The downtown Weather Bureau record (1921-1941) is joined to Reagan National (1942 onward) with mean daily-high and daily-low offsets from the 1942-1965 overlap. Two models are fitted on 1921-1999 only and frozen: a least-squares line of bloom day on the February-March mean temperature, and a first-day-over-threshold rule on degree-days accumulated from 1 January. Both are scored on 2000-2026 against the pre-2000 mean date and a pre-2000 year-trend line. A second version of the line uses only 1 February to 14 March, before any peak on record, because the full window runs past the bloom in some years.
+
+## Anacostia tunnels and oxygen (river-tunnels)
+
+An interrupted time series from public data only. The outcome is the share of June-September surface oxygen readings below 5 mg/L at 10 tidal Anacostia stations, with the tidal Potomac as the control without a tunnel and an upstream USGS gauge as a second control scored with the earlier river-oxygen low-day test. A straight-line model on summer water temperature and log flow is fitted to years before 2018 and used to predict each later summer, with 95% prediction ranges. The before-and-after gap against the Potomac gets a seeded year-resampling interval. Each opening is a separate break (28 March 2018, 15 September 2023).
+
+## Two more Kepler candidates (kepler-two-more)
+
+`scripts/kepler_two_more.py --freeze` (NumPy, SciPy, Astropy) reads cached MAST files and runs the unchanged `kepler_pixels.py` and `kepler_results.py` code with only the period, epoch, duration and folder replaced for each target. It stores per-quarter pixel images, light-curve windows around the transits and at half an orbit, and the position, bootstrap and Gaia-neighbor fit results as compact JSON. The default mode (standard library only) refits the light curves, checks them against the original NumPy results frozen alongside, applies fixed verdict rules and rebuilds the JSON, two charts and the page.
+
+## Vanished-star candidates on independent plates (vanished-stars)
+
+For each published position the script re-measures the Palomar red and blue Digitized Sky Survey cutouts, using a median and median-absolute-deviation background and a 3x3 smoothed peak of at least 5 sigma within 6 arcseconds. It matches Gaia DR3 at the plate position and with proper motion moved back to the plate date, and Pan-STARRS DR2 within 5 arcseconds. It lists Harvard DASCH exposures within three years of the Palomar plate and calls a plate deep enough when its limit is at least 0.5 magnitude fainter than the candidate, measures up to three such plates the same way, and checks whether similar-brightness Gaia stars are recovered in each stamp. Freezing needs NumPy and Astropy; the rebuild is standard library only.
