@@ -33,3 +33,7 @@ The deeper Kepler analysis uses scientific Python in a separate environment. See
 PDF figures were rendered from downloaded source PDFs using bundled Poppler/PDFium tools; no generative imagery. Re-rendering figures requires a PDF renderer, but rebuilding data does not. NASA source figures and Gutenberg text are public domain. Met photographs are linked from the museum's public-domain API. The publisher notice appears only as a 21-word cropped excerpt; the full notice is linked. The Sidney Paget illustration is public domain, with source attribution. Raw PDFs remain local.
 
 GitHub Pages serves `main:/docs`. No runtime API calls beyond loading static JSON, and no external JavaScript, fonts or package dependencies. Sources can change: these claims describe the captured responses, not perpetual status.
+
+## Privacy
+
+Everything here comes from public records, and each saved file names its source. Names on public contracts and orders are shown. Phone numbers and street addresses are not shown on the site: `python3 scripts/site_privacy.py` hides them in `docs/` and must run after any page or data build (`scripts/test_site_privacy.py` checks it). Requester, buyer and cardholder fields are never saved. Working notes are not published.
