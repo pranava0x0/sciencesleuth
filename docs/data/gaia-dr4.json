@@ -1,0 +1,92 @@
+{
+ "title": "Does Gaia DR4 show a hidden companion to three Kepler candidates, or an outburst of V630 Cas?",
+ "release": "Gaia DR4, published 2 December 2026",
+ "retrieved": "2026-12-21",
+ "capture": "ADQL queries run in a browser on the owner's computer (the archive is unreachable from the cloud workspace); results transcribed unchanged. Cone radius 6 arcseconds around each Kepler Input Catalog position, or the DR3 position for V630 Cas.",
+ "queries": {
+  "cone": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(<ra>,<dec>))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(<ra>,<dec>,6/3600))",
+  "nss": "SELECT source_id FROM gaiadr4.<table> WHERE source_id IN (<four target ids>) for nss_two_body_orbit, nss_acceleration_astro, nss_non_linear_spectro, nss_multiplicity, nss_resolved_pair, gaia_exoplanet_candidates",
+  "photometry": "SELECT source_id, phot_g_n_obs, phot_g_mean_mag, phot_g_flux_median, phot_g_flux_min, phot_g_flux_max, phot_g_pc05, phot_g_pc95, phot_g_flux_standard_deviation, phot_g_const_prob, phot_g_n_outlier FROM gaiadr4.all_source_photometry WHERE source_id IN (<four target ids>)"
+ },
+ "ruwe_line": 1.4,
+ "tables_with_rows": [],
+ "targets": {
+  "K07833.01": {
+   "page": "kepler.html",
+   "source_id": "2077210462561453952",
+   "g": 14.31,
+   "ruwe": 1.007,
+   "dr3_ruwe": 0.9763339,
+   "ipd_frac_multi_peak": 0,
+   "excess_noise": 0,
+   "blended": 0,
+   "variable": "VARIABLE",
+   "variable_class": "SOLARLIKE",
+   "companion_signal": false,
+   "neighbours_within_6": [],
+   "g_observations": 718,
+   "brightest_above_median": 0.01,
+   "faintest_below_median": 0.01
+  },
+  "K02770.01": {
+   "page": "kepler-two-more.html",
+   "source_id": "2129425891801700608",
+   "g": 15.57,
+   "ruwe": 0.996,
+   "dr3_ruwe": null,
+   "ipd_frac_multi_peak": 0,
+   "excess_noise": 0,
+   "blended": 0,
+   "variable": "VARIABLE",
+   "variable_class": "SOLARLIKE",
+   "companion_signal": false,
+   "neighbours_within_6": [],
+   "g_observations": 747,
+   "brightest_above_median": 0.02,
+   "faintest_below_median": 0.03
+  },
+  "K03508.01": {
+   "page": "kepler-two-more.html",
+   "source_id": "2077726064791658752",
+   "g": 14.32,
+   "ruwe": 1.01,
+   "dr3_ruwe": null,
+   "ipd_frac_multi_peak": 0,
+   "excess_noise": 0,
+   "blended": 0,
+   "variable": "VARIABLE",
+   "variable_class": "SOLARLIKE",
+   "companion_signal": false,
+   "neighbours_within_6": [
+    {
+     "source_id": "2077726064791657728",
+     "sep": 4.75,
+     "g": 16.07,
+     "dmag": 1.76
+    }
+   ],
+   "g_observations": 677,
+   "brightest_above_median": 0.02,
+   "faintest_below_median": 0.02
+  },
+  "V630 Cas": {
+   "page": "stellar.html",
+   "source_id": "1944248097659113088",
+   "g": 16.18,
+   "ruwe": 1.021,
+   "dr3_ruwe": null,
+   "ipd_frac_multi_peak": 0,
+   "excess_noise": 0,
+   "blended": 0,
+   "variable": "VARIABLE",
+   "variable_class": "CV",
+   "companion_signal": false,
+   "neighbours_within_6": [],
+   "g_observations": 1284,
+   "brightest_above_median": 0.46,
+   "faintest_below_median": 0.53
+  }
+ },
+ "roman_depth": 8.15,
+ "reproduce": "python3 scripts/gaia_dr4_check.py"
+}

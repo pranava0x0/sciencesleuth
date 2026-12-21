@@ -1,0 +1,19 @@
+{"source":"https://gea.esac.esa.int/tap-server/tap/sync","release":"Gaia DR4, published 2 December 2026","retrieved":"2026-12-21",
+"capture":"ADQL queries run in a browser on the owner's computer (the archive is unreachable from the cloud workspace); results transcribed unchanged. Cone radius 6 arcseconds around each Kepler Input Catalog position, or the DR3 position for V630 Cas.",
+"queries":{
+"cone":"SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(<ra>,<dec>))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(<ra>,<dec>,6/3600))",
+"nss":"SELECT source_id FROM gaiadr4.<table> WHERE source_id IN (<four target ids>) for nss_two_body_orbit, nss_acceleration_astro, nss_non_linear_spectro, nss_multiplicity, nss_resolved_pair, gaia_exoplanet_candidates",
+"photometry":"SELECT source_id, phot_g_n_obs, phot_g_mean_mag, phot_g_flux_median, phot_g_flux_min, phot_g_flux_max, phot_g_pc05, phot_g_pc95, phot_g_flux_standard_deviation, phot_g_const_prob, phot_g_n_outlier FROM gaiadr4.all_source_photometry WHERE source_id IN (<four target ids>)"},
+"cone_fields":["sid","sep","phot_g_mean_mag","bp_rp","ruwe","ipd_frac_multi_peak","ipd_gof_harmonic_amplitude","astrometric_excess_noise","astrometric_params","blended","phot_variable_flag","phot_variable_best_class","parallax","parallax_error"],
+"targets":{
+"K07833.01":{"kic":7300182,"ra":296.7855566420269,"dec":42.880289160097874,"page":"kepler.html","dr3_ruwe":0.9763339,
+ "cone":[["2077210462561453952",0,14.313203,0.82754135,1.0074028,0,0.0435041,0,95,0,"VARIABLE","SOLARLIKE",0.9786760020422971,0.009856164]]},
+"K02770.01":{"kic":10917043,"ra":290.25385,"dec":48.360821,"page":"kepler-two-more.html",
+ "cone":[["2129425891801700608",0.39892212760312334,15.566524,1.4823933,0.9959615,0,0.08551935,0,95,0,"VARIABLE","SOLARLIKE",1.9231596246875569,0.015702674]]},
+"K03508.01":{"ra":293.62357,"dec":42.129639,"page":"kepler-two-more.html",
+ "cone":[["2077726064791657728",4.750825192373201,16.071423,0.8740263,1.103707,0,0.057592645,0.14696622,95,0,"NON_VARIABLE",null,0.3928033371636444,0.0248614],["2077726064791658752",0.2550794504080875,14.316014,0.79477406,1.009736,0,0.082946315,0,95,0,"VARIABLE","SOLARLIKE",1.2154831180810335,0.010268554]]},
+"V630 Cas":{"ra":357.2163196992763,"dec":51.4608592827911,"page":"stellar.html",
+ "cone":[["1944248097659113088",0,16.183561,1.3458948,1.0214868,0,0.12575753,0,95,0,"VARIABLE","CV",0.3439737149227189,0.025539171]]}},
+"nss_and_exoplanet_rows":{"nss_two_body_orbit":[],"nss_acceleration_astro":[],"nss_non_linear_spectro":[],"nss_multiplicity":[],"nss_resolved_pair":[],"gaia_exoplanet_candidates":[]},
+"photometry_fields":["sid","phot_g_n_obs","phot_g_mean_mag","phot_g_flux_median","phot_g_flux_min","phot_g_flux_max","phot_g_pc05","phot_g_pc95","phot_g_flux_standard_deviation","phot_g_const_prob","phot_g_n_outlier"],
+"photometry":[["2129425891801700608",747,15.566524,10544.495,10247.03,10740.967,10446.57,10646.562,60.875378,0.000027266318,6],["1944248097659113088",1284,16.183561,5977.9253,3662.7537,9116.484,4538.2856,8200.947,1025.2283,0,1],["2077726064791658752",677,14.316014,33346.746,32798.105,33824.35,33185.67,33526.98,112.091194,5.722306e-10,1],["2077210462561453952",718,14.313203,33434.38,33105.34,33876.758,33245.918,33630.773,115.99321,4.450088e-15,4]]}
