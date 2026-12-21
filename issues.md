@@ -202,3 +202,12 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 
 - Independent review caught an asynchronous rendering regression: converting a disclosure inside a DC review tab removed its live summary identifier. Exclude application tab panels and preserve summary IDs elsewhere; browser checks now wait for populated groups and report rows.
 - Required delivery-source extraction now fails when text is unavailable, even if the original download succeeded. A regression covers preserved PDF bytes with failed extraction.
+
+
+## Original-search review fixes
+- Confirmed-planet TIC identifiers were compared in different formats; canonical numeric IDs now match TOI and confirmed-only entries. A regression covers both.
+- Procurement search selected arbitrary duplicate agencies and relied only on row counts. It now excludes substantive conflicts, selects the latest PO version, compares object-ID inventories before/after paging, and uses the shared date correction. Fixtures cover each failure.
+- Cached response filenames did not bind bytes to their request. Stored request metadata now prevents a changed query from relabeling earlier data.
+- Hardware follow-up omitted a version suffix and treated missing response fields as empty searches. Both full and base agreement references are queried; matching variants are retained and invalid response shapes fail.
+- Unread contract attachments could leave a green run. Download/extraction errors now stop it; successful exports retain original PDFs, native text and separate OCR. A corrupt long text layer triggers OCR without overwriting the native extraction.
+- Verification: scripts/test_novel_search.py, complete standard-library test sweep, compile checks and responsive Chrome checks.

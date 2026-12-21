@@ -155,10 +155,17 @@ try {
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")>0);
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<44);
   assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
-  await call('Page.navigate',{url:origin+'/dc-hardware-orders.html'});
-  await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
-  assert.equal(await evaluate("document.querySelectorAll('.hardware-order').length"),5);
-  assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
+  for(const width of [800,375,1280]){
+    await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:width<600});
+    await call('Page.navigate',{url:origin+'/dc-hardware-orders.html'});
+    await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
+    assert.equal(await evaluate("document.querySelectorAll('.hardware-order').length"),5);
+    assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
+    if(width!==800){
+      const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
+      for(let i=0;i<shot.data.length;i+=16000)console.log('HARDWARE_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
+    }
+  }
   // Also load the affected case page, whose optional measurements must render.
   await call('Page.navigate',{url:origin+'/kepler-two-more.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");

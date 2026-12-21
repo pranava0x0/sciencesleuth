@@ -34,3 +34,13 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 - The award page links the executed contract only. Exact voucher/PO searches and the DCPS oversight response did not supply itemized invoices or receipts. This is a bounded unsuccessful search, not proof the records do not exist.
 - Contract pages 8 and 14 specify shipment tracking, intake inspection and the administrator's records. Oversight page 108 identifies the annual device inventory as another cross-check. These records are now named in the draft request.
 - Originals and text extracts: https://github.com/pranava0x0/sciencesleuth/actions/runs/50869458189/artifacts/17467995936. The curated scope and hashes are in docs/data/dc-delivery-search.json. No supplier login or private portal data accessed.
+
+
+## New hardware and planet searches
+- Hardware sources: permanent originals, native text and OCR are under data/evidence/dc-hardware-orders/. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
+- Both the full C14711-V2 reference and base C14711 are searched. The historical CW110259 competitive award is counterevidence against inferring the procurement route from the amount alone.
+- TESS: two MAST inventory approaches timed out. The official public AWS mirror works. Normal science sector 107 is identified by DRN 145; the numerically larger sector 1751 is a short comet observation and is unsuitable for the chosen baseline criterion.
+- The bounded Sector 107 search inspected 120 uncatalogued target files from the first 1,000 object keys and searched 29 eligible light curves. This selection is not a complete sky or sector sample. Frozen output: data/research/planet-search-107.json; original FITS are in the associated Actions artifact.
+- A TOI/confirmed-table exclusion does not cover community candidates, eclipsing binaries, papers or unpublished work. No worldwide novelty assertion is supported by those exclusions.
+
+- Follow-up of TIC 11637334 used PDC and SAP flux, three detrending windows, local event baselines and original sectors 3, 30, 97 and 107. The fixed ephemeris did not repeat consistently; an inverted full search was stronger. Results are in docs/data/planet-vetting-11637334.json. Period uncertainty limits interpretation of old-sector non-detections; this is not a planet candidate or a definitive astrophysical classification.
