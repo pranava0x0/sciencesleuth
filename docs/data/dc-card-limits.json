@@ -1438,7 +1438,27 @@
      "max_charge": 4994.46,
      "date": "2025-12-19"
     }
-   ]
+   ],
+   "refunds": {
+    "rule": "Refunds netted on the same day; and any refund within 14 days after a group that alone would bring it to $5,000 or less",
+    "refunds": 10,
+    "refund_total": -20515.32,
+    "groups_with_same_day_refund": [
+     "2023-10-30",
+     "2023-11-01",
+     "2025-11-12"
+    ],
+    "groups_after_same_day_netting": 123,
+    "groups_a_later_refund_could_remove": [
+     "2023-10-26",
+     "2023-11-13",
+     "2023-11-17",
+     "2023-12-01",
+     "2025-09-08"
+    ],
+    "minimum_groups": 118,
+    "retrieved": "2026-12-21"
+   }
   },
   "purchase_order_groups": [
    {
