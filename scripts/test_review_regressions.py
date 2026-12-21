@@ -211,9 +211,11 @@ class PrivacyCoverage(unittest.TestCase):
         for value in ('123 4th Street NW', '123 MAIN STREET NW'):
             with self.subTest(value=value):
                 self.assertEqual(privacy.scrub(value), '[address not shown]')
+        self.assertEqual(privacy.scrub('LEASE WITH JBC/1300 FIRST STREET, LLC'), 'LEASE WITH JBC/[address not shown], LLC')
         for value in ('In 2017 Superior Court ruled', 'KIC 7300182', 'D.C. Code 1-204.51',
                       'A $165,000 ethics fine went to court', 'Phase 4 13th Street Roadway',
-                      'Contract 2018-20 with St. Elizabeths I LP'):
+                      'Contract 2018-20 with St. Elizabeths I LP',
+                      '12 orders on the way', '2 cases went to court'):
             self.assertEqual(privacy.scrub(value), value)
 
     def test_served_svg_is_checked_and_scrubbed(self):
