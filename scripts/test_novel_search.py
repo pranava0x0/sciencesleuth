@@ -36,4 +36,25 @@ class SearchIntegrity(unittest.TestCase):
     def test_existing_date_correction_used(self):
         from dc_dates import published_ms
         self.assertEqual(search.order_day(published_ms('2026-08-04')),'2026-08-04')
+class HardwareCapture(unittest.TestCase):
+    def test_missing_response_is_not_empty_search(self):
+        from hardware_lead import matching_contracts,required_list
+        for obj in [{},{'results':None},{'results':{}}]:
+            with self.assertRaises(ValueError):matching_contracts(obj,'C14711')
+        self.assertEqual(matching_contracts({'results':[]},'C14711'),[])
+        with self.assertRaises(ValueError):required_list({},'documents')
+    def test_versioned_contract_is_preserved(self):
+        from hardware_lead import matching_contracts
+        rows=[{'contractNumber':'C14711-V2'},{'contractNumber':'C14711'},{'contractNumber':'C147110'}]
+        for query in ['C14711','C14711-V2']:
+            self.assertEqual(len(matching_contracts({'results':rows},query)),2)
+    def test_unread_capture_fails(self):
+        from hardware_lead import validate_capture
+        for record in [{'error':'download failed'},{'original':'saved.pdf','extraction_error':'OCR failed'},{'original':'saved.pdf'}]:
+            with self.assertRaises(ValueError):validate_capture(record)
+        self.assertEqual(validate_capture({'extracted':'ocr/result.txt'})['extracted'],'ocr/result.txt')
+    def test_long_corrupt_text_layer_needs_ocr(self):
+        from dc_school_source_check import needs_ocr
+        self.assertTrue(needs_ocr('words '*100+'\x01'*12))
+        self.assertFalse(needs_ocr('Words and lines.\n\t'*100))
 if __name__=='__main__':unittest.main()
