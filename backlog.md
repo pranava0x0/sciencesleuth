@@ -50,6 +50,12 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 
 ## Readability and stronger results
 - [ ] Find itemized invoices and receiving evidence for PO726151, including the two matching vouchers. Check the contract administrator's file, daily shipping records and annual inventory, not payment arithmetic.
-- [ ] Replace repeated article dropdowns with visible evidence, short answers and useful exploration controls; fix text-only rows and narrative tables.
-- [ ] Select science and document work with a concrete observable outcome and accessible input, distinguishing published discoveries from this site's tests.
+- [x] Replace repeated article dropdowns with visible evidence, short answers and useful exploration controls; fix text-only rows and narrative tables.
+- [x] Select science and document work with a concrete observable outcome and accessible input, distinguishing published discoveries from this site's tests.
 - [ ] PPP: paused. Keep existing work for reference; do not feature or extend without a distinct question and borrower-level records.
+
+
+### Next independent experiments
+- [ ] Reproduce CWISE J1249+3621 motion from dated sky images and test escape classification against distance and Galactic potential uncertainty. The published discovery is not this site's result.
+- [ ] Vesuvius: run a small held-out ink/blank-region test with published scan data and independent transcription. The external recovery example is documented; no local decipherment is claimed.
+- [ ] Methane: obtain usable observations before and after a documented repair, with coverage and wind information. Do not treat missing detections as proof of repair.

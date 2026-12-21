@@ -46,3 +46,9 @@ For contract CFOPD-22-C-021 and these T016 orders:
 Provide the task orders and revisions, authorized positions and hours, applicable hourly rates and fees, invoices and credits, accepted timesheets and deliverables, and allocation between Capital and Local funding. A stable anonymized worker identifier is sufficient to test whether the same person and hours were billed to more than one order; personal contact information, bank details and tax identifiers are not requested. Distinguish separate workers from split funding for one worker and show how total hours are reconciled across funding sources.
 
 The public order titles share a role label and amount. They do not establish that the same worker or hours were billed twice. [Order worksheet and original query](data/dc-repeated-role-orders.json).
+
+## Specific delivery records and custodians
+
+For PO726151, include daily shipping and tracking reports, warehouse intake inspection records, school allocation files and the contract administrator's inspection/invoice file required by sections C.5.2.6 and G.9.1.5. Provide the original vendor invoice attachment and approval/receiving linkage behind each voucher, especially VOO94780 and VOO94783. Both vouchers reference the same purchase order; please identify the distinct invoices and shipments, or any credit/reversal. [Contract, pages 8, 11 and 14](https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0142%20MVS.pdf).
+
+Also provide the relevant device inventory extracts and annual inventory report described in the agency's oversight response, with serial/asset IDs sufficient to join purchased units to receipt and allocation records. Student and employee identities are unnecessary. [Oversight response, page 108](https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1.pdf#page=108).
