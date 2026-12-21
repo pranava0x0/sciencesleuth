@@ -47,3 +47,9 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 - [ ] Obtain staffing assignments, accepted hours and funding allocations for the paired T016 orders; same role codes do not identify a person.
 - [ ] Extend the normalized order input beyond represented FY2022–2026 with order IDs and explicit completeness checks before claiming broader year coverage.
 - [ ] Acquire bid evaluations, task-order allocations and amendments for recurring supplier relationships; do not infer the award process from order share.
+
+## Readability and stronger results
+- [ ] Find itemized invoices and receiving evidence for PO726151, including the two matching vouchers. Check the contract administrator's file, daily shipping records and annual inventory, not payment arithmetic.
+- [ ] Replace repeated article dropdowns with visible evidence, short answers and useful exploration controls; fix text-only rows and narrative tables.
+- [ ] Select science and document work with a concrete observable outcome and accessible input, distinguishing published discoveries from this site's tests.
+- [ ] PPP: paused. Keep existing work for reference; do not feature or extend without a distinct question and borrower-level records.

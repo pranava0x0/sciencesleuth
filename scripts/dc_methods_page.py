@@ -66,6 +66,12 @@ METHODS = [
 ]
 
 
+def case_examples():
+    return '<div class="case-examples">' + ''.join(
+        '<section><h4>' + row[0] + '</h4><p>' + row[2] + '.</p><p><strong>How it surfaced:</strong> ' + row[1] + '.</p><p>' + row[3] + '</p></section>'
+        for row in CASES) + '</div>'
+
+
 def pct(x):
     return f'{x:.0%}'
 
@@ -143,27 +149,28 @@ def build():
     folder = DATA / latest['folder']
     r = {n: json.loads((folder / f'{n}.json').read_text()) for n in NAMES}
     run_date = latest['run_date']
-    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which published fraud-detection methods can be run on DC's contract and order data? — Science Sleuth</title><meta name="description" content="Audit and research methods for finding fraud in government spending, the cases they come from, which ones DC's public records support, and what six checks flag."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"><style>.connection td,.connection th{{min-width:130px;vertical-align:top}}</style></head><body>
+    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Suspicious transactions in DC spending — Science Sleuth</title><meta name="description" content="School payment and staffing-order follow-ups, with the underlying records and broader purchasing checks."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"><style>.connection td,.connection th{{min-width:130px;vertical-align:top}}</style></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
-<p class="category">DC spending · Methods</p>
-<h2>Which published fraud-detection methods can be run on DC's contract and order data?</h2>
-<p>Six of the nine listed below, in part. This page lists the methods auditors and researchers use on government spending data, how well each is supported, which fields each needs, and what six checks built on them flag in the city’s contract list and purchase orders. A flag is a reason to ask for records. None is a finding of fraud.</p>
-<h3 id="detection">How is fraud in organisations usually found?</h3>
+<p class="category">DC spending</p>
+<h2>Suspicious transactions in DC spending</h2>
+<p class="answer"><strong>Start with the payments and the work they paid for.</strong> The school records contain matching vouchers; staffing orders repeat the same role and amount across funding sources. Both need underlying invoices and delivery or timesheet records. Amounts clustered near a limit are a weaker lead. <a href="data/dc-school-reconciliation.json">School payment rows</a> · <a href="data/dc-repeated-role-orders.json">Staffing orders</a>.</p>
+<details class="reference"><summary>Background: audit methods and earlier cases</summary><h3 id="detection">How is fraud in organisations usually found?</h3>
 <p>By tips. In the Association of Certified Fraud Examiners’ 2026 study of 2,402 cases, 43% were found through a tip, 15% by internal audit and 13% by management review. Automated data monitoring found 3% and 4% were found by accident. Cases found by data monitoring had run a median of 7 months, against 12 months for all cases and 24 for cases first reported by law enforcement. Where proactive data analysis was in place the median loss was $70,000, against $150,000 without it. The 217 government cases had a median loss of $100,000; local government cases, $79,000 ({a(ACFE, 'ACFE, Occupational Fraud 2026')}).</p>
-<p>The sample is cases that fraud examiners worked on, so it says nothing about fraud nobody found. It supports a modest claim: data checks rarely start a case, and they shorten the ones they catch.</p>
+<p>The sample is cases that fraud examiners worked on, so it says nothing about fraud nobody found. It describes how these reported cases were detected; it cannot establish that monitoring caused shorter cases.</p>
 <h3 id="cases">How were known municipal cases found, and what did the data look like?</h3>
-{dp.table(['Case', 'How it was found', 'What the records showed', 'Source'], CASES)}
-<p>The table uses offices and places, not personal names, and only sources that were opened and read. Several large cases were found by chance or by an outside party, not by the government’s own controls.</p>
+{case_examples()}
+<p>These are earlier investigations by the named authorities and reporters.</p>
 <h3 id="methods">Which methods exist, and which can DC's public files support?</h3>
 {dp.table(['Method', 'Published source', 'Fields it needs', 'In DC’s public files?', 'Check on this site'], METHODS)}
 <p>DC’s public files have no supplier addresses or bank accounts, no employee or approver identifiers, no line items, no cardholder and no bids. That rules out the tests that caught the vendor-and-employee cases above. Open Contracting Partnership’s guide makes the general point: “the indicator signals a risk – it is not evidence that illicit behavior is present” ({a(OCP, 'Red flags in public procurement, 2024')}).</p>
 <h3 id="standards">What standard does a flag have to meet before it supports anything?</h3>
 <p>Follow-up on the documents. GAO’s card audit guide says flagged transactions “should always be submitted to follow-up procedures” ({a(GAO, 'GAO-04-87G')}). Fraud examiners’ standards require predication before an examination: “the totality of circumstances that would lead a reasonable, professionally trained and prudent individual to believe a fraud has occurred, is occurring or will occur” ({a(PREDICATION, 'ACFE standards guidance')}). The checks below also follow three rules from the research: thresholds are fixed in code before results are read, each threshold test is shown with placebo windows where no rule applies, and when many agencies are tested at once the false-discovery rate is held at 5%.</p>
+</details>
 {sections(r)}
 <h3 id="jurisdiction">Do these thresholds apply outside DC?</h3>
 <p>No. Each line is a District rule: Council approval over $1 million in 12 months (D.C. Code 1-204.51), small purchases up to $100,000 (D.C. Code 2-354.07), and a card limit that was $5,000 until 28 October 2025 and $10,000 after. Limits differ between governments and within one city: an <a href="https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf">education office guide</a> gives school meal sponsors a $100,000 small purchase threshold at DCPS and $250,000, the federal figure, at charter and private schools. The checks read their lines from <a href="{REPO}/blob/main/data/rules/thresholds.json">one rules file</a> that records each limit with its jurisdiction, citation and dates. A check stops if asked for a jurisdiction with no entry, or for a limit whose source has not been read.</p>
-<p><strong>What this does not show.</strong> We have not seen contract files, invoices, receipts or approvals for any flagged item. The contract list is the procurement office’s and leaves out most agencies that buy for themselves. The order file keeps only the latest version of each order.</p>
+<p><strong>What this does not show.</strong> Selected contract and approval documents have been examined. Itemized invoices, delivery records and staffing allocations remain missing for the school and staffing follow-ups. The contract list is the procurement office’s and leaves out most agencies that buy for themselves. The order file keeps only the latest version of each order.</p>
 <details><summary>Method, limits and sources</summary><p>Each check is a Python module in <a href="{REPO}/tree/main/scripts/detectors">scripts/detectors</a> with its thresholds at the top; <code>python3 scripts/run_detectors.py</code> reruns them on the saved inputs in <a href="{REPO}/tree/main/data/evidence/dc-contract-list">data/evidence/dc-contract-list</a>. The inputs were read on {dp.long_date(run_date)}: the city’s <a href="https://contracts.ocp.dc.gov/contracts/search">contract list</a> (6,762 records), <a href="https://opendata.dc.gov/datasets/purchase-orders">purchase orders</a> for fiscal 2022 to 2026 (83,842 orders after removing cancelled, zero and repeated rows) and the Council’s <a href="https://lims.dccouncil.gov">legislation system</a>. Supplier names with no company word are replaced by placeholders in the saved files because they may be people. Tests: <code>python3 scripts/test_detectors.py</code>.</p>
 <p>Not relied on: figures seen only in search summaries, including Nigrini’s lower conformity bands, a Czech study’s figure on anonymous owners, Justice Department releases that would not load, and a city audit whose report link was broken. Sources disagree on how two large cases began, so those cases are left out of the table.</p>
 <p>Other sources read: {a('https://www.aeaweb.org/articles?id=10.1257/pol.20150511', 'Palguta and Pertold 2017')} on Czech thresholds; {a('https://ideas.repec.org/a/spr/empeco/v64y2023i1d10.1007_s00181-022-02250-4.html', 'Tas 2023')} on per-authority bunching in EU contracts; {a('https://ar5iv.labs.arxiv.org/html/2202.05237', 'Cerqueti and Lupi')} on digit-test bands; {a('https://www.journalofaccountancy.com/issues/2022/sep/using-benfords-law-reveal-journal-entry-irregularities/', 'Journal of Accountancy 2022')}.</p>

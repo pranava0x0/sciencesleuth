@@ -67,7 +67,7 @@ def insert(page,start,end,block,before):
     if before not in page:raise ValueError("Missing insertion marker")
     return page.replace(before,content+before,1)
 def augment_methods(page):
-    return insert(page,"<!-- spending-followup:start -->","<!-- spending-followup:end -->",methods_block(),'<h3 id="detection">')
+    return insert(page,"<!-- spending-followup:start -->","<!-- spending-followup:end -->",methods_block(),'<details class="reference"><summary>Background: audit methods and earlier cases</summary>')
 def main():
     school=ROOT/"docs/dc-school-laptops.html";text=school.read_text()
     text=insert(text,"<!-- school-quantity:start -->","<!-- school-quantity:end -->",school_block(),'<section id="itemized-prices">')
