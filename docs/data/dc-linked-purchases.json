@@ -61,15 +61,19 @@
             }
           ]
         }
-      ]
+      ],
+      "excluded_agency_conflicts": []
     },
     {
       "vendor": "abc-technical",
       "retrieved": "2026-12-20",
       "source_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27ABC+TECHNICAL+SOLUTION%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
       "input_rows": 753,
-      "distinct_orders": 732,
-      "groups": []
+      "distinct_orders": 731,
+      "groups": [],
+      "excluded_agency_conflicts": [
+        "PO713100"
+      ]
     },
     {
       "vendor": "mdm-office",
@@ -115,7 +119,8 @@
             }
           ]
         }
-      ]
+      ],
+      "excluded_agency_conflicts": []
     },
     {
       "vendor": "cityschools",
@@ -123,7 +128,8 @@
       "source_query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27CITYSCHOOLS%25%27+OR+UPPER%28SUPPLIER%29+LIKE+%27CITY+SCHOOLS+COLLAB%25%27%29+AND+ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=PONUMBER%2CSTATUS%2CCOMMODITYCODE%2CCOMMODITYNAME%2CCONTRACTNUMBER%2CSUPPLIER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CAGENCY_ACRONYM%2CAGENCY_NAME%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
       "input_rows": 6,
       "distinct_orders": 6,
-      "groups": []
+      "groups": [],
+      "excluded_agency_conflicts": []
     }
   ]
 }

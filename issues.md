@@ -174,3 +174,13 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Navigation and school-order review — 21 December 2026
+
+- Duplicate home navigation: replace the separate category strip and directory with one subject menu. All investigation links remain in submenus. Responsive Chrome checks cover filtering, keyboard dismissal, focus and menu bounds.
+- Menu generation: check both the homepage and shared runtime menu for stale output. Do not rewrite generator-owned case headers; the shared navigation script normalizes them. A regression proves check mode detects stale JavaScript without writing and rebuilds are idempotent.
+- Modified clicks: home category filtering must not intercept Ctrl/Cmd/Shift/Alt-clicks or non-primary clicks.
+- Source extraction: a failed extraction could otherwise leave stale text paired with a new original. Each acquisition now gets a distinct timestamped directory; output is associated only after successful extraction. Required PDF acquisition/extraction failures make the workflow fail while preserving available evidence.
+- Linked-order deduplication: lower-version conflicts previously raised or disappeared depending on row order. Select maximum versions first, then validate only those versions. Current financial conflicts raise; contradictory nonempty agency labels are reported and excluded. Tests cover reordered obsolete conflicts, duplicate commodity rows and revisions.
+- Privacy regression: a public source URL containing /home/ was mistaken for a local filesystem path. Remove URL tokens before scanning for local paths; other privacy checks still run.
+- Evidence limit: order groups and contract-price schedules do not prove evasion, actual delivery or competitive procurement. The 2022 agreement, itemized invoices and receiving reports remain missing.
