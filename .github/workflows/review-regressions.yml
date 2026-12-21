@@ -28,3 +28,7 @@ jobs:
           python3 scripts/test_site_privacy.py
       - name: Check compiled Python
         run: python3 -m compileall -q scripts
+
+      - name: Check responsive homepage in Chrome
+        if: always()
+        run: node scripts/check_home.mjs

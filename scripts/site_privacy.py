@@ -14,7 +14,7 @@ DOCS = Path(__file__).resolve().parent.parent / 'docs'
 TYPES = ('.html', '.json', '.csv', '.md', '.js', '.txt', '.svg')
 PHONE = re.compile(r'(?<![\d.\-/#=])(?:\(\d{3}\) ?|\b[2-9]\d{2}[-.])\d{3}[-.]\d{4}\b(?![\d\-])')
 STREET = r'(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Place|Pl|Lane|Ln|Boulevard|Blvd|Way|Terrace|Court|Ct)'
-ADDRESS = re.compile(r"(?<![\w.,-])(\d{1,5}) ((?:(?:[A-Z][A-Za-z'’-]*|\d+(?:st|nd|rd|th)) ){1,4}(?i:" + STREET + r'))\b(?:\.?,? (?:N\.W\.|N\.E\.|S\.W\.|S\.E\.|(?:NW|NE|SW|SE)\b))?')
+ADDRESS = re.compile(r"(?<![\w.,-])(\d{1,5}) ((?:(?:[A-Z][A-Za-z'’-]*[.,]?|\d+(?i:st|nd|rd|th)) ){1,4}(?i:" + STREET + r'))\b(?:\.?,? (?:N\.W\.|N\.E\.|S\.W\.|S\.E\.|(?:NW|NE|SW|SE)\b))?')
 PHONE_OUT, ADDRESS_OUT = '[phone not shown]', '[address not shown]'
 
 
