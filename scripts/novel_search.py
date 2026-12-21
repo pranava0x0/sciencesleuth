@@ -6,18 +6,24 @@ or 'spending'. Search outcomes are not used to redefine the input selection.
 from pathlib import Path
 import concurrent.futures, datetime as dt, hashlib, json, math, re, sys, urllib.parse, urllib.request
 ROOT=Path(__file__).resolve().parents[1]
-BASE=ROOT/'data/raw/new/novel-search'
+BASE=ROOT/'data/raw/new/novel-search'/dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
 BASE.mkdir(parents=True,exist_ok=True)
 MANIFEST=[]
 def save(name,url,payload=None):
     p=BASE/name;p.parent.mkdir(parents=True,exist_ok=True)
     body=None if payload is None else urllib.parse.urlencode({'request':json.dumps(payload)}).encode()
+    identity=dict(url=url,request=payload)
+    metadata=p.with_suffix(p.suffix+'.source.json')
+    if p.exists():
+        if not metadata.exists() or any(json.loads(metadata.read_text()).get(k)!=v for k,v in identity.items()):
+            raise ValueError('Cached response request does not match: '+name)
     if not p.exists():
         req=urllib.request.Request(url,data=body,headers={'User-Agent':'Mozilla/5.0 ScienceSleuth research','Content-Type':'application/x-www-form-urlencoded'})
         with urllib.request.urlopen(req,timeout=120) as response:
             p.with_suffix(p.suffix+'.part').write_bytes(response.read())
         p.with_suffix(p.suffix+'.part').replace(p)
-    MANIFEST.append(dict(file=name,url=url,request=payload,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size))
+        metadata.write_text(json.dumps(dict(**identity,captured_utc=dt.datetime.now(dt.timezone.utc).isoformat()),indent=2)+'\n')
+    MANIFEST.append(dict(file=name,url=url,request=payload,captured_utc=json.loads(metadata.read_text())['captured_utc'],sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size))
     (BASE/'manifest.json').write_text(json.dumps(MANIFEST,indent=2)+'\n')
     return p
 def emit(name,value):
@@ -30,20 +36,34 @@ def mast(name,service,params):
     return result
 def tap(name,query):
     return json.loads(save(name,'https://exoplanetarchive.ipac.caltech.edu/TAP/sync?'+urllib.parse.urlencode(dict(query=query,format='json'))).read_text())
+def canonical_tic(value):
+    value=str(value or '').strip().upper().removeprefix('TIC').strip()
+    if value.endswith('.0'):value=value[:-2]
+    return str(int(value)) if value.isdigit() else None
 def planet():
     import numpy as np
     from astropy.io import fits
     from astropy.timeseries import BoxLeastSquares
     from scipy.ndimage import median_filter
     # Southern continuous-viewing region; selection is independent of transit statistics.
-    obs=mast('tess-observations.json','Mast.Caom.Filtered.Position',dict(columns='*',
-        filters=[dict(paramName='obs_collection',values=['TESS']),dict(paramName='provenance_name',values=['SPOC'])],
-        position='90,-66,3'))
-    if obs.get('paging',{}).get('pagesFiltered',1)>1:raise RuntimeError('Observation inventory truncated')
+    import csv,io
+    query=("select top 5000 target_name,s_ra,s_dec,t_min,dataurl,sequence_number "
+           "from dbo.obspointing where obs_collection='TESS' and provenance_name='SPOC' "
+           "and dataproduct_type='timeseries' and t_min>=61041 "
+           "and 1=contains(point('ICRS',s_ra,s_dec),circle('ICRS',90,-66,1))")
+    url='https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?'+urllib.parse.urlencode(
+        dict(request='doQuery',lang='ADQL',format='csv',query=query))
+    rows=list(csv.DictReader(save('tess-observations.csv',url).read_text().splitlines()))
+    assert 0<len(rows)<5000, 'Empty or truncated observation inventory'
+    for r in rows:r['dataURL']=r.pop('dataurl')
+    obs=dict(data=rows)
     tois=tap('toi.json','select tid,toi,pl_orbper from toi')
     confirmed=tap('confirmed.json','select distinct tic_id,pl_name,pl_orbper from pscomppars')
-    excluded={str(int(float(x['tid']))) for x in tois if x.get('tid') is not None}
-    excluded.update(re.sub(r'^TIC\s*','',str(x.get('tic_id') or '')).strip() for x in confirmed)
+    assert len(tois)>1000 and len(confirmed)>1000, 'Catalog response unexpectedly incomplete'
+    excluded={canonical_tic(x.get('tid')) for x in tois}
+    excluded.update(canonical_tic(x.get('tic_id')) for x in confirmed)
+    excluded.discard(None)
+    for r in obs['data']:r['target_name']=canonical_tic(r.get('target_name'))
     usable=[r for r in obs.get('data',[]) if str(r.get('target_name','')).isdigit() and r.get('dataURL') and str(r['target_name']) not in excluded]
     latest={}
     for r in sorted(usable,key=lambda x:float(x.get('t_min') or 0),reverse=True):
@@ -106,9 +126,29 @@ def planet():
         except Exception as e:
             errors.append(dict(tic=tid,error=str(e)));print('TARGET_ERROR',tid,type(e).__name__,str(e)[:180],flush=True)
     ranked=sorted(results,key=lambda x:x['formal_snr'],reverse=True)
-    emit('planet-search.json',dict(selection=dict(cone='90,-66,3 degrees',observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
+    emit('planet-search.json',dict(selection=dict(cone='90,-66,1 degree; observations starting in 2026 or later',observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
         searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
         caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
+from dc_dates import order_day
+def check_inventory(before,after,rows):
+    if set(before)!=set(after) or set(before)!={r['OBJECT_ID'] for r in rows}:
+        raise ValueError('Order inventory changed or pages omitted object IDs')
+def deduplicate(rows):
+    from collections import defaultdict
+    byroot=defaultdict(list)
+    for r in rows:
+        m=re.fullmatch(r'(.+?)(?:-V([0-9]+))?',r['PONUMBER'])
+        byroot[m[1]].append((int(m[2] or 1),r))
+    result={};conflicts=[]
+    substantive=['POTOTAL','SUPPLIER','REQUISTIONNUMBER','STATUS','CONTRACTNUMBER','POTITLE','ORDEREDDATE','FISCALYEAR']
+    for root,items in byroot.items():
+        latest=max(v for v,r in items);group=[r for v,r in items if v==latest]
+        agencies={str(r.get('AGENCY_ACRONYM') or '').strip() for r in group}-{''}
+        disagree=len(agencies)>1 or any(len({str(r.get(k) or '').strip() for r in group})>1 for k in substantive)
+        if disagree:conflicts.append(root);continue
+        chosen=sorted(group,key=lambda r:(not bool(str(r.get('AGENCY_ACRONYM') or '').strip()),r['OBJECT_ID']))[0]
+        result[root]=chosen
+    return result,sorted(conflicts)
 def spending():
     from collections import defaultdict
     base='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?'
@@ -119,20 +159,17 @@ def spending():
         data=json.loads(save(name,url).read_text())
         if 'error' in data:raise RuntimeError(data['error'])
         return data
+    inventory_before=query('dc-inventory-before.json',returnIdsOnly='true')['objectIds']
     expected=query('dc-count.json',returnCountOnly='true')['count'];rows=[]
     for offset in range(0,expected,1000):
         data=query('dc-orders-%06d.json'%offset,outFields=fields,orderByFields='OBJECT_ID ASC',resultOffset=offset,resultRecordCount=1000)
         rows.extend(x['attributes'] for x in data['features'])
     assert len(rows)==expected,(len(rows),expected)
-    unique={}
-    conflicts=[]
-    for r in rows:
-        key=r['PONUMBER']
-        if key in unique and any(unique[key].get(k)!=r.get(k) for k in ['POTOTAL','SUPPLIER','REQUISTIONNUMBER']):
-            conflicts.append(key);continue
-        unique[key]=r
+    inventory_after=query('dc-inventory-after.json',returnIdsOnly='true')['objectIds']
+    check_inventory(inventory_before,inventory_after,rows)
+    unique,conflicts=deduplicate(rows)
+    clean=[r for r in unique.values() if float(r.get('POTOTAL') or 0)>0 and not re.search('CANCEL',str(r.get('STATUS')),re.I)]
     blocked=set(conflicts)
-    clean=[r for k,r in unique.items() if k not in blocked and float(r.get('POTOTAL') or 0)>0 and not re.search('CANCEL',str(r.get('STATUS')),re.I)]
     groups=defaultdict(list)
     for r in clean:
         req=str(r.get('REQUISTIONNUMBER') or '').strip()
@@ -145,7 +182,7 @@ def spending():
         amounts=[float(r['POTOTAL']) for r in rs]
         for limit in [10000,100000,1000000]:
             if max(amounts)<=limit and sum(amounts)>limit and sum(a>=.9*limit for a in amounts)>=2:
-                dates=[dt.datetime.fromtimestamp(r['ORDEREDDATE']/1000,dt.timezone.utc).date().isoformat() for r in rs if r.get('ORDEREDDATE')]
+                dates=[order_day(r['ORDEREDDATE']) for r in rs if r.get('ORDEREDDATE')]
                 findings.append(dict(agency=key[0],supplier=key[1],requisition=key[2],orders=len(rs),total=round(sum(amounts),2),screen_amount=limit,
                     dates=sorted(set(dates)),rows=rs))
                 break
@@ -160,7 +197,7 @@ def spending():
         clusters=[]
         for r in ordered:
             if not r.get('ORDEREDDATE'):continue
-            if clusters and r['ORDEREDDATE']-clusters[-1][0]['ORDEREDDATE']<=7*86400000:clusters[-1].append(r)
+            if clusters and (dt.date.fromisoformat(order_day(r['ORDEREDDATE']))-dt.date.fromisoformat(order_day(clusters[-1][0]['ORDEREDDATE']))).days<=7:clusters[-1].append(r)
             else:clusters.append([r])
         for group in clusters:
             if len(group)<2:continue
