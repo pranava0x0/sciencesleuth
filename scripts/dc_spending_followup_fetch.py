@@ -1,5 +1,5 @@
 """Acquire targeted records. Save PDFs before extraction; omit payment account fields."""
-import contextlib, hashlib, io, json, urllib.parse, urllib.request
+import contextlib, hashlib, io, json, re, urllib.parse, urllib.request
 from datetime import datetime, timezone
 import dc_school_source_check as capture
 
@@ -68,7 +68,7 @@ def contract(number):
     for i,row in enumerate(rows):
         detail=acquire("master-details-"+str(i),API+"details?id="+urllib.parse.quote(row["id"],safe=""))
         print("CONTRACT_DETAIL "+json.dumps(detail)[:18000])
-        if row.get("period") not in ("Option 2","Base Period") and "Option 2" not in str(detail):continue
+        if row.get("currentOptionPeriod") not in ("Option 2","Base Period"):continue
         urls=set()
         def walk(value):
             if isinstance(value,dict):
@@ -78,6 +78,9 @@ def contract(number):
             elif isinstance(value,list):
                 for v in value:walk(v)
         walk(detail)
+        for document in detail.get("documents",[]):
+            if document.get("id"):
+                urls.add("https://contracts.ocp.dc.gov/contracts/attachments/"+urllib.parse.quote(document["id"],safe=""))
         for j,url in enumerate(sorted(urls)[:3]):acquire("master-"+str(i)+"-"+str(j),url,pages=(1,2,3))
     return rows
 def main():
@@ -93,5 +96,27 @@ def main():
     print("FOLLOWUP_SUMMARY "+json.dumps(dict(school_rows=len(result["school_orders"]),suppliers={k:len(v) for k,v in result["supplier_orders"].items()},root=str(ROOT))))
     for name,rows in result["supplier_orders"].items():
         print("SUPPLIER_SAMPLE "+json.dumps(dict(name=name,rows=sorted(rows,key=lambda r:float(r.get("POTOTAL") or 0),reverse=True)[:12])))
+    # Exact job codes, equal amounts and different funding labels provide a
+    # reproducible document request, not evidence that a person was paid twice.
+    groups={}
+    unique={}
+    for r in result["supplier_orders"]["ost"]:
+        if r.get("AGENCY_ACRONYM")!="OCFO" or (r.get("STATUS") or "").lower().startswith("cancel"):continue
+        key=r["PONUMBER"]
+        if key in unique and any(unique[key].get(k)!=r.get(k) for k in ("POTOTAL","POTITLE","CONTRACTNUMBER","FISCALYEAR")):
+            raise ValueError("Conflicting OST order rows: "+key)
+        unique[key]=r
+    for r in unique.values():
+        m=re.search(r"\b([ATQ]\d{3})\b",r.get("POTITLE") or "")
+        if not m:continue
+        key=(r["FISCALYEAR"],r["CONTRACTNUMBER"],m[1],round(float(r["POTOTAL"]),2))
+        groups.setdefault(key,[]).append(r)
+    pairs=[]
+    for key,rows in groups.items():
+        if any("Capital" in r["POTITLE"] for r in rows) and any("Local" in r["POTITLE"] for r in rows):
+            pairs.append(dict(fiscal_year=key[0],contract=key[1],role=key[2],each_amount=key[3],orders=rows))
+    result["same_role_funding_pairs"]=pairs
+    (ROOT/"followup.json").write_text(json.dumps(result,indent=2)+"\n")
+    print("ROLE_PAIRS "+json.dumps(pairs))
     print("SCHOOL_ROWS "+json.dumps(result["school_orders"])[:26000]);save_manifest()
 if __name__=="__main__":main()
