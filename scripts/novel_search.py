@@ -45,17 +45,26 @@ def planet():
     from astropy.io import fits
     from astropy.timeseries import BoxLeastSquares
     from scipy.ndimage import median_filter
-    # Southern continuous-viewing region; selection is independent of transit statistics.
-    import csv,io
-    query=("select top 5000 target_name,s_ra,s_dec,t_min,dataurl,sequence_number "
-           "from dbo.obspointing where obs_collection='TESS' and provenance_name='SPOC' "
-           "and dataproduct_type='timeseries' and t_min>=61041 "
-           "and 1=contains(point('ICRS',s_ra,s_dec),circle('ICRS',90,-66,1))")
-    url='https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?'+urllib.parse.urlencode(
-        dict(request='doQuery',lang='ADQL',format='csv',query=query))
-    rows=list(csv.DictReader(save('tess-observations.csv',url).read_text().splitlines()))
-    assert 0<len(rows)<5000, 'Empty or truncated observation inventory'
-    for r in rows:r['dataURL']=r.pop('dataurl')
+    # MAST's public AWS mirror avoids the timed-out CAOM inventory services.
+    # Inspect the latest sector, in numeric TIC order, before seeing transit scores.
+    import xml.etree.ElementTree as ET
+    ns={'s':'http://s3.amazonaws.com/doc/2006-03-01/'}
+    url='https://stpubdata.s3.amazonaws.com/?'+urllib.parse.urlencode(
+        {'list-type':2,'prefix':'tess/public/tid/','delimiter':'/','max-keys':1000})
+    root=ET.fromstring(save('sector-list.xml',url).read_bytes())
+    assert root.findtext('s:IsTruncated',namespaces=ns)=='false','Truncated sector inventory'
+    prefixes=[e.text for e in root.findall('s:CommonPrefixes/s:Prefix',ns) if re.search(r'/s[0-9]{4}/$',e.text)]
+    assert prefixes,'No TESS sector prefixes'
+    prefix=max(prefixes);sector=int(prefix.rstrip('/').split('/')[-1][1:])
+    url='https://stpubdata.s3.amazonaws.com/?'+urllib.parse.urlencode(
+        {'list-type':2,'prefix':prefix,'max-keys':1000})
+    root=ET.fromstring(save('sector-files.xml',url).read_bytes());rows=[]
+    for e in root.findall('s:Contents/s:Key',ns):
+        if not e.text.endswith('_lc.fits'):continue
+        match=re.search(r'-s[0-9]{4}-([0-9]{16})-',e.text)
+        if match:rows.append(dict(target_name=str(int(match[1])),t_min=sector,
+            dataURL='https://stpubdata.s3.amazonaws.com/'+e.text))
+    assert rows,'No light curves in fixed first listing page'
     obs=dict(data=rows)
     tois=tap('toi.json','select tid,toi,pl_orbper from toi')
     confirmed=tap('confirmed.json','select distinct tic_id,pl_name,pl_orbper from pscomppars')
@@ -71,7 +80,7 @@ def planet():
     pool=sorted(latest.values(),key=lambda x:(-float(x.get('t_min') or 0),str(x['target_name'])))
     results=[];rejected=[];errors=[]
     for r in pool[:120]:
-        tid=str(r['target_name']);uri=r['dataURL'];url='https://mast.stsci.edu/api/v0.1/Download/file?'+urllib.parse.urlencode(dict(uri=uri))
+        tid=str(r['target_name']);uri=r['dataURL'];url=uri if uri.startswith('https://') else 'https://mast.stsci.edu/api/v0.1/Download/file?'+urllib.parse.urlencode(dict(uri=uri))
         try:
             p=save('tess/'+tid+'-'+uri.split('/')[-1],url)
             with fits.open(p) as h:
@@ -84,7 +93,7 @@ def planet():
                     raise ValueError('No SPOC light curve columns')
                 good=(d['QUALITY']==0)&np.isfinite(d['TIME'])&np.isfinite(d['PDCSAP_FLUX'])&(d['PDCSAP_FLUX']>0)&(d['PDCSAP_FLUX_ERR']>0)
                 t=np.array(d['TIME'][good],float);f=np.array(d['PDCSAP_FLUX'][good],float);err=np.array(d['PDCSAP_FLUX_ERR'][good],float)
-                sector=int(head['SECTOR'])
+                sector=int(head['SECTOR']);ra=float(head['RA_OBJ']);dec=float(head['DEC_OBJ'])
             if len(t)<1000 or np.ptp(t)<15:rejected.append(dict(tic=tid,reason='insufficient time coverage'));continue
             idx=np.argsort(t);t,f,err=t[idx],f[idx],err[idx];segments=np.split(np.arange(len(t)),np.flatnonzero(np.diff(t)>.5)+1)
             keep=[];flux=[];unc=[]
@@ -110,12 +119,12 @@ def planet():
             j=int(np.argmax(power.power));period=float(power.period[j]);duration=float(power.duration[j]);epoch=float(power.transit_time[j])
             stats=model.compute_stats(period,duration,epoch)
             valid_events=int(np.sum(np.array(stats['per_transit_count'])>=3))
-            row=dict(tic=tid,sector=sector,ra=float(r['s_ra']),dec=float(r['s_dec']),radius_solar=radius,teff=temp,tess_mag=mag,
+            row=dict(tic=tid,sector=sector,ra=ra,dec=dec,radius_solar=radius,teff=temp,tess_mag=mag,
                 period_days=period,duration_hours=duration*24,epoch_btjd=epoch,depth_ppm=float(power.depth[j]*1e6),
                 formal_snr=float(power.depth_snr[j]),observed_transits=valid_events,
                 odd_depth_ppm=float(stats['depth_odd'][0]*1e6),even_depth_ppm=float(stats['depth_even'][0]*1e6),
                 odd_even_sigma=float(abs(stats['depth_odd'][0]-stats['depth_even'][0])/math.hypot(stats['depth_odd'][1],stats['depth_even'][1])),
-                half_period_depth_ppm=float(stats['depth_half'][0]*1e6),
+                secondary_depth_ppm=float(stats['depth_phased'][0]*1e6),secondary_sigma=float(stats['depth_phased'][0]/stats['depth_phased'][1]),harmonic_delta_log_likelihood=float(stats['harmonic_delta_log_likelihood']),
                 approximate_radius_earth=float(radius*np.sqrt(max(power.depth[j],0))*109.1),
                 source=url,input_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),file=str(p.relative_to(BASE)))
             if not all(math.isfinite(v) for v in row.values() if isinstance(v,float)):raise ValueError('nonfinite statistic')
@@ -126,7 +135,7 @@ def planet():
         except Exception as e:
             errors.append(dict(tic=tid,error=str(e)));print('TARGET_ERROR',tid,type(e).__name__,str(e)[:180],flush=True)
     ranked=sorted(results,key=lambda x:x['formal_snr'],reverse=True)
-    emit('planet-search.json',dict(selection=dict(cone='90,-66,1 degree; observations starting in 2026 or later',observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
+    emit('planet-search.json',dict(selection=dict(inventory='First 1000 object keys in latest mirrored TESS sector; numerical TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=120,max_searched=48),
         searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
         caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
 from dc_dates import order_day
