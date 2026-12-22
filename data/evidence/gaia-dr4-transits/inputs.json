@@ -1,0 +1,173 @@
+{
+ "retrieved": "2026-12-22",
+ "capture": "Queries run in a browser on the owner's computer (the archives are unreachable from the cloud workspace); results transcribed unchanged.",
+ "gaia": {
+  "source": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT c.source_id, c.gaia_candidate_id, c.known_system, c.origin, c.solution_type, s.ra, s.dec, s.phot_g_mean_mag FROM gaiadr4.gaia_exoplanet_candidates c JOIN gaiadr4.gaia_source s ON s.source_id=c.source_id WHERE s.ra BETWEEN 279 AND 302 AND s.dec BETWEEN 36 AND 53",
+  "box_rows": 214,
+  "transit_rows_without_known_system": [
+   [
+    "2081921904248304128",
+    "Gaia-TROI-00956",
+    301.6099077409106,
+    44.73161334024179,
+    14.223985
+   ],
+   [
+    "2052243302273000576",
+    "Gaia-TROI-00950",
+    293.39511185021985,
+    38.179616645829675,
+    14.7053585
+   ],
+   [
+    "2052756774202254720",
+    "Gaia-TROI-00951",
+    291.5046568047551,
+    38.90152402588113,
+    13.107852
+   ],
+   [
+    "2126832075152553472",
+    "Gaia-TROI-00967",
+    290.23410493171497,
+    43.66199203608785,
+    13.143083
+   ],
+   [
+    "2077494651956215424",
+    "Gaia-TROI-00954",
+    294.85514347310647,
+    42.07574346377629,
+    13.809884
+   ],
+   [
+    "2096453251771424512",
+    "Gaia-TROI-00962",
+    281.23230052593993,
+    36.13495429666325,
+    12.085866
+   ]
+  ],
+  "transit_query": "SELECT source_id, transit_reference_time, transit_period, transit_depth, transit_duration, num_in_transit FROM gaiadr4.vari_planetary_transit WHERE source_id IN (2052756774202254720, 2126832075152553472); depth in mmag, times in days",
+  "transit_fields": [
+   "source_id",
+   "transit_reference_time",
+   "transit_period",
+   "transit_depth_mmag",
+   "transit_duration",
+   "num_in_transit"
+  ],
+  "transits": [
+   [
+    "2052756774202254720",
+    2716.0140204705554,
+    2.2241003514078552,
+    7.536895,
+    0.106516235,
+    14
+   ],
+   [
+    "2126832075152553472",
+    2730.0948221629483,
+    1.4187214482308543,
+    7.7952566,
+    0.04638519,
+    17
+   ]
+  ],
+  "source_fields": [
+   "source_id",
+   "ruwe",
+   "phot_g_mean_mag",
+   "bp_rp",
+   "phot_variable_best_class",
+   "teff",
+   "logg",
+   "distance_gspphot"
+  ],
+  "sources": [
+   [
+    "2126832075152553472",
+    null,
+    13.143083,
+    0.7828617,
+    "EP",
+    6178.6865,
+    4.298,
+    629.1759
+   ],
+   [
+    "2052756774202254720",
+    0.9955309,
+    13.107852,
+    0.93524075,
+    "EP",
+    5539.702,
+    4.4753,
+    409.5555
+   ]
+  ],
+  "box_transit_rows": 106,
+  "box_transit_rows_with_known_system": 100
+ },
+ "nasa": {
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "rule": "Box of 5 arcseconds around each Gaia position in the cumulative KOI, keplerstellar, toi and ps tables; TCE tables queried by kepid",
+  "kepler_targets": {
+   "Gaia-TROI-00951": {
+    "kepid": 3850464,
+    "kepmag": 13.083
+   },
+   "Gaia-TROI-00967": {
+    "kepid": 7886329,
+    "kepmag": 13.205
+   }
+  },
+  "not_kepler_targets": [
+   "Gaia-TROI-00956",
+   "Gaia-TROI-00950",
+   "Gaia-TROI-00954",
+   "Gaia-TROI-00962"
+  ],
+  "koi": {
+   "7886329": {
+    "kepoi_name": "K06930.01",
+    "disposition": "FALSE POSITIVE",
+    "period": 0.567493852,
+    "depth_ppm": 7984,
+    "fpflag_nt": 1,
+    "fpflag_ss": 0,
+    "fpflag_co": 0,
+    "fpflag_ec": 0,
+    "comment": "LPP_ALT"
+   }
+  },
+  "dr24_tce": {
+   "7886329": [
+    [
+     1,
+     0.567493,
+     7962
+    ]
+   ],
+   "3850464": []
+  },
+  "dr25_tce": {
+   "7886329": [
+    [
+     1,
+     1.13498,
+     7357
+    ],
+    [
+     2,
+     1.13498,
+     7517
+    ]
+   ],
+   "3850464": []
+  },
+  "toi_or_planet_matches": 0
+ }
+}
