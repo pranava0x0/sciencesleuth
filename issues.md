@@ -185,6 +185,6 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - The saved evidence from the 22 Dec download does not record whether any request to Gaia's orbit tables failed (the download code dropped that list; fixed for later runs). The three passing stars Gaia does not list were re-queried by hand on 22 Dec in the four tables: no rows, with a positive control (`data/evidence/gaia-koi-wobble/table_recheck.json`). The other 123 were not re-queried.
 - Circular orbits and dark companions are assumed for masses and limits. A stretched orbit can hide from the transit-timed fit (K03811.01 did).
 - Star masses come from the Kepler table and were not rechecked. Kepler light curves were not examined for a secondary eclipse or pixel offset. No radial velocities were searched for in archives.
-- Literature check for K00422.01 covered the sources listed on the page; it was not a full review.
+- Literature check for K00422.01 covered the sources listed on the page; it was not a full review. Added 22 Dec: K00422.01's star is absent from the OpenOrbit catalogue (El-Badry et al., arXiv:2612.30798, 4.1 million Gaia DR4 orbits) and from the gaia-companion-hunt candidate lists; record in `data/evidence/gaia-koi-wobble/prior_catalogue_check.json`. The other non-detected stars were not looked up in OpenOrbit.
 - The four mass limits below 13 Jupiter masses were not individually checked for a correct star match.
 - `scripts/test_gaia_koi_wobble.py` needs NumPy and SciPy and is skipped in the workflow; the page test runs there.

@@ -72,6 +72,8 @@ READINGS = {
     'K01192.01': 'Gaia lists a steady acceleration; the shift is not tied to the transit period.',
 }
 PH8 = 'https://arxiv.org/abs/1512.02559'
+OPENORBIT = 'https://arxiv.org/abs/2612.30798'
+HUNT = 'https://github.com/Ekeichi/gaia-companion-hunt'
 SOPHIE = 'https://arxiv.org/abs/1511.00643'
 
 
@@ -171,7 +173,7 @@ def page(d):
 <li>Star masses come from the Kepler table. For K00422.01’s star it gives {a['star_mass']} solar masses; if the star is heavier, the companion is heavier in proportion to the star’s mass to the power two-thirds.</li>
 <li>Each Gaia visit is the weighted mean of the detector readings Gaia itself used. Extra noise is added until the fit’s scatter matches its errors.</li>
 <li>Each star is the brightest Gaia source within {d['selection']['match_radius_arcsec']:.0f}″ of the Kepler position. K00422.01 has one Gaia source there and a goodness-of-fit value (RUWE) of {a['gaia']['ruwe']:.2f}, so a single-star model already fits it well; the wobble is small.</li>
-<li>Literature search for K00422.01 (also KOI-422, KIC 9214713), 22 December 2026: the Planet Hunters long-period paper (found), the SOPHIE survey of giant candidates under 400 days and its appendix (absent, as expected from its period cut), one long-term velocity survey of cool giant candidates (absent from the text we could read), the earlier Gaia DR4 project’s result files (absent), and web searches. This was not a full review, and velocities may sit in an observing archive we did not search.</li>
+<li>Literature search for K00422.01 (also KOI-422, KIC 9214713), 22 December 2026: the Planet Hunters long-period paper (found), the SOPHIE survey of giant candidates under 400 days and its appendix (absent, as expected from its period cut), one long-term velocity survey of cool giant candidates (absent from the text we could read), the earlier Gaia DR4 project’s result files (absent), and web searches. We also looked the star up in two independent searches of the same Gaia measurements that did not use transit times: the <a href="{OPENORBIT}">OpenOrbit catalogue</a> of 4.1 million orbits (18 December 2026) and the candidate lists of the <a href="{HUNT}">gaia-companion-hunt</a> project (19 December). Neither lists K00422.01’s star, K03811.01’s or K01375.01’s, while OpenOrbit does list K05833.01’s with a 442-day orbit that matches ours (<a href="{REPO}data/evidence/gaia-koi-wobble/prior_catalogue_check.json">record</a>). A wobble this small can fall below the threshold of a search that does not know the period in advance, so their silence neither supports nor contradicts ours. This was not a full review, and velocities may sit in an observing archive we did not search.</li>
 <li>We did not examine the Kepler light curves for a second, shallower dip half an orbit later, which a small star would also cause, or recheck where on the detector the dip falls.</li></ul>
 <p>Data: NASA Exoplanet Archive <a href="{KOI_TABLE}">Kepler candidate table</a>; Gaia DR4 <a href="{DATALINK}">epoch astrometry</a>, retrieved {e(d['retrieved'])}. <a href="data/gaia-koi-wobble.json">All fit results</a> · <a href="{REPO}data/evidence/gaia-koi-wobble/normal_points.json">Gaia measurements used</a> · <a href="{REPO}scripts/gaia_koi_wobble.py">Fit code</a> · <a href="{REPO}scripts/gaia_koi_wobble_fetch.py">Download code</a></p></details>
 <p><a href="gaia-dr4.html">← Gaia DR4 check of three Kepler candidates</a> · <a href="./">All investigations</a></p>
