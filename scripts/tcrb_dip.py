@@ -427,8 +427,9 @@ def year_jd(y):
 
 
 def chart(res, ev, wide):
-    w, h = (720, 520) if wide else (420, 630)
-    left, right, top = (58, 18, 78) if wide else (44, 12, 96)
+    # The phone chart is 280 units wide so its text renders at 12px or more in the 280px column of a 320px phone.
+    w, h = (720, 520) if wide else (280, 606)
+    left, right, top = (58, 18, 78) if wide else (40, 8, 72)
     up_h, gap, low_h = (250, 46, 64) if wide else (300, 50, 64)
     x0, x1 = year_jd(1940.0), year_jd(1946.3)
     m0, m1 = 9.4, 12.0
@@ -444,19 +445,19 @@ def chart(res, ev, wide):
         g.append('<rect x="%.1f" y="%d" width="%.1f" height="%d" fill="%s"/>' % (px(lo), top, px(hi) - px(lo), up_h, fill))
         g.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="%s"/>' % (px(lo), lt, px(hi) - px(lo), low_h, fill))
     lo, hi = window_bounds('baseline')
-    g.append('<text x="%.1f" y="%d" font-size="12" fill="%s" text-anchor="middle">Baseline</text>' % ((px(lo) + px(hi)) / 2, top + 16, C_GREEN))
+    g.append('<text x="%.1f" y="%d" font-size="12" fill="%s" text-anchor="middle">Baseline</text>' % ((px(lo) + px(hi)) / 2, top - 6, C_GREEN))
     lo, hi = window_bounds('dip')
-    g.append('<text x="%.1f" y="%d" font-size="12" fill="%s" text-anchor="middle">Dip</text>' % ((px(lo) + px(hi)) / 2, top + 16, C_RUST))
+    g.append('<text x="%.1f" y="%d" font-size="12" fill="%s" text-anchor="middle">Dip</text>' % ((px(lo) + px(hi)) / 2, top - 6, C_RUST))
     for m in (9.5, 10.0, 10.5, 11.0, 11.5, 12.0):
         g.append('<path d="M%d %.1fH%d" stroke="%s"/><text x="%d" y="%.1f" text-anchor="end" font-size="12">%.1f</text>'
                  % (left, py(m), w - right, C_LINE, left - 5, py(m) + 4, m))
     for c in (-0.4, 0.0, 0.4):
-        g.append('<path d="M%d %.1fH%d" stroke="%s"%s/><text x="%d" y="%.1f" text-anchor="end" font-size="11">%+.1f</text>'
-                 % (left, pc(c), w - right, C_GREY if c == 0 else C_LINE, '' if c == 0 else '', left - 5, pc(c) + 4, c))
+        g.append('<path d="M%d %.1fH%d" stroke="%s"%s/><text x="%d" y="%.1f" text-anchor="end" font-size="12">%s</text>'
+                 % (left, pc(c), w - right, C_GREY if c == 0 else C_LINE, '' if c == 0 else '', left - 5, pc(c) + 4, signed(c, 1)))
     for y in range(1940, 1947):
-        if not wide and y % 2:
+        if not wide and not y % 2:      # odd years on phones, so 1940 does not run into the +0.4 label
             continue
-        g.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="12">%d</text>' % (px(year_jd(y)), lt + low_h + 18, y))
+        g.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="12">%d</text>' % (px(year_jd(y)), lt + low_h + (22 if wide else 18), y))
         g.append('<path d="M%.1f %dV%.1f" stroke="%s"/>' % (px(year_jd(y)), lt + low_h, lt + low_h + 5, C_GREY))
     # eruption
     ex = px(ERUPTION_JD)
@@ -496,8 +497,9 @@ def chart(res, ev, wide):
              'Comparison stars on the same plates: change from their baseline (mag)' if wide else 'Comparison stars, change (mag)'))
     # legend
     ly = lt + low_h + 50
-    items = [('square', 'Average of a 114-day bin (hollow: fewer than %d plates)' % MIN_PER_BIN if wide else '114-day average'),
-             ('dot', 'One plate'), ('dash', 'Baseline + %.2f mag' % THRESHOLD)]
+    items = ([('square', 'Average of a 114-day bin (hollow: fewer than %d plates)' % MIN_PER_BIN)] if wide else
+             [('square', '114-day average'), ('hollow', '114-day average, under %d plates' % MIN_PER_BIN)]) + \
+        [('dot', 'One plate'), ('dash', 'Baseline + %.2f mag' % THRESHOLD)]
     lg = []
     if wide:
         xs = [left, left + 360, left + 460]
@@ -505,10 +507,10 @@ def chart(res, ev, wide):
             lg.append(legend_mark(kind, xx + 6, ly - 4) + '<text x="%d" y="%d" font-size="12">%s</text>' % (xx + 18, ly, html.escape(text)))
     else:
         for i, (kind, text) in enumerate(items):
-            lg.append(legend_mark(kind, left + 6, ly - 4 + i * 18) + '<text x="%d" y="%d" font-size="12">%s</text>' % (left + 18, ly + i * 18, html.escape(text)))
+            lg.append(legend_mark(kind, 10, ly - 6 + i * 17) + '<text x="%d" y="%d" font-size="12">%s</text>' % (22, ly - 2 + i * 17, html.escape(text)))
     t1 = 'T Coronae Borealis on Harvard plates, 1940–1946'
-    t2 = ('Automated blue magnitudes (DASCH); fainter is lower. Fade: %.2f ± %.2f mag' % (main['delta'], main['sigma'])) if wide \
-        else 'DASCH blue magnitude; fainter is lower'
+    t2 = ('Automated blue magnitudes (DASCH); fainter plots lower. Fade: %.2f ± %.2f mag' % (main['delta'], main['sigma'])) if wide \
+        else 'DASCH blue magnitude; fainter plots lower'
     desc = ('Blue magnitude of T Coronae Borealis on %d usable Harvard plates from 1940 to the February 1946 eruption, with 114-day averages. '
             'The average is %.2f on the baseline plates (%s to %s) and %.2f on the dip plates (%s to %s), '
             '%.2f magnitudes fainter. Comparison stars on the same plates change by at most %.2f.'
@@ -518,16 +520,20 @@ def chart(res, ev, wide):
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-labelledby="t d">\n'
             '<title id="t">%s</title>\n<desc id="d">%s</desc>\n<rect width="%d" height="%d" fill="%s"/>\n'
             '<g font-family="Arial, sans-serif" fill="%s">\n<text x="%d" y="28" font-size="%d">%s</text>\n'
-            '<text x="%d" y="50" font-size="13" fill="%s">%s</text>\n%s\n'
-            '<text transform="translate(14 %.1f) rotate(-90)" text-anchor="middle" font-size="13">Blue magnitude</text>\n'
-            '%s\n</g>\n</svg>\n') % (w, h, w, h, html.escape(t1), html.escape(desc), w, h, C_BG, C_INK, left, 19 if wide else 15,
-                                     html.escape(t1 if wide else 'T CrB on Harvard plates, 1940–46'), left, C_GREY, html.escape(t2),
-                                     ''.join(g), top + up_h / 2, ''.join(lg))
+            '<text x="%d" y="50" font-size="%d" fill="%s">%s</text>\n%s\n'
+            '%s%s\n</g>\n</svg>\n') % (w, h, w, h, html.escape(t1), html.escape(desc), w, h, C_BG, C_INK, left if wide else 4, 19 if wide else 15,
+                                     html.escape(t1 if wide else 'T CrB on Harvard plates, 1940–46'), left if wide else 4, 13 if wide else 12, C_GREY, html.escape(t2),
+                                     ''.join(g),
+                                     # phones: the subtitle names the axis; a rotated label would sit on the tick labels
+                                     '<text transform="translate(14 %.1f) rotate(-90)" text-anchor="middle" font-size="13">Blue magnitude</text>\n' % (top + up_h / 2) if wide else '',
+                                     ''.join(lg))
 
 
 def legend_mark(kind, x, y):
     if kind == 'square':
         return '<rect x="%.1f" y="%.1f" width="9" height="9" fill="%s"/>' % (x - 4.5, y - 4.5, C_GREEN)
+    if kind == 'hollow':
+        return '<rect x="%.1f" y="%.1f" width="9" height="9" fill="%s" stroke="%s" stroke-width="1.5"/>' % (x - 4.5, y - 4.5, C_BG, C_GREEN)
     if kind == 'dot':
         return '<circle cx="%.1f" cy="%.1f" r="2.5" fill="%s"/>' % (x, y, C_DOT)
     return '<path d="M%.1f %.1fH%.1f" stroke="%s" stroke-dasharray="4 3"/>' % (x - 7, y, x + 7, C_RUST)
@@ -536,8 +542,7 @@ def legend_mark(kind, x, y):
 # ---------------------------------------------------------------- page
 
 MONTHS = 'January February March April May June July August September October November December'.split()
-VERDICT = {'fade': 'Fade of at least %.2f mag' % THRESHOLD, 'no fade': 'No fade of %.2f mag' % THRESHOLD,
-           'inconclusive': 'Inconclusive', 'no test: too few plates': 'No test: fewer than %d plates or too few bins' % MIN_DIP_PLATES}
+VERDICT = {'fade': 'Passes', 'no fade': 'Fails', 'inconclusive': 'Inconclusive', 'no test: too few plates': 'No test'}
 LINKS = dict(
     schaefer='https://arxiv.org/abs/2303.04933', merc='https://arxiv.org/abs/2504.20592',
     pei='https://arxiv.org/abs/2607.15245', luna='https://arxiv.org/abs/2601.16190',
@@ -563,12 +568,18 @@ def f2(x):
     return '%.2f' % x
 
 
+def signed(x, nd=2):
+    """Signed number with a true minus sign; values that round to zero print unsigned."""
+    x = round(x, nd)
+    return '%.*f' % (nd, 0) if x == 0 else ('%+.*f' % (nd, x)).replace('-', '−')
+
+
 def sens_row(label, r):
     v = VERDICT.get(r['verdict'], r['verdict'])
     if r.get('delta') is None:
         return '<tr><td>%s</td><td>–</td><td>–</td><td>–</td><td>%s</td></tr>' % (label, v)
-    return ('<tr><td>%s</td><td>%d / %d</td><td>%+.2f ± %.2f</td><td>%.2f</td><td>%s</td></tr>'
-            % (label, r['dip']['plates'], r['baseline']['plates'], r['delta'], r['sigma'], r['comparison_delta_max_abs'], v))
+    return ('<tr><td>%s</td><td>%d / %d</td><td class="nowrap">%s ± %.2f</td><td>%.2f</td><td class="nowrap">%s</td></tr>'
+            % (label, r['dip']['plates'], r['baseline']['plates'], signed(r['delta']), r['sigma'], r['comparison_delta_max_abs'], v))
 
 
 def page(res, ev):
@@ -588,14 +599,17 @@ def page(res, ev):
     late = ('' if last.get('used') or not last['plates'] else
             'Only %d usable plate%s from the last 114 days before the eruption on 8 February 1946, too few to enter the average; it reads %s. '
             % (last['plates'], ' (%s) comes' % long_date(last['first_plate']) if last['plates'] == 1 else 's come', f2(last['mean'])))
-    answer = ('<p>Yes. On %d usable Harvard plates from %s to %s, T Coronae Borealis averaged blue magnitude %s. '
-              'On %d plates from %s to %s it averaged %s. The difference is a fade of %s magnitudes (± %s). %sWe set a fade of at least %.2f '
-              'magnitudes, at the 95%% lower bound, as the test before looking at the measurements; the lower bound is %s. '
-              'Four comparison stars measured on the same plates changed by %+.2f to %+.2f magnitudes over the same windows, so the fade '
+    ratio = 10 ** (-0.4 * m['delta'])        # brightness ratio for a fade of delta magnitudes
+    as_bright = 'about half as bright' if 0.4 <= ratio <= 0.6 else 'about %.0f%% as bright' % (100 * ratio)
+    answer = ('<p>Yes. Astronomers measure brightness in magnitudes, where larger means fainter. On %d usable Harvard plates from %s to %s, '
+              'T Coronae Borealis averaged blue magnitude %s. '
+              'On %d plates from %s to %s it averaged %s. The difference is a fade of %s magnitudes (± %s): the star was %s. %s'
+              'Before reading the data we required the fade to be at least %.2f magnitudes even at the low end of its 95%% range; that low end is %s. '
+              'Four comparison stars measured on the same plates changed by %s to %s magnitudes over the same windows, so the fade '
               'is not a change in how the plates were calibrated. Published hand measurements put the fade at about one magnitude.</p>'
               % (m['dip']['plates'], long_date(m['dip']['first_plate']), long_date(m['dip']['last_plate']), f2(m['dip']['level']), m['baseline']['plates'],
                  long_date(m['baseline']['first_plate']), long_date(m['baseline']['last_plate']), f2(m['baseline']['level']), f2(m['delta']),
-                 f2(m['sigma']), late, THRESHOLD, f2(m['lower95']), cmin, cmax))
+                 f2(m['sigma']), as_bright, late, THRESHOLD, f2(m['lower95']), signed(cmin), signed(cmax)))
     subject = ('<p>T Coronae Borealis (T CrB) is a recurrent nova: a white dwarf drawing gas from a red giant, which erupted in 1866 and '
                'again in February 1946. Before the 1946 eruption it faded for about a year. Astronomers now compare that fade with the star’s '
                'fading since 2023, to judge whether the next eruption is near. Harvard College Observatory photographed this part of the sky '
@@ -613,9 +627,10 @@ def page(res, ev):
     tbl = ''.join('<tr><td>%s</td><td>%d</td><td>%d</td><td>%s</td></tr>' % r for r in summary_rows)
     tbl += '<tr><td><strong>Fade (dip minus baseline)</strong></td><td></td><td></td><td><strong>%s ± %s</strong></td></tr>' % (f2(m['delta']), f2(m['sigma']))
     tbl += '<tr><td>Same, minus the comparison stars’ median change</td><td></td><td></td><td>%s ± %s</td></tr>' % (f2(m['differential']), f2(m['sigma_differential']))
-    comp_rows = ''.join('<tr><td>%s</td><td>%.2f</td><td>%.2f</td><td>%.1f′</td><td>%d / %d</td><td>%+.2f</td></tr>'
-                        % (html.escape(c['ref_text']), c['apass_b'], c['apass_bv'], c['sep_arcmin'], c['dip_plates'], c['base_plates'], c['delta'])
-                        for c in comps)
+    comp_rows = ''.join('<tr><td>Star %d</td><td>%.2f</td><td>%.2f</td><td>%.1f′</td><td>%d / %d</td><td>%s</td></tr>'
+                        % (i, c['apass_b'], c['apass_bv'], c['sep_arcmin'], c['dip_plates'], c['base_plates'], signed(c['delta']))
+                        for i, c in enumerate(comps, 1))
+    comp_ids = '; '.join('star %d is %s' % (i, html.escape(c['ref_text'])) for i, c in enumerate(comps, 1))
     yr = lambda bs: ', '.join('%s (%s–%s, %d plates)' % (f2(b['mean']), short_date(b['start']), short_date(b['end']), b['plates']) for b in bs)
     pub_rows = [
         ('High state in 1941', 'B = %.1f' % pub['schaefer_1941_b'], yr(b41)),
@@ -642,10 +657,11 @@ def page(res, ev):
                 % (six['dip']['plates_in_window'], six['dip']['plates'], MIN_DIP_PLATES, six['dip']['plates'], f2(six['delta'])))
     bin_rows = ''.join('<tr><td>%s – %s</td><td>%d</td><td>%s</td><td>%s</td></tr>'
                        % (b['start'], b['end'], b['plates'], f2(b['mean']) if b['plates'] else '–',
-                          ('%+.2f' % b['comparison_change_median']) if b.get('comparison_change_median') is not None else '–')
+                          signed(b['comparison_change_median']) if b.get('comparison_change_median') is not None else '–')
                        for b in bins)
     rej = res['rejections']
-    rej_txt = '; '.join('%s: %d rows, %d used (%s)' % (n, r['rows'], r['accepted'], ', '.join('%s %d' % (k, v) for k, v in r['first_reason'].items()))
+    rej_txt = '; '.join('%s: %d rows; %d passed the cuts, and %d of those lie in bins with at least %d plates (rejected: %s)'
+                        % (n, r['rows'], r['accepted'], m[n]['plates'], MIN_PER_BIN, ', '.join('%s %d' % (k, v) for k, v in r['first_reason'].items()))
                         for n, r in rej.items())
     ul = res['upper_limits']
     neigh = src['catalogue']['neighbours_within_120_arcsec']
@@ -662,19 +678,20 @@ def page(res, ev):
 <p><strong>Orbit.</strong> T CrB’s red giant is distorted by the white dwarf, so its brightness rises and falls twice in each 227.57-day orbit (ellipsoidal modulation). As in Schaefer (2023), measurements are averaged in bins of half the orbit, {HALF} days, counted back from the eruption peak (JD {ERUPTION_JD}, 8 February 1946). Each window is a whole number of bins. A bin needs {MIN_PER_BIN} usable plates; a window’s level is the plain average of its bins.</p>
 <p><strong>Windows.</strong> Dip: the {WINDOWS['dip'][0]} bins before the eruption, {long_date(w['dip']['start'])} to {long_date(w['dip']['end'])}. This follows the “about a year” of Schaefer (2023), Merc and others (2025) and <a href="{LINKS['luna']}">Luna and others (2026)</a>. Pei and others (2026) describe the dip as about six months; that reading is a sensitivity check using the last {WINDOWS['dip_six_months'][0]} bins (one orbit, {long_date(w['dip_six_months']['start'])} onward). Baseline: {WINDOWS['baseline'][0] - WINDOWS['baseline'][1]} bins, {long_date(w['baseline']['start'])} to {long_date(w['baseline']['end'])}, during the slowly fading high state Schaefer describes for 1941–1944. The bin between the two windows ({short_date(w['baseline']['end'])}–{short_date(w['dip']['start'])}) is left out because Schaefer dates the start of the fade only to around the start of 1945. Plates within {END_GAP:g} day of the eruption peak are left out.</p>
 <p><strong>Test.</strong> Fade = dip level minus baseline level, in magnitudes (positive is fainter). Its uncertainty uses the larger of two scatters within bins: T CrB’s own and the median of the comparison stars’. The fade counts if its one-sided 95% lower bound (fade minus {Z_ONE_SIDED} standard errors) is at least {THRESHOLD:.2f} magnitudes, both as measured and after subtracting the comparison stars’ median change, and the dip window has at least {MIN_DIP_PLATES} usable plates in at least two bins. Null: no fade of at least {THRESHOLD:.2f} magnitudes. The {THRESHOLD:.2f} figure was set as a fade clearly larger than one automated DASCH measurement’s typical error (about 0.15 magnitudes per the DASCH guide) and well under the published fade of about one magnitude.</p>
-<p><strong>Comparison stars.</strong> Chosen from the catalogue alone: APASS B between {COMP_MAG[0]:g} and {COMP_MAG[1]:g} (T CrB’s published range in 1941–1946), B−V of at least {COMP_MIN_COLOR} (T CrB is red), {COMP_SEP[0] // 60} to {COMP_SEP[1] // 60} arcminutes from T CrB, classed as a star, no catalogue magnitude note, and at least {COMP_MIN_MATCHES:,} DASCH measurements; the nearest {N_COMP}. Each is measured on T CrB’s own usable plates only, with the same bins. The first version of the rule also required DASCH’s “uncertain magnitude” flag to be clear within {fr['radius_arcsec'] // 60} arcminutes. That flag is set on {fr['v_flag_set']} of the {fr['catalogue_stars']} catalogue stars there, so no star qualified; the flag requirement was dropped and the search widened to {CATALOG_RADIUS // 60} arcminutes, the most the public API accepts. {src['catalogue']['qualifying']} stars qualify, so {len(comps)} are used.</p>
+<p><strong>Comparison stars.</strong> Chosen from the catalogue alone: APASS B between {COMP_MAG[0]:g} and {COMP_MAG[1]:g} (T CrB’s published range in 1941–1946), B−V of at least {COMP_MIN_COLOR} (T CrB is red), {COMP_SEP[0] // 60} to {COMP_SEP[1] // 60} arcminutes from T CrB, classed as a star, no catalogue magnitude note, and at least {COMP_MIN_MATCHES:,} DASCH measurements; the nearest {N_COMP}. Each is measured on T CrB’s own usable plates only, with the same bins. The first version of the rule also required DASCH’s “uncertain magnitude” flag to be clear within {fr['radius_arcsec'] // 60} arcminutes. That flag is set on {fr['v_flag_set']} of the {fr['catalogue_stars']} catalogue stars there, so no star qualified; the flag requirement was dropped and the search widened to {CATALOG_RADIUS // 60} arcminutes, the most the public API accepts. {src['catalogue']['qualifying']} stars qualify, so {len(comps)} are used; in the table above, {comp_ids}.</p>
 <p><strong>Blends.</strong> The nearest catalogue stars to T CrB are {neigh[0][0]:g} and {neigh[1][0]:g} arcseconds away, at B {neigh[0][2]:.2f} and {neigh[1][2]:.2f}, far fainter than T CrB, so the DASCH “source splitting” problem should not move its measurements.</p>
 <p><strong>Files.</strong> Raw responses were saved on {RETRIEVED} with their request URLs and checksums (not published; rerun the download script to recreate them):</p><ul>{files}</ul>
 <p><a href="data/tcrb-dip.json">Results file</a> · <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/tcrb-dip">Frozen inputs</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/tcrb_dip.py">Analysis code</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/tcrb_dip_fetch.py">Download code</a> · <a href="{LINKS['guide']}">DASCH reduction guide</a> · <a href="{LINKS['api']}">DASCH web API</a></p>
 <p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.</p></details>'''
     limits = f'''<details><summary>Limits</summary><ul>
-<li>These are the same Harvard plates Schaefer measured by hand, so this repeats his measurement with a different method, not on independent plates. Sonneberg and Bamberg plates, which he also used, are not in DASCH.</li>
 <li>The dip window holds {m['dip']['plates']} usable plates in {m['dip']['bins']} bins; the last bin before the eruption, {short_date(last['start'])} to {short_date(last['end'])}, has {last['plates']} (below the {MIN_PER_BIN}-plate minimum), so the bottom of the dip is poorly sampled. T CrB is close to the Sun in the sky from about October to December each year, which leaves gaps.</li>
 <li>Uneven plate dates within a bin mean the orbital modulation does not cancel exactly.</li>
 <li>Most plates in these years are from low-resolution meteor cameras and are rejected; including them gives a similar fade (sensitivity table).</li>
 <li>The comparison stars are bluer (B−V {min(c['apass_bv'] for c in comps):.2f}–{max(c['apass_bv'] for c in comps):.2f}) than T CrB (1.32). A change in plate colour response would affect T CrB more than them. Only {len(comps)} stars met the rule.</li>
-<li>DASCH’s own list of <a href="{LINKS['ki']}">known issues</a> (missing points, undetected defects, wrong astrometric solutions) applies; plate images were not inspected.</li>
-<li>Nothing here bears on the cause of the dip, on the comparison with the fading since 2023, or on when T CrB will erupt next.</li></ul></details>'''
+<li>DASCH’s own list of <a href="{LINKS['ki']}">known issues</a> (missing points, undetected defects, wrong astrometric solutions) applies; plate images were not inspected.</li></ul></details>'''
+    not_shown = ('<p><strong>What this does not show.</strong> These are the same Harvard plates Schaefer measured by hand, so this repeats his '
+                 'measurement with a different method, not on independent plates; Sonneberg and Bamberg plates, which he also used, are not in DASCH. '
+                 'Nothing here bears on the cause of the dip, on the comparison with the fading since 2023, or on when T CrB will erupt next.</p>')
     preds = f'''<details><summary>Published predictions and the star’s status (theirs, not ours)</summary>
 <p>We make no prediction. The following are quoted from papers opened on 22 December 2026, with their dates.</p><ul>
 <li><a href="{LINKS['schaefer']}">Schaefer</a> (arXiv, 8 March 2023) predicted the eruption for 2025.5 ± 1.3.</li>
@@ -684,27 +701,29 @@ def page(res, ev):
     bins_html = f'''<details><summary>Measurements by 114-day bin, 1940–1946</summary><div class="wide-table"><table><thead><tr><th>Bin</th><th>Usable plates</th><th>Mean B</th><th>Comparison stars, change</th></tr></thead><tbody>{bin_rows}</tbody></table></div><p class="sm">Bins with fewer than {MIN_PER_BIN} plates are listed but not used. Comparison-star change is the median, over the {len(comps)} stars, of each star’s mean on those plates minus its own baseline level.</p></details>'''
     ack = f'''<details><summary>Sources and acknowledgement</summary><p>Data: <a href="{LINKS['dasch']}">DASCH Data Release 7</a>, Harvard College Observatory. Principal citation: Grindlay and others (2012), “Opening the 100-Year Window for Time-Domain Astronomy”, <a href="{LINKS['grindlay']}">doi:10.1017/S1743921312000166</a>. Acknowledgement, in the wording DASCH asks for:</p><blockquote>{html.escape(ACKNOWLEDGEMENT)}</blockquote>
 <p>Papers opened on 22 December 2026: B. E. Schaefer, “The B &amp; V light curves for recurrent nova T CrB from 1842–2022…”, MNRAS (2023), <a href="{LINKS['schaefer']}">arXiv:2303.04933</a>; J. Merc and others, “Is the symbiotic recurrent nova T CrB late?” (2025), <a href="{LINKS['merc']}">arXiv:2504.20592</a>; S. Pei and others, “When will T Coronae Borealis next erupt as a nova?” (2026), <a href="{LINKS['pei']}">arXiv:2607.15245</a>; G. J. M. Luna and others, “Evolution of the recent high-accretion state of the recurrent nova T CrB” (2026), <a href="{LINKS['luna']}">arXiv:2601.16190</a>.</p></details>'''
-    html_out = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} — Science Sleuth</title><meta name="description" content="{html.escape(desc)}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=1"><style>.case>figure{{max-width:720px}}.case table{{max-width:780px}}.case td:last-child{{overflow-wrap:anywhere}}.sm{{font-size:12px;color:#5b625d}}.wide-table{{overflow:auto}}.case blockquote{{margin:8px 0;padding-left:12px;border-left:3px solid #d4d7d2;font:inherit;font-size:15px;max-width:720px}}.case code{{overflow-wrap:anywhere}}</style></head><body>
+    html_out = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} — Science Sleuth</title><meta name="description" content="{html.escape(desc)}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=1"><style>.case>figure{{max-width:720px}}.case table{{max-width:780px}}.case td:last-child{{overflow-wrap:anywhere}}.sm{{font-size:12px;color:#5b625d}}.wide-table{{overflow:auto}}.case blockquote{{margin:8px 0;padding-left:12px;border-left:3px solid #d4d7d2;font:inherit;font-size:15px;max-width:720px}}.case code{{overflow-wrap:anywhere}}.case td.nowrap{{white-space:nowrap;overflow-wrap:normal}}@media(max-width:600px){{.case .wide-table table{{font-size:13px}}.case .wide-table th,.case .wide-table td{{padding:8px 4px}}}}</style></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case"><p class="category">Space · Stellar outbursts</p><h2>{html.escape(title)}</h2>
 {answer}
+<figure><picture><source media="(max-width: 600px)" srcset="assets/tcrb-dip-mobile.svg"><img src="assets/tcrb-dip.svg" alt="Light curve of T Coronae Borealis on Harvard plates, 1940 to 1946. 114-day averages sit near magnitude 10.5 in 1943 and 1944 and near 11.3 from March to October 1945; the comparison-star line stays near zero."></picture><figcaption>Larger magnitudes are fainter, so the fade runs downward. Shaded: the baseline and dip windows, set before the data were read. <a href="data/tcrb-dip.json">Every figure</a>.</figcaption></figure>
 {subject}
 {repro}
-<figure><picture><source media="(max-width: 600px)" srcset="assets/tcrb-dip-mobile.svg"><img src="assets/tcrb-dip.svg" alt="Light curve of T Coronae Borealis on Harvard plates, 1940 to 1946. 114-day averages sit near magnitude 10.5 in 1943 and 1944 and near 11.3 from March to October 1945; the comparison-star line stays near zero."></picture><figcaption>Larger magnitudes are fainter, so the fade runs downward. Shaded: the baseline and dip windows, set before the data were read. <a href="data/tcrb-dip.json">Every figure</a>.</figcaption></figure>
 <table><thead><tr><th>Window</th><th>Plates</th><th>Bins</th><th>Mean blue magnitude</th></tr></thead><tbody>{tbl}</tbody></table>
+{not_shown}
 <h3>How do the comparison stars behave on the same plates?</h3>
-<div class="wide-table"><table><thead><tr><th>Star</th><th>B</th><th>B−V</th><th>From T CrB</th><th>Plates, dip / baseline</th><th>Change, dip minus baseline</th></tr></thead><tbody>{comp_rows}</tbody></table></div>
+<p class="sm">B is a star’s blue magnitude in the APASS catalogue; B−V, its blue minus visual magnitude, measures colour (larger is redder). Distance from T CrB is in arcminutes (′). Change is each star’s dip-window mean minus its baseline mean, in magnitudes.</p>
+<div class="wide-table"><table><thead><tr><th>Star</th><th>B</th><th>B−V</th><th>From T CrB</th><th>Plates, dip / base</th><th>Change</th></tr></thead><tbody>{comp_rows}</tbody></table></div>
 <h3>How does this compare with the published measurements?</h3>
 <div class="wide-table"><table><thead><tr><th></th><th>Schaefer (2023), hand measurements</th><th>DASCH automated measurements (this check)</th></tr></thead><tbody>{pub_tbl}</tbody></table></div>
 <p>The automated measurements give a fade about {abs(pc['delta_minus_published_fade']):.1f} magnitudes smaller than the published one: the baseline sits {abs(pc['baseline_minus_1944']):.2f} brighter than Schaefer’s 1944 value and the dip {abs(pc['last_bin_minus_dip_b']):.1f} brighter than his 11.7. Schaefer found the automated DASCH magnitudes for this star noisier than hand measurements (0.35 against 0.15 magnitudes); why the levels differ was not examined.</p>
-<details><summary>Sensitivity checks</summary><div class="wide-table"><table><thead><tr><th>Version</th><th>Plates, dip / baseline</th><th>Fade (mag)</th><th>Largest comparison-star change</th><th>Result</th></tr></thead><tbody>{sens}</tbody></table></div><p class="sm">{six_note} The six-month reading follows Pei and others (2026); the main test follows the “about a year” of Schaefer (2023).</p></details>
+<details><summary>Sensitivity checks</summary><div class="wide-table"><table><thead><tr><th>Version</th><th>Plates, dip / base</th><th>Fade (mag)</th><th>Largest change, comparison stars</th><th>Result</th></tr></thead><tbody>{sens}</tbody></table></div><p class="sm">“Passes” means the low end of the fade’s 95% range is at least {THRESHOLD:.2f} magnitudes. {six_note} The six-month reading follows Pei and others (2026); the main test follows the “about a year” of Schaefer (2023).</p></details>
 {bins_html}
 {method}
 {limits}
 {preds}
 {ack}
 <p><a href="./">← All investigations</a></p>
-</main><footer><a href="./">Science Sleuth</a><span>Data retrieved {long_date(RETRIEVED)}</span></footer><script src="navigation.js?v=1"></script></body></html>
+</main><footer><a href="./">Science Sleuth</a><span>Data checked {long_date(RETRIEVED)}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
     return html_out
 
