@@ -240,3 +240,8 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Confounds not tested: the funding lapse (1 October–11 November 2025; a sensitivity drops those months), the micro-purchase and commercial-procedure changes in the same rule, and the FAR rewrite deviations adopted by agencies on different dates (the Defense Department's Part 13 deviation from 1 February 2026).
 - Contingency-operation thresholds are not separated. 41 U.S.C. 134 was not re-read; the change, date and citation were read from the Federal Register XML (90 FR 41872).
 - Local checks: `python3 -m compileall` fails on `scripts/dc_card_limits.py` under the Xcode Python 3.9 (backslash in an f-string); it passes under Python 3.12, as in CI. `scripts/check_home.mjs` fails its keyboard-focus outline check with the local Chrome for Testing build on `origin/main` as well; all other home-page checks pass with 16 cards.
+
+## Expanded planet-search review
+- Automatic follow-up reimported the CLI module, splitting manifests between timestamped directories. The CLI now registers its active module before importing follow-up code. Existing artifacts retained both directories.
+- Arbitrary targets inherited a fixed comparison-sector list. Follow-up now inventories every sector from 1 to 107 and processes up to four newest available comparison sectors, recording the complete bounded inventory. Target-specific progress filenames prevent overwrites.
+- Verification: the expanded search and broader follow-up both executed successfully; standard-library and browser regression checks passed at the code commit.

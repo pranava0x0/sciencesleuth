@@ -66,5 +66,8 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 - [ ] Recover previously unread document content from a suitable scan; the existing shred benchmark tests do not accomplish that.
 
 ## Expanded original searches
-- [ ] Execute a bounded 500-star target across TESS sectors 106/107, excluding community candidates, with SAP/PDC and repeat-sector follow-up of qualifying signals. Save actual coverage separately from requested limits.
-- [ ] Extend linked-order search to FY2022–2026 and inspect vouchers and source agreements for additional suppliers.
+- [x] Execute a bounded 500-light-curve target across TESS sectors 106/107, excluding community candidates, with SAP/PDC and repeat-sector follow-up of qualifying signals. Save actual coverage separately from requested limits.
+- [x] Extend linked-order search to FY2022–2026 and inspect vouchers and source agreements for additional suppliers.
+
+- [ ] Resolve the remaining six TESS signals with period uncertainty, pixel localization, shape and correlated-noise tests; no new planet is established.
+- [ ] Obtain Cardozo and OSSE invoices and receiving reports to distinguish separate purchases from duplication; voucher identity alone cannot settle this.
