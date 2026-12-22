@@ -1,0 +1,46 @@
+"""Checks of the Gaia wobble page against its results file (standard library only)."""
+import json, re, subprocess, sys, unittest
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class WobblePage(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.d = json.loads((ROOT / 'docs/data/gaia-koi-wobble.json').read_text())
+        cls.t = {t['name']: t for t in cls.d['targets']}
+        cls.html = (ROOT / 'docs/gaia-koi-wobble.html').read_text()
+
+    def test_rebuild_is_stable(self):
+        files = [ROOT / 'docs/gaia-koi-wobble.html', ROOT / 'docs/assets/gaia-koi-wobble.svg', ROOT / 'docs/assets/gaia-koi-wobble-mobile.svg']
+        before = [p.read_bytes() for p in files]
+        subprocess.run([sys.executable, str(ROOT / 'scripts/gaia_koi_wobble_page.py')], check=True, capture_output=True)
+        self.assertEqual(before, [p.read_bytes() for p in files])
+
+    def test_leads_are_the_detections_gaia_does_not_list(self):
+        leads = sorted(t['name'] for t in self.d['targets'] if t['detected'] and not t['gaia_lists_motion'])
+        self.assertEqual(leads, ['K00422.01', 'K05805.01'])
+        self.assertEqual(self.html.count('Lead.</td>'), 2)
+
+    def test_headline_numbers_match_results(self):
+        a = self.t['K00422.01']
+        self.assertIn(f"{round(a['fit']['amp_mas'] * 1000)} ± {round(a['fit']['sigma_mas'] * 1000)} microarcseconds", self.html)
+        self.assertIn(f"{a['mass_fit_mjup']:.0f} ± {a['detail']['mass_error_mjup']:.0f} Jupiter masses", self.html)
+        self.assertLess(a['fit']['p_chi2'], 0.01 / self.d['n_tested'])
+
+    def test_known_companions_recovered(self):
+        for name in ('K02677.01', 'K05833.01', 'K05850.01'):
+            self.assertTrue(self.t[name]['detected'] and self.t[name]['gaia_lists_motion'], name)
+
+    def test_every_candidate_is_on_the_page(self):
+        for name in self.t:
+            self.assertIn(name, self.html)
+
+    def test_no_claim_of_confirmation(self):
+        text = re.sub(r'<[^>]+>', ' ', self.html)
+        self.assertIn('Neither result is confirmed', text)
+        self.assertNotIn('we discovered', text.lower())
+
+
+if __name__ == '__main__':
+    unittest.main()

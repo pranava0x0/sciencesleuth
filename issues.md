@@ -174,3 +174,13 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Gaia DR4 wobble check of long-period Kepler giant candidates (22 Dec 2026)
+
+- New page `gaia-koi-wobble.html`: 126 candidates fitted at the known transit period and phase. Two leads not in Gaia's orbit tables: K00422.01 (108 ± 18 microarcseconds, about 0.12 solar masses) and K05805.01 (55 ± 13, borderline). Neither is confirmed; both need spectra.
+- The detection rule was changed after the first run (pooled wrong-period comparison replaced by the fit's chance value plus a per-star wrong-period test). The page says so.
+- Circular orbits and dark companions are assumed. Star masses come from the Kepler table and were not rechecked against Gaia luminosities; K00422.01's star looks brighter than a 0.99 solar-mass dwarf at its distance.
+- Kepler light curves were not examined for a secondary eclipse. No radial velocities were searched for in archives.
+- Literature check was web searches only. Prior work by others (all KOIs against Gaia's published orbits; the Boyajian's star astrometry test) is linked on the page.
+- The four mass limits below 13 Jupiter masses were not individually checked for a correct star match.
+- `scripts/test_gaia_koi_wobble.py` needs NumPy and SciPy and is skipped in the workflow; the page test runs there.
