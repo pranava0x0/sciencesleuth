@@ -91,6 +91,11 @@ def main():
         save(f'bins-{y}.json', soql(select='floor(amount/1000)*1000 as b,count(*) as n', where=f'fiscal_year={y} and amount>0 and amount<400000', group='b', order='b', limit='1000'))
         # every record from $150,000 to $250,000
         save(f'band-{y}.json', soql(select='fiscal_year,agency_name,vendor_name,amount,category', where=f'fiscal_year={y} and amount>=150000 and amount<=250000', order='amount,agency_name,vendor_name', limit='10000'))
+    for y in (2019, 2025):
+        # agency-vendor pairs with more than one row in the year
+        save(f'repeated-pairs-{y}.json', soql(select='agency_name,vendor_name,count(*) as n', where=f'fiscal_year={y}', group='agency_name,vendor_name', having='count(*)>1', limit='5000'))
+    for y in (2025, 2026):
+        save(f'placeholders-{y}.json', soql(select='fiscal_period,date,count(*) as n', where=f'fiscal_year={y}', group='fiscal_period,date', limit='1000'))
     agenda_scan()
     (OUT / 'manifest.json').write_text(json.dumps(dict(retrieved_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(), records=manifest), indent=1))
     print('files', len(manifest))
