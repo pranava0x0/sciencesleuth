@@ -62,6 +62,7 @@ OLD_T, NEW_T = 250_000, 350_000
 ROUND_CONTROLS = [200_000, 300_000, 400_000]
 PLACEBO = list(range(180_000, 440_001, 10_000))
 TYPES = ['A', 'B', 'C', 'D']
+KIND_LABEL = {'A': 'Orders under blanket purchase agreements (BPA calls)'}   # page wording; the data keep TYPE_LABEL
 TYPE_LABEL = {'A': 'BPA calls', 'B': 'Purchase orders', 'C': 'Delivery orders', 'D': 'Definitive contracts'}
 BANDS = [(150_000, 250_000), (250_000, 350_000), (350_000, 450_000)]
 DRAWS, SEED = 1000, 20261221
@@ -399,21 +400,25 @@ def x2(v):
 
 
 def chart(d, wide):
-    w, h = (720, 470) if wide else (420, 560)
-    left, right, top = (52, 18, 70) if wide else (46, 12, 92)
-    fs = 11 if wide else 15
-    gap, bottom = (34, 58) if wide else (48, 78)
+    # Mobile text is 15px in a 340px-wide drawing, so it renders at 12px or more on a 320px phone (280px of content).
+    w, h = (720, 490) if wide else (340, 610)
+    left, right, top = (52, 18, 92) if wide else (40, 10, 124)
+    fs = 13 if wide else 15
+    gap, bottom = (36, 60) if wide else (48, 96)
     ph = (h - top - bottom - gap) / 2
     bw = (w - left - right) / NB
     per = {p: [v / len(d['months'][p]) for v in d['bins'][p]] for p in ('before', 'after')}
-    mx = max(max(v) for v in per.values())
+    mx = max(max(v) for v in per.values()) * 1.15            # headroom for the bar labels
     step = 5 if mx <= 40 else 10 if mx <= 80 else 20 if mx <= 160 else 50
     top_tick = math.ceil(mx / step) * step
     under = {under_bin(OLD_T), under_bin(NEW_T)}
+    red, dark, grey, muted = '#a3472a', '#275441', '#7a9083', '#5b625d'
     out = []
-    labels = {'before': 'October 2023 – September 2025 (threshold $250,000)', 'after': 'October 2025 – August 2026 (threshold $350,000)'}
+    labels = {'before': 'October 2023 – September 2025 (limit $250,000)', 'after': 'October 2025 – August 2026 (limit $350,000)'}
     if not wide:
         labels = {'before': 'Oct 2023–Sep 2025: limit $250k', 'after': 'Oct 2025–Aug 2026: limit $350k'}
+    tags = ('limit in force', 'other limit') if wide else ('in force', 'other limit')
+    halo = 'stroke="#fafbf9" stroke-width="4" paint-order="stroke" stroke-linejoin="round"'
     for n, p in enumerate(('before', 'after')):
         y0 = top + n * (ph + gap)
         y = lambda v: y0 + ph * (1 - v / top_tick)
@@ -425,30 +430,41 @@ def chart(d, wide):
             if not v:
                 continue
             lo = LO + i * STEP
-            col = '#a3472a' if i == under_bin(thr) else '#275441' if i in under else '#9fb3a7'
+            col = red if i == under_bin(thr) else dark if i in under else grey
             out.append(f'<rect x="{left + i * bw + 0.3:.1f}" y="{y(v):.1f}" width="{max(bw - 0.6, 0.8):.1f}" height="{y(0) - y(v):.1f}" fill="{col}"><title>${lo:,}.01–${lo + STEP:,}: {d["bins"][p][i]:,} awards, {v:.1f} a month</title></rect>')
         for t in (OLD_T, NEW_T):
             lx = left + ((t - LO) / STEP) * bw
             dash = '' if t == thr else ' stroke-dasharray="3 3"'
-            out.append(f'<path d="M{lx:.1f} {y0}V{y0 + ph:.1f}" stroke="#a3472a"{dash}/>')
+            out.append(f'<path d="M{lx:.1f} {y0}V{y0 + ph:.1f}" stroke="{red}"{dash}/>')
+        for t in (OLD_T, NEW_T):   # name the two highlighted bars directly, so they do not depend on colour
+            i = under_bin(t)
+            cx = left + (i + 0.5) * bw
+            tag, col = (tags[0], red) if t == thr else (tags[1], dark)
+            out.append(f'<text x="{cx:.1f}" y="{y(per[p][i]) - 6:.1f}" font-size="{fs}" font-weight="bold" text-anchor="middle" fill="{col}" {halo}>{tag}</text>')
     yb = top + 2 * ph + gap
     ticks = range(LO, HI + 1, 50_000 if wide else 100_000)
     for t in ticks:
         lx = left + ((t - LO) / STEP) * bw
         anchor = 'start' if t == LO else 'end' if t == HI else 'middle'
         out.append(f'<text x="{lx:.1f}" y="{yb + fs + 5:.1f}" font-size="{fs}" text-anchor="{anchor}">${t // 1000}k</text>')
-    t1 = 'New federal contract awards by amount, per month' if wide else 'New federal awards per month'
-    t2 = 'Base awards in $2,500 ranges; red bar is the range just under the threshold in force' if wide else '$2,500 ranges. Red: just under the limit'
-    foot = 'Solid red line: threshold in force. Dashed: the other threshold. Amount: obligation on the first action.' if wide else 'Solid line: limit in force. Dashed: the other.'
+    if wide:
+        head = [('New federal contract awards by amount, per month', 18, 24, '#202822'),
+                ('Red bar: just under the limit in force. Dark bar: just under the other limit.', 13, 46, muted)]
+        foot = ['Solid line: limit in force. Dashed line: the other limit. Bars: $2,500 ranges of first-action obligations.']
+    else:
+        head = [('New federal awards per month', 18, 24, '#202822'), ('$2,500 ranges', 15, 46, muted),
+                ('Red bar: just under the limit in force.', 15, 70, muted), ('Dark bar: just under the other limit.', 15, 90, muted)]
+        foot = ['Solid line: limit in force.', 'Dashed line: the other limit.']
+    head_svg = ''.join(f'<text x="{left if wide else 8}" y="{yy}" font-size="{size}" fill="{col}">{text}</text>' for text, size, yy, col in head)
+    foot_svg = ''.join(f'<text x="{left if wide else 8}" y="{h - 8 - (len(foot) - 1 - k) * 20}" font-size="{fs}" fill="{muted}">{text}</text>' for k, text in enumerate(foot))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
-<title id="t">{t1}</title>
-<desc id="d">Two bar charts of new federal contract awards per month in $2,500 ranges from $150,000 to $450,000, before and after the simplified acquisition threshold rose from $250,000 to $350,000 on 1 October 2025.</desc>
+<title id="t">{head[0][0]}</title>
+<desc id="d">Two bar charts of new federal contract awards per month in $2,500 ranges from $150,000 to $450,000, before and after the simplified acquisition threshold rose from $250,000 to $350,000 on 1 October 2025. In each chart the range just under the limit in force is labelled and drawn in red, and the range just under the other limit is labelled and drawn in dark green.</desc>
 <rect width="{w}" height="{h}" fill="#fafbf9"/>
 <g font-family="Arial, sans-serif" fill="#202822">
-<text x="{left}" y="{24 if wide else 28}" font-size="{18 if wide else 21}">{t1}</text>
-<text x="{left}" y="{43 if wide else 52}" font-size="{12 if wide else 15}" fill="#5b625d">{t2}</text>
+{head_svg}
 {''.join(out)}
-<text x="{left}" y="{h - 8}" font-size="{fs}" fill="#5b625d">{foot}</text>
+{foot_svg}
 </g></svg>
 '''
 
@@ -506,7 +522,7 @@ def page(d):
                           f'{change(x["change"])}<br><span class="small">{ci(x["ci"]["change"])}</span>'])
     type_rows = []
     for t in d['types']:
-        type_rows.append([e(t['label']), f'{x2(t["before"]["250000"]["ratio"])} → {x2(t["after"]["250000"]["ratio"])}',
+        type_rows.append([e(KIND_LABEL.get(t['type'], t['label'])), f'{x2(t["before"]["250000"]["ratio"])} → {x2(t["after"]["250000"]["ratio"])}',
                           f'{x2(t["before"]["350000"]["ratio"])} → {x2(t["after"]["350000"]["ratio"])}', f'{n(t["before"]["awards"])} / {n(t["after"]["awards"])}'])
     placebo_rows = []
     pb = {x['amount']: x for x in d['placebo']['before']}
@@ -528,38 +544,48 @@ def page(d):
     assert new['after']['ratio'] > old['after']['ratio'] > others['after']
     assert mid[1]['share'] - mid[0]['share'] > 0.05
     assert all(abs(sp['after'][b]['share'] - sp['before'][b]['share']) < 0.02 for b in ('150000-250000', '350000-450000'))
+    assert ps['before']['median'] < 1.05 and ps['after']['median'] < 1.05        # "most multiples of $10,000 show no pile"
+    ctrl_lo = {p: min(c[p]['ratio'] for c in ctrl) for p in ('before', 'after')}
+    ctrl_hi = {p: max(c[p]['ratio'] for c in ctrl) for p in ('before', 'after')}
+    pl_max = (f"{x2(ps['before']['max'])} in both periods" if x2(ps['before']['max']) == x2(ps['after']['max'])
+              else f"{x2(ps['before']['max'])} before and {x2(ps['after']['max'])} after")
+    # kept above the first h3 so that phone folding (navigation.js) leaves it open
+    does_not_show = ('<p><strong>What this does not show.</strong> A pile just under a limit is what one expects when buyers size purchases to fit '
+                     'the simpler process, and when vendors price to a buyer’s ceiling. It does not show that any contract was split, kept under '
+                     'the limit to avoid competition, or improper. We did not look at individual awards, offices or vendors. Other rules changed at '
+                     'the same time, so the move cannot be credited to the threshold alone (see limits below).</p>')
     head = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="{desc}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
 <p class="category">Federal spending · New contract awards</p>
 '''.format(title=e(d['title']), desc=e(f'New federal contract awards just under the $250,000 limit fell from {x2(old["before"]["ratio"])} to {x2(old["after"]["ratio"])} the baseline after the limit rose to $350,000 on 1 October 2025; just under $350,000 they rose from {x2(new["before"]["ratio"])} to {x2(new["after"]["ratio"])}.'))
     body = f'''<h2>{e(d['title'])}</h2>
-<p>{verdict} Before the simplified acquisition threshold rose, {n(old['before']['under'])} new federal contract awards came in from $247,500.01 to $250,000 (October 2023 to September 2025), {x2(old['before']['ratio'])} the average of the $2,500 ranges below. In the {na} months after it rose to $350,000 on 1 October 2025, that range fell to {x2(old['after']['ratio'])} and the range just under $350,000 rose from {x2(new['before']['ratio'])} to {x2(new['after']['ratio'])}. At $200,000, $300,000 and $400,000, where no rule changed, the ratio moved by {change(cmin)} to {change(cmax)}. The old pile has not gone: {x2(old['after']['ratio'])} at $250,000 is still above every round amount without a rule.</p>
+<p>{verdict} Before the limit for simplified buying (the simplified acquisition threshold) rose, {n(old['before']['under'])} new federal contract awards fell between $247,500.01 and $250,000 (October 2023 to September 2025): {old['before']['ratio']:.2f} times the average for the $2,500 ranges a little lower. In the {na} months after it rose to $350,000 on 1 October 2025, that range fell to {x2(old['after']['ratio'])} and the range just under $350,000 rose from {x2(new['before']['ratio'])} to {x2(new['after']['ratio'])}. At $200,000, $300,000 and $400,000, where no rule changed, the ratio moved by {change(cmin)} to {change(cmax)}. The old pile has not gone: {x2(old['after']['ratio'])} at $250,000 is still above every round amount without a rule.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/federal-sat-mobile.svg"><img src="assets/federal-sat.svg" alt="Two bar charts of new federal contract awards per month in $2,500 ranges from $150,000 to $450,000. Before October 2025 the range just under $250,000 stands well above its neighbors. After, the range just under $350,000 stands out and the $250,000 spike is smaller."></picture><figcaption>Base awards (the first action on a contract or order), obligated amount, per month. <a href="data/federal-sat.json">Counts</a> from <a href="https://www.usaspending.gov/">USAspending</a>; the threshold change is in the <a href="{FR_URL}">Federal Register, 90 FR 41872</a>.</figcaption></figure>
-<p>The simplified acquisition threshold is the amount up to which federal buyers may use simplified procedures, with fewer steps and less paperwork than a full competition. A rule published on {long_date(rule['publication_date'])} (FAC 2025-06, FAR Case 2024-001) raised it from $250,000 to $350,000 in the Federal Acquisition Regulation, effective {long_date(rule['effective_on'])}, as part of the inflation adjustment required every five years by 41 U.S.C. 1908.</p>
-<p><strong>Earlier work.</strong> A pile of contracts just under this threshold is a published result. Rodrigo Carril’s <a href="{CARRIL_URL}">working paper</a> (Universitat Pompeu Fabra, January 2021) found it at $100,000 and saw it follow the threshold to $150,000 after fiscal year 2011, with a transition year that showed spikes at both. This page repeats that check on the 2025 change with public data; it is not a new finding.</p>
+<p>The simplified acquisition threshold is the amount up to which federal buyers may use simplified procedures, with fewer steps and less paperwork than a full competition. A rule published on {long_date(rule['publication_date'])} raised it from $250,000 to $350,000 in the Federal Acquisition Regulation, effective {long_date(rule['effective_on'])}, as part of the inflation adjustment required every five years by 41 U.S.C. 1908.</p>
+<p><strong>Reproduction, not a new finding.</strong> A pile of contracts just under this threshold is a published result. Rodrigo Carril’s <a href="{CARRIL_URL}">working paper</a> (Universitat Pompeu Fabra, January 2021) found it at $100,000 and saw it follow the threshold to $150,000 after fiscal year 2011, with a transition year that showed spikes at both. This page repeats that check on the 2025 change with public data.</p>
 {table(['Amount', 'Before', 'After', 'Change (95% interval)'], main_rows)}
-<p class="small">Times the baseline, with the number of new awards in the range in brackets. The range is the $2,500 just under or at the amount (for example $247,500.01 to $250,000). The baseline is the average of the eight $2,500 ranges from $25,000 to $5,000 below. Before: October 2023 to September 2025 ({nb} months). After: October 2025 to August 2026 ({na} months). Intervals: {d['design']['draws']:,} bootstrap draws of awarding sub-agency-months.</p>
+<p class="small">Times the baseline, with the number of new awards in the range in brackets. The range is the $2,500 just under or at the amount (for example $247,500.01 to $250,000). The baseline is the average of the eight $2,500 ranges from $25,000 to $5,000 below. Before: October 2023 to September 2025 ({nb} months). After: October 2025 to August 2026 ({na} months). 95% intervals: {d['design']['draws']:,} bootstrap draws (recomputing the ratio after resampling agency-by-month groups with replacement).</p>
+{does_not_show}
 <h3>Checks that could have shown no move</h3>
-<p><strong>Round amounts.</strong> Buyers like round numbers, so every multiple of $10,000 has some pile. Across the {ps['before']['n']} multiples of $10,000 from $180,000 to $440,000 other than the two thresholds, the ratio has a median of {x2(ps['before']['median'])} before and {x2(ps['after']['median'])} after, and a maximum of {x2(ps['before']['max'])} and {x2(ps['after']['max'])}. Before the change $350,000 looked like a round amount ({x2(new['before']['ratio'])}); after, it is above all of them (<a href="#placebo">every amount</a>).</p>
+<p><strong>Round amounts.</strong> Buyers like round numbers: $200,000, $300,000 and $400,000 run {x2(ctrl_lo['before'])} to {x2(ctrl_hi['before'])} before and {x2(ctrl_lo['after'])} to {x2(ctrl_hi['after'])} after, but most multiples of $10,000 show no pile (median {x2(ps['before']['median'])} before, {x2(ps['after']['median'])} after). Across the {ps['before']['n']} multiples of $10,000 from $180,000 to $440,000 other than the two thresholds, the maximum is {pl_max}. Before the change $350,000 looked like a round amount ({x2(new['before']['ratio'])}); after, it is above all of them (<a href="#placebo">see every amount</a>).</p>
 <p><strong>Exact amounts.</strong> {n(old['before']['exact'])} awards were exactly $250,000 before and {n(new['after']['exact'])} exactly $350,000 after. Leaving exact amounts out, the $250,000 range goes from {x2(old['before']['ratio_not_exact'])} to {x2(old['after']['ratio_not_exact'])} and the $350,000 range from {x2(new['before']['ratio_not_exact'])} to {x2(new['after']['ratio_not_exact'])}.</p>
 <p><strong>Recorded procedures.</strong> If buyers used the new room, awards from $250,000.01 to $350,000 should more often be recorded as simplified acquisitions. They were: {pct(mid[0]['share'])} before and {pct(mid[1]['share'])} after. Awards below $250,000 and above $350,000 changed little ({pct(sp['before']['150000-250000']['share'])} to {pct(sp['after']['150000-250000']['share'])}, and {pct(sp['before']['350000-450000']['share'])} to {pct(sp['after']['350000-450000']['share'])}).</p>
-<p><strong>The funding lapse.</strong> Federal appropriations lapsed from 1 October to 11 November 2025, and most agencies shut down most activities (<a href="{CRS_URL}">Congressional Research Service</a>). Leaving out October and November 2025, the after ratios are {x2(lapse['250000']['ratio'])} at $250,000 and {x2(lapse['350000']['ratio'])} at $350,000.</p>
+<p><strong>The government shutdown.</strong> The government shutdown (a lapse in funding) ran from 1 October to 11 November 2025, and most agencies shut down most activities (<a href="{CRS_URL}">Congressional Research Service</a>). Leaving out October and November 2025, the after ratios are {x2(lapse['250000']['ratio'])} at $250,000 and {x2(lapse['350000']['ratio'])} at $350,000.</p>
 <p><strong>Potential value.</strong> Using the base award’s value with all options instead of the obligated amount gives {x2(opt['before']['250000']['ratio'])} → {x2(opt['after']['250000']['ratio'])} at $250,000 and {x2(opt['before']['350000']['ratio'])} → {x2(opt['after']['350000']['ratio'])} at $350,000.</p>
-<p><strong>What this does not show.</strong> A pile just under a limit is what one expects when buyers size purchases to fit the simpler process, and when vendors price to a buyer’s ceiling. It does not show that any contract was split, kept under the limit to avoid competition, or improper. We did not look at individual awards, offices or vendors. Other rules changed at the same time, so the move cannot be credited to the threshold alone (see limits below).</p>
-<details><summary>By kind of award</summary>{table(['Kind', 'Just under $250,000', 'Just under $350,000', 'New awards, before / after'], type_rows)}<p class="small">Times the baseline, before → after. Purchase orders and definitive contracts are awarded directly; delivery orders and BPA calls are placed under an existing contract or blanket purchase agreement, where other ordering rules apply. Small counts make the definitive-contract and BPA rows noisy.</p></details>
+<details><summary>By kind of award</summary>{table(['Kind', 'Just under $250,000', 'Just under $350,000', 'New awards, before / after'], type_rows)}<p class="small">Times the baseline, before → after. Purchase orders and definitive contracts are awarded directly; delivery orders and BPA calls are placed under an existing contract or blanket purchase agreement (a standing arrangement to buy from a supplier), where other ordering rules apply. Small counts make the definitive-contract and BPA rows noisy.</p></details>
 <details id="placebo"><summary>Every multiple of $10,000 from $180,000 to $440,000</summary>{table(['Amount', 'Before', 'After'], placebo_rows)}<p class="small">The same ratio at each amount. Before the change $250,000 was the largest; after, $350,000 is the largest and $250,000 the second.</p></details>
 <details><summary>Exact round amounts</summary>{table(['Amount', 'Exactly, before', 'Exactly, after', 'Ratio without exact amounts'], exact_rows)}</details>
 <details><summary>Awards recorded as simplified acquisitions</summary>{table(['Amount', 'Before', 'After'], sol_rows)}<p class="small">Share of new awards whose solicitation procedure is coded SP1 (simplified acquisition). Orders under existing contracts usually carry other codes, which keeps every share well under half.</p></details>
-<details><summary>The rule and when it changed</summary><p>The final rule {e(rule['citation'])} (<a href="{FR_URL}">Federal Register document {e(rule['document_number'])}</a>), published {long_date(rule['publication_date'])}, states: “{e(q['change'])}” Its amended definition at FAR 2.101 reads “{e(q['definition'])}” followed by higher amounts for contingency operations and defense against attack, which this check does not separate. Effective date: {long_date(rule['effective_on'])}. The adjustment is required by 41 U.S.C. 1908; the threshold itself is defined at 41 U.S.C. 134 (not re-read for this page). The same rule raised the micro-purchase threshold from $10,000 to $15,000 and the ceiling for simplified procedures for certain commercial products and services from $7.5 million to $9 million.</p><p>The rule’s own estimate, from the Federal Procurement Data System, is that about 5,150 more contract actions a year (2 percent) would fall at or under the new threshold.</p></details>
+<details><summary>The rule and when it changed</summary><p>The final rule {e(rule['citation'])} (<a href="{FR_URL}">Federal Register document {e(rule['document_number'])}</a>; Federal Acquisition Circular {e(q['case'].removeprefix('FAC '))}), published {long_date(rule['publication_date'])}, states: “{e(q['change'])}” Its amended definition at FAR 2.101 reads “{e(q['definition'])}” followed by higher amounts for contingency operations and defense against attack, which this check does not separate. Effective date: {long_date(rule['effective_on'])}. The adjustment is required by 41 U.S.C. 1908; the threshold itself is defined at 41 U.S.C. 134 (not re-read for this page). The same rule raised the micro-purchase threshold from $10,000 to $15,000 and the ceiling for simplified procedures for certain commercial products and services from $7.5 million to $9 million.</p><p>The rule’s own estimate, from the Federal Procurement Data System, is that about 5,150 more contract actions a year (2 percent) would fall at or under the new threshold.</p></details>
 <details><summary>Method, limits and sources</summary><p>The design (amount ranges, baseline, periods, the test and the controls) was written into <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/federal_sat.py">the analysis script</a> before any count was computed.</p><ul>
 <li>Data: USAspending prime transaction downloads (<code>/api/v2/download/transactions/</code>, no key), one per calendar month from October 2023 to August 2026, contract types A to D, plus the four half-month checks below: {files} downloads and {n(pop['requests']['total'])} requests, each logged with its URL and body in the frozen inputs. Recipient fields were not requested.</li>
 <li>Narrowing: a full month holds about half a million contract transactions, mostly modifications. To keep the volume reasonable, each month was requested only for awards whose current total obligation is $50,000 to $20 million, the award-total filter the API offers. An award whose total later grew past $20 million or fell under $50,000 is missing. For March 2024 and March 2026 we also downloaded every transaction: the filter kept {pct(fc['2024-03']['share'])} and {pct(fc['2026-03']['share'])} of base awards from $150,000.01 to $450,000, {fc['2024-03']['under_old'][1]} of {fc['2024-03']['under_old'][0]} and {fc['2026-03']['under_old'][1]} of {fc['2026-03']['under_old'][0]} just under $250,000, and {fc['2024-03']['under_new'][1]} of {fc['2024-03']['under_new'][0]} and {fc['2026-03']['under_new'][1]} of {fc['2026-03']['under_new'][0]} just under $350,000.</li>
-<li>Unit: new awards only, the transaction with modification number 0. Award types: BPA calls (A), purchase orders (B), delivery orders (C), definitive contracts (D). Amount: the obligation on that first action, in $2,500 ranges that include their upper edge, from $150,000.01 to $450,000. {n(d['awards']['before'])} awards before and {n(d['awards']['after'])} after fall in that span.</li>
+<li>Unit: new awards only, the transaction with modification number 0. Award types: orders under blanket purchase agreements (BPA calls, A), purchase orders (B), delivery orders (C), definitive contracts (D). Amount: the obligation on that first action, in $2,500 ranges that include their upper edge, from $150,000.01 to $450,000. {n(d['awards']['before'])} awards before and {n(d['awards']['after'])} after fall in that span.</li>
 <li>Test: the change in times-the-baseline at $350,000 and at $250,000. The pile counts as moved only if the first rises and the second falls with 95% intervals that exclude zero, and the rise at $350,000 is larger than the change at $200,000, $300,000 and $400,000. {'All three held.' if mv['all'] else 'Not all three held.'}</li>
-<li>Intervals resample awarding sub-agency-months (for example, one military department in one month) with replacement, separately in each period: {n(d['clusters']['before'])} before and {n(d['clusters']['after'])} after, {d['design']['draws']:,} draws, seed {d['design']['seed']}.</li>
+<li>Intervals resample agency-by-month groups (all new awards from one awarding sub-agency, for example one military department, in one month) with replacement, separately in each period: {n(d['clusters']['before'])} before and {n(d['clusters']['after'])} after, {d['design']['draws']:,} draws, seed {d['design']['seed']}.</li>
 <li>Periods: the after period stops at August 2026 because Defense Department awards are published about 90 days after they are made. Eleven months is short; Carril found that fiscal year 2011, the first under the $150,000 threshold, was a transition year.</li>
-<li>Other changes in the same window: the 2025 funding lapse; the micro-purchase and commercial-procedure changes in the same rule; and the rewrite of the Federal Acquisition Regulation under Executive Order 14275, which agencies adopted by class deviation at different dates (the <a href="{RFO_DOD}">Defense Department’s Part 13 deviation</a> took effect on 1 February 2026; <a href="{RFO_PAGE}">model text</a>). We did not test whether those changes affect awards near $250,000 or $350,000.</li>
+<li>Other changes in the same window: the 2025 government shutdown; the micro-purchase and commercial-procedure changes in the same rule; and the rewrite of the Federal Acquisition Regulation under Executive Order 14275, which agencies adopted by class deviation at different dates (the <a href="{RFO_DOD}">Defense Department’s Part 13 deviation</a> took effect on 1 February 2026; <a href="{RFO_PAGE}">model text</a>). We did not test whether those changes affect awards near $250,000 or $350,000.</li>
 <li>Agencies can apply higher thresholds for contingency operations; those awards are counted with the rest. USAspending data are agency reports and change as agencies correct them; the counts describe the downloads of {long_date(d['retrieved'])}.</li>
 </ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.</p><p><a href="data/federal-sat.json">Results file</a> · <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/federal-sat">Frozen inputs</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/federal_sat.py">Reproduction code</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/federal_sat_fetch.py">Download code</a></p></details>
 <p><a href="./">← All investigations</a></p>

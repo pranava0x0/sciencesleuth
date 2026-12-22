@@ -135,7 +135,9 @@ class SavedData(unittest.TestCase):
         self.assertIn('<p class="category">Federal spending · New contract awards</p>', h)
         self.assertEqual(h.count('<h2>'), 1)
         self.assertIn(f"<h2>{self.d['title']}</h2>", h)
-        self.assertTrue(h.index('<figure>') < h.index('<strong>What this does not show.</strong>'))
+        self.assertTrue(h.index('<figure>') < h.index('<strong>What this does not show.</strong>') < h.index('<h3>'))   # phones fold from the first h3
+        self.assertNotIn('every multiple of $10,000 has some pile', h)
+        self.assertIn('<strong>Reproduction, not a new finding.</strong>', h)
         self.assertIn('<summary>Method, limits and sources</summary>', h)
         for bad in ('fraud', 'illegal', 'kickback', 'splitting was'):
             self.assertNotIn(bad, h.lower())
@@ -149,9 +151,17 @@ class SavedData(unittest.TestCase):
         self.assertIn('href="federal-sat.html"', index[index.index('<!-- directory:start -->'):])
 
     def test_charts_exist(self):
-        for name, size in (('federal-sat.svg', (720, 470)), ('federal-sat-mobile.svg', (420, 560))):
+        for name, size in (('federal-sat.svg', (720, 490)), ('federal-sat-mobile.svg', (340, 610))):
             s = (ROOT / 'docs/assets' / name).read_text()
             self.assertIn(f'width="{size[0]}" height="{size[1]}"', s)
+            self.assertIn('>other limit</text>', s)            # the two threshold bars are labelled, not told apart by colour alone
+            self.assertNotIn('#9fb3a7', s)                      # grey bars below 3:1 against the background
+
+    def test_mobile_chart_text_readable_at_320px(self):
+        s = (ROOT / 'docs/assets/federal-sat-mobile.svg').read_text()
+        scale = 280 / 340                                       # 320px phone, 20px page padding each side
+        for size in re.findall(r'font-size="(\d+)"', s):
+            self.assertGreaterEqual(int(size) * scale, 12)
 
     def test_rebuild_is_stable(self):
         files = [ROOT / 'docs/data/federal-sat.json', ROOT / 'docs/federal-sat.html', ROOT / 'docs/assets/federal-sat.svg', ROOT / 'docs/assets/federal-sat-mobile.svg']
