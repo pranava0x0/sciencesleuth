@@ -64,3 +64,16 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 - [ ] Obtain the hardware invoices, receiving reports, signed BPA-PS-26-0029 and C14711-V2 agreement; determine whether each order covers a separate authorized requirement.
 - [ ] Establish a new planet through independent observations and false-positive checks. Catalog absence and a periodogram maximum do not meet this requirement.
 - [ ] Recover previously unread document content from a suitable scan; the existing shred benchmark tests do not accomplish that.
+
+## Expanded original searches
+- [x] Execute a bounded 500-light-curve target across TESS sectors 106/107, excluding community candidates, with SAP/PDC and repeat-sector follow-up of qualifying signals. Save actual coverage separately from requested limits.
+- [x] Extend linked-order search to FY2022–2026 and inspect vouchers and source agreements for additional suppliers.
+
+- [ ] Four TESS signals stay undecided (TIC 24623618, 121711742, 2761733, 102031398): period uncertainty and shape. TIC 24623623 is light from its neighbor and TIC 120977099 is a listed rotating variable. No new planet is established.
+- [ ] Obtain Cardozo and OSSE invoices and receiving reports to distinguish separate purchases from duplication; voucher identity alone cannot settle this.
+
+## Fresh-search follow-up
+- [x] Search 500 previously unsearched eligible stars in sectors 104/105, apply the early variability gate, and test the strongest survivors. Combined coverage is 989 distinct stars; see data/research/fresh-star-results.md.
+- [x] Check where the TIC 17632938 dips come from: about 24 arcseconds away, not that star. TIC 160991022 is a known active binary nearby, and TIC 123269198 failed the raw-flux and repeat-sector checks. No planet candidate remains.
+- [ ] Optional: name the faint star that dims every 0.7274 days near RA 264.609, Dec −43.651.
+- [ ] Establish private source storage before re-enabling document-capture CI. Do not upload unreviewed documents, OCR, contact-bearing images or catalog responses to public artifacts or logs.

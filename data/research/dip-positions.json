@@ -1,0 +1,228 @@
+{
+ "method": "Per-event difference images from TESS target-pixel files, fitted with one round spot. Scatter comes from redrawing events. scripts/dip_position.py",
+ "caveat": "One pixel is about 21 arcseconds. The spot shape is not the exact TESS star shape, and offsets under about half a pixel are not meaningful. A dip on a star does not make it a planet.",
+ "results": [
+  {
+   "tic": "17632938",
+   "sector": 104,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0104/0000/0000/1763/2938/tess2026137223500-s0104-0000000017632938-0306-s_tp.fits",
+   "input_sha256": "46301ad1bd849cd172123bd095c86fe8e585c66c53af94d8e2bdb4af9b752354",
+   "events_used": 30,
+   "star_pixel": [
+    5.65,
+    4.9
+   ],
+   "star_image_pixel": [
+    5.69,
+    4.86
+   ],
+   "dip_pixel": [
+    5.98,
+    6.0
+   ],
+   "dip_pixel_scatter": [
+    0.04,
+    0.03
+   ],
+   "offset_pixels": 1.15,
+   "offset_arcsec": 24.1,
+   "dip_ra_dec": [
+    264.609,
+    -43.6505
+   ],
+   "peak_score": 19.2,
+   "dimming_percent_at_dip_pixel": 1.35,
+   "dimming_percent_at_star_pixel": 0.11,
+   "verdict": "not from this star"
+  },
+  {
+   "tic": "123269198",
+   "sector": 104,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0104/0000/0001/2326/9198/tess2026137223500-s0104-0000000123269198-0306-s_tp.fits",
+   "input_sha256": "aa2a0c3c7cf3ad11781577c0f6012780ef571323e1bbd460392532dd77dbb920",
+   "events_used": 2,
+   "verdict": "too few complete events"
+  },
+  {
+   "tic": "102031398",
+   "sector": 106,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0106/0000/0001/0203/1398/tess2026192185000-s0106-0000000102031398-0308-s_tp.fits",
+   "input_sha256": "81f958cace2045526ae90217d23eafa50968e06545dae13472e19f130fe458bc",
+   "events_used": 6,
+   "star_pixel": [
+    4.34,
+    4.21
+   ],
+   "star_image_pixel": [
+    4.32,
+    4.14
+   ],
+   "dip_pixel": [
+    6.65,
+    7.34
+   ],
+   "dip_pixel_scatter": [
+    0.36,
+    0.06
+   ],
+   "offset_pixels": 3.89,
+   "offset_arcsec": 81.6,
+   "dip_ra_dec": [
+    16.0032,
+    -43.2882
+   ],
+   "peak_score": 4.0,
+   "dimming_percent_at_dip_pixel": 0.29,
+   "dimming_percent_at_star_pixel": 0.04,
+   "verdict": "too weak to place"
+  },
+  {
+   "tic": "120977099",
+   "sector": 106,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0106/0000/0001/2097/7099/tess2026192185000-s0106-0000000120977099-0308-s_tp.fits",
+   "input_sha256": "b037aaab4d031b2a9ebfc53485c8d67040e2f08a7baa2b432d6f88127b642640",
+   "events_used": 4,
+   "verdict": "too few complete events"
+  },
+  {
+   "tic": "121711742",
+   "sector": 106,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0106/0000/0001/2171/1742/tess2026192185000-s0106-0000000121711742-0308-s_tp.fits",
+   "input_sha256": "b2d891ad4ef6957264db0918ecf5e38038f39bbf1d4260f8a1d2ec27f66f0cf7",
+   "events_used": 3,
+   "verdict": "too few complete events"
+  },
+  {
+   "tic": "24623618",
+   "sector": 107,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/2462/3618/tess2026221103959-s0107-0000000024623618-0309-s_tp.fits",
+   "input_sha256": "1dbd3009f9c250dfd411c19be0dd128378bf1a4d901fc7bec7d254fed268c163",
+   "events_used": 6,
+   "star_pixel": [
+    4.31,
+    4.93
+   ],
+   "star_image_pixel": [
+    4.29,
+    4.89
+   ],
+   "dip_pixel": [
+    4.3,
+    4.86
+   ],
+   "dip_pixel_scatter": [
+    0.08,
+    0.08
+   ],
+   "offset_pixels": 0.07,
+   "offset_arcsec": 1.5,
+   "dip_ra_dec": [
+    84.1408,
+    -31.6362
+   ],
+   "peak_score": 7.6,
+   "dimming_percent_at_dip_pixel": 0.09,
+   "dimming_percent_at_star_pixel": 0.12,
+   "verdict": "consistent with this star"
+  },
+  {
+   "tic": "24623623",
+   "sector": 107,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/2462/3623/tess2026221103959-s0107-0000000024623623-0309-s_tp.fits",
+   "input_sha256": "d1db757f9731c6612bc115ffd8b852df3f555a20b69ccc30142125137247998d",
+   "events_used": 6,
+   "star_pixel": [
+    4.61,
+    4.1
+   ],
+   "star_image_pixel": [
+    5.28,
+    3.9
+   ],
+   "dip_pixel": [
+    5.21,
+    4.03
+   ],
+   "dip_pixel_scatter": [
+    0.06,
+    0.05
+   ],
+   "offset_pixels": 0.61,
+   "offset_arcsec": 12.9,
+   "dip_ra_dec": [
+    84.1417,
+    -31.6354
+   ],
+   "peak_score": 6.8,
+   "dimming_percent_at_dip_pixel": 0.13,
+   "dimming_percent_at_star_pixel": 0.1,
+   "verdict": "not from this star"
+  },
+  {
+   "tic": "2761733",
+   "sector": 107,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/0276/1733/tess2026221103959-s0107-0000000002761733-0309-s_tp.fits",
+   "input_sha256": "63614538f3622ea03487d50ac5e8495b1672894aab78c4ac5acd9d382da91899",
+   "events_used": 25,
+   "star_pixel": [
+    5.21,
+    5.18
+   ],
+   "star_image_pixel": [
+    5.32,
+    5.23
+   ],
+   "dip_pixel": [
+    5.28,
+    4.91
+   ],
+   "dip_pixel_scatter": [
+    0.07,
+    0.06
+   ],
+   "offset_pixels": 0.27,
+   "offset_arcsec": 5.7,
+   "dip_ra_dec": [
+    356.6531,
+    -13.4679
+   ],
+   "peak_score": 8.4,
+   "dimming_percent_at_dip_pixel": 0.07,
+   "dimming_percent_at_star_pixel": 0.06,
+   "verdict": "consistent with this star"
+  },
+  {
+   "tic": "160991022",
+   "sector": 104,
+   "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0104/0000/0001/6099/1022/tess2026137223500-s0104-0000000160991022-0306-s_tp.fits",
+   "input_sha256": "d3313ebdf13a11fe73f31c272ef1b7ebb49002fa01f92dca98ea8ec590064f3a",
+   "events_used": 13,
+   "star_pixel": [
+    4.67,
+    4.65
+   ],
+   "star_image_pixel": [
+    4.7,
+    4.66
+   ],
+   "dip_pixel": [
+    5.15,
+    2.83
+   ],
+   "dip_pixel_scatter": [
+    0.02,
+    0.01
+   ],
+   "offset_pixels": 1.88,
+   "offset_arcsec": 39.5,
+   "dip_ra_dec": [
+    276.1952,
+    -49.2619
+   ],
+   "peak_score": 9.2,
+   "dimming_percent_at_dip_pixel": 3.08,
+   "dimming_percent_at_star_pixel": -0.0,
+   "verdict": "not from this star"
+  }
+ ]
+}

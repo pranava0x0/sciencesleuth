@@ -12,11 +12,17 @@ jobs:
   search:
     if: "!contains(github.event.head_commit.message, '[no research rerun]')"
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        domain: [planet, spending]
+        include:
+          - domain: planet
+            sector: 105
+          - domain: planet
+            sector: 104
+          - domain: spending
+            sector: 0
     steps:
       - name: Check out exact commit
         env:
@@ -34,11 +40,30 @@ jobs:
           sudo apt-get install -y -qq python3-numpy python3-scipy python3-astropy
       - name: Run bounded original search
         if: matrix.domain == 'planet' || !contains(github.event.head_commit.message, '[planet only]')
+        env:
+          TESS_SECTOR: ${{ matrix.sector }}
         run: /usr/bin/python3 scripts/novel_search.py ${{ matrix.domain }}
+      - name: Cover contact details in the saved order records
+        if: always() && matrix.domain == 'spending' && !contains(github.event.head_commit.message, '[planet only]')
+        run: python3 scripts/contact_privacy_audit.py --cover data/raw/new/novel-search
       - name: Preserve original inputs and search results
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: novel-search-${{ matrix.domain }}
-          path: data/raw/new/novel-search
+          name: novel-search-${{ matrix.domain }}-${{ matrix.sector }}
+          path: |
+            data/raw/new/novel-search/**/tess/*.fits
+            data/raw/new/novel-search/**/followup/**/*.fits
+            data/raw/new/novel-search/**/planet-search.json
+            data/raw/new/novel-search/**/variability-triage.json
+            data/raw/new/novel-search/**/planet-vetting-*.json
+            data/raw/new/novel-search/**/shortlist.json
+            data/raw/new/novel-search/**/spending-search.json
+            data/raw/new/novel-search/**/covered/*.json
+            data/raw/new/novel-search/**/sector-list.xml
+            data/raw/new/novel-search/**/sector-files-*.xml
+            data/raw/new/novel-search/**/toi.json
+            data/raw/new/novel-search/**/confirmed.json
+            data/raw/new/novel-search/**/community-ids.json
+            data/raw/new/novel-search/**/manifest.json
           retention-days: 90

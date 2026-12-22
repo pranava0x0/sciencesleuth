@@ -10,6 +10,9 @@ permissions:
   contents: read
 jobs:
   sources:
+    # Raw documents/catalogs can contain staff or observer contact details.
+    # Run locally with private storage until a curated export is implemented.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

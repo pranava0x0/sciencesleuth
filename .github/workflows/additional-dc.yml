@@ -1,0 +1,39 @@
+name: Additional DC source checks
+on:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths:
+      - scripts/additional_dc_sources.py
+      - .github/workflows/additional-dc.yml
+permissions:
+  contents: read
+jobs:
+  sources:
+    # Raw documents/catalogs can contain staff or observer contact details.
+    # Run locally with private storage until a curated export is implemented.
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out exact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install document extraction tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr
+      - name: Capture hardware contracts and payment records
+        run: python3 scripts/additional_dc_sources.py
+      - name: Archive originals and derivatives
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: additional-dc-sources
+          path: source-audit
+          retention-days: 90

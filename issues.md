@@ -241,6 +241,26 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Contingency-operation thresholds are not separated. 41 U.S.C. 134 was not re-read; the change, date and citation were read from the Federal Register XML (90 FR 41872).
 - Local checks: `python3 -m compileall` fails on `scripts/dc_card_limits.py` under the Xcode Python 3.9 (backslash in an f-string); it passes under Python 3.12, as in CI. `scripts/check_home.mjs` fails its keyboard-focus outline check with the local Chrome for Testing build on `origin/main` as well; all other home-page checks pass with 16 cards.
 
+## Expanded planet-search review
+- Automatic follow-up reimported the CLI module, splitting manifests between timestamped directories. The CLI now registers its active module before importing follow-up code. Existing artifacts retained both directories.
+- Arbitrary targets inherited a fixed comparison-sector list. Follow-up now inventories every sector from 1 to 107 and processes up to four newest available comparison sectors, recording the complete bounded inventory. Target-specific progress filenames prevent overwrites.
+- Verification: the expanded search and broader follow-up both executed successfully; standard-library and browser regression checks passed at the code commit.
+
+## TIC 120977099 deeper-check review
+- Shuffled samples initially retained destination errors instead of their original uncertainties, and surrogate searches used a different BLS oversampling default. Both are fixed: paired flux/error permutation and explicit oversample=5 throughout. Identity-shuffle and unequal-uncertainty fixtures run before the corrected null. The earlier run's null statistics are superseded.
+
+## Contact details in evidence exports — fixed in draft PR20
+- The text privacy check omitted emails, and raw source mirrors, images and CI exports bypassed it. Covered the contact details inside the EPA and DC contract documents and the contract image, and kept every document as supporting evidence. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
+- Privacy checks now fail on detected contacts, unreviewed downloadable documents or unreadable images. Committed pages are checked before generators run. Tests cover encoded emails, mailto links, unchanged clean inputs, contact-bearing inputs and OCR failures. The current audit found no contacts in text or 55 site images. The Git history was rewritten on 22 December 2026 to use the covered copies throughout. Checked documents are listed by hash in data/evidence/reviewed-documents.json.
+
+## Fresh-survivor position never read — fixed
+- The pixel check reported its strongest pixel 1.15 pixels from TIC 17632938 but left the source "unresolved" and called it the strongest lead. Fitting the position puts the dips on another star. `scripts/dip_position.py` now places every dip with five or more complete events, with a synthetic two-star test. Any future survivor needs this check before it is called a lead.
+- The one-off workflow that deleted public Actions outputs, and its script, are removed so they cannot run again.
+
+## Fresh-survivor pixel uncertainty — fixed
+- Missing events differed by pixel, but the original SEM used the global event count. This could overstate a sparsely observed pixel's significance. The correction uses per-pixel finite counts, excludes fewer than three events from peak selection and preserves missing values as null.
+- The unequal-coverage fixture and live pixel rerun passed. The result remains a descriptive difference-image diagnostic, not a calibrated source localization or planet validation.
+
 ## Airport thermometers and the 2020 flight collapse (22 Dec 2026)
 
 - Negative result. 56 hub airports against 495 nearby stations, hourly, 2015–2024: April–December 2020 ran −0.01°C against the usual difference (ordinary years −0.10 to +0.05). None of the ten planned comparisons passes two standard deviations.

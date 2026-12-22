@@ -13,6 +13,12 @@ class Rules(unittest.TestCase):
         self.assertEqual(sp.scrub('lease at 2201 Example Place, SE for ten years'), 'lease at [address not shown] for ten years')
         self.assertEqual(sp.scrub('at 12 New Example Avenue NW.'), 'at [address not shown].')
 
+    def test_staff_email_and_mailto_are_removed(self):
+        for value in ('person@example.gov', 'person&#64;example.gov', 'person%40example.gov'):
+            self.assertNotIn('example.gov', sp.scrub(value))
+        text = sp.scrub('<a href="mailto:person@example.gov?subject=Test">person@example.gov</a>')
+        self.assertNotIn('mailto:', text)
+        self.assertNotIn('example.gov', text)
     def test_years_numbers_and_names_are_kept(self):
         for text in ('In 2017 Superior Court ruled', 'contract CW103879 for $992,874.51', 'KIC 7300182', '2022-04-19', 'Jane Roe Consulting', 'D.C. Code 1-204.51'):
             self.assertEqual(sp.scrub(text), text)

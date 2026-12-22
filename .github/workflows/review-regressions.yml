@@ -19,6 +19,8 @@ jobs:
           git remote add origin "https://github.com/${REPOSITORY}.git"
           git fetch --depth=1 origin "$EVENT_SHA"
           git checkout --detach FETCH_HEAD
+      - name: Check committed pages before generation
+        run: python3 scripts/site_privacy.py --check
       - name: Build school and supplier follow-up worksheets
         run: |
           python3 scripts/dc_methods_page.py
@@ -54,7 +56,7 @@ jobs:
           result=0
           for test in scripts/test*.py; do
             case "$test" in
-              scripts/test_cases.py|scripts/test_kepler.py|scripts/test_roman.py|scripts/test_gaia_koi_wobble.py)
+              scripts/test_cases.py|scripts/test_kepler.py|scripts/test_roman.py|scripts/test_gaia_koi_wobble.py|scripts/test_dip_position.py)
                 echo "Not run here: $test requires the separate scientific Python environment."
                 continue
                 ;;
@@ -62,6 +64,11 @@ jobs:
             python3 "$test" || result=1
           done
           exit "$result"
+      - name: Test the dip-position check with scientific Python
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-numpy python3-scipy
+          /usr/bin/python3 scripts/test_dip_position.py
       - name: Check compiled Python
         run: python3 -m compileall -q scripts
 

@@ -41,11 +41,18 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 
 
 ## New hardware and planet searches
-- Hardware sources: permanent originals, native text and OCR are under data/evidence/dc-hardware-orders/. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
+- Hardware source provenance is under data/evidence/dc-hardware-orders/. Copies of the contract PDFs, native text and OCR are published with staff contact details covered; the portal holds the originals. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
 - Both the full C14711-V2 reference and base C14711 are searched. The historical CW110259 competitive award is counterevidence against inferring the procurement route from the amount alone.
 - TESS: two MAST inventory approaches timed out. The official public AWS mirror works. Normal science sector 107 is identified by DRN 145; the numerically larger sector 1751 is a short comet observation and is unsuitable for the chosen baseline criterion.
-- The bounded Sector 107 search inspected 120 uncatalogued target files from the first 1,000 object keys and searched 29 eligible light curves. This selection is not a complete sky or sector sample. Frozen output: data/research/planet-search-107.json; original FITS are in the associated Actions artifact.
+- The bounded Sector 107 search inspected 120 uncatalogued target files from the first 1,000 object keys and searched 29 eligible light curves. This selection is not a complete sky or sector sample. Frozen output: data/research/planet-search-107.json; source URLs and input hashes identify the original FITS; superseded broad artifacts were removed because they bundled unreviewed catalog contact data.
 - A TOI/confirmed-table exclusion does not cover community candidates, eclipsing binaries, papers or unpublished work. No worldwide novelty assertion is supported by those exclusions.
 
 - Follow-up of TIC 11637334 used PDC and SAP flux, three detrending windows, local event baselines and original sectors 3, 30, 97 and 107. The fixed ephemeris did not repeat consistently; an inverted full search was stronger. Results are in docs/data/planet-vetting-11637334.json. Period uncertainty limits interpretation of old-sector non-detections; this is not a planet candidate or a definitive astrophysical classification.
 
+
+## Fresh targets and invoice exhibits
+- Completed 500 additional distinct stars in sectors 104/105; combined frozen samples contain 989 distinct TICs. Results: data/research/fresh-star-results.md. The TIC 17632938 dips come from a different star about 24 arcseconds away, so no planet candidate remains. Dip positions: data/research/dip-positions.json, from scripts/dip_position.py.
+- The DGS 2026 attachment bundle contains 83 embedded files. Inspection covered procurement/protest attachments 26–27 and vendor evaluations 53–73. No invoice/receiving-report pair was identified in those selected files; seven pages in attachment 26 remain unresolved. Do not treat the rest of the bundle as searched.
+- EOM and BOE 2026 bundles had no invoice-screen hits in readable text, but two EOM and eleven BOE pages remain unresolved after OCR. Original URLs, hashes and coverage: data/research/dc-invoice-search-2026-12-22.json.
+- The Contract Appeals Board interface returned zero for both targeted searches and broad controls (invoice, contract). This interface is not a verified negative source; retry only after establishing a working control.
+- Public source exports must contain curated claims or scientific measurements, not raw staff or observer contacts. Source-capture CI jobs remain paused until a private archive/export path exists. Raw text must not be emitted to public logs.
