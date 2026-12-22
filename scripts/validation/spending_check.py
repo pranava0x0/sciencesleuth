@@ -253,8 +253,10 @@ def _by(rows, key):
 
 # ------------------------------------------------------------------ DC contract list and payments
 def num(s):
-    m = re.search(r'-?\d[\d,]*\.?\d*|-?\.\d+', str(s or '').replace('$', '').replace(' ', ''))
-    return float(m[0].replace(',', '')) if m else 0.0
+    s = str(s or '').replace('$', '').replace(' ', '').replace(',', '')
+    m = re.search(r'-?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?', s, re.I)
+    v = float(m[0]) if m else 0.0
+    return -v if s.startswith('(') and s.endswith(')') else v  # accounting style: (9,999.99) is negative
 
 
 def usdate(s):
@@ -320,7 +322,8 @@ def part_wa(raw, out):
     def day(s):
         for f in ('%m/%d/%Y', '%Y-%m-%d'):
             try:
-                return dt.datetime.strptime((s or '')[:10], f).date()
+                d = dt.datetime.strptime((s or '')[:10], f).date()
+                return d if d.year >= 1990 else None  # 1899 and the like are placeholders
             except ValueError:
                 pass
     P, big, exact_all = [], C(), C()
