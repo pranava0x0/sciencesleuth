@@ -491,7 +491,11 @@ def main():
 
         w = welch(a, st.get('model'))
         pp = parse_p(a.get('pValue'))
-        if w and pp and 0 <= pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')):
+        if w and pp and 0 <= pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')) and maybe_cluster(a, st):
+            # A cluster or site-level analysis has fewer independent units than participants, so a posted
+            # p-value far from the participant-level one is expected. Counted, not tested.
+            t_counts['set aside: possible cluster design'] += 1
+        elif w and pp and 0 <= pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')):
             comp, pv = pp
             t_counts['recomputed'] += 1
             lo, hi = min(w['welch'], w['pooled']), max(w['welch'], w['pooled'])

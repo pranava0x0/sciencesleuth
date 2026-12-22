@@ -83,6 +83,10 @@ def main():
     arms = dict(oparam='MEAN', odisp='Standard Deviation', meas=[dict(v='5', sd='2', n='30'), dict(v='5.2', sd='2', n='30')])
     assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided')) is not None
     assert t.welch(dict(arms, statisticalMethod='One-sample t-test (within group)')) is None
+    # A site-level or cluster analysis is recognised, and the main loop sets its t-test aside before recomputing.
+    assert t.maybe_cluster(dict(arms, otitle='Site-level Outcomes'), {'title': ''}) and not t.maybe_cluster(dict(arms, otitle='Pain score'), {'title': ''})
+    src = Path(t.__file__).read_text()
+    assert src.index("t_counts['set aside: possible cluster design'] += 1") < src.index("t_counts['recomputed'] += 1")
     # A crossover study has the same people in both arms, so its t-test is not recomputed as independent samples.
     assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided'), 'CROSSOVER') is None
     assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided'), None) is None
