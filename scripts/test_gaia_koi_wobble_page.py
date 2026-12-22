@@ -38,8 +38,14 @@ class WobblePage(unittest.TestCase):
 
     def test_headline_numbers_match_results(self):
         a = self.t['K00422.01']
+        ts = a['transit_shape']
         self.assertIn(f"{round(a['fit']['amp_mas'] * 1000)} ± {round(a['fit']['sigma_mas'] * 1000)} microarcseconds", self.html)
-        self.assertIn(f"{a['mass_fit_mjup']:.0f} ± {a['detail']['mass_error_mjup']:.0f} Jupiter masses", self.html)
+        self.assertIn(f"{round(ts['size_mas'] * 1000)} ± {round(ts['sigma_mas'] * 1000)} microarcseconds", self.html)
+        self.assertIn(f"about {ts['mass_msun']:.1f} times the Sun’s mass ({ts['mass_range_msun'][0]:.2f} to {ts['mass_range_msun'][1]:.2f})", self.html)
+        self.assertNotIn('0.12 times the Sun', self.html)
+        self.assertEqual(ts['kepler_transits_observed'], 2)
+        self.assertGreater(ts['eccentricity'], 0.7)
+        self.assertLess(ts['p_value'], a['fit']['p_value'])       # the shape the transit requires fits Gaia better than a circle
         self.assertLess(a['fit']['p_value'], 0.01 / (2 * self.d['n_tested']))
 
     def test_known_companions_recovered(self):

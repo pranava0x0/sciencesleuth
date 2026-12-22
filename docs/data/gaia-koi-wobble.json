@@ -1447,6 +1447,42 @@
      ]
     ],
     "n_points_used": 55
+   },
+   "transit_shape": {
+    "eccentricity": 0.7448,
+    "S": 46.24,
+    "p_value": 1.509e-08,
+    "size_mas": 0.1765,
+    "sigma_mas": 0.02559,
+    "jitter_mas": 0.02764,
+    "mass_msun": 0.2155,
+    "rv_semi_amplitude_kms": 6.055,
+    "star_radius": 1.54,
+    "star_mass": 1.13,
+    "density_circular_solar": 5.532,
+    "density_star_solar": 0.3094,
+    "eccentricity_range": [
+     0.736,
+     0.7725
+    ],
+    "mass_range_msun": [
+     0.165,
+     0.2828
+    ],
+    "rv_range_kms": [
+     5.029,
+     7.653
+    ],
+    "companion_radius_rsun": 0.1937,
+    "companion_radius_range_rsun": [
+     0.1824,
+     0.2138
+    ],
+    "kepler_transits_observed": 2,
+    "next_transits_utc": [
+     "2027-05-30",
+     "2029-08-16"
+    ]
    }
   },
   {

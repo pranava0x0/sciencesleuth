@@ -17,6 +17,7 @@ Needs NumPy and SciPy (requirements-kepler.txt). Reads data/evidence/gaia-koi-wo
 A mass limit here assumes the transit ephemeris is right, the companion is dark and the orbit is
 close to circular. It does not confirm any candidate as a planet.
 """
+import datetime
 import json
 import math
 from pathlib import Path
@@ -144,6 +145,45 @@ def eccentric_fit(pts, period, t0_day, jitter):
             if ecc == 0:
                 break
     return dict(chi2=best[0], eccentricity=best[1], omega_deg=best[2], size_mas=best[3])
+
+
+def transit_shape_fit(pts, t, plx, star):
+    """Orbit shape required by the transit, then the Gaia fit at that shape.
+
+    A transit's duration fixes the star's density if the orbit is circular. When the density found that way is far above
+    the star's real density, the companion must be crossing fast, near the close point of a stretched orbit. The smallest
+    eccentricity that works has the close point at the transit (omega = 90 degrees):
+    (density_circular / density_star) ** (1/3) = sqrt((1 + e) / (1 - e)).
+    `star` holds the Kepler table's circular-orbit a/R and ranges for the star's radius and mass."""
+    P, t0, a_r = t['period'], t['t0_day'], star['kepler_table']['koi_dor']
+    rho_circ = (a_r / 215.032) ** 3 * (365.25 / P) ** 2          # solar units
+    R, M = star['star_radius_rsun'], star['star_mass_msun']
+
+    def at(radius, mass, sign=0.0):
+        g2 = (rho_circ / (mass / radius ** 3)) ** (2 / 3)
+        ecc = (g2 - 1) / (g2 + 1)
+        sh = edge_on_shape(pts[:, 0], P, t0, ecc, math.pi / 2)
+        X = np.column_stack([design(pts), pts[:, 1] * sh, pts[:, 2] * sh])
+        jit = jitter_for(X, pts[:, 4], pts[:, 5])
+        beta, cov, chi2 = wls(X, pts[:, 4], np.hypot(pts[:, 5], jit))
+        orb, oc = beta[5:], cov[5:, 5:]
+        S = float(orb @ np.linalg.solve(oc, orb))
+        size, sigma = float(math.hypot(*orb)), float(math.sqrt(np.trace(oc) / 2))
+        m2 = companion_mass(size + sign * sigma, plx, P, mass)
+        a1 = (size + sign * sigma) / plx
+        K = 2 * math.pi * a1 * AU_KM / (P * 86400 * math.sqrt(1 - ecc ** 2))
+        return dict(eccentricity=ecc, S=S, p_value=float(stats.f.sf(S / 2, 2, len(pts) - X.shape[1])), size_mas=size, sigma_mas=sigma,
+                    jitter_mas=jit, mass_msun=m2, rv_semi_amplitude_kms=K, star_radius=radius, star_mass=mass)
+    best, low, high = at(R['value'], M['value']), at(R['low'], M['low'], -1.0), at(R['high'], M['high'], 1.0)
+    best.update(density_circular_solar=rho_circ, density_star_solar=M['value'] / R['value'] ** 3,
+                eccentricity_range=[low['eccentricity'], high['eccentricity']], mass_range_msun=[low['mass_msun'], high['mass_msun']],
+                rv_range_kms=[low['rv_semi_amplitude_kms'], high['rv_semi_amplitude_kms']],
+                companion_radius_rsun=star['kepler_table']['koi_ror'] * R['value'],
+                companion_radius_range_rsun=[star['kepler_table']['koi_ror'] * R['low'], star['kepler_table']['koi_ror'] * R['high']],
+                kepler_transits_observed=star['kepler_transits_observed'],
+                next_transits_utc=[(datetime.datetime(2000, 1, 1, 12) + datetime.timedelta(days=BKJD0 + star['kepler_table']['koi_time0bk'] + k * P - 2451545.0)).strftime('%Y-%m-%d')
+                                   for k in range(8, 10)])
+    return best
 
 
 def ellipse_axes(o):
@@ -315,6 +355,9 @@ def run(src):
     for t in tested:
         if t['detected']:
             t['detail'] = detail(stars[t['source_id']], t, t['fit'])
+            star_file = EVID.parent / f"k{t['name'][1:6]}_star.json"
+            if star_file.exists() and t['gaia']['parallax']:
+                t['transit_shape'] = transit_shape_fit(stars[t['source_id']], t, t['gaia']['parallax'], json.loads(star_file.read_text()))
 
     out = dict(title='Does Gaia DR4 see the wobble of stars with long-period Kepler giant-planet candidates?',
                retrieved=src.get('retrieved'), release=src.get('release'), sources=src.get('sources'), selection=src.get('selection'),
