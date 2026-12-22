@@ -65,6 +65,9 @@ def main():
         return path
 
     pos = dict(ra_deg=td.RA, dec_deg=td.DEC)
+    # the first comparison-star rule, which found no star; --freeze reads this file to show why it was dropped
+    first = td.FIRST_RULE['radius_arcsec']
+    keep('catalog-r%d.json' % first, 'dasch/dr7/querycat', dict(refcat='apass', radius_arcsec=first, **pos))
     cat = keep('catalog-r%d.json' % td.CATALOG_RADIUS, 'dasch/dr7/querycat', dict(refcat='apass', radius_arcsec=td.CATALOG_RADIUS, **pos))
     rows = td.read_csv_json(cat)
     target = td.find_target(rows)

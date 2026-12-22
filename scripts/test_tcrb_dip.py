@@ -131,5 +131,12 @@ class SavedData(unittest.TestCase):
         self.assertEqual(before, [p.read_bytes() for p in files])
 
 
+class FetchCoversFreeze(unittest.TestCase):
+    def test_fetch_requests_every_catalogue_freeze_reads(self):
+        src = (Path(__file__).resolve().parent / 'tcrb_dip_fetch.py').read_text()
+        self.assertIn("td.FIRST_RULE['radius_arcsec']", src)   # the abandoned first rule's catalogue
+        self.assertIn('td.CATALOG_RADIUS', src)
+
+
 if __name__ == '__main__':
     unittest.main()
