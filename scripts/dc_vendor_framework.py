@@ -1,0 +1,435 @@
+"""Which DC vendors look favored, and which have public money links to elected officials?
+
+  python3 scripts/dc_vendor_framework.py fetch     # download the city's public layers (network)
+  python3 scripts/dc_vendor_framework.py favor     # part 1: signs that a vendor keeps being chosen
+  python3 scripts/dc_vendor_framework.py links     # part 2: gifts to campaigns, each graded by evidence
+
+Everything is written under data/raw/ (gitignored), because part 2 names people. Nothing here writes
+to docs/. A link is a public record that two names meet. It is not evidence of wrongdoing.
+
+Privacy: address, phone and email columns are never requested. Owner rows are kept only for companies
+that hold city orders or contracts. An individual donor is named only when the donor's name matches a
+listed owner of the vendor AND the donor's stated employer is that vendor. Other employees' gifts are
+counted, not named. Standard library only.
+"""
+import argparse
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / 'data/raw/new/vendor-framework'
+BASE = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/'
+PAGE = 1000
+YEARS = ['2022', '2023', '2024', '2025', '2026']
+LAYERS = {
+    'orders': (BASE + 'Government_Operations/MapServer/16', 'OBJECT_ID', 'FISCALYEAR IN (%s)' % ','.join(f"'{y}'" for y in YEARS),
+               'PONUMBER,STATUS,CONTRACTNUMBER,SUPPLIER,POTOTAL,FISCALYEAR,AGENCY_ACRONYM,ORDEREDDATE,COMMODITYCODE,COMMODITYNAME'),
+    'contracts': (BASE + 'Government_Operations/MapServer/37', 'OBJECTID', '1=1',
+                  'CONTRACTNUMBER,SUPPLIER,TITLE,AGENCY_ACRONYM,AGENCY_NAME,AWARDDATE,STARTDATE,ENDDATE,CONTRACTAMOUNT,'
+                  'PROCUREMENTMETHODDESCRIPTION,MARKETTYPE,CONTRACTTYPEDESCRIPTION,CURRENTOPTIONPERIOD,SOURCE'),
+    'contributions': (BASE + 'Public_Service_WebMercator/MapServer/34', 'OBJECTID', "DATEOFRECEIPT >= TIMESTAMP '2018-01-01 00:00:00'",
+                      'COMMITTEENAME,CANDIDATENAME,ELECTIONYEAR,CONTRIBUTORNAME,CONTRIBUTORTYPE,CONTRIBUTIONTYPE,EMPLOYER,AMOUNT,DATEOFRECEIPT'),
+    'certified': (BASE + 'Business_Licensing_and_Grants_WebMercator/MapServer/33', 'OBJECTID', '1=1',
+                  'BUSINESSNAME,PRINCIPALOWNER,PROPOSALPOINTS,CATEGORIES,STARTDATE,EXPIRATIONDATE'),
+    'owners': (BASE + 'Business_Licensing_and_Grants_WebMercator/MapServer/2', 'OBJECTID', '1=1', 'NAME,BUSINESSNAME,STATUS'),
+}
+
+# Pay-to-play rule, DC Code 1-1163.34a and 1-1161.01: contracts entered on or after this day count, a company is
+# covered once its contracts total this much, and the ban lasts one year past the end of the contract.
+RULE_START = date(2022, 11, 9)
+RULE_FLOOR = 250_000
+RULE_TAIL_DAYS = 365
+# Agencies outside the Mayor's line of authority, so a gift to the Mayor is not covered by their contracts.
+NOT_MAYORAL = {'OAG', 'OCFO', 'CFO', 'COUNCIL', 'DCC', 'UDC', 'DCPL', 'OIG', 'BOE', 'DCBOE', 'OCF', 'PSC', 'OPC', 'DCRB', 'DCHA', 'DCHFA', 'ODCA', 'OAH', 'BEGA', 'PCSB', 'DCPCSB', 'SBOE', 'CJCC', 'OPC', 'WMATA', 'DCWATER'}
+
+FAVOR = dict(
+    min_total=1_000_000,         # vendors below this in five years are not scored
+    share=0.25, share_usd=1_000_000, share_years=2,   # same rule as dc_supplier_years.py
+    noncomp_share=0.5, noncomp_usd=500_000,           # half of contract value awarded without competition
+    near=(90_000, 100_000), band=(50_000, 150_000), near_min=8, near_ratio=2.0,   # just under the $100,000 posting line
+    repeat_contracts=5, repeat_years=4,
+    category_share=0.5, category_usd=2_000_000, category_suppliers=5,
+    nocontract_share=0.5, nocontract_usd=500_000)
+
+LEGAL = {'INC', 'INCORPORATED', 'LLC', 'CORP', 'CORPORATION', 'CO', 'COMPANY', 'LTD', 'LIMITED', 'LP', 'LLP', 'PC', 'PLLC', 'THE', 'LC', 'PLC'}
+NO_CONTRACT = {'', 'N/A', 'NA', 'NONE', 'TBD', 'PO', 'SMALL PURCHASE', 'NO CONTRACT', '0'}
+
+
+def company_key(name):
+    """'The Example Co., Inc.' -> 'EXAMPLE'. Only spelling and legal form are removed, never real words."""
+    s = re.sub(r"[.'’]", '', (name or '').upper()).replace('&', ' AND ')
+    s = re.sub(r'\bL\s+L\s+C\b', 'LLC', re.sub(r'[^A-Z0-9]+', ' ', s))
+    words = [w for w in s.split() if w not in LEGAL]
+    return ' '.join(words)
+
+
+def company_keys(name):
+    """Every name a record gives: both sides of 'doing business as'."""
+    parts = re.split(r'\bD\s*/?\s*B\s*/?\s*A\b\.?|\bT/A\b', (name or '').upper())
+    return {k for k in map(company_key, parts) if len(k) >= 3}
+
+
+def person_key(name):
+    """(first, last, middle initial or ''), or None if this is not clearly a person's name."""
+    s = re.sub(r"[.'’]", '', (name or '').upper()).strip()
+    if ',' in s:
+        last, _, first = s.partition(',')
+        if first.strip() in {'JR', 'SR', 'II', 'III', 'IV', 'ESQ', 'MD', 'PHD', 'CPA'} | LEGAL:
+            s = last
+        else:
+            s = first + ' ' + last
+    words = [w for w in re.sub(r'[^A-Z\- ]', ' ', s).split() if w not in {'MR', 'MRS', 'MS', 'DR', 'JR', 'SR', 'II', 'III', 'IV', 'ESQ', 'MD', 'PHD', 'CPA'}]
+    if not 2 <= len(words) <= 4 or set(words) & LEGAL or len(words[0]) < 2 or len(words[-1]) < 2:
+        return None
+    return words[0], words[-1], words[1][0] if len(words) > 2 else ''
+
+
+def same_person(a, b):
+    return bool(a and b) and a[:2] == b[:2] and (not a[2] or not b[2] or a[2] == b[2])
+
+
+def employer_match(employer, keys):
+    """'exact', 'near' (one name starts with the other, two words or more) or ''."""
+    ks = company_keys(employer)
+    if ks & keys:
+        return 'exact'
+    for a in ks:
+        for b in keys:
+            short, long = sorted((a, b), key=len)
+            if len(short.split()) >= 2 and len(short) >= 10 and long.startswith(short + ' '):
+                return 'near'
+    return ''
+
+
+def office(committee, extra=None):
+    """Which office a committee is for, read from its name. Unclear names return '' and are listed for review."""
+    c = (committee or '').upper()
+    if extra and c.strip() in extra:
+        return extra[c.strip()]
+    if re.search(r'\bATTORNEY GENERAL\b|\b(FOR|4) AG\b', c):
+        return 'attorney general'
+    if re.search(r'\bMAYOR(AL)?\b', c):
+        return 'mayor'
+    if re.search(r'\bBOARD OF ED|\bSBOE\b|STATE BOARD|SCHOOL BOARD', c):
+        return 'school board'
+    if re.search(r'\bCOUNCIL|\bWARD\b|\bCHAIR(MAN|WOMAN)?\b|\bAT[- ]LARGE\b', c):
+        return 'council'
+    return ''
+
+
+def day(ms):
+    return datetime.fromtimestamp(ms / 1000, timezone.utc).date() if isinstance(ms, (int, float)) else None
+
+
+def get(url, tries=4):
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as r:
+                d = json.load(r)
+            if 'error' in d:
+                raise RuntimeError(d['error'])
+            return d
+        except Exception:
+            if i == tries - 1:
+                raise
+            time.sleep(3 * (i + 1))
+
+
+def pages(layer, oid, where, fields):
+    """Every distinct row, walking by object id. The order layer repeats ids, so an id cut by a page end is read again."""
+    last, seen_at_edge = -1, set()
+    while True:
+        q = layer + '/query?' + urllib.parse.urlencode({
+            'where': f'({where}) AND {oid} > {last}', 'outFields': f'{oid},{fields}', 'orderByFields': oid,
+            'resultRecordCount': PAGE, 'returnGeometry': 'false', 'f': 'json'})
+        rows = [f['attributes'] for f in get(q)['features']]
+        if not rows:
+            return
+        full = len(rows) >= PAGE
+        top = rows[-1][oid]
+        if full and rows[0][oid] == top:
+            raise RuntimeError('One object id fills a whole page')
+        for r in rows:
+            if full and r[oid] == top:
+                continue
+            yield r
+        last = top - 1 if full else top
+
+
+def fetch(only=None):
+    RAW.mkdir(parents=True, exist_ok=True)
+    for name in only or LAYERS:
+        layer, oid, where, fields = LAYERS[name]
+        expected = get(layer + '/query?' + urllib.parse.urlencode({'where': where, 'returnCountOnly': 'true', 'f': 'json'}))['count']
+        vendors = vendor_names() if name == 'owners' else None
+        read = kept = 0
+        with (RAW / f'{name}.part').open('w') as out:
+            for r in pages(layer, oid, where, fields):
+                read += 1
+                if vendors is not None and not company_keys(r['BUSINESSNAME']) & vendors:
+                    continue
+                r.pop(oid)
+                out.write(json.dumps(r, separators=(',', ':')) + '\n')
+                kept += 1
+        if read != expected:
+            raise RuntimeError(f'{name}: read {read} rows, the layer reports {expected}')
+        (RAW / f'{name}.part').rename(RAW / f'{name}.jsonl')
+        (RAW / f'{name}.meta.json').write_text(json.dumps(dict(source=layer, where=where, retrieved=date.today().isoformat(), read=read, kept=kept)))
+        print(name, 'read', read, 'kept', kept, flush=True)
+
+
+def load(name):
+    with (RAW / f'{name}.jsonl').open() as f:
+        return [json.loads(line) for line in f]
+
+
+def vendor_names():
+    return {k for t in ('orders', 'contracts') for r in load(t) for k in company_keys(r['SUPPLIER'])}
+
+
+def clean_orders(rows):
+    """One row per order number, preferring the row that names an agency; no cancelled or zero orders."""
+    best = {}
+    for r in rows:
+        k = r['PONUMBER']
+        if k not in best or (not (best[k]['AGENCY_ACRONYM'] or '').strip() and (r['AGENCY_ACRONYM'] or '').strip()):
+            best[k] = r
+    return [r for r in best.values() if (r['POTOTAL'] or 0) > 0 and not (r['STATUS'] or '').lower().startswith('cancel') and company_key(r['SUPPLIER'])]
+
+
+def clean_contracts(rows):
+    """One record per contract number and vendor. The table has a row per version and option period, so take the
+    largest amount seen, the first award and the last end date rather than adding rows that may repeat."""
+    out = {}
+    for r in rows:
+        v, n = company_key(r['SUPPLIER']), (r['CONTRACTNUMBER'] or '').strip()
+        if not v or not n:
+            continue
+        a, e = day(r['AWARDDATE']) or day(r['STARTDATE']), day(r['ENDDATE'])
+        c = out.setdefault((n, v), dict(number=n, vendor=v, name=r['SUPPLIER'], title=r['TITLE'], agency=(r['AGENCY_ACRONYM'] or '').strip(),
+                                        award=a, end=e, amount=0.0, method=r['PROCUREMENTMETHODDESCRIPTION'] or '', market=r['MARKETTYPE'] or '', rows=0))
+        c['rows'] += 1
+        c['amount'] = max(c['amount'], r['CONTRACTAMOUNT'] or 0)
+        c['award'] = min(filter(None, (c['award'], a)), default=None)
+        c['end'] = max(filter(None, (c['end'], e)), default=None)
+        c['method'] = c['method'] or r['PROCUREMENTMETHODDESCRIPTION'] or ''
+        c['market'] = c['market'] or r['MARKETTYPE'] or ''
+    return list(out.values())
+
+
+def noncompetitive(method):
+    """True, False, or None when the record does not say. Special rules (exempt, emergency, sole source) are not competition."""
+    m = (method or '').lower()
+    if not m:
+        return None
+    if re.search(r'sole|non-?\s*compet|noncompet|emergency|exempt|unsolicited|human care', m):
+        return True
+    if re.search(r'compet|sealed|bid|proposal|quot|ifb|rfp|small purchase|schedule|gsa|cooperative', m):
+        return False
+    return None
+
+
+def favor(orders, contracts, certified=(), p=FAVOR):
+    agency_year, sup_agency_year = Counter(), Counter()
+    cat, cat_sup = Counter(), Counter()
+    v = defaultdict(lambda: dict(total=0.0, orders=0, years=set(), agencies=Counter(), near=0, band=0, nocon=0.0, names=Counter()))
+    near = band = 0
+    for r in orders:
+        k, amt = company_key(r['SUPPLIER']), r['POTOTAL']
+        ag, fy, x = (r['AGENCY_ACRONYM'] or '').strip(), str(r['FISCALYEAR']), v[k]
+        x['total'] += amt; x['orders'] += 1; x['years'].add(fy); x['agencies'][ag] += amt; x['names'][' '.join(r['SUPPLIER'].split())] += 1
+        if ag:
+            agency_year[ag, fy] += amt; sup_agency_year[k, ag, fy] += amt
+        c = (r.get('COMMODITYNAME') or '').strip()
+        if c:
+            cat[c] += amt; cat_sup[c, k] += amt
+        if p['band'][0] <= amt <= p['band'][1]:
+            band += 1; x['band'] += 1
+            if p['near'][0] <= amt < p['near'][1]:
+                near += 1; x['near'] += 1
+        if (r['CONTRACTNUMBER'] or '').strip().upper() in NO_CONTRACT:
+            x['nocon'] += amt
+    usual = near / band if band else 0
+    suppliers = Counter(c for c, _ in cat_sup)
+    big_share, big_cat = defaultdict(lambda: defaultdict(list)), defaultdict(list)
+    for (k, ag, fy), amt in sup_agency_year.items():
+        s = amt / agency_year[ag, fy]
+        if s >= p['share'] and amt >= p['share_usd']:
+            big_share[k][ag].append((fy, round(s, 3)))
+    for (c, k), amt in cat_sup.items():
+        if suppliers[c] >= p['category_suppliers'] and amt >= p['category_usd'] and amt / cat[c] >= p['category_share']:
+            big_cat[k].append((c, round(amt / cat[c], 3), round(amt), suppliers[c]))
+    con = defaultdict(list)
+    for c in contracts:
+        con[c['vendor']].append(c)
+    cbe = {key: r for r in certified for key in company_keys(r['BUSINESSNAME'])}
+    out = []
+    for k, x in v.items():
+        if x['total'] < p['min_total']:
+            continue
+        mine = con.get(k, [])
+        said = [c for c in mine if noncompetitive(c['method']) is not None]
+        non = sum(c['amount'] for c in said if noncompetitive(c['method']))
+        base = sum(c['amount'] for c in said)
+        years = {c['award'].year for c in mine if c['award']}
+        flags = {}
+        steady = {a: y for a, y in big_share[k].items() if len(y) >= p['share_years']}
+        if steady:
+            flags['large share of one agency, repeatedly'] = steady
+        if non >= p['noncomp_usd'] and non / base >= p['noncomp_share']:
+            flags['most contract value awarded without open competition'] = dict(usd=round(non), share=round(non / base, 3), methods=dict(Counter(c['method'] for c in said if noncompetitive(c['method']))))
+        if x['near'] >= p['near_min'] and x['near'] / x['band'] >= p['near_ratio'] * usual:
+            flags['many orders just under $100,000'] = dict(orders=x['near'], of=x['band'], usual_share=round(usual, 3))
+        if len(mine) >= p['repeat_contracts'] and len(years) >= p['repeat_years']:
+            flags['keeps winning contracts'] = dict(contracts=len(mine), award_years=len(years))
+        if big_cat[k]:
+            flags['dominates a purchase category'] = big_cat[k]
+        if x['nocon'] >= p['nocontract_usd'] and x['nocon'] / x['total'] >= p['nocontract_share']:
+            flags['most order value cites no contract'] = dict(usd=round(x['nocon']), share=round(x['nocon'] / x['total'], 3))
+        c = cbe.get(k)
+        out.append(dict(key=k, name=x['names'].most_common(1)[0][0], total=round(x['total']), orders=x['orders'], years=len(x['years']),
+                        agencies=[(a, round(t)) for a, t in x['agencies'].most_common(3)], signs=len(flags), flags=flags,
+                        contracts=len(mine), method_known=len(said), set_aside=sum('aside' in c['market'].lower() for c in mine),
+                        certified_points=c['PROPOSALPOINTS'] if c else None))
+    out.sort(key=lambda r: (-r['signs'], -r['total']))
+    return out
+
+
+def rule_window(contracts, gift_day, kind):
+    """Contracts that made the company 'covered' toward this office on the day of the gift, or [] if under the floor.
+
+    The ban also covers the bidding period, which the table does not date, so this misses earlier gifts. The council
+    test uses contracts above $1 million, the usual line for Council approval."""
+    hit = []
+    for c in contracts:
+        if not c['award'] or not c['end'] or c['award'] < RULE_START or not c['award'] <= gift_day <= c['end'] + timedelta(days=RULE_TAIL_DAYS):
+            continue
+        if kind == 'mayor' and c['agency'] in NOT_MAYORAL or kind == 'attorney general' and c['agency'] != 'OAG':
+            continue
+        if kind == 'council' and c['amount'] <= 1_000_000:
+            continue
+        hit.append(c)
+    return hit if kind in {'mayor', 'council', 'attorney general'} and sum(c['amount'] for c in hit) >= RULE_FLOOR else []
+
+
+def links(orders, contracts, contributions, owners, certified, offices=None):
+    """Gifts tied to each vendor, by grade:
+      A  the company itself gave (same name after removing legal form)
+      B  a listed owner gave and stated this company as employer (named)
+      C  people who stated this company as employer gave (counted, never named)
+      D  someone with a listed owner's name gave with another or no employer (counted, never named; may be a stranger)
+    """
+    keys, total = defaultdict(set), Counter()
+    for r in orders:
+        k = company_key(r['SUPPLIER']); total[k] += r['POTOTAL']; keys[k] |= company_keys(r['SUPPLIER']) | {k}
+    con = defaultdict(list)
+    for c in contracts:
+        con[c['vendor']].append(c); keys[c['vendor']] |= company_keys(c['name']) | {c['vendor']}
+    by_alias = defaultdict(set)
+    for v, ks in keys.items():
+        for k in ks:
+            by_alias[k].add(v)
+    own = defaultdict(set)
+    for r in owners:
+        pk = person_key(r['NAME'])
+        for k in company_keys(r['BUSINESSNAME']):
+            for v in by_alias.get(k, ()):
+                if pk:
+                    own[v].add(pk)
+    for r in certified:
+        for part in re.split(r'[;/]| AND | & ', (r['PRINCIPALOWNER'] or '').upper()):
+            pk = person_key(part)
+            for k in company_keys(r['BUSINESSNAME']):
+                for v in by_alias.get(k, ()):
+                    if pk:
+                        own[v].add(pk)
+    owner_of = defaultdict(set)
+    for v, ps in own.items():
+        for q in ps:
+            owner_of[q[:2]].add(v)
+    prefix = defaultdict(set)
+    for k, vs in by_alias.items():
+        if len(k.split()) >= 2:
+            prefix[' '.join(k.split()[:2])] |= vs
+    out = defaultdict(list)
+    for g in contributions:
+        amt, when = g['AMOUNT'] or 0, day(g['DATEOFRECEIPT'])
+        if amt <= 0 or not when:
+            continue
+        kind = (g['CONTRIBUTORTYPE'] or '').lower()
+        rec = dict(committee=' '.join((g['COMMITTEENAME'] or '').split()), candidate=g['CANDIDATENAME'], year=g['ELECTIONYEAR'], amount=amt, date=when.isoformat())
+        rec['office'] = office(rec['committee'], offices)
+        pk = person_key(g['CONTRIBUTORNAME'])
+        if 'individual' not in kind and 'candidate' not in kind:
+            for v in {v for k in company_keys(g['CONTRIBUTORNAME']) for v in by_alias.get(k, ())}:
+                out[v].append(dict(rec, grade='A', donor=g['CONTRIBUTORNAME'], type=g['CONTRIBUTORTYPE']))
+            continue
+        cand = set()
+        for k in company_keys(g['EMPLOYER']):
+            cand |= by_alias.get(k, set()) | (prefix.get(' '.join(k.split()[:2]), set()) if len(k.split()) >= 2 else set())
+        matched = set()
+        for v in cand:
+            m = employer_match(g['EMPLOYER'], keys[v])
+            if not m:
+                continue
+            matched.add(v)
+            if any(same_person(pk, q) for q in own.get(v, ())):
+                out[v].append(dict(rec, grade='B', donor=g['CONTRIBUTORNAME'], employer=g['EMPLOYER'], employer_match=m))
+            elif m == 'exact':
+                out[v].append(dict(rec, grade='C'))
+        if pk:
+            for v in owner_of.get(pk[:2], set()) - matched:
+                if any(same_person(pk, q) for q in own[v]):
+                    out[v].append(dict(rec, grade='D'))
+    res = []
+    for v, gs in out.items():
+        grades = {x: [g for g in gs if g['grade'] == x] for x in 'ABCD'}
+        for g in grades['A'] + grades['B']:
+            g['covered_by'] = [(c['number'], round(c['amount']), c['award'].isoformat(), c['end'].isoformat(), c['agency']) for c in rule_window(con.get(v, []), date.fromisoformat(g['date']), g['office'])]
+        named = grades['A'] + grades['B']
+        res.append(dict(key=v, orders_total=round(total[v]), contracts=len(con.get(v, [])),
+                        sums={x: dict(gifts=len(y), usd=round(sum(g['amount'] for g in y), 2)) for x, y in grades.items()},
+                        by_recipient=Counter({c: round(sum(g['amount'] for g in named if g['committee'] == c), 2) for c in {g['committee'] for g in named}}).most_common(),
+                        named=sorted(named, key=lambda g: g['date']), rule_checks=sum(bool(g['covered_by']) for g in named)))
+    res.sort(key=lambda r: (-r['rule_checks'], -(r['sums']['A']['usd'] + r['sums']['B']['usd']), r['key']))
+    return res
+
+
+def save(name, body):
+    (RAW / name).write_text(json.dumps(body, indent=1, default=str) + '\n')
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument('step', choices=['fetch', 'favor', 'links'])
+    a.add_argument('--only', nargs='*', choices=list(LAYERS))
+    a = a.parse_args()
+    if a.step == 'fetch':
+        return fetch(a.only)
+    orders, contracts, certified = clean_orders(load('orders')), clean_contracts(load('contracts')), load('certified')
+    if a.step == 'favor':
+        rows = favor(orders, contracts, certified)
+        save('favor.json', rows)
+        print(len(rows), 'vendors scored;', dict(sorted(Counter(r['signs'] for r in rows).items(), reverse=True)))
+    else:
+        f = RAW / 'offices.json'
+        gifts = load('contributions')
+        offices = json.loads(f.read_text()) if f.exists() else None
+        rows = links(orders, contracts, gifts, load('owners'), certified, offices)
+        save('links.json', rows)
+        unclear = Counter()
+        for g in gifts:
+            if not office(g['COMMITTEENAME'], offices):
+                unclear[g['COMMITTEENAME']] += g['AMOUNT'] or 0
+        save('unclear-offices.json', unclear.most_common())
+        print(len(rows), 'vendors with any gift;', sum(bool(r['named']) for r in rows), 'with a grade A or B gift;', sum(bool(r['rule_checks']) for r in rows), 'to check against the pay-to-play rule;', len(unclear), 'committees with no clear office')
+
+
+if __name__ == '__main__':
+    main()
