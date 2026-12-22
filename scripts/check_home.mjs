@@ -58,7 +58,7 @@ try {
     await call('Page.navigate',{url:origin+'/'});
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
     const count=await evaluate("document.querySelectorAll('#cases>article').length");
-    assert.equal(count,12);
+    assert.equal(count,15);
     assert.equal(await evaluate("document.querySelectorAll('#discovery-examples').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('#ppp').length"),0);
     assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);

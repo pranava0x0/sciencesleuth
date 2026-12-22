@@ -5,7 +5,7 @@
 - [x] Build and verify a responsive investigation desk.
 - [x] Publish new sciencesleuth GitHub repository and Pages.
 - [ ] Reconcile with Dot's earlier ideas once their location is provided.
-- [ ] Execute Astra 6.3 experiments once the actual interface is identified.
+- [ ] Astra 6.3 experiments: no runnable interface exists, so none can be executed. Reopen only if one is published.
 
 ## Deeper investigation and simpler site (user request)
 - [x] Verify fresh findings in all five cases; distinguish a new audit result from a new scientific discovery.

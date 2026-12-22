@@ -47,6 +47,7 @@ U_RCW210 = 'https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.210'
 U_RCW010 = 'https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.010'
 U_DB = 'https://des.wa.gov/policies-legal/policies-laws-rules-search/direct-buy-procurementspurchases-des-125-03'
 U_DBPDF_OLD = 'https://des.wa.gov/sites/default/files/policy-documents/Archived-POL-DES-125-03DirectBuy-2020-03-17-2025-08-31.pdf'
+U_DBPDF_2022 = 'https://des.wa.gov/sites/default/files/policy-documents/ArchivedPolicy-DES-125-03DirectBuy20220318.pdf'
 U_DBPDF_NEW = 'https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf'
 U_SS = 'https://des.wa.gov/policies-legal/policies-laws-rules-search/sole-source-contracts-des-140-00'
 U_SSPDF = 'https://des.wa.gov/sites/default/files/policy-documents/Policy-DES-140-00SoleSource.pdf'
@@ -531,7 +532,7 @@ def page(d):
 <li>Sole source contracts must be submitted to DES and made available for public inspection at least 15 working days before the proposed start, with documented justification, and DES must approve them before they bind the state or work begins (<a href="{U_RCW140}">RCW 39.26.140</a>, as amended in 2024). The earlier DES policy set 10 working days (<a href="{U_SS}">DES-140-00</a>).</li>
 <li>Sole source is one of the listed exceptions to competitive solicitation, as are emergency contracts and direct buy purchases designated by the DES director (<a href="{U_RCW125}">RCW 39.26.125</a>).</li>
 <li>The statute has no dollar exemption. The DES <a href="{U_SSCD}">Sole Source Contracts Database page</a> says sole-source and emergency contracts at or below the direct buy thresholds meet direct buy requirements and need not be filed. We could not confirm from the policy text or archived pages when that wording began. DES policy also exempts listed kinds of contract from filing, such as software support bought from the owner (<a href="{U_SSPDF}">policy</a>).</li>
-<li>Direct buy limits: $30,000, or $40,000 from a small or veteran-owned business, from 17 March 2020 through 31 August 2025 (<a href="{U_DBPDF_OLD}">archived policy</a>). From 1 September 2025, $40,000, $50,000 for such businesses, and $100,000 when an agency invites quotes from at least three of them (<a href="{U_DBPDF_NEW}">current policy</a>). Our contracts all started before the change.</li>
+<li>Direct buy limits: $30,000, or $40,000 from a small or veteran-owned business, from March 2020 through 31 August 2025. The archived policies give two start dates: 16 March 2020 (<a href="{U_DBPDF_2022}">2022 copy</a>, p. 1) and an original effective date of 9 March 2020 (<a href="{U_DBPDF_OLD}">archived policy</a>, p. 1). These limits cover all of fiscal years 2022 to 2025, so the counts do not depend on the day. From 1 September 2025, $40,000, $50,000 for such businesses, and $100,000 when an agency invites quotes from at least three of them (<a href="{U_DBPDF_NEW}">current policy</a>). Our contracts all started before the change.</li>
 <li>Agencies must report contracts annually to DES, which publishes the list (<a href="{U_RCW210}">RCW 39.26.210</a>, <a href="{U_REPORT}">DES-210-01</a>). Purchase orders and some direct buys without a statement of work are not reported.</li>
 </ul></details>
 <details><summary>Records that would settle the question</summary><ul>{''.join(f'<li>{e(x)}</li>' for x in d['next_records'])}</ul></details>
