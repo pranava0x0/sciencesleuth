@@ -154,7 +154,7 @@ def freeze():
         d = r['ActivityStartDate']
         if int(d[5:7]) not in SUMMER:
             continue
-        m = re.match(r'^[A-Z0-9-]+_\d{6}(?:_+([\d.]+))?', r['ActivityIdentifier'])
+        m = re.match(r'^[A-Z0-9-]+\s*_\d{6}(?:_+([\d.]+))?', r['ActivityIdentifier'])
         if not m:
             stats['no_depth_in_id'] += 1
             continue
