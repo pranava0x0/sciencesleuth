@@ -98,7 +98,10 @@ def page(d):
     words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
     n_det, n_listed = words[len(det)], words[sum(1 for t in det if t['gaia_lists_motion'])]
     failed = d.get('gaia_tables_failed')
-    if failed is None:
+    if d.get('gaia_tables_unchecked'):
+        table_note = ('<strong>These Gaia tables could not be checked in this run, so “not listed by Gaia” is unverified for every candidate:</strong> '
+                      + e(', '.join(d['gaia_tables_unchecked'])) + '.' + (' Failures: ' + e('; '.join(failed)) + '.' if failed else ''))
+    elif failed is None:
         r = json.loads(RECHECK.read_text())
         table_note = ('The saved copy of the 22 December download does not record whether any request to Gaia’s orbit tables failed, so a missed row '
                       f"cannot be excluded from that file alone. We therefore asked Gaia again for the {len(r['candidates'])} passing stars it does not list "

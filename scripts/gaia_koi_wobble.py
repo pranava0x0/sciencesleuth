@@ -286,6 +286,8 @@ def run(src):
     n = len(tested)
     threshold = ALPHA_FAMILY / (N_TESTS * n)
     failed = src.get('gaia_tables_failed')
+    checked = {str(x).split('.')[-1] for x in src.get('gaia_tables_checked', [])}
+    unchecked = sorted((ORBIT_TABLES - checked) | (ORBIT_TABLES & {str(x).split(':')[0].split('.')[-1] for x in failed or []}))
     for t in tested:
         f, g = t['fit'], src['stars'][t['source_id']]['gaia']
         f['wrong_ephemeris_fraction'] = wrong_ephemeris_fraction(stars[t['source_id']], f, t['source_id'])
@@ -308,7 +310,7 @@ def run(src):
         t['detected'] = t['detected_circular'] or t['detected_free_phase']
         t['gaia_lists_motion'] = bool(set(t['gaia_tables']) & ORBIT_TABLES)
         # A failed lookup is not an absence: say which orbit tables could not be checked for this run.
-        t['gaia_tables_unchecked'] = sorted(ORBIT_TABLES & {str(x).split(':')[0].split('.')[-1] for x in failed or []})
+        t['gaia_tables_unchecked'] = unchecked
 
     for t in tested:
         if t['detected']:
@@ -320,7 +322,7 @@ def run(src):
                detection_rule=f'F-test p below {ALPHA_FAMILY}/({N_TESTS} x {n}) in the transit-timed fit or the free-timing fit', p_threshold=threshold, control=control(stars, tested, n),
                null=dict(n=len(null), quantiles={str(q): float(np.quantile(null, q)) for q in (0.5, 0.9, 0.99, 0.999)} if len(null) else {},
                          chi2_quantiles={str(q): float(stats.chi2.ppf(q, 2)) for q in (0.5, 0.9, 0.99, 0.999)}),
-               gaia_tables_checked=src.get('gaia_tables_checked', []), gaia_tables_failed=failed,
+               gaia_tables_checked=src.get('gaia_tables_checked', []), gaia_tables_failed=failed, gaia_tables_unchecked=unchecked,
                gaia_table_hits={t: sorted({r.get('source_id') for r in rows}) for t, rows in src.get('gaia_table_rows', {}).items()},
                targets=targets)
     if BOYAJIAN_ID in stars:
