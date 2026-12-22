@@ -380,7 +380,7 @@ def v630_deep():
     except Exception as e:
         out['faint_stars'] = f'{type(e).__name__}: {e}'[:300]
     try:
-        q = f"SELECT TOP 400 p.archive_id, e.plate_id, e.ut_start, e.exptime, p.telescope FROM applause_dr4.exposure e JOIN applause_dr4.plate p ON p.plate_id=e.plate_id JOIN applause_dr4.solution s ON s.plate_id=e.plate_id WHERE s.ra_icrs BETWEEN {ra - 8} AND {ra + 8} AND s.dec_icrs BETWEEN {dec - 5} AND {dec + 5} AND e.ut_start BETWEEN '1982-09-01' AND '1983-04-01'"
+        q = f"SELECT TOP 400 p.archive_id, x.plate_id, x.ut_start, x.exptime, p.telescope FROM applause_dr4.exposure x JOIN applause_dr4.plate p ON p.plate_id=x.plate_id JOIN applause_dr4.solution s ON s.plate_id=x.plate_id WHERE (s.ra_icrs >= {ra - 8} OR s.ra_icrs <= {ra + 8 - 360}) AND s.dec_icrs BETWEEN {dec - 5} AND {dec + 5} AND x.ut_start BETWEEN '1982-09-01' AND '1983-04-01'"
         out['applause'] = get('https://www.plate-archive.org/tap/sync', urllib.parse.urlencode(dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q)).encode(), tries=2).decode()[:4000]
     except Exception as e:
         out['applause'] = str(e)[:300]
@@ -392,8 +392,8 @@ def k422_archives():
     out = {}
 
     def viz(src):
-        u = 'https://vizier.cds.unistra.fr/viz-bin/asu-tsv?' + urllib.parse.urlencode({'-source': src, '-c': '290.38990 +45.66537', '-c.rs': '3', '-out.all': '', '-out.max': '5'})
-        return '\n'.join(x for x in get(u, tries=3).decode('utf-8', 'replace').splitlines() if x and not x.startswith('#'))[:2500]
+        u = 'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?' + urllib.parse.urlencode({'-source': src, '-c': '290.38990 +45.66537', '-c.rs': '3', '-out.all': '', '-out.max': '5'})
+        return '\n'.join(x for x in get(u, tries=3).decode('utf-8', 'replace').splitlines() if x and not x.startswith('#'))[:20000]
     for k in ('J/AJ/159/280/table2', 'J/AJ/159/280/table1', 'J/ApJS/229/30', 'J/ApJ/866/99/table1', 'V/164/dr5', 'V/156/dr7slrs', 'III/286/catalog', 'III/284', 'I/355/paramp', 'I/355/paramsup', 'I/352/gedr3dis'):
         try:
             out[k] = viz(k)
