@@ -18,8 +18,8 @@ STREET = r'(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Place|Pl|Lane|Ln|Boulevard|B
 # Linking words show that a number belongs to a clause ("OPTION YEAR 2 WITH COATES AND LANE"), not a street.
 LINK = r'(?!(?i:with|and|for|to|from|between|by)\b)'
 ADDRESS = re.compile(r"(?<![\w.,-])(\d{1,5}) ((?:" + LINK + r"(?:[A-Z][A-Za-z'’-]*[.,]?|\d+(?i:st|nd|rd|th)) ){1,4}(?i:" + STREET + r'))\b(?:\.?,? (?:N\.W\.|N\.E\.|S\.W\.|S\.E\.|(?:NW|NE|SW|SE)\b))?')
-EMAIL = re.compile(r"[A-Z0-9._%+\\-]+(?:@|&#64;|&#x40;|&commat;|%40)[A-Z0-9.\\-]+\\.[A-Z]{2,}", re.I)
-MAILTO = re.compile(r'''href\\s*=\\s*(["'])mailto:[^"']*\\1''', re.I)
+EMAIL = re.compile(r"[A-Z0-9._%+\-]+(?:@|&#64;|&#x40;|&commat;|%40)[A-Z0-9.\-]+\.[A-Z]{2,}", re.I)
+MAILTO = re.compile(r'''href\s*=\s*(["'])mailto:[^"']*\1''', re.I)
 PHONE_OUT, ADDRESS_OUT = '[phone not shown]', '[address not shown]'
 
 
