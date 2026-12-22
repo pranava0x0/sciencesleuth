@@ -131,7 +131,8 @@ def family(a):
         return STANDARD[pt]
     if re.search(r'percent|%|efficacy|reduction|change', pt):
         return None
-    if 'ratio' in pt and 'difference' not in pt:
+    # Whole word only: "concentration" and "duration" contain the letters but are not ratios.
+    if re.search(r'\bratios?\b', pt) and 'difference' not in pt:
         return 'log ratio' if re.search(r'\blog|\bln\b', pt) else 'ratio'
     if 'difference' in pt or 'slope' in pt:
         return 'difference'

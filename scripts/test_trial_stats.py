@@ -96,6 +96,10 @@ def main():
     # "p <= 0.05" beside a 95% interval that contains zero is not a mismatch: p may be exactly 0.05.
     edge = dict(paramValue='1.0', ciLowerLimit='-0.1', ciUpperLimit='2.1')
     assert t.classify(rec(pValue='<=0.05', **edge))[0] is None and t.classify(rec(pValue='<0.05', **edge))[0] == 'side_mismatch'
+    # "concentration" and "duration" are not ratio labels; "Rate ratio" and "Ratio of means" are.
+    assert t.family(dict(paramType='Prediction @ mean max concentration')) is None and t.family(dict(paramType='Mean duration')) is None
+    assert t.family(dict(paramType='Rate ratio')) == 'ratio' and t.family(dict(paramType='Ratio of geometric means')) == 'ratio'
+    assert t.impossible(rec(paramType='Prediction @ mean max concentration', paramValue='0.8', ciLowerLimit='-1.3', ciUpperLimit='2.9')) == []
     # A 90% interval is compared with 0.10, not 0.05.
     a90 = rec(pValue='0.0801', paramValue='1.75', ciPctValue='90', ciLowerLimit='0.105', ciUpperLimit='3.395')
     assert t.classify(a90)[0] == 'agree'
