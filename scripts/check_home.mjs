@@ -150,10 +150,13 @@ try {
   }
   await call('Page.navigate',{url:origin+'/contributions.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
-  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),46);
+  // scripts/test_site_index.py checks that these entries match the pages on disk.
+  const contributions=await evaluate("document.querySelectorAll('.contribution').length");
+  assert.ok(contributions>0);
+  assert.equal(await evaluate("document.querySelector('#contribution-count').textContent"),contributions+' investigations');
   await evaluate("(()=>{const input=document.querySelector('#find-contribution');input.value='K07833';input.dispatchEvent(new Event('input'));})()");
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")>0);
-  assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<44);
+  assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<contributions);
   assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
   for(const width of [800,375,1280]){
     await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:width<600});

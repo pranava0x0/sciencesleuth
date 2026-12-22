@@ -45,7 +45,7 @@ URLS = {
     'epa_page': 'https://19january2025snapshot.epa.gov/climate-indicators/cherry-blossoms',   # live indicator page returned 404 on 2026-12-21
     'epa_doc': 'https://www.epa.gov/system/files/documents/2024-05/cherry-blossoms_documentation.pdf',
     'nps': 'https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm',
-    'ncei': 'https://www.ncei.noaa.gov/access/search/data-search/daily-summaries',
+    'ncei': 'https://www.ncei.noaa.gov/cdo-web/',
 }
 MONTHS = {m: i + 1 for i, m in enumerate('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split())}
 CUM = [0, 31, 59, 90, 120, 151]

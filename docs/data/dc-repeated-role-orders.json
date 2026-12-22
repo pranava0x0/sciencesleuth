@@ -1,7 +1,7 @@
 {
   "retrieved_utc": "2026-12-21T17:36:49.381066+00:00",
   "source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+IN+%28%27OST%2C+INC.%27%2C%27OST+INC%27%2C%27OST%2C+INC%27%29+AND+FISCALYEAR+IN+%28%272022%27%2C%272023%27%2C%272024%27%2C%272025%27%2C%272026%27%29%29+AND+OBJECT_ID+%3E+0&outFields=OBJECT_ID%2CPONUMBER%2CSTATUS%2CCONTRACTNUMBER%2CSUPPLIER%2CPOTOTAL%2CFISCALYEAR%2CAGENCY_ACRONYM%2CORDEREDDATE%2CPOTITLE%2CREQUISTIONNUMBER&orderByFields=OBJECT_ID&resultRecordCount=2000&f=json",
-  "archive_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859/artifacts/17463587218",
+  "archive_url": "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/source-documents/README.md",
   "rule": "Latest distinct PO roots within OCFO; same fiscal year, contract, role code and amount, with separate Capital and Local labels. Mixed-label titles are excluded.",
   "scope": "Targeted OST supplier lookup for FY2022–2026, not all District staffing.",
   "interpretation": "Role codes are job categories, not employee identifiers. Multiple people, different service dates or funding allocations can explain separate orders. Need assigned-person counts, hourly rates, timesheets, invoices and funding allocations before assessing duplicate billing.",
