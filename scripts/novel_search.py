@@ -40,6 +40,10 @@ def canonical_tic(value):
     value=str(value or '').strip().upper().removeprefix('TIC').strip()
     if value.endswith('.0'):value=value[:-2]
     return str(int(value)) if value.isdigit() else None
+def write_community_ids(path,community,idkey):
+    """Star IDs only: the full community table also names its submitters."""
+    ids=sorted({canonical_tic(x[idkey]) for x in community}-{None},key=int)
+    path.write_text(json.dumps(dict(source='community.csv; original SHA-256 is in manifest.json',rows=len(community),tic=ids))+'\n')
 def prior_targets():
     """Never spend another discovery slot on a target inspected in a frozen run."""
     seen=set()
@@ -104,6 +108,7 @@ def planet():
     idkey=next((k for k in community[0] if k.lower().replace(' ','') in ['ticid','tic','tid']),None)
     if not idkey:raise ValueError('Unknown community candidate schema: '+str(list(community[0])))
     excluded.update(canonical_tic(x[idkey]) for x in community)
+    write_community_ids(BASE/'community-ids.json',community,idkey)
     excluded.discard(None)
     previously_inspected=prior_targets()
     excluded.update(previously_inspected)

@@ -25,6 +25,13 @@ class SearchIntegrity(unittest.TestCase):
         self.assertEqual(search.canonical_tic('TIC 000123'),search.canonical_tic('123'))
         self.assertEqual(search.canonical_tic(123.0),'123')
         self.assertIsNone(search.canonical_tic('not a TIC'))
+    def test_community_snapshot_keeps_ids_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'ids.json'
+            search.write_community_ids(path,[{'TIC ID':'20','User':'someone'},{'TIC ID':'3','User':'other'},{'TIC ID':'20','User':'x'}],'TIC ID')
+            saved=json.loads(path.read_text())
+            self.assertEqual((saved['rows'],saved['tic']),(3,['3','20']))
+            self.assertNotIn('someone',path.read_text())
     def test_named_agency_wins_in_both_orders(self):
         a=self.row();b=self.row(2,AGENCY_ACRONYM='')
         for rows in [[a,b],[b,a]]:

@@ -60,4 +60,10 @@ jobs:
             data/raw/new/novel-search/**/shortlist.json
             data/raw/new/novel-search/**/spending-search.json
             data/raw/new/novel-search/**/covered/*.json
+            data/raw/new/novel-search/**/sector-list.xml
+            data/raw/new/novel-search/**/sector-files-*.xml
+            data/raw/new/novel-search/**/toi.json
+            data/raw/new/novel-search/**/confirmed.json
+            data/raw/new/novel-search/**/community-ids.json
+            data/raw/new/novel-search/**/manifest.json
           retention-days: 90
