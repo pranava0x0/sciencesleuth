@@ -1,0 +1,59 @@
+"""Checks for scripts/trial_stats.py on hand-made records (standard library only).
+
+    python3 scripts/test_trial_stats.py
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import trial_stats as t
+
+BASE = dict(groupIds=['a', 'b'], nonInferiorityType='SUPERIORITY', statisticalMethod='ANCOVA', ciPctValue='95', ciNumSides='TWO_SIDED',
+            paramType='Mean Difference (Final Values)')
+
+
+def rec(**kw):
+    return dict(BASE, **kw)
+
+
+def main():
+    # t distribution against a textbook value: t = 2.0 with 10 degrees of freedom gives p = 0.0734.
+    assert abs(t.t_two_sided_p(2.0, 10) - 0.0734) < 1e-4
+    assert t.parse_p('p<.0001') == ('<', 0.0001) and t.parse_p('NS') is None and t.parse_p('= 0.03') == ('=', 0.03)
+    assert t.num('1,016') is None and t.num('-0.5') == -0.5
+
+    # Interval far from zero with a large p-value: gross, and nothing ordinary explains it.
+    a = rec(pValue='0.80', paramValue='5.0', ciLowerLimit='3.0', ciUpperLimit='7.0')
+    kind, imp = t.classify(a)
+    assert kind == 'p_large_ci_far' and t.explain(kind, a, imp) == 'unexplained'
+    # The same pattern around 1 is a ratio filed as a difference.
+    a = rec(pValue='0.80', paramValue='1.02', ciLowerLimit='0.90', ciUpperLimit='1.20')
+    kind, imp = t.classify(a)
+    assert kind == 'p_large_ci_far' and t.explain(kind, a, imp) == 'ratio posted under a difference label'
+    # A real, large odds ratio is not mistaken for a percentage scale.
+    a = rec(pValue='<0.001', paramType='Odds Ratio (OR)', paramValue='77.76', ciLowerLimit='47.49', ciUpperLimit='127.33')
+    assert t.classify(a)[0] == 'agree'
+    # Interval that just includes zero with p = 0.04 is a mild disagreement only.
+    a = rec(pValue='0.04', paramValue='1.0', ciLowerLimit='-0.05', ciUpperLimit='2.05')
+    assert t.classify(a)[0] == 'side_mismatch'
+    # One-sided and non-inferiority tests are out of scope.
+    assert not t.clean_scope(rec(pValueComment='One-sided test')) and not t.clean_scope(rec(nonInferiorityType='NON_INFERIORITY'))
+    assert t.impossible(rec(paramType='Odds Ratio (OR)', paramValue='-1.09', ciLowerLimit='-1.8', ciUpperLimit='-0.39')) == ['negative_ratio_registry_label']
+    assert t.impossible(rec(pValue='81.73')) == ['p_above_one']
+
+    # Spread: SDs of 2 in two groups of 50 give a standard error of 0.4 for the difference.
+    arms = [dict(g='a', v='10', sd='2', n='50'), dict(g='b', v='11', sd='2', n='50')]
+    ok = rec(oparam='MEAN', odisp='Standard Deviation', meas=arms, paramValue='-1', ciLowerLimit='-1.79', ciUpperLimit='-0.21')
+    assert t.spread_check(ok, 'PARALLEL')[1] == 'fits label'
+    # If those "SDs" were standard errors, the interval would be about seven times wider.
+    wide = dict(ok, ciLowerLimit='-6.54', ciUpperLimit='4.54')
+    label, verdict, r = t.spread_check(wide, 'PARALLEL')
+    assert verdict == 'fits standard error instead' and 6.5 < r < 7.5
+    assert t.spread_check(wide, 'CROSSOVER') is None
+    small = dict(wide, meas=[dict(m, n='12') for m in arms])
+    assert t.spread_check(small, 'PARALLEL') is None
+    print('trial_stats checks passed')
+
+
+if __name__ == '__main__':
+    main()
