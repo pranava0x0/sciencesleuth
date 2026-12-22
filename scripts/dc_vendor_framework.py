@@ -141,6 +141,8 @@ def office(committee, extra=None):
         return 'mayor'
     if re.search(r'\bBOARD OF ED|\bSBOE\b|STATE BOARD|SCHOOL BOARD', c):
         return 'school board'
+    if re.search(r'\bCONSTITUENTS?\b|\bCITIZEN SERVICE', c):
+        return 'council'
     if re.search(r'\bCOUNCIL|\bWARD\b|\bCHAIR(MAN|WOMAN)?\b|\bAT[- ]LARGE\b', c):
         return 'council'
     return ''
@@ -353,11 +355,13 @@ def rule_orders(rows, gift_day, kind):
     return dict(orders=len(hit), usd=usd, contracts=sorted({c for _, c in hit if c})[:8]) if usd >= RULE_FLOOR else None
 
 
-def links(orders, contracts, contributions, owners, certified, offices=None):
+def links(orders, contracts, contributions, owners, certified, offices=None, officers=None):
     """Gifts tied to each vendor, by grade:
       A  the company itself gave (same name after removing legal form)
       B  a listed owner gave and stated this company as employer (named)
       C  people who stated this company as employer gave (counted, never named)
+         An officer confirmed by hand (officers.json: {vendor key: [names]}) is graded B whatever employer they state,
+         marked 'confirmed officer', because officers sometimes state another employer or none.
       D  someone with a listed owner's name gave with another or no employer (counted, never named; may be a stranger)
     """
     keys, total, placed = defaultdict(set), Counter(), defaultdict(list)
@@ -387,6 +391,9 @@ def links(orders, contracts, contributions, owners, certified, offices=None):
                 for v in by_alias.get(k, ()):
                     if pk:
                         own[v].add(pk)
+    confirmed = {v: {person_key(n) for n in names} - {None} for v, names in (officers or {}).items()}
+    for v, ps in confirmed.items():
+        own[v] |= ps
     owner_of = defaultdict(set)
     for v, ps in own.items():
         for q in ps:
@@ -423,7 +430,9 @@ def links(orders, contracts, contributions, owners, certified, offices=None):
                 out[v].append(dict(rec, grade='C'))
         if pk:
             for v in owner_of.get(pk[:2], set()) - matched:
-                if any(same_person(pk, q) for q in own[v]):
+                if any(same_person(pk, q) for q in confirmed.get(v, ())):
+                    out[v].append(dict(rec, grade='B', donor=g['CONTRIBUTORNAME'], employer=g['EMPLOYER'], employer_match='confirmed officer'))
+                elif any(same_person(pk, q) for q in own[v]):
                     out[v].append(dict(rec, grade='D'))
     res = []
     for v, gs in out.items():
@@ -460,7 +469,7 @@ def main():
         f = RAW / 'offices.json'
         gifts = load('contributions')
         offices = json.loads(f.read_text()) if f.exists() else None
-        rows = links(orders, contracts, gifts, load('owners'), certified, offices)
+        rows = links(orders, contracts, gifts, load('owners'), certified, offices, json.loads(o.read_text()) if (o := RAW / 'officers.json').exists() else None)
         save('links.json', rows)
         unclear = Counter()
         for g in gifts:

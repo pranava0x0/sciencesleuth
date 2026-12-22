@@ -33,8 +33,8 @@ class Names(unittest.TestCase):
         self.assertIsNone(f.person_key('Acme Paint LLC'))
 
     def test_office(self):
-        self.assertEqual([f.office(x) for x in ('Zed for Mayor', 'Zed Ward 5', 'Zed for Attorney General', 'Friends of Zed', 'Zed for State Board of Education Ward 2', 'Ward 4 Democrats', 'DC Proud 2023', 'Example DC IEC')],
-                         ['mayor', 'council', 'attorney general', '', 'school board', 'party', 'exempt', 'independent'])
+        self.assertEqual([f.office(x) for x in ('Zed for Mayor', 'Zed Ward 5', 'Zed for Attorney General', 'Friends of Zed', 'Zed for State Board of Education Ward 2', 'Ward 4 Democrats', 'DC Proud 2023', 'Example DC IEC', 'Zed Constituent Services Fund')],
+                         ['mayor', 'council', 'attorney general', '', 'school board', 'party', 'exempt', 'independent', 'council'])
 
     def test_method(self):
         self.assertEqual([f.noncompetitive(m) for m in ('Sole Source', 'Exempt From Competition', 'Competitive Sealed Bid (IFB)', 'Human Care Agreements', '')], [True, True, False, None, None])
@@ -53,6 +53,13 @@ class Links(unittest.TestCase):
         self.assertEqual({k: v['gifts'] for k, v in r['sums'].items()}, dict(A=1, B=1, C=1, D=1))
         self.assertEqual(r['rule_checks'], 2)
         self.assertNotIn('Roe', str(r)); self.assertNotIn('70', str(r['named']))
+
+    def test_confirmed_officer(self):
+        g = [gift('Jane Doe', 70, '2024-05-01', employer='Self')]
+        args = [order('1', 'Acme Paint LLC', 3e5)], [], g, [], []
+        self.assertEqual(f.links(*args), [])
+        r = f.links(*args, officers={'ACME PAINT': ['Doe, Jane']})[0]
+        self.assertEqual(r['named'][0]['employer_match'], 'confirmed officer')
 
     def test_rule_edges(self):
         c = lambda *a, **k: f.clean_contracts([contract('C1', 'A B', *a, **k)])
