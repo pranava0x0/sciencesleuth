@@ -259,7 +259,9 @@ def level(points, name):
     bins = {k: v for k, v in binned(points, name).items() if len(v) >= MIN_PER_BIN}
     if not bins:
         return None
-    return dict(level=mean([mean(v) for v in bins.values()]), bins=len(bins), plates=sum(len(v) for v in bins.values()),
+    lo, hi = window_bounds(name)
+    dates = [jd for jd, _ in points if lo <= jd < hi and bin_of(jd) in bins]  # only the plates that enter the average
+    return dict(first_plate=jd_date(min(dates)).isoformat(), last_plate=jd_date(max(dates)).isoformat(), level=mean([mean(v) for v in bins.values()]), bins=len(bins), plates=sum(len(v) for v in bins.values()),
                 plates_in_window=sum(len(v) for v in binned(points, name).values()), counts=[len(bins[k]) for k in sorted(bins)])
 
 
@@ -378,7 +380,7 @@ def bin_table(stars):
             if vals and cb:
                 changes.append(mean(vals) - cb['level'])
         out.append(dict(bin=k, start=jd_date(lo).isoformat(), end=jd_date(hi).isoformat(), plates=len(mags),
-                        mean=mean(mags), mid_jd=(lo + hi) / 2, used=len(mags) >= MIN_PER_BIN,
+                        mean=mean(mags), first_plate=jd_date(min(tacc[key][0] for key in keys)).isoformat(), mid_jd=(lo + hi) / 2, used=len(mags) >= MIN_PER_BIN,
                         comparison_change_median=median(changes) if changes else None))
     return out
 
@@ -508,10 +510,11 @@ def chart(res, ev, wide):
     t2 = ('Automated blue magnitudes (DASCH); fainter is lower. Fade: %.2f ± %.2f mag' % (main['delta'], main['sigma'])) if wide \
         else 'DASCH blue magnitude; fainter is lower'
     desc = ('Blue magnitude of T Coronae Borealis on %d usable Harvard plates from 1940 to the February 1946 eruption, with 114-day averages. '
-            'The average is %.2f in the baseline window (December 1942 to November 1944) and %.2f in the dip window (March 1945 to the eruption), '
+            'The average is %.2f on the baseline plates (%s to %s) and %.2f on the dip plates (%s to %s), '
             '%.2f magnitudes fainter. Comparison stars on the same plates change by at most %.2f.'
-            % (sum(1 for jd, _ in acc.values() if x0 <= jd < ERUPTION_JD - END_GAP), main['baseline']['level'], main['dip']['level'],
-               main['delta'], main['comparison_delta_max_abs']))
+            % (sum(1 for jd, _ in acc.values() if x0 <= jd < ERUPTION_JD - END_GAP), main['baseline']['level'],
+               short_date(main['baseline']['first_plate']), short_date(main['baseline']['last_plate']), main['dip']['level'],
+               short_date(main['dip']['first_plate']), short_date(main['dip']['last_plate']), main['delta'], main['comparison_delta_max_abs']))
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-labelledby="t d">\n'
             '<title id="t">%s</title>\n<desc id="d">%s</desc>\n<rect width="%d" height="%d" fill="%s"/>\n'
             '<g font-family="Arial, sans-serif" fill="%s">\n<text x="%d" y="28" font-size="%d">%s</text>\n'
@@ -576,21 +579,23 @@ def page(res, ev):
     in_year = lambda y: [b for b in used if y <= jd_year(b['mid_jd']) < y + 1]
     b41, b44 = in_year(1941), in_year(1944)
     last = next(b for b in bins if b['bin'] == 0)
-    dip_used = [b for b in used if b['bin'] < WINDOWS['dip'][0]]
     comps = m['comparisons']
     cmin, cmax = min(c['delta'] for c in comps), max(c['delta'] for c in comps)
     six = s['six_months']
     title = 'Do Harvard plates alone show T Coronae Borealis fading before its 1946 eruption?'
-    desc = ('T Coronae Borealis was %.2f magnitudes fainter on Harvard plates from March 1945 to its February 1946 eruption than in 1943–44. '
-            'A reproduction of a published result.' % m['delta'])
-    answer = ('<p>Yes. On %d usable Harvard plates from %s to the eruption on 8 February 1946, T Coronae Borealis averaged blue magnitude %s. '
-              'On %d plates from %s to %s it averaged %s. The difference is a fade of %s magnitudes (± %s). We set a fade of at least %.2f '
+    desc = ('T Coronae Borealis was %.2f magnitudes fainter on Harvard plates from %s to %s than in 1943–44, before its February 1946 eruption. '
+            'A reproduction of a published result.' % (m['delta'], short_date(m['dip']['first_plate']), short_date(m['dip']['last_plate'])))
+    late = ('' if last.get('used') or not last['plates'] else
+            'Only %d usable plate%s from the last 114 days before the eruption on 8 February 1946, too few to enter the average; it reads %s. '
+            % (last['plates'], ' (%s) comes' % long_date(last['first_plate']) if last['plates'] == 1 else 's come', f2(last['mean'])))
+    answer = ('<p>Yes. On %d usable Harvard plates from %s to %s, T Coronae Borealis averaged blue magnitude %s. '
+              'On %d plates from %s to %s it averaged %s. The difference is a fade of %s magnitudes (± %s). %sWe set a fade of at least %.2f '
               'magnitudes, at the 95%% lower bound, as the test before looking at the measurements; the lower bound is %s. '
               'Four comparison stars measured on the same plates changed by %+.2f to %+.2f magnitudes over the same windows, so the fade '
               'is not a change in how the plates were calibrated. Published hand measurements put the fade at about one magnitude.</p>'
-              % (m['dip']['plates'], long_date(w['dip']['start']), f2(m['dip']['level']), m['baseline']['plates'],
-                 long_date(w['baseline']['start']), long_date(w['baseline']['end']), f2(m['baseline']['level']), f2(m['delta']),
-                 f2(m['sigma']), THRESHOLD, f2(m['lower95']), cmin, cmax))
+              % (m['dip']['plates'], long_date(m['dip']['first_plate']), long_date(m['dip']['last_plate']), f2(m['dip']['level']), m['baseline']['plates'],
+                 long_date(m['baseline']['first_plate']), long_date(m['baseline']['last_plate']), f2(m['baseline']['level']), f2(m['delta']),
+                 f2(m['sigma']), late, THRESHOLD, f2(m['lower95']), cmin, cmax))
     subject = ('<p>T Coronae Borealis (T CrB) is a recurrent nova: a white dwarf drawing gas from a red giant, which erupted in 1866 and '
                'again in February 1946. Before the 1946 eruption it faded for about a year. Astronomers now compare that fade with the star’s '
                'fading since 2023, to judge whether the next eruption is near. Harvard College Observatory photographed this part of the sky '
@@ -602,8 +607,8 @@ def page(res, ev):
              '(2026)</a> compare it with the fading since 2023. We repeated only the 1945 measurement, using the archive’s automated '
              'measurements alone and rules written down before reading them. We did not repeat the 2023 comparison.</p>' % LINKS)
     summary_rows = [
-        ('Baseline, %s to %s' % (short_date(w['baseline']['start']), short_date(w['baseline']['end'])), m['baseline']['plates'], m['baseline']['bins'], f2(m['baseline']['level'])),
-        ('Dip window, %s to the eruption' % short_date(w['dip']['start']), m['dip']['plates'], m['dip']['bins'], f2(m['dip']['level'])),
+        ('Baseline: plates used, %s to %s' % (long_date(m['baseline']['first_plate']), long_date(m['baseline']['last_plate'])), m['baseline']['plates'], m['baseline']['bins'], f2(m['baseline']['level'])),
+        ('Dip: plates used, %s to %s' % (long_date(m['dip']['first_plate']), long_date(m['dip']['last_plate'])), m['dip']['plates'], m['dip']['bins'], f2(m['dip']['level'])),
     ]
     tbl = ''.join('<tr><td>%s</td><td>%d</td><td>%d</td><td>%s</td></tr>' % r for r in summary_rows)
     tbl += '<tr><td><strong>Fade (dip minus baseline)</strong></td><td></td><td></td><td><strong>%s ± %s</strong></td></tr>' % (f2(m['delta']), f2(m['sigma']))
@@ -616,7 +621,7 @@ def page(res, ev):
         ('High state in 1941', 'B = %.1f' % pub['schaefer_1941_b'], yr(b41)),
         ('High state in 1944', 'B = %.1f' % pub['schaefer_1944_b'], yr(b44)),
         ('Bottom of the dip, “just before” the eruption', 'B = %.1f' % pub['schaefer_dip_b'],
-         '%s average of %d plates, %s–%s%s' % (f2(m['dip']['level']), m['dip']['plates'], short_date(w['dip']['start']), short_date(dip_used[-1]['end']),
+         '%s average of %d plates, %s–%s%s' % (f2(m['dip']['level']), m['dip']['plates'], short_date(m['dip']['first_plate']), short_date(m['dip']['last_plate']),
                                               ('; %d plate%s after that, at %s' % (last['plates'], '' if last['plates'] == 1 else 's', f2(last['mean'])))
                                               if last['plates'] and not last.get('used') else '')),
         ('Size of the fade', 'about %.1f (10.7 to 11.7)' % pub['schaefer_fade'], '%s ± %s' % (f2(m['delta']), f2(m['sigma']))),
@@ -685,7 +690,7 @@ def page(res, ev):
 {answer}
 {subject}
 {repro}
-<figure><picture><source media="(max-width: 600px)" srcset="assets/tcrb-dip-mobile.svg"><img src="assets/tcrb-dip.svg" alt="Light curve of T Coronae Borealis on Harvard plates, 1940 to 1946. 114-day averages sit near magnitude 10.5 in 1943 and 1944 and near 11.3 from March 1945 to the eruption; the comparison-star line stays near zero."></picture><figcaption>Larger magnitudes are fainter, so the fade runs downward. Shaded: the baseline and dip windows, set before the data were read. <a href="data/tcrb-dip.json">Every figure</a>.</figcaption></figure>
+<figure><picture><source media="(max-width: 600px)" srcset="assets/tcrb-dip-mobile.svg"><img src="assets/tcrb-dip.svg" alt="Light curve of T Coronae Borealis on Harvard plates, 1940 to 1946. 114-day averages sit near magnitude 10.5 in 1943 and 1944 and near 11.3 from March to October 1945; the comparison-star line stays near zero."></picture><figcaption>Larger magnitudes are fainter, so the fade runs downward. Shaded: the baseline and dip windows, set before the data were read. <a href="data/tcrb-dip.json">Every figure</a>.</figcaption></figure>
 <table><thead><tr><th>Window</th><th>Plates</th><th>Bins</th><th>Mean blue magnitude</th></tr></thead><tbody>{tbl}</tbody></table>
 <h3>How do the comparison stars behave on the same plates?</h3>
 <div class="wide-table"><table><thead><tr><th>Star</th><th>B</th><th>B−V</th><th>From T CrB</th><th>Plates, dip / baseline</th><th>Change, dip minus baseline</th></tr></thead><tbody>{comp_rows}</tbody></table></div>
