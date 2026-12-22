@@ -122,11 +122,11 @@ class TideFloods(unittest.TestCase):
         h = self.html
         self.assertIn('<h2>Have high-tide flood days in Washington, DC multiplied?</h2>', h)
         self.assertIn('<p class="category">Environment · Tide gauge</p>', h)
-        self.assertIn('<strong>New check.</strong>', h)
+        self.assertIn('<strong>Earlier work.</strong>', h)
         self.assertIn('<strong>What this does not show.</strong>', h)
         self.assertIn('This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.', h)
         self.assertIn('<a href="./">← All investigations</a>', h)
-        self.assertLess(h.index('<figure>'), h.index('<strong>New check.</strong>'))
+        self.assertLess(h.index('<figure>'), h.index('<strong>Earlier work.</strong>'))
         self.assertIn('mean higher high water', h)
         self.assertIn('station datum', h)
         outside = re.sub(r'<details.*?</details>', '', h, flags=re.S)

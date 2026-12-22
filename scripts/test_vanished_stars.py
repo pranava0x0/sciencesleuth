@@ -52,7 +52,7 @@ class VanishedStars(unittest.TestCase):
   self.assertEqual(self.html.count('<tr><td>1950 transient')+self.html.count('<tr><td>1952 source')+self.html.count('<tr><td>2020 list'),19)
  def test_required_text(self):
   h=self.html
-  for t in ('Space · Archive check','<strong>New check.</strong>','<strong>What this does not show.</strong>','This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.','<a href="./">← All investigations</a>','Hambly and Blair','Villarroel','photographic plates','limiting magnitude','transient'):
+  for t in ('Space · Archive check','<strong>Earlier work.</strong>','<strong>What this does not show.</strong>','This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.','<a href="./">← All investigations</a>','Hambly and Blair','Villarroel','photographic plates','limiting magnitude','transient'):
    self.assertIn(t,h)
   self.assertTrue(h.count('<details>')>=3);self.assertNotIn('Co-Authored',h)
  def test_inputs_small_and_hashed(self):
