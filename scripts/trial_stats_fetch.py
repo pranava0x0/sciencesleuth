@@ -32,7 +32,7 @@ QUERY = {
     'aggFilters': 'results:with,studyType:int',
     'pageSize': '100',
     'fields': ','.join([
-        'protocolSection.identificationModule.nctId',
+        'protocolSection.identificationModule',
         'protocolSection.statusModule',
         'protocolSection.sponsorCollaboratorsModule.leadSponsor',
         'protocolSection.designModule',
@@ -67,6 +67,7 @@ def study_row(s):
     lead = p.get('sponsorCollaboratorsModule', {}).get('leadSponsor', {})
     return {
         'nct': p.get('identificationModule', {}).get('nctId'),
+        'title': ' / '.join(t for t in (p.get('identificationModule', {}).get('briefTitle'), p.get('identificationModule', {}).get('officialTitle')) if t)[:400],
         'sponsor_class': lead.get('class'),
         'phases': d.get('phases'),
         'allocation': di.get('allocation'),
@@ -80,6 +81,15 @@ def study_row(s):
     }
 
 
+def participant_counts(*sources):
+    """Group sizes from the first denominator counted in participants; other units (lesions, eyes, clinics) are not sizes."""
+    for src in sources:
+        for den in src or []:
+            if 'participant' in (den.get('units') or '').lower():
+                return {c.get('groupId'): c.get('value') for c in den.get('counts') or []}
+    return {}
+
+
 def measurements(om, group_ids):
     """Group values for an outcome, only when it has one class and one category."""
     classes = om.get('classes') or []
@@ -88,14 +98,7 @@ def measurements(om, group_ids):
     cats = classes[0].get('categories') or []
     if len(cats) != 1:
         return None
-    denoms = {}
-    for src in (classes[0].get('denoms'), om.get('denoms')):
-        for den in src or []:
-            if 'articipant' in (den.get('units') or '') or not denoms:
-                for c in den.get('counts') or []:
-                    denoms.setdefault(c.get('groupId'), c.get('value'))
-        if denoms:
-            break
+    denoms = participant_counts(classes[0].get('denoms'), om.get('denoms'))
     out = []
     for m in cats[0].get('measurements') or []:
         if group_ids and m.get('groupId') not in group_ids:
@@ -137,11 +140,7 @@ def baseline_row(s, nct):
     if not b:
         return None
     groups = {g.get('id'): (g.get('title') or '')[:80] for g in b.get('groups') or []}
-    denoms = {}
-    for den in b.get('denoms') or []:
-        if 'articipant' in (den.get('units') or '') or not denoms:
-            for c in den.get('counts') or []:
-                denoms.setdefault(c.get('groupId'), c.get('value'))
+    denoms = participant_counts(b.get('denoms'))
     age, sex = None, None
     for m in b.get('measures') or []:
         title = (m.get('title') or '').lower()
@@ -154,7 +153,7 @@ def baseline_row(s, nct):
                        'vals': [{'g': x.get('groupId'), 'v': x.get('value'), 'sd': x.get('spread'),
                                  'lo': x.get('lowerLimit'), 'hi': x.get('upperLimit')}
                                 for x in cats[0].get('measurements') or []]}
-                cd = {c.get('groupId'): c.get('value') for den in (classes[0].get('denoms') or []) for c in den.get('counts') or []}
+                cd = participant_counts(classes[0].get('denoms'))
                 if cd:
                     age['n'] = cd
         if sex is None and title.startswith('sex') and m.get('paramType') == 'COUNT_OF_PARTICIPANTS' and len(classes) == 1:
