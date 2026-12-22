@@ -1,0 +1,43 @@
+name: Spending follow-up
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths: [scripts/dc_spending_followup_fetch.py, scripts/dc_supplier_years.py, .github/workflows/spending-followup.yml]
+permissions:
+  contents: read
+jobs:
+  followup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out exact event commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/$REPOSITORY.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Rerun all existing spending checks on saved inputs
+        run: python3 scripts/run_detectors.py --date 2026-12-21
+      - name: Compare suppliers across recorded fiscal years
+        run: python3 scripts/dc_supplier_years.py
+      - name: Install document tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-eng
+      - name: Capture targeted public documents and records
+        run: python3 scripts/dc_spending_followup_fetch.py
+      - name: Archive results and source documents
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: spending-followup-results-and-sources
+          retention-days: 90
+          path: |
+            source-audit/
+            docs/data/detectors/2026-12-21/
+            docs/data/dc-supplier-years.json
+          if-no-files-found: error
