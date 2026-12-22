@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-21",
- "links": 1051,
+ "checked": "2026-12-22",
+ "links": 1162,
  "counts": {
-  "blocked": 39,
-  "broken": 11,
-  "error": 11,
-  "ok": 990
+  "blocked": 43,
+  "broken": 5,
+  "error": 14,
+  "ok": 1100
  },
  "rule": "HEAD then GET; 401/403/405/406/429 counted as blocked, 404/410 as broken, network and 5xx failures as error",
  "problems": [
@@ -110,26 +110,6 @@
    ]
   },
   {
-   "url": "https://cab.dc.gov/search/node",
-   "status": 403,
-   "error": null,
-   "final_url": null,
-   "verdict": "blocked",
-   "pages": [
-    "dc-vendor-profiles.html"
-   ]
-  },
-  {
-   "url": "https://cab.dc.gov/search/site/",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "dc-vendor-profiles.html"
-   ]
-  },
-  {
    "url": "https://cbe.dslbd.dc.gov/public/certification/search.aspx",
    "status": null,
    "error": "timeout: timed out",
@@ -137,16 +117,6 @@
    "verdict": "error",
    "pages": [
     "dc-vendor-profiles.html"
-   ]
-  },
-  {
-   "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/district-of-columbia-administrative-code/title-6-personnel/subtitle-6-b-government-personnel/chapter-6-b19-incentive-awards/rule-6-b1905-non-monetary-awards",
-   "status": null,
-   "error": "gaierror: [Errno 8] nodename nor servname provided, or not known",
-   "final_url": null,
-   "verdict": "error",
-   "pages": [
-    "dc-case-studies.html"
    ]
   },
   {
@@ -180,23 +150,14 @@
    ]
   },
   {
-   "url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859/artifacts/17463587218",
+   "url": "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/source-documents/README.md",
    "status": 404,
    "error": null,
    "final_url": null,
    "verdict": "broken",
    "pages": [
-    "dc-fraud-methods.html"
-   ]
-  },
-  {
-   "url": "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_linked_purchases.py",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "dc-case-studies.html"
+    "dc-fraud-methods.html",
+    "dc.html"
    ]
   },
   {
@@ -217,26 +178,6 @@
    "verdict": "broken",
    "pages": [
     "gaia-dr4-transits.html"
-   ]
-  },
-  {
-   "url": "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/novel_search.py",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "dc-hardware-orders.html"
-   ]
-  },
-  {
-   "url": "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-hardware-orders",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "dc-hardware-orders.html"
    ]
   },
   {
@@ -300,16 +241,6 @@
    ]
   },
   {
-   "url": "https://ocp.dc.gov/page/dc-supply-schedule",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "dc-vendor-profiles.html"
-   ]
-  },
-  {
    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/page_content/attachments/DCSS%20Supply%20Schedule%20AWARDED%207-25-22%20.pdf",
    "status": 404,
    "error": null,
@@ -325,16 +256,6 @@
    "error": null,
    "final_url": null,
    "verdict": "blocked",
-   "pages": [
-    "dc-vendor-profiles.html"
-   ]
-  },
-  {
-   "url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=EdConnective",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
    "pages": [
     "dc-vendor-profiles.html"
    ]
@@ -380,6 +301,16 @@
    ]
   },
   {
+   "url": "https://projects.propublica.org/nonprofits/search?q=EdConnective",
+   "status": 403,
+   "error": null,
+   "final_url": null,
+   "verdict": "blocked",
+   "pages": [
+    "dc-vendor-profiles.html"
+   ]
+  },
+  {
    "url": "https://sam.gov/api/prod/entity-information/v2/entities",
    "status": 400,
    "error": null,
@@ -410,6 +341,16 @@
    ]
   },
   {
+   "url": "https://www.aanda.org/articles/aa/full_html/2016/03/aa27329-15/aa27329-15.html",
+   "status": 403,
+   "error": null,
+   "final_url": null,
+   "verdict": "blocked",
+   "pages": [
+    "gaia-koi-wobble.html"
+   ]
+  },
+  {
    "url": "https://www.axios.com/local/washington-dc/2024/09/04/humane-rescue-alliance-contract-ends-dc",
    "status": 403,
    "error": null,
@@ -417,6 +358,36 @@
    "verdict": "blocked",
    "pages": [
     "dc-vendor-profiles.html"
+   ]
+  },
+  {
+   "url": "https://www.bts.gov/data-spotlight/commercial-aviation-2020-downturn-airline-passengers-employment-profits-and-flights",
+   "status": 403,
+   "error": null,
+   "final_url": null,
+   "verdict": "blocked",
+   "pages": [
+    "airport-flights.html"
+   ]
+  },
+  {
+   "url": "https://www.bts.gov/data-spotlight/flight-cancellations-stabilize-may-total-flights-hit-another-record-low",
+   "status": 403,
+   "error": null,
+   "final_url": null,
+   "verdict": "blocked",
+   "pages": [
+    "airport-flights.html"
+   ]
+  },
+  {
+   "url": "https://www.cato.org/blog/too-hot-washington-climate-mystery",
+   "status": 403,
+   "error": null,
+   "final_url": null,
+   "verdict": "blocked",
+   "pages": [
+    "dc-heat-record.html"
    ]
   },
   {
@@ -583,6 +554,16 @@
    ]
   },
   {
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1",
+   "status": 400,
+   "error": null,
+   "final_url": null,
+   "verdict": "error",
+   "pages": [
+    "dc-heat-record.html"
+   ]
+  },
+  {
    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743",
    "status": 400,
    "error": null,
@@ -590,6 +571,16 @@
    "verdict": "error",
    "pages": [
     "river-tunnels.html"
+   ]
+  },
+  {
+   "url": "https://www.samufirstresponse.org/",
+   "status": 503,
+   "error": null,
+   "final_url": null,
+   "verdict": "error",
+   "pages": [
+    "dc-vendor-profiles.html"
    ]
   },
   {
@@ -613,6 +604,26 @@
    ]
   },
   {
+   "url": "https://www.washingtonpost.com/news/capital-weather-gang/wp/2013/11/21/inside-washington-d-c-s-urban-heat-island-effect/",
+   "status": null,
+   "error": "timeout: The read operation timed out",
+   "final_url": null,
+   "verdict": "error",
+   "pages": [
+    "dc-heat-record.html"
+   ]
+  },
+  {
+   "url": "https://www.washingtonpost.com/news/capital-weather-gang/wp/2015/08/05/is-washington-d-c-s-official-temperature-station-reading-way-too-hot/",
+   "status": null,
+   "error": "timeout: The read operation timed out",
+   "final_url": null,
+   "verdict": "error",
+   "pages": [
+    "dc-heat-record.html"
+   ]
+  },
+  {
    "url": "https://www.washingtontimes.com/news/2004/apr/15/20040415-110812-3039r/",
    "status": 403,
    "error": null,
@@ -629,6 +640,7 @@
   "https://19january2025snapshot.epa.gov/climate-indicators/cherry-blossoms",
   "https://51st.news/gas-explosion-1433-columbia-tenants-housing-affordability/",
   "https://api.starglass.cfa.harvard.edu/public/plates/p/dnb03344",
+  "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8594900/datums.json?units=english",
   "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8594900/floodlevels.json",
   "https://api.usaspending.gov/api/v2/awards/ASST_NON_2139897301_073/",
   "https://api.usaspending.gov/api/v2/awards/ASST_NON_4669627308_073/",
@@ -641,6 +653,7 @@
   "https://api.usaspending.gov/api/v2/recipient/8fc32b54-1e83-4c0e-64f9-4dd7d03455c4-C/?year=all",
   "https://api.usaspending.gov/api/v2/recipient/94853e7b-47ae-4c69-ac86-da9d0b9824ca-P/?year=all",
   "https://api.usaspending.gov/api/v2/recipient/f8741bd5-d69c-f3e0-69b9-093f0f15566a-C/?year=all",
+  "https://api.water.noaa.gov/nwps/v1/gauges/WASD2",
   "https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx",
   "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.125",
   "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.140",
@@ -655,20 +668,31 @@
   "https://archive.stsci.edu/pub/kepler/lightcurves/0073/007300182/",
   "https://archive.stsci.edu/pub/kepler/target_pixel_files/0073/007300182/",
   "https://arxiv.org/abs/0911.1326",
+  "https://arxiv.org/abs/1511.00643",
+  "https://arxiv.org/abs/1512.02559",
   "https://arxiv.org/abs/1710.06758",
   "https://arxiv.org/abs/1911.05068",
   "https://arxiv.org/abs/2106.11780",
+  "https://arxiv.org/abs/2303.04933",
   "https://arxiv.org/abs/2310.09035",
   "https://arxiv.org/abs/2402.00497",
+  "https://arxiv.org/abs/2504.20592",
+  "https://arxiv.org/abs/2601.16190",
+  "https://arxiv.org/abs/2607.15245",
+  "https://arxiv.org/abs/2607.20643",
+  "https://arxiv.org/abs/2609.02726",
   "https://arxiv.org/abs/2612.03385",
   "https://arxiv.org/abs/2612.13605",
+  "https://arxiv.org/abs/2612.18692",
   "https://arxiv.org/abs/2612.19240",
   "https://arxiv.org/abs/2612.25358",
+  "https://arxiv.org/abs/2612.30798",
   "https://arxiv.org/html/2609.30669v1",
   "https://bega.dc.gov/sites/bega/files/publication/attachments/%2323-0006-F%20David%20Deboer%20Final%20Decision.pdf",
   "https://bega.dc.gov/sites/bega/files/publication/attachments/In%20Re%20C.%20Garris.pdf",
   "https://blueskyeconstruction.com/",
   "https://cab.dc.gov/event/d-1454-fort-myer-construction-corporation-trial",
+  "https://cab.dc.gov/page/search-pending-and-closed-cases",
   "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/page_content/attachments/po_ocp_chapter_2014j.pdf",
   "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20Government%20-%20UG%20S22.pdf",
   "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/DC%20UG%20FS%202025.pdf",
@@ -679,6 +703,21 @@
   "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/GAP%20-%20Purchase%20Card%20%28final%29%28H%29_1.pdf",
   "https://cis.scc.virginia.gov/",
   "https://cityschoolscollab.org/",
+  "https://clinicaltrials.gov/data-api/api",
+  "https://clinicaltrials.gov/study/NCT00308737?tab=results",
+  "https://clinicaltrials.gov/study/NCT00676143?tab=results",
+  "https://clinicaltrials.gov/study/NCT00945100?tab=results",
+  "https://clinicaltrials.gov/study/NCT01205776?tab=results",
+  "https://clinicaltrials.gov/study/NCT01379664?tab=results",
+  "https://clinicaltrials.gov/study/NCT02058147?tab=results",
+  "https://clinicaltrials.gov/study/NCT02146430?tab=results",
+  "https://clinicaltrials.gov/study/NCT02187159?tab=results",
+  "https://clinicaltrials.gov/study/NCT02187471?tab=results",
+  "https://clinicaltrials.gov/study/NCT03034915?tab=results",
+  "https://clinicaltrials.gov/study/NCT03495102?tab=results",
+  "https://clinicaltrials.gov/study/NCT03530098?tab=results",
+  "https://clinicaltrials.gov/study/NCT03734237?tab=results",
+  "https://clinicaltrials.gov/study/NCT04657016?tab=results",
   "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51",
   "https://code.dccouncil.gov/us/dc/council/code/sections/2-218.02",
   "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02",
@@ -1082,6 +1121,9 @@
   "https://corponline.dlcp.dc.gov/",
   "https://dasch.cfa.harvard.edu/dr7/",
   "https://dasch.cfa.harvard.edu/dr7/data-products/",
+  "https://dasch.cfa.harvard.edu/dr7/ki/",
+  "https://dasch.cfa.harvard.edu/dr7/reduce-lightcurve/",
+  "https://dasch.cfa.harvard.edu/dr7/web-apis/",
   "https://data.sba.gov/dataset/ppp-foia",
   "https://data.wa.gov/",
   "https://data.wa.gov/d/6fx9-ncas",
@@ -1106,7 +1148,6 @@
   "https://dcauditor.org/wp-content/uploads/2026/06/Top.District.Vendors.Report.6.18.26.Web_-1.pdf",
   "https://dcauditor.org/wp-content/uploads/2026/11/FY25-ODCA-Payment-Dashboard-Data.csv",
   "https://dccouncil.gov/week-6-16-6-20-2025/",
-  "https://dccouncil.gov/week-7-2-7-6-2018/",
   "https://dccouncil.gov/week-8-18-8-22-2025/",
   "https://dccouncil.gov/wp-content/uploads/2018/11/VEIC-SEU-MultiyrResolution10-18-18-1.pdf",
   "https://dccouncil.gov/wp-content/uploads/2018/budget_responses/DPWATT.pdf",
@@ -1131,6 +1172,7 @@
   "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1.pdf",
   "https://dccouncil.gov/wp-content/uploads/2026/04/FB0_FY27_Attachment-I.pdf",
   "https://dchealth.dc.gov/release/dc-health-partners-brandywine-valley-spca-enhance-animal-services",
+  "https://dcist.com/story/12/08/17/resolved-ronald-reagan-is-ruining-d/",
   "https://dcist.com/story/22/07/27/nonprofits-aid-migrants-bused-dc-bowser-administration",
   "https://dcist.com/story/23/08/18/dc-humane-rescue-alliance-dogs-conditions",
   "https://dcps.dc.gov/node/1320606",
@@ -1143,11 +1185,13 @@
   "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?DownloadFile=%7B5BEB9144-16DC-4D05-B654-E7952B630FC6%7D",
   "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?DownloadFile=E0B7545F-0000-C18D-8D69-C19C593D7E29",
   "https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=27-1800",
+  "https://ddotsites.com/tablepress/bid-tabulations/",
   "https://des.wa.gov/policies-legal/policies-laws-rules-search/direct-buy-procurementspurchases-des-125-03",
   "https://des.wa.gov/policies-legal/policies-laws-rules-search/reporting-agency-contracts-des-210-01",
   "https://des.wa.gov/policies-legal/policies-laws-rules-search/sole-source-contracts-des-140-00",
   "https://des.wa.gov/purchase/washington-state-procurement-manual/access-sole-source-contracts-database",
   "https://des.wa.gov/sites/default/files/policy-documents/Archived-POL-DES-125-03DirectBuy-2020-03-17-2025-08-31.pdf",
+  "https://des.wa.gov/sites/default/files/policy-documents/ArchivedPolicy-DES-125-03DirectBuy20220318.pdf",
   "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
   "https://des.wa.gov/sites/default/files/policy-documents/Policy-DES-140-00SoleSource.pdf",
   "https://dgs.dc.gov/page/office-administrative-hearings-build-out-project",
@@ -1163,38 +1207,60 @@
   "https://doee.dc.gov/sites/default/files/dc/sites/doee/publication/attachments/FINAL_SEUAB%202022%20Annual%20Report.pdf",
   "https://doee.dc.gov/sites/default/files/dc/sites/doee/publication/attachments/SIGNED_DCSEUAB%2024%27%20%26%2025%27%20Annual%20Report.pdf",
   "https://doee.dc.gov/sites/default/files/dc/sites/doee/service_content/attachments/FULL_%20MOD%2024_DCSEU%20Contract.pdf",
+  "https://doi.org/10.1007/s00376-021-0290-0",
+  "https://doi.org/10.1017/S1743921312000166",
   "https://dpw.dc.gov/sites/default/files/dc/sites/dpw/release_content/attachments/DPW%20BOH_Acting%20Director%20Spriggs.pdf",
+  "https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx",
   "https://dsd.maryland.gov/regulations/Pages/26.08.02.03-3.aspx",
   "https://dslbd.dc.gov/page/suspendedrevoked-certified-business-enterprises-list",
   "https://dslbd.dc.gov/sites/default/files/dc/sites/dslbd/Voluntary%20Rescindapril.pdf",
   "https://eab.com/wp-content/uploads/2019/08/Coaching-Partner-Organization-Guide_062518-3.pdf",
+  "https://econ-papers.upf.edu/papers/1765.pdf",
   "https://edpm.dc.gov/chapter/19/",
   "https://eml.berkeley.edu/~saez/course/kleven_annualreview.pdf",
   "https://en.wikipedia.org/wiki/Fort_Myer_Construction",
+  "https://energy.usgs.gov/uswtdb/",
   "https://exofop.ipac.caltech.edu/tess/target.php?id=272708009",
+  "https://exofop.ipac.caltech.edu/tess/target.php?id=KIC%2010917043",
   "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/DisplayOverview/nph-DisplayOverview?objname=KOI-6930.01",
   "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TblView/nph-tblView?app=ExoTbls&config=cumulative",
   "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/006/006697/006697817/dv/kplr006697817-001-20160209194854_dvs.pdf",
   "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/007/007300/007300182/dv/kplr007300182-001-20160209194854_dvs.pdf",
   "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/010/010917/010917043/dv/kplr010917043-001-20160209194854_dvs.pdf",
   "https://gea.esac.esa.int/archive/",
+  "https://github.com/Ekeichi/gaia-companion-hunt",
   "https://github.com/GMU-CherryBlossomCompetition/peak-bloom-prediction/blob/main/data/washingtondc.csv",
   "https://github.com/RazvanRanca/UnShredder",
+  "https://github.com/colinake/kepler-gaia-dr4",
+  "https://github.com/damianfye/palomar-transients/blob/main/REPORT.md",
+  "https://github.com/dougchini/kepler-koi-gaia-dr4",
+  "https://github.com/elricfd/ctgcheck",
+  "https://github.com/macrogrants/skydex/blob/main/findings/roman-gaia-dr4-exoplanet-companion-imaging.md",
+  "https://github.com/nichher/koi-gaia-dr4",
+  "https://github.com/nulljosh/ergot/blob/main/medicine/docs/SDSE-NOTE.md",
   "https://github.com/pranava0x0/sciencesleuth",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/backlog.md",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/dc-caps/caps.json",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/dc-pattern-context/case-studies.json",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/dc-vendors/profiles.json",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/gaia-koi-wobble/gaia_star_parameters.json",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/gaia-koi-wobble/k00422_star.json",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/gaia-koi-wobble/normal_points.json",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/gaia-koi-wobble/prior_catalogue_check.json",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/gaia-koi-wobble/table_recheck.json",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/data/rules/thresholds.json",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/docs/KEPLER-METHOD.md",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/docs/ROMAN-METHOD.md",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/airport_flights.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/cherry_bloom.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_100k_line.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_caps_page.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_limits.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_card_outliers.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_citywide.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_heat_record.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_history_dyrs_card_context.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_linked_purchases.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_million_line.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_pattern_context.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_purchases.py",
@@ -1228,10 +1294,15 @@
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/environment_stellar_depth.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/environment_tess_k07833.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/federal_cohorts.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/federal_sat.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/federal_sat_fetch.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/gaia_dr4_check.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/gaia_koi_wobble.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/gaia_koi_wobble_fetch.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/kepler_binary.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/kepler_two_more.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/md_board_line.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/novel_search.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/ppp_loans.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/river_tunnels.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/roman_kepler_field.py",
@@ -1239,36 +1310,54 @@
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/shredded.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/stellar_independent_registration.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/stellar_localization_REPRODUCTION.md",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/tcrb_dip.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/tcrb_dip_fetch.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/trial_stats.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/trial_stats_fetch.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/va_purchase_limits.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/va_purchase_limits_fetch.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/vanished_stars.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/vanished_stars_fetch.py",
   "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/wa_sole_source.py",
+  "https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/wind_farm_stations.py",
+  "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/airport-flights",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/cherry-bloom",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-100k-line",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-card-limits",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-card-outliers",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-contract-list",
+  "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-hardware-orders",
+  "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-heat-record",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-million-line",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-pattern-context",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-tide-floods",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/dc-year-end",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/detectors",
+  "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/federal-sat",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/gaia-dr4",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/md-board-line",
+  "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/tcrb-dip",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/va-purchase-limits",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/vanished-stars",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/wa-sole-source",
+  "https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/wind-farm-stations",
   "https://github.com/pranava0x0/sciencesleuth/tree/main/scripts/detectors",
+  "https://github.com/sulicny/tabby-gaia-dr4-prereg",
   "https://gov.uk/government/publications/national-fraud-initiative-reports/national-fraud-initiative-report-2022-2024-html",
   "https://guide.iacrc.org/detection/red-flags-of-corruption-bid-rigging-and-other-schemes/automated-tests-for-collusive-bidding-and-data-required-to-conduct-them/",
   "https://hechingerreport.org/?p=26102",
   "https://ideas.repec.org/a/spr/empeco/v64y2023i1d10.1007_s00181-022-02250-4.html",
   "https://ideascripting.com/node/6",
+  "https://iopscience.iop.org/article/10.1088/1748-9326/8/3/034006",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0027439",
   "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/",
+  "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB964",
+  "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0544",
+  "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB311",
   "https://lims.dccouncil.gov",
   "https://lims.dccouncil.gov/",
   "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/140B26B4-E4B0-485D-8314-4B6C02512CCC",
+  "https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/150FE589-4E5E-4EB6-9B52-6764F4F6742B",
   "https://lims.dccouncil.gov/Legislation/AU26-0042",
   "https://lims.dccouncil.gov/Legislation/B21-0477",
   "https://lims.dccouncil.gov/Legislation/B24-0212",
@@ -1471,6 +1560,7 @@
   "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+AGENCY+%3D+%27District+of+Columbia+Public+Schools%27+AND+VENDOR_NAME+LIKE+%27ABC+TECHNICAL%25%27&groupByFieldsForStatistics=CASE+WHEN+TRANSACTION_AMOUNT+%3E%3D+4900+AND+TRANSACTION_AMOUNT+%3C+5000+THEN+%27near%27+ELSE+%27other%27+END&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%2C+%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_AMOUNT%22%2C+%22outStatisticFieldName%22%3A+%22total%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22TRANSACTION_DATE%22%2C+%22outStatisticFieldName%22%3A+%22last%22%7D%5D&f=json",
   "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27%25SAMU%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson",
   "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27MDM%25%27&outFields=VENDOR_NAME&returnDistinctValues=true&returnGeometry=false&f=pjson",
+  "https://mason.gmu.edu/~bklinger/Weather/dchotdays.html",
   "https://mayor.dc.gov/node/1775366",
   "https://mayor.dc.gov/release/mayor-bowser-public-calendar-wednesday-april-9-2025",
   "https://mdprocurement.freshdesk.com/support/solutions/articles/70000589263-viewing-awarded-contracts-vendor-",
@@ -1478,12 +1568,14 @@
   "https://mgaleg.maryland.gov/2023RS/fnotes/bil_0003/hb0543.pdf",
   "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
   "https://mn.gov/mmb-stat/documents/internal-control/fraud-awareness-week/2026-ACFE-report-to-the-nations.pdf",
+  "https://noaa-isd-pds.s3.amazonaws.com/index.html",
   "https://oag.dc.gov/node/2802",
   "https://oag.dc.gov/release/attorney-general-schwalb-announces-fort-myer",
   "https://oca.dc.gov/sites/default/files/dc/sites/oca/FY25%20PAR%20-%20DMHHS.pdf",
   "https://oca.dc.gov/sites/default/files/dc/sites/oca/FY25%20PAR%20-%20OCP.pdf",
   "https://oca.dc.gov/sites/default/files/dc/sites/oca/FY26%20Plan%20-%20OCP.pdf",
   "https://occrp.org/en/news/us-trappers-become-the-trapped-in-red-light-camera-bribe-case",
+  "https://ocp.dc.gov/page/district-columbia-supply-schedule-dcss",
   "https://ocp.dc.gov/page/excluded-parties-list",
   "https://ocp.dc.gov/release/testimony-nancy-hapeman-agency-performance-fy14-and-fy15-date",
   "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/documents/DCSS%20Supply%20Schedule%20AWARDED%2012-14-26.pdf",
@@ -1500,6 +1592,7 @@
   "https://oig.dc.gov/search?search_api_fulltext=SAMU",
   "https://oig.dc.gov/sites/default/files/DCOIG_Report_2026-ES-02.pdf",
   "https://oig.dc.gov/sites/default/files/Reports/13-1-06MA.pdf",
+  "https://oig.dc.gov/sites/default/files/Reports/DCOIG_Memo_SAR_20-00456-YM_Sentencing.pdf",
   "https://oig.dc.gov/sites/default/files/Reports/DCOIG_Report_25-1-01MA%28a%29.pdf",
   "https://oig.dc.gov/sites/default/files/Reports/Final%20Report%20--%20Evaluation%20of%20the%20Buzzard%20Point%20and%20St%20Elizabeths%20Solicit_0.pdf",
   "https://oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%28b%29%20--%20COVID%2019%20Emergency%20Procurement%20Risk%20Assessment.pdf",
@@ -1519,6 +1612,7 @@
   "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf",
   "https://ota.dc.gov/service/emergency-housing",
   "https://ouc.dc.gov/node/1793341",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8667656",
   "https://procurement.maryland.gov/wp-content/uploads/sites/12/2024/04/DGS-OSP-BPW-Approval-Authority-Chart-Revised-10-17-2024.pdf",
   "https://public.destinyhosted.com/wilcodocs/2025/COM/20251125_1944/38619_Dell_Q-3000195743414.1_FY26_Bulk_order_1_Redacted.pdf",
   "https://rcarril.com/carrilJMP.pdf",
@@ -1535,16 +1629,24 @@
   "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
   "https://scrollprize.org/data_datasets",
   "https://sonar.ch/documents/305523/files/WP_SES_484.pdf",
+  "https://spotlightdc.org/emmanuel-irono-barred-dc-contracts-restaurant-empire/",
   "https://startpage.mapquest.com/us/district-of-columbia/bayne-llc-536776234",
   "https://thebaynecorporation.com/",
   "https://waterdata.usgs.gov/monitoring-location/01646500/",
   "https://waterdata.usgs.gov/monitoring-location/USGS-01649500/",
   "https://waterdata.usgs.gov/monitoring-location/USGS-01651812/",
   "https://waterdata.usgs.gov/monitoring-location/USGS-01651827/",
+  "https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf",
+  "https://wes.copernicus.org/preprints/wes-2026-118/wes-2026-118.pdf",
+  "https://wideworldofweather.blogspot.com/2015/08/where-has-triple-digit-heat-gone.html",
   "https://wjla.com/news/local/fort-myer-construction-corporation-office-of-the-attorney-general-district-of-columbia-washington-dc-anacostia-river-anacostia-riverkeeper-trey-sherard-pollution-lawsuit-settlement-waterways-stormwater-petroleum-soap-salt-sediment-department-of-energy",
+  "https://wtop.com/dc/2018/08/construction-starts-tuesday-on-i-295-interchange-with-malcolm-x-ave-se/",
   "https://wtop.com/dc/2024/09/from-dog-bites-to-cruelty-cases-dcs-health-department-and-the-humane-rescue-alliance-prepare-for-changing-roles",
   "https://www.acfe.com/~/-/media/9560BECA7A1441B5B3CD9A6E14CE7B89.ashx",
+  "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-13",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/DoD_RFO_Deviation_Part-13.pdf",
   "https://www.aeaweb.org/articles?id=10.1257/pol.20150511",
+  "https://www.anacostiaws.org/why-is-dissolved-oxygen-declining-in-the-anacostia-river/",
   "https://www.apcointl.org/about-apco/",
   "https://www.apcointl.org/psc/agencies-receive-apco-agency-training-program-certification-3/",
   "https://www.bega.dc.gov/node/61751",
@@ -1562,6 +1664,8 @@
   "https://www.coinworld.com/news/us-coins/saga-of-jan-6-bronze-medals-an-unfinished-story",
   "https://www.computerworld.com/article/1482672/d-c-s-top-it-security-official-charged-with-bribery.html",
   "https://www.cosmos.esa.int/en/web/gaia/release",
+  "https://www.cosmos.esa.int/web/gaia-users/archive/datalink-products",
+  "https://www.cosmos.esa.int/web/gaia/dr4",
   "https://www.dclibrary.org/sites/default/files/files/2023-11/DCPL%20FY21%20and%20FY22%20YTD%20Performance%20Oversight%20Hearing%20Book%20-%20February%209,%202022.pdf",
   "https://www.dcwater.com/cleanrivers",
   "https://www.dcwater.com/projects/northeast-boundary-tunnel-project-0",
@@ -1571,13 +1675,18 @@
   "https://www.econdev.dublinohiousa.gov/dublin-based-bound-tree-medical-donates-to-ukraine-effort/",
   "https://www.edconnective.com/",
   "https://www.edconnective.com/contact",
+  "https://www.epa.gov/system/files/documents/2024-05/cherry-blossoms_documentation.pdf",
+  "https://www.epa.gov/system/files/other-files/2022-07/cherry-blossoms_fig-1.csv",
+  "https://www.everycrsreport.com/reports/R48765.html",
   "https://www.facprint.com/",
   "https://www.facprint.com/about-us",
   "https://www.facprint.com/dc-government",
   "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0003&agency=EPA",
   "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0121&agency=EPA",
   "https://www.fedconnect.net/FedConnect/?doc=68HERH25Q0120&agency=EPA",
+  "https://www.federalregister.gov/documents/2025/08/27/2025-16412/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds",
   "https://www.fortmyer.com/",
+  "https://www.fortmyer.com/i295",
   "https://www.fox5dc.com/news/new-audit-says-dc-health-did-not-monitor-humane-rescue-alliance-closely-enough",
   "https://www.geol.umd.edu/undergraduate/paper/mei.pdf",
   "https://www.govconinabox.com/explore/smb-federal-contractors/abc-technical-solutions-inc-NM6GLRQ5LRZ3",
@@ -1585,10 +1694,19 @@
   "https://www.journalofaccountancy.com/issues/2022/sep/using-benfords-law-reveal-journal-entry-irregularities/",
   "https://www.justice.gov/usao-az/pr/phoenix-man-sentenced-prison-fraudulently-obtaining-1-million-ppp-loans",
   "https://www.justice.gov/usao-dc/pr/former-dc-schools-employee-and-business-owner-plead-guilty-federal-charge-bid-rigging",
+  "https://www.justice.gov/usao-dc/pr/former-district-columbia-public-schools-vendor-found-guilty-bribery-and-kickback-scheme",
+  "https://www.mdpi.com/2674-0494/1/2/12",
+  "https://www.nature.com/articles/nclimate1505",
   "https://www.nbcnews.com/nightly-news/did-small-town-treasurer-commit-big-time-fraud-fund-horse-flna1b6021875",
   "https://www.nbcwashington.com/news/local/dc-has-spent-over-20-million-on-migrant-crisis-in-past-year/3384352/",
   "https://www.nbcwashington.com/news/local/former-hra-volunteers-claim-they-were-let-go-after-raising-concerns-about-shelter-conditions/3561034/",
+  "https://www.ncei.noaa.gov/access/homr/",
+  "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series",
   "https://www.ncei.noaa.gov/cdo-web/",
+  "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+  "https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+  "https://www.ncei.noaa.gov/support/access-data-service-api-user-documentation",
+  "https://www.nps.gov/articles/weather-data-analysis-for-the-national-mall-and-memorial-park.htm",
   "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
   "https://www.oig.dc.gov/sites/default/files/Documents/OIG%20Management%20Implication%20Report%2023-R-002%20--%20Contracts%20in%20Excess%20of%20%241%20Million%20Awarded%20Without%20Council%20Approval.pdf",
   "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf",
@@ -1601,7 +1719,6 @@
   "https://www.oig.dc.gov/sites/default/files/Reports/OIG%20No.%2023-E-09-PS0%28m%29%20-%20District%20Compliance%20with%20the%20Home%20Rule%20Act%2C%20PPRA%2C%20and%20District%20Code%20Evaluation%20Part%20I%20-%20DCPS.pdf",
   "https://www.oig.dot.gov/library-item/31599",
   "https://www.popville.com/2024/09/dc-health-and-humane-rescue-alliance-separation-official-statement/",
-  "https://www.samufirstresponse.org/",
   "https://www.sarnova.com/",
   "https://www.sba.gov/document/report-21-09-duplicate-loans-made-under-paycheck-protection-program/",
   "https://www.sthuberts.org/s/Humane-Rescue-Alliance-9302022-Audited-Financial-Statements.pdf",
@@ -1612,7 +1729,11 @@
   "https://www.washingtoncitypaper.com/news/city-desk/article/20996412/fort-myer-construction-sues-the-district-again",
   "https://www.washingtonexaminer.com/news/955786/report-d-c-agency-contractor-risked-millions-of-stimulus-dollars",
   "https://www.waterqualitydata.us/",
+  "https://www.weather.gov/marfc/NewFloodStages2025",
+  "https://www.weather.gov/media/ilx/History/washdc_wb.pdf",
   "https://www.winmarconstruction.com/",
-  "https://www.winmarconstruction.com/copy-of-who-we-are"
+  "https://www.winmarconstruction.com/copy-of-who-we-are",
+  "https://www.wusa9.com/article/tech/science/climate-science/verify-dc-is-flooding-more-often/65-77603f17-9c15-4b10-8852-63a99ba8116f",
+  "https://zenodo.org/records/25378424"
  ]
 }
