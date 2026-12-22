@@ -1,0 +1,11 @@
+{
+ "first_year": 1995,
+ "min_days": 20,
+ "near_turbines": 80,
+ "retrieved": "2026-12-22",
+ "sha256": "a316c2a8cf8cb37aa55919d1e6709e849ffd1d450e4a9cc02b94a3d39fe2ca98",
+ "source": "https://noaa-ghcn-pds.s3.amazonaws.com/index.html",
+ "stations": 843,
+ "turbines": "https://energy.usgs.gov/uswtdb/",
+ "what": "Monthly means of daily minimum and maximum temperature (C) and the usual hour of observation, from NOAA Global Historical Climatology Network daily station files."
+}

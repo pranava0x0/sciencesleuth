@@ -150,7 +150,7 @@ try {
   }
   await call('Page.navigate',{url:origin+'/contributions.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
-  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),44);
+  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),46);
   await evaluate("(()=>{const input=document.querySelector('#find-contribution');input.value='K07833';input.dispatchEvent(new Event('input'));})()");
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")>0);
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<44);
