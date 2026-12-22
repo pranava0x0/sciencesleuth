@@ -72,6 +72,18 @@ def main():
                 meas=[dict(g='a', v='0.38', sd='0.19', n='82'), dict(g='b', v='0.33', sd='0.18', n='82')])
     assert t.other_scale(units) and not t.other_scale(ok) and not t.other_scale(wide)
     assert t.spread_check(small, 'PARALLEL') is None
+    # The same units problem with a difference near zero (NCT05511935): averages 0.23 apart, posted difference -2.33.
+    tens = rec(oparam='MEAN', odisp='Standard Deviation', statisticalMethod='t-test, 2 sided', paramValue='-2.33', ciLowerLimit='-10.77',
+               ciUpperLimit='6.11', meas=[dict(g='a', v='8.16', sd='1.90', n='51'), dict(g='b', v='7.93', sd='2.22', n='43')])
+    assert t.spread_check(tens, 'PARALLEL')[1] == 'fits standard error instead' and not t.other_scale(tens) and t.power_of_ten_units(tens)
+    assert not t.power_of_ten_units(ok) and not t.power_of_ten_units(wide)
+    # Correct standard errors of adjusted means can sit beside a much narrower interval if the means are correlated.
+    lsm = rec(oparam='LEAST_SQUARES_MEAN', odisp='Standard Error', paramValue='0', ciLowerLimit='-0.554', ciUpperLimit='0.554',
+              meas=[dict(g='a', v='5', sd='2', n='100'), dict(g='b', v='5', sd='2', n='100')])
+    assert t.spread_check(lsm, 'PARALLEL')[1] == 'fits standard deviation instead' and not t.independent_means(lsm)
+    plain = dict(lsm, oparam='MEAN', statisticalMethod='t-test, 2 sided')
+    assert t.independent_means(plain) and not t.independent_means(dict(plain, statisticalMethod='ANCOVA'))
+    assert not t.independent_means(dict(plain, paramType='LS Mean Difference')) and not t.independent_means(dict(plain, statisticalMethod=None))
     # Cluster designs are set aside; unequal arms give a second test.
     assert t.maybe_cluster(wide, {'title': 'A cluster-randomised trial of hand washing'}) and not t.maybe_cluster(wide, {'title': 'Drug A versus placebo'})
     assert t.arm_size_test(dict(meas=[dict(v='1', sd='0.16', n='194'), dict(v='2', sd='0.22', n='92')])) == 'se'

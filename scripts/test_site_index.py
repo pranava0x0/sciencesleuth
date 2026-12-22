@@ -31,6 +31,12 @@ class Directory(unittest.TestCase):
         linked = set(re.findall(r'href="([^"#?]+\.html)"', si.block()))
         self.assertEqual(linked, {p.name for p in si.pages()})
 
+    def test_contributions_page_covers_every_page_once(self):
+        text = (si.DOCS / 'contributions.html').read_text()
+        listed = re.findall(r'<h3><a href="([^"]+)">', text)
+        self.assertEqual(sorted(listed), sorted(p.name for p in si.DOCS.glob('*.html') if p.name not in ('index.html', 'contributions.html')))
+        self.assertIn(f'>{len(listed)} investigations<', text)
+
     def test_paused_ppp_is_available_from_backlog_not_active_menu(self):
         self.assertNotIn('href="ppp.html"', si.block())
         self.assertIn('href="ppp.html"', (si.DOCS / 'ideas.html').read_text())

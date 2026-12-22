@@ -336,12 +336,56 @@ def other_scale(a):
     return abs(est) > 3 * d and abs(abs(est) - d) > 1.5 * se_ci
 
 
+def power_of_ten_units(a):
+    """Does one factor of 10, 100 or 1,000 explain both the posted difference and the interval width?
+
+    A small difference can escape other_scale() because its interval is wide. If the posted difference is
+    the difference of the averages times such a factor, within rounding, and the interval divided by the
+    same factor fits standard deviations as labelled, the record mixes units and its label is not in doubt.
+    """
+    ms = a.get('meas') or []
+    vals = [(num(m.get('v')), num(m.get('sd')), num(m.get('n'))) for m in ms]
+    est, lo, hi, pct = (num(a.get(k)) for k in ('paramValue', 'ciLowerLimit', 'ciUpperLimit', 'ciPctValue'))
+    if len(vals) != 2 or any(None in v or v[1] <= 0 or v[2] <= 0 for v in vals) or None in (est, lo, hi, pct):
+        return False
+    if not 50 <= pct < 100 or not lo < hi:
+        return False
+    d = abs(vals[0][0] - vals[1][0])
+    step = sum(0.5 * 10 ** -decimals(m.get('v')) for m in ms)          # rounding of the two averages
+    if d <= 2 * step:
+        return False                                                  # too coarse to show a factor
+    as_sd = math.sqrt(sum(sd * sd / n for _, sd, n in vals))
+    r = (hi - lo) / (2 * N01.inv_cdf(0.5 + pct / 200)) / as_sd
+    return any(abs(abs(est) - k * d) <= k * step + 0.5 * 10 ** -decimals(a.get('paramValue')) and 0.4 <= r / k <= 1.6
+               for k in (10, 100, 1000))
+
+
+UNADJUSTED = re.compile(r't[- ]?test|\banova\b|wilcoxon|mann|kruskal', re.I)
+ADJUSTED = re.compile(r'ancova|covaria|mixed|mmrm|repeated|regress|least[- ]squares?|\bls ?m|\bls\b|adjust|model|estimating|\bgee\b|stratif|baseline as', re.I)
+
+
+def independent_means(a):
+    """Does the record show that the two group averages are plain, separately estimated averages?
+
+    Averages estimated from one shared statistical model can be strongly correlated even when the groups
+    hold different people. Then the difference is known better than SE1^2 + SE2^2 suggests, and a narrow
+    interval beside correct standard errors proves nothing. The registry does not post the covariance, so
+    the record must say the averages are plain means and name a test that adjusts for nothing.
+    """
+    return (str(a.get('oparam')).upper() == 'MEAN' and bool(UNADJUSTED.search(str(a.get('statisticalMethod') or '')))
+            and not ADJUSTED.search(text_of(a)))
+
+
 def spread_check(a, model):
     """Is the posted arm spread a standard deviation or a standard error? The interval decides.
 
     For a parallel-group mean difference, the interval's standard error should be close to
     sqrt(sd1^2/n1 + sd2^2/n2) if the arms carry standard deviations, or sqrt(se1^2 + se2^2) if
-    they carry standard errors. Returns (label, verdict, ratio) or None.
+    they carry standard errors. Both sums assume uncorrelated averages. Correlation can make an interval
+    much narrower but at most sqrt(2) times wider, so it cannot turn a standard deviation into the
+    "standard error" verdict (ratio of 3 or more). It can imitate the reverse verdict, so main() tests
+    outcomes labelled standard error only where independent_means() holds.
+    Returns (label, verdict, ratio) or None.
     """
     ms = a.get('meas') or []
     disp = str(a.get('odisp')).lower()
@@ -473,7 +517,12 @@ def main():
             spread[sp[0]]['set aside: possible cluster design'] += 1
             if sp[1].startswith('fits standard'):
                 spread[sp[0]]['set aside with a mismatch'] += 1
-        elif sp and key not in spread_seen and other_scale(a):
+        elif sp and key not in spread_seen and sp[0] == 'standard error' and not independent_means(a):
+            spread_seen.add(key)
+            spread[sp[0]]['set aside: averages may be correlated'] += 1
+            if sp[1].startswith('fits standard'):
+                spread[sp[0]]['set aside as possibly correlated with a mismatch'] += 1
+        elif sp and key not in spread_seen and (other_scale(a) or (sp[1].startswith('fits standard error') and power_of_ten_units(a))):
             spread_seen.add(key)
             spread[sp[0]]['set aside: difference on another scale'] += 1
             if sp[1].startswith('fits standard'):

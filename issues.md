@@ -276,3 +276,9 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Literature check for K00422.01 covered the sources listed on the page; it was not a full review. Added 22 Dec: K00422.01's star is absent from the OpenOrbit catalogue (El-Badry et al., arXiv:2612.30798, 4.1 million Gaia DR4 orbits) and from the gaia-companion-hunt candidate lists; record in `data/evidence/gaia-koi-wobble/prior_catalogue_check.json`. The other non-detected stars were not looked up in OpenOrbit.
 - The four mass limits below 13 Jupiter masses were not individually checked for a correct star match.
 - `scripts/test_gaia_koi_wobble.py` needs NumPy and SciPy and is skipped in the workflow; the page test runs there.
+
+## Post-merge fixes to the ClinicalTrials.gov check (22 Dec 2026)
+
+- Fixed (Codex review of PR 15): outcomes labelled standard error are no longer tested when the two averages may be correlated, as adjusted averages from one model can be. All 41 flags of that kind (19 trials) are withdrawn; the page now makes no claim about standard deviations posted as standard errors. Only 87 outcomes in 23 trials remain testable.
+- Fixed: NCT05511935 mixes a 1 to 10 scale with a ten times larger one. Records where one factor of 10, 100 or 1,000 explains both the difference and the interval are set aside. Standard errors posted as standard deviations: 217 outcomes in 72 trials (was 220 in 73).
+- The contributions page now lists every page, and `test_site_index.py` fails if one is missing.
