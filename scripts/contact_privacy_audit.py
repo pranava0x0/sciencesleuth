@@ -1,5 +1,5 @@
 """Check published contact details without exporting their values or changing files."""
-import concurrent.futures, json, subprocess, sys
+import concurrent.futures, hashlib, json, subprocess, sys
 from pathlib import Path
 import site_privacy as sp
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,5 +44,28 @@ def audit(root=ROOT):
           images_checked=len(images), unreviewed_documents=binaries)))
     return 1 if hits or imagehits or binaries else 0
 
+def cover_records(folder):
+    """Copy each search's saved order responses into covered/, contact details covered.
+
+    The index keeps the original's SHA-256, so a private original can still be matched.
+    """
+    total = 0
+    for run in sorted({p.parent for p in Path(folder).rglob('dc-count.json') if p.parent.name != 'covered'}):
+        out, index = run / 'covered', []
+        out.mkdir(exist_ok=True)
+        for p in sorted([*run.glob('dc-*.json'), *run.glob('manifest.json')]):
+            text = p.read_text()
+            covered = sp.scrub(text)
+            json.loads(covered)
+            (out / p.name).write_text(covered)
+            index.append(dict(file=p.name, original_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),
+                              changed=covered != text))
+        (out / 'index.json').write_text(json.dumps(index, indent=1) + '\n')
+        total += len(index)
+    print('COVERED_RECORDS', total)
+    return total
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['--cover']:
+        sys.exit(0 if cover_records(sys.argv[2]) else 'No saved order responses to cover')
     sys.exit(audit())

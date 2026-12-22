@@ -39,7 +39,7 @@ Advanced Network Consulting orders PO685218 and PO685423 share a Dell-equipment 
 
 ## Coverage and records
 
-The FY2022–2026 scan read 93,215 rows, excluded inconsistent duplicate order roots, kept latest versions, and retained 83,262 positive noncancelled orders. It found 11 groups under the exact-title/seven-day/near-amount screen. No group met the stronger shared-requisition screen. Displayed titles can be truncated; matching them does not prove identical full scopes. [Full screen](dc-expanded-search.json).
+The FY2022–2026 scan read 93,215 rows, excluded inconsistent duplicate order roots, kept latest versions, and retained 83,262 positive noncancelled orders. It found 11 groups under the exact-title/seven-day/near-amount screen. No group met the stronger shared-requisition screen. The saved order rows behind this scan were in an Actions artifact that has since been deleted, so repeating it means querying the city's live records again; on 22 December 2026 they still returned 93,215 rows. Later runs keep the rows with contact details covered. Displayed titles can be truncated; matching them does not prove identical full scopes. [Full screen](dc-expanded-search.json).
 
 Full and base contract-number searches for the Cardozo and OSSE references returned empty successful responses. These searches did not locate the authorizing agreements; they do not show the agreements do not exist. Payment account and payment-instrument fields were omitted before saving. [Preserved responses](../evidence/dc-additional-orders/original/) · [Acquisition run](https://github.com/pranava0x0/sciencesleuth/actions/runs/51096276488).
 
