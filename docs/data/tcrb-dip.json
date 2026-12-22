@@ -1,0 +1,831 @@
+{
+ "acknowledgement": "This work has made use of data provided by Digital Access to a Sky Century @ Harvard (DASCH), which has been partially supported by NSF grants AST-0407380, AST-0909073, and AST-1313370. Work on DASCH Data Release 7 received support from the Smithsonian American Women\u2019s History Initiative Pool.",
+ "bins": [
+  {
+   "bin": 18,
+   "comparison_change_median": 0.000645,
+   "end": "1940-07-01",
+   "mean": 10.193952,
+   "mid_jd": 2429754.99045,
+   "plates": 13,
+   "start": "1940-03-09",
+   "used": true
+  },
+  {
+   "bin": 17,
+   "comparison_change_median": 0.05839,
+   "end": "1940-10-23",
+   "mean": 10.314536,
+   "mid_jd": 2429868.77475,
+   "plates": 4,
+   "start": "1940-07-01",
+   "used": true
+  },
+  {
+   "bin": 16,
+   "comparison_change_median": -0.081817,
+   "end": "1941-02-13",
+   "mean": 10.255084,
+   "mid_jd": 2429982.55905,
+   "plates": 2,
+   "start": "1940-10-23",
+   "used": false
+  },
+  {
+   "bin": 15,
+   "comparison_change_median": 0.050811,
+   "end": "1941-06-07",
+   "mean": 10.165499,
+   "mid_jd": 2430096.34335,
+   "plates": 8,
+   "start": "1941-02-13",
+   "used": true
+  },
+  {
+   "bin": 14,
+   "comparison_change_median": -0.010544,
+   "end": "1941-09-29",
+   "mean": 10.387469,
+   "mid_jd": 2430210.12765,
+   "plates": 4,
+   "start": "1941-06-07",
+   "used": true
+  },
+  {
+   "bin": 13,
+   "comparison_change_median": -0.065956,
+   "end": "1942-01-21",
+   "mean": 10.161957,
+   "mid_jd": 2430323.91195,
+   "plates": 1,
+   "start": "1941-09-29",
+   "used": false
+  },
+  {
+   "bin": 12,
+   "comparison_change_median": 0.054736,
+   "end": "1942-05-15",
+   "mean": 10.546842,
+   "mid_jd": 2430437.69625,
+   "plates": 6,
+   "start": "1942-01-21",
+   "used": true
+  },
+  {
+   "bin": 11,
+   "comparison_change_median": 0.084721,
+   "end": "1942-09-05",
+   "mean": 10.542921,
+   "mid_jd": 2430551.48055,
+   "plates": 5,
+   "start": "1942-05-15",
+   "used": true
+  },
+  {
+   "bin": 10,
+   "end": "1942-12-28",
+   "plates": 0,
+   "start": "1942-09-05"
+  },
+  {
+   "bin": 9,
+   "comparison_change_median": -0.060449,
+   "end": "1943-04-21",
+   "mean": 10.443502,
+   "mid_jd": 2430779.04915,
+   "plates": 3,
+   "start": "1942-12-28",
+   "used": true
+  },
+  {
+   "bin": 8,
+   "comparison_change_median": -0.039347,
+   "end": "1943-08-13",
+   "mean": 10.431759,
+   "mid_jd": 2430892.83345,
+   "plates": 7,
+   "start": "1943-04-21",
+   "used": true
+  },
+  {
+   "bin": 7,
+   "end": "1943-12-05",
+   "plates": 0,
+   "start": "1943-08-13"
+  },
+  {
+   "bin": 6,
+   "comparison_change_median": 0.008769,
+   "end": "1944-03-27",
+   "mean": 10.529747,
+   "mid_jd": 2431120.40205,
+   "plates": 4,
+   "start": "1943-12-05",
+   "used": true
+  },
+  {
+   "bin": 5,
+   "comparison_change_median": 0.022923,
+   "end": "1944-07-19",
+   "mean": 10.71795,
+   "mid_jd": 2431234.18635,
+   "plates": 13,
+   "start": "1944-03-27",
+   "used": true
+  },
+  {
+   "bin": 4,
+   "comparison_change_median": -0.09512,
+   "end": "1944-11-10",
+   "mean": 10.558659,
+   "mid_jd": 2431347.97065,
+   "plates": 2,
+   "start": "1944-07-19",
+   "used": false
+  },
+  {
+   "bin": 3,
+   "comparison_change_median": -0.170631,
+   "end": "1945-03-04",
+   "mean": 10.790915,
+   "mid_jd": 2431461.75495,
+   "plates": 1,
+   "start": "1944-11-10",
+   "used": false
+  },
+  {
+   "bin": 2,
+   "comparison_change_median": -0.00333,
+   "end": "1945-06-25",
+   "mean": 11.36266,
+   "mid_jd": 2431575.53925,
+   "plates": 8,
+   "start": "1945-03-04",
+   "used": true
+  },
+  {
+   "bin": 1,
+   "comparison_change_median": -0.028458,
+   "end": "1945-10-17",
+   "mean": 11.323452,
+   "mid_jd": 2431689.32355,
+   "plates": 3,
+   "start": "1945-06-25",
+   "used": true
+  },
+  {
+   "bin": 0,
+   "comparison_change_median": -0.127073,
+   "end": "1946-02-07",
+   "mean": 11.403399,
+   "mid_jd": 2431802.60785,
+   "plates": 1,
+   "start": "1945-10-17",
+   "used": false
+  }
+ ],
+ "comparison_stars": [
+  {
+   "apass_b": 11.02,
+   "apass_bv": 0.97,
+   "ref_text": "APASS_J155828.4+255631",
+   "sep_arcmin": 13.9
+  },
+  {
+   "apass_b": 11.98,
+   "apass_bv": 0.81,
+   "ref_text": "APASS_J155910.0+253650",
+   "sep_arcmin": 18.9
+  },
+  {
+   "apass_b": 11.5,
+   "apass_bv": 0.85,
+   "ref_text": "APASS_J160058.0+255432",
+   "sep_arcmin": 19.8
+  },
+  {
+   "apass_b": 10.84,
+   "apass_bv": 0.83,
+   "ref_text": "APASS_J155810.5+261430",
+   "sep_arcmin": 26.3
+  }
+ ],
+ "input_sha256": {
+  "lightcurves.json": "c1be9c0296541db05d0f13aede894ebeef811d5bc033fb1377159b9a42ad260a",
+  "sources.json": "7b7f9773b1dd6bdd315f5c16ad4be597da2261aa1008a51e7fa63eef12ab52b6"
+ },
+ "links": {
+  "api": "https://dasch.cfa.harvard.edu/dr7/web-apis/",
+  "cite": "https://dasch.cfa.harvard.edu/citing/",
+  "dasch": "https://dasch.cfa.harvard.edu/dr7/",
+  "grindlay": "https://doi.org/10.1017/S1743921312000166",
+  "guide": "https://dasch.cfa.harvard.edu/dr7/reduce-lightcurve/",
+  "ki": "https://dasch.cfa.harvard.edu/dr7/ki/",
+  "luna": "https://arxiv.org/abs/2601.16190",
+  "merc": "https://arxiv.org/abs/2504.20592",
+  "pei": "https://arxiv.org/abs/2607.15245",
+  "schaefer": "https://arxiv.org/abs/2303.04933"
+ },
+ "main": {
+  "accepted_plates": 127,
+  "baseline": {
+   "bins": 4,
+   "counts": [
+    13,
+    4,
+    7,
+    3
+   ],
+   "level": 10.53074,
+   "plates": 27,
+   "plates_in_window": 29
+  },
+  "baseline_window": "baseline",
+  "comparison_delta_max_abs": 0.029676,
+  "comparison_delta_median": -0.002854,
+  "comparison_scatter_median": 0.103088,
+  "comparisons": [
+   {
+    "apass_b": 11.02,
+    "apass_bv": 0.97,
+    "base_plates": 25,
+    "delta": -0.029676,
+    "dip_plates": 7,
+    "ref_text": "APASS_J155828.4+255631",
+    "scatter": 0.092821,
+    "sep_arcmin": 13.9,
+    "shared_plates": 116
+   },
+   {
+    "apass_b": 11.98,
+    "apass_bv": 0.81,
+    "base_plates": 22,
+    "delta": -0.007728,
+    "dip_plates": 9,
+    "ref_text": "APASS_J155910.0+253650",
+    "scatter": 0.111786,
+    "sep_arcmin": 18.9,
+    "shared_plates": 103
+   },
+   {
+    "apass_b": 11.5,
+    "apass_bv": 0.85,
+    "base_plates": 19,
+    "delta": 0.002021,
+    "dip_plates": 11,
+    "ref_text": "APASS_J160058.0+255432",
+    "scatter": 0.1154,
+    "sep_arcmin": 19.8,
+    "shared_plates": 104
+   },
+   {
+    "apass_b": 10.84,
+    "apass_bv": 0.83,
+    "base_plates": 19,
+    "delta": 0.023017,
+    "dip_plates": 4,
+    "ref_text": "APASS_J155810.5+261430",
+    "scatter": 0.09439,
+    "sep_arcmin": 26.3,
+    "shared_plates": 93
+   }
+  ],
+  "comparisons_at_threshold": 0,
+  "delta": 0.812316,
+  "differential": 0.81517,
+  "dip": {
+   "bins": 2,
+   "counts": [
+    3,
+    8
+   ],
+   "level": 11.343056,
+   "plates": 11,
+   "plates_in_window": 12
+  },
+  "dip_window": "dip",
+  "lower95": 0.687287,
+  "lower95_differential": 0.688852,
+  "sigma": 0.076006,
+  "sigma_differential": 0.076789,
+  "sigma_point": 0.18724,
+  "target_scatter": 0.18724,
+  "verdict": "fade"
+ },
+ "published": {
+  "schaefer_1941_b": 10.3,
+  "schaefer_1944_b": 10.7,
+  "schaefer_dasch_count": 354,
+  "schaefer_dasch_error": 0.35,
+  "schaefer_dip_b": 11.7,
+  "schaefer_fade": 1.0,
+  "schaefer_hand_error": 0.15,
+  "schaefer_table_dip": [
+   1942.5,
+   1946.103
+  ]
+ },
+ "published_comparison": {
+  "baseline_minus_1944": -0.16926,
+  "delta_minus_published_fade": -0.187684,
+  "last_bin_minus_dip_b": -0.296601
+ },
+ "rejections": {
+  "baseline": {
+   "accepted": 29,
+   "first_reason": {
+    "fitted position more than 15 arcsec from the catalogue": 2,
+    "flag: large isophotal RMS": 3,
+    "flag: spatial bin with unmeasured drad": 8,
+    "flag: suspected plate defect": 3,
+    "local calibration bin rejected": 2,
+    "meteor-series plate (low resolution)": 99
+   },
+   "rows": 146
+  },
+  "dip": {
+   "accepted": 12,
+   "first_reason": {
+    "fitted position more than 15 arcsec from the catalogue": 2,
+    "flag: close to the plate limit": 2,
+    "flag: spatial bin with unmeasured drad": 7,
+    "flag: suspected plate defect": 1,
+    "local calibration bin rejected": 1,
+    "meteor-series plate (low resolution)": 26
+   },
+   "rows": 51
+  }
+ },
+ "reproduction_of": "Schaefer 2023, MNRAS, arXiv:2303.04933",
+ "retrieved": "2026-12-22",
+ "sensitivity": {
+  "early_baseline": {
+   "accepted_plates": 127,
+   "baseline": {
+    "bins": 4,
+    "counts": [
+     6,
+     4,
+     8,
+     4
+    ],
+    "level": 10.353586,
+    "plates": 22,
+    "plates_in_window": 25
+   },
+   "baseline_window": "early_baseline",
+   "comparison_delta_max_abs": 0.107815,
+   "comparison_delta_median": -0.047157,
+   "comparison_scatter_median": 0.084716,
+   "comparisons": [
+    {
+     "apass_b": 11.02,
+     "apass_bv": 0.97,
+     "base_plates": 18,
+     "delta": -0.062586,
+     "dip_plates": 7,
+     "ref_text": "APASS_J155828.4+255631",
+     "scatter": 0.106295,
+     "sep_arcmin": 13.9,
+     "shared_plates": 116
+    },
+    {
+     "apass_b": 11.98,
+     "apass_bv": 0.81,
+     "base_plates": 17,
+     "delta": -0.107815,
+     "dip_plates": 9,
+     "ref_text": "APASS_J155910.0+253650",
+     "scatter": 0.088246,
+     "sep_arcmin": 18.9,
+     "shared_plates": 103
+    },
+    {
+     "apass_b": 11.5,
+     "apass_bv": 0.85,
+     "base_plates": 19,
+     "delta": 0.01315,
+     "dip_plates": 11,
+     "ref_text": "APASS_J160058.0+255432",
+     "scatter": 0.071146,
+     "sep_arcmin": 19.8,
+     "shared_plates": 104
+    },
+    {
+     "apass_b": 10.84,
+     "apass_bv": 0.83,
+     "base_plates": 18,
+     "delta": -0.031729,
+     "dip_plates": 4,
+     "ref_text": "APASS_J155810.5+261430",
+     "scatter": 0.081185,
+     "sep_arcmin": 26.3,
+     "shared_plates": 93
+    }
+   ],
+   "comparisons_at_threshold": 0,
+   "delta": 0.98947,
+   "differential": 1.036627,
+   "dip": {
+    "bins": 2,
+    "counts": [
+     3,
+     8
+    ],
+    "level": 11.343056,
+    "plates": 11,
+    "plates_in_window": 12
+   },
+   "dip_window": "dip",
+   "lower95": 0.799246,
+   "lower95_differential": 0.84184,
+   "sigma": 0.115637,
+   "sigma_differential": 0.118412,
+   "sigma_point": 0.285491,
+   "target_scatter": 0.285491,
+   "verdict": "fade"
+  },
+  "keep_close_to_limit": {
+   "accepted_plates": 127,
+   "baseline": {
+    "bins": 4,
+    "counts": [
+     13,
+     4,
+     7,
+     3
+    ],
+    "level": 10.53074,
+    "plates": 27,
+    "plates_in_window": 29
+   },
+   "baseline_window": "baseline",
+   "comparison_delta_max_abs": 0.029676,
+   "comparison_delta_median": -0.021712,
+   "comparison_scatter_median": 0.10304,
+   "comparisons": [
+    {
+     "apass_b": 11.02,
+     "apass_bv": 0.97,
+     "base_plates": 25,
+     "delta": -0.029676,
+     "dip_plates": 7,
+     "ref_text": "APASS_J155828.4+255631",
+     "scatter": 0.092821,
+     "sep_arcmin": 13.9,
+     "shared_plates": 116
+    },
+    {
+     "apass_b": 11.98,
+     "apass_bv": 0.81,
+     "base_plates": 24,
+     "delta": -0.024709,
+     "dip_plates": 10,
+     "ref_text": "APASS_J155910.0+253650",
+     "scatter": 0.112317,
+     "sep_arcmin": 18.9,
+     "shared_plates": 111
+    },
+    {
+     "apass_b": 11.5,
+     "apass_bv": 0.85,
+     "base_plates": 20,
+     "delta": -0.018715,
+     "dip_plates": 11,
+     "ref_text": "APASS_J160058.0+255432",
+     "scatter": 0.11169,
+     "sep_arcmin": 19.8,
+     "shared_plates": 107
+    },
+    {
+     "apass_b": 10.84,
+     "apass_bv": 0.83,
+     "base_plates": 19,
+     "delta": 0.023017,
+     "dip_plates": 4,
+     "ref_text": "APASS_J155810.5+261430",
+     "scatter": 0.09439,
+     "sep_arcmin": 26.3,
+     "shared_plates": 93
+    }
+   ],
+   "comparisons_at_threshold": 0,
+   "delta": 0.812316,
+   "differential": 0.834028,
+   "dip": {
+    "bins": 2,
+    "counts": [
+     3,
+     8
+    ],
+    "level": 11.343056,
+    "plates": 11,
+    "plates_in_window": 12
+   },
+   "dip_window": "dip",
+   "lower95": 0.687287,
+   "lower95_differential": 0.707435,
+   "sigma": 0.076006,
+   "sigma_differential": 0.076956,
+   "sigma_point": 0.18724,
+   "target_scatter": 0.18724,
+   "verdict": "fade"
+  },
+  "keep_meteor_plates": {
+   "accepted_plates": 289,
+   "baseline": {
+    "bins": 5,
+    "counts": [
+     6,
+     32,
+     6,
+     26,
+     10
+    ],
+    "level": 10.55051,
+    "plates": 80,
+    "plates_in_window": 81
+   },
+   "baseline_window": "baseline",
+   "comparison_delta_max_abs": 0.069958,
+   "comparison_delta_median": 0.029563,
+   "comparison_scatter_median": 0.141428,
+   "comparisons": [
+    {
+     "apass_b": 11.02,
+     "apass_bv": 0.97,
+     "base_plates": 71,
+     "delta": 0.069958,
+     "dip_plates": 21,
+     "ref_text": "APASS_J155828.4+255631",
+     "scatter": 0.141879,
+     "sep_arcmin": 13.9,
+     "shared_plates": 252
+    },
+    {
+     "apass_b": 11.98,
+     "apass_bv": 0.81,
+     "base_plates": 48,
+     "delta": -0.044713,
+     "dip_plates": 14,
+     "ref_text": "APASS_J155910.0+253650",
+     "scatter": 0.140976,
+     "sep_arcmin": 18.9,
+     "shared_plates": 180
+    },
+    {
+     "apass_b": 11.5,
+     "apass_bv": 0.85,
+     "base_plates": 62,
+     "delta": 0.034463,
+     "dip_plates": 22,
+     "ref_text": "APASS_J160058.0+255432",
+     "scatter": 0.13175,
+     "sep_arcmin": 19.8,
+     "shared_plates": 220
+    },
+    {
+     "apass_b": 10.84,
+     "apass_bv": 0.83,
+     "base_plates": 61,
+     "delta": 0.024664,
+     "dip_plates": 13,
+     "ref_text": "APASS_J155810.5+261430",
+     "scatter": 0.152261,
+     "sep_arcmin": 26.3,
+     "shared_plates": 218
+    }
+   ],
+   "comparisons_at_threshold": 0,
+   "delta": 0.77191,
+   "differential": 0.742347,
+   "dip": {
+    "bins": 2,
+    "counts": [
+     9,
+     14
+    ],
+    "level": 11.32242,
+    "plates": 23,
+    "plates_in_window": 25
+   },
+   "dip_window": "dip",
+   "lower95": 0.690433,
+   "lower95_differential": 0.651811,
+   "sigma": 0.04953,
+   "sigma_differential": 0.055037,
+   "sigma_point": 0.193152,
+   "target_scatter": 0.193152,
+   "verdict": "fade"
+  },
+  "six_months": {
+   "accepted_plates": 127,
+   "baseline": {
+    "bins": 4,
+    "counts": [
+     13,
+     4,
+     7,
+     3
+    ],
+    "level": 10.53074,
+    "plates": 27,
+    "plates_in_window": 29
+   },
+   "baseline_window": "baseline",
+   "comparison_delta_max_abs": 0.054706,
+   "comparison_delta_median": 0.000143,
+   "comparison_scatter_median": 0.128429,
+   "comparisons": [
+    {
+     "apass_b": 11.02,
+     "apass_bv": 0.97,
+     "base_plates": 25,
+     "delta": null,
+     "dip_plates": 0,
+     "ref_text": "APASS_J155828.4+255631",
+     "scatter": 0.125192,
+     "sep_arcmin": 13.9,
+     "shared_plates": 116
+    },
+    {
+     "apass_b": 11.98,
+     "apass_bv": 0.81,
+     "base_plates": 22,
+     "delta": -0.054421,
+     "dip_plates": 3,
+     "ref_text": "APASS_J155910.0+253650",
+     "scatter": 0.111786,
+     "sep_arcmin": 18.9,
+     "shared_plates": 103
+    },
+    {
+     "apass_b": 11.5,
+     "apass_bv": 0.85,
+     "base_plates": 19,
+     "delta": 0.054706,
+     "dip_plates": 3,
+     "ref_text": "APASS_J160058.0+255432",
+     "scatter": 0.150012,
+     "sep_arcmin": 19.8,
+     "shared_plates": 104
+    },
+    {
+     "apass_b": 10.84,
+     "apass_bv": 0.83,
+     "base_plates": 19,
+     "delta": null,
+     "dip_plates": 0,
+     "ref_text": "APASS_J155810.5+261430",
+     "scatter": 0.131666,
+     "sep_arcmin": 26.3,
+     "shared_plates": 93
+    }
+   ],
+   "comparisons_at_threshold": 0,
+   "delta": 0.792712,
+   "differential": 0.79257,
+   "dip": {
+    "bins": 1,
+    "counts": [
+     3
+    ],
+    "level": 11.323452,
+    "plates": 3,
+    "plates_in_window": 4
+   },
+   "dip_window": "dip_six_months",
+   "lower95": 0.556631,
+   "lower95_differential": 0.540001,
+   "sigma": 0.143515,
+   "sigma_differential": 0.153537,
+   "sigma_point": 0.231738,
+   "target_scatter": 0.231738,
+   "verdict": "no test: too few plates"
+  }
+ },
+ "settings": {
+  "aflag_bits_rejected": {
+   "7": "high background",
+   "12": "large isophotal RMS",
+   "13": "large local smoothing RMS",
+   "14": "close to the plate limit",
+   "16": "spatial bin with unmeasured drad",
+   "26": "suspected plate defect"
+  },
+  "comparison_rule": {
+   "apass_b": [
+    10.0,
+    12.0
+   ],
+   "catalogue_radius_arcsec": 2400,
+   "min_b_v": 0.8,
+   "min_matches": 1000,
+   "n": 8,
+   "sep_arcsec": [
+    120,
+    2400
+   ]
+  },
+  "end_gap_days": 1.0,
+  "eruption_jd": 2431860.0,
+  "first_rule": {
+   "catalogue_stars": 688,
+   "qualifying": 0,
+   "radius_arcsec": 1200,
+   "v_flag": 0,
+   "v_flag_set": 669
+  },
+  "half_orbit_days": 113.7843,
+  "max_rms_mag": 0.5,
+  "max_sep_arcsec": 15.0,
+  "meteor_series": [
+   "ad",
+   "ai",
+   "al",
+   "bi",
+   "darnor",
+   "darsou",
+   "fa",
+   "ka",
+   "kb",
+   "ke",
+   "kf",
+   "kg",
+   "kge",
+   "kh",
+   "meteor",
+   "pz"
+  ],
+  "min_dip_plates": 5,
+  "min_per_bin": 3,
+  "non_blue_series": [
+   "dnr",
+   "dny",
+   "dsr",
+   "dsy"
+  ],
+  "threshold_mag": 0.3,
+  "windows_half_orbits_before_eruption": {
+   "baseline": [
+    10,
+    4
+   ],
+   "dip": [
+    3,
+    0
+   ],
+   "dip_six_months": [
+    2,
+    0
+   ],
+   "early_baseline": [
+    18,
+    12
+   ]
+  },
+  "z_one_sided": 1.645
+ },
+ "target": {
+  "apass_b": 11.43,
+  "apass_bv": 1.32,
+  "dr7_detections": 2605,
+  "dr7_rows": 2882,
+  "ref_text": "APASS_J155930.2+255513"
+ },
+ "title": "Do Harvard plates alone show T Coronae Borealis fading before its 1946 eruption?",
+ "upper_limits": {
+  "baseline": {
+   "deeper_than_baseline_level": 0,
+   "deepest_limit": null,
+   "non_detections": 0
+  },
+  "dip": {
+   "deeper_than_baseline_level": 0,
+   "deepest_limit": null,
+   "non_detections": 0
+  }
+ },
+ "windows": {
+  "baseline": {
+   "end": "1944-11-10",
+   "half_orbits": 6,
+   "start": "1942-12-28"
+  },
+  "dip": {
+   "end": "1946-02-07",
+   "half_orbits": 3,
+   "start": "1945-03-04"
+  },
+  "dip_six_months": {
+   "end": "1946-02-07",
+   "half_orbits": 2,
+   "start": "1945-06-25"
+  },
+  "early_baseline": {
+   "end": "1942-05-15",
+   "half_orbits": 6,
+   "start": "1940-07-01"
+  }
+ }
+}

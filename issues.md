@@ -174,3 +174,12 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## T Coronae Borealis plate reproduction (22 Dec 2026)
+
+- New page `tcrb-dip.html`: DASCH automated magnitudes show T CrB 0.81 ± 0.08 mag fainter from March 1945 to the eruption than in December 1942–November 1944; four comparison stars on the same plates change by at most 0.03. A reproduction of Schaefer (2023), who gives about 1.0 mag (10.7 to 11.7) from hand measurements of the same plates; the automated levels run 0.17–0.3 mag brighter than his and the reason was not examined.
+- The comparison-star rule was amended before any lightcurve was downloaded: DASCH's `v_flag` is set on almost every catalogue star, so requiring it clear left none. Only four stars meet the amended rule within 40 arcmin, and they are bluer (B−V 0.81–0.97) than T CrB (1.32).
+- The six-month dip reading (Pei and others 2026) has only 4 usable plates, 3 in one bin, so the pre-set rule gives no test; its 3-plate fade is 0.79 mag. The last bin before the eruption has one plate.
+- Most 1940s plates of this field are meteor-camera plates and are rejected; including them gives 0.77 mag. Plate images were not inspected.
+- The star's current status is stated only from Pei and others (no eruption as of 11 July 2026). AAVSO data were not used because whether the download needs an account is unresolved.
+- `scripts/stellar_outburst.py` builds its "severe" AFLAGS mask from shifts 7, 10, 25, 27 and 28, which in daschlab's 1-based numbering are bits 8 (bad plate quality), 11 (multiple-exposure blend), 26 (suspected defect), 28 (rejected blend) and 29 (large smoothing correction). Not changed here; confirm these were the intended flags.
