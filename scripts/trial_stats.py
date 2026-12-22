@@ -479,6 +479,26 @@ def main():
                               'arms_close_but_p_small': {'analyses': counts['t_test_p_small_arms_near'], 'trials': len(trials['t_test_p_small_arms_near'])}},
         'breakdown': {d: {v: dict(c) for v, c in sorted(vals.items())} for d, vals in by.items()},
     }
+    def pick(kind, k):
+        """One record per trial, largest trials first, so the examples on the page are not hand-picked."""
+        def size(a):
+            return sum(num(m.get('n')) or 0 for m in a.get('meas') or [])
+        seen, out = set(), []
+        for _, a, _, note in sorted((f for f in flags if f[0] == kind), key=lambda f: (-size(f[1]), f[1]['nct'], f[1]['oi'], f[1]['ai'])):
+            if a['nct'] in seen:
+                continue
+            seen.add(a['nct'])
+            out.append({'nct': a['nct'], 'outcome': a.get('otitle'), 'estimate_type': a.get('paramType'),
+                        'estimate': a.get('paramValue'), 'ci_lower': a.get('ciLowerLimit'), 'ci_upper': a.get('ciUpperLimit'),
+                        'arms': [{'value': m.get('v'), 'spread': m.get('sd'), 'n': m.get('n')} for m in a.get('meas') or []],
+                        'note': note})
+            if len(out) == k:
+                break
+        return out
+
+    summary['examples'] = {'spread_se_posted_as_sd': pick('spread_se_posted_as_sd', 8),
+                           'negative_ratio_registry_label': pick('negative_ratio_registry_label', 5)}
+    summary['flagged_records'] = len(flags)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'trial-stats.json').write_text(json.dumps(summary, indent=1) + '\n')
     cols = ['flag', 'likely_reason', 'nct', 'url', 'outcome_type', 'outcome_title', 'method', 'estimate_type', 'estimate', 'ci_percent',
@@ -496,7 +516,7 @@ def main():
                         a.get('ciLowerLimit'), a.get('ciUpperLimit'), a.get('pValue'),
                         f"{imp['p_lo']:.3g}" if imp else '', f"{imp['p_hi']:.3g}" if imp else '', arms, a.get('odisp') or '',
                         st.get('sponsor_class'), st.get('results_first_posted')])
-    print(json.dumps({k: v for k, v in summary.items() if k not in ('breakdown', 'source', 'spread_ratio_histogram')}, indent=1))
+    print(json.dumps({k: v for k, v in summary.items() if k not in ('breakdown', 'source', 'spread_ratio_histogram', 'examples')}, indent=1))
 
 
 if __name__ == '__main__':
