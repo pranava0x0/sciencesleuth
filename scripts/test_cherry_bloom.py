@@ -137,9 +137,9 @@ class CherryBloom(unittest.TestCase):
         self.assertIn('<p class="category">Environment · Cherry blossoms</p>', h)
         self.assertIn('<a href="./">← All investigations</a>', h)
         self.assertIn('This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.', h)
-        self.assertIn('<strong>New check.</strong>', h)
+        self.assertIn('<strong>Earlier work.</strong>', h)
         self.assertIn('<strong>What this does not show.</strong>', h)
-        self.assertLess(h.index('<figure>'), h.index('<strong>New check.</strong>'))
+        self.assertLess(h.index('<figure>'), h.index('<strong>Earlier work.</strong>'))
         outside = re.sub(r'<details>.*?</details>', '', h, flags=re.S)
         for t in re.findall(r'<table>.*?</table>', outside, re.S):
             self.assertLessEqual(len(re.findall(r'<th>', t)), 4)

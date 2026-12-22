@@ -94,7 +94,7 @@ class RiverTunnels(unittest.TestCase):
         h = self.html
         self.assertIn('<h2>Did low-oxygen days in the Anacostia River fall after DC Water’s sewer tunnels opened?</h2>', h)
         self.assertIn('<p class="category">Environment · River monitoring</p>', h)
-        for s in ('<strong>New check.</strong>', '<strong>What this does not show.</strong>', 'href="river-oxygen.html"', '<a href="./">← All investigations</a>',
+        for s in ('<strong>Earlier work.</strong>', '<strong>What this does not show.</strong>', 'href="river-oxygen.html"', '<a href="./">← All investigations</a>',
                   'This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.',
                   'combined sewer overflows', 'Dissolved oxygen'):
             self.assertIn(s, h)
