@@ -205,7 +205,8 @@ def build_reduced(kois, matches, orbit_tables):
                             epoch=GAIA_DATA + '?ID=Gaia+DR4+<source_id>&RETRIEVAL_TYPE=EPOCH_ASTROMETRY&FORMAT=csv'),
                selection=dict(period_days=[P_MIN, P_MAX], radius_min_earth=RADIUS_MIN, match_radius_arcsec=MATCH_RADIUS),
                point_fields=['day_since_J2010_TCB', 'sin_scan', 'cos_scan', 'parallax_factor_al', 'al_mas', 'formal_error_mas', 'scatter_error_mas', 'n_ccd'],
-               gaia_tables_checked=orbit_tables.get('tables', []), gaia_table_rows={t: r for t, r in tables.items() if r},
+               gaia_tables_checked=orbit_tables.get('tables', []), gaia_tables_failed=orbit_tables.get('failed', []),
+               gaia_table_rows={t: r for t, r in tables.items() if r},
                targets=targets, stars=stars)
     EVID.mkdir(parents=True, exist_ok=True)
     (EVID / 'normal_points.json').write_text(json.dumps(out, separators=(',', ':')) + '\n')
