@@ -83,6 +83,12 @@ def main():
     arms = dict(oparam='MEAN', odisp='Standard Deviation', meas=[dict(v='5', sd='2', n='30'), dict(v='5.2', sd='2', n='30')])
     assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided')) is not None
     assert t.welch(dict(arms, statisticalMethod='One-sample t-test (within group)')) is None
+    # Inclusive bounds allow their endpoint: "p >= 1" and "p ≤ 0" are possible, "p > 1" and "p < 0" are not.
+    assert t.impossible(rec(pValue='>=1')) == [] and t.impossible(rec(pValue='≤ 0')) == []
+    assert t.impossible(rec(pValue='>1')) == ['p_above_one'] and t.impossible(rec(pValue='<0')) == ['p_below_zero']
+    # "p <= 0.05" beside a 95% interval that contains zero is not a mismatch: p may be exactly 0.05.
+    edge = dict(paramValue='1.0', ciLowerLimit='-0.1', ciUpperLimit='2.1')
+    assert t.classify(rec(pValue='<=0.05', **edge))[0] is None and t.classify(rec(pValue='<0.05', **edge))[0] == 'side_mismatch'
     # A 90% interval is compared with 0.10, not 0.05.
     a90 = rec(pValue='0.0801', paramValue='1.75', ciPctValue='90', ciLowerLimit='0.105', ciUpperLimit='3.395')
     assert t.classify(a90)[0] == 'agree'
