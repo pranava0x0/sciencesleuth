@@ -160,7 +160,7 @@ def sections(r):
     res = v['result']
     rows = [[e(f['order']), ag(f['agency']), sel(f['supplier']), money(f['total'])] for f in res['flags'][:8]]
     out.append(f'''<h3 id="revisions">Which large purchase orders were revised many times?</h3>
-<p>{res['large']['heavily_revised']} of {res['large']['orders']:,} orders of $1 million or more placed in 2022–2025 ({res['large']['share']:.1%}) are on a fifth version or later, against {res['small']['share']:.1%} of smaller orders. The largest is a Transportation order with Fort Myer Construction on its twelfth version, at {money(res['flags'][0]['total'])}. The order file keeps only the latest version of each order, so it shows how often an order changed, not how much it grew.</p>
+<p>{res['large']['heavily_revised']} of {res['large']['orders']:,} orders of $1 million or more placed in 2022–2025 ({res['large']['share']:.1%}) are on a fifth version or later, against {res['small']['share']:.1%} of smaller orders. The largest is a Transportation order with Fort Myer Construction on its twelfth version, at {money(res['flags'][0]['total'])}, for rebuilding the I-295/Malcolm X Avenue interchange. The order file keeps only the latest version of each order, so it shows how often an order changed, not how much it grew.</p>
 {table(['Order and version', 'Agency', 'Supplier', 'Current total'], rows)}
 {method(v, 'Reads the version number at the end of each order number (for example -V12). Orders with no agency and orders with a zero total are left out. A records request for the first version would show the original amount.')}''')
     oc = r['order_council']
