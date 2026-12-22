@@ -969,6 +969,66 @@
    }
   }
  },
+ "interval_checks_added_after_results": {
+  "hot90": [
+   {
+    "method": "pairs_block_3",
+    "label": "Planned method with 3-year blocks",
+    "per_decade": 0.0,
+    "ci95_per_decade": [
+     -1.465517,
+     1.532986
+    ]
+   },
+   {
+    "method": "residual_block_5",
+    "label": "Resampling 5-year blocks of residuals about the trend",
+    "per_decade": 0.0,
+    "ci95_per_decade": [
+     -1.097561,
+     1.071429
+    ]
+   },
+   {
+    "method": "ols_newey_west",
+    "label": "Least-squares trend, standard error adjusted for autocorrelation",
+    "per_decade": 0.095463,
+    "ci95_per_decade": [
+     -1.091105,
+     1.28203
+    ]
+   }
+  ],
+  "night75": [
+   {
+    "method": "pairs_block_3",
+    "label": "Planned method with 3-year blocks",
+    "per_decade": 2.241379,
+    "ci95_per_decade": [
+     0.648148,
+     3.173077
+    ]
+   },
+   {
+    "method": "residual_block_5",
+    "label": "Resampling 5-year blocks of residuals about the trend",
+    "per_decade": 2.241379,
+    "ci95_per_decade": [
+     0.958128,
+     3.563218
+    ]
+   },
+   {
+    "method": "ols_newey_west",
+    "label": "Least-squares trend, standard error adjusted for autocorrelation",
+    "per_decade": 2.036326,
+    "ci95_per_decade": [
+     0.8392,
+     3.233453
+    ]
+   }
+  ]
+ },
  "coverage": {
   "all": {
    "years_used": 58,

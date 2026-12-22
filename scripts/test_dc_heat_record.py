@@ -129,6 +129,20 @@ class FrozenResults(unittest.TestCase):
             self.assertIn(size, (ROOT / 'docs/assets' / svg).read_text())
         self.assertIn('dc-heat-record.html', (ROOT / 'docs/index.html').read_text())
 
+    def test_added_interval_checks(self):
+        xs = list(range(1961, 2001))
+        for f in (H.residual_bootstrap, H.ols_newey_west):
+            b, ci = f(xs, [0.5 * x for x in xs])
+            self.assertAlmostEqual(b, 0.5)
+            self.assertAlmostEqual(ci[0], 0.5, places=6)
+            self.assertAlmostEqual(ci[1], 0.5, places=6)
+        h = (ROOT / 'docs/dc-heat-record.html').read_text()
+        for k, rows in self.d['interval_checks_added_after_results'].items():
+            self.assertEqual(len(rows), 3)
+            for r in rows:
+                self.assertIn(f"{H.fmt(r['per_decade'])} ({H.rng(r['ci95_per_decade'])})", h, (k, r['method']))
+        self.assertIn('chosen after seeing the result', h)
+
     def test_rebuild_is_stable(self):
         files = [ROOT / p for p in ('docs/data/dc-heat-record.json', 'docs/dc-heat-record.html', 'docs/assets/dc-heat-record.svg', 'docs/assets/dc-heat-record-mobile.svg')]
         before = [p.read_bytes() for p in files]

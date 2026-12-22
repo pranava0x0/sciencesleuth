@@ -181,4 +181,5 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Station-history breaks come from a rule applied to HOMR records by hand and are hard-coded in the script. HOMR coordinates for Beltsville change several times and its 1995 relocation and 2001 coordinate change may be the same move; both are treated as breaks. The within-break trends have very wide ranges.
 - Beltsville reads its thermometers at 8 am, so its days are offset from the airports' midnight days. Time-of-observation effects were not modelled.
 - Theil-Sen slopes of integer count differences land on round values (0.0, +2.0 per decade). Martinsburg's 75°F-night range has a lower end of exactly 0.0 and is reported as not excluding zero.
-- The rebuild takes about 30 seconds (2,000 bootstrap resamples for 60 series in pure Python).
+- The 75°F-night reading depends on the interval method. The planned range just includes zero; 3-year blocks, a residual block bootstrap and least squares with a Newey-West error all exclude it. Those three were added after the result was seen and are labelled so on the page.
+- The rebuild takes about 45 seconds (2,000 bootstrap resamples for 60 series in pure Python).
