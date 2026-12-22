@@ -1,0 +1,34 @@
+name: TIC 120977099 deeper checks
+on:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths: [scripts/tic120977099.py, .github/workflows/tic120977099.yml]
+permissions:
+  contents: read
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out exact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install astronomy packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-numpy python3-scipy python3-astropy
+      - name: Check fixed signal
+        run: /usr/bin/python3 scripts/tic120977099.py
+      - name: Preserve original observations and results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: tic120977099-deep
+          path: data/raw/new/novel-search
+          retention-days: 90
