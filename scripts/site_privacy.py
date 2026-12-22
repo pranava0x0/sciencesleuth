@@ -5,10 +5,13 @@
 
 Owner's rule, 21 December 2026: details from public documents may stay in the repository's evidence
 files with their source noted, but phone numbers and street addresses are not shown on the site.
-Names on public contracts are shown. Files under data/ are not touched. Standard library only."""
+Names on public contracts are shown. Files under data/ are not touched.
+It also redirects dead links listed in link_redirects.py. Standard library only."""
 import re
 import sys
 from pathlib import Path
+
+from link_redirects import redirect
 
 DOCS = Path(__file__).resolve().parent.parent / 'docs'
 TYPES = ('.html', '.json', '.csv', '.md', '.js', '.txt', '.svg')
@@ -41,6 +44,8 @@ def main(check=False):
             continue
         text = f.read_text(errors='ignore')
         new = scrub(text)
+        if f.suffix == '.html':
+            new = redirect(new)
         if new != text:
             changed.append(str(f.relative_to(DOCS)))
             if not check:
