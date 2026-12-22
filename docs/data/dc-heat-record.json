@@ -61,6 +61,11 @@
      "what": "HOMR temperature observation time changes from 16:30 to midnight"
     },
     {
+     "year": 1992,
+     "date": "1992-01-01",
+     "what": "HOMR temperature instrument changes from max-min thermometers to a hygrothermometer"
+    },
+    {
      "year": 1996,
      "date": "1996-05-01",
      "what": "HOMR relocation 1 mi SSW; ASOS commissioned"
@@ -74,6 +79,11 @@
     }
    ],
    "USW00013734": [
+    {
+     "year": 1999,
+     "date": "1999-08-13",
+     "what": "HOMR temperature instrument changes from max-min thermometers to a hygrothermometer"
+    },
     {
      "year": 2000,
      "date": "2000-11-29",
@@ -217,10 +227,10 @@
     "within_break_periods": {
      "per_decade": 0.0,
      "ci95_per_decade": [
-      -7.25,
-      5.310606
+      -7.5,
+      5.634615
      ],
-     "share_resamples_at_or_below_zero": 0.618,
+     "share_resamples_at_or_below_zero": 0.5845,
      "years": 58,
      "first": 1963,
      "last": 2025,
@@ -253,12 +263,12 @@
      "verdict": "no clear difference"
     },
     "within_break_periods": {
-     "per_decade": 1.909091,
+     "per_decade": 2.5,
      "ci95_per_decade": [
       -8.75,
-      9.6875
+      11.071429
      ],
-     "share_resamples_at_or_below_zero": 0.29,
+     "share_resamples_at_or_below_zero": 0.2265,
      "years": 58,
      "first": 1963,
      "last": 2025,
@@ -291,12 +301,12 @@
      "verdict": "no clear difference"
     },
     "within_break_periods": {
-     "per_decade": 1.09127,
+     "per_decade": 1.071429,
      "ci95_per_decade": [
-      -4.166667,
-      5.0
+      -4.713542,
+      5.5
      ],
-     "share_resamples_at_or_below_zero": 0.294,
+     "share_resamples_at_or_below_zero": 0.3165,
      "years": 58,
      "first": 1963,
      "last": 2025,
@@ -329,12 +339,12 @@
      "verdict": "no clear difference"
     },
     "within_break_periods": {
-     "per_decade": 2.196691,
+     "per_decade": 4.166667,
      "ci95_per_decade": [
-      -7.5,
-      13.415179
+      -6.346154,
+      13.5
      ],
-     "share_resamples_at_or_below_zero": 0.4075,
+     "share_resamples_at_or_below_zero": 0.299,
      "years": 58,
      "first": 1963,
      "last": 2025,
@@ -369,12 +379,12 @@
      "verdict": "no clear difference"
     },
     "within_break_periods": {
-     "per_decade": -3.076923,
+     "per_decade": -3.181818,
      "ci95_per_decade": [
-      -6.714286,
-      6.0
+      -9.375,
+      6.666667
      ],
-     "share_resamples_at_or_below_zero": 0.8525,
+     "share_resamples_at_or_below_zero": 0.82,
      "years": 63,
      "first": 1963,
      "last": 2025,
@@ -407,12 +417,12 @@
      "verdict": "no clear difference"
     },
     "within_break_periods": {
-     "per_decade": 3.636364,
+     "per_decade": 4.045455,
      "ci95_per_decade": [
-      -0.192308,
-      8.571429
+      -0.945378,
+      10.0
      ],
-     "share_resamples_at_or_below_zero": 0.0495,
+     "share_resamples_at_or_below_zero": 0.0595,
      "years": 63,
      "first": 1963,
      "last": 2025,
@@ -447,10 +457,10 @@
     "within_break_periods": {
      "per_decade": 0.0,
      "ci95_per_decade": [
-      -2.142857,
-      2.0
+      -2.727273,
+      2.727273
      ],
-     "share_resamples_at_or_below_zero": 0.732,
+     "share_resamples_at_or_below_zero": 0.7515,
      "years": 63,
      "first": 1963,
      "last": 2025,
@@ -483,12 +493,12 @@
      "verdict": "no clear difference"
     },
     "within_break_periods": {
-     "per_decade": 3.571429,
+     "per_decade": 5.34632,
      "ci95_per_decade": [
-      -2.857143,
-      13.0
+      0.0,
+      14.0
      ],
-     "share_resamples_at_or_below_zero": 0.1655,
+     "share_resamples_at_or_below_zero": 0.069,
      "years": 63,
      "first": 1963,
      "last": 2025,
@@ -976,9 +986,11 @@
     1963,
     1969,
     1972,
+    1992,
     1995,
     1996,
     1998,
+    1999,
     2000,
     2001,
     2022
@@ -993,6 +1005,7 @@
    "break_years": [
     1962,
     1963,
+    1992,
     1996,
     1998
    ]
@@ -1010,6 +1023,7 @@
    "years_missing": [],
    "break_years": [
     1998,
+    1999,
     2000
    ]
   },
