@@ -22,6 +22,7 @@
 <text x="197.0" y="320" text-anchor="middle" fill="#555">Nearest turbine, km</text>
 <circle cx="74.6" cy="177.2" r="4" fill="#b3401f" fill-opacity="0.8"/>
 <circle cx="80.7" cy="176.3" r="4" fill="#b3401f" fill-opacity="0.8"/>
+<circle cx="105.2" cy="60.2" r="4" fill="#b3401f" fill-opacity="0.8"/>
 <circle cx="105.2" cy="106.4" r="4" fill="#b3401f" fill-opacity="0.8"/>
 <circle cx="123.6" cy="179.8" r="4" fill="#b3401f" fill-opacity="0.8"/>
 <circle cx="129.7" cy="178.5" r="4" fill="#b3401f" fill-opacity="0.8"/>
@@ -49,8 +50,8 @@
 <circle cx="221.5" cy="195.0" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="221.5" cy="178.1" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="227.6" cy="200.9" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
+<circle cx="227.6" cy="189.5" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="246.0" cy="108.4" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
-<circle cx="246.0" cy="60.2" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="246.0" cy="216.4" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="246.0" cy="201.0" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="258.2" cy="148.4" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
@@ -67,7 +68,6 @@
 <circle cx="307.2" cy="166.2" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="325.5" cy="161.5" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <circle cx="325.5" cy="138.7" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
-<circle cx="325.5" cy="189.5" r="4" fill="#3b6ea5" fill-opacity="0.8"/>
 <rect x="44" y="322" width="12" height="12" fill="#b3401f" stroke="#bbb" stroke-width="0.5"/>
 <text x="61" y="332" fill="#333">turbine within 2 km</text>
 <rect x="192.8" y="322" width="12" height="12" fill="#3b6ea5" stroke="#bbb" stroke-width="0.5"/>

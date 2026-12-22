@@ -187,8 +187,9 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 
 ## Wind farms and night temperatures at weather stations (22 Dec 2026)
 
-- Negative result. 48 stations that gained five or more turbines within 5 km: night lows +0.00°C against neighbours (−0.10 to +0.10). 14 with a turbine within 2 km: +0.01°C (−0.17 to +0.19). Placebo scatter per station is 0.36°C.
-- Only six stations have three or more turbines within 2 km, and none stands inside a large wind farm, so the in-farm effect reported by field campaigns is not tested.
+- Negative result. 48 stations that gained five or more turbines within 5 km: night lows +0.00°C against neighbours (−0.10 to +0.10). 15 with a turbine within 2 km: +0.07°C (−0.14 to +0.28). Placebo scatter per station is 0.36°C.
+- Only seven stations have three or more turbines within 2 km (+0.20°C at night, but +0.25°C by day too), and none stands inside a large wind farm, so the in-farm effect reported by field campaigns is not tested.
+- Fixed after review (22 Dec): distance groups first counted only turbines built by the year after arrival, which put New Raymer, Colorado (eight turbines within 2 km added in 2011, inside its comparison years) in the 2 to 5 km group. Groups now count turbines built through the end of the six later years.
 - Summer lows rose 0.08°C at all stations, but summer highs rose 0.07°C too, which is not the night-only pattern; neither is distinguishable from zero.
 - Turbine matching ran in a browser because the build machine cannot reach the USGS site; `scripts/wind_farm_stations_match.js` reproduces it, and the output was saved by hand. Rerunning later will pick up newer turbines.
 - Arrival is known by year only; wind direction was not used; neighbours were not screened for turbines beyond the 5 km list; station moves were not looked up.

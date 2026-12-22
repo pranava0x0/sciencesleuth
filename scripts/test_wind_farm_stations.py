@@ -50,6 +50,13 @@ class WindFarmStations(unittest.TestCase):
         else:
             self.assertIsNone(got)
 
+    def test_turbines_added_in_the_later_years_set_the_distance_group(self):
+        r = next(x for x in self.d['stations'] if x['station'] == 'USC00055934')
+        self.assertEqual((r['arrival_year'], r['within_2km'], r['nearest_km']), (2007, 8, 1.0))
+        for x in self.d['stations']:
+            ev = [e for e in wf.read_matches()[x['station']] if e[0] <= x['arrival_year'] + wf.AFTER]
+            self.assertEqual(x['within_2km'], sum(e[1] for e in ev))
+
     def test_reading_time_classes(self):
         self.assertEqual([wf.obs_class(h) for h in (7, 17, 24, 0)], ['morning', 'afternoon', 'midnight', 'midnight'])
 

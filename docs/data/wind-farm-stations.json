@@ -30,266 +30,266 @@
  "groups": {
   "within_2km": {
    "TMIN.year": {
-    "n": 14,
-    "mean": 0.008229,
-    "median": -0.027764,
-    "se": 0.088769,
-    "low": -0.169308,
-    "high": 0.185766,
-    "placebo_se": 0.096608,
-    "z": 0.085181,
-    "upper_limit": 0.201445
+    "n": 15,
+    "mean": 0.070727,
+    "median": 0.007861,
+    "se": 0.103611,
+    "low": -0.136494,
+    "high": 0.277948,
+    "placebo_se": 0.093332,
+    "z": 0.757799,
+    "upper_limit": 0.277948
    },
    "TMIN.summer": {
-    "n": 14,
-    "mean": 0.077288,
-    "median": 0.031944,
-    "se": 0.117547,
-    "low": -0.157806,
-    "high": 0.312381
+    "n": 15,
+    "mean": 0.182002,
+    "median": 0.051,
+    "se": 0.15146,
+    "low": -0.120917,
+    "high": 0.484921
    },
    "TMIN.winter": {
-    "n": 14,
-    "mean": -0.026399,
-    "median": -0.057167,
-    "se": 0.098746,
-    "low": -0.22389,
-    "high": 0.171092
+    "n": 15,
+    "mean": 0.021546,
+    "median": -0.027222,
+    "se": 0.103679,
+    "low": -0.185812,
+    "high": 0.228904
    },
    "TMIN.keep_changed": {
-    "n": 17,
-    "mean": 0.010714,
-    "median": -0.043819,
-    "se": 0.094066,
-    "low": -0.177419,
-    "high": 0.198847
+    "n": 18,
+    "mean": 0.06371,
+    "median": -0.004743,
+    "se": 0.103314,
+    "low": -0.142919,
+    "high": 0.270339
    },
    "TMIN.four_years": {
-    "n": 14,
-    "mean": 0.008801,
-    "median": -0.043021,
-    "se": 0.089835,
-    "low": -0.170869,
-    "high": 0.188471
+    "n": 15,
+    "mean": 0.06134,
+    "median": -0.040243,
+    "se": 0.098765,
+    "low": -0.136191,
+    "high": 0.25887
    },
    "TMAX.year": {
-    "n": 14,
-    "mean": 0.036079,
-    "median": 0.075795,
-    "se": 0.098752,
-    "low": -0.161425,
-    "high": 0.233584,
-    "placebo_se": 0.09672,
-    "z": 0.37303,
-    "upper_limit": 0.233584
+    "n": 15,
+    "mean": 0.063841,
+    "median": 0.10391,
+    "se": 0.096034,
+    "low": -0.128226,
+    "high": 0.255908,
+    "placebo_se": 0.09344,
+    "z": 0.683225,
+    "upper_limit": 0.255908
    },
    "TMAX.summer": {
-    "n": 14,
-    "mean": 0.116988,
-    "median": 0.015389,
-    "se": 0.162853,
-    "low": -0.208719,
-    "high": 0.442695
+    "n": 15,
+    "mean": 0.172522,
+    "median": 0.075333,
+    "se": 0.161459,
+    "low": -0.150397,
+    "high": 0.495441
    },
    "TMAX.winter": {
-    "n": 14,
-    "mean": -0.019585,
-    "median": 0.015333,
-    "se": 0.062683,
-    "low": -0.144951,
-    "high": 0.10578
+    "n": 15,
+    "mean": -0.042872,
+    "median": 0.014556,
+    "se": 0.062829,
+    "low": -0.168531,
+    "high": 0.082786
    },
    "TMAX.keep_changed": {
-    "n": 17,
-    "mean": 0.035747,
-    "median": 0.014306,
-    "se": 0.09952,
-    "low": -0.163293,
-    "high": 0.234787
+    "n": 18,
+    "mean": 0.063053,
+    "median": 0.059108,
+    "se": 0.097721,
+    "low": -0.132389,
+    "high": 0.258495
    },
    "TMAX.four_years": {
-    "n": 14,
-    "mean": 0.011955,
-    "median": 0.035747,
-    "se": 0.099085,
-    "low": -0.186215,
-    "high": 0.210126
+    "n": 15,
+    "mean": 0.017556,
+    "median": 0.040972,
+    "se": 0.092413,
+    "low": -0.16727,
+    "high": 0.202383
    }
   },
   "three_within_2km": {
    "TMIN.year": {
-    "n": 6,
-    "mean": 0.078275,
-    "median": 0.002222,
-    "se": 0.101745,
-    "low": -0.125215,
-    "high": 0.281766,
-    "placebo_se": 0.147571,
-    "z": 0.530427,
-    "upper_limit": 0.373417
+    "n": 7,
+    "mean": 0.202192,
+    "median": 0.067833,
+    "se": 0.15083,
+    "low": -0.099468,
+    "high": 0.503853,
+    "placebo_se": 0.136624,
+    "z": 1.479919,
+    "upper_limit": 0.503853
    },
    "TMIN.summer": {
-    "n": 6,
-    "mean": 0.237407,
-    "median": 0.052056,
-    "se": 0.160644,
-    "low": -0.08388,
-    "high": 0.558695
+    "n": 7,
+    "mean": 0.438921,
+    "median": 0.053111,
+    "se": 0.242983,
+    "low": -0.047045,
+    "high": 0.924887
    },
    "TMIN.winter": {
-    "n": 6,
-    "mean": 0.028366,
-    "median": -0.057167,
-    "se": 0.123476,
-    "low": -0.218586,
-    "high": 0.275317
+    "n": 7,
+    "mean": 0.123282,
+    "median": -0.027222,
+    "se": 0.141065,
+    "low": -0.158847,
+    "high": 0.405411
    },
    "TMIN.keep_changed": {
-    "n": 6,
-    "mean": 0.083108,
-    "median": -0.004743,
-    "se": 0.103453,
-    "low": -0.123799,
-    "high": 0.290014
+    "n": 7,
+    "mean": 0.209041,
+    "median": 0.034333,
+    "se": 0.153309,
+    "low": -0.097578,
+    "high": 0.51566
    },
    "TMIN.four_years": {
-    "n": 6,
-    "mean": 0.072065,
-    "median": -0.078576,
-    "se": 0.148893,
-    "low": -0.22572,
-    "high": 0.36985
+    "n": 7,
+    "mean": 0.175609,
+    "median": -0.045799,
+    "se": 0.162961,
+    "low": -0.150314,
+    "high": 0.501532
    },
    "TMAX.year": {
-    "n": 6,
-    "mean": 0.210806,
-    "median": 0.105556,
-    "se": 0.13118,
-    "low": -0.051555,
-    "high": 0.473166,
-    "placebo_se": 0.147742,
-    "z": 1.426849,
-    "upper_limit": 0.50629
+    "n": 7,
+    "mean": 0.245333,
+    "median": 0.163431,
+    "se": 0.11612,
+    "low": 0.013094,
+    "high": 0.477573,
+    "placebo_se": 0.136783,
+    "z": 1.793602,
+    "upper_limit": 0.518898
    },
    "TMAX.summer": {
-    "n": 6,
-    "mean": 0.342935,
-    "median": 0.052722,
-    "se": 0.314839,
-    "low": -0.286742,
-    "high": 0.972612
+    "n": 7,
+    "mean": 0.429659,
+    "median": 0.228889,
+    "se": 0.279863,
+    "low": -0.130067,
+    "high": 0.989385
    },
    "TMAX.winter": {
-    "n": 6,
-    "mean": 0.09063,
-    "median": 0.126778,
-    "se": 0.055035,
-    "low": -0.019441,
-    "high": 0.2007
+    "n": 7,
+    "mean": 0.024984,
+    "median": 0.083889,
+    "se": 0.080454,
+    "low": -0.135924,
+    "high": 0.185892
    },
    "TMAX.keep_changed": {
-    "n": 6,
-    "mean": 0.211845,
-    "median": 0.102056,
-    "se": 0.136925,
-    "low": -0.062006,
-    "high": 0.485695
+    "n": 7,
+    "mean": 0.256905,
+    "median": 0.189806,
+    "se": 0.124186,
+    "low": 0.008533,
+    "high": 0.505277
    },
    "TMAX.four_years": {
-    "n": 6,
-    "mean": 0.180186,
-    "median": 0.08276,
-    "se": 0.106597,
-    "low": -0.033009,
-    "high": 0.393381
+    "n": 7,
+    "mean": 0.168156,
+    "median": 0.095972,
+    "se": 0.090891,
+    "low": -0.013626,
+    "high": 0.349938
    }
   },
   "only_2_to_5km": {
    "TMIN.year": {
-    "n": 34,
-    "mean": -0.000328,
-    "median": -2.1e-05,
-    "se": 0.059421,
-    "low": -0.11917,
-    "high": 0.118515,
-    "placebo_se": 0.061992,
-    "z": -0.005286,
-    "upper_limit": 0.123657
+    "n": 33,
+    "mean": -0.028995,
+    "median": -0.024764,
+    "se": 0.053651,
+    "low": -0.136296,
+    "high": 0.078306,
+    "placebo_se": 0.062924,
+    "z": -0.460791,
+    "upper_limit": 0.096854
    },
    "TMIN.summer": {
-    "n": 34,
-    "mean": 0.083402,
-    "median": 0.013556,
-    "se": 0.072507,
-    "low": -0.061613,
-    "high": 0.228417
+    "n": 33,
+    "mean": 0.03599,
+    "median": 0.005833,
+    "se": 0.056546,
+    "low": -0.077103,
+    "high": 0.149083
    },
    "TMIN.winter": {
-    "n": 34,
-    "mean": 0.01444,
-    "median": 0.028125,
-    "se": 0.062382,
-    "low": -0.110325,
-    "high": 0.139204
+    "n": 33,
+    "mean": -0.006116,
+    "median": 0.017778,
+    "se": 0.060711,
+    "low": -0.127538,
+    "high": 0.115305
    },
    "TMIN.keep_changed": {
-    "n": 36,
-    "mean": 0.054286,
-    "median": 0.071778,
-    "se": 0.068269,
-    "low": -0.082253,
-    "high": 0.190824
+    "n": 35,
+    "mean": 0.028276,
+    "median": 0.057944,
+    "se": 0.06495,
+    "low": -0.101625,
+    "high": 0.158176
    },
    "TMIN.four_years": {
-    "n": 30,
-    "mean": 0.050528,
-    "median": 0.047344,
-    "se": 0.056825,
-    "low": -0.063122,
-    "high": 0.164178
+    "n": 29,
+    "mean": 0.024792,
+    "median": 0.038646,
+    "se": 0.052441,
+    "low": -0.080091,
+    "high": 0.129675
    },
    "TMAX.year": {
-    "n": 34,
-    "mean": -0.012301,
-    "median": 0.011892,
-    "se": 0.047054,
-    "low": -0.10641,
-    "high": 0.081808,
-    "placebo_se": 0.062064,
-    "z": -0.198201,
-    "upper_limit": 0.111827
+    "n": 33,
+    "mean": -0.026386,
+    "median": 0.008507,
+    "se": 0.046279,
+    "low": -0.118944,
+    "high": 0.066172,
+    "placebo_se": 0.062997,
+    "z": -0.418843,
+    "upper_limit": 0.099609
    },
    "TMAX.summer": {
-    "n": 34,
-    "mean": 0.050156,
-    "median": 0.182319,
-    "se": 0.063791,
-    "low": -0.077427,
-    "high": 0.177739
+    "n": 33,
+    "mean": 0.022888,
+    "median": 0.16,
+    "se": 0.059445,
+    "low": -0.096001,
+    "high": 0.141777
    },
    "TMAX.winter": {
-    "n": 34,
-    "mean": -0.017864,
-    "median": 0.054139,
-    "se": 0.051712,
-    "low": -0.121289,
-    "high": 0.08556
+    "n": 33,
+    "mean": -0.007227,
+    "median": 0.056333,
+    "se": 0.052164,
+    "low": -0.111555,
+    "high": 0.0971
    },
    "TMAX.keep_changed": {
-    "n": 36,
-    "mean": 0.02994,
-    "median": 0.036153,
-    "se": 0.051063,
-    "low": -0.072187,
-    "high": 0.132066
+    "n": 35,
+    "mean": 0.01573,
+    "median": 0.034056,
+    "se": 0.050468,
+    "low": -0.085207,
+    "high": 0.116667
    },
    "TMAX.four_years": {
-    "n": 30,
-    "mean": -0.025835,
-    "median": -0.002035,
-    "se": 0.043773,
-    "low": -0.11338,
-    "high": 0.06171
+    "n": 29,
+    "mean": -0.030035,
+    "median": -0.00775,
+    "se": 0.0451,
+    "low": -0.120235,
+    "high": 0.060165
    }
   },
   "all": {
@@ -439,6 +439,27 @@
    "TMAX.four_years": -0.027708
   },
   {
+   "station": "USC00055934",
+   "name": "NEW RAYMER 21 N",
+   "state": "CO",
+   "arrival_year": 2007,
+   "within_2km": 8,
+   "within_5km": 47,
+   "nearest_km": 1.0,
+   "TMIN.year": 0.945694,
+   "TMIN.summer": 1.648,
+   "TMIN.winter": 0.692778,
+   "TMIN.neighbours": 3,
+   "TMIN.keep_changed": 0.964639,
+   "TMIN.four_years": 0.796875,
+   "TMAX.year": 0.4525,
+   "TMAX.summer": 0.95,
+   "TMAX.winter": -0.368889,
+   "TMAX.neighbours": 3,
+   "TMAX.keep_changed": 0.527264,
+   "TMAX.four_years": 0.095972
+  },
+  {
    "station": "USC00231822",
    "name": "CONCEPTION",
    "state": "MO",
@@ -507,7 +528,7 @@
    "state": "IA",
    "arrival_year": 2003,
    "within_2km": 3,
-   "within_5km": 27,
+   "within_5km": 32,
    "nearest_km": 1.5,
    "TMIN.year": 0.132708,
    "TMIN.summer": 0.747222,
@@ -528,7 +549,7 @@
    "state": "NY",
    "arrival_year": 2009,
    "within_2km": 4,
-   "within_5km": 20,
+   "within_5km": 33,
    "nearest_km": 1.5,
    "TMIN.year": 0.067833,
    "TMIN.summer": -0.162333,
@@ -696,7 +717,7 @@
    "state": "NE",
    "arrival_year": 2014,
    "within_2km": 0,
-   "within_5km": 11,
+   "within_5km": 17,
    "nearest_km": 2.1,
    "TMIN.year": 0.169972,
    "TMIN.summer": 0.148389,
@@ -1006,6 +1027,27 @@
    "TMAX.four_years": -0.546458
   },
   {
+   "station": "USC00354098",
+   "name": "HUNTINGTON",
+   "state": "OR",
+   "arrival_year": 2011,
+   "within_2km": 0,
+   "within_5km": 13,
+   "nearest_km": 3.0,
+   "TMIN.year": -0.177925,
+   "TMIN.summer": -0.071167,
+   "TMIN.winter": 0.242583,
+   "TMIN.neighbours": 4,
+   "TMIN.keep_changed": -0.177925,
+   "TMIN.four_years": null,
+   "TMAX.year": 0.221108,
+   "TMAX.summer": 0.457611,
+   "TMAX.winter": 0.328528,
+   "TMAX.neighbours": 4,
+   "TMAX.keep_changed": 0.221108,
+   "TMAX.four_years": null
+  },
+  {
    "station": "USC00054945",
    "name": "LEROY 5 WSW",
    "state": "CO",
@@ -1025,27 +1067,6 @@
    "TMAX.neighbours": 8,
    "TMAX.keep_changed": 0.417396,
    "TMAX.four_years": 0.50125
-  },
-  {
-   "station": "USC00055934",
-   "name": "NEW RAYMER 21 N",
-   "state": "CO",
-   "arrival_year": 2007,
-   "within_2km": 0,
-   "within_5km": 14,
-   "nearest_km": 3.3,
-   "TMIN.year": 0.945694,
-   "TMIN.summer": 1.648,
-   "TMIN.winter": 0.692778,
-   "TMIN.neighbours": 3,
-   "TMIN.keep_changed": 0.964639,
-   "TMIN.four_years": 0.796875,
-   "TMAX.year": 0.4525,
-   "TMAX.summer": 0.95,
-   "TMAX.winter": -0.368889,
-   "TMAX.neighbours": 3,
-   "TMAX.keep_changed": 0.527264,
-   "TMAX.four_years": 0.095972
   },
   {
    "station": "USC00133438",
@@ -1137,7 +1158,7 @@
    "state": "TX",
    "arrival_year": 2012,
    "within_2km": 0,
-   "within_5km": 6,
+   "within_5km": 7,
    "nearest_km": 3.6,
    "TMIN.year": -0.289091,
    "TMIN.summer": 0.005833,
@@ -1382,27 +1403,6 @@
    "TMAX.neighbours": 5,
    "TMAX.keep_changed": 0.034056,
    "TMAX.four_years": 0.003681
-  },
-  {
-   "station": "USC00354098",
-   "name": "HUNTINGTON",
-   "state": "OR",
-   "arrival_year": 2011,
-   "within_2km": 0,
-   "within_5km": 6,
-   "nearest_km": 4.6,
-   "TMIN.year": -0.177925,
-   "TMIN.summer": -0.071167,
-   "TMIN.winter": 0.242583,
-   "TMIN.neighbours": 4,
-   "TMIN.keep_changed": -0.177925,
-   "TMIN.four_years": null,
-   "TMAX.year": 0.221108,
-   "TMAX.summer": 0.457611,
-   "TMAX.winter": 0.328528,
-   "TMAX.neighbours": 4,
-   "TMAX.keep_changed": 0.221108,
-   "TMAX.four_years": null
   }
  ]
 }
