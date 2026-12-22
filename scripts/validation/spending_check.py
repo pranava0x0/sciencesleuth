@@ -253,7 +253,8 @@ def _by(rows, key):
 
 # ------------------------------------------------------------------ DC contract list and payments
 def num(s):
-    return float(re.sub(r'[^0-9.\-]', '', str(s or '')) or 0)
+    m = re.search(r'-?\d[\d,]*\.?\d*|-?\.\d+', str(s or '').replace('$', '').replace(' ', ''))
+    return float(m[0].replace(',', '')) if m else 0.0
 
 
 def usdate(s):
@@ -309,41 +310,33 @@ def part_md(raw, out):
 
 
 def part_wa(raw, out):
-    fam = {}
-    n, hdr = {}, None
+    fam, n = collections.defaultdict(list), {}
     for y in range(2022, 2026):
         for i, r in enumerate(csv.DictReader((raw / f'wa{y}.csv').open(encoding='utf-8-sig'))):
-            hdr = hdr or list(r)
             n[y] = i + 1
-            g = lambda *ws: next((v or '' for k, v in r.items() if all(w in k.lower() for w in ws)), '')
-            key = (g('agency', 'number').strip(), g('contract', 'number').strip())
-            fam.setdefault(key, []).append((y, r))
-    o = dict(columns=hdr, rows=n, families=len(fam))
-    dates = [k for k in hdr if 'effective' in k.lower() or 'start' in k.lower()]
-    amts = [k for k in hdr if 'amount' in k.lower() or 'cost' in k.lower() or 'value' in k.lower()]
-    o['date_cols'], o['amount_cols'] = dates, amts
-    typ = next((k for k in hdr if 'procurement' in k.lower()), None)
-    o['type_col'] = typ
+            agency = re.match(r'\s*(\w+)', r['agency_number_agency_name'] or '')
+            fam[(agency[1] if agency else '', (r['agency_contract_no'] or '').strip().upper())].append((y, num(r['contract_modifications'] or r['agency_contract_amendment']), i, r))
 
     def day(s):
-        s = (s or '')[:10]
         for f in ('%m/%d/%Y', '%Y-%m-%d'):
             try:
-                return dt.datetime.strptime(s, f).date()
+                return dt.datetime.strptime((s or '')[:10], f).date()
             except ValueError:
                 pass
-    P, big = [], C()
+    P, big, exact_all = [], C(), C()
     for key, rs in fam.items():
-        ds = [d for _, r in rs for d in [day(r[dates[0]])] if d]
-        am = [num(r[amts[0]]) for _, r in rs]
-        t = ' '.join((r[typ] or '').lower() for _, r in rs)
+        rs.sort(key=lambda x: x[:3])
+        t = ' '.join((r['procurement_type'] or '').lower() for *_, r in rs)
         cl = 'emergency' if 'emergency' in t else 'exempt' if 'sole' in t and 'exempt' in t else 'sole' if 'sole' in t else 'other'
-        mx = max(num(r[k]) for _, r in rs for k in amts)
+        mx = max(num(r['cost_of_contract']) for *_, r in rs)
         big[cl] += mx
         big['all'] += mx
         big['n_' + cl] += 1
-        if ds and dt.date(2021, 7, 1) <= min(ds) <= dt.date(2025, 6, 30) and 0 < am[0] <= 150000:
-            P.append((am[0], (rs[0][1][typ] or '').lower(), key[0]))
+        ds = [d for *_, r in rs for d in [day(r['contract_effective_start'])] if d]
+        first = num(rs[0][3]['cost_of_contract'])
+        if ds and dt.date(2021, 7, 1) <= min(ds) <= dt.date(2025, 6, 30) and 0 < first <= 150000:
+            P.append((first, (rs[0][3]['procurement_type'] or '').lower(), key[0]))
+    o = dict(rows=n, families=len(fam))
     direct = lambda t: 'direct buy' in t or 'non-competitive' in t or 'noncompetitive' in t
     o['hist'] = len(P)
     o['direct'] = sum(direct(t) for _, t, _ in P)
