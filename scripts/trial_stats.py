@@ -33,10 +33,13 @@ RAW = Path(os.environ.get('SLEUTH_RAW', ROOT / 'data/raw/new')) / 'trial-stats'
 OUT = ROOT / 'docs/data'
 N01 = NormalDist()
 
-DIFF = {'MEAN_DIFFERENCE_FINAL_VALUES', 'MEAN_DIFFERENCE_NET', 'MEDIAN_DIFFERENCE_FINAL_VALUES',
-        'MEDIAN_DIFFERENCE_NET', 'RISK_DIFFERENCE', 'SLOPE'}
-RATIO = {'ODDS_RATIO', 'RISK_RATIO', 'HAZARD_RATIO'}
-LOGRATIO = {'ODDS_RATIO_LOG', 'RISK_RATIO_LOG', 'HAZARD_RATIO_LOG'}
+# The registry's own estimate types. Sponsors can also type their own label; those are matched by
+# wording and reported separately ("standard" false).
+STANDARD = {'mean difference (final values)': 'difference', 'mean difference (net)': 'difference',
+            'median difference (final values)': 'difference', 'median difference (net)': 'difference',
+            'risk difference (rd)': 'difference', 'slope': 'difference',
+            'odds ratio (or)': 'ratio', 'risk ratio (rr)': 'ratio', 'hazard ratio (hr)': 'ratio',
+            'odds ratio, log': 'log ratio', 'risk ratio, log': 'log ratio', 'hazard ratio, log': 'log ratio'}
 # Thresholds for "cannot both be right". Wide on purpose: a different test for the p-value than
 # for the interval, small samples or rounding move a p-value by far less than this.
 FAR_P = 0.001      # interval puts the no-effect value this far out ...
@@ -117,14 +120,20 @@ def t_two_sided_p(t, df):
 
 
 def family(a):
-    pt = a.get('paramType')
-    if pt in DIFF:
+    pt = str(a.get('paramType') or '').strip().lower()
+    if pt in STANDARD:
+        return STANDARD[pt]
+    if re.search(r'percent|%|efficacy|reduction|change', pt):
+        return None
+    if 'ratio' in pt and 'difference' not in pt:
+        return 'log ratio' if re.search(r'\blog|\bln\b', pt) else 'ratio'
+    if 'difference' in pt or 'slope' in pt:
         return 'difference'
-    if pt in RATIO:
-        return 'ratio'
-    if pt in LOGRATIO:
-        return 'log ratio'
     return None
+
+
+def standard(a):
+    return str(a.get('paramType') or '').strip().lower() in STANDARD
 
 
 def implied(a):
@@ -184,7 +193,7 @@ def impossible(a):
             tol = 0.5 * 10 ** -min(decimals(a.get('paramValue')), decimals(a.get('ciLowerLimit')), decimals(a.get('ciUpperLimit')))
             if est < lo - tol or est > hi + tol:
                 out.append('estimate_outside_interval')
-        if a.get('paramType') in RATIO and (lo < 0 or (est is not None and est < 0)):
+        if family(a) == 'ratio' and (lo < 0 or (est is not None and est < 0)):
             out.append('negative_ratio')
     return out
 
@@ -200,7 +209,7 @@ def clean_scope(a):
     """Two groups, a superiority test, and nothing saying the p-value was adjusted or one-sided."""
     if len(a.get('groupIds') or []) != 2:
         return False
-    if a.get('nonInferiorityType') not in ('SUPERIORITY', 'SUPERIORITY_OR_OTHER', None):
+    if not str(a.get('nonInferiorityType') or 'SUPERIORITY').startswith('SUPERIORITY'):
         return False
     text = ' '.join(str(a.get(k, '')) for k in ('pValueComment', 'statisticalComment', 'estimateComment', 'statisticalMethod')).lower()
     if re.search(r'one[- ]sided|1[- ]sided|one[- ]tailed|non-?inferior|equivalen|adjust(ed|ment) for multipl|bonferroni|hochberg|holm|hommel|dunnett|tukey|multiplicity|interaction|trend|nominal', text):
@@ -230,7 +239,7 @@ def classify(a):
 def welch(a):
     """Recompute a two-sample t-test from posted arm means, SDs and counts. Returns p or None."""
     ms = a.get('meas') or []
-    if len(ms) != 2 or a.get('oparam') != 'MEAN' or a.get('odisp') != 'STANDARD_DEVIATION':
+    if len(ms) != 2 or str(a.get('oparam')).upper() != 'MEAN' or str(a.get('odisp')).upper().replace(' ', '_') != 'STANDARD_DEVIATION':
         return None
     method = str(a.get('statisticalMethod', '')).lower()
     if 't-test' not in method or 'paired' in method:
@@ -276,7 +285,9 @@ def main():
         counts['analyses_with_p_or_interval'] += 1
         st = studies.get(a['nct'], {})
         dims = {'sponsor': st.get('sponsor_class') or 'UNKNOWN', 'outcome': a.get('otype') or 'UNKNOWN',
-                'posted': (st.get('results_first_posted') or '????')[:4], 'family': family(a) or 'other'}
+                'posted': (st.get('results_first_posted') or '????')[:4], 'family': family(a) or 'other',
+                'label': 'registry standard type' if standard(a) else 'sponsor-typed label',
+                'test_type': str(a.get('nonInferiorityType') or 'not stated')}
         imps = impossible(a)
         has_ci = num(a.get('ciLowerLimit')) is not None and num(a.get('ciUpperLimit')) is not None
         if has_ci:
@@ -320,6 +331,11 @@ def main():
                 flags.append((kind, a, imp))
                 trials_with_flag[kind].add(a['nct'])
 
+    if '--vocab' in sys.argv:
+        for key in ('paramType', 'nonInferiorityType', 'ciNumSides', 'statisticalMethod', 'oparam', 'odisp', 'ciPctValue'):
+            c = Counter(str(a.get(key)) for a in load('analyses'))
+            print(key, len(c), c.most_common(45))
+        return
     if '--sample' in sys.argv:
         k = int(sys.argv[sys.argv.index('--sample') + 1])
         want = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else None
