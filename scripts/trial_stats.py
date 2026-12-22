@@ -195,7 +195,10 @@ def impossible(a):
     elif p and ((p[0] == '=' and p[1] < 0) or (p[0] == '<' and p[1] <= 0)):
         out.append('p_below_zero')
     if family(a) == 'ratio' and any(v is not None and v < 0 for v in (est, lo, hi)):
-        out.append('negative_ratio_registry_label' if standard(a) else 'negative_ratio_typed_label')
+        # A negative estimate cannot be a ratio. A negative limit beside a positive estimate can be: an
+        # interval computed directly on the ratio scale, without a log, may run below zero. Counted apart.
+        which = 'ratio' if est is not None and est < 0 else 'limit'
+        out.append(f'negative_{which}_registry_label' if standard(a) else f'negative_{which}_typed_label')
     if lo is not None and hi is not None:
         if lo > hi:
             out.append('limits_reversed')
@@ -362,7 +365,8 @@ def welch(a):
     if len(ms) != 2 or str(a.get('oparam')).upper() != 'MEAN' or str(a.get('odisp')).upper().replace(' ', '_') != 'STANDARD_DEVIATION':
         return None
     method = str(a.get('statisticalMethod', '')).lower()
-    if 't-test' not in method or re.search(r'(?<!un)paired', method):
+    # Paired, one-sample and within-group tests are not a comparison of the two arms.
+    if 't-test' not in method or re.search(r'(?<!un)paired|(one|single|1)[- ]sample|within[- ](group|subject|arm)', method):
         return None
     vals = [(num(m.get('v')), num(m.get('sd')), num(m.get('n'))) for m in ms]
     if any(v is None or s is None or n is None or n < 2 or s <= 0 for v, s, n in vals):
@@ -545,7 +549,8 @@ def main():
         },
         'impossible_values': {k: {'analyses': counts[k], 'trials': len(trials[k])}
                               for k in ('estimate_outside_interval', 'limits_reversed', 'p_above_one', 'p_below_zero',
-                                        'negative_ratio_registry_label', 'negative_ratio_typed_label')},
+                                        'negative_ratio_registry_label', 'negative_ratio_typed_label',
+                                        'negative_limit_registry_label', 'negative_limit_typed_label')},
         'spread_label_check': {label: {'outcomes_checked': sum(v for k, v in c.items() if not k.startswith('set aside')),
                                        'trials': len(trials[f'spread {label}']), **dict(c)} for label, c in spread.items()},
         'spread_unequal_arm_test': {label: {verdict: dict(c) for verdict, c in v.items()} for label, v in arm_test.items()},

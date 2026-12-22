@@ -29,8 +29,10 @@
   "analyses_with_p_or_interval": 315132,
   "comparable": 90390,
   "limits_reversed": 1,
-  "negative_ratio_registry_label": 143,
-  "negative_ratio_typed_label": 104,
+  "negative_limit_registry_label": 60,
+  "negative_limit_typed_label": 38,
+  "negative_ratio_registry_label": 83,
+  "negative_ratio_typed_label": 66,
   "p_above_one": 429,
   "p_below_zero": 58,
   "p_large_ci_far": 274,
@@ -42,7 +44,7 @@
   "spread_se_posted_as_sd": 220,
   "t_test_fits_standard_error": 12,
   "t_test_p_large_arms_far": 20,
-  "t_test_p_small_arms_near": 24,
+  "t_test_p_small_arms_near": 23,
   "with_both_limits": 205010,
   "with_readable_p": 260215
  },
@@ -110,12 +112,20 @@
    "trials": 32
   },
   "negative_ratio_registry_label": {
-   "analyses": 143,
-   "trials": 62
+   "analyses": 83,
+   "trials": 42
   },
   "negative_ratio_typed_label": {
-   "analyses": 104,
+   "analyses": 66,
+   "trials": 14
+  },
+  "negative_limit_registry_label": {
+   "analyses": 60,
    "trials": 31
+  },
+  "negative_limit_typed_label": {
+   "analyses": 38,
+   "trials": 24
   }
  },
  "spread_label_check": {
@@ -272,9 +282,9 @@
   "spread_sd_posted_as_se": 19
  },
  "t_test_recomputed": {
-  "recomputed": 4351,
+  "recomputed": 4350,
   "matches posted p": 3645,
-  "matches neither": 694,
+  "matches neither": 693,
   "matches only if the spread is a standard error": 12,
   "trials_fitting_standard_error": 12,
   "arms_far_apart_but_p_large": {
@@ -282,8 +292,8 @@
    "trials": 20
   },
   "arms_close_but_p_small": {
-   "analyses": 24,
-   "trials": 20
+   "analyses": 23,
+   "trials": 19
   }
  },
  "breakdown": {
@@ -766,5 +776,5 @@
    }
   ]
  },
- "flagged_records": 1381
+ "flagged_records": 1380
 }
