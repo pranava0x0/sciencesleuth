@@ -39,6 +39,8 @@ def main():
     assert t.classify(typed)[0] is None
     pc = rec(pValue='0.50', paramType='Ratio of geometric means', estimateComment='Ratio expressed as a percentage', paramValue='98.1', ciPctValue='90', ciLowerLimit='93.5', ciUpperLimit='102.8')
     assert t.classify(pc)[0] == 'agree'
+    # The same statement with a wide interval (100, 30 to 333) cannot be settled, so it is left out, not flagged.
+    assert t.implied(dict(pc, paramValue='100', ciPctValue='95', ciLowerLimit='30', ciUpperLimit='333.33', pValue='1')) is None
     # Negative p-values are impossible; unpaired t-tests are not paired ones.
     assert t.impossible(rec(pValue='-0.05')) == ['p_below_zero'] and t.classify(rec(pValue='-0.05', paramValue='1', ciLowerLimit='0', ciUpperLimit='2'))[0] is None
     assert t.welch(dict(oparam='MEAN', odisp='Standard Deviation', statisticalMethod='Unpaired t-test',

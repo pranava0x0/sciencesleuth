@@ -154,10 +154,13 @@ def implied(a):
             return None
         # Some sponsor-typed ratios are posted as percentages (100 = no difference). The numbers alone cannot
         # tell a percentage near 100 from a genuinely large ratio, so the record has to say so.
+        says_percent = re.search(r'%|percent', text_of(a) + ' ' + str(a.get('unit') or ''))
         if not standard(a) and lo > 40 and hi < 250 and (est is None or est > 40):
-            if not re.search(r'%|percent', text_of(a) + ' ' + str(a.get('unit') or '')):
+            if not says_percent:
                 return None
             null = 100.0
+        elif not standard(a) and says_percent and (est if est is not None else math.sqrt(lo * hi)) >= 10:
+            return None       # may be a percentage with a wide interval; the scale cannot be settled
         else:
             null = 1.0
         scale = 'log'
