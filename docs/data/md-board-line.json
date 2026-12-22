@@ -6,6 +6,7 @@
   "dataset": "https://opendata.maryland.gov/d/7syw-q4cy",
   "bpw_chart": "https://procurement.maryland.gov/wp-content/uploads/sites/12/2024/04/DGS-OSP-BPW-Approval-Authority-Chart-Revised-10-17-2024.pdf",
   "comar_delegation": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04",
+  "comar_delegation_notice": "https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx",
   "comar_small_procurement": "https://regs.maryland.gov/us/md/exec/comar/21.05.07.01",
   "statute": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
   "emma_help": "https://mdprocurement.freshdesk.com/support/solutions/articles/70000589263-viewing-awarded-contracts-vendor-",
@@ -73,9 +74,10 @@
   {
    "rule": "Board delegation to agencies, current COMAR text",
    "amount": 500000,
-   "applies": "Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Read in the regulation on 20 December 2026; adoption date not confirmed here and after most of the years studied.",
-   "in_force": "Not confirmed",
-   "source": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04"
+   "applies": "Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Effective 31 August 2026 (Maryland Register 53:17, notice 26-029-F), after fiscal year 2026 ended, so it does not touch the payment years tested.",
+   "in_force": "2026-08-31",
+   "source": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04",
+   "notice": "https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx"
   },
   {
    "rule": "Small procurement, general",
