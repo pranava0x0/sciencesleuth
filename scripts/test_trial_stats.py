@@ -7,6 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import trial_stats as t
+import trial_stats_fetch as f
 
 BASE = dict(groupIds=['a', 'b'], nonInferiorityType='SUPERIORITY', statisticalMethod='ANCOVA', ciPctValue='95', ciNumSides='TWO_SIDED',
             paramType='Mean Difference (Final Values)')
@@ -52,6 +53,21 @@ def main():
     assert t.spread_check(wide, 'CROSSOVER') is None
     small = dict(wide, meas=[dict(m, n='12') for m in arms])
     assert t.spread_check(small, 'PARALLEL') is None
+    # Cluster designs are set aside; unequal arms give a second test.
+    assert t.maybe_cluster(wide, {'title': 'A cluster-randomised trial of hand washing'}) and not t.maybe_cluster(wide, {'title': 'Drug A versus placebo'})
+    assert t.arm_size_test(dict(meas=[dict(v='1', sd='0.16', n='194'), dict(v='2', sd='0.22', n='92')])) == 'se'
+    assert t.arm_size_test(dict(meas=[dict(v='1', sd='2.1', n='194'), dict(v='2', sd='2.0', n='92')])) == 'sd'
+    assert t.arm_size_test(dict(meas=arms)) is None
+    # A 90% interval is compared with 0.10, not 0.05.
+    a90 = rec(pValue='0.0801', paramValue='1.75', ciPctValue='90', ciLowerLimit='0.105', ciUpperLimit='3.395')
+    assert t.classify(a90)[0] == 'agree'
+    assert t.classify(dict(a90, pValue='0.20'))[0] == 'side_mismatch'
+    # Group sizes come from the participant denominator even when another unit is listed first.
+    om = dict(classes=[dict(categories=[dict(measurements=[dict(groupId='a', value='1', spread='2')])])],
+              denoms=[dict(units='Lesions', counts=[dict(groupId='a', value='500')]), dict(units='Participants', counts=[dict(groupId='a', value='50')])])
+    assert f.measurements(om, ['a'])[0]['n'] == '50'
+    om['denoms'] = om['denoms'][:1]
+    assert f.measurements(om, ['a'])[0]['n'] is None
     print('trial_stats checks passed')
 
 

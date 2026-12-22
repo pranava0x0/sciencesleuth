@@ -230,11 +230,14 @@ def classify(a):
         return 'p_large_ci_far', imp
     if not imp['excludes'] and imp['p_lo'] > NEAR_P and comp != '>' and pv <= SMALL_P:
         return 'p_small_ci_near', imp
-    if imp['pct'] == 95:
-        if imp['excludes'] and comp != '<' and pv > 0.05:
-            return 'side_mismatch', imp
-        if not imp['excludes'] and comp != '>' and pv < 0.05:
-            return 'side_mismatch', imp
+    # An interval at level L excludes "no effect" exactly when p is below 1 - L (0.05 for 95%, 0.10 for 90%).
+    alpha = 1 - imp['pct'] / 100
+    if imp['excludes'] and comp != '<' and pv > alpha:
+        return 'side_mismatch', imp
+    if not imp['excludes'] and comp != '>' and pv < alpha:
+        return 'side_mismatch', imp
+    if (imp['excludes'] and comp == '<' and pv > alpha) or (not imp['excludes'] and comp == '>' and pv < alpha):
+        return None, imp     # "p < 0.10" beside a 95% interval cannot be placed on either side
     return 'agree', imp
 
 
@@ -264,6 +267,32 @@ def explain(kind, a, imp):
     if re.search(r'wilcoxon|rank|mann|kruskal|hodges|van elteren|median test|sign test|friedman', text):
         return 'rank test beside an interval from another method'
     return 'unexplained'
+
+
+CLUSTER = re.compile(r'cluster|\bclinics?\b|\bclinic[- ]level|\bpractices?\b|site[- ]level|per[- ]site|\bschools?\b|\bvillages?\b|'
+                     r'\bcommunit(y|ies)\b|\bhouseholds?\b|\bwards?\b|hospital[- ]level|\bfacilit(y|ies)\b|classroom|'
+                     r'per[- ]clinician|\bproviders?\b|group[- ]randomi[sz]|stepped[- ]wedge', re.I)
+
+
+def maybe_cluster(a, study):
+    """Cluster-randomised trials widen intervals for a legitimate reason, so they are set aside, not tested."""
+    return bool(CLUSTER.search(' '.join((study.get('title') or '', a.get('otitle') or '', text_of(a)))))
+
+
+def arm_size_test(a):
+    """A second, independent sign. Standard errors shrink with group size; standard deviations do not.
+
+    For arms of clearly unequal size, returns 'se' if the two spreads differ the way standard errors
+    would (ratio near sqrt(n2/n1)), 'sd' if they are closer to equal, None if the arms are too similar in size.
+    """
+    vals = [(num(m.get('sd')), num(m.get('n'))) for m in a.get('meas') or []]
+    if len(vals) != 2 or any(sd is None or n is None or sd <= 0 or n <= 0 for sd, n in vals):
+        return None
+    (s1, n1), (s2, n2) = vals
+    if max(n1, n2) / min(n1, n2) < 1.5:
+        return None
+    observed, if_se = math.log(s1 / s2), 0.5 * math.log(n2 / n1)
+    return 'se' if abs(observed - if_se) < abs(observed) else 'sd'
 
 
 def spread_check(a, model):
@@ -363,6 +392,7 @@ def main():
     spread_seen = set()
     hist = defaultdict(Counter)                  # label -> tenth-of-a-decade bin of interval SE / SE expected from the label
     t_counts = Counter()
+    arm_test = defaultdict(lambda: defaultdict(Counter))   # label -> verdict -> what unequal arm sizes say
 
     def flag(kind, a, imp=None, note=None):
         counts[kind] += 1
@@ -387,9 +417,17 @@ def main():
 
         sp = spread_check(a, st.get('model'))
         key = (a['nct'], a['oi'], tuple(sorted(a.get('groupIds') or [])))
-        if sp and key not in spread_seen:
+        if sp and key not in spread_seen and maybe_cluster(a, st):
+            spread_seen.add(key)
+            spread[sp[0]]['set aside: possible cluster design'] += 1
+            if sp[1].startswith('fits standard'):
+                spread[sp[0]]['set aside with a mismatch'] += 1
+        elif sp and key not in spread_seen:
             spread_seen.add(key)
             label, verdict, r = sp
+            size = arm_size_test(a)
+            if size:
+                arm_test[label][verdict][size] += 1
             spread[label][verdict] += 1
             hist[label][max(-20, min(24, math.floor(10 * math.log10(r))))] += 1
             trials[f'spread {label}'].add(a['nct'])
@@ -462,7 +500,7 @@ def main():
         'counts': {k: v for k, v in sorted(counts.items()) if ': ' not in k},
         'p_versus_interval': {
             'comparable_analyses': n_cmp, 'comparable_trials': len(trials['comparable']),
-            'agree_about_0_05_percent': round(100 * (1 - (counts['side_mismatch'] + n_gross) / n_cmp), 2) if n_cmp else None,
+            'agree_percent': round(100 * (1 - (counts['side_mismatch'] + n_gross) / n_cmp), 2) if n_cmp else None,
             'mild_disagreement': rate(counts['side_mismatch'], n_cmp),
             'gross_disagreement': {**rate(n_gross, n_cmp), 'trials': len(trials['p_large_ci_far'] | trials['p_small_ci_near'])},
             'gross_by_reason': {r: {'analyses': c, 'trials': len(reason_trials[r])} for r, c in reasons.most_common()},
@@ -470,8 +508,9 @@ def main():
         'impossible_values': {k: {'analyses': counts[k], 'trials': len(trials[k])}
                               for k in ('estimate_outside_interval', 'limits_reversed', 'p_above_one', 'p_below_zero',
                                         'negative_ratio_registry_label', 'negative_ratio_typed_label')},
-        'spread_label_check': {label: {'outcomes_checked': sum(c.values()), 'trials': len(trials[f'spread {label}']), **dict(c)}
-                               for label, c in spread.items()},
+        'spread_label_check': {label: {'outcomes_checked': sum(v for k, v in c.items() if not k.startswith('set aside')),
+                                       'trials': len(trials[f'spread {label}']), **dict(c)} for label, c in spread.items()},
+        'spread_unequal_arm_test': {label: {verdict: dict(c) for verdict, c in v.items()} for label, v in arm_test.items()},
         'spread_ratio_histogram': {label: {f'{b / 10:.1f}': c[b] for b in range(-20, 25)} for label, c in hist.items()},
         'spread_flag_trials': {k: len(trials[k]) for k in ('spread_se_posted_as_sd', 'spread_sd_posted_as_se')},
         't_test_recomputed': {**dict(t_counts), 'trials_fitting_standard_error': len(trials['t_test_fits_standard_error']),
