@@ -174,3 +174,13 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Airport thermometers and the 2020 flight collapse (22 Dec 2026)
+
+- Negative result. 56 hub airports against 495 nearby stations, hourly, 2015–2024: April–December 2020 ran −0.01°C against the usual difference (ordinary years −0.10 to +0.05). None of the ten planned comparisons passes two standard deviations.
+- One comparison chosen after looking does stand out: April–December against January–February of the same year, −0.17°C in 2020 (2.8 SDs). Most of it appears at 1–4 am too, when hubs have almost no passenger flights, and it comes from an unexplained high in December 2019 to February 2020. Treated as a lead only.
+- Flight counts are national totals, not per airport. A per-airport count (FAA operations data) would allow a dose test; the FAA site was not reachable from the build machine.
+- Seven ordinary years is a small sample for the spread. Station moves and sensor changes were not looked up.
+- Hourly monthly means cannot see a brief spike from one aircraft, so the page says nothing about single record highs.
+- The first pass used daily highs and lows (2008–2025) and gave the same answer with more noise; it is described on the page but its code is not in the repository.
+- Literature search found no published test of this question, but searches from the build machine could not reach Crossref or OpenAlex.
