@@ -1,0 +1,116 @@
+{
+  "run_date": "2026-12-21",
+  "commit": "8ce4d28df487bf949cc5a4d23d2bf6876ec08046",
+  "workflow_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859",
+  "archive_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859/artifacts/17463587218",
+  "mode": "Rerun of all 20 registered detectors on their committed saved inputs, not a fresh citywide acquisition.",
+  "coverage": "Per-detector periods and retrieval dates remain in the archived input metadata. Order amount screens cover represented fiscal years 2022–2026; other checks have their own date windows.",
+  "checks": [
+    {
+      "name": "card_bunching",
+      "summary": "1,509 charges fall in $4,900-$4,999, 4.94× the average $100 bin from $4,000 to $4,799; 10 agencies pass the agency test.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_bunching.json"
+    },
+    {
+      "name": "card_splits",
+      "summary": "52 same-day groups pass the test; 23 are with sellers other than hotels, travel, registrations or marketplaces.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_splits.json"
+    },
+    {
+      "name": "card_over_limit",
+      "summary": "87 charges over $10,000 total $2,438,729.91; 6 agency and seller pairs reach $50,000.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_over_limit.json"
+    },
+    {
+      "name": "card_cap",
+      "summary": "548 charges in 2022-2025 went past the limit in effect, $5,834,219.44 or 4.6% of card dollars; 12 agencies reach $100,000 or 25 charges. No raised limit is published, so none can be matched to an approval.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_cap.json"
+    },
+    {
+      "name": "card_identical",
+      "summary": "35 groups of 5 or more identical charges of $2,000 or more; 28 are hotels and 7 are other sellers.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_identical.json"
+    },
+    {
+      "name": "card_merchant_categories",
+      "summary": "325 charges in watched categories total $358,554.36; 4 categories reach $10,000.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_merchant_categories.json"
+    },
+    {
+      "name": "card_food",
+      "summary": "1,839 food charges total $1,617,985.94; 35 are $5,000 or more and 5 reach $10,000; a public explanation was found for 1 of them.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_food.json"
+    },
+    {
+      "name": "card_awards",
+      "summary": "531 charges at award sellers total $676,586.43; 12 pass the $5,000 card limit ($256,919.89) and 15 sit between $4,500 and $4,999.99.",
+      "archive_file": "docs/data/detectors/2026-12-21/card_awards.json"
+    },
+    {
+      "name": "weekend_holiday",
+      "summary": "2,425 of 27,555 charges in 2025 (8.8%) are dated on a weekend or holiday; 6 agencies with 100 or more charges reach 1.5× that share.",
+      "archive_file": "docs/data/detectors/2026-12-21/weekend_holiday.json"
+    },
+    {
+      "name": "repeat_findings",
+      "summary": "3 of 5 agencies with a past card-splitting finding still have 3.0× or more charges per $100 just under $5,000 than from $4,000 to $4,799.",
+      "archive_file": "docs/data/detectors/2026-12-21/repeat_findings.json"
+    },
+    {
+      "name": "order_revisions",
+      "summary": "78 of 2,134 orders of $1,000,000 or more (3.7%) have 5 or more versions, against 1.5% of smaller orders.",
+      "archive_file": "docs/data/detectors/2026-12-21/order_revisions.json"
+    },
+    {
+      "name": "order_council",
+      "summary": "Of 15 most-revised orders of $1 million or more, 4 have a filing for each step, 3 were approved after the work began, 1 is above the amount filed, 3 cannot be checked against the filed term because only the latest revision date is public, 1 is a grant-like number and 3 have no filing found.",
+      "archive_file": "docs/data/detectors/2026-12-21/order_council.json"
+    },
+    {
+      "name": "order_labels",
+      "summary": "776 orders worth $328.4m have titles that say sole source, emergency, letter contract; 14 agencies reach $5m, and 16 agencies put 25% or more of their order dollars on orders with no contract number.",
+      "archive_file": "docs/data/detectors/2026-12-21/order_labels.json"
+    },
+    {
+      "name": "vendor_share",
+      "summary": "30 agency and supplier pairs reach $75m in 2022-2025 orders; in 5 the supplier holds 25% or more of the agency's order dollars.",
+      "archive_file": "docs/data/detectors/2026-12-21/vendor_share.json"
+    },
+    {
+      "name": "contract_ceilings",
+      "summary": "1,281 of 6,743 contract records are from $900,000 up to $1 million, 11.6 times the 111 a smooth curve predicts (95% interval 7.4 to 17.6; windows just under $500,000, $750,000 and $1.5 million give 0.6, 0.6, 0.9); 1,077 of them sit at 6 repeated amounts, led by $950,000 (659). 596 are standing agreements that agencies order against. 4 of 16 agencies put a larger share of their own contracts just under the line than the other agencies do, after false-discovery control.",
+      "archive_file": "docs/data/detectors/2026-12-21/contract_ceilings.json"
+    },
+    {
+      "name": "contract_series",
+      "summary": "68 vendor-and-agency pairs hold 3 or more contracts under $1 million that start within 12 months and together pass $1 million. In 3 of them, three or more of the contracts run a month or less; the largest such group is Samu First Response at Human Services (DHS) (23 contracts, $16.1m).",
+      "archive_file": "docs/data/detectors/2026-12-21/contract_series.json"
+    },
+    {
+      "name": "contract_spend",
+      "summary": "59 contracts whose listed amounts are all under $1 million have orders totalling more than $1 million in a fiscal year (77 contract-years). In 69 contract-years every order went to one supplier; 69 of those are not standing agreements. Among those 69, a Council filing names the contract number in 21, names only the vendor in 23, and none was found for 14.",
+      "archive_file": "docs/data/detectors/2026-12-21/contract_spend.json"
+    },
+    {
+      "name": "order_digits",
+      "summary": "Across 83,595 orders the first-two-digit mean absolute deviation is 0.0028 (does not conform on Nigrini’s bands). Totals beginning 99 appear 1,992 times against 365 expected; the next are 50, 70, 90. 9 of 23 agencies with 1,000 or more orders use totals beginning 99 more than the other agencies do, after false-discovery control.",
+      "archive_file": "docs/data/detectors/2026-12-21/order_digits.json"
+    },
+    {
+      "name": "order_duplicates",
+      "summary": "716 sets of two or more orders share an agency, supplier, day and total of $5,000 or more (1,684 orders, $179 million). In 26 sets each order is just under $100,000 or $1 million.",
+      "archive_file": "docs/data/detectors/2026-12-21/order_duplicates.json"
+    },
+    {
+      "name": "order_outsize",
+      "summary": "Of 4,082 agency-and-supplier pairs with five or more orders, 32 have a largest order of $100,000 or more that is at least ten times the second largest. In 1 of them the largest order cites no contract number.",
+      "archive_file": "docs/data/detectors/2026-12-21/order_outsize.json"
+    }
+  ],
+  "not_run_as_complete_tests": [
+    "Invoice-level duplicate payments: public school invoice identifiers are blank.",
+    "Delivered quantities, serial numbers and warranty activation: receiving and asset records missing.",
+    "Supplier/employee relationships and bid coordination: required records not available."
+  ],
+  "source_documents_preserved": "Original PDFs saved before text extraction; original and extraction hashes in source archive. Payment account fields omitted before saving."
+}

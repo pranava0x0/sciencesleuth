@@ -1,6 +1,6 @@
 {
  "retrieved": "2026-12-20",
- "title": "Do Virginia state purchase orders pile up just under the $10,000 limit?",
+ "title": "Were Virginia purchases split to stay below $10,000?",
  "status": "New check of public records. A count near a limit does not show misconduct.",
  "sources": {
   "dataset": "https://data.virginia.gov/dataset/eva-procurement-data-2024",
@@ -53,10 +53,27 @@
     "quote": "Increased small purchases threshold from $100,000 to $200,000."
    },
    {
-    "date": "2022 and 2024",
-    "change": "The history line lists amendments in 2022 (c. 360) and 2024 (cc. 438, 544). We could not retrieve those session laws. The current text keeps the same goods and professional-service figures as the 2020 change, and the November 2022 and July 2025 state manuals show the same figures.",
-    "source": "Code of Virginia history note",
-    "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/",
+    "date": "2023-07-01",
+    "change": "2022 c. 360 (HB 964): state public bodies must give bidders the option to submit bids or proposals through eVA, effective 1 July 2023. An electronic-submission change.",
+    "source": "Virginia LIS bill summary, HB 964 (2022)",
+    "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB964",
+    "page": "",
+    "quote": "option to submit bids or proposals"
+   },
+   {
+    "date": "2024-07-01",
+    "change": "2024 c. 544 (HB 1116): the non-transportation construction small-purchase limit in subsection G.1 rose from $200,000 to $300,000. 1 July 2024 is Virginia's default effective date; the summary does not state one. The goods and services $200,000 ceiling did not change.",
+    "source": "Virginia LIS bill summary and chapter text, HB 1116 (2024)",
+    "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1116",
+    "chapter_url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0544",
+    "page": "",
+    "quote": "Current law places the limit at $200,000."
+   },
+   {
+    "date": "2025-01-01",
+    "change": "2024 c. 438 (HB 311): local public bodies must offer electronic submission, effective 1 January 2025. An electronic-submission change.",
+    "source": "Virginia LIS bill summary, HB 311 (2024)",
+    "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB311",
     "page": "",
     "quote": ""
    }

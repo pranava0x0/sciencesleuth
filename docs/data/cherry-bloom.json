@@ -10,11 +10,11 @@
    "url": "https://github.com/GMU-CherryBlossomCompetition/peak-bloom-prediction/blob/main/data/washingtondc.csv"
   },
   "epa": {
-   "name": "EPA climate indicator",
+   "name": "EPA climate indicator data file",
    "years": 104,
    "first": 1921,
    "last": 2024,
-   "url": "https://www.epa.gov/climate-indicators/climate-change-indicators-cherry-blossom-bloom-dates-washington-dc"
+   "url": "https://www.epa.gov/system/files/other-files/2022-07/cherry-blossoms_fig-1.csv"
   },
   "nps": {
    "name": "National Park Service Bloom Watch",
