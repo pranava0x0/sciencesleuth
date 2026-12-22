@@ -361,6 +361,7 @@ def main():
     by = defaultdict(lambda: defaultdict(Counter))
     spread = defaultdict(Counter)
     spread_seen = set()
+    hist = defaultdict(Counter)                  # label -> tenth-of-a-decade bin of interval SE / SE expected from the label
     t_counts = Counter()
 
     def flag(kind, a, imp=None, note=None):
@@ -390,6 +391,7 @@ def main():
             spread_seen.add(key)
             label, verdict, r = sp
             spread[label][verdict] += 1
+            hist[label][max(-20, min(24, math.floor(10 * math.log10(r))))] += 1
             trials[f'spread {label}'].add(a['nct'])
             if verdict.startswith('fits standard'):
                 flag('spread_' + ('se_posted_as_sd' if label == 'standard deviation' else 'sd_posted_as_se'), a, None, f'ratio {r:.2f}')
@@ -470,6 +472,7 @@ def main():
                                         'negative_ratio_registry_label', 'negative_ratio_typed_label')},
         'spread_label_check': {label: {'outcomes_checked': sum(c.values()), 'trials': len(trials[f'spread {label}']), **dict(c)}
                                for label, c in spread.items()},
+        'spread_ratio_histogram': {label: {f'{b / 10:.1f}': c[b] for b in range(-20, 25)} for label, c in hist.items()},
         'spread_flag_trials': {k: len(trials[k]) for k in ('spread_se_posted_as_sd', 'spread_sd_posted_as_se')},
         't_test_recomputed': {**dict(t_counts), 'trials_fitting_standard_error': len(trials['t_test_fits_standard_error']),
                               'arms_far_apart_but_p_large': {'analyses': counts['t_test_p_large_arms_far'], 'trials': len(trials['t_test_p_large_arms_far'])},
@@ -493,7 +496,7 @@ def main():
                         a.get('ciLowerLimit'), a.get('ciUpperLimit'), a.get('pValue'),
                         f"{imp['p_lo']:.3g}" if imp else '', f"{imp['p_hi']:.3g}" if imp else '', arms, a.get('odisp') or '',
                         st.get('sponsor_class'), st.get('results_first_posted')])
-    print(json.dumps({k: v for k, v in summary.items() if k not in ('breakdown', 'source')}, indent=1))
+    print(json.dumps({k: v for k, v in summary.items() if k not in ('breakdown', 'source', 'spread_ratio_histogram')}, indent=1))
 
 
 if __name__ == '__main__':
