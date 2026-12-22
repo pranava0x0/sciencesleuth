@@ -1,0 +1,76 @@
+{
+  "initial_shortlist": 5,
+  "checked": [
+    {
+      "tic": "126916589",
+      "wide": {
+        "period_days": 6.798004009413406,
+        "duration_hours": 10,
+        "formal_snr": 16.174300347552382,
+        "harmonic_delta_log_likelihood": -120.15147272806439
+      },
+      "inverted_snr": 16.028283613138445,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "129783433",
+      "wide": {
+        "period_days": 5.21620885682893,
+        "duration_hours": 4,
+        "formal_snr": 9.942059200751018,
+        "harmonic_delta_log_likelihood": -49.419098824283765
+      },
+      "inverted_snr": 13.890991234629574,
+      "reasons": [
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "111245923",
+      "wide": {
+        "period_days": 10.814513652975725,
+        "duration_hours": 10,
+        "formal_snr": 9.525115115257814,
+        "harmonic_delta_log_likelihood": -45.27834824457091
+      },
+      "inverted_snr": 10.490310048131008,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "period changes over 3 percent with wider duration grid",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "129460265",
+      "wide": {
+        "period_days": 6.243404425638973,
+        "duration_hours": 6,
+        "formal_snr": 9.133144277533217,
+        "harmonic_delta_log_likelihood": -40.195939564284004
+      },
+      "inverted_snr": 12.608599077625007,
+      "reasons": [
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "142959739",
+      "wide": {
+        "period_days": 5.476879323057477,
+        "duration_hours": 6,
+        "formal_snr": 9.324433396351493,
+        "harmonic_delta_log_likelihood": -36.27522585843235
+      },
+      "inverted_snr": 13.862586416975857,
+      "reasons": [
+        "period changes over 3 percent with wider duration grid",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    }
+  ],
+  "uninspected_initial_hits": 0,
+  "caveat": "Conservative budget gate; real planets can be rejected. Not a calibrated false-alarm probability."
+}
