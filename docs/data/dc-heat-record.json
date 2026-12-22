@@ -1203,6 +1203,41 @@
    }
   }
  },
+ "night_warming_added_after_results": {
+  "months": "June-August",
+  "years": 58,
+  "national": {
+   "per_decade_F": 0.600069,
+   "ci95_per_decade_F": [
+    0.369443,
+    0.831033
+   ]
+  },
+  "references": {
+   "per_decade_F": 0.679348,
+   "ci95_per_decade_F": [
+    0.53074,
+    0.830497
+   ]
+  },
+  "gap": {
+   "per_decade_F": -0.043926,
+   "ci95_per_decade_F": [
+    -0.203692,
+    0.108638
+   ]
+  },
+  "mean_gap_F": 5.479972,
+  "warming_1961_1990_to_1996_2025_F": {
+   "national": 1.681618,
+   "references": 2.10051
+  },
+  "national_nights75_per_year": {
+   "1961-1990": 12.5,
+   "if_warmed_like_references": 26.818435,
+   "1996-2025": 19.178571
+  }
+ },
  "step_check": {
   "USW00093738": {
    "tmax": {

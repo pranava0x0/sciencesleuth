@@ -3,7 +3,7 @@
   "office_code": "68HE0B",
   "office": "ORD Simplified Acquisition Branch",
   "psc": "J066",
-  "period": "FY2022–FY2025",
+  "period": "FY2022\u2013FY2025",
   "award_type": "PURCHASE ORDER",
   "recipient_uei": "CMBPHDRMCS51",
   "recipient": "Thermo Electron North America LLC",
@@ -5560,32 +5560,32 @@
     {
       "solicitation": "68HE0B25Q0003",
       "url": "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0003&agency=EPA",
-      "sha256": "3d3a3b0091f04e42098a177e44c1db9fea5ea7e1bbe62bec009e0eb7cf9e5558",
-      "original_file": "epa-tsq-rfq.pdf"
+      "local": "sources/epa-tsq-rfq.pdf",
+      "sha256": "3d3a3b0091f04e42098a177e44c1db9fea5ea7e1bbe62bec009e0eb7cf9e5558"
     },
     {
       "solicitation": "68HE0B25Q0003",
       "url": "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0003&agency=EPA",
-      "sha256": "561b92af14d36e79157610121be1c121fcc2db7dda779103be44749a1d818271",
-      "original_file": "epa-tsq-work.pdf"
+      "local": "sources/epa-tsq-work.pdf",
+      "sha256": "561b92af14d36e79157610121be1c121fcc2db7dda779103be44749a1d818271"
     },
     {
       "solicitation": "68HE0B25Q0121",
       "url": "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0121&agency=EPA",
-      "sha256": "df915f7b1ff4cfdbcdabcb0cd2bb06219bbbf0b7537f4544cc51d6e893b09b0f",
-      "original_file": "epa-orbitrap-notice.pdf"
+      "local": "sources/epa-orbitrap-notice.pdf",
+      "sha256": "df915f7b1ff4cfdbcdabcb0cd2bb06219bbbf0b7537f4544cc51d6e893b09b0f"
     },
     {
       "solicitation": "68HERH25Q0120",
       "url": "https://www.fedconnect.net/FedConnect/?doc=68HERH25Q0120&agency=EPA",
-      "sha256": "99d745d8ea26c00f0683ba598c4c67461c7e14954533ab8461326acd817da541",
-      "original_file": "epa-hq-rfq.pdf"
+      "local": "sources/epa-hq-rfq.pdf",
+      "sha256": "99d745d8ea26c00f0683ba598c4c67461c7e14954533ab8461326acd817da541"
     },
     {
       "solicitation": "68HERH25Q0120",
       "url": "https://www.fedconnect.net/FedConnect/?doc=68HERH25Q0120&agency=EPA",
-      "sha256": "381510d7c95500850abf3917d3fd003124a98ef0b15c103eb2dc72bdd99e006f",
-      "original_file": "epa-hq-initial-notice.docx"
+      "local": "sources/epa-hq-initial-notice.docx",
+      "sha256": "381510d7c95500850abf3917d3fd003124a98ef0b15c103eb2dc72bdd99e006f"
     }
   ],
   "document_inventory": [

@@ -403,11 +403,11 @@
     "water_c": 23.5942
    },
    "anacostia": {
-    "readings": 12,
-    "low": 8,
+    "readings": 13,
+    "low": 9,
     "visits": 5,
     "stations": 3,
-    "share": 0.6667,
+    "share": 0.6923,
     "covered": false
    },
    "potomac": {
@@ -502,11 +502,11 @@
     "water_c": 24.8197
    },
    "anacostia": {
-    "readings": 28,
+    "readings": 29,
     "low": 19,
     "visits": 8,
     "stations": 10,
-    "share": 0.6786,
+    "share": 0.6552,
     "covered": true
    },
    "potomac": {
@@ -568,11 +568,11 @@
     "water_c": 24.0648
    },
    "anacostia": {
-    "readings": 73,
+    "readings": 74,
     "low": 26,
     "visits": 16,
     "stations": 10,
-    "share": 0.3562,
+    "share": 0.3514,
     "covered": true
    },
    "potomac": {
@@ -831,7 +831,7 @@
      2016,
      2017
     ],
-    "mean_share": 0.3885
+    "mean_share": 0.3871
    },
    "art": {
     "years": [
@@ -841,9 +841,9 @@
      2022,
      2023
     ],
-    "mean_share": 0.5024,
-    "mean_predicted": 0.415,
-    "mean_residual": 0.0874,
+    "mean_share": 0.5014,
+    "mean_predicted": 0.4125,
+    "mean_residual": 0.0889,
     "years_outside_interval": []
    },
    "nebt": {
@@ -852,8 +852,8 @@
      2025
     ],
     "mean_share": 0.4903,
-    "mean_predicted": 0.4499,
-    "mean_residual": 0.0403,
+    "mean_predicted": 0.4444,
+    "mean_residual": 0.0459,
     "years_outside_interval": []
    }
   },
@@ -972,12 +972,12 @@
     2022,
     2023
    ],
-   "pre_mean_gap": 0.365,
-   "post_mean_gap": 0.4897,
-   "change_in_gap": 0.1247,
+   "pre_mean_gap": 0.3636,
+   "post_mean_gap": 0.4887,
+   "change_in_gap": 0.1252,
    "boot95": [
-    0.0124,
-    0.238
+    0.0138,
+    0.2385
    ],
    "boot_reps": 10000,
    "seed": 20261221
@@ -1005,12 +1005,12 @@
     2024,
     2025
    ],
-   "pre_mean_gap": 0.365,
+   "pre_mean_gap": 0.3636,
    "post_mean_gap": 0.4756,
-   "change_in_gap": 0.1105,
+   "change_in_gap": 0.112,
    "boot95": [
-    0.0176,
-    0.1995
+    0.0206,
+    0.2004
    ],
    "boot_reps": 10000,
    "seed": 20261221
@@ -1035,8 +1035,8 @@
    2016,
    2017
   ],
-  "slope_per_year": 0.0148,
-  "se": 0.0067,
+  "slope_per_year": 0.0143,
+  "se": 0.0066,
   "df": 14
  },
  "models": {
@@ -1060,75 +1060,75 @@
     2017
    ],
    "n_fit": 10,
-   "r2": 0.0618,
-   "residual_sd": 0.167,
+   "r2": 0.0536,
+   "residual_sd": 0.1629,
    "coefficients": [
-    -0.7377,
-    0.0527,
-    -0.0253
+    -0.622,
+    0.0475,
+    -0.0237
    ],
    "rows": [
     {
      "year": 2018,
-     "observed": 0.3562,
-     "predicted": 0.3994,
+     "observed": 0.3514,
+     "predicted": 0.3979,
      "low": 0.0,
-     "high": 0.9405,
-     "residual": -0.0433,
+     "high": 0.9256,
+     "residual": -0.0465,
      "outside": false
     },
     {
      "year": 2019,
      "observed": 0.5366,
-     "predicted": 0.4494,
-     "low": 0.0108,
-     "high": 0.8879,
-     "residual": 0.0872,
+     "predicted": 0.444,
+     "low": 0.0162,
+     "high": 0.8717,
+     "residual": 0.0926,
      "outside": false
     },
     {
      "year": 2021,
      "observed": 0.4186,
-     "predicted": 0.4242,
-     "low": 0.0,
-     "high": 0.8539,
-     "residual": -0.0056,
+     "predicted": 0.4208,
+     "low": 0.0016,
+     "high": 0.8399,
+     "residual": -0.0022,
      "outside": false
     },
     {
      "year": 2022,
      "observed": 0.6622,
-     "predicted": 0.3979,
+     "predicted": 0.3969,
      "low": 0.0,
-     "high": 0.842,
-     "residual": 0.2643,
+     "high": 0.8301,
+     "residual": 0.2653,
      "outside": false
     },
     {
      "year": 2023,
      "observed": 0.5385,
-     "predicted": 0.404,
+     "predicted": 0.403,
      "low": 0.0,
-     "high": 0.8337,
-     "residual": 0.1345,
+     "high": 0.8222,
+     "residual": 0.1355,
      "outside": false
     },
     {
      "year": 2024,
      "observed": 0.4684,
-     "predicted": 0.485,
+     "predicted": 0.4763,
      "low": 0.0,
-     "high": 0.9774,
-     "residual": -0.0167,
+     "high": 0.9565,
+     "residual": -0.0079,
      "outside": false
     },
     {
      "year": 2025,
      "observed": 0.5122,
-     "predicted": 0.4148,
-     "low": 0.0,
-     "high": 0.8321,
-     "residual": 0.0974,
+     "predicted": 0.4124,
+     "low": 0.0054,
+     "high": 0.8195,
+     "residual": 0.0998,
      "outside": false
     }
    ]
@@ -1160,75 +1160,75 @@
     2017
    ],
    "n_fit": 17,
-   "r2": 0.0171,
-   "residual_sd": 0.1528,
+   "r2": 0.0145,
+   "residual_sd": 0.1499,
    "coefficients": [
-    -0.0809,
-    0.0184,
+    -0.0426,
+    0.0167,
     0.0
    ],
    "rows": [
     {
      "year": 2018,
-     "observed": 0.3562,
-     "predicted": 0.4119,
+     "observed": 0.3514,
+     "predicted": 0.4107,
      "low": 0.0,
-     "high": 0.8352,
-     "residual": -0.0558,
+     "high": 0.826,
+     "residual": -0.0593,
      "outside": false
     },
     {
      "year": 2019,
      "observed": 0.5366,
-     "predicted": 0.4056,
-     "low": 0.0584,
-     "high": 0.7529,
-     "residual": 0.131,
+     "predicted": 0.4022,
+     "low": 0.0614,
+     "high": 0.743,
+     "residual": 0.1344,
      "outside": false
     },
     {
      "year": 2021,
      "observed": 0.4186,
-     "predicted": 0.403,
-     "low": 0.0404,
-     "high": 0.7655,
-     "residual": 0.0156,
+     "predicted": 0.4014,
+     "low": 0.0455,
+     "high": 0.7572,
+     "residual": 0.0172,
      "outside": false
     },
     {
      "year": 2022,
      "observed": 0.6622,
-     "predicted": 0.3948,
-     "low": 0.0564,
-     "high": 0.7333,
-     "residual": 0.2673,
+     "predicted": 0.3928,
+     "low": 0.0606,
+     "high": 0.7249,
+     "residual": 0.2694,
      "outside": false
     },
     {
      "year": 2023,
      "observed": 0.5385,
-     "predicted": 0.3888,
-     "low": 0.0516,
-     "high": 0.726,
-     "residual": 0.1496,
+     "predicted": 0.3874,
+     "low": 0.0565,
+     "high": 0.7183,
+     "residual": 0.1511,
      "outside": false
     },
     {
      "year": 2024,
      "observed": 0.4684,
-     "predicted": 0.4062,
-     "low": 0.0582,
-     "high": 0.7542,
-     "residual": 0.0622,
+     "predicted": 0.4027,
+     "low": 0.0612,
+     "high": 0.7442,
+     "residual": 0.0656,
      "outside": false
     },
     {
      "year": 2025,
      "observed": 0.5122,
-     "predicted": 0.3858,
-     "low": 0.0446,
-     "high": 0.7271,
-     "residual": 0.1264,
+     "predicted": 0.3842,
+     "low": 0.0493,
+     "high": 0.7191,
+     "residual": 0.128,
      "outside": false
     }
    ]
@@ -1448,7 +1448,7 @@
  },
  "sampling": {
   "doee_rows_selected_stations": 9054,
-  "no_depth_in_id": 3,
+  "no_depth_in_id": 0,
   "median_start_hour": 10.88,
   "earliest_start_hour": 9.15,
   "latest_start_hour": 12.9
@@ -1487,9 +1487,9 @@
   ]
  },
  "inputs": {
-  "grab-oxygen.csv": "23f70393233db6d27e4dde5bdd08adddd9d7d952f0d65dc962215376ff02351f",
+  "grab-oxygen.csv": "a7bc1479b920a000c5ca44d4c07e48a4022f7dd731fddb67843af3f0bbcfa745",
   "riverdale-days.csv": "25e4e19d5f184cfac1a9a54be9a4ee0a63fa2d9c656623d160031c0064b9b793",
-  "sources.json": "c938966de3ff61d52641231934403add13aa15f6d416c513de3cd5eacfb7a139",
+  "sources.json": "9e6ffb1cb641af4cb4d46a6e60e92016e4c7cd7322055eb77ebe4353099bfd50",
   "tidal-boat-ramp-days.csv": "967f9128ac0446c539a16829bb913e969e2ff25d45b939674139703ea8e5cb59",
   "weather-days.csv": "3b1afdab5ba0787bb7daa0ecba073e7910c7a21f8b1a57dca5e72e20661f151f"
  },

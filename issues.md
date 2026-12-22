@@ -250,9 +250,45 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Shuffled samples initially retained destination errors instead of their original uncertainties, and surrogate searches used a different BLS oversampling default. Both are fixed: paired flux/error permutation and explicit oversample=5 throughout. Identity-shuffle and unequal-uncertainty fixtures run before the corrected null. The earlier run's null statistics are superseded.
 
 ## Contact details in evidence exports — fixed in draft PR20
-- The text privacy check omitted emails, and raw source mirrors, images and CI exports bypassed it. Removed the identified contact-bearing files and document image; retained issuing-source citations and private source copies. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
-- Privacy checks now fail on detected contacts, unreviewed downloadable documents or unreadable images. Committed pages are checked before generators run. Tests cover encoded emails, mailto links, unchanged clean inputs, contact-bearing inputs and OCR failures. The current audit found no contacts in text or 55 site images. Earlier Git history is not purged by file deletion.
+- The text privacy check omitted emails, and raw source mirrors, images and CI exports bypassed it. Covered the contact details inside the EPA and DC contract documents and the contract image, and kept every document as supporting evidence. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
+- Privacy checks now fail on detected contacts, unreviewed downloadable documents or unreadable images. Committed pages are checked before generators run. Tests cover encoded emails, mailto links, unchanged clean inputs, contact-bearing inputs and OCR failures. The current audit found no contacts in text or 55 site images. The Git history was rewritten on 22 December 2026 to use the covered copies throughout. Checked documents are listed by hash in data/evidence/reviewed-documents.json.
 
 ## Fresh-survivor pixel uncertainty — fixed
 - Missing events differed by pixel, but the original SEM used the global event count. This could overstate a sparsely observed pixel's significance. The correction uses per-pixel finite counts, excludes fewer than three events from peak selection and preserves missing values as null.
 - The unequal-coverage fixture and live pixel rerun passed. The result remains a descriptive difference-image diagnostic, not a calibrated source localization or planet validation.
+
+## Airport thermometers and the 2020 flight collapse (22 Dec 2026)
+
+- Negative result. 56 hub airports against 495 nearby stations, hourly, 2015–2024: April–December 2020 ran −0.01°C against the usual difference (ordinary years −0.10 to +0.05). None of the ten planned comparisons passes two standard deviations.
+- One comparison chosen after looking does stand out: April–December against January–February of the same year, −0.17°C in 2020 (2.8 SDs). Most of it appears at 1–4 am too, when hubs have almost no passenger flights, and it comes from an unexplained high in December 2019 to February 2020. Treated as a lead only.
+- Flight counts are national totals, not per airport. A per-airport count (FAA operations data) would allow a dose test; the FAA site was not reachable from the build machine.
+- Seven ordinary years is a small sample for the spread. Station moves and sensor changes were not looked up.
+- Hourly monthly means cannot see a brief spike from one aircraft, so the page says nothing about single record highs.
+- The first pass used daily highs and lows (2008–2025) and gave the same answer with more noise; it is described on the page but its code is not in the repository.
+- Literature search found no published test of this question, but searches from the build machine could not reach Crossref or OpenAlex.
+
+## Wind farms and night temperatures at weather stations (22 Dec 2026)
+
+- Negative result. 48 stations that gained five or more turbines within 5 km: night lows +0.00°C against neighbours (−0.10 to +0.10). 15 with a turbine within 2 km: +0.07°C (−0.14 to +0.28). Placebo scatter per station is 0.36°C.
+- Only seven stations have three or more turbines within 2 km (+0.20°C at night, but +0.25°C by day too), and none stands inside a large wind farm, so the in-farm effect reported by field campaigns is not tested.
+- Fixed after review (22 Dec): distance groups first counted only turbines built by the year after arrival, which put New Raymer, Colorado (eight turbines within 2 km added in 2011, inside its comparison years) in the 2 to 5 km group. Groups now count turbines built through the end of the six later years.
+- Summer lows rose 0.08°C at all stations, but summer highs rose 0.07°C too, which is not the night-only pattern; neither is distinguishable from zero.
+- Turbine matching ran in a browser because the build machine cannot reach the USGS site; `scripts/wind_farm_stations_match.js` reproduces it, and the output was saved by hand. Rerunning later will pick up newer turbines.
+- Arrival is known by year only; wind direction was not used; neighbours were not screened for turbines beyond the 5 km list; station moves were not looked up.
+- 18 of 80 matched stations dropped for thin data and 4 for a change in reading time.
+- Literature: a 2026 review preprint (wes-2026-118) cites no before-and-after study from routine stations; only the first 100,000 characters of it were read.
+- Earlier work added 22 Dec: Liu and others 2021 (doi 10.1007/s00376-021-0290-0) used routine station records at one Chinese wind farm (affected against unaffected station, 1981-2018; night warming up to 0.95°C). Only the abstract and press release were read, so its station distances and before-and-after periods are not confirmed. The page no longer says no routine-station study exists.
+
+## Gaia DR4 wobble check of long-period Kepler giant candidates (22 Dec 2026)
+
+- New page `gaia-koi-wobble.html`: 126 candidates fitted at the known transit period. One lead: K00422.01. Corrected 22 Dec after the project's validation check, which we confirmed with our own calculation: the star is about 1.54 solar radii (not the Kepler table's 1.05), Kepler saw two transits (the table says 4), the transit is too short for a circular orbit (eccentricity at least 0.74), and the companion is then about 0.2 solar masses (0.17 to 0.28) and 0.19 solar radii, with a velocity swing near 6 km/s. First version said 0.12 solar masses, circular. Unconfirmed; needs spectra around the next transit (about 30 May 2027). It was already listed among likely false positives in 2015 (Planet Hunters VIII, pixel offset); the mass estimate is what is new.
+- K05805.01 does not pass (score 19.0, chance 1 in about 5,000 against a line of 1 in 25,200). An earlier version counted it as a weak pass.
+- K03811.01 passes the free-timing fit strongly. It is a known double-lined eclipsing binary (Santerne et al. 2016), so it is a check of the method, not a finding. NASA's table still calls it a candidate.
+- K01375.01 (Kepler-1746 b, a confirmed planet) passes the free-timing fit at its own period, but Gaia resolves a second star within 2 arcseconds and such stars give false passes. Not followed up; could be worth a separate look.
+- The detection rule was changed three times after the first run. The third change came from an automated review of the pull request: the chance value now uses an F-test (the noise level is fitted from the same data) and the 0.01 allowance is shared across the two fits. Nine stars pass, not ten. With the corrected rule the scrambled-period control gives no pass in 200 runs; its strongest transit-timed score is 20.4 against 34.7 for K00422.01.
+- The saved evidence from the 22 Dec download does not record whether any request to Gaia's orbit tables failed (the download code dropped that list; fixed for later runs). The three passing stars Gaia does not list were re-queried by hand on 22 Dec in the four tables: no rows, with a positive control (`data/evidence/gaia-koi-wobble/table_recheck.json`). The other 123 were not re-queried.
+- Circular orbits and dark companions are assumed for masses and limits. A stretched orbit can hide from the transit-timed fit (K03811.01 did).
+- Star masses for all 126 candidates now come from Gaia DR4 (ap_xp, FLAME), not the Kepler table. The table mass was off by more than 30% for 23 stars and the radius for 39. Mass limits moved by at most 43%; the typical limit went from 90 to 87 Jupiter masses. Gaia's values are single-star model estimates and were not checked against spectra. Candidate sizes were not refitted; three no-wobble candidates would exceed 22 Earth radii with Gaia's star radius (listed on the page).
+- Literature check for K00422.01 covered the sources listed on the page; it was not a full review. Added 22 Dec: K00422.01's star is absent from the OpenOrbit catalogue (El-Badry et al., arXiv:2612.30798, 4.1 million Gaia DR4 orbits) and from the gaia-companion-hunt candidate lists; record in `data/evidence/gaia-koi-wobble/prior_catalogue_check.json`. The other non-detected stars were not looked up in OpenOrbit.
+- The four mass limits below 13 Jupiter masses were not individually checked for a correct star match.
+- `scripts/test_gaia_koi_wobble.py` needs NumPy and SciPy and is skipped in the workflow; the page test runs there.

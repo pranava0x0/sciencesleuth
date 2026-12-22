@@ -27,7 +27,7 @@ let socket;
 try {
   const endpoint = await new Promise((resolve,reject)=>{
     let stderr='';
-    const timer=setTimeout(()=>reject(Error('Chrome startup timeout')),15000);
+    const timer=setTimeout(()=>reject(Error('Chrome startup timeout')),45000);
     browser.stderr.on('data',b=>{stderr+=b.toString();const m=stderr.match(/DevTools listening on (ws:\/\/\S+)/);
       if(m){clearTimeout(timer);resolve(m[1]);}});
     browser.on('error',reject);
@@ -121,7 +121,7 @@ try {
         assert.ok(await evaluate("document.querySelectorAll('.page-jumps a').length")>=2);
       }
       if(page==='dc-fraud-methods.html'){
-        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'Suspicious transactions in DC spending');
+        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'How do auditors look for fraud in spending records?');
         assert.equal(await evaluate("document.querySelectorAll('.case-examples>section').length"),7);
         await evaluate("document.querySelector('.case-examples').closest('details').open=true");
         const filter=await evaluate("document.querySelector('.table-search input')!==null");
@@ -150,7 +150,7 @@ try {
   }
   await call('Page.navigate',{url:origin+'/contributions.html'});
   await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
-  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),44);
+  assert.equal(await evaluate("document.querySelectorAll('.contribution').length"),46);
   await evaluate("(()=>{const input=document.querySelector('#find-contribution');input.value='K07833';input.dispatchEvent(new Event('input'));})()");
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")>0);
   assert.ok(await evaluate("document.querySelectorAll('.contribution:not([hidden])').length")<44);

@@ -61,6 +61,11 @@ class MdBoardLine(unittest.TestCase):
   for x in self.d['examples']:
    self.assertEqual(x['agenda_search']['matches'],sum(m['matches'][x['agenda_search']['term']] for m in scan['meetings']))
    self.assertEqual(sorted(y['fiscal_year'] for y in x['series'] if 190000<=Decimal(y['amount'])<200000),x['years_just_under'])
+ def test_row_structure_from_evidence(self):
+  rs=read(EVID/'row-structure.json');self.assertEqual(self.d['row_structure'],rs);pop={y['fiscal_year']:y['records'] for y in read(EVID/'population.json')['by_fiscal_year']}
+  for y,x in rs['repeated_pairs'].items():
+   self.assertEqual(x['all_rows'],pop[int(y)]);self.assertGreaterEqual(x['rows'],2*x['pairs']);self.assertIn(f"({x['rows']} of {x['all_rows']:,} rows)",self.html)
+  for y,g in rs['placeholders'].items():self.assertEqual([(x['fiscal_period'],x['date']) for x in g],[('1',y+'-01-01')])
  def test_rebuild_is_stable(self):
   files=[ROOT/'docs/data/md-board-line.json',ROOT/'docs/md-board-line.html',ROOT/'docs/assets/md-board-line.svg',ROOT/'docs/assets/md-board-line-mobile.svg'];before=[p.read_bytes() for p in files]
   subprocess.run([sys.executable,'scripts/md_board_line.py'],cwd=ROOT,stdout=subprocess.DEVNULL,check=True);self.assertEqual(before,[p.read_bytes() for p in files])

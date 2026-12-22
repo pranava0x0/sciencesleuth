@@ -10,6 +10,12 @@ class VanishedStars(unittest.TestCase):
  def setUpClass(cls):
   cls.d=read(ROOT/'docs/data/vanished-stars.json');cls.c=read(EVID/'candidates.json');cls.html=(ROOT/'docs/vanished-stars.html').read_text()
   cls.by={r['id']:r for r in cls.d['candidates']}
+ def test_palomar_dates_match_the_header_check(self):
+  p=read(EVID/'plate-dates.json')
+  for t in list(p['targets'].values())+p['control_plates']:
+   r=t['residual_seconds'];logged=t['date_obs'][:10];same,nxt=abs(r['header_date|HA reversed']),abs(r['next_date|HA reversed'])
+   if min(same,nxt)>60:continue
+   self.assertEqual(vs.ut_date(logged)==logged,same<nxt,t['plate'])
  def test_candidate_set(self):
   self.assertEqual([x['group'] for x in self.c].count('1950'),6);self.assertEqual([x['group'] for x in self.c].count('1952'),3);self.assertEqual([x['group'] for x in self.c].count('2020'),10)
   rows=read(EVID/'list-2020.json');self.assertEqual(len(rows),self.d['list2020_rows']);self.assertEqual(len(rows),99)
@@ -52,7 +58,7 @@ class VanishedStars(unittest.TestCase):
   self.assertEqual(self.html.count('<tr><td>1950 transient')+self.html.count('<tr><td>1952 source')+self.html.count('<tr><td>2020 list'),19)
  def test_required_text(self):
   h=self.html
-  for t in ('Space · Archive check','<strong>New check.</strong>','<strong>What this does not show.</strong>','This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.','<a href="./">← All investigations</a>','Hambly and Blair','Villarroel','photographic plates','limiting magnitude','transient'):
+  for t in ('Space · Archive check','<strong>Earlier work.</strong>','<strong>What this does not show.</strong>','This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the frozen inputs, not typed by hand.','<a href="./">← All investigations</a>','Hambly and Blair','Villarroel','photographic plates','limiting magnitude','transient'):
    self.assertIn(t,h)
   self.assertTrue(h.count('<details>')>=3);self.assertNotIn('Co-Authored',h)
  def test_inputs_small_and_hashed(self):

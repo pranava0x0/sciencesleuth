@@ -41,7 +41,7 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 
 
 ## New hardware and planet searches
-- Hardware source provenance is under data/evidence/dc-hardware-orders/. Contact-bearing originals, native text and OCR are retained privately and excluded from the current public tree. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
+- Hardware source provenance is under data/evidence/dc-hardware-orders/. Copies of the contract PDFs, native text and OCR are published with staff contact details covered; the portal holds the originals. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
 - Both the full C14711-V2 reference and base C14711 are searched. The historical CW110259 competitive award is counterevidence against inferring the procurement route from the amount alone.
 - TESS: two MAST inventory approaches timed out. The official public AWS mirror works. Normal science sector 107 is identified by DRN 145; the numerically larger sector 1751 is a short comet observation and is unsuitable for the chosen baseline criterion.
 - The bounded Sector 107 search inspected 120 uncatalogued target files from the first 1,000 object keys and searched 29 eligible light curves. This selection is not a complete sky or sector sample. Frozen output: data/research/planet-search-107.json; source URLs and input hashes identify the original FITS; superseded broad artifacts were removed because they bundled unreviewed catalog contact data.

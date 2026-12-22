@@ -104,6 +104,8 @@ URLS = {
     'nws_history': 'https://www.weather.gov/media/ilx/History/washdc_wb.pdf',
     'nps': 'https://www.nps.gov/articles/weather-data-analysis-for-the-national-mall-and-memorial-park.htm',
     'klinger': 'https://mason.gmu.edu/~bklinger/Weather/dchotdays.html',
+    'cwg2013': 'https://www.washingtonpost.com/news/capital-weather-gang/wp/2013/11/21/inside-washington-d-c-s-urban-heat-island-effect/',
+    'cato': 'https://www.cato.org/blog/too-hot-washington-climate-mystery',
     'dcist': 'https://dcist.com/story/12/08/17/resolved-ronald-reagan-is-ruining-d/',
     'blog2015': 'https://wideworldofweather.blogspot.com/2015/08/where-has-triple-digit-heat-gone.html',
     'wapo2015': 'https://www.washingtonpost.com/news/capital-weather-gang/wp/2015/08/05/is-washington-d-c-s-official-temperature-station-reading-way-too-hot/',
@@ -378,6 +380,34 @@ def step_check(series, ref):
     return out
 
 
+def night_warming(series, years):
+    """Did National's summer nights warm faster than the references'? Added after the counts were read.
+
+    Counts above a fixed threshold grow faster wherever nights already sit close to it, so the
+    average June-August low is compared directly on days all five stations report. The last block moves
+    each of National's 1961-1990 nights up by the references' average summer warming and recounts the
+    nights at or above 75°F; readings are whole degrees, so a fractional shift is a weighted
+    average of the two nearest whole-degree shifts."""
+    stations = [NATIONAL] + REFS
+    shared = {y: [d for d in series[NATIONAL] if d.startswith(f'{y}-') and all(d in series[s] for s in REFS)] for y in years}
+    low = {s: [sum(series[s][d][1] for d in shared[y] if d[5:7] in ('06', '07', '08')) / sum(d[5:7] in ('06', '07', '08') for d in shared[y])
+               for y in years] for s in stations}
+    ref = [sum(low[s][i] for s in REFS) / len(REFS) for i in range(len(years))]
+    gap = [a - b for a, b in zip(low[NATIONAL], ref)]
+    def t(ys):
+        b, c = residual_bootstrap(years, ys)
+        return {'per_decade_F': b * 10, 'ci95_per_decade_F': [c[0] * 10, c[1] * 10]}
+    early, late = [i for i, y in enumerate(years) if y <= 1990], [i for i, y in enumerate(years) if y >= 1996]
+    shift = lambda ys: sum(ys[i] for i in late) / len(late) - sum(ys[i] for i in early) / len(early)
+    w = shift(ref)
+    n = math.floor(w)
+    count = lambda k: sum(series[NATIONAL][d][1] + k >= 75 for i in early for d in shared[years[i]]) / len(early)
+    return {'months': 'June-August', 'years': len(years), 'national': t(low[NATIONAL]), 'references': t(ref), 'gap': t(gap), 'mean_gap_F': sum(gap) / len(gap),
+            'warming_1961_1990_to_1996_2025_F': {'national': shift(low[NATIONAL]), 'references': w},
+            'national_nights75_per_year': {'1961-1990': count(0), 'if_warmed_like_references': (1 - (w - n)) * count(n) + (w - n) * count(n + 1),
+                                           '1996-2025': sum(series[NATIONAL][d][1] >= 75 for i in late for d in shared[years[i]]) / len(late)}}
+
+
 # ---------------------------------------------------------------- analysis
 
 def analyze():
@@ -420,6 +450,7 @@ def analyze():
         'stations': {s: {'short': v[0], 'name': v[1], 'homr_id': HOMR_IDS[s]} for s, v in STATIONS.items()},
         'units_check': meta['units_check'], 'flagged_values_removed': meta['flagged_values_removed'], 'valid_days': valid_days,
         'results': results, 'interval_checks_added_after_results': checks, 'coverage': coverage, 'periods': periods,
+        'night_warming_added_after_results': night_warming(series, [r['year'] for r in rows]),
         'step_check': {r: step_check(series, r) for r in REFS},
         'yearly': yearly, 'homr': homr, 'manifest': meta['manifest'],
     }
@@ -549,7 +580,12 @@ def page(d):
     alt_excl = lambda k: all(c['ci95_per_decade'][0] > 0 for c in checks[k])
     night_split = not main_clear and alt_excl('night75') and not alt_excl('hot90')
     if night_split:
-        lead = 'Not for 90°F days. Probably for 75°F nights, but the test we planned does not settle it.'
+        lead = 'Not for 90°F days. Its lead in 75°F nights probably grew, though the test we planned does not settle it, and not because its nights warmed faster.'
+    W = d['night_warming_added_after_results']
+    wn, wr, wg, wc = W['national'], W['references'], W['gap'], W['national_nights75_per_year']
+    assert wg['ci95_per_decade_F'][0] < 0 < wg['ci95_per_decade_F'][1]      # the wording below says the nights did not warm measurably faster
+    warm_line = (f" Average summer lows rose {wn['per_decade_F']:.1f}°F a decade at National and {wr['per_decade_F']:.1f}°F at the other four, so National’s nights did not warm measurably faster. "
+                 'They started much closer to 75°F, so similar warming pushes more of them over that line.')
     what = lambda k: 'days at or above 90°F' if k == 'hot90' else 'nights at or above 75°F'
     p0, p1 = P['1961-1990'], P['1996-2025']
     pair_line = ''
@@ -568,7 +604,7 @@ def page(d):
     lead_p = (f"{lead} Counted on the same days at all five stations, the yearly gap between Reagan National and the average of Dulles, BWI, Martinsburg and Beltsville changed by {fmt(m90['per_decade'])} days at or above 90°F per decade "
               f"(95% range {rng(m90['ci95_per_decade'])}). The gap in nights at or above 75°F changed by {fmt(m75['per_decade'])} per decade ({rng(m75['ci95_per_decade'])}). "
               f"{night_txt if night_split else 'Both ranges include zero.' if not main_clear else ''}"
-              f"{pair_line} National is much warmer at night throughout: {whole(p1['night75']['national'])} nights a year at or above 75°F in 1996–2025 against an average of {whole(p1['night75']['references'])} at the other four, and {whole(p0['night75']['national'])} against {whole(p0['night75']['references'])} in 1961–1990.")
+              f"{warm_line}{pair_line} National is much warmer at night throughout: {whole(p1['night75']['national'])} nights a year at or above 75°F in 1996–2025 against an average of {whole(p1['night75']['references'])} at the other four, and {whole(p0['night75']['national'])} against {whole(p0['night75']['references'])} in 1961–1990.")
 
     def row(key, label):
         return [label, cell(R[key]['hot90']['all_years']), cell(R[key]['night75']['all_years']), str(C[key]['years_used'])]
@@ -603,14 +639,17 @@ def page(d):
     body = f'''<h2>{e(d['title'])}</h2>
 <p>{lead_p}</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/{SLUG}-mobile.svg"><img src="assets/{SLUG}.svg" alt="Two charts of Reagan National Airport's yearly count minus the average of Dulles, BWI, Martinsburg and Beltsville, 1961 to 2025. For 90°F days the trend line is nearly flat ({fmt(m90['per_decade'])} per decade); for 75°F nights it rises {fmt(m75['per_decade'])} per decade, with a planned 95% range that just includes zero."></picture><figcaption>Each dot is one year. Daily highs and lows from <a href="{URLS['ncei']}">NOAA’s daily summaries</a> (GHCN-Daily). Results file: <a href="data/{SLUG}.json">{SLUG}.json</a>.</figcaption></figure>
-<p><strong>New check.</strong> Reagan National Airport, on the Potomac shore in Arlington, has been Washington’s official weather station since the 1940s, and forecasters have long said it runs warm. The National Park Service’s <a href="{URLS['nps']}">weather analysis for the National Mall</a> compares it with Dulles and Martinsburg descriptively and attributes its warmth, especially at night, to the urban heat island. Barry Klinger of George Mason University <a href="{URLS['klinger']}">counted National’s hot days and warm nights by decade</a> without comparing other stations. A 2012 <a href="{URLS['dcist']}">DCist article</a> reports a retired National Weather Service climatologist’s case that the site is unrepresentative. We did not find a published trend test of the difference between National and nearby stations, so we set one up: count the same days at each station, take National’s count minus the reference count each year, and test whether that difference has a trend. The definitions, years, completeness rule, statistic and the null (no trend) were fixed before any count was made.</p>
+<p><strong>Earlier work.</strong> Reagan National Airport, on the Potomac shore in Arlington, has been Washington’s official weather station since the 1940s, and forecasters have long said it runs warm. The National Park Service’s <a href="{URLS['nps']}">weather analysis for the National Mall</a> compares it with Dulles and Martinsburg descriptively and attributes its warmth, especially at night, to the urban heat island. Barry Klinger of George Mason University <a href="{URLS['klinger']}">counted National’s hot days and warm nights by decade</a> without comparing other stations. In 2013 the Washington Post’s Capital Weather Gang <a href="{URLS['cwg2013']}">charted lows at National above those at Dulles</a> for 1980–2012 and pointed to the urban heat island. A 2015 <a href="{URLS['cato']}">Cato Institute post</a> noted that National had drifted warmer than Dulles since January 2014. A 2012 <a href="{URLS['dcist']}">DCist article</a> reports a retired National Weather Service climatologist’s case that the site is unrepresentative. We did not find a published trend test of the difference between National and nearby stations, so we set one up: count the same days at each station, take National’s count minus the reference count each year, and test whether that difference has a trend. The definitions, years, completeness rule, statistic and the null (no trend) were fixed before any count was made.</p>
 {table(['Compared with', '90°F days, per decade', '75°F nights, per decade', 'Years'], main_rows)}
 <p class="small">Trend of National’s yearly count minus the reference count (the median of the slopes between every pair of years), in days per decade, with the 95% range from a 5-year block bootstrap in brackets. Positive means National gained more. Bold where the range excludes zero. Years are those that met the completeness rule.</p>
 <p><strong>What this does not show.</strong> A faster rise at one airport would not, by itself, separate urban growth, the river next to the runway, instruments and regional climate; nor does a matching rise mean National is accurate. The references are not untouched countryside: Dulles and BWI sit in suburbs that grew rapidly after 1961, the NPS analysis found Dulles warmed the most of the stations it examined, and Beltsville lies in the Washington–Baltimore corridor. Each of them may be warming for local reasons too, which would hide a National-only change. The check compares trends, not levels, and says nothing about whether the region is warming{gained}.</p>
 <h3>Does the warm-night result depend on the method?</h3>
 <p>Yes. The planned range for 75°F nights only just includes zero, so we added three other methods. They were chosen after seeing the result, so they are a check on it, not a replacement for the planned test.</p>
 {table(['Method, average of all four', '90°F days, per decade', '75°F nights, per decade'], chk_rows)}
-<p class="small">Bold where the 95% range excludes zero. A wider gap in warm nights is not proof that National warmed faster: the other stations started near one such night a year, so the same warming would add more nights at National, where lows were already close to 75°F.</p>
+<p class="small">Bold where the 95% range excludes zero.</p>
+<h3>Did National’s nights warm faster?</h3>
+<p>No sign of it. The average June–August low rose {wn['per_decade_F']:.2f}°F per decade at National ({wn['ci95_per_decade_F'][0]:.2f} to {wn['ci95_per_decade_F'][1]:.2f}) and {wr['per_decade_F']:.2f}°F at the other four ({wr['ci95_per_decade_F'][0]:.2f} to {wr['ci95_per_decade_F'][1]:.2f}). The gap between them changed by {fmt(wg['per_decade_F'], 2)}°F per decade ({rng(wg['ci95_per_decade_F'], 2)}). National’s summer nights were on average {W['mean_gap_F']:.1f}°F warmer throughout.</p>
+<p>A count of nights above a fixed line grows fastest where nights already sit near it. If National’s 1961–1990 nights had warmed by as much as the other four stations’ did, it would have about {whole(wc['if_warmed_like_references'])} nights a year at or above 75°F in 1996–2025. It had {whole(wc['1996-2025'])}, up from {whole(wc['1961-1990'])}. We added this comparison after seeing the counts.</p>
 <h3>Did the reported 2014–2015 sensor fault affect the result?</h3>
 <p>Blog and press accounts from August 2015 say National’s temperature sensor read 1.5–2°F too high from about January 2014 until it was replaced on Monday 10 August 2015, and that the readings were not corrected. We could open only <a href="{URLS['blog2015']}">a weather blog quoting the head of the Sterling forecast office</a>; the <a href="{URLS['wapo2015']}">Washington Post Capital Weather Gang article</a> could not be opened, and we found no National Weather Service statement, so the fault is reported, not confirmed. In the data, from January 2014 to July 2015 National’s monthly daily highs ran {fmt(S[REFS[0]]['tmax']['window_mean_F'])}°F warmer relative to Dulles than in the other months of 2010–2019, {fmt(S[REFS[1]]['tmax']['window_mean_F'])}°F relative to BWI, {fmt(S[REFS[3]]['tmax']['window_mean_F'])}°F relative to Beltsville and {fmt(S[REFS[2]]['tmax']['window_mean_F'])}°F relative to Martinsburg. Removing 2014 and 2015 moves no main trend by more than {drop_shift:.1f} days per decade.</p>
 <h3>Did station moves and instrument changes affect the result?</h3>

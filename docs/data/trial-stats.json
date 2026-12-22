@@ -1,0 +1,781 @@
+{
+ "source": {
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "query": {
+   "aggFilters": "results:with,studyType:int",
+   "pageSize": "100",
+   "fields": "protocolSection.identificationModule,protocolSection.statusModule,protocolSection.sponsorCollaboratorsModule.leadSponsor,protocolSection.designModule,resultsSection.baselineCharacteristicsModule,resultsSection.outcomeMeasuresModule"
+  },
+  "api_version": {
+   "apiVersion": "2.0.5",
+   "dataTimestamp": "2026-12-22T10:00:05"
+  },
+  "run_started_utc": "2026-12-22T14:03:56+00:00",
+  "run_finished_utc": "2026-12-22T14:12:08+00:00",
+  "complete": true,
+  "pages": 769,
+  "studies_with_results": 76818,
+  "total_reported_by_api": 76818,
+  "analysis_rows": 315132
+ },
+ "thresholds": {
+  "interval_far_p_below": 0.001,
+  "posted_p_at_least": 0.1,
+  "interval_near_p_above": 0.3,
+  "posted_p_at_most": 0.01
+ },
+ "studies_with_results": 76818,
+ "counts": {
+  "analyses_with_p_or_interval": 315132,
+  "comparable": 90386,
+  "limits_reversed": 1,
+  "negative_limit_registry_label": 60,
+  "negative_limit_typed_label": 37,
+  "negative_ratio_registry_label": 83,
+  "negative_ratio_typed_label": 65,
+  "p_above_one": 429,
+  "p_below_zero": 58,
+  "p_large_ci_far": 274,
+  "p_small_ci_near": 55,
+  "ratio_with_limits_registry_label": 30588,
+  "ratio_with_limits_typed_label": 20032,
+  "side_mismatch": 1521,
+  "spread_sd_posted_as_se": 41,
+  "spread_se_posted_as_sd": 220,
+  "t_test_fits_standard_error": 8,
+  "t_test_p_large_arms_far": 16,
+  "t_test_p_small_arms_near": 10,
+  "with_both_limits": 205010,
+  "with_readable_p": 260215
+ },
+ "p_versus_interval": {
+  "comparable_analyses": 90386,
+  "comparable_trials": 7442,
+  "agree_percent": 97.95,
+  "mild_disagreement": {
+   "flagged": 1521,
+   "of": 90386,
+   "percent": 1.68
+  },
+  "gross_disagreement": {
+   "flagged": 329,
+   "of": 90386,
+   "percent": 0.36,
+   "trials": 102
+  },
+  "gross_by_reason": {
+   "ratio posted under a difference label": {
+    "analyses": 125,
+    "trials": 34
+   },
+   "unexplained": {
+    "analyses": 110,
+    "trials": 33
+   },
+   "posterior probability in the p-value field": {
+    "analyses": 38,
+    "trials": 7
+   },
+   "rank test beside an interval from another method": {
+    "analyses": 21,
+    "trials": 9
+   },
+   "ratio posted under a log-ratio label": {
+    "analyses": 19,
+    "trials": 19
+   },
+   "bioequivalence test": {
+    "analyses": 12,
+    "trials": 1
+   },
+   "p-value covers more than these two groups": {
+    "analyses": 4,
+    "trials": 2
+   }
+  }
+ },
+ "impossible_values": {
+  "estimate_outside_interval": {
+   "analyses": 0,
+   "trials": 0
+  },
+  "limits_reversed": {
+   "analyses": 1,
+   "trials": 1
+  },
+  "p_above_one": {
+   "analyses": 429,
+   "trials": 29
+  },
+  "p_below_zero": {
+   "analyses": 58,
+   "trials": 32
+  },
+  "negative_ratio_registry_label": {
+   "analyses": 83,
+   "trials": 42
+  },
+  "negative_ratio_typed_label": {
+   "analyses": 65,
+   "trials": 14
+  },
+  "negative_limit_registry_label": {
+   "analyses": 60,
+   "trials": 31
+  },
+  "negative_limit_typed_label": {
+   "analyses": 37,
+   "trials": 23
+  }
+ },
+ "spread_label_check": {
+  "standard error": {
+   "outcomes_checked": 15260,
+   "trials": 2016,
+   "fits label": 15093,
+   "fits neither": 126,
+   "set aside: possible cluster design": 301,
+   "set aside: difference on another scale": 18,
+   "fits standard deviation instead": 41,
+   "set aside with a mismatch": 4
+  },
+  "standard deviation": {
+   "outcomes_checked": 5678,
+   "trials": 1076,
+   "set aside: possible cluster design": 154,
+   "fits label": 5300,
+   "set aside with a mismatch": 12,
+   "fits standard error instead": 220,
+   "fits neither": 158,
+   "set aside: difference on another scale": 50,
+   "set aside on another scale with a mismatch": 9
+  }
+ },
+ "spread_unequal_arm_test": {
+  "standard error": {
+   "fits label": {
+    "se": 2610,
+    "sd": 174
+   },
+   "fits neither": {
+    "sd": 21,
+    "se": 9
+   },
+   "fits standard deviation instead": {
+    "sd": 1,
+    "se": 1
+   }
+  },
+  "standard deviation": {
+   "fits label": {
+    "sd": 554,
+    "se": 67
+   },
+   "fits standard error instead": {
+    "se": 39,
+    "sd": 1
+   },
+   "fits neither": {
+    "se": 3,
+    "sd": 11
+   }
+  }
+ },
+ "spread_ratio_histogram": {
+  "standard error": {
+   "-2.0": 0,
+   "-1.9": 0,
+   "-1.8": 0,
+   "-1.7": 1,
+   "-1.6": 0,
+   "-1.5": 0,
+   "-1.4": 2,
+   "-1.3": 1,
+   "-1.2": 14,
+   "-1.1": 8,
+   "-1.0": 3,
+   "-0.9": 11,
+   "-0.8": 11,
+   "-0.7": 3,
+   "-0.6": 8,
+   "-0.5": 14,
+   "-0.4": 58,
+   "-0.3": 260,
+   "-0.2": 823,
+   "-0.1": 7632,
+   "0.0": 6287,
+   "0.1": 86,
+   "0.2": 5,
+   "0.3": 6,
+   "0.4": 2,
+   "0.5": 0,
+   "0.6": 2,
+   "0.7": 1,
+   "0.8": 3,
+   "0.9": 7,
+   "1.0": 4,
+   "1.1": 0,
+   "1.2": 0,
+   "1.3": 0,
+   "1.4": 0,
+   "1.5": 0,
+   "1.6": 0,
+   "1.7": 0,
+   "1.8": 0,
+   "1.9": 7,
+   "2.0": 0,
+   "2.1": 1,
+   "2.2": 0,
+   "2.3": 0,
+   "2.4": 0
+  },
+  "standard deviation": {
+   "-2.0": 16,
+   "-1.9": 3,
+   "-1.8": 4,
+   "-1.7": 4,
+   "-1.6": 0,
+   "-1.5": 3,
+   "-1.4": 2,
+   "-1.3": 1,
+   "-1.2": 1,
+   "-1.1": 3,
+   "-1.0": 2,
+   "-0.9": 4,
+   "-0.8": 8,
+   "-0.7": 6,
+   "-0.6": 12,
+   "-0.5": 9,
+   "-0.4": 33,
+   "-0.3": 83,
+   "-0.2": 553,
+   "-0.1": 2717,
+   "0.0": 1819,
+   "0.1": 96,
+   "0.2": 20,
+   "0.3": 21,
+   "0.4": 19,
+   "0.5": 4,
+   "0.6": 5,
+   "0.7": 13,
+   "0.8": 59,
+   "0.9": 60,
+   "1.0": 46,
+   "1.1": 25,
+   "1.2": 18,
+   "1.3": 2,
+   "1.4": 1,
+   "1.5": 0,
+   "1.6": 0,
+   "1.7": 3,
+   "1.8": 0,
+   "1.9": 1,
+   "2.0": 0,
+   "2.1": 0,
+   "2.2": 0,
+   "2.3": 1,
+   "2.4": 1
+  }
+ },
+ "spread_flag_trials": {
+  "spread_se_posted_as_sd": 73,
+  "spread_sd_posted_as_se": 19
+ },
+ "t_test_recomputed": {
+  "recomputed": 3542,
+  "matches posted p": 3065,
+  "matches neither": 469,
+  "set aside: possible cluster design": 118,
+  "matches only if the spread is a standard error": 8,
+  "trials_fitting_standard_error": 8,
+  "arms_far_apart_but_p_large": {
+   "analyses": 16,
+   "trials": 16
+  },
+  "arms_close_but_p_small": {
+   "analyses": 10,
+   "trials": 8
+  }
+ },
+ "breakdown": {
+  "sponsor": {
+   "FED": {
+    "comparable": 893,
+    "side_mismatch": 28
+   },
+   "INDIV": {
+    "comparable": 1
+   },
+   "INDUSTRY": {
+    "comparable": 76974,
+    "side_mismatch": 1058,
+    "unexplained": 88,
+    "explained": 165
+   },
+   "NETWORK": {
+    "comparable": 583,
+    "side_mismatch": 6
+   },
+   "NIH": {
+    "comparable": 984,
+    "side_mismatch": 30,
+    "explained": 12
+   },
+   "OTHER": {
+    "comparable": 10858,
+    "side_mismatch": 385,
+    "explained": 42,
+    "unexplained": 22
+   },
+   "OTHER_GOV": {
+    "comparable": 93,
+    "side_mismatch": 14
+   }
+  },
+  "outcome": {
+   "OTHER_PRE_SPECIFIED": {
+    "comparable": 2225,
+    "side_mismatch": 43,
+    "explained": 1,
+    "unexplained": 1
+   },
+   "POST_HOC": {
+    "comparable": 220,
+    "side_mismatch": 3
+   },
+   "PRIMARY": {
+    "comparable": 14340,
+    "unexplained": 20,
+    "side_mismatch": 297,
+    "explained": 37
+   },
+   "SECONDARY": {
+    "comparable": 73601,
+    "side_mismatch": 1178,
+    "unexplained": 89,
+    "explained": 181
+   }
+  },
+  "posted": {
+   "2008": {
+    "comparable": 6
+   },
+   "2009": {
+    "comparable": 483,
+    "side_mismatch": 2,
+    "explained": 4
+   },
+   "2010": {
+    "comparable": 1105,
+    "side_mismatch": 16,
+    "unexplained": 2,
+    "explained": 1
+   },
+   "2011": {
+    "comparable": 2715,
+    "side_mismatch": 34,
+    "explained": 4,
+    "unexplained": 1
+   },
+   "2012": {
+    "comparable": 3028,
+    "side_mismatch": 72
+   },
+   "2013": {
+    "comparable": 2948,
+    "side_mismatch": 42,
+    "explained": 4
+   },
+   "2014": {
+    "comparable": 4441,
+    "side_mismatch": 106,
+    "explained": 2,
+    "unexplained": 3
+   },
+   "2015": {
+    "comparable": 5379,
+    "explained": 18,
+    "side_mismatch": 68,
+    "unexplained": 5
+   },
+   "2016": {
+    "comparable": 4097,
+    "side_mismatch": 78,
+    "explained": 6
+   },
+   "2017": {
+    "comparable": 7049,
+    "side_mismatch": 119,
+    "unexplained": 5,
+    "explained": 48
+   },
+   "2018": {
+    "comparable": 6075,
+    "side_mismatch": 72,
+    "explained": 5,
+    "unexplained": 5
+   },
+   "2019": {
+    "comparable": 8019,
+    "side_mismatch": 104,
+    "explained": 22
+   },
+   "2020": {
+    "comparable": 7787,
+    "side_mismatch": 103,
+    "explained": 18,
+    "unexplained": 3
+   },
+   "2021": {
+    "comparable": 10752,
+    "side_mismatch": 157,
+    "explained": 8,
+    "unexplained": 3
+   },
+   "2022": {
+    "comparable": 4868,
+    "side_mismatch": 143,
+    "unexplained": 64,
+    "explained": 10
+   },
+   "2023": {
+    "comparable": 5427,
+    "side_mismatch": 118,
+    "unexplained": 12,
+    "explained": 4
+   },
+   "2024": {
+    "comparable": 4394,
+    "side_mismatch": 75,
+    "explained": 18,
+    "unexplained": 2
+   },
+   "2025": {
+    "comparable": 5067,
+    "unexplained": 3,
+    "side_mismatch": 107,
+    "explained": 22
+   },
+   "2026": {
+    "comparable": 6746,
+    "side_mismatch": 105,
+    "explained": 25,
+    "unexplained": 2
+   }
+  },
+  "family": {
+   "difference": {
+    "comparable": 67317,
+    "side_mismatch": 1090,
+    "unexplained": 95,
+    "explained": 160
+   },
+   "log ratio": {
+    "comparable": 187,
+    "side_mismatch": 38,
+    "explained": 20,
+    "unexplained": 1
+   },
+   "ratio": {
+    "comparable": 22882,
+    "side_mismatch": 393,
+    "unexplained": 14,
+    "explained": 39
+   }
+  },
+  "label": {
+   "registry standard type": {
+    "comparable": 47731,
+    "side_mismatch": 943,
+    "unexplained": 35,
+    "explained": 114
+   },
+   "sponsor-typed label": {
+    "comparable": 42655,
+    "side_mismatch": 578,
+    "unexplained": 75,
+    "explained": 105
+   }
+  }
+ },
+ "examples": {
+  "spread_se_posted_as_sd": [
+   {
+    "nct": "NCT01379664",
+    "outcome": "Total Intraoperative Opioid Consumption",
+    "estimate_type": "Mean Difference (Final Values)",
+    "estimate": "-0.69",
+    "ci_lower": "-4.7",
+    "ci_upper": "3.3",
+    "arms": [
+     {
+      "value": "32",
+      "spread": "1.3",
+      "n": "714"
+     },
+     {
+      "value": "33",
+      "spread": "1.6",
+      "n": "870"
+     }
+    ],
+    "note": "ratio 28.01"
+   },
+   {
+    "nct": "NCT03495102",
+    "outcome": "Change in Body Weight From Baseline",
+    "estimate_type": "Mean Difference (Net)",
+    "estimate": "-1.6",
+    "ci_lower": "-2.1",
+    "ci_upper": "-1.1",
+    "arms": [
+     {
+      "value": "-3.1",
+      "spread": "0.19",
+      "n": "522"
+     },
+     {
+      "value": "-4.7",
+      "spread": "0.19",
+      "n": "526"
+     }
+    ],
+    "note": "ratio 21.73"
+   },
+   {
+    "nct": "NCT02058147",
+    "outcome": "Mean Change in 7-point Self-monitored Plasma Glucose (SMPG) Profile From Baseline to Week 30",
+    "estimate_type": "LS Mean Difference",
+    "estimate": "-0.69",
+    "ci_lower": "-0.892",
+    "ci_upper": "-0.495",
+    "arms": [
+     {
+      "value": "-3.35",
+      "spread": "0.081",
+      "n": "421"
+     },
+     {
+      "value": "-2.66",
+      "spread": "0.084",
+      "n": "411"
+     }
+    ],
+    "note": "ratio 17.70"
+   },
+   {
+    "nct": "NCT00676143",
+    "outcome": "Change From Baseline in Disability Assessment for Dementia (DAD) Total Score at Week 78",
+    "estimate_type": "Mean Difference (Final Values)",
+    "estimate": "0.04",
+    "ci_lower": "-2.51",
+    "ci_upper": "2.60",
+    "arms": [
+     {
+      "value": "-14.94",
+      "spread": "1.00",
+      "n": "301"
+     },
+     {
+      "value": "-14.89",
+      "spread": "0.84",
+      "n": "411"
+     }
+    ],
+    "note": "ratio 18.36"
+   },
+   {
+    "nct": "NCT02187471",
+    "outcome": "Change From Baseline to Week 13 in Average Daily Sleep Interference Score (ADSIS) Among Participants Receiving DS-5565, Pregabalin, or Placebo",
+    "estimate_type": "Difference in least squares means",
+    "estimate": "-0.56",
+    "ci_lower": "-0.87",
+    "ci_upper": "-0.24",
+    "arms": [
+     {
+      "value": "-1.76",
+      "spread": "0.116",
+      "n": "324"
+     },
+     {
+      "value": "-2.31",
+      "spread": "0.117",
+      "n": "324"
+     }
+    ],
+    "note": "ratio 17.56"
+   },
+   {
+    "nct": "NCT02146430",
+    "outcome": "Change in Fibromyalgia Index Questionnaire (FIQ) Total Score From Baseline to Week 13 in Participants Receiving DS-5565, Pregabalin, or Placebo",
+    "estimate_type": "Mean Difference (Final Values)",
+    "estimate": "-1.28",
+    "ci_lower": "-4.40",
+    "ci_upper": "1.84",
+    "arms": [
+     {
+      "value": "-13.20",
+      "spread": "1.173",
+      "n": "318"
+     },
+     {
+      "value": "-14.48",
+      "spread": "1.191",
+      "n": "319"
+     }
+    ],
+    "note": "ratio 16.99"
+   },
+   {
+    "nct": "NCT02187159",
+    "outcome": "Change From Baseline to Week 13 in Fibromyalgia Index Questionnaire (FIQ) Total Score in Participants Receiving DS-5565, Pregabalin, or Placebo",
+    "estimate_type": "Mean Difference (Final Values)",
+    "estimate": "-7.67",
+    "ci_lower": "-10.71",
+    "ci_upper": "-4.44",
+    "arms": [
+     {
+      "value": "-13.88",
+      "spread": "1.20",
+      "n": "313"
+     },
+     {
+      "value": "-21.46",
+      "spread": "1.22",
+      "n": "312"
+     }
+    ],
+    "note": "ratio 16.52"
+   },
+   {
+    "nct": "NCT04657016",
+    "outcome": "Change From Baseline in Hemoglobin A1c (HbA1c)",
+    "estimate_type": "Mean Difference (Net)",
+    "estimate": "-0.47",
+    "ci_lower": "-0.53",
+    "ci_upper": "-0.42",
+    "arms": [
+     {
+      "value": "0.01",
+      "spread": "0.022",
+      "n": "275"
+     },
+     {
+      "value": "-0.46",
+      "spread": "0.020",
+      "n": "278"
+     }
+    ],
+    "note": "ratio 15.69"
+   }
+  ],
+  "negative_ratio_registry_label": [
+   {
+    "nct": "NCT03734237",
+    "outcome": "Number of Participants With Laboratory Confirmed Influenza",
+    "estimate_type": "Risk Ratio (RR)",
+    "estimate": "-14.36",
+    "ci_lower": "-57.59",
+    "ci_upper": "17.01",
+    "arms": [
+     {
+      "value": "69",
+      "spread": null,
+      "n": "5148"
+     },
+     {
+      "value": "79",
+      "spread": null,
+      "n": "5154"
+     }
+    ],
+    "note": null
+   },
+   {
+    "nct": "NCT01205776",
+    "outcome": "Number of Participants With All-cause Death, Protocol Defined MI or Protocol Defined Stroke",
+    "estimate_type": "Hazard Ratio (HR)",
+    "estimate": "-3.1",
+    "ci_lower": null,
+    "ci_upper": null,
+    "arms": [
+     {
+      "value": "46",
+      "spread": null,
+      "n": "948"
+     },
+     {
+      "value": "75",
+      "spread": null,
+      "n": "957"
+     }
+    ],
+    "note": null
+   },
+   {
+    "nct": "NCT00308737",
+    "outcome": "FEV1 Decrease of \u2265 15% From Baseline Value at Last Measurement for TI vs Usual Care",
+    "estimate_type": "Odds Ratio (OR)",
+    "estimate": "-2.4767",
+    "ci_lower": "-4.5578",
+    "ci_upper": "-0.3956",
+    "arms": [
+     {
+      "value": "42",
+      "spread": null,
+      "n": "730"
+     },
+     {
+      "value": "27",
+      "spread": null,
+      "n": "824"
+     }
+    ],
+    "note": null
+   },
+   {
+    "nct": "NCT03530098",
+    "outcome": "Paired Difference of Skeletal Age Estimate",
+    "estimate_type": "Odds Ratio (OR)",
+    "estimate": "-0.59",
+    "ci_lower": "-1.14",
+    "ci_upper": "-0.04",
+    "arms": [
+     {
+      "value": "5.95",
+      "spread": null,
+      "n": "739"
+     },
+     {
+      "value": "5.36",
+      "spread": null,
+      "n": "792"
+     }
+    ],
+    "note": null
+   },
+   {
+    "nct": "NCT03034915",
+    "outcome": "Change From Baseline in COPD Assessment Test (CAT)",
+    "estimate_type": "Odds Ratio (OR)",
+    "estimate": "-0.5",
+    "ci_lower": "-1.1",
+    "ci_upper": "0.1",
+    "arms": [
+     {
+      "value": "-3.4",
+      "spread": "0.22",
+      "n": "633"
+     },
+     {
+      "value": "-2.9",
+      "spread": "0.21",
+      "n": "669"
+     }
+    ],
+    "note": null
+   }
+  ]
+ },
+ "flagged_records": 1357
+}

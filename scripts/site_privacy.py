@@ -7,6 +7,8 @@ Owner's rule: do not publish staff contact details, including emails, phone numb
 or street addresses. Original documents remain outside the served site; citations
 link to the issuing source. Public-contract names are not contact details.
 This text gate does not inspect raster images. Standard library only."""
+import hashlib
+import json
 import re
 import sys
 from pathlib import Path
@@ -39,6 +41,14 @@ def scrub(text):
     return ADDRESS.sub(address, PHONE.sub(PHONE_OUT, text))
 
 
+def reviewed(root):
+    """Documents a person has checked, by exact SHA-256, so a changed file is flagged again."""
+    p = root / 'data/evidence/reviewed-documents.json'
+    listed = json.loads(p.read_text())['files'] if p.exists() else {}
+    return {f for f, h in listed.items()
+            if (root / f).is_file() and hashlib.sha256((root / f).read_bytes()).hexdigest() == h}
+
+
 def main(check=False):
     changed = []
     for f in sorted(DOCS.rglob('*')):
@@ -51,7 +61,9 @@ def main(check=False):
             if not check:
                 f.write_text(new)
     print(('would change' if check else 'changed'), len(changed), 'files', *changed, sep='\n  ' if changed else ' ')
-    binaries = [str(f.relative_to(DOCS)) for f in DOCS.rglob('*') if f.suffix.lower() in ('.pdf', '.docx')]
+    checked = reviewed(DOCS.parent)
+    binaries = [str(f.relative_to(DOCS)) for f in DOCS.rglob('*') if f.suffix.lower() in ('.pdf', '.docx')
+                and str(f.relative_to(DOCS.parent)) not in checked]
     if binaries:
         print('Unaudited downloadable documents:', *binaries, sep='\n  ')
     return 1 if binaries or (check and changed) else 0

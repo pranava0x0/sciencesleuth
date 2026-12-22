@@ -114,10 +114,10 @@ class FrozenResults(unittest.TestCase):
         h = (ROOT / 'docs/dc-heat-record.html').read_text()
         self.assertIn(f'<h2>{H.TITLE}</h2>', h)
         self.assertIn('<p class="category">Environment · Washington heat record</p>', h)
-        self.assertIn('<strong>New check.</strong>', h)
+        self.assertIn('<strong>Earlier work.</strong>', h)
         self.assertIn('<strong>What this does not show.</strong>', h)
         self.assertIn('reported, not confirmed', h)
-        self.assertLess(h.index('<figure>'), h.index('<strong>New check.</strong>'))
+        self.assertLess(h.index('<figure>'), h.index('<strong>Earlier work.</strong>'))
         r = self.d['results']['all']
         for k in H.MAIN:
             t = r[k]['all_years']
@@ -142,6 +142,21 @@ class FrozenResults(unittest.TestCase):
             for r in rows:
                 self.assertIn(f"{H.fmt(r['per_decade'])} ({H.rng(r['ci95_per_decade'])})", h, (k, r['method']))
         self.assertIn('chosen after seeing the result', h)
+
+    def test_night_warming_recomputed_independently(self):
+        w = self.d['night_warming_added_after_results']
+        s = {sid: self.load(sid) for sid in H.STATIONS}
+        years = [r['year'] for r in self.d['yearly']['all']]
+        gap = []
+        for y in years:
+            shared = [k for k in s[H.NATIONAL] if k[:4] == str(y) and '06' <= k[5:7] <= '08' and all(k in v for v in s.values())]
+            low = {sid: sum(v[k][1] for k in shared) / len(shared) for sid, v in s.items()}
+            gap.append(low[H.NATIONAL] - sum(low[r] for r in H.REFS) / 4)
+        self.assertAlmostEqual(w['mean_gap_F'], sum(gap) / len(gap), places=5)
+        self.assertAlmostEqual(w['gap']['per_decade_F'], 10 * H.theil_sen(years, gap), places=5)
+        n = w['national_nights75_per_year']
+        self.assertLess(n['1996-2025'], n['if_warmed_like_references'])
+        self.assertIn('did not warm measurably faster', (ROOT / 'docs/dc-heat-record.html').read_text())
 
     def test_rebuild_is_stable(self):
         files = [ROOT / p for p in ('docs/data/dc-heat-record.json', 'docs/dc-heat-record.html', 'docs/assets/dc-heat-record.svg', 'docs/assets/dc-heat-record-mobile.svg')]

@@ -56,7 +56,7 @@ jobs:
           result=0
           for test in scripts/test*.py; do
             case "$test" in
-              scripts/test_cases.py|scripts/test_kepler.py|scripts/test_roman.py)
+              scripts/test_cases.py|scripts/test_kepler.py|scripts/test_roman.py|scripts/test_gaia_koi_wobble.py)
                 echo "Not run here: $test requires the separate scientific Python environment."
                 continue
                 ;;

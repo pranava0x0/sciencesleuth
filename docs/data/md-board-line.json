@@ -773,6 +773,43 @@
   ],
   "near_records_with_withheld_name": 266
  },
+ "row_structure": {
+  "source": "https://opendata.maryland.gov/d/7syw-q4cy",
+  "retrieved": "2026-12-22",
+  "rule": "Agency-vendor name pairs with more than one row in a fiscal year, the rows they cover, and the distinct Fiscal Period and Date values.",
+  "queries": {
+   "repeated_pairs": "$select=agency_name,vendor_name,count(*) as n&$where=fiscal_year='YYYY'&$group=agency_name,vendor_name&$having=count(*)>1",
+   "placeholders": "$select=fiscal_period,date,count(*) as n&$where=fiscal_year='YYYY'&$group=fiscal_period,date"
+  },
+  "repeated_pairs": {
+   "2019": {
+    "pairs": 84,
+    "rows": 169,
+    "all_rows": 20067
+   },
+   "2025": {
+    "pairs": 72,
+    "rows": 147,
+    "all_rows": 23221
+   }
+  },
+  "placeholders": {
+   "2025": [
+    {
+     "fiscal_period": "1",
+     "date": "2025-01-01",
+     "rows": 23221
+    }
+   ],
+   "2026": [
+    {
+     "fiscal_period": "1",
+     "date": "2026-01-01",
+     "rows": 23166
+    }
+   ]
+  }
+ },
  "repeat_pairs": {
   "pairs_two_or_more_years": 113,
   "pairs_three_or_more_years": 11,
