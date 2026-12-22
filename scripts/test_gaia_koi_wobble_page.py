@@ -19,21 +19,28 @@ class WobblePage(unittest.TestCase):
 
     def test_every_pass_gaia_does_not_list_has_a_stated_reading(self):
         unlisted = sorted(t['name'] for t in self.d['targets'] if t['detected'] and not t['gaia_lists_motion'])
-        self.assertEqual(unlisted, ['K00422.01', 'K01375.01', 'K03811.01', 'K05805.01'])
-        for words in ('Lead. Gaia lists no orbit', 'Weak. Scrambled periods', 'Known eclipsing pair', 'Not reliable'):
+        self.assertEqual(unlisted, ['K00422.01', 'K01375.01', 'K03811.01'])
+        for words in ('Lead. Gaia lists no orbit', 'Known eclipsing pair', 'Not reliable'):
             self.assertIn(words, self.html)
 
     def test_control_separates_the_lead_from_the_weak_case(self):
         c, t = self.d['control'], self.t
         self.assertGreater(t['K00422.01']['fit']['S'], c['strongest_circular_S'])
         self.assertLess(t['K05805.01']['fit']['S'], c['strongest_circular_S'])
-        self.assertIn(f"In {c['runs_with_any_pass']} of the {c['runs']} runs", self.html)
+        self.assertFalse(t['K05805.01']['detected'])
+        self.assertIn('K05805.01 does not pass', self.html)
+        self.assertEqual(c['total_passes'], 0)
+        self.assertIn(f"No star passed in any of the {c['runs']} runs", self.html)
+
+    def test_page_says_whether_gaia_table_lookups_failed(self):
+        self.assertIsNone(self.d['gaia_tables_failed'])
+        self.assertIn('does not record whether any request', self.html)
 
     def test_headline_numbers_match_results(self):
         a = self.t['K00422.01']
         self.assertIn(f"{round(a['fit']['amp_mas'] * 1000)} ± {round(a['fit']['sigma_mas'] * 1000)} microarcseconds", self.html)
         self.assertIn(f"{a['mass_fit_mjup']:.0f} ± {a['detail']['mass_error_mjup']:.0f} Jupiter masses", self.html)
-        self.assertLess(a['fit']['p_chi2'], 0.01 / self.d['n_tested'])
+        self.assertLess(a['fit']['p_value'], 0.01 / (2 * self.d['n_tested']))
 
     def test_known_companions_recovered(self):
         for name in ('K02677.01', 'K05833.01', 'K05850.01'):

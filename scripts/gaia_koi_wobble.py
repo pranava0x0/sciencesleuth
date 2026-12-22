@@ -33,6 +33,7 @@ GAIA0 = 2455197.5            # Gaia epoch times are days since J2010.0 (TCB)
 REF_DAY = (2017.5 - 2010.0) * 365.25
 MJUP = 9.5463e-4             # Jupiter mass in solar masses
 ALPHA_FAMILY = 0.01          # chance of any false alarm in the whole sample that we accept
+N_TESTS = 2                  # fits per candidate (transit-timed and free-timing) that share that allowance
 MIN_TRANSITS = 30
 WRONG_DRAWS = 2000           # random wrong periods and phases tried on each star
 ORBIT_TABLES = {'nss_two_body_orbit', 'nss_acceleration_astro', 'nss_non_linear_spectro', 'gaia_exoplanet_candidates'}
@@ -81,8 +82,10 @@ def jitter_for(X, y, formal):
 
 
 def fit(pts, period, t0_day, free_phase=False):
-    """Fit one ephemeris to one star. Returns the orbit terms, their covariance and the statistic S,
-    which follows chi-squared with k degrees of freedom when there is no orbit (k = 2, or 4 with a free phase)."""
+    """Fit one ephemeris to one star. Returns the orbit terms, their covariance, the statistic S and its
+    probability under no orbit. Because the noise level is set from the same residuals, S / k is compared
+    with an F distribution with k and n - p degrees of freedom (k = 2, or 4 with a free phase), which has
+    heavier tails than chi-squared when a star has few visits."""
     y, formal = pts[:, 4], pts[:, 5]
     X = design(pts, period, t0_day, free_phase)
     jit = jitter_for(X, y, formal)
@@ -90,12 +93,13 @@ def fit(pts, period, t0_day, free_phase=False):
     k = 4 if free_phase else 2
     orb, oc = beta[5:], cov[5:, 5:]
     S = float(orb @ np.linalg.solve(oc, orb))
+    p_value = float(stats.f.sf(S / k, k, len(y) - X.shape[1]))
     if free_phase:
         amp = float(math.sqrt((orb[0] ** 2 + orb[1] ** 2 + orb[2] ** 2 + orb[3] ** 2)))
     else:
         amp = float(math.hypot(orb[0], orb[1]))
     sigma = float(math.sqrt(np.trace(oc) / k))
-    return dict(orbit=[float(v) for v in orb], amp_mas=amp, sigma_mas=sigma, S=S, k=k, jitter_mas=jit,
+    return dict(orbit=[float(v) for v in orb], amp_mas=amp, sigma_mas=sigma, S=S, k=k, p_value=p_value, jitter_mas=jit,
                 parallax_mas=float(beta[2]), n=len(y), chi2=chi2)
 
 
@@ -226,23 +230,25 @@ def companion_mass(alpha_mas, parallax_mas, period_days, star_mass):
 
 def control(stars, tested, n, runs=200):
     """How often the detection rule fires when quiet stars are given other candidates' periods and random timing.
+    Also records the strongest transit-timed score and the smallest probability seen in any scrambled fit.
     Quiet stars are those that do not pass at their own period and that Gaia does not list as moving."""
     quiet = [t for t in tested if not t['detected'] and not t['gaia_lists_motion']]
     periods = np.array([t['period'] for t in tested])
     rng = np.random.default_rng(20261222)
-    fires, strongest, by_star = [], 0.0, {}
+    threshold = ALPHA_FAMILY / (N_TESTS * n)
+    fires, strongest, smallest_p, by_star = [], 0.0, 1.0, {}
     for _ in range(runs):
         k = 0
         for t in quiet:
             pts, P, t0 = stars[t['source_id']], float(rng.choice(periods)), float(rng.uniform(0, 2000))
             f2, f4 = fit(pts, P, t0), fit(pts, P, t0, free_phase=True)
-            if stats.chi2.sf(f2['S'], 2) < ALPHA_FAMILY / n or stats.chi2.sf(f4['S'], 4) < ALPHA_FAMILY / n:
+            strongest, smallest_p = max(strongest, f2['S']), min(smallest_p, f2['p_value'], f4['p_value'])
+            if f2['p_value'] < threshold or f4['p_value'] < threshold:
                 k += 1
                 by_star[t['name']] = by_star.get(t['name'], 0) + 1
-                strongest = max(strongest, f2['S'])
         fires.append(k)
     return dict(runs=runs, quiet_stars=len(quiet), runs_with_any_pass=int(np.sum(np.array(fires) > 0)), total_passes=int(np.sum(fires)),
-                passes_by_star=by_star, strongest_circular_S=strongest)
+                passes_by_star=by_star, strongest_circular_S=strongest, smallest_p=smallest_p)
 
 
 def to_float(x):
@@ -278,11 +284,11 @@ def run(src):
                 null.append(fit(pts, t['period'], t['t0_day'])['S'])
     null = np.sort(np.array(null))
     n = len(tested)
+    threshold = ALPHA_FAMILY / (N_TESTS * n)
+    failed = src.get('gaia_tables_failed')
     for t in tested:
         f, g = t['fit'], src['stars'][t['source_id']]['gaia']
-        f['p_chi2'] = float(stats.chi2.sf(f['S'], 2))
         f['wrong_ephemeris_fraction'] = wrong_ephemeris_fraction(stars[t['source_id']], f, t['source_id'])
-        t['free_phase']['p_chi2'] = float(stats.chi2.sf(t['free_phase']['S'], 4))
         X = design(stars[t['source_id']], t['period'], t['t0_day'])
         cov2 = wls(X, stars[t['source_id']][:, 4], np.hypot(stars[t['source_id']][:, 5], f['jitter_mas']))[1][5:, 5:]
         f['amp95_mas'] = amplitude_limit(f['amp_mas'], cov2)
@@ -297,10 +303,12 @@ def run(src):
         t['mass95_mjup'] = m95 / MJUP if m95 else None
         t['mass_fit_mjup'] = mfit / MJUP if mfit else None
         t['gaia_tables'] = sorted(k.split('.')[-1] for k, rows in src.get('gaia_table_rows', {}).items() if any(r.get('source_id') == t['source_id'] for r in rows))
-        t['detected_circular'] = bool(f['p_chi2'] < ALPHA_FAMILY / n)
-        t['detected_free_phase'] = bool(t['free_phase']['p_chi2'] < ALPHA_FAMILY / n)
+        t['detected_circular'] = bool(f['p_value'] < threshold)
+        t['detected_free_phase'] = bool(t['free_phase']['p_value'] < threshold)
         t['detected'] = t['detected_circular'] or t['detected_free_phase']
         t['gaia_lists_motion'] = bool(set(t['gaia_tables']) & ORBIT_TABLES)
+        # A failed lookup is not an absence: say which orbit tables could not be checked for this run.
+        t['gaia_tables_unchecked'] = sorted(ORBIT_TABLES & {str(x).split(':')[0].split('.')[-1] for x in failed or []})
 
     for t in tested:
         if t['detected']:
@@ -309,10 +317,10 @@ def run(src):
     out = dict(title='Does Gaia DR4 see the wobble of stars with long-period Kepler giant-planet candidates?',
                retrieved=src.get('retrieved'), release=src.get('release'), sources=src.get('sources'), selection=src.get('selection'),
                n_candidates=len(targets), n_tested=n, n_untested=len(targets) - n,
-               detection_rule=f'chi-squared p below {ALPHA_FAMILY}/{n} in the transit-timed fit or the free-timing fit', control=control(stars, tested, n),
+               detection_rule=f'F-test p below {ALPHA_FAMILY}/({N_TESTS} x {n}) in the transit-timed fit or the free-timing fit', p_threshold=threshold, control=control(stars, tested, n),
                null=dict(n=len(null), quantiles={str(q): float(np.quantile(null, q)) for q in (0.5, 0.9, 0.99, 0.999)} if len(null) else {},
                          chi2_quantiles={str(q): float(stats.chi2.ppf(q, 2)) for q in (0.5, 0.9, 0.99, 0.999)}),
-               gaia_tables_checked=src.get('gaia_tables_checked', []),
+               gaia_tables_checked=src.get('gaia_tables_checked', []), gaia_tables_failed=failed,
                gaia_table_hits={t: sorted({r.get('source_id') for r in rows}) for t, rows in src.get('gaia_table_rows', {}).items()},
                targets=targets)
     if BOYAJIAN_ID in stars:
@@ -323,7 +331,7 @@ def run(src):
             f = fit(pts, P, t0)
             cov2 = wls(design(pts, P, t0), pts[:, 4], np.hypot(pts[:, 5], f['jitter_mas']))[1][5:, 5:]
             a95 = amplitude_limit(f['amp_mas'], cov2)
-            b.append(dict(period=P, amp_mas=f['amp_mas'], sigma_mas=f['sigma_mas'], S=f['S'], p_chi2=float(stats.chi2.sf(f['S'], 2)), amp95_mas=a95,
+            b.append(dict(period=P, amp_mas=f['amp_mas'], sigma_mas=f['sigma_mas'], S=f['S'], p_value=f['p_value'], amp95_mas=a95,
                           mass95_mjup=companion_mass(a95, f['parallax_mas'], P, BOYAJIAN['mass']) / MJUP, jitter_mas=f['jitter_mas'], n=f['n']))
         out['boyajian'] = dict(star_mass=BOYAJIAN['mass'], published_limit_mjup=BOYAJIAN['published_limit_mjup'], fits=b)
     return out

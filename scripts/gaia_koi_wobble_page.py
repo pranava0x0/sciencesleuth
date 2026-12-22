@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 DATA = DOCS / 'data/gaia-koi-wobble.json'
+RECHECK = ROOT / 'data/evidence/gaia-koi-wobble/table_recheck.json'
 LEADS = ('K00422.01',)
 REPO = 'https://github.com/pranava0x0/sciencesleuth/blob/main/'
 PRIOR_KOI = 'https://github.com/colinake/kepler-gaia-dr4'
@@ -65,7 +66,6 @@ def chart(t, wide):
 
 READINGS = {
     'K00422.01': 'Lead. Gaia lists no orbit and no mass is published.',
-    'K05805.01': 'Weak. Scrambled periods give passes this strong on other stars.',
     'K03811.01': 'Known eclipsing pair of stars (two sets of spectral lines, 2016). Gaia lists no orbit; the fit finds it unaided.',
     'K01375.01': 'Not reliable: Gaia resolves a second star within 2″, and such pairs give false passes.',
     'K01096.01': 'Gaia lists a longer orbit (about 1,830 days); the shift mostly follows that, not the transit period.',
@@ -88,9 +88,23 @@ def page(d):
     below13 = [t for t in quiet if t['mass95_mjup'] and t['mass95_mjup'] < 13]
     below80 = sum(1 for m in limits if m < 80)
     a, b, k = T['K00422.01'], T['K05805.01'], T['K03811.01']
-    da, db, dk = a['detail'], b['detail'], k['detail']
+    da, dk = a['detail'], k['detail']
     n, c = d['n_tested'], d['control']
-    thr = 0.01 / n
+    thr = 0.01 / (2 * n)
+    words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
+    n_det, n_listed = words[len(det)], words[sum(1 for t in det if t['gaia_lists_motion'])]
+    failed = d.get('gaia_tables_failed')
+    if failed is None:
+        r = json.loads(RECHECK.read_text())
+        table_note = ('The saved copy of the 22 December download does not record whether any request to Gaia’s orbit tables failed, so a missed row '
+                      f"cannot be excluded from that file alone. We therefore asked Gaia again for the {len(r['candidates'])} passing stars it does not list "
+                      f"({e(', '.join(r['candidates']))}) in the {len(r['tables'])} tables used here. Every request succeeded and returned no rows, and the same "
+                      f'query returned a known orbit for a listed star (<a href="{REPO}data/evidence/gaia-koi-wobble/table_recheck.json">record</a>). '
+                      'The other candidates were not asked again.')
+    elif failed:
+        table_note = 'Requests to these Gaia tables failed, so “not listed by Gaia” is unverified for them: ' + e('; '.join(failed)) + '.'
+    else:
+        table_note = 'Every request to Gaia’s orbit tables succeeded.'
 
     def mass(t):
         return f"{t['mass_fit_mjup']:.0f} ± {t['detail']['mass_error_mjup']:.0f}" if t.get('mass_fit_mjup') else 'no reliable distance'
@@ -110,7 +124,11 @@ def page(d):
     by = d['boyajian']['fits']
     by5 = [f for f in by if f['period'] > 1000]
     by776 = next(f for f in by if f['period'] < 1000)
-    falsers = ', '.join(sorted(c['passes_by_star']))
+    if c['total_passes']:
+        control_text = (f"In {c['runs_with_any_pass']} of the {c['runs']} runs at least one star passed ({c['total_passes']} passes in all, "
+                        f"from {e(', '.join(sorted(c['passes_by_star'])))}).")
+    else:
+        control_text = f"No star passed in any of the {c['runs']} runs ({c['runs'] * c['quiet_stars']:,} scrambled star-and-period pairs, two fits each)."
     desc = (f"Gaia DR4 position measurements show the star of Kepler candidate K00422.01 shifting in step with its 809-day transits, as a small star "
             f"of about {a['mass_fit_mjup'] / 1047.6:.2f} solar masses would make it. Unconfirmed; spectra would settle it.")
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(d['page_title'])} — Science Sleuth</title><meta name="description" content="{e(desc)}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case table{{display:block;overflow-x:auto}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case"><p class="category">Space · Planet candidates</p>
@@ -121,9 +139,9 @@ def page(d):
 <h3>How the test works, and who did what first</h3>
 <p>Gaia’s fourth data release (<a href="{GAIA}">DR4</a>, 2 December 2026) includes orbits for stars whose wobble Gaia detected without outside help. By mid-December <a href="{PRIOR_KOI}">an independent project</a> had matched every Kepler candidate against those orbits and reported that K02677.01 and K05833.01 are small stars, with K05850.01 unresolved. That result is theirs.</p>
 <p>This check looks for wobbles Gaia’s own search did not list. DR4 also publishes the individual position measurements. For a transiting candidate the period and the time of crossing are already known and the orbit is seen edge-on, so little is left to fit. We ran two fits on {n} candidates: one that assumes a circular orbit timed by the transit (two unknowns), and one that keeps the period but leaves the timing free (four unknowns), which also catches stretched orbits. The sample is every candidate in NASA’s <a href="{KOI_TABLE}">Kepler table</a> with a period of {d['selection']['period_days'][0]:.0f} to {d['selection']['period_days'][1]:.0f} days and a radius of at least {d['selection']['radius_min_earth']:.0f} Earth radii, plus K05850.01, which is smaller.</p>
-<h3>Ten stars pass; one is a new lead</h3>
+<h3>{n_det.capitalize()} stars pass; one is a new lead</h3>
 <div class="tw"><table><thead><tr><th>Candidate</th><th>Transit period (days)</th><th>Fit that passes</th><th>Best period with period left free (range)</th><th>Wobble size (microarcseconds)</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p>A star passes if the chance of so large a shift from noise alone is below 1 in {round(1 / thr):,} in either fit (0.01 divided by the {n} candidates). Six of the ten are in Gaia’s own orbit or acceleration tables, including all three from the earlier project.</p>
+<p>A star passes if the chance of so large a shift from noise alone is below 1 in {round(1 / thr):,} in either fit (0.01 shared across the {n} candidates and the two fits). {n_listed.capitalize()} of the {n_det} are in Gaia’s own orbit or acceleration tables, including all three from the earlier project.</p>
 <p>K03811.01 is a useful test of the method. Gaia lists no orbit for it, yet the free-timing fit finds a wobble whose best period is {dk['best_scan_period']:.0f} days against Kepler’s {k['period']:.1f}, along a straight line as an edge-on orbit requires. It is not a discovery: <a href="{SOPHIE}">spectra published in 2016</a> showed two sets of lines and classed it as a pair of eclipsing stars. NASA’s table still lists it as a candidate.</p>
 <h3>Why K00422.01 holds up</h3>
 <ul><li><strong>Timing.</strong> With the timing left free, the fit puts {uas(abs(da['free_phase_terms'][1]))} microarcseconds in the part tied to the transit and {uas(abs(da['free_phase_terms'][2]))} and {uas(abs(da['free_phase_terms'][3]))} (each ± {uas(da['free_phase_errors'][2])}) in the part that should be empty for a circular, edge-on orbit.</li>
@@ -133,8 +151,8 @@ def page(d):
 <li><strong>Size.</strong> Kepler’s 1.6% dip implies a body of {a['radius_earth']:.1f} Earth radii, or 0.13 of the Sun’s radius. A star of 0.12 solar masses is about that wide.</li>
 <li><strong>Scrambled periods.</strong> See the next section: no scrambled fit on a quiet star scored as high as this one.</li></ul>
 <h3>How often the rule fires by accident</h3>
-<p>We changed the detection rule after the first run (details below), so we tested the final rule on stars that should show nothing. The {c['quiet_stars']} stars that do not pass and are not in Gaia’s motion tables were each given another candidate’s period and a random timing, {c['runs']} times over. In {c['runs_with_any_pass']} of the {c['runs']} runs at least one star passed ({c['total_passes']} passes in all). Every pass came from three stars ({e(falsers)}), which appear to have real motions of their own. The strongest scrambled pass scored {c['strongest_circular_S']:.1f} on the transit-timed fit.</p>
-<p>K00422.01 scores {a['fit']['S']:.1f}, above every scrambled pass. <strong>K05805.01 scores {b['fit']['S']:.1f}, inside the range of the scrambled passes, so it is weak evidence</strong>: a shift of {uas(b['fit']['amp_mas'])} ± {uas(b['fit']['sigma_mas'])} microarcseconds at its {b['period']:.0f}-day period, from three shallow transits. We list it only as something to check.</p>
+<p>We changed the detection rule after the first run (details below), so we tested the final rule on stars that should show nothing. The {c['quiet_stars']} stars that do not pass and are not in Gaia’s motion tables were each given another candidate’s period and a random timing, {c['runs']} times over. {control_text} The strongest scrambled fit scored {c['strongest_circular_S']:.1f} on the transit-timed fit.</p>
+<p>K00422.01 scores {a['fit']['S']:.1f}, above every scrambled fit. <strong>K05805.01 does not pass.</strong> It scores {b['fit']['S']:.1f}, inside the range of the scrambled fits: a shift of {uas(b['fit']['amp_mas'])} ± {uas(b['fit']['sigma_mas'])} microarcseconds at its {b['period']:.0f}-day period, with a chance value of 1 in {round(1 / b['fit']['p_value']):,}. An earlier version of this page counted it as a weak pass; the corrected test below removes it.</p>
 <h3>What would test this</h3>
 <p>A companion this heavy makes K00422.01’s star move toward and away from us by about {da['rv_semi_amplitude_kms']:.1f} kilometres per second over the orbit. A planet as heavy as Jupiter would move it by less than a hundredth of that. The star is near magnitude 14.7, within reach of many spectrographs. Radial-velocity surveys have already shown that <a href="{SANTERNE}">about half of Kepler’s giant candidates with periods under 400 days</a> are stars or other false positives; K00422.01 lies beyond that survey’s period range.</p>
 <h3>The other {len(quiet)} candidates</h3>
@@ -143,7 +161,8 @@ def page(d):
 <h3>Check against a published result: Boyajian’s star</h3>
 <p>A <a href="{TABBY_PAPER}">2026 paper</a> proposed a companion of about 9 Jupiter masses around Boyajian’s star from one transit and a set of velocities. On 7 December <a href="{PRIOR_TABBY}">a pre-registered test</a> of Gaia DR4 found no wobble and set limits of {d['boyajian']['published_limit_mjup'][0]} to {d['boyajian']['published_limit_mjup'][1]} Jupiter masses. Our code, run on the same star, also finds no wobble, with limits of {min(f['mass95_mjup'] for f in by5):.1f} to {max(f['mass95_mjup'] for f in by5):.1f} at the same five periods. Ours are higher because we use a more cautious definition of the limit. At the {by776['period']:.0f}-day period <a href="https://arxiv.org/abs/2609.02726">proposed separately</a>, which that test did not cover, our limit is {by776['mass95_mjup']:.1f}.</p>
 <details><summary>Method, limits and sources</summary><ul>
-<li><strong>The detection rule changed twice after the first run.</strong> The plan was to judge each transit-timed fit against fits of every star with the other candidates’ periods, with the free-timing fit as a secondary check. Real binaries fit many wrong periods, which stretched that comparison (its top 0.1% reaches {d['null']['quantiles']['0.999']:.0f} where noise alone gives {d['null']['chi2_quantiles']['0.999']:.1f}), so we switched to the chance value from the fit itself. After K03811.01 turned up in the scrambled-period test, we let the free-timing fit count as a pass too. The sample and both models were fixed before any data were read.</li>
+<li><strong>The detection rule changed three times after the first run.</strong> The plan was to judge each transit-timed fit against fits of every star with the other candidates’ periods, with the free-timing fit as a secondary check. Real binaries fit many wrong periods, which stretched that comparison (its top 0.1% reaches {d['null']['quantiles']['0.999']:.0f} where noise alone gives {d['null']['chi2_quantiles']['0.999']:.1f}), so we switched to the chance value from the fit itself. After K03811.01 turned up in the scrambled-period test, we let the free-timing fit count as a pass too. Last, an automated code review of this work pointed out two errors in the chance value, and we corrected both: the noise level is estimated from the same measurements, so the score is now judged against an F distribution (which allows for that) and not chi-squared, and the 0.01 allowance is now shared across both fits. K00422.01’s chance value rose from about 1 in 34 million to 1 in {round(1 / a['fit']['p_value']):,}, still well past the line. K05805.01, which had passed narrowly, no longer does. The sample and both models were fixed before any data were read.</li>
+<li>{table_note}</li>
 <li>For K00422.01 a stretched orbit tied to the transit fits slightly better than a circular one (misfit {da['chi2']['eccentric_at_transit']:.0f} against {da['chi2']['circular_at_transit']:.0f}, with {da['chi2']['no_orbit']:.0f} for no orbit, over {da['chi2']['n']} visits). The data cannot tell the two apart, and the mass would differ for a stretched orbit.</li>
 <li>Masses assume the companion gives off no light. For K03811.01, whose companion is known to shine, that assumption fails and no mass is quoted.</li>
 <li>Star masses come from the Kepler table. For K00422.01’s star it gives {a['star_mass']} solar masses; if the star is heavier, the companion is heavier in proportion to the star’s mass to the power two-thirds.</li>

@@ -29,6 +29,24 @@ class Wobble(unittest.TestCase):
         # 5% of null fits should exceed the chi-squared 95% point (5.99); allow sampling noise.
         self.assertTrue(0.03 < np.mean(np.array(S) > 5.99) < 0.075, np.mean(np.array(S) > 5.99))
 
+    def test_p_value_is_calibrated_with_few_visits(self):
+        # The noise level comes from the same residuals, so at 30 visits chi-squared understates the false-alarm rate.
+        rng = np.random.default_rng(7)
+        p = np.array([w.fit(simulate(rng, n=30, noise=0.2), 900.0, 3500.0)['p_value'] for _ in range(4000)])
+        self.assertTrue(0.006 < np.mean(p < 0.01) < 0.015, np.mean(p < 0.01))
+        self.assertTrue(0.04 < np.mean(p < 0.05) < 0.06, np.mean(p < 0.05))
+
+    def test_failed_table_lookup_is_not_reported_as_absence(self):
+        rng = np.random.default_rng(8)
+        star = dict(gaia=dict(parallax='1.5', parallax_error='0.02'), points=simulate(rng).tolist())
+        target = dict(kepoi_name='K00001.01', koi_disposition='CANDIDATE', source_id='1', koi_period='700', koi_time0bk='500', koi_prad='11')
+        src = dict(stars={'1': star}, targets=[target], gaia_tables_failed=['gaiadr4.nss_two_body_orbit: failed after 6 tries'])
+        out = w.run(src)
+        self.assertEqual(out['gaia_tables_failed'], src['gaia_tables_failed'])
+        self.assertEqual(out['targets'][0]['gaia_tables_unchecked'], ['nss_two_body_orbit'])
+        del src['gaia_tables_failed']
+        self.assertIsNone(w.run(src)['gaia_tables_failed'])
+
     def test_recovers_injected_amplitude_and_parallax(self):
         rng = np.random.default_rng(2)
         f = w.fit(simulate(rng, amp=0.2, noise=0.03), 900.0, 3500.0)
