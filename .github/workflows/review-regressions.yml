@@ -19,6 +19,34 @@ jobs:
           git remote add origin "https://github.com/${REPOSITORY}.git"
           git fetch --depth=1 origin "$EVENT_SHA"
           git checkout --detach FETCH_HEAD
+      - name: Build school and supplier follow-up worksheets
+        run: |
+          python3 scripts/dc_methods_page.py
+          python3 scripts/dc_detectors_page.py
+          python3 scripts/site_index.py
+          python3 scripts/site_privacy.py
+          python3 scripts/dc_school_reconciliation.py
+          python3 scripts/dc_spending_followup_page.py
+          python3 - <<'PY'
+          import contextlib, hashlib, io, sys
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import dc_spending_followup_page as page
+          files = [Path('docs/dc-school-laptops.html'), Path('docs/dc-fraud-methods.html')]
+          before = [hashlib.sha256(p.read_bytes()).hexdigest() for p in files]
+          with contextlib.redirect_stdout(io.StringIO()):
+              page.main()
+          assert before == [hashlib.sha256(p.read_bytes()).hexdigest() for p in files], 'Follow-up build is not idempotent'
+          PY
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for filename in ['docs/dc-detectors.html','docs/index.html','docs/navigation.js']:
+              text=Path(filename).read_text()
+              for offset in range(0,len(text),10000):
+                  print('GENERATED_CHUNK '+json.dumps(dict(path=filename,offset=offset,text=text[offset:offset+10000])))
+          PY
+          git diff --exit-code -- docs/data/dc-school-reconciliation.json docs/dc-school-laptops.html docs/dc-fraud-methods.html docs/dc-detectors.html docs/index.html docs/navigation.js
       - name: Run offline failure-path regressions
         run: python3 scripts/test_review_regressions.py -v
       - name: Run all standard-library test scripts

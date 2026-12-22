@@ -10,9 +10,30 @@ class Directory(unittest.TestCase):
         text = (si.DOCS / 'index.html').read_text()
         self.assertEqual(si.apply(text), text)
 
+    def test_check_rejects_stale_runtime_menu_without_writing(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from unittest.mock import patch
+        with TemporaryDirectory() as folder:
+            docs = Path(folder)
+            (docs / 'index.html').write_text(si.START + si.block() + si.END)
+            (docs / 'navigation.js').write_text('// menu:start\nconst subjectNavigation = "stale";\n// menu:end')
+            with patch.object(si, 'DOCS', docs):
+                self.assertFalse(si.main(check=True))
+                self.assertIn('"stale"', (docs / 'navigation.js').read_text())
+                self.assertTrue(si.main())
+                first = [(docs / p).read_bytes() for p in ('index.html', 'navigation.js')]
+                self.assertTrue(si.main())
+                self.assertEqual(first, [(docs / p).read_bytes() for p in ('index.html', 'navigation.js')])
+                self.assertTrue(si.main(check=True))
+
     def test_every_page_is_one_click_from_home(self):
         linked = set(re.findall(r'href="([^"#?]+\.html)"', si.block()))
         self.assertEqual(linked, {p.name for p in si.pages()})
+
+    def test_paused_ppp_is_available_from_backlog_not_active_menu(self):
+        self.assertNotIn('href="ppp.html"', si.block())
+        self.assertIn('href="ppp.html"', (si.DOCS / 'ideas.html').read_text())
 
     def test_each_page_is_listed_once_with_a_title(self):
         names = re.findall(r'<li><a href="([^"]+)">([^<]+)</a>', si.block())

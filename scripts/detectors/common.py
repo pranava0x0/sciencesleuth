@@ -23,6 +23,7 @@ PO_ID = 'OBJECT_ID'    # the order layer's id field; the card layer's is OBJECTI
 # $10,000. In the layer, charges above $5,000 outside DCPS rise from December 2025 (5 in October, 10 in
 # November, 41 in December; data/evidence/dc-card-limits/limit-shift-months.json). The OCP FY2027 plan and the
 # FY2025 performance report still describe the limit as under $5,000, so the date is not confirmed in a policy text.
+# Attachment 18 (LIMS 150FE589-4E5E-4EB6-9B52-6764F4F6742B, PDF p. 252), read 2026-12-21: "went into effect 10/29/2025".
 LIMIT_CHANGE = '2025-10-29'
 MAX_GROUPS = 1000    # the layers return at most this many rows per request, grouped results included
 

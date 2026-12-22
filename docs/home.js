@@ -1,28 +1,37 @@
 'use strict';
-const categoryButtons = [...document.querySelectorAll('.category-filters button')];
-const caseCards = [...document.querySelectorAll('#cases > article')];
+const categoryLinks = [...document.querySelectorAll('.site-menu a[data-category]')];
+const highlightCards = [...document.querySelectorAll('#cases > article')];
+const otherCards = [...document.querySelectorAll('#other-investigations article')];
+const other = document.getElementById('other-investigations');
 function chooseCategory(category, updateAddress = false) {
-  if (!categoryButtons.some(button => button.dataset.category === category)) category = 'all';
-  categoryButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === category)));
-  caseCards.forEach(card => { card.hidden = category !== 'all' && card.dataset.category !== category; });
+  if (!categoryLinks.some(link => link.dataset.category === category)) category = 'all';
+  categoryLinks.forEach(link => {
+    if (link.dataset.category === category) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+  document.querySelectorAll('.subject-menu').forEach(menu => {
+    if (menu.dataset.subject === category) menu.setAttribute('aria-current', 'true');
+    else menu.removeAttribute('aria-current');
+  });
+  [...highlightCards, ...otherCards].forEach(card => {card.hidden = category !== 'all' && card.dataset.category !== category;});
+  const count = highlightCards.filter(card => !card.hidden).length;
+  const otherCount = otherCards.filter(card => !card.hidden).length;
+  document.getElementById('empty-highlights').hidden = count !== 0;
+  document.getElementById('highlights-title').hidden = count === 0;
+  other.hidden = otherCount === 0;
+  other.open = count === 0 && otherCount > 0;
+  other.querySelector('summary').textContent = 'Other investigations (' + otherCount + ')';
   document.querySelector('.earlier').hidden = category !== 'all';
-  document.querySelectorAll('#directory section').forEach(group => { group.hidden = category !== 'all' && group.dataset.category !== category; });
-  document.getElementById('filter-count').textContent = `${caseCards.filter(card => !card.hidden).length} investigations`;
+  document.getElementById('filter-count').textContent = count + ' highlights, ' + otherCount + ' other investigations';
   if (updateAddress) {
     const url = new URL(location.href);
     category === 'all' ? url.searchParams.delete('category') : url.searchParams.set('category', category);
     history.replaceState(null, '', url);
   }
 }
-categoryButtons.forEach(button => button.addEventListener('click', () => chooseCategory(button.dataset.category, true)));
+categoryLinks.forEach(link => link.addEventListener('click', event => {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();chooseCategory(link.dataset.category, true);
+}));
 chooseCategory(new URLSearchParams(location.search).get('category') || 'all');
-window.addEventListener('popstate', () => chooseCategory(new URLSearchParams(location.search).get('category') || 'all'));
-
-// On wide screens the directory of every page stays open beside the cards.
-const directory = document.getElementById('directory');
-if (directory) {
-  const wideHome = matchMedia('(min-width: 1200px)');
-  const syncDirectory = () => { directory.open = wideHome.matches; directory.classList.toggle('wide', wideHome.matches); };
-  syncDirectory();
-  wideHome.addEventListener('change', syncDirectory);
-}
+addEventListener('popstate', () => chooseCategory(new URLSearchParams(location.search).get('category') || 'all'));

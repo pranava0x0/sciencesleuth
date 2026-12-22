@@ -1,0 +1,331 @@
+{
+  "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+  "sources": "data/evidence/dc-school-reconciliation/sources.json",
+  "retrieved_utc": "2026-12-21T17:36:49.381066+00:00",
+  "archive_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859/artifacts/17463587218",
+  "bulk": {
+    "contract": "GAGA-2025-C-0142",
+    "purchase_orders": [
+      "PO726151"
+    ],
+    "order_statuses": {
+      "PO726151": "Receiving"
+    },
+    "contract_total_usd": "13478554.40",
+    "order_total_usd": "13478554.40",
+    "voucher_total_usd": "13478554.40",
+    "voucher_count": 11,
+    "totals_equal": true,
+    "contract_laptops": 14576,
+    "component_quantities": {
+      "Lenovo 13w Gen 3, Core 3 / 8 GB / 256 GB": 14576,
+      "Four-year depot warranty and accidental-damage protection": 14576,
+      "Post-warranty managed break-fix": 14576,
+      "Factory deployment": 14576,
+      "Asset tags": 18000
+    },
+    "hypothetical_bundle_units": "14576",
+    "allocation_assumption": "Allocate the contract's $4,500 tag amount to tags and all other voucher dollars to $924.40 laptop bundles. These are calculated equivalents, not invoice or receiving quantities.",
+    "tag_quantity": 18000,
+    "tags_above_laptop_count": 3424,
+    "tag_difference_usd": "856.00"
+  },
+  "payment_rows": [
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$8,319.60",
+      "PaymentDate": "10/23/2025",
+      "VoucherNumber": "VOP06366",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$1,848.80",
+      "PaymentDate": "9/22/2025",
+      "VoucherNumber": "VOO94783",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$1,848.80",
+      "PaymentDate": "9/22/2025",
+      "VoucherNumber": "VOO94780",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$5,197,901.20",
+      "PaymentDate": "9/22/2025",
+      "VoucherNumber": "VOO93376",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$2,153,852.00",
+      "PaymentDate": "9/9/2025",
+      "VoucherNumber": "VOO88848",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$3,424,902.00",
+      "PaymentDate": "9/3/2025",
+      "VoucherNumber": "VOO88853",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$734,898.00",
+      "PaymentDate": "8/22/2025",
+      "VoucherNumber": "VOO85713",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$4,500.00",
+      "PaymentDate": "8/22/2025",
+      "VoucherNumber": "VOO87174",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$651,702.00",
+      "PaymentDate": "8/22/2025",
+      "VoucherNumber": "VOO87184",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$656,324.00",
+      "PaymentDate": "8/22/2025",
+      "VoucherNumber": "VOO86243",
+      "ContractNumber": "GAGA-2025-C-0142"
+    },
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO726151",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$642,458.00",
+      "PaymentDate": "8/19/2025",
+      "VoucherNumber": "VOO86571",
+      "ContractNumber": "GAGA-2025-C-0142"
+    }
+  ],
+  "order_rows": [
+    {
+      "OBJECT_ID": 11203,
+      "PONUMBER": "PO726151",
+      "STATUS": "Receiving",
+      "CONTRACTNUMBER": "GAGA-2025-C-0142",
+      "SUPPLIER": "MVS INC",
+      "POTOTAL": 13478554.4,
+      "FISCALYEAR": "2025",
+      "AGENCY_ACRONYM": "DCPS",
+      "ORDEREDDATE": 1748976636000,
+      "POTITLE": "ODT_FY25_Local_Devices_ConnectedToSchools",
+      "REQUISTIONNUMBER": "RK299723"
+    }
+  ],
+  "duplicate_amount_candidates": [
+    {
+      "date": "2025-09-22",
+      "amount_usd": "1848.80",
+      "vouchers": [
+        "VOO94783",
+        "VOO94780"
+      ]
+    }
+  ],
+  "invoice_check": {
+    "missing_invoice_numbers": 11,
+    "status": "unavailable",
+    "repeated_identifiers": {}
+  },
+  "actual_quantity_check": {
+    "invoice_quantities": null,
+    "received_quantities": null,
+    "asset_serials": null,
+    "warranty_activations": null,
+    "status": "not established",
+    "reason": "No itemized invoices, receiving reports, serial lists or warranty activation records were obtained."
+  },
+  "dunbar": {
+    "task_order": "GAGA-2025-T-0233",
+    "parent_contract": "CW105702",
+    "schedule_quantities": [
+      74,
+      20,
+      94,
+      30,
+      1,
+      10
+    ],
+    "deliverable_quantities": [
+      74,
+      20,
+      94,
+      30,
+      1,
+      10
+    ],
+    "quantities_equal": true,
+    "computers": 104,
+    "installation_units": 94,
+    "windows_devices": 94,
+    "macbooks": 10,
+    "monitors": 30,
+    "carts": 1,
+    "relationship": "Separate task order under CW105702; do not subtract its devices from the GAGA-2025-C-0142 bulk contract."
+  },
+  "parent_contract": {
+    "number": "CW105702",
+    "published_2023_annual_ceiling_usd": "10000000.00",
+    "source_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDU3MDLCpkJhc2UgUGVyaW9kwqZ7QkVBMEU3NjMtOTJGRi00NjJELUJDRTQtMDAzQUI4OUJFRjUyfQ%3D%3D",
+    "source_sha256": "b5a0e60a05d6e53943249bf2f91160da4963460a0707a901883de7d9b86c64cb",
+    "pdf_page": 3,
+    "portal_periods": [
+      {
+        "id": "Q1cxMDU3MDLCpk9wdGlvbiAz",
+        "contractNumber": "CW105702",
+        "title": "DCSS - Information Technology Equipment and Software - MVS Inc",
+        "agencyNames": [
+          null
+        ],
+        "currentOptionPeriod": "Option 3",
+        "startDate": "6/7/2026",
+        "endDate": "6/6/2027",
+        "awardDate": "6/7/2023",
+        "commodityCodes": [
+          "9929000"
+        ],
+        "vendor": "MVS, Inc.",
+        "contractAmount": "$10,000,000.00"
+      },
+      {
+        "id": "Q1cxMDU3MDLCpk9wdGlvbiAy",
+        "contractNumber": "CW105702",
+        "title": "DCSS - Information Technology Equipment and Software - MVS Inc",
+        "agencyNames": [
+          null
+        ],
+        "currentOptionPeriod": "Option 2",
+        "startDate": "6/7/2025",
+        "endDate": "6/6/2026",
+        "awardDate": "6/7/2023",
+        "commodityCodes": [
+          "9929000"
+        ],
+        "vendor": "MVS, Inc.",
+        "contractAmount": "$10,000,000.00"
+      },
+      {
+        "id": "Q1cxMDU3MDLCpk9wdGlvbiAx",
+        "contractNumber": "CW105702",
+        "title": "DCSS - Information Technology Equipment and Software - MVS Inc",
+        "agencyNames": [
+          null
+        ],
+        "currentOptionPeriod": "Option 1",
+        "startDate": "6/7/2024",
+        "endDate": "6/6/2025",
+        "awardDate": "6/7/2023",
+        "commodityCodes": [
+          "9929000"
+        ],
+        "vendor": "MVS, Inc.",
+        "contractAmount": "$950,000.00"
+      },
+      {
+        "id": "Q1cxMDU3MDLCpkJhc2UgUGVyaW9k",
+        "contractNumber": "CW105702",
+        "title": "DCSS - Information Technology Equipment and Software - MVS Inc",
+        "agencyNames": [
+          null
+        ],
+        "currentOptionPeriod": "Base Period",
+        "startDate": "6/7/2023",
+        "endDate": "6/6/2024",
+        "awardDate": "6/7/2023",
+        "commodityCodes": [
+          "9929000"
+        ],
+        "vendor": "MVS, Inc.",
+        "contractAmount": "$950,000.00"
+      }
+    ],
+    "portal_source_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMDU3MDLCpkJhc2UgUGVyaW9k"
+  },
+  "checks": [
+    {
+      "test": "Contract / order / voucher dollars",
+      "result": "match",
+      "source": "bulk"
+    },
+    {
+      "test": "Duplicate voucher identifiers",
+      "result": "none in captured rows",
+      "source": "payment_snapshot"
+    },
+    {
+      "test": "Same date and amount, different vouchers",
+      "result": "review underlying invoices",
+      "source": "duplicate_amount_candidates"
+    },
+    {
+      "test": "Repeated invoice or billed item",
+      "result": "unavailable",
+      "source": "invoice_check"
+    },
+    {
+      "test": "Items received, serial numbers and warranty activation",
+      "result": "unavailable",
+      "source": "actual_quantity_check"
+    },
+    {
+      "test": "Dunbar schedule / deliverables quantities",
+      "result": "match",
+      "source": "dunbar"
+    },
+    {
+      "test": "Split-purchase inference from voucher count",
+      "result": "not supported: payment installments are not separate purchase orders",
+      "source": "bulk"
+    },
+    {
+      "test": "Bid coordination and employee/vendor relationships",
+      "result": "unavailable: no bid-level or relationship records",
+      "source": "actual_quantity_check"
+    }
+  ]
+}

@@ -6,3 +6,19 @@
 .view-tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin:24px 0 20px}.case .view-tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;margin:0;padding:12px 14px;min-height:48px;font-size:15px;color:var(--muted)}.case .view-tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--green);font-weight:600}.investigation-list{display:grid;gap:0}.investigation-card{display:grid;grid-template-columns:160px minmax(0,1fr);gap:22px;align-items:center;border-bottom:1px solid var(--line);padding:22px 0;text-decoration:none;color:var(--ink)}.investigation-card:first-child{padding-top:0}.investigation-card img{width:100%;height:145px;object-fit:contain;background:#f0f2ed}.case .investigation-card h3{font-size:27px;margin:0 0 10px}.investigation-card p{font-size:16px;line-height:1.5;margin:0;max-width:580px}.investigation-card:hover h3{text-decoration:underline}.followup-links{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-bottom:20px}.followup-links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}.case .review-row{padding:8px 0;margin:0;border-top:0}.case .review-row>summary{font-size:18px;line-height:1.4;padding:12px 0}.case .review-row p{font-size:15px}.case .review-row .review-meta{font-size:12px}.order-review>summary{font-size:17px}.case .order-review h3{font-size:25px;margin-top:18px}#view-records>p{font-size:15px}#view-known>section>p{font-size:15px}
 @media(max-width:600px){.view-tabs{margin-top:20px}.case .view-tabs button{flex:1;font-size:14px;padding:12px 6px}.investigation-card{grid-template-columns:95px minmax(0,1fr);gap:15px;align-items:start;padding:20px 0}.investigation-card img{height:118px}.case .investigation-card h3{font-size:22px;line-height:1.17}.investigation-card p{font-size:14px;line-height:1.45}.followup-links{grid-template-columns:1fr}.followup-links a{font-size:16px}.case .review-row>summary{font-size:17px}.filters input{width:100%;min-width:0}.filters label{max-width:100%}}
 .case .connection td:first-child{white-space:nowrap}@media(max-width:600px){.case .connection td:first-child{font-size:11px}.case table td:nth-child(2){min-width:0}.case table td:last-child{min-width:0}}
+
+/* Text-only investigations occupy the row, never the thumbnail column. */
+.investigation-card:not(:has(>img)){grid-template-columns:minmax(0,1fr)}
+.investigation-card>div{min-width:0}
+.investigation-card p{max-width:70ch}
+.case .connection td:first-child{white-space:normal}
+.case .connection{min-width:0;max-width:100%;overscroll-behavior-x:contain}
+.case .connection td,.case .connection th{overflow-wrap:anywhere}
+.case .connection td:nth-child(2){min-width:0}
+.case .connection table{min-width:100%}
+.case-examples{display:grid;gap:0}
+.case-examples>section{padding:20px 0;border-bottom:1px solid var(--line)}
+.case-examples h4{font-size:19px;line-height:1.35;margin:0 0 10px;max-width:65ch}
+.case-examples p{max-width:72ch;font-size:15px;margin:8px 0}
+
+.investigation-card{scroll-margin-top:90px}
