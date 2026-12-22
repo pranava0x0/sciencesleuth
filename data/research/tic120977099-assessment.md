@@ -1,6 +1,6 @@
 # TIC 120977099: stronger periodic variability, not a validated planet
 
-The additional checks weaken the interpretation of the original 4.643-day feature as a planet transit. They do not establish the physical cause or rule out every possible planet. [Executed measurements](tic120977099-deep-results.json).
+The additional checks weaken the interpretation of the original 4.643-day feature as a planet transit. AAVSO's variable star index already lists the star as a rotating variable, an ordinary cause for a smooth repeating change. The checks do not prove that cause or rule out every possible planet. [Executed measurements](tic120977099-deep-results.json).
 
 ## Unmasked fitting
 

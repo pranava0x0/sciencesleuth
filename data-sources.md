@@ -51,7 +51,7 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 
 
 ## Fresh targets and invoice exhibits
-- Completed 500 additional distinct stars in sectors 104/105; combined frozen samples contain 989 distinct TICs. Results: data/research/fresh-star-results.md. TIC 17632938 remains an unresolved, crowded repeating signal, not a confirmed planet.
+- Completed 500 additional distinct stars in sectors 104/105; combined frozen samples contain 989 distinct TICs. Results: data/research/fresh-star-results.md. The TIC 17632938 dips come from a different star about 24 arcseconds away, so no planet candidate remains. Dip positions: data/research/dip-positions.json, from scripts/dip_position.py.
 - The DGS 2026 attachment bundle contains 83 embedded files. Inspection covered procurement/protest attachments 26–27 and vendor evaluations 53–73. No invoice/receiving-report pair was identified in those selected files; seven pages in attachment 26 remain unresolved. Do not treat the rest of the bundle as searched.
 - EOM and BOE 2026 bundles had no invoice-screen hits in readable text, but two EOM and eleven BOE pages remain unresolved after OCR. Original URLs, hashes and coverage: data/research/dc-invoice-search-2026-12-22.json.
 - The Contract Appeals Board interface returned zero for both targeted searches and broad controls (invoice, contract). This interface is not a verified negative source; retry only after establishing a working control.

@@ -253,6 +253,10 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - The text privacy check omitted emails, and raw source mirrors, images and CI exports bypassed it. Covered the contact details inside the EPA and DC contract documents and the contract image, and kept every document as supporting evidence. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
 - Privacy checks now fail on detected contacts, unreviewed downloadable documents or unreadable images. Committed pages are checked before generators run. Tests cover encoded emails, mailto links, unchanged clean inputs, contact-bearing inputs and OCR failures. The current audit found no contacts in text or 55 site images. The Git history was rewritten on 22 December 2026 to use the covered copies throughout. Checked documents are listed by hash in data/evidence/reviewed-documents.json.
 
+## Fresh-survivor position never read — fixed
+- The pixel check reported its strongest pixel 1.15 pixels from TIC 17632938 but left the source "unresolved" and called it the strongest lead. Fitting the position puts the dips on another star. `scripts/dip_position.py` now places every dip with five or more complete events, with a synthetic two-star test. Any future survivor needs this check before it is called a lead.
+- The one-off workflow that deleted public Actions outputs, and its script, are removed so they cannot run again.
+
 ## Fresh-survivor pixel uncertainty — fixed
 - Missing events differed by pixel, but the original SEM used the global event count. This could overstate a sparsely observed pixel's significance. The correction uses per-pixel finite counts, excludes fewer than three events from peak selection and preserves missing values as null.
 - The unequal-coverage fixture and live pixel rerun passed. The result remains a descriptive difference-image diagnostic, not a calibrated source localization or planet validation.
