@@ -53,15 +53,20 @@ def main():
 
     def keep(name, endpoint, payload):
         path = folder / name
-        if not path.exists() or path.stat().st_size == 0:
+        # a response saved without its manifest entry (an interrupted run) is fetched again
+        if not path.exists() or path.stat().st_size == 0 or name not in manifest:
             path.write_bytes(post(API + endpoint, payload))
             manifest[name] = {'url': API + endpoint, 'method': 'POST', 'body': payload,
                               'retrieved': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
-            time.sleep(1)
+            fresh = True
+        else:
+            fresh = False
         manifest[name]['sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
         manifest[name]['bytes'] = path.stat().st_size
         mpath.write_text(json.dumps(manifest, indent=1, sort_keys=True) + '\n')
         print(name, manifest[name]['bytes'], manifest[name]['sha256'][:12], flush=True)
+        if fresh:   # pause only after the manifest is on disk
+            time.sleep(1)
         return path
 
     pos = dict(ra_deg=td.RA, dec_deg=td.DEC)
