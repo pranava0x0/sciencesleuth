@@ -62,6 +62,17 @@ def main():
     a90 = rec(pValue='0.0801', paramValue='1.75', ciPctValue='90', ciLowerLimit='0.105', ciUpperLimit='3.395')
     assert t.classify(a90)[0] == 'agree'
     assert t.classify(dict(a90, pValue='0.20'))[0] == 'side_mismatch'
+    # A bound that does not say which side of the threshold p falls on is left out, whatever the interval does.
+    spans = rec(paramValue='1.0', ciLowerLimit='-1.0', ciUpperLimit='3.0')
+    assert t.classify(dict(spans, pValue='<0.10'))[0] is None and t.classify(dict(spans, pValue='>0.01'))[0] is None
+    assert t.classify(dict(spans, pValue='>0.05'))[0] == 'agree' and t.classify(dict(spans, pValue='<0.05'))[0] == 'side_mismatch'
+    # A slope is not on the scale of the arms' spreads, so it is not used for the spread check.
+    assert t.spread_check(dict(wide, paramType='Slope'), 'PARALLEL') is None
+    assert t.spread_check(dict(wide, paramType='LS Mean Difference'), 'PARALLEL')[1] == 'fits standard error instead'
+    # Welch and pooled t-tests can differ a lot; both are returned so either can match the posted value.
+    w = t.welch(dict(oparam='MEAN', odisp='Standard Deviation', statisticalMethod='t-test, 2 sided',
+                     meas=[dict(v='0', sd='10', n='10'), dict(v='5', sd='1', n='100')]))
+    assert abs(w['welch'] - 0.14842) < 1e-3 and w['pooled'] < 1e-4
     # Group sizes come from the participant denominator even when another unit is listed first.
     om = dict(classes=[dict(categories=[dict(measurements=[dict(groupId='a', value='1', spread='2')])])],
               denoms=[dict(units='Lesions', counts=[dict(groupId='a', value='500')]), dict(units='Participants', counts=[dict(groupId='a', value='50')])])

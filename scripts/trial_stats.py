@@ -231,13 +231,17 @@ def classify(a):
     if not imp['excludes'] and imp['p_lo'] > NEAR_P and comp != '>' and pv <= SMALL_P:
         return 'p_small_ci_near', imp
     # An interval at level L excludes "no effect" exactly when p is below 1 - L (0.05 for 95%, 0.10 for 90%).
-    alpha = 1 - imp['pct'] / 100
-    if imp['excludes'] and comp != '<' and pv > alpha:
+    alpha = round(1 - imp['pct'] / 100, 6)
+    if comp == '=':
+        below = pv < alpha if pv != alpha else None
+    elif comp == '<':
+        below = True if pv <= alpha else None      # "p < 0.10" does not say which side of 0.05
+    else:
+        below = False if pv >= alpha else None     # "p > 0.01" does not either
+    if below is None:
+        return None, imp
+    if below != imp['excludes']:
         return 'side_mismatch', imp
-    if not imp['excludes'] and comp != '>' and pv < alpha:
-        return 'side_mismatch', imp
-    if (imp['excludes'] and comp == '<' and pv > alpha) or (not imp['excludes'] and comp == '>' and pv < alpha):
-        return None, imp     # "p < 0.10" beside a 95% interval cannot be placed on either side
     return 'agree', imp
 
 
@@ -306,6 +310,9 @@ def spread_check(a, model):
     disp = str(a.get('odisp')).lower()
     if len(ms) != 2 or model != 'PARALLEL' or family(a) != 'difference' or a.get('ciNumSides') != 'TWO_SIDED':
         return None
+    label = str(a.get('paramType') or '').lower()
+    if 'difference' not in label or re.search(r'slope|proportion|percent|%|rate|risk|median|ratio|odds|hazard', label):
+        return None       # only a difference of means is on the same scale as the arms' spreads
     if str(a.get('oparam')).upper() not in ('MEAN', 'LEAST_SQUARES_MEAN') or disp not in ('standard deviation', 'standard error'):
         return None
     lo, hi, pct = num(a.get('ciLowerLimit')), num(a.get('ciUpperLimit')), num(a.get('ciPctValue'))
@@ -440,9 +447,11 @@ def main():
             comp, pv = pp
             t_counts['recomputed'] += 1
             lo, hi = min(w['welch'], w['pooled']), max(w['welch'], w['pooled'])
-            if (comp == '<' and lo < pv) or (comp == '>' and hi > pv) or (comp == '=' and abs(z_of(lo) - z_of(max(pv, 1e-15))) < 0.5):
+            zp = z_of(max(pv, 1e-15))
+            near = min(abs(z_of(w['welch']) - zp), abs(z_of(w['pooled']) - zp))   # either version may be the one posted
+            if (comp == '<' and lo < pv) or (comp == '>' and hi > pv) or (comp == '=' and near < 0.5):
                 t_counts['matches posted p'] += 1
-            elif comp == '=' and abs(z_of(w['as_se']) - z_of(max(pv, 1e-15))) < 0.25 and abs(z_of(lo) - z_of(max(pv, 1e-15))) > 2:
+            elif comp == '=' and abs(z_of(w['as_se']) - zp) < 0.25 and near > 2:
                 t_counts['matches only if the spread is a standard error'] += 1
                 flag('t_test_fits_standard_error', a, {'p_lo': lo, 'p_hi': hi})
             else:
