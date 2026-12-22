@@ -53,7 +53,7 @@ def num(x):
         return None
     if isinstance(x, (int, float)):
         return float(x)
-    s = str(x).strip().replace(',', '').replace('−', '-')
+    s = str(x).strip().replace('−', '-')  # a value with a comma is left out: 1,016 could mean 1.016 or 1016
     try:
         v = float(s)
     except ValueError:
@@ -153,7 +153,7 @@ def implied(a):
         if lo <= 0:
             return None
         # A few records post ratios as percentages (100 = no difference).
-        if lo > 40 and hi < 250 and (est is None or est > 40):
+        if not standard(a) and lo > 40 and hi < 250 and (est is None or est > 40):
             null = 100.0
         else:
             null = 1.0
@@ -183,8 +183,10 @@ def impossible(a):
     out = []
     est, lo, hi = num(a.get('paramValue')), num(a.get('ciLowerLimit')), num(a.get('ciUpperLimit'))
     p = parse_p(a.get('pValue'))
-    if p and (p[1] > 1 or (p[1] == 0 and p[0] == '<')):
-        out.append('p_out_of_range')
+    if p and p[1] > 1:
+        out.append('p_above_one')
+    elif p and p[1] == 0 and p[0] == '<':
+        out.append('p_below_zero')
     if lo is not None and hi is not None:
         if lo > hi:
             out.append('limits_reversed')
@@ -194,7 +196,7 @@ def impossible(a):
             if est < lo - tol or est > hi + tol:
                 out.append('estimate_outside_interval')
         if family(a) == 'ratio' and (lo < 0 or (est is not None and est < 0)):
-            out.append('negative_ratio')
+            out.append('negative_ratio_registry_label' if standard(a) else 'negative_ratio_typed_label')
     return out
 
 
@@ -236,6 +238,64 @@ def classify(a):
     return 'agree', imp
 
 
+def text_of(a):
+    return ' '.join(str(a.get(k, '')) for k in ('pValueComment', 'statisticalComment', 'estimateComment',
+                                                'nonInferiorityComment', 'otherAnalysisDescription', 'statisticalMethod', 'paramType')).lower()
+
+
+def explain(kind, a, imp):
+    """Sort a gross flag by the most likely ordinary reason. 'unexplained' is what is left."""
+    text = text_of(a)
+    if re.search(r'bayes|posterior', text):
+        return 'posterior probability in the p-value field'
+    if re.search(r'bioequiv|80.{0,6}125|outside interval|\btost\b', text) or (imp['null'] == 100.0 and imp['pct'] == 90):
+        return 'bioequivalence test'
+    if re.search(r'among the|overall|degrees? of freedom|three groups|3 groups|all groups|global|omnibus|across (the )?(groups|arms|treatments)', text):
+        return 'p-value covers more than these two groups'
+    est, lo, hi = num(a.get('paramValue')), num(a.get('ciLowerLimit')), num(a.get('ciUpperLimit'))
+    p = parse_p(a.get('pValue'))
+    if kind == 'p_large_ci_far' and family(a) in ('difference', 'log ratio') and lo > 0:
+        # Read the same numbers as a plain ratio (no effect = 1). If that agrees with the posted p, the label is wrong.
+        mid = math.log(est) if est and est > 0 else (math.log(lo) + math.log(hi)) / 2
+        se = (math.log(hi) - math.log(lo)) / (2 * N01.inv_cdf(0.5 + imp['pct'] / 200))
+        p_alt = two_sided_p(mid / se)
+        if p_alt >= 0.05 or (p[1] > 0 and 0.1 <= p_alt / p[1] <= 10):
+            return 'ratio posted under a ' + ('difference' if family(a) == 'difference' else 'log-ratio') + ' label'
+    if re.search(r'wilcoxon|rank|mann|kruskal|hodges|van elteren|median test|sign test|friedman', text):
+        return 'rank test beside an interval from another method'
+    return 'unexplained'
+
+
+def spread_check(a, model):
+    """Is the posted arm spread a standard deviation or a standard error? The interval decides.
+
+    For a parallel-group mean difference, the interval's standard error should be close to
+    sqrt(sd1^2/n1 + sd2^2/n2) if the arms carry standard deviations, or sqrt(se1^2 + se2^2) if
+    they carry standard errors. Returns (label, verdict, ratio) or None.
+    """
+    ms = a.get('meas') or []
+    disp = str(a.get('odisp')).lower()
+    if len(ms) != 2 or model != 'PARALLEL' or family(a) != 'difference' or a.get('ciNumSides') != 'TWO_SIDED':
+        return None
+    if str(a.get('oparam')).upper() not in ('MEAN', 'LEAST_SQUARES_MEAN') or disp not in ('standard deviation', 'standard error'):
+        return None
+    lo, hi, pct = num(a.get('ciLowerLimit')), num(a.get('ciUpperLimit')), num(a.get('ciPctValue'))
+    vals = [(num(m.get('sd')), num(m.get('n'))) for m in ms]
+    if lo is None or hi is None or pct is None or not 50 <= pct < 100 or not lo < hi:
+        return None
+    if any(sd is None or n is None or sd <= 0 or n < 30 for sd, n in vals):
+        return None
+    se_ci = (hi - lo) / (2 * N01.inv_cdf(0.5 + pct / 200))
+    as_sd = math.sqrt(sum(sd * sd / n for sd, n in vals))
+    as_se = math.sqrt(sum(sd * sd for sd, n in vals))
+    r_sd, r_se = se_ci / as_sd, se_ci / as_se
+    if disp == 'standard deviation':
+        verdict = 'fits label' if 0.4 <= r_sd <= 1.6 else 'fits standard error instead' if r_sd >= 3 and 0.6 <= r_se <= 1.5 else 'fits neither'
+        return 'standard deviation', verdict, r_sd
+    verdict = 'fits label' if 0.5 <= r_se <= 1.6 else 'fits standard deviation instead' if r_se <= 0.25 and 0.6 <= r_sd <= 1.5 else 'fits neither'
+    return 'standard error', verdict, r_se
+
+
 def welch(a):
     """Recompute a two-sample t-test from posted arm means, SDs and counts. Returns p or None."""
     ms = a.get('meas') or []
@@ -253,7 +313,9 @@ def welch(a):
     df_w = (v1 + v2) ** 2 / (v1 * v1 / (n1 - 1) + v2 * v2 / (n2 - 1))
     sp = math.sqrt(((n1 - 1) * s1 * s1 + (n2 - 1) * s2 * s2) / (n1 + n2 - 2))
     t_pooled = (m1 - m2) / (sp * math.sqrt(1 / n1 + 1 / n2))
-    return {'welch': t_two_sided_p(t, df_w), 'pooled': t_two_sided_p(t_pooled, n1 + n2 - 2), 'n': n1 + n2}
+    t_se = (m1 - m2) / math.sqrt(s1 * s1 + s2 * s2)
+    return {'welch': t_two_sided_p(t, df_w), 'pooled': t_two_sided_p(t_pooled, n1 + n2 - 2), 'n': n1 + n2,
+            'as_se': t_two_sided_p(t_se, n1 + n2 - 2)}
 
 
 def load(name):
@@ -272,123 +334,164 @@ def rate(k, n):
     return {'flagged': k, 'of': n, 'percent': round(100 * k / n, 2) if n else None}
 
 
+def z_of(p):
+    return N01.inv_cdf(1 - min(max(p, 1e-15), 1) / 2)
+
+
+def brief(kind, a, imp, note):
+    arms = '; '.join(f"{m.get('v')}±{m.get('sd')} n={m.get('n')}" for m in a.get('meas') or [])
+    ip = f"{imp['p_lo']:.2g}..{imp['p_hi']:.2g}" if imp and 'p_lo' in imp else ''
+    return ' | '.join(str(x) for x in (
+        kind, note or '', a['nct'], f"o{a['oi']}a{a['ai']}", (a.get('statisticalMethod') or '')[:28], (a.get('paramType') or '')[:28],
+        f"est {a.get('paramValue')} [{a.get('ciLowerLimit')}, {a.get('ciUpperLimit')}] {a.get('ciPctValue')}%", f"p {a.get('pValue')}",
+        f"implied {ip}", f"{a.get('oparam')}/{a.get('odisp')}", arms, (a.get('otitle') or '')[:60]))
+
+
 def main():
     studies = {s['nct']: s for s in load('studies')}
     manifest = json.loads((RAW / 'manifest.json').read_text())
-    counts = Counter()
-    flags = []
-    by = defaultdict(lambda: defaultdict(Counter))
-    trials_with_flag = defaultdict(set)
-    trials_in_scope = set()
-    welch_rows = []
-    for a in load('analyses'):
-        counts['analyses_with_p_or_interval'] += 1
-        st = studies.get(a['nct'], {})
-        dims = {'sponsor': st.get('sponsor_class') or 'UNKNOWN', 'outcome': a.get('otype') or 'UNKNOWN',
-                'posted': (st.get('results_first_posted') or '????')[:4], 'family': family(a) or 'other',
-                'label': 'registry standard type' if standard(a) else 'sponsor-typed label',
-                'test_type': str(a.get('nonInferiorityType') or 'not stated')}
-        imps = impossible(a)
-        has_ci = num(a.get('ciLowerLimit')) is not None and num(a.get('ciUpperLimit')) is not None
-        if has_ci:
-            counts['with_both_limits'] += 1
-        if has_ci and num(a.get('paramValue')) is not None:
-            counts['with_estimate_and_limits'] += 1
-            trials_in_scope.add(a['nct'])
-        for kind in imps:
-            counts[kind] += 1
-            flags.append((kind, a, None))
-            trials_with_flag[kind].add(a['nct'])
-        w = welch(a)
-        if w and parse_p(a.get('pValue')):
-            comp, pv = parse_p(a['pValue'])
-            if pv <= 1:
-                counts['t_test_recomputable'] += 1
-                near = min(w['welch'], w['pooled']), max(w['welch'], w['pooled'])
-                wflag = None
-                if comp != '<' and pv >= LARGE_P and near[1] < FAR_P:
-                    wflag = 't_test_p_large_arms_far'
-                elif comp != '>' and pv <= SMALL_P and near[0] > NEAR_P:
-                    wflag = 't_test_p_small_arms_near'
-                if wflag:
-                    counts[wflag] += 1
-                    flags.append((wflag, a, {'p_lo': near[0], 'p_hi': near[1]}))
-                    trials_with_flag[wflag].add(a['nct'])
-                welch_rows.append((pv, comp, near))
-        if imps or not clean_scope(a):
-            continue
-        kind, imp = classify(a)
-        if kind is None:
-            continue
-        counts['comparable'] += 1
-        for d, v in dims.items():
-            by[d][v]['comparable'] += 1
-        if kind != 'agree':
-            counts[kind] += 1
-            for d, v in dims.items():
-                by[d][v][kind] += 1
-            if kind != 'side_mismatch':
-                flags.append((kind, a, imp))
-                trials_with_flag[kind].add(a['nct'])
-
     if '--vocab' in sys.argv:
         for key in ('paramType', 'nonInferiorityType', 'ciNumSides', 'statisticalMethod', 'oparam', 'odisp', 'ciPctValue'):
             c = Counter(str(a.get(key)) for a in load('analyses'))
             print(key, len(c), c.most_common(45))
         return
+    counts = Counter()
+    flags = []                                   # (kind, analysis, implied, note)
+    trials = defaultdict(set)
+    by = defaultdict(lambda: defaultdict(Counter))
+    spread = defaultdict(Counter)
+    spread_seen = set()
+    t_counts = Counter()
+
+    def flag(kind, a, imp=None, note=None):
+        counts[kind] += 1
+        trials[kind].add(a['nct'])
+        if note:
+            counts[f'{kind}: {note}'] += 1
+            trials[f'{kind}: {note}'].add(a['nct'])
+        flags.append((kind, a, imp, note))
+
+    for a in load('analyses'):
+        counts['analyses_with_p_or_interval'] += 1
+        st = studies.get(a['nct'], {})
+        imps = impossible(a)
+        if num(a.get('ciLowerLimit')) is not None and num(a.get('ciUpperLimit')) is not None:
+            counts['with_both_limits'] += 1
+            if family(a) == 'ratio':
+                counts['ratio_with_limits_' + ('registry_label' if standard(a) else 'typed_label')] += 1
+        if parse_p(a.get('pValue')):
+            counts['with_readable_p'] += 1
+        for kind in imps:
+            flag(kind, a)
+
+        sp = spread_check(a, st.get('model'))
+        key = (a['nct'], a['oi'], tuple(sorted(a.get('groupIds') or [])))
+        if sp and key not in spread_seen:
+            spread_seen.add(key)
+            label, verdict, r = sp
+            spread[label][verdict] += 1
+            trials[f'spread {label}'].add(a['nct'])
+            if verdict.startswith('fits standard'):
+                flag('spread_' + ('se_posted_as_sd' if label == 'standard deviation' else 'sd_posted_as_se'), a, None, f'ratio {r:.2f}')
+
+        w = welch(a)
+        pp = parse_p(a.get('pValue'))
+        if w and pp and pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')):
+            comp, pv = pp
+            t_counts['recomputed'] += 1
+            lo, hi = min(w['welch'], w['pooled']), max(w['welch'], w['pooled'])
+            if (comp == '<' and lo < pv) or (comp == '>' and hi > pv) or (comp == '=' and abs(z_of(lo) - z_of(max(pv, 1e-15))) < 0.5):
+                t_counts['matches posted p'] += 1
+            elif comp == '=' and abs(z_of(w['as_se']) - z_of(max(pv, 1e-15))) < 0.25 and abs(z_of(lo) - z_of(max(pv, 1e-15))) > 2:
+                t_counts['matches only if the spread is a standard error'] += 1
+                flag('t_test_fits_standard_error', a, {'p_lo': lo, 'p_hi': hi})
+            else:
+                t_counts['matches neither'] += 1
+            if comp != '<' and pv >= LARGE_P and hi < FAR_P:
+                flag('t_test_p_large_arms_far', a, {'p_lo': lo, 'p_hi': hi})
+            elif comp != '>' and pv <= SMALL_P and lo > NEAR_P:
+                flag('t_test_p_small_arms_near', a, {'p_lo': lo, 'p_hi': hi})
+
+        if imps or not clean_scope(a):
+            continue
+        kind, imp = classify(a)
+        if kind is None:
+            continue
+        dims = {'sponsor': st.get('sponsor_class') or 'UNKNOWN', 'outcome': a.get('otype') or 'UNKNOWN',
+                'posted': (st.get('results_first_posted') or '????')[:4], 'family': family(a),
+                'label': 'registry standard type' if standard(a) else 'sponsor-typed label'}
+        counts['comparable'] += 1
+        trials['comparable'].add(a['nct'])
+        note = explain(kind, a, imp) if kind in ('p_large_ci_far', 'p_small_ci_near') else None
+        for d, v in dims.items():
+            by[d][v]['comparable'] += 1
+            if kind != 'agree':
+                by[d][v]['unexplained' if note == 'unexplained' else 'explained' if note else 'side_mismatch'] += 1
+        if kind == 'side_mismatch':
+            counts[kind] += 1
+        elif kind != 'agree':
+            flag(kind, a, imp, note)
+
     if '--sample' in sys.argv:
         k = int(sys.argv[sys.argv.index('--sample') + 1])
         want = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else None
-        pool = [f for f in flags if want is None or f[0] == want]
+        note_has = sys.argv[sys.argv.index('--note') + 1] if '--note' in sys.argv else None
+        pool = [f for f in flags if (want is None or f[0] == want) and (note_has is None or note_has in (f[3] or ''))]
         random.seed(20261222)
-        for kind, a, imp in random.sample(pool, min(k, len(pool))):
-            print(json.dumps({'flag': kind, 'implied': imp, **{x: y for x, y in a.items() if x != 'meas'}, 'meas': a.get('meas')}))
+        print(f'# {len(pool)} records match; showing {min(k, len(pool))}')
+        for f in random.sample(pool, min(k, len(pool))):
+            print(brief(*f))
         return
 
     gross = ('p_large_ci_far', 'p_small_ci_near')
     n_cmp = counts['comparable']
-    # How often a recomputed t-test lands within a factor of two of the posted p (or satisfies a "<" bound).
-    close = sum(1 for pv, comp, (lo, hi) in welch_rows
-                if (comp == '<' and lo < pv) or (comp == '>' and hi > pv) or (comp == '=' and lo / 2 <= max(pv, 1e-4) and min(pv, 1) <= max(hi * 2, 2e-4)))
+    reasons = Counter()
+    reason_trials = defaultdict(set)
+    for kind, a, imp, note in flags:
+        if kind in gross:
+            reasons[note] += 1
+            reason_trials[note].add(a['nct'])
+    n_gross = sum(counts[g] for g in gross)
     summary = {
         'source': manifest,
         'thresholds': {'interval_far_p_below': FAR_P, 'posted_p_at_least': LARGE_P,
                        'interval_near_p_above': NEAR_P, 'posted_p_at_most': SMALL_P},
-        'counts': dict(counts),
         'studies_with_results': len(studies),
-        'impossible': {k: {'analyses': counts[k], 'trials': len(trials_with_flag[k])}
-                       for k in ('estimate_outside_interval', 'limits_reversed', 'p_out_of_range', 'negative_ratio')},
+        'counts': {k: v for k, v in sorted(counts.items()) if ': ' not in k},
         'p_versus_interval': {
-            'comparable_analyses': n_cmp,
-            'interval_far_from_no_effect_but_p_large': {**rate(counts['p_large_ci_far'], n_cmp), 'trials': len(trials_with_flag['p_large_ci_far'])},
-            'interval_spans_no_effect_but_p_small': {**rate(counts['p_small_ci_near'], n_cmp), 'trials': len(trials_with_flag['p_small_ci_near'])},
-            'any_disagreement_about_0_05': rate(counts['side_mismatch'] + counts['p_large_ci_far'] + counts['p_small_ci_near'], n_cmp),
-            'trials_with_a_gross_flag': len(trials_with_flag['p_large_ci_far'] | trials_with_flag['p_small_ci_near']),
+            'comparable_analyses': n_cmp, 'comparable_trials': len(trials['comparable']),
+            'agree_about_0_05_percent': round(100 * (1 - (counts['side_mismatch'] + n_gross) / n_cmp), 2) if n_cmp else None,
+            'mild_disagreement': rate(counts['side_mismatch'], n_cmp),
+            'gross_disagreement': {**rate(n_gross, n_cmp), 'trials': len(trials['p_large_ci_far'] | trials['p_small_ci_near'])},
+            'gross_by_reason': {r: {'analyses': c, 'trials': len(reason_trials[r])} for r, c in reasons.most_common()},
         },
-        't_test_recomputed': {
-            'analyses': counts['t_test_recomputable'], 'within_factor_two': close,
-            'arms_far_apart_but_p_large': {'analyses': counts['t_test_p_large_arms_far'], 'trials': len(trials_with_flag['t_test_p_large_arms_far'])},
-            'arms_close_but_p_small': {'analyses': counts['t_test_p_small_arms_near'], 'trials': len(trials_with_flag['t_test_p_small_arms_near'])},
-        },
-        'breakdown': {d: {v: {'comparable': c['comparable'], 'gross': sum(c[g] for g in gross),
-                              'gross_percent': round(100 * sum(c[g] for g in gross) / c['comparable'], 2) if c['comparable'] else None,
-                              'side_mismatch': c['side_mismatch']}
-                          for v, c in sorted(vals.items())} for d, vals in by.items()},
+        'impossible_values': {k: {'analyses': counts[k], 'trials': len(trials[k])}
+                              for k in ('estimate_outside_interval', 'limits_reversed', 'p_above_one', 'p_below_zero',
+                                        'negative_ratio_registry_label', 'negative_ratio_typed_label')},
+        'spread_label_check': {label: {'outcomes_checked': sum(c.values()), 'trials': len(trials[f'spread {label}']), **dict(c)}
+                               for label, c in spread.items()},
+        'spread_flag_trials': {k: len(trials[k]) for k in ('spread_se_posted_as_sd', 'spread_sd_posted_as_se')},
+        't_test_recomputed': {**dict(t_counts), 'trials_fitting_standard_error': len(trials['t_test_fits_standard_error']),
+                              'arms_far_apart_but_p_large': {'analyses': counts['t_test_p_large_arms_far'], 'trials': len(trials['t_test_p_large_arms_far'])},
+                              'arms_close_but_p_small': {'analyses': counts['t_test_p_small_arms_near'], 'trials': len(trials['t_test_p_small_arms_near'])}},
+        'breakdown': {d: {v: dict(c) for v, c in sorted(vals.items())} for d, vals in by.items()},
     }
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'trial-stats.json').write_text(json.dumps(summary, indent=1) + '\n')
-    cols = ['flag', 'nct', 'url', 'outcome_type', 'outcome_title', 'method', 'param_type', 'estimate', 'ci_percent',
-            'ci_lower', 'ci_upper', 'posted_p', 'implied_p_low', 'implied_p_high', 'sponsor_class', 'results_first_posted']
-    flags.sort(key=lambda f: (f[0], f[1]['nct'], f[1]['oi'], f[1]['ai']))
+    cols = ['flag', 'likely_reason', 'nct', 'url', 'outcome_type', 'outcome_title', 'method', 'estimate_type', 'estimate', 'ci_percent',
+            'ci_lower', 'ci_upper', 'posted_p', 'implied_p_low', 'implied_p_high', 'arm_values', 'spread_label',
+            'sponsor_class', 'results_first_posted']
+    flags.sort(key=lambda f: (f[0], f[3] or '', f[1]['nct'], f[1]['oi'], f[1]['ai']))
     with open(OUT / 'trial-stats-flagged.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f)
         w.writerow(cols)
-        for kind, a, imp in flags:
+        for kind, a, imp, note in flags:
             st = studies.get(a['nct'], {})
-            w.writerow([kind, a['nct'], f"https://clinicaltrials.gov/study/{a['nct']}?tab=results", a.get('otype'), a.get('otitle'),
+            arms = '; '.join(f"{m.get('v')} ({m.get('sd')}) n={m.get('n')}" for m in a.get('meas') or [])
+            w.writerow([kind, note or '', a['nct'], f"https://clinicaltrials.gov/study/{a['nct']}?tab=results", a.get('otype'), a.get('otitle'),
                         a.get('statisticalMethod'), a.get('paramType'), a.get('paramValue'), a.get('ciPctValue'),
                         a.get('ciLowerLimit'), a.get('ciUpperLimit'), a.get('pValue'),
-                        f"{imp['p_lo']:.3g}" if imp else '', f"{imp['p_hi']:.3g}" if imp else '',
+                        f"{imp['p_lo']:.3g}" if imp else '', f"{imp['p_hi']:.3g}" if imp else '', arms, a.get('odisp') or '',
                         st.get('sponsor_class'), st.get('results_first_posted')])
     print(json.dumps({k: v for k, v in summary.items() if k not in ('breakdown', 'source')}, indent=1))
 
