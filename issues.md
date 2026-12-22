@@ -211,3 +211,10 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Hardware follow-up omitted a version suffix and treated missing response fields as empty searches. Both full and base agreement references are queried; matching variants are retained and invalid response shapes fail.
 - Unread contract attachments could leave a green run. Download/extraction errors now stop it; successful exports retain original PDFs, native text and separate OCR. A corrupt long text layer triggers OCR without overwriting the native extraction.
 - Verification: scripts/test_novel_search.py, complete standard-library test sweep, compile checks and responsive Chrome checks.
+
+## PR 8 follow-up review, 2026-12-22
+- Order-date fix impact (checked against the live PASS layer in a browser): 13 of 264 published orders move back one day. In the four-year screen, 5 groups shift date whole; g-bda8dde37d (2 of 3 orders move to 2022-06-08) and g-41a2f939e0 (PO712039 moves to 08-14, PO712107 stays 08-15, so the group dissolves) change membership. Purchases, exclusion and history outputs are unaffected. `dc_four_years_fetch.py` now fetches corrected local years; the full rebuild and `scripts/site_links.py` need a machine with open internet.
+- Gaia DR4 transits: Gaia-TROI-00951 (KIC 3850464) shows no dip in 18 Kepler quarters; the data cannot separate a Gaia false alarm from eclipses that began after 2013. Gaia-TROI-00967 is Kepler FP K06930.01; the 1.25 period ratio is unexplained. Gaia and Kepler never overlap in time.
+- Domain review: hardware page now explains the $100,000 small-purchase limit and has a question title; school laptops page now states the seven-day window and the one reported bid (both were in the data, not the text).
+- UI review: no page scrolls sideways at 375 px; every wide table sits in a scrolling container.
+- PR 8 workflows still filter pushes on the codex branch; they now also allow manual runs.
