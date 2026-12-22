@@ -340,9 +340,85 @@ def trials():
     return out
 
 
+# ---------- Deeper look at the two possible discoveries ----------
+def v630_deep():
+    """Plates from other telescopes near December 1982, and how often faint field stars are falsely detected."""
+    from astropy.io import fits
+    from astropy.wcs import WCS
+    ra, dec = 357.2163264, 51.4608792
+    out = dict(dss={})
+    (OUT / 'v630-dss').mkdir(parents=True, exist_ok=True)
+    for v in ('quickv', 'poss1_red', 'poss1_blue', 'poss2ukstu_red', 'poss2ukstu_blue', 'poss2ukstu_ir'):
+        q = urllib.parse.urlencode(dict(v=v, r=ra, d=dec, e='J2000', h=6, w=6, f='fits', c='none', fov='NONE', v3=''))
+        b = get('https://archive.stsci.edu/cgi-bin/dss_search?' + q)
+        if not b.startswith(b'SIMPLE'):
+            out['dss'][v] = b[:200].decode('utf-8', 'replace')
+            continue
+        (OUT / 'v630-dss' / f'{v}.fits.gz').write_bytes(gzip.compress(b))
+        h = fits.open(io.BytesIO(b))[0]
+        x, y = (float(k) for k in WCS(h.header).world_to_pixel_values(ra, dec))
+        out['dss'][v] = dict(date=h.header.get('DATE-OBS'), plate=h.header.get('PLATEID'), survey=h.header.get('SURVEY'), emulsion=h.header.get('EMULSION'), snr=aperture(h.data.astype(float), x, y))
+    try:
+        exps = dtable('queryexps', dict(ra_deg=ra, dec_deg=dec))
+        out['exposures_1982_83'] = [{k: r.get(k) for k in ('series', 'platenum', 'expdate', 'exptime', 'limMagApass', 'wcssource', 'scannum')} for r in exps if '1982-09' <= (r.get('expdate') or '') <= '1983-04']
+        out['n_exposures'] = len(exps)
+    except Exception as e:
+        out['exposures_1982_83'] = str(e)[:200]
+    try:
+        cat = dtable('querycat', dict(refcat='apass', ra_deg=ra, dec_deg=dec, radius_arcsec=1500))
+        out['catalogue_columns'] = list(cat[0])
+        mag = next(k for k in ('stdmag', 'B', 'mag', 'std_mag') if k in cat[0])
+        faint = [r for r in cat if r[mag] and 15.8 <= float(r[mag]) <= 17.5]
+        faint = faint[::max(1, len(faint) // 150)][:150]
+
+        def false_hits(r):
+            lc = dtable('lightcurve', dict(refcat='apass', ref_number=int(r['ref_number']), gsc_bin_index=int(r['gsc_bin_index'])))
+            hit = {x['series'] + x['plate_number'].zfill(5): float(x['magcal_magdep']) for x in lc if x['magcal_magdep'] and x['series'] == 'dnb'}
+            n = sum(x['series'] == 'dnb' for x in lc)
+            return [r[mag], n, len(hit), {k: hit[k] for k in ('dnb03315', 'dnb03329', 'dnb03343', 'dnb03344', 'dnb03373', 'dnb03400') if k in hit}]
+        out['faint_stars'] = [x for x in pool(false_hits, faint, 4)]
+    except Exception as e:
+        out['faint_stars'] = f'{type(e).__name__}: {e}'[:300]
+    try:
+        q = f"SELECT TOP 400 p.archive_id, e.plate_id, e.ut_start, e.exptime, p.telescope FROM applause_dr4.exposure e JOIN applause_dr4.plate p ON p.plate_id=e.plate_id JOIN applause_dr4.solution s ON s.plate_id=e.plate_id WHERE s.ra_icrs BETWEEN {ra - 8} AND {ra + 8} AND s.dec_icrs BETWEEN {dec - 5} AND {dec + 5} AND e.ut_start BETWEEN '1982-09-01' AND '1983-04-01'"
+        out['applause'] = get('https://www.plate-archive.org/tap/sync', urllib.parse.urlencode(dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q)).encode(), tries=2).decode()[:4000]
+    except Exception as e:
+        out['applause'] = str(e)[:300]
+    return out
+
+
+def k422_archives():
+    """Star size and archive spectra for K00422.01 (KIC 9214713), and Gaia DR4 rows for the site's other Kepler stars."""
+    out = {}
+
+    def viz(src):
+        u = 'https://vizier.cds.unistra.fr/viz-bin/asu-tsv?' + urllib.parse.urlencode({'-source': src, '-c': '290.38990 +45.66537', '-c.rs': '3', '-out.all': '', '-out.max': '5'})
+        return '\n'.join(x for x in get(u, tries=3).decode('utf-8', 'replace').splitlines() if x and not x.startswith('#'))[:2500]
+    for k in ('J/AJ/159/280/table2', 'J/AJ/159/280/table1', 'J/ApJS/229/30', 'J/ApJ/866/99/table1', 'V/164/dr5', 'V/156/dr7slrs', 'III/286/catalog', 'III/284', 'I/355/paramp', 'I/355/paramsup', 'I/352/gedr3dis'):
+        try:
+            out[k] = viz(k)
+        except Exception as e:
+            out[k] = 'ERR ' + str(e)[:150]
+    try:
+        q = "SELECT koaid,instrume,date_obs,targname,ra,dec,progpi FROM koa_hires WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.3899,45.66537,0.01))=1"
+        out['koa_hires'] = get('https://koa.ipac.caltech.edu/TAP/sync?' + urllib.parse.urlencode(dict(query=q, format='csv')), tries=2).decode()[:1500]
+    except Exception as e:
+        out['koa_hires'] = str(e)[:200]
+    ids = {}
+    for n, (r, d) in dict(K07833=(296.78555, 42.880291), K02770=(290.25385, 48.360821), K03508=(0, 0)).items():
+        if r:
+            q = f"SELECT source_id,phot_g_mean_mag,ruwe,ipd_frac_multi_peak,radial_velocity FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{r},{d},0.0016667))"
+            try:
+                ids[n] = get('https://gea.esac.esa.int/tap-server/tap/sync', urllib.parse.urlencode(dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q)).encode(), tries=8).decode()
+            except Exception as e:
+                ids[n] = str(e)[:200]
+    out['gaia_dr4'] = ids
+    return out
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    names = sys.argv[1:] or ['oxygen', 'tides', 'tidal', 'tcrb', 'v630', 'vanished', 'gaia422', 'trials']
+    names = sys.argv[1:] or ['oxygen', 'tides', 'tidal', 'tcrb', 'v630', 'vanished', 'gaia422', 'trials', 'v630_deep', 'k422_archives']
 
     def one(n):
         t = time.time()
