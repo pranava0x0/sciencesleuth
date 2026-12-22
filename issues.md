@@ -76,7 +76,7 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 
 - eVA files are line-level with versioned orders, replacement rows for cancelled lines and a fiscal-year layout; the order-total rule is in the script.
 - Universities follow their own purchasing manuals; the check reads only the state agency manual.
-- The 2022 and 2024 amendments to Va. Code 2.2-4303 were not retrieved. Manual page numbers were read with a PDF library outside the standard-library pipeline.
+- The 2022 and 2024 amendments to Va. Code 2.2-4303 are now read: [2022 c. 360](https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB964) (HB 964, eVA electronic bids, effective 1 July 2023), [2024 c. 438](https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB311) (HB 311, local electronic bids, effective 1 January 2025) and [2024 c. 544](https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0544) (HB 1116, non-transportation construction $200,000 to $300,000). None changes the $200,000 goods and services ceiling or any $10,000 figure; the $10,000 single quotation is in the state manual, not the statute. Manual page numbers were read with a PDF library outside the standard-library pipeline.
 - Round-number controls at $5,000 (1.7 times) and $25,000 (1.4 times) are unexplained; the pile-up could partly be vendors pricing just under $10,000. The Veterans Services and Norfolk State examples have no documents explaining the amounts.
 
 ## Washington contracts check (20 Dec 2026)
