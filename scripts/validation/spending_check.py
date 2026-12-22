@@ -296,7 +296,7 @@ def part_payments(raw, out):
 # ------------------------------------------------------------------ states
 def part_md(raw, out):
     rows = list(csv.DictReader((raw / 'md.csv').open(encoding='utf-8-sig')))
-    col = {re.sub(r'\W', '', k).lower(): k for k in rows[0]}
+    col = {re.sub(r'[\W_]', '', k).lower(): k for k in rows[0]}
     fyk, amk = next(v for k, v in col.items() if 'fiscalyear' in k), next(v for k, v in col.items() if 'amount' in k)
     ak, vk = next(v for k, v in col.items() if 'agency' in k), next(v for k, v in col.items() if 'vendor' in k or 'payee' in k)
     R = [(int(num(r[fyk])), num(r[amk]), r[ak], r[vk]) for r in rows if 2019 <= num(r[fyk]) <= 2026]
@@ -315,7 +315,7 @@ def part_wa(raw, out):
         for i, r in enumerate(csv.DictReader((raw / f'wa{y}.csv').open(encoding='utf-8-sig'))):
             n[y] = i + 1
             agency = re.match(r'\s*(\w+)', r['agency_number_agency_name'] or '')
-            fam[(agency[1] if agency else '', (r['agency_contract_no'] or '').strip().upper())].append((y, num(r['contract_modifications'] or r['agency_contract_amendment']), i, r))
+            fam[(agency[1] if agency else '', (r['agency_contract_no'] or '').strip().upper())].append((y, (r.get('agency_contract_amendment') or '').strip().upper() not in ('', (r['agency_contract_no'] or '').strip().upper()), i, r))
 
     def day(s):
         for f in ('%m/%d/%Y', '%Y-%m-%d'):
@@ -325,7 +325,7 @@ def part_wa(raw, out):
                 pass
     P, big, exact_all = [], C(), C()
     for key, rs in fam.items():
-        rs.sort(key=lambda x: x[:3])
+        rs.sort(key=lambda x: (x[1], x[0], x[2]))  # original row before its amendments, then oldest report
         t = ' '.join((r['procurement_type'] or '').lower() for *_, r in rs)
         cl = 'emergency' if 'emergency' in t else 'exempt' if 'sole' in t and 'exempt' in t else 'sole' if 'sole' in t else 'other'
         mx = max(num(r['cost_of_contract']) for *_, r in rs)
