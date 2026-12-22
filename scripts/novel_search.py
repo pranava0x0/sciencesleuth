@@ -153,6 +153,7 @@ def planet():
     emit('planet-search.json',dict(selection=dict(inventory='Up to 12000 object keys in selected sector; lexicographic TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=1500,max_searched=250),
         searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
         caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
+    if __name__=='__main__':sys.modules['novel_search']=sys.modules[__name__]
     import planet_vet
     shortlist=[r for r in ranked if r['formal_snr']>=8 and r['observed_transits']>=3 and r['odd_even_sigma']<3 and abs(r['secondary_sigma'])<3 and r['harmonic_delta_log_likelihood']<0]
     emit('shortlist.json',shortlist[:3])
