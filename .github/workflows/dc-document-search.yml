@@ -1,0 +1,34 @@
+name: Document-first DC search
+on:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths: [scripts/dc_document_search.py, .github/workflows/dc-document-search.yml]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out exact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install native PDF reader
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+      - name: Inspect documents
+        run: python3 scripts/dc_document_search.py
+      - name: Archive originals and derivatives
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: dc-document-first
+          path: source-audit/document-first
+          retention-days: 90
