@@ -223,7 +223,8 @@ def main():
     print(f'{len(kois)} candidates in the sample', file=sys.stderr)
     if a.reduce:
         matches = json.loads((RAW / 'gaia_match.json').read_text())
-        tables = json.loads((RAW / 'gaia_orbit_tables.json').read_text()) if (RAW / 'gaia_orbit_tables.json').exists() else {}
+        tables = (json.loads((RAW / 'gaia_orbit_tables.json').read_text()) if (RAW / 'gaia_orbit_tables.json').exists()
+                  else dict(tables=[], rows={}, failed=['all tables: no saved orbit-table download']))
     else:
         matches = fetch_matches(kois)
         ids = sorted({m['match']['source_id'] for m in matches.values() if m['match']} | {BOYAJIAN['source_id']})
@@ -234,7 +235,7 @@ def main():
             tables = fetch_orbit_tables(ids)
         except RuntimeError as err:
             print(f'orbit tables not fetched: {err}', file=sys.stderr)
-            tables = {}
+            tables = dict(tables=[], rows={}, failed=[f'all tables: {err}'])    # a failed lookup is recorded, not read as absence
     build_reduced(kois, matches, tables)
 
 

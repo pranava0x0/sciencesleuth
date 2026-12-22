@@ -40,12 +40,15 @@ class Wobble(unittest.TestCase):
         rng = np.random.default_rng(8)
         star = dict(gaia=dict(parallax='1.5', parallax_error='0.02'), points=simulate(rng).tolist())
         target = dict(kepoi_name='K00001.01', koi_disposition='CANDIDATE', source_id='1', koi_period='700', koi_time0bk='500', koi_prad='11')
-        src = dict(stars={'1': star}, targets=[target], gaia_tables_failed=['gaiadr4.nss_two_body_orbit: failed after 6 tries'])
+        src = dict(stars={'1': star}, targets=[target], gaia_tables_checked=['gaiadr4.' + t for t in sorted(w.ORBIT_TABLES)],
+                   gaia_tables_failed=['gaiadr4.nss_two_body_orbit: failed after 6 tries'])
         out = w.run(src)
         self.assertEqual(out['gaia_tables_failed'], src['gaia_tables_failed'])
         self.assertEqual(out['targets'][0]['gaia_tables_unchecked'], ['nss_two_body_orbit'])
         del src['gaia_tables_failed']
         self.assertIsNone(w.run(src)['gaia_tables_failed'])
+        src['gaia_tables_checked'] = []                     # the table list itself could not be fetched
+        self.assertEqual(w.run(src)['gaia_tables_unchecked'], sorted(w.ORBIT_TABLES))
 
     def test_recovers_injected_amplitude_and_parallax(self):
         rng = np.random.default_rng(2)
