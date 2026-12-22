@@ -93,6 +93,11 @@ def company_keys(name):
     return {k for k in map(company_key, parts) if len(k) >= 3}
 
 
+def compact(keys):
+    """The same names without spaces, so 'Acme Paint' meets 'AcmePaint'. Short names are left out: they collide."""
+    return {c for c in (k.replace(' ', '') for k in keys) if len(c) >= 8}
+
+
 def person_key(name):
     """(first, last, middle initial or ''), or None if this is not clearly a person's name."""
     s = re.sub(r"[.'’]", '', (name or '').upper()).strip()
@@ -115,7 +120,7 @@ def same_person(a, b):
 def employer_match(employer, keys):
     """'exact', 'near' (one name starts with the other, two words or more) or ''."""
     ks = company_keys(employer)
-    if ks & keys:
+    if ks & keys or compact(ks) & compact(keys):
         return 'exact'
     for a in ks:
         for b in keys:
@@ -377,6 +382,14 @@ def links(orders, contracts, contributions, owners, certified, offices=None, off
     for v, ks in keys.items():
         for k in ks:
             by_alias[k].add(v)
+    squeezed = defaultdict(set)
+    for v, ks in keys.items():
+        for k in compact(ks):
+            squeezed[k].add(v)
+
+    def named(text):
+        ks = company_keys(text)
+        return {v for k in ks for v in by_alias.get(k, ())} | {v for k in compact(ks) for v in squeezed.get(k, ())}
     own = defaultdict(set)
     for r in owners:
         pk = person_key(r['NAME'])
@@ -412,12 +425,13 @@ def links(orders, contracts, contributions, owners, certified, offices=None, off
         rec['office'] = office(rec['committee'], offices)
         pk = person_key(g['CONTRIBUTORNAME'])
         if 'individual' not in kind and 'candidate' not in kind:
-            for v in {v for k in company_keys(g['CONTRIBUTORNAME']) for v in by_alias.get(k, ())}:
+            for v in named(g['CONTRIBUTORNAME']):
                 out[v].append(dict(rec, grade='A', donor=g['CONTRIBUTORNAME'], type=g['CONTRIBUTORTYPE']))
             continue
-        cand = set()
+        cand = named(g['EMPLOYER'])
         for k in company_keys(g['EMPLOYER']):
-            cand |= by_alias.get(k, set()) | (prefix.get(' '.join(k.split()[:2]), set()) if len(k.split()) >= 2 else set())
+            if len(k.split()) >= 2:
+                cand |= prefix.get(' '.join(k.split()[:2]), set())
         matched = set()
         for v in cand:
             m = employer_match(g['EMPLOYER'], keys[v])
@@ -440,11 +454,11 @@ def links(orders, contracts, contributions, owners, certified, offices=None, off
         for g in grades['A'] + grades['B']:
             g['covered_by'] = [(c['number'], round(c['amount']), c['award'].isoformat(), c['end'].isoformat(), c['agency']) for c in rule_window(con.get(v, []), date.fromisoformat(g['date']), g['office'])]
             g['recent_orders'] = rule_orders(placed.get(v, []), date.fromisoformat(g['date']), g['office'])
-        named = grades['A'] + grades['B']
+        shown = grades['A'] + grades['B']
         res.append(dict(key=v, orders_total=round(total[v]), contracts=len(con.get(v, [])),
                         sums={x: dict(gifts=len(y), usd=round(sum(g['amount'] for g in y), 2)) for x, y in grades.items()},
-                        by_recipient=Counter({c: round(sum(g['amount'] for g in named if g['committee'] == c), 2) for c in {g['committee'] for g in named}}).most_common(),
-                        named=sorted(named, key=lambda g: g['date']), rule_checks=sum(bool(g['covered_by']) for g in named), order_checks=sum(bool(g['recent_orders']) and not g['covered_by'] for g in named)))
+                        by_recipient=Counter({c: round(sum(g['amount'] for g in shown if g['committee'] == c), 2) for c in {g['committee'] for g in shown}}).most_common(),
+                        named=sorted(shown, key=lambda g: g['date']), rule_checks=sum(bool(g['covered_by']) for g in shown), order_checks=sum(bool(g['recent_orders']) and not g['covered_by'] for g in shown)))
     res.sort(key=lambda r: (-r['rule_checks'], -r['order_checks'], -(r['sums']['A']['usd'] + r['sums']['B']['usd']), r['key']))
     return res
 
