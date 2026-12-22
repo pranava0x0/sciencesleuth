@@ -1,0 +1,44 @@
+name: Novel lead search
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths:
+      - scripts/novel_search.py
+      - .github/workflows/novel-search.yml
+permissions:
+  contents: read
+jobs:
+  search:
+    if: "!contains(github.event.head_commit.message, '[no research rerun]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        domain: [planet, spending]
+    steps:
+      - name: Check out exact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install distribution astronomy packages
+        if: matrix.domain == 'planet'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-numpy python3-scipy python3-astropy
+      - name: Run bounded original search
+        if: matrix.domain == 'planet' || !contains(github.event.head_commit.message, '[planet only]')
+        run: /usr/bin/python3 scripts/novel_search.py ${{ matrix.domain }}
+      - name: Preserve original inputs and search results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: novel-search-${{ matrix.domain }}
+          path: data/raw/new/novel-search
+          retention-days: 90

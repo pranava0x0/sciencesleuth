@@ -1,0 +1,2547 @@
+{
+ "api": "https://api.usaspending.gov/api/v2/download/transactions/",
+ "columns": [
+  "contract_transaction_unique_key",
+  "contract_award_unique_key",
+  "award_id_piid",
+  "modification_number",
+  "transaction_number",
+  "federal_action_obligation",
+  "base_and_exercised_options_value",
+  "base_and_all_options_value",
+  "action_date",
+  "awarding_agency_name",
+  "awarding_sub_agency_name",
+  "award_type_code",
+  "action_type_code",
+  "solicitation_procedures_code",
+  "extent_competed_code",
+  "type_of_set_aside_code",
+  "simplified_procedures_for_certain_commercial_items_code",
+  "commercial_item_acquisition_procedures_code"
+ ],
+ "download_requests": [
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2023-10-31",
+       "start_date": "2023-10-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T04:54:29+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2023-11-30",
+       "start_date": "2023-11-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T04:56:55+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-03-31",
+       "start_date": "2026-03-16"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:01:30+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-03-31",
+       "start_date": "2026-03-16"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:03:17+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2023-12-31",
+       "start_date": "2023-12-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:03:25+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-01-31",
+       "start_date": "2024-01-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:07:20+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-02-29",
+       "start_date": "2024-02-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:11:50+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-03-31",
+       "start_date": "2024-03-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:14:21+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-03-15",
+       "start_date": "2026-03-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:16:04+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-04-30",
+       "start_date": "2024-04-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:19:11+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-05-31",
+       "start_date": "2024-05-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:23:16+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-03-31",
+       "start_date": "2024-03-16"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:24:57+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-06-30",
+       "start_date": "2024-06-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:28:36+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-07-31",
+       "start_date": "2024-07-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:32:11+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-08-31",
+       "start_date": "2024-08-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:36:01+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-03-15",
+       "start_date": "2024-03-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:39:24+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-09-30",
+       "start_date": "2024-09-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:40:42+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-10-31",
+       "start_date": "2024-10-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:44:04+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-08-31",
+       "start_date": "2026-08-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:46:07+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-11-30",
+       "start_date": "2024-11-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:46:29+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-07-31",
+       "start_date": "2026-07-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:47:58+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2024-12-31",
+       "start_date": "2024-12-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:48:30+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-01-31",
+       "start_date": "2025-01-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:50:22+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-06-30",
+       "start_date": "2026-06-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:51:48+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-02-28",
+       "start_date": "2025-02-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:52:09+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-03-31",
+       "start_date": "2025-03-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:54:07+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-05-31",
+       "start_date": "2026-05-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:55:05+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-04-30",
+       "start_date": "2025-04-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:56:37+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-04-30",
+       "start_date": "2026-04-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:57:17+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-05-31",
+       "start_date": "2025-05-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T05:59:21+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-03-31",
+       "start_date": "2026-03-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:00:45+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-06-30",
+       "start_date": "2025-06-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:01:24+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-07-31",
+       "start_date": "2025-07-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:03:58+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-02-28",
+       "start_date": "2026-02-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:04:26+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-08-31",
+       "start_date": "2025-08-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:06:05+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2026-01-31",
+       "start_date": "2026-01-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:07:13+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-09-30",
+       "start_date": "2025-09-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:08:51+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-12-31",
+       "start_date": "2025-12-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:10:34+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-10-31",
+       "start_date": "2025-10-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:12:57+00:00"
+  },
+  {
+   "body": {
+    "columns": [
+     "contract_transaction_unique_key",
+     "contract_award_unique_key",
+     "award_id_piid",
+     "modification_number",
+     "transaction_number",
+     "federal_action_obligation",
+     "base_and_exercised_options_value",
+     "base_and_all_options_value",
+     "action_date",
+     "awarding_agency_name",
+     "awarding_sub_agency_name",
+     "award_type_code",
+     "action_type_code",
+     "solicitation_procedures_code",
+     "extent_competed_code",
+     "type_of_set_aside_code",
+     "simplified_procedures_for_certain_commercial_items_code",
+     "commercial_item_acquisition_procedures_code"
+    ],
+    "file_format": "csv",
+    "filters": {
+     "award_amounts": [
+      {
+       "lower_bound": 50000,
+       "upper_bound": 20000000
+      }
+     ],
+     "award_type_codes": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "time_period": [
+      {
+       "date_type": "action_date",
+       "end_date": "2025-11-30",
+       "start_date": "2025-11-01"
+      }
+     ]
+    },
+    "limit": 500000
+   },
+   "status": 200,
+   "url": "https://api.usaspending.gov/api/v2/download/transactions/",
+   "utc": "2026-12-22T06:13:07+00:00"
+  }
+ ],
+ "files": [
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1231999,
+   "end": "2023-10-31",
+   "file": "2023-10.zip",
+   "rows": 49131,
+   "sha256": "fe67bc0530abe7c5321fcbf46a4d10807c9abb4df741eb957c8ac0bee7959be4",
+   "start": "2023-10-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1360480,
+   "end": "2023-11-30",
+   "file": "2023-11.zip",
+   "rows": 53845,
+   "sha256": "d15f036e622a4f49ab5730c000a2845a7066c738f8ec361f6b251acc2c849eab",
+   "start": "2023-11-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1430433,
+   "end": "2023-12-31",
+   "file": "2023-12.zip",
+   "rows": 56325,
+   "sha256": "44601710801946f25be95b37c7f67552cea1732cf5ffbecf41ee1557aa32f0b8",
+   "start": "2023-12-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1573188,
+   "end": "2024-01-31",
+   "file": "2024-01.zip",
+   "rows": 63900,
+   "sha256": "4c2068873473f7e3081631af3ae81cde190dadd4b1fc3d70c21656c03f6f68b3",
+   "start": "2024-01-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1621075,
+   "end": "2024-02-29",
+   "file": "2024-02.zip",
+   "rows": 63453,
+   "sha256": "29ff7407084ac24d1a06ad360d16da6e597860f382fd8c4291366d3f1be3bfbf",
+   "start": "2024-02-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1730363,
+   "end": "2024-03-31",
+   "file": "2024-03.zip",
+   "rows": 66938,
+   "sha256": "c201f51e104f1062b00b70365002a14c03786606947f91a3a557325b3b04f44d",
+   "start": "2024-03-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1701520,
+   "end": "2024-04-30",
+   "file": "2024-04.zip",
+   "rows": 65191,
+   "sha256": "41eaaf7bbebd3c14d5427a616e914d2d3cc8d6c288dc9b1d994e6a0c47f05bf8",
+   "start": "2024-04-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1803676,
+   "end": "2024-05-31",
+   "file": "2024-05.zip",
+   "rows": 69475,
+   "sha256": "7f2826895f7dba0e304d3b5474750045c07dda4e1bd70c7f1e3b098ca7a75725",
+   "start": "2024-05-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1615584,
+   "end": "2024-06-30",
+   "file": "2024-06.zip",
+   "rows": 61472,
+   "sha256": "8475904edd54756f44012e603eb254f9fa7370600b2d6bb7aefc86ba4c493a4c",
+   "start": "2024-06-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1951143,
+   "end": "2024-07-31",
+   "file": "2024-07.zip",
+   "rows": 75491,
+   "sha256": "8019da6a5491ef4d072f29cd7aa65d438d20328409c3e12ff27d6b81a49d9f9f",
+   "start": "2024-07-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 2191366,
+   "end": "2024-08-31",
+   "file": "2024-08.zip",
+   "rows": 84705,
+   "sha256": "dd3c0651b1d1d1427ba104893d95ba3efc373d14edc971be4fe074d20344cb6b",
+   "start": "2024-08-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 2969667,
+   "end": "2024-09-30",
+   "file": "2024-09.zip",
+   "rows": 116628,
+   "sha256": "758b3eeb03e9a44429cac116f810061a377cb4e45e1831b87a3582a8f0fb9ae5",
+   "start": "2024-09-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1310214,
+   "end": "2024-10-31",
+   "file": "2024-10.zip",
+   "rows": 52443,
+   "sha256": "82ae7b200ad9c5a341d620d9d0a58a5de2b059708d692a13f7aa94f71af86059",
+   "start": "2024-10-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1240930,
+   "end": "2024-11-30",
+   "file": "2024-11.zip",
+   "rows": 48775,
+   "sha256": "e82b9c1d21df1c2789ed84e28924e8ff5293352fb127f3c59175e93d1c87e09d",
+   "start": "2024-11-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1370024,
+   "end": "2024-12-31",
+   "file": "2024-12.zip",
+   "rows": 53031,
+   "sha256": "7e0a94a4ceb90f6347142e136450a5108bfec877394f5dde96dde959b99f9e97",
+   "start": "2024-12-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1408563,
+   "end": "2025-01-31",
+   "file": "2025-01.zip",
+   "rows": 54918,
+   "sha256": "f8143244db822d9b9ea1b1cf31781156ce3418a1e47f9fc0ceab16c36495ea0c",
+   "start": "2025-01-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1488052,
+   "end": "2025-02-28",
+   "file": "2025-02.zip",
+   "rows": 58528,
+   "sha256": "b866b07c4522dda46deba690cbf87c7b8ae391cfa5c69721f1383574c05c2e68",
+   "start": "2025-02-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1813094,
+   "end": "2025-03-31",
+   "file": "2025-03.zip",
+   "rows": 72648,
+   "sha256": "4ebc77ab500ade7fc33aa5e669697a6c4622bff92e318adf698c3f6bee15c9d2",
+   "start": "2025-03-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1845447,
+   "end": "2025-04-30",
+   "file": "2025-04.zip",
+   "rows": 75329,
+   "sha256": "459c2131c65103cff1363ddb137800f4e20d7a43478530b4354ccf841f6c8e9b",
+   "start": "2025-04-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1779122,
+   "end": "2025-05-31",
+   "file": "2025-05.zip",
+   "rows": 72643,
+   "sha256": "94139c28039feacfc5533c6e0e4a84723dec232ddf32a8f1537cf00abdda223b",
+   "start": "2025-05-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1645388,
+   "end": "2025-06-30",
+   "file": "2025-06.zip",
+   "rows": 64037,
+   "sha256": "8b527e0527f025432a8a70da7a39b44a07c576319f315bb2fe02da9ac736e418",
+   "start": "2025-06-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1892273,
+   "end": "2025-07-31",
+   "file": "2025-07.zip",
+   "rows": 73830,
+   "sha256": "28fcac0f72e47cfebec7202232798286c04ff0842d759cb60b297d717255b03f",
+   "start": "2025-07-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1959166,
+   "end": "2025-08-31",
+   "file": "2025-08.zip",
+   "rows": 76112,
+   "sha256": "ac91a74b8f5daf120bcb0aa9d373da8f138e8992cf3bd3b20c0d71a9df000189",
+   "start": "2025-08-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 2851424,
+   "end": "2025-09-30",
+   "file": "2025-09.zip",
+   "rows": 113378,
+   "sha256": "d8f1764d77518797a241235c00c99245d382571bbdaa5eddf2eca4bee72dc08d",
+   "start": "2025-09-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 969970,
+   "end": "2025-10-31",
+   "file": "2025-10.zip",
+   "rows": 39603,
+   "sha256": "53ce7acca9f2489db3340beee1ef4b508309d7d8e5b30e78c74afc6114ed64ce",
+   "start": "2025-10-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 971561,
+   "end": "2025-11-30",
+   "file": "2025-11.zip",
+   "rows": 42397,
+   "sha256": "9ab7f8cdbf386b9eb2d984b28c54acb33d2e9ddb231b7789a56f7ac94e1c8e39",
+   "start": "2025-11-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1425158,
+   "end": "2025-12-31",
+   "file": "2025-12.zip",
+   "rows": 56924,
+   "sha256": "9ce99bfa5986cf2a59609f1c7c1d1c9a3108984ed4caa4ea1fbb3d6d378c7a01",
+   "start": "2025-12-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1429121,
+   "end": "2026-01-31",
+   "file": "2026-01.zip",
+   "rows": 56844,
+   "sha256": "81c34675eb5e54132ab5b4bdadfe2e611a6dffc969746d844ebc092a85662477",
+   "start": "2026-01-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1367608,
+   "end": "2026-02-28",
+   "file": "2026-02.zip",
+   "rows": 53936,
+   "sha256": "61d058aaf9d44970fd1e1d9528f0d17e59d7a7408b25d3e651ae277ec083a8b7",
+   "start": "2026-02-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1761807,
+   "end": "2026-03-31",
+   "file": "2026-03.zip",
+   "rows": 70002,
+   "sha256": "dc33f5ac5abdcd6787b6c25fa3bfb1564c0b8433f275348041ba2b25f6255a7a",
+   "start": "2026-03-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1651550,
+   "end": "2026-04-30",
+   "file": "2026-04.zip",
+   "rows": 65476,
+   "sha256": "1e5e144c36de1e3a89802a1b1aa425ae74694679c8bd30adeed03b979f7b9256",
+   "start": "2026-04-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1606705,
+   "end": "2026-05-31",
+   "file": "2026-05.zip",
+   "rows": 63389,
+   "sha256": "83fdb838ba4bd2bc39323465e26b33995f721cc5265a58bd48b953155b0b7287",
+   "start": "2026-05-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 1832843,
+   "end": "2026-06-30",
+   "file": "2026-06.zip",
+   "rows": 73511,
+   "sha256": "be85b34a928ef9e90b3bb24e5f1552b9c93e16c57860c359fb1bb76dca676e31",
+   "start": "2026-06-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 2167729,
+   "end": "2026-07-31",
+   "file": "2026-07.zip",
+   "rows": 92098,
+   "sha256": "cd39c09beb807008ec82b3e223f098f8ced8b7e674698d7036eb44c15a2b4297",
+   "start": "2026-07-01"
+  },
+  {
+   "award_total_filter": [
+    {
+     "lower_bound": 50000,
+     "upper_bound": 20000000
+    }
+   ],
+   "bytes": 2056996,
+   "end": "2026-08-31",
+   "file": "2026-08.zip",
+   "rows": 78951,
+   "sha256": "c6b80bf0c6ab2d7c39e4f0d933d9b1e128a94e464eb5f0599160012f0633cf8b",
+   "start": "2026-08-01"
+  },
+  {
+   "award_total_filter": null,
+   "bytes": 5271317,
+   "end": "2024-03-15",
+   "file": "check-2024-03-a.zip",
+   "rows": 277920,
+   "sha256": "b23a345f00d3444d081bf6f380daba548b609262c16c2cd6ba2aba91b1a99afc",
+   "start": "2024-03-01"
+  },
+  {
+   "award_total_filter": null,
+   "bytes": 4923751,
+   "end": "2024-03-31",
+   "file": "check-2024-03-b.zip",
+   "rows": 255071,
+   "sha256": "6a2282b82fcb8acad55922faf95d5260f7c8200ce8e8e1923c852432a61edc7d",
+   "start": "2024-03-16"
+  },
+  {
+   "award_total_filter": null,
+   "bytes": 4946977,
+   "end": "2026-03-15",
+   "file": "check-2026-03-a.zip",
+   "rows": 264404,
+   "sha256": "38a7f797b8e071387dc1354cde875c20fc68192e91ea59fb3060c0525cd77745",
+   "start": "2026-03-01"
+  },
+  {
+   "award_total_filter": null,
+   "bytes": 5723265,
+   "end": "2026-03-31",
+   "file": "check-2026-03-b.zip",
+   "rows": 301095,
+   "sha256": "96e3e805389efa18da8459970ae6f19d4b6c311a3dcfdd8eeeadb3e70bee7cd5",
+   "start": "2026-03-16"
+  }
+ ],
+ "requests": {
+  "by_status": {
+   "200": 637
+  },
+  "total": 637
+ },
+ "retrieved": "2026-12-22",
+ "rows": {
+  "base": 823381,
+  "in_range": 203447,
+  "transactions": 2335357
+ },
+ "rule_files": [
+  {
+   "bytes": 100336,
+   "file": "fr-2025-16412.xml",
+   "sha256": "c1e8b9f786f83dd628bb47226b365e06fa39bee9f13484ab7dda6b70884e71e1"
+  },
+  {
+   "bytes": 8907,
+   "file": "fr-2025-16412.json",
+   "sha256": "b8af1876d45c3d55cdc076639e85c415843382764ffb95b458dd535b87b3cfde"
+  }
+ ]
+}

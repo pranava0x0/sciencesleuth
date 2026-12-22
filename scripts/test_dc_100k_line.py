@@ -20,7 +20,7 @@ class HundredKLine(unittest.TestCase):
   self.assertTrue(all(r['POTOTAL']>0 and r['STATUS'].lower() not in('cancelled','canceled') for r in self.rows))
   b={x['kind']+str(x['lo']):x['count'] for x in h['bins']}
   self.assertEqual(b['below99000'],315);self.assertEqual(b['exact100000'],633);self.assertEqual(b['above100000'],61)
-  self.assertEqual(len(self.d['near_orders']),315);self.assertIn('948',self.d['title'])
+  self.assertEqual(len(self.d['near_orders']),315);self.assertEqual(h['near_count'] + h['exact_count'], 948)
  def test_contract_field_split(self):
   near=[r for r in self.rows if 99000<=r['POTOTAL']<100000];ex=[r for r in self.rows if r['POTOTAL']==100000]
   for name,grp in(('near',near),('exact',ex)):
