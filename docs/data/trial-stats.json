@@ -129,11 +129,11 @@
  },
  "spread_label_check": {
   "standard error": {
-   "outcomes_checked": 87,
-   "trials": 23,
-   "set aside: averages may be correlated": 15191,
+   "outcomes_checked": 105,
+   "trials": 25,
+   "set aside: averages may be correlated": 15173,
    "set aside: possible cluster design": 301,
-   "fits label": 86,
+   "fits label": 104,
    "set aside as possibly correlated with a mismatch": 41,
    "fits neither": 1,
    "set aside with a mismatch": 4
@@ -239,8 +239,8 @@
    "-0.4": 0,
    "-0.3": 1,
    "-0.2": 5,
-   "-0.1": 33,
-   "0.0": 45,
+   "-0.1": 35,
+   "0.0": 61,
    "0.1": 2,
    "0.2": 0,
    "0.3": 0,
