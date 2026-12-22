@@ -61,20 +61,22 @@ def fixed(t,f,e,period,epoch,duration):
         m=np.arange(len(events))!=j
         if m.any():loo.append(float(np.sum(w[m]*depths[m])/np.sqrt(w[m].sum())))
     return dict(events=events,depth_ppm=depth,error_ppm=err,z=depth/err,min_leave_one_event_out_z=min(loo) if loo else None)
-def run():
-    frozen=json.loads((source.ROOT/'data/research/planet-search-107.json').read_text())
-    candidate=next(r for r in frozen['ranked'] if r['tic']=='11637334')
+def run(candidate=None):
+    if candidate is None:
+        frozen=json.loads((source.ROOT/'data/research/planet-search-107.json').read_text())
+        candidate=next(r for r in frozen['ranked'] if r['tic']=='11637334')
     tid=candidate['tic'];period=candidate['period_days'];epoch=candidate['epoch_btjd'];duration=candidate['duration_hours']/24
-    paths=[(107,source.save('followup/107.fits',candidate['source']))];inventory=[]
+    paths=[(candidate['sector'],source.save('followup/'+tid+'/discovery.fits',candidate['source']))];inventory=[]
     digits=tid.zfill(16);sub='/'.join(digits[i:i+4] for i in range(0,16,4))
-    for sector in [2,3,29,30,42,43,69,70,96,97,106]:
+    for sector in [2,3,29,30,42,43,69,70,96,97,105,106]:
+        if sector==candidate['sector']:continue
         prefix='tess/public/tid/s%04d/%s/'%(sector,sub)
         url='https://stpubdata.s3.amazonaws.com/?'+urllib.parse.urlencode({'list-type':2,'prefix':prefix,'max-keys':100})
-        root=ET.fromstring(source.save('followup/list-%03d.xml'%sector,url).read_bytes())
+        root=ET.fromstring(source.save('followup/'+tid+'/list-%03d.xml'%sector,url).read_bytes())
         if root.findtext('s:IsTruncated',namespaces=NS)!='false':raise ValueError('Truncated target listing')
         keys=[x.text for x in root.findall('s:Contents/s:Key',NS) if x.text.endswith('_lc.fits')]
         inventory.append(dict(sector=sector,files=keys))
-        if keys:paths.append((sector,source.save('followup/%03d.fits'%sector,'https://stpubdata.s3.amazonaws.com/'+sorted(keys)[-1])))
+        if keys:paths.append((sector,source.save('followup/'+tid+'/%03d.fits'%sector,'https://stpubdata.s3.amazonaws.com/'+sorted(keys)[-1])))
     results=[]
     for sector,path in paths:
         for column in ['PDCSAP_FLUX','SAP_FLUX']:
@@ -82,7 +84,7 @@ def run():
                 try:
                     t,f,e=prepare(path,column,window,period,epoch,duration)
                     row=dict(sector=sector,column=column,window_days=window,**fixed(t,f,e,period,epoch,duration))
-                    if sector==107 and column=='PDCSAP_FLUX' and window==1.5:
+                    if sector==candidate['sector'] and column=='PDCSAP_FLUX' and window==1.5:
                         model=BoxLeastSquares(t,f,e)
                         periods=1/np.linspace(1/13,1/.7,12000)[::-1];durations=np.arange(1,9)/24
                         power=model.power(periods,durations,objective='snr',oversample=5);j=int(np.argmax(power.power))
@@ -94,6 +96,6 @@ def run():
                     results.append(row)
                     source.emit('vet-progress.json',row)
                 except Exception as exc:results.append(dict(sector=sector,column=column,window_days=window,error=str(exc)))
-    source.emit('planet-vetting.json',dict(target=candidate,inventory=inventory,results=results,
+    source.emit('planet-vetting-'+tid+'.json',dict(target=candidate,inventory=inventory,results=results,
         caveat='Fixed discovery ephemeris; older-sector non-detections may reflect accumulated period uncertainty. No neighbor/pixel or catalog-complete validation. Formal errors do not include correlated noise. No planet established.'))
 if __name__=='__main__':run()

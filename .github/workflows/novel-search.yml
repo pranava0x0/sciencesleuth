@@ -12,11 +12,17 @@ jobs:
   search:
     if: "!contains(github.event.head_commit.message, '[no research rerun]')"
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        domain: [planet, spending]
+        include:
+          - domain: planet
+            sector: 107
+          - domain: planet
+            sector: 106
+          - domain: spending
+            sector: 0
     steps:
       - name: Check out exact commit
         env:
@@ -34,11 +40,13 @@ jobs:
           sudo apt-get install -y -qq python3-numpy python3-scipy python3-astropy
       - name: Run bounded original search
         if: matrix.domain == 'planet' || !contains(github.event.head_commit.message, '[planet only]')
+        env:
+          TESS_SECTOR: ${{ matrix.sector }}
         run: /usr/bin/python3 scripts/novel_search.py ${{ matrix.domain }}
       - name: Preserve original inputs and search results
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: novel-search-${{ matrix.domain }}
+          name: novel-search-${{ matrix.domain }}-${{ matrix.sector }}
           path: data/raw/new/novel-search
           retention-days: 90

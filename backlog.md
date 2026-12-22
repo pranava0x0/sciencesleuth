@@ -64,3 +64,7 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 - [ ] Obtain the hardware invoices, receiving reports, signed BPA-PS-26-0029 and C14711-V2 agreement; determine whether each order covers a separate authorized requirement.
 - [ ] Establish a new planet through independent observations and false-positive checks. Catalog absence and a periodogram maximum do not meet this requirement.
 - [ ] Recover previously unread document content from a suitable scan; the existing shred benchmark tests do not accomplish that.
+
+## Expanded original searches
+- [ ] Execute a bounded 500-star target across TESS sectors 106/107, excluding community candidates, with SAP/PDC and repeat-sector follow-up of qualifying signals. Save actual coverage separately from requested limits.
+- [ ] Extend linked-order search to FY2022–2026 and inspect vouchers and source agreements for additional suppliers.
