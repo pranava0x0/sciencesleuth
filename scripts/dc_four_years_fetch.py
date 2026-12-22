@@ -2,9 +2,10 @@
 import json,urllib.parse,concurrent.futures,hashlib
 from pathlib import Path
 from fetch_cases import fetch,save,RAW
+from dc_dates import order_between  # calendar years in corrected local time; see scripts/dc_dates.py
 BASE='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16'
 def query(year,**kwargs):
- where="ORDEREDDATE >= TIMESTAMP '%d-01-01 00:00:00' AND ORDEREDDATE < TIMESTAMP '%d-01-01 00:00:00'"%(year,year+1)
+ where=order_between('ORDEREDDATE','%d-01-01'%year,'%d-01-01'%(year+1))
  return BASE+'/query?'+urllib.parse.urlencode(dict(f='json',where=where,**kwargs))
 def chunk(job):
  year,offset=job
