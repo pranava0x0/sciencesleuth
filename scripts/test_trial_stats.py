@@ -52,6 +52,8 @@ def main():
     assert not t.clean_scope(rec(pValueComment='One-sided test')) and not t.clean_scope(rec(nonInferiorityType='NON_INFERIORITY'))
     assert t.impossible(rec(paramType='Odds Ratio (OR)', paramValue='-1.09', ciLowerLimit='-1.8', ciUpperLimit='-0.39')) == ['negative_ratio_registry_label']
     assert t.impossible(rec(pValue='81.73')) == ['p_above_one']
+    assert t.impossible(rec(pValue='<1.5')) == [] and t.impossible(rec(pValue='>-0.05')) == [] and t.impossible(rec(pValue='<0.000')) == ['p_below_zero']
+    assert t.impossible(dict(paramType='Odds Ratio (OR)', paramValue='-1.09', pValue='0.2')) == ['negative_ratio_registry_label']
 
     # Spread: SDs of 2 in two groups of 50 give a standard error of 0.4 for the difference.
     arms = [dict(g='a', v='10', sd='2', n='50'), dict(g='b', v='11', sd='2', n='50')]
