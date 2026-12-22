@@ -174,6 +174,13 @@ def main():
         print('already complete; use --refresh to download again')
         return
     mode = 'at' if state['pages'] else 'wt'
+    # A run killed between checkpoints leaves rows, or half a gzip member, past the last
+    # checkpoint. Cut each file back to the size recorded with that checkpoint.
+    for n, size in (state.get('offsets') or {}).items():
+        f = RAW / f'{n}.jsonl.gz'
+        if state['pages'] and f.exists() and f.stat().st_size > size:
+            with open(f, 'r+b') as h:
+                h.truncate(size)
     version = get(f'{API}/version')
     files = {n: gzip.open(RAW / f'{n}.jsonl.gz', mode, encoding='utf-8') for n in ('analyses', 'baseline', 'studies')}
     started = datetime.now(timezone.utc).isoformat(timespec='seconds')
@@ -213,7 +220,10 @@ def main():
                 for n, f in files.items():
                     f.close()
                     files[n] = gzip.open(RAW / f'{n}.jsonl.gz', 'at', encoding='utf-8')
-                state_path.write_text(json.dumps(state))
+                state['offsets'] = {n: (RAW / f'{n}.jsonl.gz').stat().st_size for n in files}
+                tmp = state_path.with_suffix('.tmp')
+                tmp.write_text(json.dumps(state))
+                tmp.replace(state_path)
             if state['done'] or (limit and state['pages'] >= limit):
                 break
             time.sleep(0.3)
