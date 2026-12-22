@@ -30,15 +30,15 @@ def main():
                 parser=Forms();parser.feed(raw.decode(errors='replace'))
                 # Only structure and public linked resources; omit hidden state values.
                 if name=='cab-form-script':
-                    for query in ['invoice AND duplicate','invoice AND equipment']:
-                        query_id='duplicate' if 'duplicate' in query else 'equipment'
+                    for query in ['invoice AND duplicate','invoice AND equipment','invoice','contract']:
+                        query_id=query.replace(' AND ','-')
                         endpoint='https://app.cab.dc.gov/CabAsp/SearchDocs.aspx?minLevel=0&OriginalURL=Entire_Board_Database.aspx'
                         body=urllib.parse.urlencode(dict(searchtype='fulltext',parmCount='1',parm1='83',searchterms=query,from_date='',to_date='')).encode()
                         request=urllib.request.Request(endpoint,data=body,headers={'User-Agent':'Mozilla/5.0','Content-Type':'application/x-www-form-urlencoded'})
                         with urllib.request.urlopen(request,timeout=90) as response:result=response.read()
                         (BASE/('cab-'+query_id+'.html')).write_bytes(result)
                         parsed=Forms();parsed.feed(result.decode(errors='replace'))
-                        print('CASE_SEARCH '+json.dumps(dict(query=query,sha256=hashlib.sha256(result).hexdigest(),links=parsed.links[:45],text=re.sub('<[^>]+>',' ',result.decode(errors='replace'))[:12000])))
+                        print('CASE_SEARCH '+json.dumps(dict(query=query,sha256=hashlib.sha256(result).hexdigest(),links=parsed.links[:45],text=re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',result.decode(errors='replace')))[:8000])))
                 print('FORM_STRUCTURE '+json.dumps(dict(name=name,fields=[{k:v for k,v in f.items() if k!='value'} for f in parser.fields],links=parser.links)))
             else:
                 out=BASE/(name+'-native.txt')
@@ -56,6 +56,16 @@ def main():
                         textfile=child.with_suffix('.txt')
                         subprocess.run(['pdftotext','-layout',str(child),str(textfile)],check=True,timeout=60)
                         text=textfile.read_text(errors='replace')
+                        if sum(ord(c)<32 and c not in '\n\t\r\f' for c in text)>10 or len(text.strip())<80:
+                            ocrdir=BASE/('dgs-attachment-%02d-ocr'%number);ocrdir.mkdir(exist_ok=True)
+                            subprocess.run(['pdftoppm','-r','150','-png',str(child),str(ocrdir/'page')],check=True,timeout=120)
+                            parts=[]
+                            for png in sorted(ocrdir.glob('page-*.png')):
+                                stem=png.with_suffix('')
+                                subprocess.run(['tesseract',str(png),str(stem)],check=True,timeout=90,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+                                parts.append(stem.with_suffix('.txt').read_text())
+                            text='\n\f\n'.join(parts)
+                            (ocrdir/'combined.txt').write_text(text)
                         print('EMBEDDED_TEXT '+json.dumps(dict(number=number,sha256=hashlib.sha256(child.read_bytes()).hexdigest(),text=text[:12000])))
                 candidates=[]
                 for i,page in enumerate(pages):

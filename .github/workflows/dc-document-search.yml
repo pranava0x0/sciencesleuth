@@ -22,7 +22,7 @@ jobs:
       - name: Install native PDF reader
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq poppler-utils
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr
       - name: Inspect documents
         run: python3 scripts/dc_document_search.py
       - name: Archive originals and derivatives
