@@ -111,6 +111,45 @@ def quick_S(pts, period, t0_day, jitter, free_phase=False, accel=False):
     return float(orb @ np.linalg.solve(oc, orb)), orb, oc
 
 
+def edge_on_shape(t, period, t_conj, ecc, omega):
+    """Sky offset of the star (in units of its orbit size) for an edge-on orbit of eccentricity `ecc`
+    whose companion crosses in front at t_conj. It is zero at both conjunctions for any eccentricity."""
+    nu_c = math.pi / 2 - omega                                   # true anomaly at the transit
+    E_c = 2 * math.atan2(math.sqrt(1 - ecc) * math.sin(nu_c / 2), math.sqrt(1 + ecc) * math.cos(nu_c / 2))
+    t_peri = t_conj - (E_c - ecc * math.sin(E_c)) * period / (2 * math.pi)
+    M = 2 * np.pi * (t - t_peri) / period
+    E = M.copy()
+    for _ in range(60):
+        E = E - (E - ecc * np.sin(E) - M) / (1 - ecc * np.cos(E))
+    return (np.cos(E) - ecc) * math.cos(omega) - math.sqrt(1 - ecc ** 2) * np.sin(E) * math.sin(omega)
+
+
+def eccentric_fit(pts, period, t0_day, jitter):
+    """Best edge-on eccentric orbit tied to the transit time: grid over eccentricity and orientation,
+    with the size and sky direction fitted linearly. Returns chi-squared and the best values."""
+    err = np.hypot(pts[:, 5], jitter)
+    base = design(pts)
+    best = None
+    for ecc in np.arange(0.0, 0.91, 0.05):
+        for om in np.radians(np.arange(0, 360, 5)):
+            sh = edge_on_shape(pts[:, 0], period, t0_day, float(ecc), float(om))
+            X = np.column_stack([base, pts[:, 1] * sh, pts[:, 2] * sh])
+            beta, _, chi2 = wls(X, pts[:, 4], err)
+            if best is None or chi2 < best[0]:
+                best = (chi2, float(ecc), float(np.degrees(om)), float(math.hypot(beta[5], beta[6])))
+            if ecc == 0:
+                break
+    return dict(chi2=best[0], eccentricity=best[1], omega_deg=best[2], size_mas=best[3])
+
+
+def ellipse_axes(o):
+    """Semi-major and semi-minor axes of the sky ellipse traced by the four free-phase terms."""
+    A, B, C, D = o
+    u, v = A * A + B * B + C * C + D * D, A * D - B * C
+    a = math.sqrt((u + math.sqrt(max(u * u - 4 * v * v, 0.0))) / 2)
+    return a, (abs(v) / a if a else 0.0)
+
+
 def wrong_ephemeris_fraction(pts, f, source_id):
     """Share of random wrong periods (150 to 2000 d) and phases that fit this star at least as well."""
     rng = np.random.default_rng(int(source_id) % (2 ** 32))
@@ -124,7 +163,7 @@ def detail(pts, t, f):
     A, B = f['orbit']
     S_acc = quick_S(pts, P, t0, jit, accel=True)[0]
     S4, orb4, oc4 = quick_S(pts, P, t0, jit, free_phase=True)
-    periods = np.arange(150.0, 2500.0, 5.0)
+    periods = np.arange(150.0, 2500.0, 2.0)
     scan = [quick_S(pts, p, t0, jit, free_phase=True)[0] for p in periods]
     half = pts[:, 0] < np.median(pts[:, 0])
     halves = [fit(pts[sel], P, t0)['orbit'] for sel in (half, ~half)]
@@ -137,10 +176,28 @@ def detail(pts, t, f):
     phase = ((pts[:, 0] - t0) / P) % 1.0
     points = [[round(float(ph), 4), round(float(r / g), 4), round(float(e / abs(g)), 4)]
               for ph, r, g, e in zip(phase[keep], resid[keep], proj[keep], np.hypot(pts[keep, 5], jit))]
+    S4_acc = quick_S(pts, P, t0, jit, free_phase=True, accel=True)[0]
+    rng = np.random.default_rng(int(t['source_id']) % (2 ** 32) + 1)
+    random_periods = [quick_S(pts, rng.uniform(150, 2000), 0.0, jit, free_phase=True)[0] for _ in range(1000)]
+    near = periods[np.array(scan) > max(scan) - 4]
+    semi_major, semi_minor = ellipse_axes(orb4)
+    err = np.hypot(pts[:, 5], jit)
+    chi2_none = wls(design(pts), pts[:, 4], err)[2]
+    chi2_free = wls(design(pts, P, t0, True), pts[:, 4], err)[2]
+    chi2_circ = wls(X, pts[:, 4], err)[2]
+    ecc = eccentric_fit(pts, P, t0, jit)
+    size = max(semi_major, ecc['size_mas'] * (1 + ecc['eccentricity'])) if t['fit']['S'] < 0.5 * S4 else f['amp_mas']
     a1 = f['amp_mas'] / f['parallax_mas']
-    return dict(S_with_acceleration=S_acc, S_free_phase=S4, free_phase_terms=[float(v) for v in orb4],
+    plx = to_float(t.get('gaia', {}).get('parallax'))
+    m_free = companion_mass(semi_major, plx, P, t['star_mass'] or 1.0) if plx else None
+    return dict(S_with_acceleration=S_acc, S_free_phase=S4, S_free_phase_with_acceleration=S4_acc,
+                random_period_fraction_free=float(np.mean(np.array(random_periods) >= S4)),
+                scan_period_range=[float(near.min()), float(near.max())], free_semi_major_mas=semi_major, free_axis_ratio=semi_minor / semi_major if semi_major else None,
+                mass_free_mjup=m_free / MJUP if m_free else None,
+                chi2=dict(no_orbit=chi2_none, circular_at_transit=chi2_circ, eccentric_at_transit=ecc['chi2'], free_phase=chi2_free, n=len(pts)),
+                eccentric=ecc, free_phase_terms=[float(v) for v in orb4],
                 free_phase_errors=[float(v) for v in np.sqrt(np.diag(oc4))],
-                best_scan_period=float(periods[int(np.argmax(scan))]), scan_periods=[float(p) for p in periods[::4]], scan_S=[float(v) for v in scan[::4]],
+                best_scan_period=float(periods[int(np.argmax(scan))]), scan_periods=[float(p) for p in periods[::10]], scan_S=[float(v) for v in scan[::10]],
                 half_fits=[[float(v) for v in h] for h in halves], position_angle_deg=float(np.degrees(np.arctan2(A, B)) % 180),
                 star_orbit_au=a1, rv_semi_amplitude_kms=float(2 * np.pi * a1 * AU_KM / (P * 86400)),
                 mass_error_mjup=(t.get('mass_fit_mjup') or 0) * f['sigma_mas'] / f['amp_mas'] if f['amp_mas'] else None,
@@ -165,6 +222,27 @@ def companion_mass(alpha_mas, parallax_mas, period_days, star_mass):
     for _ in range(60):
         m2 = a1 * (star_mass + m2) ** (2 / 3) / pyr ** (2 / 3)
     return m2
+
+
+def control(stars, tested, n, runs=200):
+    """How often the detection rule fires when quiet stars are given other candidates' periods and random timing.
+    Quiet stars are those that do not pass at their own period and that Gaia does not list as moving."""
+    quiet = [t for t in tested if not t['detected'] and not t['gaia_lists_motion']]
+    periods = np.array([t['period'] for t in tested])
+    rng = np.random.default_rng(20261222)
+    fires, strongest, by_star = [], 0.0, {}
+    for _ in range(runs):
+        k = 0
+        for t in quiet:
+            pts, P, t0 = stars[t['source_id']], float(rng.choice(periods)), float(rng.uniform(0, 2000))
+            f2, f4 = fit(pts, P, t0), fit(pts, P, t0, free_phase=True)
+            if stats.chi2.sf(f2['S'], 2) < ALPHA_FAMILY / n or stats.chi2.sf(f4['S'], 4) < ALPHA_FAMILY / n:
+                k += 1
+                by_star[t['name']] = by_star.get(t['name'], 0) + 1
+                strongest = max(strongest, f2['S'])
+        fires.append(k)
+    return dict(runs=runs, quiet_stars=len(quiet), runs_with_any_pass=int(np.sum(np.array(fires) > 0)), total_passes=int(np.sum(fires)),
+                passes_by_star=by_star, strongest_circular_S=strongest)
 
 
 def to_float(x):
@@ -219,7 +297,9 @@ def run(src):
         t['mass95_mjup'] = m95 / MJUP if m95 else None
         t['mass_fit_mjup'] = mfit / MJUP if mfit else None
         t['gaia_tables'] = sorted(k.split('.')[-1] for k, rows in src.get('gaia_table_rows', {}).items() if any(r.get('source_id') == t['source_id'] for r in rows))
-        t['detected'] = bool(f['p_chi2'] < ALPHA_FAMILY / n)
+        t['detected_circular'] = bool(f['p_chi2'] < ALPHA_FAMILY / n)
+        t['detected_free_phase'] = bool(t['free_phase']['p_chi2'] < ALPHA_FAMILY / n)
+        t['detected'] = t['detected_circular'] or t['detected_free_phase']
         t['gaia_lists_motion'] = bool(set(t['gaia_tables']) & ORBIT_TABLES)
 
     for t in tested:
@@ -229,7 +309,7 @@ def run(src):
     out = dict(title='Does Gaia DR4 see the wobble of stars with long-period Kepler giant-planet candidates?',
                retrieved=src.get('retrieved'), release=src.get('release'), sources=src.get('sources'), selection=src.get('selection'),
                n_candidates=len(targets), n_tested=n, n_untested=len(targets) - n,
-               detection_rule=f'chi-squared p below {ALPHA_FAMILY}/{n}',
+               detection_rule=f'chi-squared p below {ALPHA_FAMILY}/{n} in the transit-timed fit or the free-timing fit', control=control(stars, tested, n),
                null=dict(n=len(null), quantiles={str(q): float(np.quantile(null, q)) for q in (0.5, 0.9, 0.99, 0.999)} if len(null) else {},
                          chi2_quantiles={str(q): float(stats.chi2.ppf(q, 2)) for q in (0.5, 0.9, 0.99, 0.999)}),
                gaia_tables_checked=src.get('gaia_tables_checked', []),
@@ -262,7 +342,7 @@ def rounded(o):
 def main():
     out = run(json.loads(EVID.read_text()))
     OUT.write_text(json.dumps(rounded(out), indent=1) + '\n')
-    det = [t['name'] + ('' if t['gaia_lists_motion'] else ' (not in Gaia orbit tables)') for t in out['targets'] if t.get('detected')]
+    det = [t['name'] + ('' if t['gaia_lists_motion'] else ' (not in Gaia motion tables)') for t in out['targets'] if t.get('detected')]
     print(f"{out['n_tested']} tested, {out['n_untested']} without usable Gaia data, {len(det)} detections: {', '.join(det)}")
 
 

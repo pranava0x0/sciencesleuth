@@ -24,7 +24,19 @@
  "n_candidates": 126,
  "n_tested": 126,
  "n_untested": 0,
- "detection_rule": "chi-squared p below 0.01/126",
+ "detection_rule": "chi-squared p below 0.01/126 in the transit-timed fit or the free-timing fit",
+ "control": {
+  "runs": 200,
+  "quiet_stars": 100,
+  "runs_with_any_pass": 15,
+  "total_passes": 16,
+  "passes_by_star": {
+   "K01209.01": 7,
+   "K05846.01": 5,
+   "K05782.01": 4
+  },
+  "strongest_circular_S": 24.85
+ },
  "null": {
   "n": 15498,
   "quantiles": {
@@ -203,6 +215,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -268,6 +282,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -330,6 +346,8 @@
    "mass95_mjup": 29.7,
    "mass_fit_mjup": 12.37,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -392,6 +410,8 @@
    "mass95_mjup": 65.18,
    "mass_fit_mjup": 31.34,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -456,6 +476,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -518,6 +540,8 @@
    "mass95_mjup": 30.3,
    "mass_fit_mjup": 5.707,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -580,6 +604,8 @@
    "mass95_mjup": 43.93,
    "mass_fit_mjup": 12.79,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -644,6 +670,8 @@
    "gaia_tables": [
     "nss_multiplicity"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -706,6 +734,8 @@
    "mass95_mjup": 13.62,
    "mass_fit_mjup": 3.475,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -768,6 +798,8 @@
    "mass95_mjup": 76.28,
    "mass_fit_mjup": 30.36,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -830,11 +862,35 @@
    "mass95_mjup": 160.6,
    "mass_fit_mjup": 121.2,
    "gaia_tables": [],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": false,
    "detail": {
     "S_with_acceleration": 34.17,
     "S_free_phase": 35.33,
+    "S_free_phase_with_acceleration": 34.93,
+    "random_period_fraction_free": 0.033,
+    "scan_period_range": [
+     770.0,
+     904.0
+    ],
+    "free_semi_major_mas": 0.1084,
+    "free_axis_ratio": 0.1036,
+    "mass_free_mjup": 121.9,
+    "chi2": {
+     "no_orbit": 109.7,
+     "circular_at_transit": 75.0,
+     "eccentric_at_transit": 67.81,
+     "free_phase": 74.39,
+     "n": 82
+    },
+    "eccentric": {
+     "chi2": 67.81,
+     "eccentricity": 0.75,
+     "omega_deg": 90.0,
+     "size_mas": 0.1782
+    },
     "free_phase_terms": [
      -0.0001109,
      -0.1081,
@@ -847,7 +903,7 @@
      0.01619,
      0.01643
     ],
-    "best_scan_period": 835.0,
+    "best_scan_period": 836.0,
     "scan_periods": [
      150.0,
      170.0,
@@ -1441,6 +1497,8 @@
    "mass95_mjup": 77.91,
    "mass_fit_mjup": 35.32,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1506,6 +1564,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1568,6 +1628,8 @@
    "mass95_mjup": 22.24,
    "mass_fit_mjup": 2.823,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1630,6 +1692,8 @@
    "mass95_mjup": 130.3,
    "mass_fit_mjup": 76.19,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1695,6 +1759,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1757,6 +1823,8 @@
    "mass95_mjup": 385.9,
    "mass_fit_mjup": 204.7,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1819,6 +1887,8 @@
    "mass95_mjup": 15.51,
    "mass_fit_mjup": 0.6733,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1884,6 +1954,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -1946,6 +2018,8 @@
    "mass95_mjup": 87.27,
    "mass_fit_mjup": 12.71,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -2008,6 +2082,8 @@
    "mass95_mjup": 20.61,
    "mass_fit_mjup": 3.696,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -2070,6 +2146,8 @@
    "mass95_mjup": 16.76,
    "mass_fit_mjup": 5.337,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -2135,11 +2213,35 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": true,
    "detail": {
     "S_with_acceleration": 0.1255,
     "S_free_phase": 106.4,
+    "S_free_phase_with_acceleration": 44.96,
+    "random_period_fraction_free": 0.017,
+    "scan_period_range": [
+     1354.0,
+     1714.0
+    ],
+    "free_semi_major_mas": 0.7005,
+    "free_axis_ratio": 0.031,
+    "mass_free_mjup": 204.7,
+    "chi2": {
+     "no_orbit": 121.1,
+     "circular_at_transit": 90.0,
+     "eccentric_at_transit": 7.245,
+     "free_phase": 14.69,
+     "n": 97
+    },
+    "eccentric": {
+     "chi2": 7.245,
+     "eccentricity": 0.7,
+     "omega_deg": 290.0,
+     "size_mas": 1.008
+    },
     "free_phase_terms": [
      -0.238,
      -0.2403,
@@ -2152,7 +2254,7 @@
      0.06802,
      0.07405
     ],
-    "best_scan_period": 1485.0,
+    "best_scan_period": 1486.0,
     "scan_periods": [
      150.0,
      170.0,
@@ -2776,6 +2878,8 @@
    "mass95_mjup": 261.0,
    "mass_fit_mjup": 19.78,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -2840,11 +2944,35 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": true,
    "detail": {
     "S_with_acceleration": 0.8795,
     "S_free_phase": 34.94,
+    "S_free_phase_with_acceleration": 5.378,
+    "random_period_fraction_free": 0.38,
+    "scan_period_range": [
+     2030.0,
+     2498.0
+    ],
+    "free_semi_major_mas": 0.1588,
+    "free_axis_ratio": 0.06405,
+    "mass_free_mjup": null,
+    "chi2": {
+     "no_orbit": 113.5,
+     "circular_at_transit": 82.0,
+     "eccentric_at_transit": 74.58,
+     "free_phase": 78.59,
+     "n": 89
+    },
+    "eccentric": {
+     "chi2": 74.58,
+     "eccentricity": 0.9,
+     "omega_deg": 80.0,
+     "size_mas": 0.3758
+    },
     "free_phase_terms": [
      -0.1511,
      0.01962,
@@ -2857,7 +2985,7 @@
      0.02494,
      0.02634
     ],
-    "best_scan_period": 2495.0,
+    "best_scan_period": 2498.0,
     "scan_periods": [
      150.0,
      170.0,
@@ -3491,6 +3619,8 @@
    "mass95_mjup": 67.66,
    "mass_fit_mjup": 35.74,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3553,6 +3683,8 @@
    "mass95_mjup": 460.9,
    "mass_fit_mjup": 78.6,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3618,6 +3750,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3680,6 +3814,8 @@
    "mass95_mjup": 82.09,
    "mass_fit_mjup": 18.51,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3742,6 +3878,8 @@
    "mass95_mjup": 89.29,
    "mass_fit_mjup": 44.81,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3807,8 +3945,556 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
-   "detected": false,
-   "gaia_lists_motion": false
+   "detected_circular": false,
+   "detected_free_phase": true,
+   "detected": true,
+   "gaia_lists_motion": false,
+   "detail": {
+    "S_with_acceleration": 15.01,
+    "S_free_phase": 32.18,
+    "S_free_phase_with_acceleration": 33.43,
+    "random_period_fraction_free": 0.0,
+    "scan_period_range": [
+     310.0,
+     330.0
+    ],
+    "free_semi_major_mas": 0.1328,
+    "free_axis_ratio": 0.2041,
+    "mass_free_mjup": 170.9,
+    "chi2": {
+     "no_orbit": 76.68,
+     "circular_at_transit": 62.0,
+     "eccentric_at_transit": 42.32,
+     "free_phase": 44.5,
+     "n": 69
+    },
+    "eccentric": {
+     "chi2": 42.32,
+     "eccentricity": 0.8,
+     "omega_deg": 130.0,
+     "size_mas": 0.1977
+    },
+    "free_phase_terms": [
+     -0.07053,
+     -0.05031,
+     -0.0537,
+     -0.08934
+    ],
+    "free_phase_errors": [
+     0.02238,
+     0.03188,
+     0.02319,
+     0.02752
+    ],
+    "best_scan_period": 320.0,
+    "scan_periods": [
+     150.0,
+     170.0,
+     190.0,
+     210.0,
+     230.0,
+     250.0,
+     270.0,
+     290.0,
+     310.0,
+     330.0,
+     350.0,
+     370.0,
+     390.0,
+     410.0,
+     430.0,
+     450.0,
+     470.0,
+     490.0,
+     510.0,
+     530.0,
+     550.0,
+     570.0,
+     590.0,
+     610.0,
+     630.0,
+     650.0,
+     670.0,
+     690.0,
+     710.0,
+     730.0,
+     750.0,
+     770.0,
+     790.0,
+     810.0,
+     830.0,
+     850.0,
+     870.0,
+     890.0,
+     910.0,
+     930.0,
+     950.0,
+     970.0,
+     990.0,
+     1010.0,
+     1030.0,
+     1050.0,
+     1070.0,
+     1090.0,
+     1110.0,
+     1130.0,
+     1150.0,
+     1170.0,
+     1190.0,
+     1210.0,
+     1230.0,
+     1250.0,
+     1270.0,
+     1290.0,
+     1310.0,
+     1330.0,
+     1350.0,
+     1370.0,
+     1390.0,
+     1410.0,
+     1430.0,
+     1450.0,
+     1470.0,
+     1490.0,
+     1510.0,
+     1530.0,
+     1550.0,
+     1570.0,
+     1590.0,
+     1610.0,
+     1630.0,
+     1650.0,
+     1670.0,
+     1690.0,
+     1710.0,
+     1730.0,
+     1750.0,
+     1770.0,
+     1790.0,
+     1810.0,
+     1830.0,
+     1850.0,
+     1870.0,
+     1890.0,
+     1910.0,
+     1930.0,
+     1950.0,
+     1970.0,
+     1990.0,
+     2010.0,
+     2030.0,
+     2050.0,
+     2070.0,
+     2090.0,
+     2110.0,
+     2130.0,
+     2150.0,
+     2170.0,
+     2190.0,
+     2210.0,
+     2230.0,
+     2250.0,
+     2270.0,
+     2290.0,
+     2310.0,
+     2330.0,
+     2350.0,
+     2370.0,
+     2390.0,
+     2410.0,
+     2430.0,
+     2450.0,
+     2470.0,
+     2490.0
+    ],
+    "scan_S": [
+     6.34,
+     2.991,
+     0.6199,
+     3.519,
+     1.504,
+     8.585,
+     6.907,
+     10.09,
+     28.19,
+     29.08,
+     13.79,
+     11.15,
+     17.82,
+     21.43,
+     17.55,
+     10.33,
+     3.968,
+     0.9232,
+     1.75,
+     4.797,
+     7.952,
+     10.12,
+     11.18,
+     11.39,
+     11.01,
+     10.3,
+     9.475,
+     8.691,
+     8.055,
+     7.606,
+     7.327,
+     7.172,
+     7.082,
+     7.006,
+     6.907,
+     6.769,
+     6.59,
+     6.375,
+     6.134,
+     5.875,
+     5.602,
+     5.318,
+     5.026,
+     4.725,
+     4.419,
+     4.111,
+     3.805,
+     3.505,
+     3.217,
+     2.943,
+     2.688,
+     2.452,
+     2.238,
+     2.046,
+     1.875,
+     1.725,
+     1.594,
+     1.482,
+     1.387,
+     1.308,
+     1.242,
+     1.188,
+     1.145,
+     1.112,
+     1.088,
+     1.07,
+     1.059,
+     1.054,
+     1.053,
+     1.056,
+     1.063,
+     1.072,
+     1.084,
+     1.098,
+     1.114,
+     1.131,
+     1.149,
+     1.169,
+     1.189,
+     1.209,
+     1.23,
+     1.251,
+     1.272,
+     1.294,
+     1.315,
+     1.337,
+     1.358,
+     1.379,
+     1.4,
+     1.42,
+     1.441,
+     1.461,
+     1.481,
+     1.5,
+     1.52,
+     1.539,
+     1.557,
+     1.575,
+     1.593,
+     1.611,
+     1.628,
+     1.645,
+     1.661,
+     1.677,
+     1.693,
+     1.708,
+     1.724,
+     1.738,
+     1.753,
+     1.767,
+     1.781,
+     1.795,
+     1.808,
+     1.821,
+     1.834,
+     1.846,
+     1.858,
+     1.87
+    ],
+    "half_fits": [
+     [
+      -0.08088,
+      -0.0362
+     ],
+     [
+      -0.07029,
+      -0.03685
+     ]
+    ],
+    "position_angle_deg": 59.16,
+    "star_orbit_au": 0.08776,
+    "rv_semi_amplitude_kms": 2.972,
+    "mass_error_mjup": 34.27,
+    "folded_points": [
+     [
+      0.002,
+      0.189,
+      0.1029
+     ],
+     [
+      0.0026,
+      0.1317,
+      0.1037
+     ],
+     [
+      0.0326,
+      0.1336,
+      0.1151
+     ],
+     [
+      0.0569,
+      0.2511,
+      0.1061
+     ],
+     [
+      0.0571,
+      0.1838,
+      0.1067
+     ],
+     [
+      0.1083,
+      0.1138,
+      0.1533
+     ],
+     [
+      0.136,
+      0.0637,
+      0.1013
+     ],
+     [
+      0.1619,
+      0.0701,
+      0.1363
+     ],
+     [
+      0.1621,
+      0.0623,
+      0.1375
+     ],
+     [
+      0.1748,
+      0.1219,
+      0.1025
+     ],
+     [
+      0.175,
+      0.1488,
+      0.1029
+     ],
+     [
+      0.2095,
+      0.0382,
+      0.1043
+     ],
+     [
+      0.2356,
+      0.0205,
+      0.1165
+     ],
+     [
+      0.3008,
+      -0.071,
+      0.1209
+     ],
+     [
+      0.3011,
+      0.0308,
+      0.1212
+     ],
+     [
+      0.3121,
+      -0.0286,
+      0.1055
+     ],
+     [
+      0.3123,
+      -0.0021,
+      0.1019
+     ],
+     [
+      0.3518,
+      0.1537,
+      0.1045
+     ],
+     [
+      0.352,
+      0.0259,
+      0.1052
+     ],
+     [
+      0.3856,
+      -0.0074,
+      0.141
+     ],
+     [
+      0.3858,
+      0.0648,
+      0.1421
+     ],
+     [
+      0.3866,
+      -0.0474,
+      0.1031
+     ],
+     [
+      0.4148,
+      0.4069,
+      0.1368
+     ],
+     [
+      0.4772,
+      -0.0762,
+      0.109
+     ],
+     [
+      0.4907,
+      -0.0444,
+      0.1113
+     ],
+     [
+      0.4909,
+      -0.0646,
+      0.1122
+     ],
+     [
+      0.5097,
+      -0.1198,
+      0.1083
+     ],
+     [
+      0.51,
+      -0.0657,
+      0.1093
+     ],
+     [
+      0.531,
+      -0.0362,
+      0.115
+     ],
+     [
+      0.5313,
+      -0.1564,
+      0.1158
+     ],
+     [
+      0.5853,
+      -0.1632,
+      0.1047
+     ],
+     [
+      0.6019,
+      -0.1125,
+      0.1288
+     ],
+     [
+      0.6528,
+      -0.0885,
+      0.1035
+     ],
+     [
+      0.6645,
+      -0.1706,
+      0.1197
+     ],
+     [
+      0.6648,
+      -0.1496,
+      0.1216
+     ],
+     [
+      0.6843,
+      -0.0927,
+      0.1026
+     ],
+     [
+      0.6846,
+      -0.1294,
+      0.1035
+     ],
+     [
+      0.6898,
+      -0.0035,
+      0.1532
+     ],
+     [
+      0.7804,
+      -0.0893,
+      0.1143
+     ],
+     [
+      0.7806,
+      -0.0292,
+      0.1133
+     ],
+     [
+      0.8018,
+      -0.1019,
+      0.1076
+     ],
+     [
+      0.802,
+      -0.1014,
+      0.1076
+     ],
+     [
+      0.8083,
+      -0.0155,
+      0.1464
+     ],
+     [
+      0.8088,
+      -0.0768,
+      0.1434
+     ],
+     [
+      0.828,
+      -0.0251,
+      0.1013
+     ],
+     [
+      0.838,
+      -0.0909,
+      0.1376
+     ],
+     [
+      0.8565,
+      -0.0803,
+      0.1277
+     ],
+     [
+      0.857,
+      -0.0489,
+      0.1288
+     ],
+     [
+      0.8825,
+      -0.0453,
+      0.1039
+     ],
+     [
+      0.9764,
+      0.1229,
+      0.12
+     ]
+    ],
+    "n_points_used": 50
+   }
   },
   {
    "name": "K01411.01",
@@ -3871,6 +4557,8 @@
    "gaia_tables": [
     "nss_multiplicity"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3933,6 +4621,8 @@
    "mass95_mjup": 48.93,
    "mass_fit_mjup": 21.09,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -3995,6 +4685,8 @@
    "mass95_mjup": 39.54,
    "mass_fit_mjup": 7.872,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4057,6 +4749,8 @@
    "mass95_mjup": 22.27,
    "mass_fit_mjup": 11.02,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4119,6 +4813,8 @@
    "mass95_mjup": 23.33,
    "mass_fit_mjup": 7.45,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4181,6 +4877,8 @@
    "mass95_mjup": 98.62,
    "mass_fit_mjup": 45.52,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4243,6 +4941,8 @@
    "mass95_mjup": 126.0,
    "mass_fit_mjup": 16.75,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4305,6 +5005,8 @@
    "mass95_mjup": 113.3,
    "mass_fit_mjup": 39.98,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4369,6 +5071,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -4431,6 +5135,8 @@
    "mass95_mjup": 30.71,
    "mass_fit_mjup": 0.5659,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4493,6 +5199,8 @@
    "mass95_mjup": 229.3,
    "mass_fit_mjup": 94.75,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4558,6 +5266,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4620,6 +5330,8 @@
    "mass95_mjup": 47.5,
    "mass_fit_mjup": 15.44,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -4685,11 +5397,35 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": true,
    "detail": {
     "S_with_acceleration": 86.41,
     "S_free_phase": 134.6,
+    "S_free_phase_with_acceleration": 134.5,
+    "random_period_fraction_free": 0.0,
+    "scan_period_range": [
+     236.0,
+     240.0
+    ],
+    "free_semi_major_mas": 0.1766,
+    "free_axis_ratio": 0.00977,
+    "mass_free_mjup": 339.7,
+    "chi2": {
+     "no_orbit": 161.7,
+     "circular_at_transit": 76.0,
+     "eccentric_at_transit": 22.45,
+     "free_phase": 27.17,
+     "n": 83
+    },
+    "eccentric": {
+     "chi2": 22.45,
+     "eccentricity": 0.5,
+     "omega_deg": 145.0,
+     "size_mas": 0.2053
+    },
     "free_phase_terms": [
      -0.04807,
      -0.1292,
@@ -4702,7 +5438,7 @@
      0.0165,
      0.01621
     ],
-    "best_scan_period": 240.0,
+    "best_scan_period": 238.0,
     "scan_periods": [
      150.0,
      170.0,
@@ -5331,6 +6067,8 @@
    "mass95_mjup": 265.0,
    "mass_fit_mjup": 96.76,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5393,6 +6131,8 @@
    "mass95_mjup": 1590.0,
    "mass_fit_mjup": 367.1,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5455,6 +6195,8 @@
    "mass95_mjup": 32.89,
    "mass_fit_mjup": 14.03,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5517,6 +6259,8 @@
    "mass95_mjup": 8.359,
    "mass_fit_mjup": 2.356,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5583,6 +6327,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -5645,6 +6391,8 @@
    "mass95_mjup": 9.999,
    "mass_fit_mjup": 1.231,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5707,6 +6455,8 @@
    "mass95_mjup": 17.8,
    "mass_fit_mjup": 6.792,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5769,6 +6519,8 @@
    "mass95_mjup": 3869.0,
    "mass_fit_mjup": 1261.0,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5831,6 +6583,8 @@
    "mass95_mjup": 124.5,
    "mass_fit_mjup": 53.1,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5896,6 +6650,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -5961,6 +6717,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6023,6 +6781,8 @@
    "mass95_mjup": 159.8,
    "mass_fit_mjup": 15.95,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6085,8 +6845,556 @@
    "mass95_mjup": 113.5,
    "mass_fit_mjup": 43.93,
    "gaia_tables": [],
-   "detected": false,
-   "gaia_lists_motion": false
+   "detected_circular": false,
+   "detected_free_phase": true,
+   "detected": true,
+   "gaia_lists_motion": false,
+   "detail": {
+    "S_with_acceleration": 3.061,
+    "S_free_phase": 61.01,
+    "S_free_phase_with_acceleration": 57.98,
+    "random_period_fraction_free": 0.0,
+    "scan_period_range": [
+     284.0,
+     294.0
+    ],
+    "free_semi_major_mas": 0.2839,
+    "free_axis_ratio": 0.02059,
+    "mass_free_mjup": 328.7,
+    "chi2": {
+     "no_orbit": 74.65,
+     "circular_at_transit": 73.0,
+     "eccentric_at_transit": 7.793,
+     "free_phase": 13.64,
+     "n": 80
+    },
+    "eccentric": {
+     "chi2": 7.793,
+     "eccentricity": 0.9,
+     "omega_deg": 30.0,
+     "size_mas": 0.3649
+    },
+    "free_phase_terms": [
+     0.06119,
+     -0.05153,
+     -0.1944,
+     0.1909
+    ],
+    "free_phase_errors": [
+     0.03345,
+     0.03364,
+     0.03364,
+     0.03478
+    ],
+    "best_scan_period": 290.0,
+    "scan_periods": [
+     150.0,
+     170.0,
+     190.0,
+     210.0,
+     230.0,
+     250.0,
+     270.0,
+     290.0,
+     310.0,
+     330.0,
+     350.0,
+     370.0,
+     390.0,
+     410.0,
+     430.0,
+     450.0,
+     470.0,
+     490.0,
+     510.0,
+     530.0,
+     550.0,
+     570.0,
+     590.0,
+     610.0,
+     630.0,
+     650.0,
+     670.0,
+     690.0,
+     710.0,
+     730.0,
+     750.0,
+     770.0,
+     790.0,
+     810.0,
+     830.0,
+     850.0,
+     870.0,
+     890.0,
+     910.0,
+     930.0,
+     950.0,
+     970.0,
+     990.0,
+     1010.0,
+     1030.0,
+     1050.0,
+     1070.0,
+     1090.0,
+     1110.0,
+     1130.0,
+     1150.0,
+     1170.0,
+     1190.0,
+     1210.0,
+     1230.0,
+     1250.0,
+     1270.0,
+     1290.0,
+     1310.0,
+     1330.0,
+     1350.0,
+     1370.0,
+     1390.0,
+     1410.0,
+     1430.0,
+     1450.0,
+     1470.0,
+     1490.0,
+     1510.0,
+     1530.0,
+     1550.0,
+     1570.0,
+     1590.0,
+     1610.0,
+     1630.0,
+     1650.0,
+     1670.0,
+     1690.0,
+     1710.0,
+     1730.0,
+     1750.0,
+     1770.0,
+     1790.0,
+     1810.0,
+     1830.0,
+     1850.0,
+     1870.0,
+     1890.0,
+     1910.0,
+     1930.0,
+     1950.0,
+     1970.0,
+     1990.0,
+     2010.0,
+     2030.0,
+     2050.0,
+     2070.0,
+     2090.0,
+     2110.0,
+     2130.0,
+     2150.0,
+     2170.0,
+     2190.0,
+     2210.0,
+     2230.0,
+     2250.0,
+     2270.0,
+     2290.0,
+     2310.0,
+     2330.0,
+     2350.0,
+     2370.0,
+     2390.0,
+     2410.0,
+     2430.0,
+     2450.0,
+     2470.0,
+     2490.0
+    ],
+    "scan_S": [
+     25.51,
+     1.354,
+     1.449,
+     1.334,
+     0.7454,
+     8.549,
+     35.08,
+     61.02,
+     33.55,
+     11.22,
+     2.882,
+     1.639,
+     1.993,
+     2.286,
+     2.01,
+     1.535,
+     1.231,
+     1.044,
+     0.8137,
+     0.5604,
+     0.3552,
+     0.2233,
+     0.1583,
+     0.1586,
+     0.2387,
+     0.4098,
+     0.6539,
+     0.9192,
+     1.146,
+     1.296,
+     1.362,
+     1.355,
+     1.296,
+     1.201,
+     1.088,
+     0.9702,
+     0.858,
+     0.761,
+     0.6864,
+     0.6396,
+     0.6238,
+     0.6405,
+     0.6896,
+     0.7698,
+     0.8781,
+     1.011,
+     1.163,
+     1.33,
+     1.506,
+     1.686,
+     1.866,
+     2.041,
+     2.209,
+     2.367,
+     2.514,
+     2.649,
+     2.772,
+     2.882,
+     2.982,
+     3.071,
+     3.149,
+     3.219,
+     3.28,
+     3.334,
+     3.381,
+     3.422,
+     3.458,
+     3.489,
+     3.516,
+     3.539,
+     3.559,
+     3.576,
+     3.591,
+     3.603,
+     3.614,
+     3.623,
+     3.631,
+     3.637,
+     3.642,
+     3.646,
+     3.649,
+     3.651,
+     3.653,
+     3.654,
+     3.655,
+     3.655,
+     3.655,
+     3.654,
+     3.653,
+     3.652,
+     3.651,
+     3.649,
+     3.648,
+     3.646,
+     3.644,
+     3.642,
+     3.639,
+     3.637,
+     3.635,
+     3.632,
+     3.63,
+     3.628,
+     3.625,
+     3.623,
+     3.62,
+     3.618,
+     3.615,
+     3.613,
+     3.61,
+     3.608,
+     3.605,
+     3.603,
+     3.6,
+     3.598,
+     3.596,
+     3.593,
+     3.591,
+     3.589
+    ],
+    "half_fits": [
+     [
+      0.02793,
+      0.0115
+     ],
+     [
+      0.07802,
+      -0.1059
+     ]
+    ],
+    "position_angle_deg": 134.5,
+    "star_orbit_au": 0.03617,
+    "rv_semi_amplitude_kms": 1.356,
+    "mass_error_mjup": 32.86,
+    "folded_points": [
+     [
+      0.0121,
+      -0.3165,
+      0.1459
+     ],
+     [
+      0.0127,
+      -0.3311,
+      0.1462
+     ],
+     [
+      0.0352,
+      -0.249,
+      0.1852
+     ],
+     [
+      0.0354,
+      -0.2073,
+      0.1478
+     ],
+     [
+      0.0356,
+      -0.3062,
+      0.1485
+     ],
+     [
+      0.0815,
+      -0.1519,
+      0.2032
+     ],
+     [
+      0.0817,
+      -0.0974,
+      0.2056
+     ],
+     [
+      0.1798,
+      0.1499,
+      0.2398
+     ],
+     [
+      0.1801,
+      0.0225,
+      0.2442
+     ],
+     [
+      0.2424,
+      0.2077,
+      0.1904
+     ],
+     [
+      0.243,
+      0.1494,
+      0.1899
+     ],
+     [
+      0.2626,
+      0.1087,
+      0.18
+     ],
+     [
+      0.2628,
+      0.0313,
+      0.1813
+     ],
+     [
+      0.2698,
+      0.2135,
+      0.2259
+     ],
+     [
+      0.3187,
+      0.1918,
+      0.1545
+     ],
+     [
+      0.3194,
+      0.1911,
+      0.1552
+     ],
+     [
+      0.3377,
+      0.1443,
+      0.1496
+     ],
+     [
+      0.3422,
+      0.1414,
+      0.1482
+     ],
+     [
+      0.3583,
+      0.2083,
+      0.1869
+     ],
+     [
+      0.3586,
+      0.1088,
+      0.1865
+     ],
+     [
+      0.3846,
+      0.2766,
+      0.2155
+     ],
+     [
+      0.4064,
+      0.1239,
+      0.2661
+     ],
+     [
+      0.4066,
+      0.3046,
+      0.2673
+     ],
+     [
+      0.5451,
+      0.2964,
+      0.2349
+     ],
+     [
+      0.5806,
+      0.2688,
+      0.1734
+     ],
+     [
+      0.5808,
+      0.1311,
+      0.174
+     ],
+     [
+      0.5986,
+      0.0858,
+      0.1681
+     ],
+     [
+      0.6241,
+      0.0883,
+      0.177
+     ],
+     [
+      0.6243,
+      0.0915,
+      0.1786
+     ],
+     [
+      0.6327,
+      0.0943,
+      0.219
+     ],
+     [
+      0.6365,
+      0.129,
+      0.1586
+     ],
+     [
+      0.6486,
+      0.1419,
+      0.1536
+     ],
+     [
+      0.6751,
+      0.0347,
+      0.1834
+     ],
+     [
+      0.6754,
+      0.0231,
+      0.1827
+     ],
+     [
+      0.6811,
+      0.0237,
+      0.147
+     ],
+     [
+      0.7046,
+      0.0602,
+      0.151
+     ],
+     [
+      0.7048,
+      0.015,
+      0.1521
+     ],
+     [
+      0.7145,
+      -0.0129,
+      0.189
+     ],
+     [
+      0.7148,
+      0.0143,
+      0.1903
+     ],
+     [
+      0.7281,
+      0.119,
+      0.1603
+     ],
+     [
+      0.7283,
+      0.0266,
+      0.1607
+     ],
+     [
+      0.7365,
+      -0.0583,
+      0.2245
+     ],
+     [
+      0.7837,
+      -0.0392,
+      0.2709
+     ],
+     [
+      0.9346,
+      -0.1659,
+      0.2839
+     ],
+     [
+      0.9348,
+      -0.142,
+      0.2863
+     ],
+     [
+      0.9354,
+      -0.198,
+      0.1509
+     ],
+     [
+      0.936,
+      -0.291,
+      0.1515
+     ],
+     [
+      0.9652,
+      -0.3533,
+      0.1906
+     ],
+     [
+      0.9791,
+      -0.4122,
+      0.1459
+     ],
+     [
+      0.9794,
+      -0.4825,
+      0.1467
+     ]
+    ],
+    "n_points_used": 50
+   }
   },
   {
    "name": "K03823.01",
@@ -6147,6 +7455,8 @@
    "mass95_mjup": 34.11,
    "mass_fit_mjup": 15.89,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6209,6 +7519,8 @@
    "mass95_mjup": 291.6,
    "mass_fit_mjup": 144.5,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6271,6 +7583,8 @@
    "mass95_mjup": 84.75,
    "mass_fit_mjup": 17.02,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6333,6 +7647,8 @@
    "mass95_mjup": 1101.0,
    "mass_fit_mjup": 270.1,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6397,6 +7713,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -6459,6 +7777,8 @@
    "mass95_mjup": 308.1,
    "mass_fit_mjup": 41.12,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6521,6 +7841,8 @@
    "mass95_mjup": 288.1,
    "mass_fit_mjup": 105.2,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6585,6 +7907,8 @@
    "gaia_tables": [
     "nss_multiplicity"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6647,6 +7971,8 @@
    "mass95_mjup": 91.47,
    "mass_fit_mjup": 15.35,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6709,6 +8035,8 @@
    "mass95_mjup": 84.97,
    "mass_fit_mjup": 40.58,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6771,6 +8099,8 @@
    "mass95_mjup": 59.15,
    "mass_fit_mjup": 26.07,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6833,6 +8163,8 @@
    "mass95_mjup": 192.8,
    "mass_fit_mjup": 66.56,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6895,6 +8227,8 @@
    "mass95_mjup": 20.53,
    "mass_fit_mjup": 6.797,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -6957,6 +8291,8 @@
    "mass95_mjup": 103.1,
    "mass_fit_mjup": 26.95,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -7023,6 +8359,8 @@
     "nss_non_linear_spectro",
     "nss_two_body_orbit"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -7088,6 +8426,8 @@
     "nss_acceleration_astro",
     "nss_multiplicity"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -7153,6 +8493,8 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -7217,11 +8559,35 @@
    "gaia_tables": [
     "nss_two_body_orbit"
    ],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": true,
    "detail": {
     "S_with_acceleration": 24.85,
     "S_free_phase": 50.71,
+    "S_free_phase_with_acceleration": 52.15,
+    "random_period_fraction_free": 0.012,
+    "scan_period_range": [
+     370.0,
+     394.0
+    ],
+    "free_semi_major_mas": 0.1757,
+    "free_axis_ratio": 0.1295,
+    "mass_free_mjup": null,
+    "chi2": {
+     "no_orbit": 101.3,
+     "circular_at_transit": 76.0,
+     "eccentric_at_transit": 37.03,
+     "free_phase": 50.58,
+     "n": 83
+    },
+    "eccentric": {
+     "chi2": 37.03,
+     "eccentricity": 0.9,
+     "omega_deg": 125.0,
+     "size_mas": 0.3754
+    },
     "free_phase_terms": [
      -0.002165,
      0.1198,
@@ -7234,7 +8600,7 @@
      0.02211,
      0.02517
     ],
-    "best_scan_period": 380.0,
+    "best_scan_period": 382.0,
     "scan_periods": [
      150.0,
      170.0,
@@ -7828,6 +9194,8 @@
    "mass95_mjup": 88.62,
    "mass_fit_mjup": 13.68,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -7890,6 +9258,8 @@
    "mass95_mjup": 68.29,
    "mass_fit_mjup": 8.398,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -7952,6 +9322,8 @@
    "mass95_mjup": 267.0,
    "mass_fit_mjup": 48.03,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8014,6 +9386,8 @@
    "mass95_mjup": 668.9,
    "mass_fit_mjup": 186.5,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8081,6 +9455,8 @@
     "nss_resolved_pair",
     "nss_two_body_orbit"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -8145,6 +9521,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -8207,6 +9585,8 @@
    "mass95_mjup": 97.03,
    "mass_fit_mjup": 51.64,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8269,6 +9649,8 @@
    "mass95_mjup": 93.53,
    "mass_fit_mjup": 34.08,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8333,6 +9715,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -8395,6 +9779,8 @@
    "mass95_mjup": 111.7,
    "mass_fit_mjup": 56.21,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8457,6 +9843,8 @@
    "mass95_mjup": 237.3,
    "mass_fit_mjup": 73.24,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8519,6 +9907,8 @@
    "mass95_mjup": 29.45,
    "mass_fit_mjup": 12.03,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8584,6 +9974,8 @@
     "nss_multiplicity",
     "nss_resolved_pair"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8646,6 +10038,8 @@
    "mass95_mjup": 141.8,
    "mass_fit_mjup": 47.84,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8710,6 +10104,8 @@
    "gaia_tables": [
     "nss_multiplicity"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8774,6 +10170,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -8836,6 +10234,8 @@
    "mass95_mjup": 37.09,
    "mass_fit_mjup": 7.347,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8898,6 +10298,8 @@
    "mass95_mjup": 12620.0,
    "mass_fit_mjup": 1815.0,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -8960,6 +10362,8 @@
    "mass95_mjup": 17.12,
    "mass_fit_mjup": 10.44,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -9022,11 +10426,35 @@
    "mass95_mjup": 215.9,
    "mass_fit_mjup": 149.3,
    "gaia_tables": [],
+   "detected_circular": true,
+   "detected_free_phase": false,
    "detected": true,
    "gaia_lists_motion": false,
    "detail": {
     "S_with_acceleration": 15.9,
     "S_free_phase": 20.69,
+    "S_free_phase_with_acceleration": 17.5,
+    "random_period_fraction_free": 0.017,
+    "scan_period_range": [
+     506.0,
+     578.0
+    ],
+    "free_semi_major_mas": 0.05527,
+    "free_axis_ratio": 0.3034,
+    "mass_free_mjup": 149.0,
+    "chi2": {
+     "no_orbit": 77.11,
+     "circular_at_transit": 58.15,
+     "eccentric_at_transit": 56.1,
+     "free_phase": 56.42,
+     "n": 87
+    },
+    "eccentric": {
+     "chi2": 56.1,
+     "eccentricity": 0.7,
+     "omega_deg": 85.0,
+     "size_mas": 0.08677
+    },
     "free_phase_terms": [
      0.04453,
      0.03229,
@@ -9646,11 +11074,35 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": true,
    "detail": {
     "S_with_acceleration": 172.2,
     "S_free_phase": 242.3,
+    "S_free_phase_with_acceleration": 215.1,
+    "random_period_fraction_free": 0.001,
+    "scan_period_range": [
+     436.0,
+     450.0
+    ],
+    "free_semi_major_mas": 0.2641,
+    "free_axis_ratio": 0.01403,
+    "mass_free_mjup": 214.6,
+    "chi2": {
+     "no_orbit": 265.7,
+     "circular_at_transit": 74.0,
+     "eccentric_at_transit": 14.57,
+     "free_phase": 23.36,
+     "n": 81
+    },
+    "eccentric": {
+     "chi2": 14.57,
+     "eccentricity": 0.35,
+     "omega_deg": 35.0,
+     "size_mas": 0.2799
+    },
     "free_phase_terms": [
      -0.06083,
      0.2252,
@@ -9663,7 +11115,7 @@
      0.01735,
      0.01694
     ],
-    "best_scan_period": 440.0,
+    "best_scan_period": 442.0,
     "scan_periods": [
      150.0,
      170.0,
@@ -10247,6 +11699,8 @@
    "mass95_mjup": 1933.0,
    "mass_fit_mjup": 370.3,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10309,6 +11763,8 @@
    "mass95_mjup": 55.33,
    "mass_fit_mjup": 16.98,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10371,6 +11827,8 @@
    "mass95_mjup": 85.6,
    "mass_fit_mjup": 21.96,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10433,6 +11891,8 @@
    "mass95_mjup": 113.3,
    "mass_fit_mjup": 8.818,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10495,6 +11955,8 @@
    "mass95_mjup": 245.0,
    "mass_fit_mjup": 69.55,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10557,6 +12019,8 @@
    "mass95_mjup": 122.0,
    "mass_fit_mjup": 65.0,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10619,6 +12083,8 @@
    "mass95_mjup": 1537.0,
    "mass_fit_mjup": 311.3,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10681,6 +12147,8 @@
    "mass95_mjup": 97.15,
    "mass_fit_mjup": 33.92,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10743,6 +12211,8 @@
    "mass95_mjup": 161.1,
    "mass_fit_mjup": 59.47,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10805,6 +12275,8 @@
    "mass95_mjup": 77.45,
    "mass_fit_mjup": 26.57,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10867,6 +12339,8 @@
    "mass95_mjup": 280.9,
    "mass_fit_mjup": 135.9,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10929,6 +12403,8 @@
    "mass95_mjup": 18.81,
    "mass_fit_mjup": 5.032,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -10994,6 +12470,8 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -11056,6 +12534,8 @@
    "mass95_mjup": 32.27,
    "mass_fit_mjup": 16.58,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11118,6 +12598,8 @@
    "mass95_mjup": 66.85,
    "mass_fit_mjup": 27.12,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11180,6 +12662,8 @@
    "mass95_mjup": 38.38,
    "mass_fit_mjup": 10.28,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11245,6 +12729,8 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -11307,6 +12793,8 @@
    "mass95_mjup": 48.16,
    "mass_fit_mjup": 17.31,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11369,6 +12857,8 @@
    "mass95_mjup": 125.4,
    "mass_fit_mjup": 41.87,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11434,6 +12924,8 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -11496,6 +12988,8 @@
    "mass95_mjup": 41.14,
    "mass_fit_mjup": 8.912,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11558,6 +13052,8 @@
    "mass95_mjup": 1351.0,
    "mass_fit_mjup": 550.0,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11622,6 +13118,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -11686,6 +13184,8 @@
    "gaia_tables": [
     "nss_multiplicity"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11748,6 +13248,8 @@
    "mass95_mjup": 7.61,
    "mass_fit_mjup": 0.5606,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11810,6 +13312,8 @@
    "mass95_mjup": 53.22,
    "mass_fit_mjup": 28.93,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11872,6 +13376,8 @@
    "mass95_mjup": 233.0,
    "mass_fit_mjup": 44.67,
    "gaia_tables": [],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": false
   },
@@ -11936,6 +13442,8 @@
    "gaia_tables": [
     "nss_acceleration_astro"
    ],
+   "detected_circular": false,
+   "detected_free_phase": false,
    "detected": false,
    "gaia_lists_motion": true
   },
@@ -12001,11 +13509,35 @@
     "nss_masses",
     "nss_two_body_orbit"
    ],
+   "detected_circular": true,
+   "detected_free_phase": true,
    "detected": true,
    "gaia_lists_motion": true,
    "detail": {
     "S_with_acceleration": 49.15,
     "S_free_phase": 94.07,
+    "S_free_phase_with_acceleration": 93.94,
+    "random_period_fraction_free": 0.0,
+    "scan_period_range": [
+     300.0,
+     310.0
+    ],
+    "free_semi_major_mas": 0.3291,
+    "free_axis_ratio": 0.03675,
+    "mass_free_mjup": 474.4,
+    "chi2": {
+     "no_orbit": 116.2,
+     "circular_at_transit": 67.0,
+     "eccentric_at_transit": 16.48,
+     "free_phase": 22.12,
+     "n": 74
+    },
+    "eccentric": {
+     "chi2": 16.48,
+     "eccentricity": 0.5,
+     "omega_deg": 155.0,
+     "size_mas": 0.3558
+    },
     "free_phase_terms": [
      -0.08624,
      0.2163,
@@ -12018,7 +13550,7 @@
      0.03343,
      0.03384
     ],
-    "best_scan_period": 305.0,
+    "best_scan_period": 304.0,
     "scan_periods": [
      150.0,
      170.0,
