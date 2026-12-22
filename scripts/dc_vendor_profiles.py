@@ -343,7 +343,7 @@ def vendor_html(s):
 
 
 def link(text):
-    return re.sub(r'(https?://[^\s)]+)', lambda m: f'<a href="{e(m[1])}">{e(urllib.parse.urlparse(m[1]).netloc)}</a>', e(text).replace('&amp;', '&')) if 'http' in text else e(text)
+    return re.sub(r'(https?://[^\s)]+?)([.,;:]?(?=[\s)]|$))', lambda m: f'<a href="{e(m[1])}">{e(urllib.parse.urlparse(m[1]).netloc)}</a>{m[2]}', e(text).replace('&amp;', '&')) if 'http' in text else e(text)
 
 
 def build():

@@ -282,3 +282,9 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Fixed (Codex review of PR 15): outcomes labelled standard error are no longer tested when the two averages may be correlated, as adjusted averages from one model can be. All 41 flags of that kind (19 trials) are withdrawn; the page now makes no claim about standard deviations posted as standard errors. Only 87 outcomes in 23 trials remain testable.
 - Fixed: NCT05511935 mixes a 1 to 10 scale with a ten times larger one. Records where one factor of 10, 100 or 1,000 explains both the difference and the interval are set aside. Standard errors posted as standard deviations: 217 outcomes in 72 trials (was 220 in 73).
 - The contributions page now lists every page, and `test_site_index.py` fails if one is missing.
+
+## Follow-up branch left out of PR 8 (22 Dec 2026)
+
+- Order dates: the four-year order screen was rebuilt with corrected local dates (98 groups, was 97). Three group ids are gone and four are new.
+- Gaia DR4 transits: Gaia-TROI-00951 (KIC 3850464) shows no dip in 18 Kepler quarters; the data cannot separate a Gaia false alarm from eclipses that began after 2013. Gaia-TROI-00967 is Kepler false positive K06930.01; the 1.25 period ratio is unexplained. Gaia and Kepler never overlap in time.
+- Link check of 21 Dec (`data/evidence/link-check/latest.json`) predates the merges of 22 Dec: 1,051 links, 11 broken. `scripts/link_redirects.py` now sends five dead addresses to checked replacements. Not fixed: the Actions artifact link on dc-fraud-methods (expires 21 Mar 2027) and the removed July 2022 DCSS award PDF on dc-card-limits (no archived copy found). Rerun `scripts/site_links.py` on a machine with open internet.
