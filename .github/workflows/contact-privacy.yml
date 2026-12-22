@@ -2,7 +2,9 @@ name: Contact privacy audit
 on:
   push:
     branches: [codex/one-menu-linked-purchases]
-    paths: [scripts/site_privacy.py, scripts/contact_privacy_audit.py, .github/workflows/contact-privacy.yml]
+    paths: ['docs/**', 'data/**', 'scripts/**', '.github/workflows/**']
+  pull_request:
+    paths: ['docs/**', 'data/**', 'scripts/**', '.github/workflows/**']
 permissions:
   contents: read
 jobs:

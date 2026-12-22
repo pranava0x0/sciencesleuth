@@ -48,5 +48,12 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: novel-search-${{ matrix.domain }}-${{ matrix.sector }}
-          path: data/raw/new/novel-search
+          path: |
+            data/raw/new/novel-search/**/tess/*.fits
+            data/raw/new/novel-search/**/followup/**/*.fits
+            data/raw/new/novel-search/**/planet-search.json
+            data/raw/new/novel-search/**/variability-triage.json
+            data/raw/new/novel-search/**/planet-vetting-*.json
+            data/raw/new/novel-search/**/shortlist.json
+            data/raw/new/novel-search/**/spending-search.json
           retention-days: 90

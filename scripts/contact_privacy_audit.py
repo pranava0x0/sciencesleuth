@@ -1,30 +1,47 @@
-"""Privacy audit reports filenames and counts only, never matched contact values."""
-import concurrent.futures,json,subprocess,tempfile,sys
+"""Check published contact details without exporting their values or changing files."""
+import concurrent.futures, json, subprocess, sys
 from pathlib import Path
 import site_privacy as sp
-ROOT=Path(__file__).resolve().parents[1]
-def audit():
-    hits=[]
-    for p in ROOT.rglob('*'):
-        if not p.is_file() or '.git' in p.parts or p.suffix not in sp.TYPES or any(x in p.parts for x in ('source-audit','node_modules')):continue
-        if p.parts[len(ROOT.parts)] not in ('docs','data'):continue
-        text=p.read_text(errors='ignore')
-        counts=dict(email=len(sp.EMAIL.findall(text)),phone=len(sp.PHONE.findall(text)))
-        if any(counts.values()):hits.append(dict(path=str(p.relative_to(ROOT)),**counts))
-    images=[p for p in (ROOT/'docs').rglob('*') if p.suffix.lower() in ('.png','.jpg','.jpeg')]
-    def scan(p):
-        r=subprocess.run(['tesseract',str(p),'stdout'],text=True,capture_output=True,timeout=90)
-        if r.returncode:return dict(path=str(p.relative_to(ROOT)),error='OCR failed')
-        counts=dict(email=len(sp.EMAIL.findall(r.stdout)),phone=len(sp.PHONE.findall(r.stdout)))
-        return dict(path=str(p.relative_to(ROOT)),**counts) if any(counts.values()) else None
+ROOT = Path(__file__).resolve().parents[1]
+
+def contact_counts(text, addresses=False):
+    counts = dict(email=len(sp.EMAIL.findall(text)), phone=len(sp.PHONE.findall(text)))
+    if addresses:
+        counts['address'] = sum(sp.address(m) != m[0] for m in sp.ADDRESS.finditer(text))
+    return counts
+
+def scan_image(p):
+    try:
+        result = subprocess.run(['tesseract', str(p), 'stdout'], text=True,
+                                capture_output=True, timeout=90)
+        if result.returncode:
+            return dict(path=str(p), error='OCR failed')
+        counts = contact_counts(result.stdout, addresses=True)
+        return dict(path=str(p), **counts) if any(counts.values()) else None
+    except (OSError, subprocess.TimeoutExpired):
+        return dict(path=str(p), error='OCR unavailable or timed out')
+
+def audit(root=ROOT):
+    hits = []
+    for folder in ('docs', 'data'):
+        for p in sorted((root / folder).rglob('*')):
+            if not p.is_file() or p.suffix.lower() not in sp.TYPES:
+                continue
+            counts = contact_counts(p.read_text(errors='ignore'), addresses=folder == 'docs')
+            if any(counts.values()):
+                hits.append(dict(path=str(p.relative_to(root)), **counts))
+    images = [p for p in (root / 'docs').rglob('*')
+              if p.is_file() and p.suffix.lower() in ('.png', '.jpg', '.jpeg')]
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
-        imagehits=[x for x in executor.map(scan,images) if x]
-    print('PRIVACY_AUDIT '+json.dumps(dict(text_hits=hits,image_hits=imagehits,images_checked=len(images))))
-    for p in sorted((ROOT/'docs').rglob('*')):
-        if p.is_file() and p.suffix in sp.TYPES:
-            old=p.read_text(errors='ignore');new=sp.scrub(old)
-            if old!=new:
-                p.write_text(new)
-                # Only scrubbed text is exported for integration.
-                for offset in range(0,len(new),12000):print('SANITIZED_CHUNK '+json.dumps(dict(path=str(p.relative_to(ROOT)),offset=offset,text=new[offset:offset+12000])))
-if __name__=='__main__':audit()
+        imagehits = [x for x in executor.map(scan_image, images) if x]
+    for row in imagehits:
+        row['path'] = str(Path(row['path']).relative_to(root))
+    binaries = [str(p.relative_to(root)) for folder in ('docs', 'data/evidence')
+                for p in (root / folder).rglob('*')
+                if p.is_file() and p.suffix.lower() in ('.pdf', '.docx')]
+    print('PRIVACY_AUDIT ' + json.dumps(dict(text_hits=hits, image_hits=imagehits,
+          images_checked=len(images), unreviewed_documents=binaries)))
+    return 1 if hits or imagehits or binaries else 0
+
+if __name__ == '__main__':
+    sys.exit(audit())

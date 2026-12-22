@@ -19,6 +19,8 @@ jobs:
           git remote add origin "https://github.com/${REPOSITORY}.git"
           git fetch --depth=1 origin "$EVENT_SHA"
           git checkout --detach FETCH_HEAD
+      - name: Check committed pages before generation
+        run: python3 scripts/site_privacy.py --check
       - name: Build school and supplier follow-up worksheets
         run: |
           python3 scripts/dc_methods_page.py
