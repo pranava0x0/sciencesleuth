@@ -1,0 +1,216 @@
+"""Does Gaia DR4 see the wobble of stars that host long-period Kepler giant-planet candidates?
+
+A transit fixes the period, the phase and (nearly) the edge-on tilt of the orbit, so the star's
+reflex motion along Gaia's scan direction is linear in two unknowns:
+
+    offset = (A sin(theta) + B cos(theta)) * sin(2 pi (t - t_transit) / P)
+
+fitted together with position, proper motion and parallax. The amplitude sqrt(A^2 + B^2) gives the
+mass of an unseen companion, or an upper limit on it. A circular orbit is assumed; a second fit
+frees the phase.
+
+Needs NumPy and SciPy (requirements-kepler.txt). Reads data/evidence/gaia-koi-wobble/normal_points.json
+(built by scripts/gaia_koi_wobble_fetch.py) and writes docs/data/gaia-koi-wobble.json.
+
+    python3 scripts/gaia_koi_wobble.py
+
+A mass limit here assumes the transit ephemeris is right, the companion is dark and the orbit is
+close to circular. It does not confirm any candidate as a planet.
+"""
+import json
+import math
+from pathlib import Path
+
+import numpy as np
+from scipy import optimize, stats
+
+ROOT = Path(__file__).resolve().parents[1]
+EVID = ROOT / 'data/evidence/gaia-koi-wobble/normal_points.json'
+OUT = ROOT / 'docs/data/gaia-koi-wobble.json'
+
+BKJD0 = 2454833.0            # Kepler times are BJD minus this
+GAIA0 = 2455197.5            # Gaia epoch times are days since J2010.0 (TCB)
+REF_DAY = (2017.5 - 2010.0) * 365.25
+MJUP = 9.5463e-4             # Jupiter mass in solar masses
+ALPHA_FAMILY = 0.01          # chance of any false alarm in the whole sample that we accept
+MIN_TRANSITS = 30
+BOYAJIAN_ID = '2081900940499099136'
+# Madurga-Favieres et al. 2026 (MNRAS 550, stag1273): transit time, star mass and allowed period windows;
+# 776.1 d is the recurrence proposed by Socas-Navarro 2026 (arXiv:2609.02726).
+BOYAJIAN = dict(t0_bjd=2458730.164, mass=1.19, periods=[1029.7, 1035.1, 1301.6, 1345.0, 1368.3, 776.1],
+                published_limit_mjup=[3.29, 3.77])
+
+
+def design(pts, period=None, t0_day=None, free_phase=False):
+    t, s, c, pf = pts[:, 0], pts[:, 1], pts[:, 2], pts[:, 3]
+    yr = (t - REF_DAY) / 365.25
+    cols = [s, c, pf, s * yr, c * yr]
+    if period:
+        ph = 2 * np.pi * (t - t0_day) / period
+        cols += [s * np.sin(ph), c * np.sin(ph)]
+        if free_phase:
+            cols += [s * np.cos(ph), c * np.cos(ph)]
+    return np.column_stack(cols)
+
+
+def wls(X, y, err):
+    w = 1 / err
+    beta, *_ = np.linalg.lstsq(X * w[:, None], y * w, rcond=None)
+    cov = np.linalg.inv((X * w[:, None]).T @ (X * w[:, None]))
+    chi2 = float(np.sum(((y - X @ beta) * w) ** 2))
+    return beta, cov, chi2
+
+
+def jitter_for(X, y, formal):
+    """Extra noise (mas), added in quadrature, that brings the reduced chi-squared of the fit to 1."""
+    dof = len(y) - X.shape[1]
+
+    def excess(j):
+        return wls(X, y, np.hypot(formal, j))[2] - dof
+    if excess(0.0) <= 0:
+        return 0.0
+    hi = 0.05
+    while excess(hi) > 0:
+        hi *= 2
+        if hi > 1e3:
+            return hi
+    return float(optimize.brentq(excess, 0.0, hi, xtol=1e-6))
+
+
+def fit(pts, period, t0_day, free_phase=False):
+    """Fit one ephemeris to one star. Returns the orbit terms, their covariance and the statistic S,
+    which follows chi-squared with k degrees of freedom when there is no orbit (k = 2, or 4 with a free phase)."""
+    y, formal = pts[:, 4], pts[:, 5]
+    X = design(pts, period, t0_day, free_phase)
+    jit = jitter_for(X, y, formal)
+    beta, cov, chi2 = wls(X, y, np.hypot(formal, jit))
+    k = 4 if free_phase else 2
+    orb, oc = beta[5:], cov[5:, 5:]
+    S = float(orb @ np.linalg.solve(oc, orb))
+    if free_phase:
+        amp = float(math.sqrt((orb[0] ** 2 + orb[1] ** 2 + orb[2] ** 2 + orb[3] ** 2)))
+    else:
+        amp = float(math.hypot(orb[0], orb[1]))
+    sigma = float(math.sqrt(np.trace(oc) / k))
+    return dict(orbit=[float(v) for v in orb], amp_mas=amp, sigma_mas=sigma, S=S, k=k, jitter_mas=jit,
+                parallax_mas=float(beta[2]), n=len(y), chi2=chi2)
+
+
+def amplitude_limit(amp, cov2, conf=0.95):
+    """Upper limit on the true amplitude: the `conf` credible bound for a flat prior on (A, B).
+    Uses the larger principal error of (A, B), so the limit holds for any orbit orientation.
+    It never falls below about 2.4 times that error, however small the fitted amplitude."""
+    sig = math.sqrt(float(np.linalg.eigvalsh(cov2)[-1]))
+    return sig * math.sqrt(float(stats.ncx2.ppf(conf, 2, (amp / sig) ** 2)))
+
+
+def companion_mass(alpha_mas, parallax_mas, period_days, star_mass):
+    """Mass (solar) of a dark companion that moves the star by alpha_mas at this period."""
+    if not (parallax_mas and parallax_mas > 0 and star_mass and star_mass > 0):
+        return None
+    a1 = alpha_mas / parallax_mas                     # au
+    pyr = period_days / 365.25
+    m2 = a1 * star_mass ** (2 / 3) / pyr ** (2 / 3)
+    for _ in range(60):
+        m2 = a1 * (star_mass + m2) ** (2 / 3) / pyr ** (2 / 3)
+    return m2
+
+
+def to_float(x):
+    try:
+        v = float(x)
+        return v if math.isfinite(v) else None
+    except (TypeError, ValueError):
+        return None
+
+
+def run(src):
+    stars = {sid: np.array(s['points'], float) for sid, s in src['stars'].items()}
+    targets = []
+    for t in src['targets']:
+        sid = t.get('source_id')
+        usable = sid in stars and len(stars[sid]) >= MIN_TRANSITS
+        targets.append(dict(name=t['kepoi_name'], kepler_name=t.get('kepler_name') or '', disposition=t['koi_disposition'], source_id=sid,
+                            period=float(t['koi_period']), t0_day=float(t['koi_time0bk']) + BKJD0 - GAIA0, radius_earth=to_float(t['koi_prad']),
+                            n_transits_kepler=to_float(t.get('koi_num_transits')), star_mass=to_float(t.get('koi_smass')),
+                            kepmag=to_float(t.get('koi_kepmag')), n_gaia_within=t.get('n_gaia_within'), usable=usable))
+    tested = [t for t in targets if t['usable']]
+    for t in tested:
+        t['fit'] = fit(stars[t['source_id']], t['period'], t['t0_day'])
+        t['free_phase'] = fit(stars[t['source_id']], t['period'], t['t0_day'], free_phase=True)
+
+    # Null: every star fitted with every other target's period and phase.
+    null = []
+    for sid, pts in stars.items():
+        if len(pts) < MIN_TRANSITS or sid == BOYAJIAN_ID:
+            continue
+        for t in tested:
+            if t['source_id'] != sid:
+                null.append(fit(pts, t['period'], t['t0_day'])['S'])
+    null = np.sort(np.array(null))
+    n = len(tested)
+    # If the null statistics run larger than chi-squared predicts, shrink every S by the ratio at the 90th percentile.
+    inflate = max(1.0, float(np.quantile(null, 0.9)) / float(stats.chi2.ppf(0.9, 2))) if len(null) >= 50 else 1.0
+    for t in tested:
+        f, g = t['fit'], src['stars'][t['source_id']]['gaia']
+        f['p_chi2'] = float(stats.chi2.sf(f['S'], 2))
+        f['p_calibrated'] = float(stats.chi2.sf(f['S'] / inflate, 2))
+        f['null_fraction_above'] = float(np.mean(null >= f['S'])) if len(null) else None
+        t['free_phase']['p_chi2'] = float(stats.chi2.sf(t['free_phase']['S'], 4))
+        X = design(stars[t['source_id']], t['period'], t['t0_day'])
+        cov2 = wls(X, stars[t['source_id']][:, 4], np.hypot(stars[t['source_id']][:, 5], f['jitter_mas']))[1][5:, 5:]
+        f['amp95_mas'] = amplitude_limit(f['amp_mas'], cov2)
+        plx, plx_err = to_float(g.get('parallax')), to_float(g.get('parallax_error'))
+        t['gaia'] = dict(g_mag=to_float(g.get('phot_g_mean_mag')), ruwe=to_float(g.get('ruwe')), parallax=plx, parallax_error=plx_err,
+                         sep_arcsec=to_float(g.get('sep')), matched_transits=to_float(g.get('astrometric_matched_transits')))
+        ok = plx and plx_err and plx / plx_err >= 5
+        mass = t['star_mass'] or 1.0
+        t['star_mass_assumed'] = t['star_mass'] is None
+        m95 = companion_mass(f['amp95_mas'], plx, t['period'], mass) if ok else None
+        mfit = companion_mass(f['amp_mas'], plx, t['period'], mass) if ok else None
+        t['mass95_mjup'] = m95 / MJUP if m95 else None
+        t['mass_fit_mjup'] = mfit / MJUP if mfit else None
+        t['detected'] = bool(f['p_calibrated'] < ALPHA_FAMILY / n)
+
+    out = dict(title='Does Gaia DR4 see the wobble of stars with long-period Kepler giant-planet candidates?',
+               retrieved=src.get('retrieved'), release=src.get('release'), sources=src.get('sources'), selection=src.get('selection'),
+               n_candidates=len(targets), n_tested=n, n_untested=len(targets) - n,
+               detection_rule=f'calibrated p below {ALPHA_FAMILY}/{n}', null_inflation=inflate,
+               null=dict(n=len(null), quantiles={str(q): float(np.quantile(null, q)) for q in (0.5, 0.9, 0.99, 0.999)} if len(null) else {},
+                         chi2_quantiles={str(q): float(stats.chi2.ppf(q, 2)) for q in (0.5, 0.9, 0.99, 0.999)}),
+               gaia_tables_checked=src.get('gaia_tables_checked', []),
+               gaia_table_hits={t: sorted({r.get('source_id') for r in rows}) for t, rows in src.get('gaia_table_rows', {}).items()},
+               targets=targets)
+    if BOYAJIAN_ID in stars:
+        b = []
+        for P in BOYAJIAN['periods']:
+            pts = stars[BOYAJIAN_ID]
+            t0 = BOYAJIAN['t0_bjd'] - GAIA0
+            f = fit(pts, P, t0)
+            cov2 = wls(design(pts, P, t0), pts[:, 4], np.hypot(pts[:, 5], f['jitter_mas']))[1][5:, 5:]
+            a95 = amplitude_limit(f['amp_mas'], cov2)
+            b.append(dict(period=P, amp_mas=f['amp_mas'], sigma_mas=f['sigma_mas'], S=f['S'], p_chi2=float(stats.chi2.sf(f['S'], 2)), amp95_mas=a95,
+                          mass95_mjup=companion_mass(a95, f['parallax_mas'], P, BOYAJIAN['mass']) / MJUP, jitter_mas=f['jitter_mas'], n=f['n']))
+        out['boyajian'] = dict(star_mass=BOYAJIAN['mass'], published_limit_mjup=BOYAJIAN['published_limit_mjup'], fits=b)
+    return out
+
+
+def rounded(o):
+    if isinstance(o, float):
+        return float(f'{o:.4g}')
+    if isinstance(o, dict):
+        return {k: rounded(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [rounded(v) for v in o]
+    return o
+
+
+def main():
+    out = run(json.loads(EVID.read_text()))
+    OUT.write_text(json.dumps(rounded(out), indent=1) + '\n')
+    det = [t['name'] for t in out['targets'] if t.get('detected')]
+    print(f"{out['n_tested']} tested, {out['n_untested']} without usable Gaia data, {len(det)} detections: {', '.join(det)}")
+
+
+if __name__ == '__main__':
+    main()
