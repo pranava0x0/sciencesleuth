@@ -4,6 +4,19 @@ from pathlib import Path
 from unittest.mock import patch
 import novel_search as search
 class SearchIntegrity(unittest.TestCase):
+    def test_prior_targets_covers_rejections_and_errors(self):
+        with tempfile.TemporaryDirectory() as tmp,patch.object(search,'ROOT',Path(tmp)):
+            root=Path(tmp)/'data/research';root.mkdir(parents=True)
+            (root/'planet-search-test.json').write_text(json.dumps(dict(
+                ranked=[dict(tic='TIC 123')],excluded=[dict(tic='456')],errors=[dict(tic='789')])))
+            self.assertEqual(search.prior_targets(),{'123','456','789'})
+    def test_variability_gate_accepts_narrow_stable_dips(self):
+        row=dict(period_days=4)
+        wide=dict(period_days=4.01,duration_hours=2,formal_snr=12,harmonic_delta_log_likelihood=-10)
+        self.assertEqual(search.variability_reasons(row,wide,4),[])
+        for key,value in [('period_days',2),('duration_hours',10),('harmonic_delta_log_likelihood',1)]:
+            self.assertTrue(search.variability_reasons(row,dict(wide,**{key:value}),4))
+        self.assertTrue(search.variability_reasons(row,wide,10))
     def row(self,oid=1,**kw):
         return dict(dict(OBJECT_ID=oid,PONUMBER='PO1',POTOTAL=9999,SUPPLIER='Example LLC',
             REQUISTIONNUMBER='RK1',STATUS='Ordered',CONTRACTNUMBER='CW1',POTITLE='Equipment',

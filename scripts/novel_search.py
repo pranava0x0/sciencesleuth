@@ -40,6 +40,27 @@ def canonical_tic(value):
     value=str(value or '').strip().upper().removeprefix('TIC').strip()
     if value.endswith('.0'):value=value[:-2]
     return str(int(value)) if value.isdigit() else None
+def prior_targets():
+    """Never spend another discovery slot on a target inspected in a frozen run."""
+    seen=set()
+    for path in (ROOT/'data/research').glob('planet-search-*.json'):
+        obj=json.loads(path.read_text())
+        for key in ('ranked','excluded','errors'):
+            for row in obj.get(key,[]):
+                tid=canonical_tic(row.get('tic'))
+                if tid:seen.add(tid)
+    return seen
+
+def variability_reasons(row,wide,inverted_snr):
+    """Conservative triage, not a calibrated planet classifier or false-alarm test."""
+    reasons=[]
+    if wide['duration_hours']>=8:reasons.append('wide fit reaches 8–10 hours')
+    if wide['duration_hours']/24/wide['period_days']>.1:reasons.append('wide fit duty cycle exceeds 10 percent')
+    if abs(wide['period_days']/row['period_days']-1)>.03:reasons.append('period changes over 3 percent with wider duration grid')
+    if wide['harmonic_delta_log_likelihood']>=0:reasons.append('smooth harmonic preferred in wider fit')
+    if inverted_snr>=.8*wide['formal_snr']:reasons.append('upward-pulse search at least 80 percent as strong')
+    return reasons
+
 def planet():
     import numpy as np
     from astropy.io import fits
@@ -84,8 +105,10 @@ def planet():
     if not idkey:raise ValueError('Unknown community candidate schema: '+str(list(community[0])))
     excluded.update(canonical_tic(x[idkey]) for x in community)
     excluded.discard(None)
+    previously_inspected=prior_targets()
+    excluded.update(previously_inspected)
     for r in obs['data']:r['target_name']=canonical_tic(r.get('target_name'))
-    usable=[r for r in obs.get('data',[]) if str(r.get('target_name','')).isdigit() and r.get('dataURL') and str(r['target_name']) not in excluded]
+    usable=[r for r in obs.get('data',[]) if str(r.get('target_name','')).isdigit() and r.get('dataURL') and str(r['target_name']) not in excluded and int(r['target_name'])%2==sector%2]
     latest={}
     for r in sorted(usable,key=lambda x:float(x.get('t_min') or 0),reverse=True):
         latest.setdefault(str(r['target_name']),r)
@@ -150,14 +173,34 @@ def planet():
         emit('planet-empty.json',dict(excluded=rejected,errors=errors))
         raise RuntimeError('No eligible light curves searched; no planet result')
     ranked=sorted(results,key=lambda x:x['formal_snr'],reverse=True)
-    emit('planet-search.json',dict(selection=dict(inventory='Up to 12000 object keys in selected sector; lexicographic TIC selection, no sky completeness claim',sector=sector,observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=1500,max_searched=250),
+    emit('planet-search.json',dict(selection=dict(inventory='Up to 12000 object keys in selected sector; lexicographic TIC selection, no sky completeness claim',sector=sector,previously_inspected_excluded=len(previously_inspected),partition='even TICs in even sector; odd TICs in odd sector',observations=len(obs.get('data',[])),uncatalogued_targets=len(pool),max_inspected=1500,max_searched=250),
         searched=len(results),ranked=ranked,excluded=rejected,errors=errors,
         caveat='An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established.'))
     if __name__=='__main__':sys.modules['novel_search']=sys.modules[__name__]
     import planet_vet
     shortlist=[r for r in ranked if r['formal_snr']>=8 and r['observed_transits']>=3 and r['odd_even_sigma']<3 and abs(r['secondary_sigma'])<3 and r['harmonic_delta_log_likelihood']<0]
-    emit('shortlist.json',shortlist[:3])
-    for candidate in shortlist[:3]:
+    survivors=[];triage=[]
+    # Inspect at most 12 initial hits; each uses the same full period grid for
+    # positive and negative pulses. Broad/unstable signals receive no sector vet.
+    for candidate in shortlist[:12]:
+        d=np.load(BASE/'tess'/(candidate['tic']+'-processed.npz'))
+        model=BoxLeastSquares(d['time'],d['flux'],d['error'])
+        wide=model.power(periods,np.array([1,2,3,4,6,8,10])/24,objective='snr',oversample=5)
+        j=int(np.argmax(wide.power))
+        stats=model.compute_stats(wide.period[j],wide.duration[j],wide.transit_time[j])
+        diagnostic=dict(period_days=float(wide.period[j]),duration_hours=float(wide.duration[j]*24),
+            formal_snr=float(wide.depth_snr[j]),harmonic_delta_log_likelihood=float(stats['harmonic_delta_log_likelihood']))
+        inv=BoxLeastSquares(d['time'],2-d['flux'],d['error']).power(
+            periods,np.array([1,2,3,4,6,8,10])/24,objective='snr',oversample=5)
+        inv_snr=float(np.max(inv.depth_snr))
+        reasons=variability_reasons(candidate,diagnostic,inv_snr)
+        triage.append(dict(tic=candidate['tic'],wide=diagnostic,inverted_snr=inv_snr,reasons=reasons))
+        if not reasons:survivors.append(candidate)
+    emit('variability-triage.json',dict(initial_shortlist=len(shortlist),checked=triage,
+        uninspected_initial_hits=max(0,len(shortlist)-12),
+        caveat='Conservative budget gate; real planets can be rejected. Not a calibrated false-alarm probability.'))
+    emit('shortlist.json',survivors[:2])
+    for candidate in survivors[:2]:
         try:planet_vet.run(candidate)
         except Exception as exc:emit('vet-error-'+candidate['tic']+'.json',dict(error=str(exc)))
 from dc_dates import order_day

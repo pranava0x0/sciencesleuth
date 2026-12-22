@@ -18,9 +18,9 @@ jobs:
       matrix:
         include:
           - domain: planet
-            sector: 107
+            sector: 105
           - domain: planet
-            sector: 106
+            sector: 104
           - domain: spending
             sector: 0
     steps:
