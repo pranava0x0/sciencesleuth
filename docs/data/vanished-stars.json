@@ -28,6 +28,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 1,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 15299,
@@ -131,6 +132,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 15300,
@@ -234,6 +236,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 1,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 15340,
@@ -329,6 +332,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 15343,
@@ -424,6 +428,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 15352,
@@ -510,6 +515,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 15335,
@@ -613,6 +619,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 20644,
@@ -708,6 +715,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 20645,
@@ -837,6 +845,7 @@
      }
     ],
     "reach_candidate": 10,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "not_seen",
     "total_exposures": 20646,
@@ -969,6 +978,7 @@
      }
     ],
     "reach_candidate": 5,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "not_seen",
     "total_exposures": 13034,
@@ -1072,6 +1082,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 12776,
@@ -1187,7 +1198,11 @@
      }
     ],
     "reach_candidate": 7,
-    "same_night_plates": [],
+    "same_night_deep": [],
+    "same_night_plates": [
+     "fa13495",
+     "fa13493"
+    ],
     "status": "not_seen",
     "total_exposures": 12554,
     "usable": 159,
@@ -1273,6 +1288,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 27348,
@@ -1402,7 +1418,11 @@
      }
     ],
     "reach_candidate": 5,
-    "same_night_plates": [],
+    "same_night_deep": [],
+    "same_night_plates": [
+     "fa13674",
+     "fa13675"
+    ],
     "status": "not_seen",
     "total_exposures": 13675,
     "usable": 121,
@@ -1513,6 +1533,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 12256,
@@ -1595,8 +1616,9 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [
-     "ke00156"
+     "rh15339"
     ],
     "status": "untestable",
     "total_exposures": 12500,
@@ -1683,6 +1705,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [
      "fa13335",
      "fa13337"
@@ -1789,6 +1812,7 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
+    "same_night_deep": [],
     "same_night_plates": [],
     "status": "untestable",
     "total_exposures": 12619,
@@ -1900,7 +1924,12 @@
     "n_found": 0,
     "plates": [],
     "reach_candidate": 0,
-    "same_night_plates": [],
+    "same_night_deep": [],
+    "same_night_plates": [
+     "ai44497",
+     "ai44495",
+     "ai44496"
+    ],
     "status": "untestable",
     "total_exposures": 12259,
     "usable": 98,
@@ -1982,6 +2011,7 @@
   "dasch-exposures.json": "5a4e29027a55ed10e973b93257fe3f1f8973cec9a1ce97a113559ae3841be23a",
   "gaia.json": "20b0157e65e76207362e94beeff1b835c29391d3e4a106b1c3a7147a805b828c",
   "list-2020.json": "b0fc6e134a2ec039447d8233e2627721d97704a90818f9a308bf2ae170c3c1ce",
+  "plate-dates.json": "409b92b2439dbb36404414893420d5e25c68a0b11e83162b161532206e352318",
   "ps1.json": "4d7e2b8734f4f2d1cba764eaffd04d31dc1605f2ca78eb48751807fe1dc01868",
   "sources.json": "e26901f1dde6aaefaec50ca676783728682249fdc6bde9ec554032c7c0508e11",
   "stamps-dasch.json": "539edec2ec2118d3d450c74981eafc32230874226bc8c57f2a2322cfe55c606d",
