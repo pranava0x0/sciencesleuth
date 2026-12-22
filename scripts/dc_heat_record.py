@@ -435,6 +435,11 @@ def fmt(v, nd=1):
     return f'{v:+.{nd}f}'.replace('-', '−')
 
 
+def whole(v):
+    """Round half up for counts shown to the reader (12.5 nights -> 13)."""
+    return str(math.floor(v + 0.5))
+
+
 def rng(v, nd=1):
     return f'{fmt(v[0], nd)} to {fmt(v[1], nd)}'
 
@@ -445,51 +450,63 @@ def panel(d, k, x0, y0, w, h, small):
     ys = [r['difference'][k] for r in rows]
     lo = min(0, math.floor(min(ys) / 5) * 5)
     hi = math.ceil(max(ys) / 5) * 5
-    left, right, top, bottom = 40, 10, 34, 26
+    left, right, top, bottom = (34, 6, 30, 24) if small else (40, 10, 34, 26)
     sx = lambda v: x0 + left + (v - FIRST) / (LAST - FIRST) * (w - left - right)
     sy = lambda v: y0 + top + (h - top - bottom) * (1 - (v - lo) / (hi - lo))
     step = 5 if hi - lo <= 25 else 10
     hi = math.ceil(hi / step) * step
     out = []
     lab = MEASURES[k][2]
-    out.append(f'<text x="{x0 + left - 34}" y="{y0 + 18}" font-size="{14 if small else 15}" font-weight="bold">{lab[0].upper() + lab[1:]}</text>')
+    tick = 13 if small else 12
+    out.append(f'<text x="{x0 + (4 if small else left - 34)}" y="{y0 + 18}" font-size="{14 if small else 15}" font-weight="bold">{lab[0].upper() + lab[1:]}</text>')
     for t in range(math.ceil(lo / step) * step, hi + 1, step):
         out.append(f'<path d="M{x0 + left} {sy(t):.1f}H{x0 + w - right}" stroke="{"#9aa29c" if t == 0 else "#dfe2de"}"/>'
-                   f'<text x="{x0 + left - 6}" y="{sy(t) + 4:.1f}" text-anchor="end" font-size="12">{fmt(t, 0) if t else "0"}</text>')
+                   f'<text x="{x0 + left - 5}" y="{sy(t) + 4:.1f}" text-anchor="end" font-size="{tick}">{fmt(t, 0) if t else "0"}</text>')
     for t in (1970, 1990, 2010):
-        out.append(f'<text x="{sx(t):.1f}" y="{y0 + h - 8}" text-anchor="middle" font-size="12">{t}</text>')
+        out.append(f'<text x="{sx(t):.1f}" y="{y0 + h - 7}" text-anchor="middle" font-size="{tick}">{t}</text>')
     fx0, fx1 = sx(FAULT_YEARS[0] - 0.5), sx(FAULT_YEARS[1] + 0.5)
     out.append(f'<rect x="{fx0:.1f}" y="{y0 + top}" width="{fx1 - fx0:.1f}" height="{h - top - bottom}" fill="#f1e2d6"/>')
     for x, y in zip(xs, ys):
-        out.append(f'<circle cx="{sx(x):.1f}" cy="{sy(y):.1f}" r="{2.6 if small else 3}" fill="#275441"><title>{x}: {fmt(y)} {lab}</title></circle>')
+        out.append(f'<circle cx="{sx(x):.1f}" cy="{sy(y):.1f}" r="{2.2 if small else 3}" fill="#275441"><title>{x}: {fmt(y)} {lab}</title></circle>')
     b = d['results']['all'][k]['all_years']['per_decade'] / 10
     a = median([y - b * x for x, y in zip(xs, ys)])
     out.append(f'<path d="M{sx(FIRST):.1f} {sy(a + b * FIRST):.1f}L{sx(LAST):.1f} {sy(a + b * LAST):.1f}" stroke="#a3472a" stroke-width="2"/>')
     return ''.join(out)
 
 
+TREND_LABEL = 'trend (median slope of all year pairs)'
+
+
 def chart(d, wide):
+    """Wide chart for screens over 600px; the phone chart is 280 units wide so its
+    text renders at full size (12px or more) in the 280px column of a 320px phone."""
+    r = d['results']['all']
+    none_clear = all(r[k]['all_years']['verdict'] == 'no clear difference' for k in MAIN)
+    verdict = "Neither planned 95% range excludes zero." if none_clear else "At least one planned 95% range excludes zero."
+    t1 = 'Reagan National minus the average of four nearby stations'
+    muted = 'fill="#5b625d"'
     if wide:
         w, h = 720, 360
         p1, p2 = panel(d, 'hot90', 0, 56, 360, 270, False), panel(d, 'night75', 360, 56, 360, 270, False)
-        legend_y = h - 12
+        title = (f'<text x="6" y="24" font-size="17">{t1}</text>'
+                 f'<text x="6" y="44" font-size="12" {muted}>Counted each year on days all five stations report, 1961–2025. {verdict}</text>')
+        ly = h - 12
+        legend = (f'<circle cx="12" cy="{ly - 4}" r="3" fill="#275441"/><text x="20" y="{ly}" font-size="12" {muted}>one year</text>'
+                  f'<path d="M84 {ly - 4}h18" stroke="#a3472a" stroke-width="2"/><text x="106" y="{ly}" font-size="12" {muted}>{TREND_LABEL}</text>'
+                  f'<rect x="318" y="{ly - 10}" width="12" height="10" fill="#f1e2d6"/><text x="334" y="{ly}" font-size="12" {muted}>reported sensor fault, 2014–15</text>')
     else:
-        w, h = 420, 560
-        p1, p2 = panel(d, 'hot90', 0, 70, 420, 225, True), panel(d, 'night75', 0, 300, 420, 225, True)
-        legend_y = h - 12
-    r = d['results']['all']
-    t1 = 'Reagan National minus the average of four nearby stations'
-    sub = 'Counted each year on days all five stations report, 1961–2025'
-    title = (f'<text x="6" y="24" font-size="{17 if wide else 15}">{t1 if wide else "Reagan National minus four nearby stations"}</text>'
-             f'<text x="6" y="44" font-size="12" fill="#5b625d">{sub if wide else "Each year, on days all five stations report"}</text>')
-    if not wide:
-        title += f'<text x="6" y="60" font-size="12" fill="#5b625d">(Dulles, BWI, Martinsburg, Beltsville)</text>'
-    legend = (f'<circle cx="12" cy="{legend_y - 4}" r="3" fill="#275441"/><text x="20" y="{legend_y}" font-size="12" fill="#5b625d">one year</text>'
-              f'<path d="M84 {legend_y - 4}h18" stroke="#a3472a" stroke-width="2"/><text x="106" y="{legend_y}" font-size="12" fill="#5b625d">Theil-Sen trend</text>'
-              f'<rect x="210" y="{legend_y - 10}" width="12" height="10" fill="#f1e2d6"/><text x="226" y="{legend_y}" font-size="12" fill="#5b625d">{"reported sensor fault, 2014–15" if wide else "2014–15 fault"}</text>')
+        w, h = 280, 560
+        p1, p2 = panel(d, 'hot90', 0, 84, 280, 200, True), panel(d, 'night75', 0, 290, 280, 200, True)
+        title = (f'<text x="4" y="18" font-size="14">Reagan National minus the average</text>'
+                 f'<text x="4" y="36" font-size="14">of four nearby stations</text>'
+                 f'<text x="4" y="56" font-size="12" {muted}>Each year, on days all five report</text>'
+                 f'<text x="4" y="74" font-size="12" {muted}>{verdict}</text>')
+        legend = (f'<circle cx="10" cy="508" r="3" fill="#275441"/><text x="20" y="512" font-size="12" {muted}>one year</text>'
+                  f'<path d="M3 528h14" stroke="#a3472a" stroke-width="2"/><text x="20" y="532" font-size="12" {muted}>{TREND_LABEL}</text>'
+                  f'<rect x="4" y="542" width="12" height="10" fill="#f1e2d6"/><text x="20" y="552" font-size="12" {muted}>reported 2014–15 fault</text>')
     desc = (f"Two panels. Each dot is one year's count at Reagan National minus the average count at Dulles, BWI, Martinsburg and Beltsville. "
             f"For 90°F days the trend is {fmt(r['hot90']['all_years']['per_decade'])} days per decade; for 75°F nights {fmt(r['night75']['all_years']['per_decade'])} nights per decade. "
-            + ("Neither 95% range excludes zero." if all(r[k]['all_years']['verdict'] == 'no clear difference' for k in MAIN) else "At least one 95% range excludes zero."))
+            + verdict)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
 <title id="t">{t1}, 1961–2025</title>
 <desc id="d">{desc}</desc>
@@ -536,15 +553,22 @@ def page(d):
     what = lambda k: 'days at or above 90°F' if k == 'hot90' else 'nights at or above 75°F'
     p0, p1 = P['1961-1990'], P['1996-2025']
     pair_line = ''
-    if faster:
-        pair_line = ' Against single stations, National rose faster only against ' + '; '.join(
-            f"{short(key)} in {what(k)} ({fmt(R[key][k]['all_years']['per_decade'])} per decade, 95% range {rng(R[key][k]['all_years']['ci95_per_decade'])}), and {short(key)} itself averaged {P['1996-2025'][k]['each'][key]:.0f} such days a year in 1996–2025 against {P['1961-1990'][k]['each'][key]:.0f} in 1961–1990" for key, k in faster if key != 'all') + '.'
+    single = [(key, k) for key, k in faster if key != 'all']
+    if single:
+        def why(key, k):
+            ref0, ref1 = p0[k]['each'][key], p1[k]['each'][key]
+            nat0, nat1 = p0[k]['each'][NATIONAL], p1[k]['each'][NATIONAL]
+            moved = 'lost' if ref1 < ref0 else 'gained'
+            return (f" {short(key)} itself {moved} such days, from {whole(ref0)} a year in 1961–1990 to {whole(ref1)} in 1996–2025, "
+                    f"while National went from {whole(nat0)} to {whole(nat1)}.")
+        pair_line = ' Against single stations, only ' + ' and '.join(
+            f"{short(key)} shows National gaining {what(k)} faster ({fmt(R[key][k]['all_years']['per_decade'])} a decade, 95% range {rng(R[key][k]['all_years']['ci95_per_decade'])})" for key, k in single) + '.' + ''.join(why(key, k) for key, k in single)
     night_txt = (f"Both ranges include zero, the second only just. Three other standard ways of computing the range, added after we saw that result, all put the night range above zero (lowest end {fmt(min(c['ci95_per_decade'][0] for c in checks['night75']))}). "
                  "Fitting only between station moves and instrument changes leaves the question open.")
     lead_p = (f"{lead} Counted on the same days at all five stations, the yearly gap between Reagan National and the average of Dulles, BWI, Martinsburg and Beltsville changed by {fmt(m90['per_decade'])} days at or above 90°F per decade "
-              f"(95% range {rng(m90['ci95_per_decade'])}) and {fmt(m75['per_decade'])} nights at or above 75°F per decade ({rng(m75['ci95_per_decade'])}). "
+              f"(95% range {rng(m90['ci95_per_decade'])}). The gap in nights at or above 75°F changed by {fmt(m75['per_decade'])} per decade ({rng(m75['ci95_per_decade'])}). "
               f"{night_txt if night_split else 'Both ranges include zero.' if not main_clear else ''}"
-              f"{pair_line} National is much warmer at night throughout: {p1['night75']['national']:.0f} nights a year at or above 75°F in 1996–2025 against an average of {p1['night75']['references']:.0f} at the other four, and {p0['night75']['national']:.0f} against {p0['night75']['references']:.0f} in 1961–1990.")
+              f"{pair_line} National is much warmer at night throughout: {whole(p1['night75']['national'])} nights a year at or above 75°F in 1996–2025 against an average of {whole(p1['night75']['references'])} at the other four, and {whole(p0['night75']['national'])} against {whole(p0['night75']['references'])} in 1961–1990.")
 
     def row(key, label):
         return [label, cell(R[key]['hot90']['all_years']), cell(R[key]['night75']['all_years']), str(C[key]['years_used'])]
@@ -574,14 +598,15 @@ def page(d):
     checked = long_date(d['retrieved'])
     up = all(p1[k]['each'][s] > p0[k]['each'][s] for k in MAIN for s in STATIONS)
     gained = '; each of the five stations averaged more 90°F days and more 75°F nights in 1996–2025 than in 1961–1990' if up else ''
-    head = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(d['title'])} — Science Sleuth</title><meta name="description" content="Reagan National Airport against Dulles, BWI, Martinsburg and Beltsville, 1961–2025: {fmt(m90['per_decade'])} 90°F days and {fmt(m75['per_decade'])} 75°F nights per decade relative to the four, by a planned test whose ranges both include zero; other methods put the night range above zero."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case>figure{{max-width:720px}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case"><p class="category">Environment · Washington heat record</p>
+    head = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(d['title'])} — Science Sleuth</title><meta name="description" content="Reagan National Airport against Dulles, BWI, Martinsburg and Beltsville, 1961–2025: {fmt(m90['per_decade'])} 90°F days and {fmt(m75['per_decade'])} 75°F nights per decade relative to the four, by a planned test whose ranges both include zero; other methods put the night range above zero."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case>figure{{max-width:720px}}.case .small{{font-size:13px;color:var(--muted)}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case"><p class="category">Environment · Washington heat record</p>
 '''
     body = f'''<h2>{e(d['title'])}</h2>
 <p>{lead_p}</p>
-<figure><picture><source media="(max-width: 600px)" srcset="assets/{SLUG}-mobile.svg"><img src="assets/{SLUG}.svg" alt="Two charts of Reagan National Airport's yearly count minus the average of Dulles, BWI, Martinsburg and Beltsville, 1961 to 2025. For 90°F days the trend line is nearly flat ({fmt(m90['per_decade'])} per decade); for 75°F nights it rises {fmt(m75['per_decade'])} per decade, with a planned 95% range that just includes zero."></picture><figcaption>Each dot is one year. <a href="data/{SLUG}.json">Every count and result</a>; daily highs and lows from <a href="{URLS['ncei']}">NOAA’s daily summaries</a> (GHCN-Daily).</figcaption></figure>
+<figure><picture><source media="(max-width: 600px)" srcset="assets/{SLUG}-mobile.svg"><img src="assets/{SLUG}.svg" alt="Two charts of Reagan National Airport's yearly count minus the average of Dulles, BWI, Martinsburg and Beltsville, 1961 to 2025. For 90°F days the trend line is nearly flat ({fmt(m90['per_decade'])} per decade); for 75°F nights it rises {fmt(m75['per_decade'])} per decade, with a planned 95% range that just includes zero."></picture><figcaption>Each dot is one year. Daily highs and lows from <a href="{URLS['ncei']}">NOAA’s daily summaries</a> (GHCN-Daily). Results file: <a href="data/{SLUG}.json">{SLUG}.json</a>.</figcaption></figure>
 <p><strong>New check.</strong> Reagan National Airport, on the Potomac shore in Arlington, has been Washington’s official weather station since the 1940s, and forecasters have long said it runs warm. The National Park Service’s <a href="{URLS['nps']}">weather analysis for the National Mall</a> compares it with Dulles and Martinsburg descriptively and attributes its warmth, especially at night, to the urban heat island. Barry Klinger of George Mason University <a href="{URLS['klinger']}">counted National’s hot days and warm nights by decade</a> without comparing other stations. A 2012 <a href="{URLS['dcist']}">DCist article</a> reports a retired National Weather Service climatologist’s case that the site is unrepresentative. We did not find a published trend test of the difference between National and nearby stations, so we set one up: count the same days at each station, take National’s count minus the reference count each year, and test whether that difference has a trend. The definitions, years, completeness rule, statistic and the null (no trend) were fixed before any count was made.</p>
 {table(['Compared with', '90°F days, per decade', '75°F nights, per decade', 'Years'], main_rows)}
-<p class="small">Theil-Sen trend of National’s yearly count minus the reference count, in days per decade, with the 95% range from a 5-year block bootstrap in brackets. Positive means National gained more. Bold where the range excludes zero. Years are those that met the completeness rule.</p>
+<p class="small">Trend of National’s yearly count minus the reference count (the median of the slopes between every pair of years), in days per decade, with the 95% range from a 5-year block bootstrap in brackets. Positive means National gained more. Bold where the range excludes zero. Years are those that met the completeness rule.</p>
+<p><strong>What this does not show.</strong> A faster rise at one airport would not, by itself, separate urban growth, the river next to the runway, instruments and regional climate; nor does a matching rise mean National is accurate. The references are not untouched countryside: Dulles and BWI sit in suburbs that grew rapidly after 1961, the NPS analysis found Dulles warmed the most of the stations it examined, and Beltsville lies in the Washington–Baltimore corridor. Each of them may be warming for local reasons too, which would hide a National-only change. The check compares trends, not levels, and says nothing about whether the region is warming{gained}.</p>
 <h3>Does the warm-night result depend on the method?</h3>
 <p>Yes. The planned range for 75°F nights only just includes zero, so we added three other methods. They were chosen after seeing the result, so they are a check on it, not a replacement for the planned test.</p>
 {table(['Method, average of all four', '90°F days, per decade', '75°F nights, per decade'], chk_rows)}
@@ -590,7 +615,6 @@ def page(d):
 <p>Blog and press accounts from August 2015 say National’s temperature sensor read 1.5–2°F too high from about January 2014 until it was replaced on Monday 10 August 2015, and that the readings were not corrected. We could open only <a href="{URLS['blog2015']}">a weather blog quoting the head of the Sterling forecast office</a>; the <a href="{URLS['wapo2015']}">Washington Post Capital Weather Gang article</a> could not be opened, and we found no National Weather Service statement, so the fault is reported, not confirmed. In the data, from January 2014 to July 2015 National’s monthly daily highs ran {fmt(S[REFS[0]]['tmax']['window_mean_F'])}°F warmer relative to Dulles than in the other months of 2010–2019, {fmt(S[REFS[1]]['tmax']['window_mean_F'])}°F relative to BWI, {fmt(S[REFS[3]]['tmax']['window_mean_F'])}°F relative to Beltsville and {fmt(S[REFS[2]]['tmax']['window_mean_F'])}°F relative to Martinsburg. Removing 2014 and 2015 moves no main trend by more than {drop_shift:.1f} days per decade.</p>
 <h3>Did station moves and instrument changes affect the result?</h3>
 <p>NOAA’s station-history database (HOMR) lists a move or instrument change at every station in the period: the automated stations at the four airports were commissioned with short moves in 1996–2000, and Beltsville, a cooperative observer’s station on the US Department of Agriculture research farm, moved several times and switched to an electronic sensor in 2022. Allowing a separate level between each pair of breaks, and fitting the trend only within those periods, {'leaves no main comparison with a range that excludes zero' if not brk_clear else 'leaves a range that excludes zero only for ' + ', '.join(f'{short(key) if key != "all" else "the four-station average"} ({what(k)})' for key, k in brk_clear)}. The ranges become much wider, because fewer pairs of years remain to compare.</p>
-<p><strong>What this does not show.</strong> A faster rise at one airport would not, by itself, separate urban growth, the river next to the runway, instruments and regional climate; nor does a matching rise mean National is accurate. The references are not untouched countryside: Dulles and BWI sit in suburbs that grew rapidly after 1961, the NPS analysis found Dulles warmed the most of the stations it examined, and Beltsville lies in the Washington–Baltimore corridor. Each of them may be warming for local reasons too, which would hide a National-only change. The check compares trends, not levels, and says nothing about whether the region is warming{gained}.</p>
 <details><summary>Every comparison and sensitivity check</summary>{table(['Compared with', 'Measure', 'All years', 'Without 2014–15', 'Within break periods'], sens_rows)}<p class="small">Days per decade, with 95% block-bootstrap ranges. Bold where the range excludes zero.</p>
 {table(['Compared with', '95°F days', '70°F nights'], sec_rows)}<p class="small">The two other thresholds fixed in advance, all years. Same statistic.</p></details>
 <details><summary>The 2014–2015 step check</summary>{table(['National minus', 'Highs', 'Lows', 'Typical month'], step_rows)}<p>Mean monthly difference between National and each reference, January 2014 to July 2015 ({S[REFS[0]]['tmax']['window_months']} months), after subtracting each calendar month’s average difference over the other months of 2010–2019 (August 2015, the month of the swap, left out). “Typical month” is the standard deviation of the other months’ values for highs. Months with fewer than 20 shared days are left out. {'A shift of about 1°F or more appears against ' + (', '.join(short(s) for s in step_big[:-1]) + ' and ' + short(step_big[-1]) if len(step_big) > 1 else short(step_big[0])) + '.' if step_big else ''} The comparison does not explain why Martinsburg shows less of it.</p></details>
