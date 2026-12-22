@@ -1,5 +1,6 @@
 """Inspect public case-search forms and oversight exhibits; save bytes before extraction."""
 from pathlib import Path
+from site_privacy import scrub
 from html.parser import HTMLParser
 import hashlib,json,re,subprocess,urllib.request,urllib.parse,datetime,concurrent.futures
 BASE=Path('source-audit/document-first');BASE.mkdir(parents=True,exist_ok=True)
@@ -76,16 +77,16 @@ def main():
                         result_count=case_count(result)
                         record['queries'].append(dict(query=query,url=endpoint,results=result_count,original='cab-'+query_id+'.html',sha256=hashlib.sha256(result).hexdigest()))
                         parsed=Forms();parsed.feed(result.decode(errors='replace'))
-                        print('CASE_SEARCH '+json.dumps(dict(query=query,sha256=hashlib.sha256(result).hexdigest(),links=parsed.links[:45],text=re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',result.decode(errors='replace')))[:8000])))
+                        print('CASE_SEARCH '+json.dumps(dict(query=query,results=result_count)))
                     record['positive_control_worked']=any(x['results']>0 for x in record['queries'] if x['query'] in ('invoice','contract'))
-                print('FORM_STRUCTURE '+json.dumps(dict(name=name,fields=[{k:v for k,v in f.items() if k!='value'} for f in parser.fields],links=parser.links)))
+                print('FORM_STRUCTURE '+json.dumps(dict(name=name,field_count=len(parser.fields))))
             else:
                 pages,coverage=extract_pdf(p)
                 record['coverage']=coverage
                 record['pages']=coverage['pages']
                 embedded=subprocess.run(['pdfdetach','-list',str(p)],text=True,capture_output=True,timeout=30,check=True)
                 record['embedded_files']=embedded.stdout
-                print('DOCUMENT_CONTENTS '+json.dumps(dict(name=name,embedded_files=embedded.stdout,first_pages=[x[:300] for x in pages[:2]],thin_pages=sum(len(x.strip())<80 for x in pages[:record['pages']]))))
+                print('DOCUMENT_CONTENTS '+json.dumps(dict(name=name,coverage=coverage,embedded_count=embedded.stdout.splitlines()[0])))
                 if name=='dgs-attachments':
                     record['selected_embedded']=[]
                     for number in [26,27]+list(range(53,74)):
@@ -94,7 +95,7 @@ def main():
                         childpages,childcoverage=extract_pdf(child)
                         text='\f'.join(childpages)
                         record['selected_embedded'].append(dict(number=number,original=child.name,sha256=hashlib.sha256(child.read_bytes()).hexdigest(),coverage=childcoverage))
-                        print('EMBEDDED_TEXT '+json.dumps(dict(number=number,sha256=hashlib.sha256(child.read_bytes()).hexdigest(),text=text[:12000])))
+                        print('EMBEDDED_TEXT '+json.dumps(dict(number=number,sha256=hashlib.sha256(child.read_bytes()).hexdigest(),characters=len(text))))
                 candidates=[]
                 for i,page in enumerate(pages):
                     lower=page.lower()
@@ -103,7 +104,7 @@ def main():
                         interesting=[j for j,line in enumerate(lines) if any(t in line.lower() for t in ['invoice no','invoice #','invoice number','bill to','subtotal','receiving report','packing slip'])]
                         snippets=[ '\n'.join(lines[max(0,j-2):j+5]) for j in interesting[:4]]
                         candidates.append(dict(page=i+1,snippets=snippets))
-                record['candidate_pages']=candidates
+                record['candidate_pages']=[dict(page=x['page'],matches=len(x['snippets'])) for x in candidates]
                 print('DOCUMENT_INDEX '+json.dumps(record))
         except Exception as exc:record['error']=str(exc);print('DOCUMENT_ERROR '+json.dumps(record))
         records.append(record)

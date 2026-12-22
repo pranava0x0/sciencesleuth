@@ -1,11 +1,12 @@
-"""Hide phone numbers and street addresses in everything the site serves (docs/).
+"""Hide contact details in text served by the site (docs/).
 
   python3 scripts/site_privacy.py          # rewrite files in place; run after any page or data build
   python3 scripts/site_privacy.py --check  # list what would change and exit 1 if anything would
 
-Owner's rule, 21 December 2026: details from public documents may stay in the repository's evidence
-files with their source noted, but phone numbers and street addresses are not shown on the site.
-Names on public contracts are shown. Files under data/ are not touched. Standard library only."""
+Owner's rule: do not publish staff contact details, including emails, phone numbers
+or street addresses. Original documents remain outside the served site; citations
+link to the issuing source. Public-contract names are not contact details.
+This text gate does not inspect raster images. Standard library only."""
 import re
 import sys
 from pathlib import Path
@@ -17,6 +18,8 @@ STREET = r'(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Place|Pl|Lane|Ln|Boulevard|B
 # Linking words show that a number belongs to a clause ("OPTION YEAR 2 WITH COATES AND LANE"), not a street.
 LINK = r'(?!(?i:with|and|for|to|from|between|by)\b)'
 ADDRESS = re.compile(r"(?<![\w.,-])(\d{1,5}) ((?:" + LINK + r"(?:[A-Z][A-Za-z'’-]*[.,]?|\d+(?i:st|nd|rd|th)) ){1,4}(?i:" + STREET + r'))\b(?:\.?,? (?:N\.W\.|N\.E\.|S\.W\.|S\.E\.|(?:NW|NE|SW|SE)\b))?')
+EMAIL = re.compile(r"[A-Z0-9._%+\\-]+(?:@|&#64;|&#x40;|&commat;|%40)[A-Z0-9.\\-]+\\.[A-Z]{2,}", re.I)
+MAILTO = re.compile(r'''href\\s*=\\s*(["'])mailto:[^"']*\\1''', re.I)
 PHONE_OUT, ADDRESS_OUT = '[phone not shown]', '[address not shown]'
 
 
@@ -31,6 +34,8 @@ def address(m):
 
 
 def scrub(text):
+    text = MAILTO.sub('data-contact-redacted="true"', text)
+    text = EMAIL.sub('[email not shown]', text)
     return ADDRESS.sub(address, PHONE.sub(PHONE_OUT, text))
 
 
@@ -46,7 +51,10 @@ def main(check=False):
             if not check:
                 f.write_text(new)
     print(('would change' if check else 'changed'), len(changed), 'files', *changed, sep='\n  ' if changed else ' ')
-    return 1 if check and changed else 0
+    binaries = [str(f.relative_to(DOCS)) for f in DOCS.rglob('*') if f.suffix.lower() in ('.pdf', '.docx')]
+    if binaries:
+        print('Unaudited downloadable documents:', *binaries, sep='\n  ')
+    return 1 if binaries or (check and changed) else 0
 
 
 if __name__ == '__main__':

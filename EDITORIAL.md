@@ -24,3 +24,5 @@ These rules guide new work and revisions, not just the last screenshot the user 
 
 - Threshold investigations ask whether related purchases avoided required review, not merely why amounts cluster. A histogram is a screening tool. Link orders by requisition, project or scope where possible; distinguish same supplier/day from the same requirement. Show combined amounts, contract coverage, refunds, approval evidence and alternative explanations. Do not infer intent from a round amount or a missing field.
 - Give homepage priority to documented findings and specific unresolved concerns. Keep null results and unanswered screens accessible without presenting them as leading findings. Label established audit or ethics findings in the prose.
+
+- Do not publish staff contact details, including email addresses, phone numbers or street addresses, in pages, datasets, downloadable documents, images or research logs. Cite agency-hosted originals instead of mirroring unreviewed documents. Keep original and OCR research copies outside public outputs.
