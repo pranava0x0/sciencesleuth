@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'data/evidence/dc-contract-list/order-amounts.json'
 LAYER = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16'
 YEARS = ['2022', '2023', '2024', '2025', '2026']
+PAGE = 1000  # the server's own maximum
 WHERE = 'FISCALYEAR IN (%s)' % ','.join(f"'{y}'" for y in YEARS)
 
 
@@ -29,12 +30,15 @@ def main():
     while True:
         q = LAYER + '/query?' + urllib.parse.urlencode({
             'where': f'({WHERE}) AND OBJECT_ID > {last}', 'outFields': 'OBJECT_ID,PONUMBER,STATUS,CONTRACTNUMBER,SUPPLIER,POTOTAL,FISCALYEAR,AGENCY_ACRONYM,ORDEREDDATE',
-            'orderByFields': 'OBJECT_ID', 'resultRecordCount': 2000, 'f': 'json'})
+            'orderByFields': 'OBJECT_ID', 'resultRecordCount': PAGE, 'f': 'json'})
         with urllib.request.urlopen(q, timeout=120) as r:
             feats = [f['attributes'] for f in json.load(r).get('features', [])]
         if not feats:
             break
-        last = feats[-1]['OBJECT_ID']
+        # OBJECT_ID repeats (an order has one row per agency name and commodity), so an id cut by the page end is read again in full.
+        full, last = len(feats) >= PAGE, feats[-1]['OBJECT_ID'] - (1 if len(feats) >= PAGE else 0)
+        if full and feats[0]['OBJECT_ID'] > last:
+            raise RuntimeError('One OBJECT_ID fills a whole page')
         for a in feats:
             k = a['PONUMBER']
             if k not in best or (not (best[k]['AGENCY_ACRONYM'] or '').strip() and (a['AGENCY_ACRONYM'] or '').strip()):
