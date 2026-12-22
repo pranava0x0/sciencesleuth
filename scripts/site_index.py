@@ -16,6 +16,7 @@ GROUPS = [
     ('State and federal spending', 'spending', lambda stem, cat: 'spending' in cat.lower()),
     ('Space', 'science', lambda stem, cat: cat.startswith('Space')),
     ('Environment', 'science', lambda stem, cat: cat.startswith('Environment')),
+    ('Medicine', 'science', lambda stem, cat: cat.startswith('Medicine')),
     ('Documents', 'documents', lambda stem, cat: cat.startswith('Documents')),
     ('About this site', 'all', lambda stem, cat: True),
 ]
