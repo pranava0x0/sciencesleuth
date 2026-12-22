@@ -264,9 +264,9 @@
    "id": "masters",
    "question": "What did Public Works buy for $918,320 from a seller coded as an auto dealer?",
    "status": "Open",
-   "answer": "No public record explains the eleven charges on 26 April 2023.",
-   "data": "Ten charges of $88,300 and one of $35,320 to “MASTERS” under the auto and truck dealer code, nine with consecutive record numbers; no purchase order names that seller.",
-   "ordinary": "A vehicle purchase on a card with a raised limit, or one charge recorded several times.",
+   "answer": "The arithmetic fits ten vehicles and a 4 percent card fee, but no public record confirms what was bought on 26 April 2023.",
+   "data": "Ten charges of $88,300 and one of $35,320 to “MASTERS” under the auto and truck dealer code, nine with consecutive record numbers. The seller’s state is listed as Missouri, and $35,320 is exactly 4 percent of the ten larger charges combined. No purchase order names that seller.",
+   "ordinary": "Ten vehicles at $88,300 each plus a 4 percent card fee, on a card with a raised limit. That is our reading of the arithmetic; no record confirms it. One charge recorded ten times is less likely, because the fee matches ten.",
    "problem": "Vehicles bought on a card to avoid a contract, or a charge above the approved limit.",
    "sources": [
     {
@@ -304,33 +304,39 @@
   {
    "id": "fort-myer",
    "question": "Why is a $101.5m DDOT order with Fort Myer Construction on its twelfth version?",
-   "status": "Open",
-   "answer": "No Council filing found names its contract, DCKA-2018-C-0006: a search of Council filings with document text on 20 December 2026 found none, so the reason for the twelve versions is unknown from public records.",
-   "data": "PO584810-V12, $101,544,352.32. The order file keeps only the latest version, so the first amount is not known.",
-   "ordinary": "A multi-year construction program funded year by year through order revisions.",
-   "problem": "Growth beyond what the Council approved, or changes made without the approvals the law requires.",
+   "status": "Likely",
+   "answer": "The order's own title answers most of it: “Construction of I-295/Malcolm X Ave Interchange Improvements”, a highway project announced in 2018 at “just under $100 million”. Fort Myer bid $90.9m that June. We still found no Council filing that names the contract, DCKA-2018-C-0006.",
+   "data": "PO584810-V12, $101,544,352.32, titled KA0/IPMD/AWI/Construction of I-295/Malcolm X Ave Interchange Improvements. That is $10.6m (12%) above the 2018 bid. The order file keeps only the latest version, so when the amount changed is not known.",
+   "ordinary": "A highway interchange built over several years, with the order revised as the work went on. Change orders on a project this size are common.",
+   "problem": "Increases made without the approvals the law requires.",
    "sources": [
     {
-     "name": "Council legislative summary",
-     "url": "https://dccouncil.gov/week-7-2-7-6-2018/",
-     "date": "July 2018",
-     "claim": "A proposed contract with Fort Myer Construction for $9,936,230.10 “to improve the reliability and resiliency of the District of Columbia electric system” was deemed approved on 12 July 2018. Nothing ties it to this order."
+     "name": "District Department of Transportation bid tabulations",
+     "url": "https://ddotsites.com/tablepress/bid-tabulations/",
+     "date": "8 June 2018",
+     "claim": "DCKA-2018-B-0006, “I-295 Malcolm X Interchange Improvements”: Fort Myer Construction’s bid was $90,923,560.92, the lowest listed. The number matches the contract except for the letter (B for bid, C for contract)."
+    },
+    {
+     "name": "WTOP",
+     "url": "https://wtop.com/dc/2018/08/construction-starts-tuesday-on-i-295-interchange-with-malcolm-x-ave-se/",
+     "date": "August 2018",
+     "claim": "Construction of the interchange was to start on 4 September 2018, cost “just under $100 million” and take at least three years."
+    },
+    {
+     "name": "Fort Myer Construction project page",
+     "url": "https://www.fortmyer.com/i295",
+     "date": "undated",
+     "claim": "The company was prime contractor for the interchange: about 3.45 miles of roadway, seven bridges, retaining walls and utility work."
     },
     {
      "name": "DC Auditor, top District vendors",
      "url": "https://dcauditor.org/wp-content/uploads/2026/06/Top.District.Vendors.Report.6.18.26.Web_-1.pdf",
      "date": "18 June 2026",
      "claim": "Fort Myer “received more than $426 million from the District” in fiscal 2020–2022."
-    },
-    {
-     "name": "Council act B24-0828",
-     "url": "https://lims.dccouncil.gov/Legislation/B24-0828",
-     "date": "July 2022",
-     "claim": "Approves Modification Nos. 1, 2 and 6 to Contract No. DCAM-21-CS-IFB-0001 with Fort Myer Construction, raising it from $9,976,624.90 to $11,378,319.55, and authorizes payment for services received and to be received. This is a different contract from the order above."
     }
    ],
    "records": "The contract DCKA-2018-C-0006, its modifications and their Council approvals.",
-   "why": "It is the only order of $1 million or more on a twelfth version, and the largest revised order in the file.",
+   "why": "It is the only order of $1 million or more on a twelfth version, and the largest revised order in the file. An earlier version of this page called it unexplained and did not report the title.",
    "norm": "Only 5 of 2,134 orders of $1 million or more in 2022–2025 reached a tenth version; the other four are $1.2m to $1.6m.",
    "verdict": "Revisions are allowed and no rule caps them. Whether the increases had the Council approvals the law requires cannot be checked from the public file.",
    "rules": [
@@ -342,7 +348,8 @@
    "cap": {
     "anchor": "council",
     "text": "$1 million Council approval. Of the 15 most-revised orders of $1 million or more, it is one of three with no Council filing that names its contract."
-   }
+   },
+   "retrieved": "2026-12-22"
   }
  ]
 }

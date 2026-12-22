@@ -65,6 +65,10 @@ def layer(out, name, path, oid, fields):
             rows = [x['attributes'] for x in d['features']]
             if not rows:
                 break
+            end = rows[-1][oid]
+            if d.get('exceededTransferLimit') and rows[0][oid] < end:
+                # An id can repeat across rows, so one cut by the page end is left for the next page.
+                rows = [r for r in rows if r[oid] < end]
             f.writelines(json.dumps(r) + '\n' for r in rows)
             last, n = rows[-1][oid], n + len(rows)
             if n % 50000 < 1000:

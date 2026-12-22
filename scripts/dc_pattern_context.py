@@ -151,7 +151,7 @@ def cases_page():
                        desc="Press releases, Council records, audits and news that explain or leave open the unusual DC card charges and purchase orders.") + f'''
 <p class="category">DC spending · Case studies</p>
 <h2>What do public records say about the patterns the checks flag?</h2>
-<p>Public records give a likely explanation for five of the nine patterns and leave four open. For each one, this page says why it stood out, how it compares with other agencies and years, and which rule it is measured against. In no case does the public record show a rule broken; in three, a charge is far above the card limit and the approval that would allow it is not public. Each source line is that source's own claim; how it fits the record is our reading.</p>
+<p>Public records give a likely explanation for six of the nine patterns and leave three open. For each one, this page says why it stood out, how it compares with other agencies and years, and which rule it is measured against. In no case does the public record show a rule broken; in three, a charge is far above the card limit and the approval that would allow it is not public. Each source line is that source's own claim; how it fits the record is our reading.</p>
 {linked_purchases()}
 {table(['Pattern', 'Status'], summary)}
 <p>Each pattern is measured against a cap: the card limit, the food rule, the $50 award cap, the splitting rule or Council approval over $1 million. <a href="dc-caps.html">Spending caps</a> explains why each exists, how agencies lawfully pass it and how often they do.</p>
