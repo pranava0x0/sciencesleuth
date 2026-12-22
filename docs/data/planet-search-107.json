@@ -1,0 +1,1106 @@
+{
+  "selection": {
+    "inventory": "First 1000 object keys in science sector 107 (DRN 145); lexicographic TIC selection, no sky completeness claim",
+    "sector": 107,
+    "observations": 364,
+    "uncatalogued_targets": 352,
+    "max_inspected": 120,
+    "max_searched": 48
+  },
+  "searched": 29,
+  "ranked": [
+    {
+      "tic": "12377787",
+      "sector": 107,
+      "ra": 0.975216631044408,
+      "dec": -29.6531527198539,
+      "radius_solar": 0.680152,
+      "teff": 4496,
+      "tess_mag": 13.0923996,
+      "period_days": 1.3438516126332578,
+      "duration_hours": 4,
+      "epoch_btjd": 4266.752020895868,
+      "depth_ppm": 23064.200049705352,
+      "formal_snr": 110.66353870478699,
+      "observed_transits": 13,
+      "odd_depth_ppm": 22505.943349927173,
+      "even_depth_ppm": 23512.530549233525,
+      "odd_even_sigma": 2.479762328926325,
+      "secondary_depth_ppm": -20196.783490972648,
+      "secondary_sigma": -97.20048694924763,
+      "harmonic_delta_log_likelihood": 21554.061780231845,
+      "approximate_radius_earth": 11.269377528942911,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1237/7787/tess2026221103959-s0107-0000000012377787-0309-s_lc.fits",
+      "input_sha256": "14b17f51a8fd28a095b946a7bcac9310369481745f3e146f03bc4f937d2cbcfa",
+      "file": "tess/12377787-tess2026221103959-s0107-0000000012377787-0309-s_lc.fits"
+    },
+    {
+      "tic": "11488299",
+      "sector": 107,
+      "ra": 17.9298765315846,
+      "dec": -25.9583780060873,
+      "radius_solar": 0.95458901,
+      "teff": 5735,
+      "tess_mag": 9.1885004,
+      "period_days": 3.251916467624057,
+      "duration_hours": 4,
+      "epoch_btjd": 4267.155073061418,
+      "depth_ppm": 3791.1985086153322,
+      "formal_snr": 96.9043579799768,
+      "observed_transits": 6,
+      "odd_depth_ppm": 5202.768134958902,
+      "even_depth_ppm": 2575.4178536474546,
+      "odd_even_sigma": 33.902931628524435,
+      "secondary_depth_ppm": -3943.8596263945415,
+      "secondary_sigma": -108.91528416597998,
+      "harmonic_delta_log_likelihood": 10115.936304625604,
+      "approximate_radius_earth": 6.412530490511268,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1148/8299/tess2026221103959-s0107-0000000011488299-0309-s_lc.fits",
+      "input_sha256": "0160c6a5bf438d2b2c5b5702967dcdab52486a7696ab3d6464a5eddc24f4a5b0",
+      "file": "tess/11488299-tess2026221103959-s0107-0000000011488299-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359032",
+      "sector": 107,
+      "ra": 0.443625728106126,
+      "dec": -29.7774338744756,
+      "radius_solar": 0.900509,
+      "teff": 5471,
+      "tess_mag": 11.58810043,
+      "period_days": 2.2850981188224484,
+      "duration_hours": 4,
+      "epoch_btjd": 4268.500667900948,
+      "depth_ppm": 6147.061322169122,
+      "formal_snr": 71.62854421521122,
+      "observed_transits": 8,
+      "odd_depth_ppm": 6232.680011877489,
+      "even_depth_ppm": 6051.664715771787,
+      "odd_even_sigma": 1.0745676677984166,
+      "secondary_depth_ppm": -6780.14124048798,
+      "secondary_sigma": -78.5084658630349,
+      "harmonic_delta_log_likelihood": 5848.78115902717,
+      "approximate_radius_earth": 7.702763805927603,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9032/tess2026221103959-s0107-0000000012359032-0309-s_lc.fits",
+      "input_sha256": "c1aadbf1336d14186a5b8bc3690f7d3f782839788656dc4411e161cbfc6bd503",
+      "file": "tess/12359032-tess2026221103959-s0107-0000000012359032-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359092",
+      "sector": 107,
+      "ra": 0.882868367207942,
+      "dec": -29.717992948184,
+      "radius_solar": 1.41726995,
+      "teff": 6924.5,
+      "tess_mag": 9.77260017,
+      "period_days": 0.9587896817905222,
+      "duration_hours": 4,
+      "epoch_btjd": 4266.493659853642,
+      "depth_ppm": 1318.353568155214,
+      "formal_snr": 53.338965182419706,
+      "observed_transits": 20,
+      "odd_depth_ppm": 1752.8826727134517,
+      "even_depth_ppm": 859.1378969566854,
+      "odd_even_sigma": 18.891262044300944,
+      "secondary_depth_ppm": -1058.4101058259687,
+      "secondary_sigma": -42.88352285477524,
+      "harmonic_delta_log_likelihood": 2177.9938581013503,
+      "approximate_radius_earth": 5.614269796797578,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9092/tess2026221103959-s0107-0000000012359092-0309-s_lc.fits",
+      "input_sha256": "4df1d1bcd9a331e80c9b10908d2273b61cdf095d9d9713ca262526b790975dce",
+      "file": "tess/12359092-tess2026221103959-s0107-0000000012359092-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359081",
+      "sector": 107,
+      "ra": 0.851628598300098,
+      "dec": -29.8137362740372,
+      "radius_solar": 1.31764996,
+      "teff": 6467,
+      "tess_mag": 10.20349979,
+      "period_days": 1.0525783571082916,
+      "duration_hours": 4,
+      "epoch_btjd": 4267.33536316065,
+      "depth_ppm": 1158.3757775212432,
+      "formal_snr": 38.04771271404031,
+      "observed_transits": 17,
+      "odd_depth_ppm": 1126.6747650299226,
+      "even_depth_ppm": 1187.2675818568323,
+      "odd_even_sigma": 1.0380744265381767,
+      "secondary_depth_ppm": -569.2773979726339,
+      "secondary_sigma": -17.094665818860157,
+      "harmonic_delta_log_likelihood": 821.4745815150977,
+      "approximate_radius_earth": 4.892710703566177,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9081/tess2026221103959-s0107-0000000012359081-0309-s_lc.fits",
+      "input_sha256": "73d8ffafab00f7c7ad69a731c7b24872e44b3a223a970caedccc58f6edb1b339",
+      "file": "tess/12359081-tess2026221103959-s0107-0000000012359081-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359079",
+      "sector": 107,
+      "ra": 0.835891581325004,
+      "dec": -29.8229876613886,
+      "radius_solar": 1.06017005,
+      "teff": 6208,
+      "tess_mag": 10.75430012,
+      "period_days": 1.220941791333498,
+      "duration_hours": 4,
+      "epoch_btjd": 4267.265920693181,
+      "depth_ppm": 903.3750562186726,
+      "formal_snr": 20.14658972570095,
+      "observed_transits": 15,
+      "odd_depth_ppm": 822.235548038619,
+      "even_depth_ppm": 967.9834604556792,
+      "odd_even_sigma": 1.675565572644614,
+      "secondary_depth_ppm": -655.8326786112456,
+      "secondary_sigma": -13.89984198370735,
+      "harmonic_delta_log_likelihood": 376.9448116538915,
+      "approximate_radius_earth": 3.476436724810026,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9079/tess2026221103959-s0107-0000000012359079-0309-s_lc.fits",
+      "input_sha256": "b351c54fcc3e31edc0a19fb6e4bc193c80ee0889a1daafa15ddaf73d5405086a",
+      "file": "tess/12359079-tess2026221103959-s0107-0000000012359079-0309-s_lc.fits"
+    },
+    {
+      "tic": "11637334",
+      "sector": 107,
+      "ra": 21.0933243283433,
+      "dec": -28.0497935860377,
+      "radius_solar": 1.25831997,
+      "teff": 6218,
+      "tess_mag": 8.91606998,
+      "period_days": 4.739949557871706,
+      "duration_hours": 4,
+      "epoch_btjd": 4268.204876104649,
+      "depth_ppm": 397.8912102279305,
+      "formal_snr": 14.61775633502331,
+      "observed_transits": 4,
+      "odd_depth_ppm": 379.8726526808016,
+      "even_depth_ppm": 415.0124060487981,
+      "odd_even_sigma": 0.6511947442444078,
+      "secondary_depth_ppm": 74.9804603916715,
+      "secondary_sigma": 2.99173067441781,
+      "harmonic_delta_log_likelihood": -90.30244530807772,
+      "approximate_radius_earth": 2.738407101020053,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1163/7334/tess2026221103959-s0107-0000000011637334-0309-s_lc.fits",
+      "input_sha256": "488506a42f98b3a05d35a1c48dfdeb2fc434e4f968810bc26a9dc98c36d33a64",
+      "file": "tess/11637334-tess2026221103959-s0107-0000000011637334-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359266",
+      "sector": 107,
+      "ra": 0.910456069909601,
+      "dec": -28.623721787179,
+      "radius_solar": 0.87253398,
+      "teff": 5567,
+      "tess_mag": 11.59589958,
+      "period_days": 2.475636078374469,
+      "duration_hours": 4,
+      "epoch_btjd": 4265.882564135157,
+      "depth_ppm": 1020.8927320721893,
+      "formal_snr": 11.421642305391131,
+      "observed_transits": 9,
+      "odd_depth_ppm": 809.8428469306418,
+      "even_depth_ppm": 1238.1695078179655,
+      "odd_even_sigma": 2.4388451639573883,
+      "secondary_depth_ppm": -408.5501379382794,
+      "secondary_sigma": -4.57417360458019,
+      "harmonic_delta_log_likelihood": 164.3986937747037,
+      "approximate_radius_earth": 3.0415653761604595,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9266/tess2026221103959-s0107-0000000012359266-0309-s_lc.fits",
+      "input_sha256": "fe33716cc567389a1e4258904eee9f9b1f268eabdf02fae7504e0499411df256",
+      "file": "tess/12359266-tess2026221103959-s0107-0000000012359266-0309-s_lc.fits"
+    },
+    {
+      "tic": "12377749",
+      "sector": 107,
+      "ra": 1.00348260735165,
+      "dec": -29.4461930466216,
+      "radius_solar": 0.83150703,
+      "teff": 5371,
+      "tess_mag": 11.87360001,
+      "period_days": 12.96203658637923,
+      "duration_hours": 4,
+      "epoch_btjd": 4268.531178751139,
+      "depth_ppm": 2156.214232811919,
+      "formal_snr": 9.710972750488741,
+      "observed_transits": 2,
+      "odd_depth_ppm": 2220.368214857049,
+      "even_depth_ppm": 2094.371342816759,
+      "odd_even_sigma": 0.28504320317249265,
+      "secondary_depth_ppm": -119.57456690514512,
+      "secondary_sigma": -0.5320303459602688,
+      "harmonic_delta_log_likelihood": -46.383369748128075,
+      "approximate_radius_earth": 4.212468148876995,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1237/7749/tess2026221103959-s0107-0000000012377749-0309-s_lc.fits",
+      "input_sha256": "2871e1db46c223dd8f2c076c7b53f2d983755ba91d45b36d80a29825e993f3a6",
+      "file": "tess/12377749-tess2026221103959-s0107-0000000012377749-0309-s_lc.fits"
+    },
+    {
+      "tic": "11519779",
+      "sector": 107,
+      "ra": 18.2606029466206,
+      "dec": -24.7717737032059,
+      "radius_solar": 0.52849901,
+      "teff": 3668,
+      "tess_mag": 11.48040009,
+      "period_days": 7.337407770774256,
+      "duration_hours": 4,
+      "epoch_btjd": 4269.211991184067,
+      "depth_ppm": 1770.2067178159382,
+      "formal_snr": 9.655751344918796,
+      "observed_transits": 2,
+      "odd_depth_ppm": 0,
+      "even_depth_ppm": 1770.2067178159143,
+      "odd_even_sigma": 0,
+      "secondary_depth_ppm": 395.21813920428974,
+      "secondary_sigma": 2.8311310592471615,
+      "harmonic_delta_log_likelihood": -42.39428549070033,
+      "approximate_radius_earth": 2.4259448350194734,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1151/9779/tess2026221103959-s0107-0000000011519779-0309-s_lc.fits",
+      "input_sha256": "ee4c63568822c74878875c56660bd83e936717d14d6ebdd87e636becb890804f",
+      "file": "tess/11519779-tess2026221103959-s0107-0000000011519779-0309-s_lc.fits"
+    },
+    {
+      "tic": "11519781",
+      "sector": 107,
+      "ra": 18.2477999083312,
+      "dec": -24.7679779592844,
+      "radius_solar": 0.47826099,
+      "teff": 3558,
+      "tess_mag": 11.87889957,
+      "period_days": 7.35564687257907,
+      "duration_hours": 4,
+      "epoch_btjd": 4268.753659109365,
+      "depth_ppm": 2090.2869584326077,
+      "formal_snr": 8.324225022627301,
+      "observed_transits": 2,
+      "odd_depth_ppm": 0,
+      "even_depth_ppm": 2090.2869584324967,
+      "odd_even_sigma": 0,
+      "secondary_depth_ppm": 462.5879412710754,
+      "secondary_sigma": 2.079741557025159,
+      "harmonic_delta_log_likelihood": -28.812456446991746,
+      "approximate_radius_earth": 2.3855727461682092,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1151/9781/tess2026221103959-s0107-0000000011519781-0309-s_lc.fits",
+      "input_sha256": "a75d96e613bc6303303907bed266e25b9ddfd9b5d8e919524761cf1efdc5b5db",
+      "file": "tess/11519781-tess2026221103959-s0107-0000000011519781-0309-s_lc.fits"
+    },
+    {
+      "tic": "11652849",
+      "sector": 107,
+      "ra": 22.1951370967466,
+      "dec": -27.5639232590643,
+      "radius_solar": 0.761186,
+      "teff": 4977,
+      "tess_mag": 10.64260006,
+      "period_days": 11.998472594611226,
+      "duration_hours": 4,
+      "epoch_btjd": 4269.313131844321,
+      "depth_ppm": 760.1231893314922,
+      "formal_snr": 7.663576447406991,
+      "observed_transits": 2,
+      "odd_depth_ppm": 1022.512121713559,
+      "even_depth_ppm": 520.4074382835211,
+      "odd_even_sigma": 2.539949882656891,
+      "secondary_depth_ppm": 77.93517602650013,
+      "secondary_sigma": 0.793249125529628,
+      "harmonic_delta_log_likelihood": -29.27214434194343,
+      "approximate_radius_earth": 2.289589019059581,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1165/2849/tess2026221103959-s0107-0000000011652849-0309-s_lc.fits",
+      "input_sha256": "3cc7427656e8654c64c58ba90a8f1481817473f89f76a3b85a3a7acad1c42788",
+      "file": "tess/11652849-tess2026221103959-s0107-0000000011652849-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359206",
+      "sector": 107,
+      "ra": 0.857565202351521,
+      "dec": -29.0006437717156,
+      "radius_solar": 1.10328996,
+      "teff": 6734.62011719,
+      "tess_mag": 9.03779984,
+      "period_days": 10.300056598434109,
+      "duration_hours": 4,
+      "epoch_btjd": 4269.54643089615,
+      "depth_ppm": 250.07541009700805,
+      "formal_snr": 6.102955074930194,
+      "observed_transits": 2,
+      "odd_depth_ppm": 0,
+      "even_depth_ppm": 250.07541009658408,
+      "odd_even_sigma": 0,
+      "secondary_depth_ppm": -33.93680451346803,
+      "secondary_sigma": -0.8300519984824211,
+      "harmonic_delta_log_likelihood": -16.58340296710901,
+      "approximate_radius_earth": 1.9034869842338844,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9206/tess2026221103959-s0107-0000000012359206-0309-s_lc.fits",
+      "input_sha256": "d481cf1f8b6560dc4bb630803f8ef21f3f6d396369416ea51e585da1e6ddbaa8",
+      "file": "tess/12359206-tess2026221103959-s0107-0000000012359206-0309-s_lc.fits"
+    },
+    {
+      "tic": "11528365",
+      "sector": 107,
+      "ra": 18.6674679621019,
+      "dec": -23.9610814839411,
+      "radius_solar": 0.84117198,
+      "teff": 5746,
+      "tess_mag": 10.70339966,
+      "period_days": 1.6035978217449536,
+      "duration_hours": 1,
+      "epoch_btjd": 4266.132792123288,
+      "depth_ppm": 431.59615468818646,
+      "formal_snr": 5.807718572453649,
+      "observed_transits": 12,
+      "odd_depth_ppm": 482.2391027812234,
+      "even_depth_ppm": 384.14098060091106,
+      "odd_even_sigma": 0.6644894162669106,
+      "secondary_depth_ppm": 23.346364585563606,
+      "secondary_sigma": 0.30735492712012147,
+      "harmonic_delta_log_likelihood": -14.859896134609698,
+      "approximate_radius_earth": 1.9065505805550103,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1152/8365/tess2026221103959-s0107-0000000011528365-0309-s_lc.fits",
+      "input_sha256": "43fbcf249679ad02446814facf69b830c276f925a4f37fa7639bbc31d2578659",
+      "file": "tess/11528365-tess2026221103959-s0107-0000000011528365-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359144",
+      "sector": 107,
+      "ra": 0.832507062329634,
+      "dec": -29.4246491726696,
+      "radius_solar": 0.76732898,
+      "teff": 5276,
+      "tess_mag": 12.08710003,
+      "period_days": 6.438104728156084,
+      "duration_hours": 2,
+      "epoch_btjd": 4270.610357946441,
+      "depth_ppm": 1682.5569834225964,
+      "formal_snr": 5.801191931888626,
+      "observed_transits": 3,
+      "odd_depth_ppm": 1984.6469516890952,
+      "even_depth_ppm": 1536.8101666578536,
+      "odd_even_sigma": 0.7264377166045476,
+      "secondary_depth_ppm": 187.28595454164943,
+      "secondary_sigma": 0.6534922153342622,
+      "harmonic_delta_log_likelihood": -8.611911301617738,
+      "approximate_radius_earth": 3.4339284509329264,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9144/tess2026221103959-s0107-0000000012359144-0309-s_lc.fits",
+      "input_sha256": "d80acf61b1f82d1e29f8f04734449a9136433daa2e61b7bb6e8fda3431b98ecf",
+      "file": "tess/12359144-tess2026221103959-s0107-0000000012359144-0309-s_lc.fits"
+    },
+    {
+      "tic": "11650843",
+      "sector": 107,
+      "ra": 22.0304624040974,
+      "dec": -28.0512546483384,
+      "radius_solar": 1.20729005,
+      "teff": 6303.54003906,
+      "tess_mag": 7.2354002,
+      "period_days": 11.112333479203347,
+      "duration_hours": 2,
+      "epoch_btjd": 4266.813138670515,
+      "depth_ppm": 177.23872960995675,
+      "formal_snr": 5.61669666011659,
+      "observed_transits": 2,
+      "odd_depth_ppm": 0,
+      "even_depth_ppm": 177.23872961028508,
+      "odd_even_sigma": 0,
+      "secondary_depth_ppm": -80.3604333377006,
+      "secondary_sigma": -2.658767702691376,
+      "harmonic_delta_log_likelihood": -15.298133541405377,
+      "approximate_radius_earth": 1.7535400370531384,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1165/0843/tess2026221103959-s0107-0000000011650843-0309-s_lc.fits",
+      "input_sha256": "5e7afc9d85f386ccf6be5319d09c4da21f517ff27c7f1e291f67a6a3602acf04",
+      "file": "tess/11650843-tess2026221103959-s0107-0000000011650843-0309-s_lc.fits"
+    },
+    {
+      "tic": "12359060",
+      "sector": 107,
+      "ra": 0.852812361387635,
+      "dec": -29.9207594779681,
+      "radius_solar": 0.67796499,
+      "teff": 4551,
+      "tess_mag": 13.07310009,
+      "period_days": 4.662770736540038,
+      "duration_hours": 2,
+      "epoch_btjd": 4269.363141753948,
+      "depth_ppm": 2838.4249001108833,
+      "formal_snr": 5.497746021405281,
+      "observed_transits": 3,
+      "odd_depth_ppm": 3874.7517870905135,
+      "even_depth_ppm": 2339.5384704193443,
+      "odd_even_sigma": 1.3989590617883367,
+      "secondary_depth_ppm": 57.80582923320399,
+      "secondary_sigma": 0.10937901302621318,
+      "harmonic_delta_log_likelihood": -11.567900278053003,
+      "approximate_radius_earth": 3.9406759387177805,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/9060/tess2026221103959-s0107-0000000012359060-0309-s_lc.fits",
+      "input_sha256": "f31f528db7a8d31ed2f73f587df69bf830c4526ec32e1ac1040a059cd5c060ac",
+      "file": "tess/12359060-tess2026221103959-s0107-0000000012359060-0309-s_lc.fits"
+    },
+    {
+      "tic": "1199184",
+      "sector": 107,
+      "ra": 71.4139736938789,
+      "dec": -34.6316263711422,
+      "radius_solar": 0.799335,
+      "teff": 4793,
+      "tess_mag": 11.56070042,
+      "period_days": 2.334370917984492,
+      "duration_hours": 2,
+      "epoch_btjd": 4267.510628797773,
+      "depth_ppm": 787.1350376283741,
+      "formal_snr": 5.4403021105752245,
+      "observed_transits": 8,
+      "odd_depth_ppm": 725.5065341393863,
+      "even_depth_ppm": 843.009170897524,
+      "odd_even_sigma": 0.4092393452388528,
+      "secondary_depth_ppm": -121.50861395177071,
+      "secondary_sigma": -0.8822746907236688,
+      "harmonic_delta_log_likelihood": -14.233858584002405,
+      "approximate_radius_earth": 2.446685805551598,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/0119/9184/tess2026221103959-s0107-0000000001199184-0309-s_lc.fits",
+      "input_sha256": "6f874c6287f8c7ee0e0bb7effeb88e95c2faef5f19028d9b793bda26b15bc77a",
+      "file": "tess/1199184-tess2026221103959-s0107-0000000001199184-0309-s_lc.fits"
+    },
+    {
+      "tic": "11529230",
+      "sector": 107,
+      "ra": 18.6965100829691,
+      "dec": -29.3903673360477,
+      "radius_solar": 1.09622002,
+      "teff": 5724,
+      "tess_mag": 8.52099991,
+      "period_days": 2.3016874123884103,
+      "duration_hours": 1,
+      "epoch_btjd": 4266.842550670831,
+      "depth_ppm": 182.38362833706873,
+      "formal_snr": 5.025956638928315,
+      "observed_transits": 7,
+      "odd_depth_ppm": 118.984661193422,
+      "even_depth_ppm": 225.45918619854,
+      "odd_even_sigma": 1.4461749118044467,
+      "secondary_depth_ppm": 25.831353432481663,
+      "secondary_sigma": 0.7197011006597801,
+      "harmonic_delta_log_likelihood": -11.34684811457555,
+      "approximate_radius_earth": 1.615159460180975,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1152/9230/tess2026221103959-s0107-0000000011529230-0309-s_lc.fits",
+      "input_sha256": "7853d6974032b0bf7654a47da2acfe4f3e68f37e1da949997501ab2429409390",
+      "file": "tess/11529230-tess2026221103959-s0107-0000000011529230-0309-s_lc.fits"
+    },
+    {
+      "tic": "1224695",
+      "sector": 107,
+      "ra": 71.8484473762187,
+      "dec": -33.1227960961311,
+      "radius_solar": 0.82734001,
+      "teff": 4852,
+      "tess_mag": 11.97469997,
+      "period_days": 5.265714065257859,
+      "duration_hours": 1,
+      "epoch_btjd": 4269.156368222719,
+      "depth_ppm": 1566.2439346945202,
+      "formal_snr": 4.876458490581184,
+      "observed_transits": 3,
+      "odd_depth_ppm": 1436.3475149985484,
+      "even_depth_ppm": 1828.8269089146158,
+      "odd_even_sigma": 0.5761453015916421,
+      "secondary_depth_ppm": 3.6658636384245824,
+      "secondary_sigma": 0.012686610230540147,
+      "harmonic_delta_log_likelihood": -10.341805175300237,
+      "approximate_radius_earth": 3.572222313480406,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/0122/4695/tess2026221103959-s0107-0000000001224695-0309-s_lc.fits",
+      "input_sha256": "71284cb1559228836406fe24597d271d37074fbb8faef721294ff102159a56fa",
+      "file": "tess/1224695-tess2026221103959-s0107-0000000001224695-0309-s_lc.fits"
+    },
+    {
+      "tic": "12358805",
+      "sector": 107,
+      "ra": 0.45974496588827,
+      "dec": -28.3352077497772,
+      "radius_solar": 0.63830799,
+      "teff": 3958,
+      "tess_mag": 11.46380043,
+      "period_days": 1.3740114032317128,
+      "duration_hours": 1,
+      "epoch_btjd": 4266.404818962911,
+      "depth_ppm": 611.21545380725,
+      "formal_snr": 4.803167131620589,
+      "observed_transits": 13,
+      "odd_depth_ppm": 539.19714578754,
+      "even_depth_ppm": 694.5957077140185,
+      "odd_even_sigma": 0.6135225041359335,
+      "secondary_depth_ppm": 85.2767288447298,
+      "secondary_sigma": 0.6592021099084202,
+      "harmonic_delta_log_likelihood": -10.812300994700081,
+      "approximate_radius_earth": 1.7216790484755038,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1235/8805/tess2026221103959-s0107-0000000012358805-0309-s_lc.fits",
+      "input_sha256": "e77ea72cbeac985f66399ecbd74707eb57c427daa87547a5e9756fb245732efc",
+      "file": "tess/12358805-tess2026221103959-s0107-0000000012358805-0309-s_lc.fits"
+    },
+    {
+      "tic": "11518056",
+      "sector": 107,
+      "ra": 18.1181886358058,
+      "dec": -24.0028000403658,
+      "radius_solar": 0.738967,
+      "teff": 5011,
+      "tess_mag": 10.76259995,
+      "period_days": 0.8328564858002153,
+      "duration_hours": 2,
+      "epoch_btjd": 4265.545334232609,
+      "depth_ppm": 364.08992584545734,
+      "formal_snr": 4.727932171020132,
+      "observed_transits": 25,
+      "odd_depth_ppm": 270.4486642408632,
+      "even_depth_ppm": 447.42196298197535,
+      "odd_even_sigma": 1.178567356087501,
+      "secondary_depth_ppm": 69.00817961086325,
+      "secondary_sigma": 0.8373731077700652,
+      "harmonic_delta_log_likelihood": -8.577627207149817,
+      "approximate_radius_earth": 1.5383463533428021,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1151/8056/tess2026221103959-s0107-0000000011518056-0309-s_lc.fits",
+      "input_sha256": "b35b53ff5ccf161f455b1f6032136289fa5700741c700e1934a231ae96d6168b",
+      "file": "tess/11518056-tess2026221103959-s0107-0000000011518056-0309-s_lc.fits"
+    },
+    {
+      "tic": "11645758",
+      "sector": 107,
+      "ra": 21.364291808546,
+      "dec": -24.5819785658131,
+      "radius_solar": 0.71359998,
+      "teff": 4159,
+      "tess_mag": 12.88659954,
+      "period_days": 2.2039711118467267,
+      "duration_hours": 1,
+      "epoch_btjd": 4266.934021655387,
+      "depth_ppm": 2349.1620437653446,
+      "formal_snr": 4.678979605732692,
+      "observed_transits": 8,
+      "odd_depth_ppm": 2607.2763409893396,
+      "even_depth_ppm": 2210.686277177465,
+      "odd_even_sigma": 0.37846712314077435,
+      "secondary_depth_ppm": -252.81627911166726,
+      "secondary_sigma": -0.5480509270824897,
+      "harmonic_delta_log_likelihood": -9.788796406492565,
+      "approximate_radius_earth": 3.7734279969675604,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1164/5758/tess2026221103959-s0107-0000000011645758-0309-s_lc.fits",
+      "input_sha256": "ca7bd77243be4e22eec41a0810f23f8c1d29c45058b5bab9e19169e68bf0c208",
+      "file": "tess/11645758-tess2026221103959-s0107-0000000011645758-0309-s_lc.fits"
+    },
+    {
+      "tic": "1167254",
+      "sector": 107,
+      "ra": 70.934404176148,
+      "dec": -32.9856703916243,
+      "radius_solar": 0.72108001,
+      "teff": 4758,
+      "tess_mag": 11.31400013,
+      "period_days": 0.9215642916403272,
+      "duration_hours": 2,
+      "epoch_btjd": 4266.538387353288,
+      "depth_ppm": 287.61760610827315,
+      "formal_snr": 4.672369828095426,
+      "observed_transits": 20,
+      "odd_depth_ppm": 361.47705294198306,
+      "even_depth_ppm": 221.4642360131025,
+      "odd_even_sigma": 1.1624180392826036,
+      "secondary_depth_ppm": -11.662850171845207,
+      "secondary_sigma": -0.18908666470228996,
+      "harmonic_delta_log_likelihood": -5.404846361063278,
+      "approximate_radius_earth": 1.3341846517746658,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/0116/7254/tess2026221103959-s0107-0000000001167254-0309-s_lc.fits",
+      "input_sha256": "ac7fb896fccde65040a39ba2900e8e48ca0cf5e113a1d1be6c3d7c2a82e208c1",
+      "file": "tess/1167254-tess2026221103959-s0107-0000000001167254-0309-s_lc.fits"
+    },
+    {
+      "tic": "11653014",
+      "sector": 107,
+      "ra": 22.196775765798,
+      "dec": -26.5499099677397,
+      "radius_solar": 1.17716002,
+      "teff": 6051,
+      "tess_mag": 9.88535976,
+      "period_days": 1.299016377060219,
+      "duration_hours": 1,
+      "epoch_btjd": 4266.358959426968,
+      "depth_ppm": 215.51664907066547,
+      "formal_snr": 4.543643929252426,
+      "observed_transits": 15,
+      "odd_depth_ppm": 186.04214912754102,
+      "even_depth_ppm": 251.00917230547194,
+      "odd_even_sigma": 0.6876451411967873,
+      "secondary_depth_ppm": -116.63575567300022,
+      "secondary_sigma": -2.410085940096455,
+      "harmonic_delta_log_likelihood": -7.933175830671303,
+      "approximate_radius_earth": 1.8853876901653248,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1165/3014/tess2026221103959-s0107-0000000011653014-0309-s_lc.fits",
+      "input_sha256": "0f8878d4da5a65b9ea23db6d3e30ee8ec6cd5ce26e6300fa8785f95cb2eceebe",
+      "file": "tess/11653014-tess2026221103959-s0107-0000000011653014-0309-s_lc.fits"
+    },
+    {
+      "tic": "1199185",
+      "sector": 107,
+      "ra": 71.4122451627521,
+      "dec": -34.6328203325855,
+      "radius_solar": 0.78158599,
+      "teff": 4743,
+      "tess_mag": 11.63459969,
+      "period_days": 6.480402863009958,
+      "duration_hours": 1,
+      "epoch_btjd": 4268.881461132922,
+      "depth_ppm": 1399.9860691665544,
+      "formal_snr": 4.458291957955982,
+      "observed_transits": 4,
+      "odd_depth_ppm": 1099.4737523013498,
+      "even_depth_ppm": 1712.022968836102,
+      "odd_even_sigma": 0.9772150027992912,
+      "secondary_depth_ppm": -92.6984007025844,
+      "secondary_sigma": -0.2219123589756977,
+      "harmonic_delta_log_likelihood": -9.6110636635226,
+      "approximate_radius_earth": 3.1905339752601485,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/0119/9185/tess2026221103959-s0107-0000000001199185-0309-s_lc.fits",
+      "input_sha256": "287fa31fb546fd58d5a284ef4649eecb32399bcda9682827f29932298d1a0265",
+      "file": "tess/1199185-tess2026221103959-s0107-0000000001199185-0309-s_lc.fits"
+    },
+    {
+      "tic": "11518057",
+      "sector": 107,
+      "ra": 18.1175209441919,
+      "dec": -24.0035978841354,
+      "radius_solar": 0.95191503,
+      "teff": 5865,
+      "tess_mag": 9.56499004,
+      "period_days": 0.8327783557205658,
+      "duration_hours": 2,
+      "epoch_btjd": 4265.545334867805,
+      "depth_ppm": 117.90001457434226,
+      "formal_snr": 4.449380315916176,
+      "observed_transits": 25,
+      "odd_depth_ppm": 94.24732614704556,
+      "even_depth_ppm": 138.92106688062623,
+      "odd_even_sigma": 0.8646403615811163,
+      "secondary_depth_ppm": 19.891910500779986,
+      "secondary_sigma": 0.7018973304732042,
+      "harmonic_delta_log_likelihood": -6.718844500610317,
+      "approximate_radius_earth": 1.1276643841930525,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1151/8057/tess2026221103959-s0107-0000000011518057-0309-s_lc.fits",
+      "input_sha256": "396197d2e6ab30830e9e5869cee4a5aafad5d68420c7e7ae3a3394e6505fb943",
+      "file": "tess/11518057-tess2026221103959-s0107-0000000011518057-0309-s_lc.fits"
+    },
+    {
+      "tic": "11652846",
+      "sector": 107,
+      "ra": 22.1933367066457,
+      "dec": -27.5871045923231,
+      "radius_solar": 0.57582998,
+      "teff": 3860,
+      "tess_mag": 12.40620041,
+      "period_days": 1.3551343643306852,
+      "duration_hours": 2,
+      "epoch_btjd": 4266.570078753051,
+      "depth_ppm": 774.8408748735003,
+      "formal_snr": 4.344279386379162,
+      "observed_transits": 14,
+      "odd_depth_ppm": 639.2687089844528,
+      "even_depth_ppm": 893.4414614285569,
+      "odd_even_sigma": 0.7219963086728197,
+      "secondary_depth_ppm": 185.60859987271084,
+      "secondary_sigma": 1.0894782200657323,
+      "harmonic_delta_log_likelihood": -6.707901978052291,
+      "approximate_radius_earth": 1.7487401618288003,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1165/2846/tess2026221103959-s0107-0000000011652846-0309-s_lc.fits",
+      "input_sha256": "525b460fe2768b6209020364ab91d96dd1f86a2cc68788bfad34c1ed359344c1",
+      "file": "tess/11652846-tess2026221103959-s0107-0000000011652846-0309-s_lc.fits"
+    },
+    {
+      "tic": "11645757",
+      "sector": 107,
+      "ra": 21.3627473392894,
+      "dec": -24.5818192490535,
+      "radius_solar": 0.73361099,
+      "teff": 4447,
+      "tess_mag": 12.47630024,
+      "period_days": 1.0331017491340428,
+      "duration_hours": 1,
+      "epoch_btjd": 4266.409022140099,
+      "depth_ppm": 845.3839839103678,
+      "formal_snr": 3.9003445288050127,
+      "observed_transits": 20,
+      "odd_depth_ppm": 1029.6707131727255,
+      "even_depth_ppm": 663.5104754362242,
+      "odd_even_sigma": 0.8543145456901159,
+      "secondary_depth_ppm": 197.08237324100875,
+      "secondary_sigma": 0.8312864319233696,
+      "harmonic_delta_log_likelihood": -6.947388899568978,
+      "approximate_radius_earth": 2.327113615721691,
+      "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/1164/5757/tess2026221103959-s0107-0000000011645757-0309-s_lc.fits",
+      "input_sha256": "d438aa10ed2efce0103da619afa70a3ec9afa474c68d56219facbf74c99004a7",
+      "file": "tess/11645757-tess2026221103959-s0107-0000000011645757-0309-s_lc.fits"
+    }
+  ],
+  "excluded": [
+    {
+      "tic": "10784960",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11488466",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11488851",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11488935",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11489563",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11528274",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11529003",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11555893",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11557292",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11557436",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11558146",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11568164",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11568422",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11568476",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11568615",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11569869",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11599080",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11613069",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11613593",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11614280",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11614297",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11614357",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11636221",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11638054",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11645994",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11646278",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11646496",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11647020",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11648089",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11648090",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11649826",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11652076",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11652229",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11652986",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1168117",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11688264",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "11688606",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1196437",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1196529",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1196779",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1197247",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1197421",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1198195",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1198988",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1218002",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1218885",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1218962",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1219543",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1223040",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1223574",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1224672",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1233347",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1233421",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1233725",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "1235623",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358786",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358822",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358827",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358929",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358934",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358947",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358973",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358982",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358994",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12358997",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359021",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359040",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359058",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359066",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359071",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359093",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359094",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359095",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359106",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359121",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359137",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359139",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359143",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359159",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359187",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12359212",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12376694",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377456",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377662",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377695",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377732",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377750",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377770",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377777",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377815",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    },
+    {
+      "tic": "12377823",
+      "reason": "outside fixed stellar radius, temperature or magnitude bounds"
+    }
+  ],
+  "errors": [],
+  "caveat": "An absence from TOI and confirmed-planet tables is only a catalog screen. Signals require literature, eclipsing-binary, instrumental, neighboring-source and repeat-sector checks. No new planet is established."
+}

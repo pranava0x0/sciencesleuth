@@ -130,6 +130,7 @@ def veic_page():
 
 
 def cases_page():
+    from dc_linked_purchases import render as linked_purchases
     c = load('case-studies.json')
     order = {'Explained': 0, 'Likely': 1, 'Partly': 2, 'Open': 3}
     cases = sorted(c['cases'], key=lambda x: order[x['status']])
@@ -151,6 +152,7 @@ def cases_page():
 <p class="category">DC spending · Case studies</p>
 <h2>What do public records say about the patterns the checks flag?</h2>
 <p>Public records give a likely explanation for five of the nine patterns and leave four open. For each one, this page says why it stood out, how it compares with other agencies and years, and which rule it is measured against. In no case does the public record show a rule broken; in three, a charge is far above the card limit and the approval that would allow it is not public. Each source line is that source's own claim; how it fits the record is our reading.</p>
+{linked_purchases()}
 {table(['Pattern', 'Status'], summary)}
 <p>Each pattern is measured against a cap: the card limit, the food rule, the $50 award cap, the splitting rule or Council approval over $1 million. <a href="dc-caps.html">Spending caps</a> explains why each exists, how agencies lawfully pass it and how often they do.</p>
 {''.join(parts)}
