@@ -134,22 +134,30 @@ def tidal():
     ana = {'ANA' + s for s in ('01', '05', '08', '11', '14', '19', '21', '24', '29', '30')}
     pot = {'PMS21', 'PMS29'}
     got = defaultdict(list)
+    unparsed = no_depth = 0
     for r in rows:
         st = r['MonitoringLocationIdentifier'].split('-')[-1].upper()
         g = 'ana' if st in ana else 'pot' if st in pot else None
         try:
-            v, dep, unit = float(r['ResultMeasureValue']), float(r.get('ActivityDepthHeightMeasure/MeasureValue') or r.get('ResultDepthHeightMeasure/MeasureValue') or 'nan'), (r['ResultMeasure/MeasureUnitCode'] or '').lower()
+            # DOEE leaves the depth columns blank and puts the depth in metres last in the activity ID:
+            # DOEE-ANA14_120604_0.1. An ID with no depth is counted as a surface reading.
+            tail = [t for t in r['ActivityIdentifier'].split('_') if t][2:]
+            v, dep, unit = float(r['ResultMeasureValue']), float(tail[0]) if tail else 0.0, (r['ResultMeasure/MeasureUnitCode'] or '').lower()
         except ValueError:
+            unparsed += bool(g) and r['OrganizationIdentifier'] == 'DOEE'
+            continue
+        if r['OrganizationIdentifier'] != 'DOEE':  # CBP_WQX repeats many of the same samples
             continue
         y, m = int(r['ActivityStartDate'][:4]), int(r['ActivityStartDate'][5:7])
         if g and 6 <= m <= 9 and y <= 2025 and dep <= 0.5 and unit.startswith('mg/l'):
             got[(g, y, st, r['ActivityStartDate'])].append(v)
+            no_depth += not tail
     c = defaultdict(lambda: [0, 0])
     for (g, y, _, _), v in got.items():
         c[(g, y)][0] += min(v) < 5
         c[(g, y)][1] += 1
     share = lambda g, a, b: round(float(np.mean([x[0] / x[1] for (gg, y), x in c.items() if gg == g and a <= y <= b and x[1] >= (25 if g == 'ana' else 1)])), 3)
-    return dict(rows=len(rows), columns_with_depth=[k for k in rows[0] if 'Depth' in k][:6], counts={f'{g}{y}': x for (g, y), x in sorted(c.items())},
+    return dict(rows=len(rows), unparsed=unparsed, surface_rows_without_depth=no_depth, columns_with_depth=[k for k in rows[0] if 'Depth' in k][:6], counts={f'{g}{y}': x for (g, y), x in sorted(c.items())},
                 ana=[share('ana', *p) for p in ((2000, 2017), (2018, 2023), (2024, 2025))], pot=[share('pot', *p) for p in ((2000, 2017), (2018, 2023), (2024, 2025))])
 
 
@@ -242,7 +250,8 @@ def gaia422():
     out = {}
     for name, q in dict(
             source=f'SELECT * FROM gaiadr4.gaia_source WHERE source_id={sid}',
-            astrophysical=f'SELECT * FROM gaiadr4.astrophysical_parameters WHERE source_id={sid}',
+            ap_xp=f'SELECT * FROM gaiadr4.ap_xp WHERE source_id={sid}',
+            ap_rvs=f'SELECT * FROM gaiadr4.ap_rvs WHERE source_id={sid}',
             near="SELECT source_id,ra,dec,phot_g_mean_mag,parallax,ruwe FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.389906,45.665367,0.0055))").items():
         try:
             r = tap(q)
@@ -320,7 +329,7 @@ def trials():
     ids = ['NCT01379664', 'NCT01700192', 'NCT03495102', 'NCT02058147', 'NCT00676143', 'NCT02187471', 'NCT02146430', 'NCT02187159', 'NCT03734237', 'NCT01205776', 'NCT00308737', 'NCT03530098', 'NCT03034915', 'NCT03982368']
 
     def live(i):
-        j = json.loads(get(f'https://clinicaltrials.gov/api/v2/studies/{i}?fields=ResultsSection.OutcomeMeasuresModule'))
+        j = json.loads(get(f'https://clinicaltrials.gov/api/v2/studies/{i}?fields=OutcomeMeasuresModule'))
         r = []
         for o in j['resultsSection']['outcomeMeasuresModule']['outcomeMeasures']:
             for a in o.get('analyses', []):
@@ -371,7 +380,7 @@ def v630_deep():
     except Exception as e:
         out['faint_stars'] = f'{type(e).__name__}: {e}'[:300]
     try:
-        q = f"SELECT TOP 400 p.archive_id, e.plate_id, e.ut_start, e.exptime, p.telescope FROM applause_dr4.exposure e JOIN applause_dr4.plate p ON p.plate_id=e.plate_id JOIN applause_dr4.solution s ON s.plate_id=e.plate_id WHERE s.ra_icrs BETWEEN {ra - 8} AND {ra + 8} AND s.dec_icrs BETWEEN {dec - 5} AND {dec + 5} AND e.ut_start BETWEEN '1982-09-01' AND '1983-04-01'"
+        q = f"SELECT TOP 400 p.archive_id, x.plate_id, x.ut_start, x.exptime, p.telescope FROM applause_dr4.exposure x JOIN applause_dr4.plate p ON p.plate_id=x.plate_id JOIN applause_dr4.solution s ON s.plate_id=x.plate_id WHERE (s.ra_icrs >= {ra - 8} OR s.ra_icrs <= {ra + 8 - 360}) AND s.dec_icrs BETWEEN {dec - 5} AND {dec + 5} AND x.ut_start BETWEEN '1982-09-01' AND '1983-04-01'"
         out['applause'] = get('https://www.plate-archive.org/tap/sync', urllib.parse.urlencode(dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q)).encode(), tries=2).decode()[:4000]
     except Exception as e:
         out['applause'] = str(e)[:300]
@@ -383,8 +392,8 @@ def k422_archives():
     out = {}
 
     def viz(src):
-        u = 'https://vizier.cds.unistra.fr/viz-bin/asu-tsv?' + urllib.parse.urlencode({'-source': src, '-c': '290.38990 +45.66537', '-c.rs': '3', '-out.all': '', '-out.max': '5'})
-        return '\n'.join(x for x in get(u, tries=3).decode('utf-8', 'replace').splitlines() if x and not x.startswith('#'))[:2500]
+        u = 'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?' + urllib.parse.urlencode({'-source': src, '-c': '290.38990 +45.66537', '-c.rs': '3', '-out.all': '', '-out.max': '5'})
+        return '\n'.join(x for x in get(u, tries=3).decode('utf-8', 'replace').splitlines() if x and not x.startswith('#'))[:20000]
     for k in ('J/AJ/159/280/table2', 'J/AJ/159/280/table1', 'J/ApJS/229/30', 'J/ApJ/866/99/table1', 'V/164/dr5', 'V/156/dr7slrs', 'III/286/catalog', 'III/284', 'I/355/paramp', 'I/355/paramsup', 'I/352/gedr3dis'):
         try:
             out[k] = viz(k)
