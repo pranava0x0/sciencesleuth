@@ -1,7 +1,7 @@
 """Inspect public case-search forms and oversight exhibits; save bytes before extraction."""
 from pathlib import Path
 from html.parser import HTMLParser
-import hashlib,json,subprocess,urllib.request,datetime
+import hashlib,json,re,subprocess,urllib.request,datetime
 BASE=Path('source-audit/document-first');BASE.mkdir(parents=True,exist_ok=True)
 SOURCES=[
 ('cab-search','https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx'),
@@ -28,12 +28,17 @@ def main():
             if ext=='.html':
                 parser=Forms();parser.feed(raw.decode(errors='replace'))
                 # Only structure and public linked resources; omit hidden state values.
+                print('CAB_HTML '+raw.decode(errors='replace'))
                 print('FORM_STRUCTURE '+json.dumps(dict(name=name,fields=[{k:v for k,v in f.items() if k!='value'} for f in parser.fields],links=parser.links)))
             else:
                 out=BASE/(name+'-native.txt')
                 subprocess.run(['pdftotext','-layout',str(p),str(out)],check=True,timeout=120)
                 pages=out.read_text(errors='replace').split('\f')
-                record['pages']=len(pages)-int(not pages[-1].strip())
+                info=subprocess.check_output(['pdfinfo',str(p)],text=True,timeout=30)
+                record['pages']=int(re.search(r'^Pages:\\s+(\\d+)',info,re.M)[1])
+                embedded=subprocess.run(['pdfdetach','-list',str(p)],text=True,capture_output=True,timeout=30)
+                record['embedded_files']=embedded.stdout
+                print('DOCUMENT_CONTENTS '+json.dumps(dict(name=name,embedded_files=embedded.stdout,first_pages=[x[:1600] for x in pages[:5]],thin_pages=sum(len(x.strip())<80 for x in pages[:record['pages']]))))
                 candidates=[]
                 for i,page in enumerate(pages):
                     lower=page.lower()
