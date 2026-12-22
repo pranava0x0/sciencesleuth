@@ -186,10 +186,13 @@ def impossible(a):
     out = []
     est, lo, hi = num(a.get('paramValue')), num(a.get('ciLowerLimit')), num(a.get('ciUpperLimit'))
     p = parse_p(a.get('pValue'))
-    if p and p[1] > 1:
+    # A bound is impossible only if no p-value between 0 and 1 satisfies it: "< 1.5" is odd but possible.
+    if p and ((p[0] == '=' and p[1] > 1) or (p[0] == '>' and p[1] >= 1)):
         out.append('p_above_one')
-    elif p and (p[1] < 0 or (p[1] == 0 and p[0] == '<')):
+    elif p and ((p[0] == '=' and p[1] < 0) or (p[0] == '<' and p[1] <= 0)):
         out.append('p_below_zero')
+    if family(a) == 'ratio' and any(v is not None and v < 0 for v in (est, lo, hi)):
+        out.append('negative_ratio_registry_label' if standard(a) else 'negative_ratio_typed_label')
     if lo is not None and hi is not None:
         if lo > hi:
             out.append('limits_reversed')
@@ -198,8 +201,6 @@ def impossible(a):
             tol = 0.5 * 10 ** -min(decimals(a.get('paramValue')), decimals(a.get('ciLowerLimit')), decimals(a.get('ciUpperLimit')))
             if est < lo - tol or est > hi + tol:
                 out.append('estimate_outside_interval')
-        if family(a) == 'ratio' and (lo < 0 or (est is not None and est < 0)):
-            out.append('negative_ratio_registry_label' if standard(a) else 'negative_ratio_typed_label')
     return out
 
 
