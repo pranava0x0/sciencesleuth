@@ -1,0 +1,155 @@
+"""Build docs/gaia-koi-wobble.html and its charts from docs/data/gaia-koi-wobble.json (standard library only).
+
+    python3 scripts/gaia_koi_wobble_page.py
+
+The fit itself is scripts/gaia_koi_wobble.py. Nothing on the page confirms a planet or a star:
+the two leads need spectra.
+"""
+import html
+import json
+import math
+import statistics
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / 'docs'
+DATA = DOCS / 'data/gaia-koi-wobble.json'
+LEADS = ('K00422.01', 'K05805.01')
+REPO = 'https://github.com/pranava0x0/sciencesleuth/blob/main/'
+PRIOR_KOI = 'https://github.com/colinake/kepler-gaia-dr4'
+PRIOR_TABBY = 'https://github.com/sulicny/tabby-gaia-dr4-prereg'
+TABBY_PAPER = 'https://arxiv.org/abs/2607.20643'
+KOI_TABLE = 'https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TblView/nph-tblView?app=ExoTbls&config=cumulative'
+GAIA = 'https://www.cosmos.esa.int/web/gaia/dr4'
+DATALINK = 'https://www.cosmos.esa.int/web/gaia-users/archive/datalink-products'
+SANTERNE = 'https://www.aanda.org/articles/aa/full_html/2016/03/aa27329-15/aa27329-15.html'
+
+
+def e(s):
+    return html.escape(str(s), quote=True)
+
+
+def uas(mas):
+    return round(mas * 1000)
+
+
+def chart(t, wide):
+    """Position shift along the fitted direction against orbital phase, with the fitted sine curve."""
+    W, H = (720, 400) if wide else (360, 330)
+    fs = 14 if wide else 12
+    L, R, T, B = (64, 16, 18, 48) if wide else (50, 8, 14, 42)
+    pts = t['detail']['folded_points']
+    amp = t['fit']['amp_mas'] * 1000
+    top = max(250, math.ceil(amp * 2.6 / 50) * 50)
+    x = lambda ph: L + ph * (W - L - R)
+    y = lambda v: T + (top - v) / (2 * top) * (H - T - B)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="system-ui,sans-serif" font-size="{fs}">',
+           f'<rect width="{W}" height="{H}" fill="#fff"/>']
+    for v in range(-top, top + 1, top // 2 if wide else top):
+        out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="{"#888" if v == 0 else "#e3e3e3"}"/>'
+                   f'<text x="{L - 6}" y="{y(v) + 4:.1f}" text-anchor="end" fill="#444">{v:+d}</text>')
+    for ph, lab in ((0, 'transit'), (0.25, '¼'), (0.5, '½'), (0.75, '¾'), (1, 'transit')):
+        out.append(f'<text x="{x(ph):.1f}" y="{H - B + 18}" text-anchor="{"start" if ph == 0 else "end" if ph == 1 else "middle"}" fill="#444">{lab}</text>')
+    out.append(f'<text x="{(L + W - R) / 2:.1f}" y="{H - 6}" text-anchor="middle" fill="#222">Fraction of the {t["period"]:.0f}-day orbit since a transit</text>')
+    out.append(f'<text transform="translate({14 if wide else 12},{(T + H - B) / 2:.1f}) rotate(-90)" text-anchor="middle" fill="#222">Shift (microarcseconds)</text>')
+    for ph, v, err in pts:
+        v, err = v * 1000, err * 1000
+        lo, hi = max(-top, v - err), min(top, v + err)
+        if abs(v) <= top:
+            out.append(f'<line x1="{x(ph):.1f}" x2="{x(ph):.1f}" y1="{y(lo):.1f}" y2="{y(hi):.1f}" stroke="#9db4c8"/><circle cx="{x(ph):.1f}" cy="{y(v):.1f}" r="{3 if wide else 2.5}" fill="#1f5f8b"/>')
+    curve = ' '.join(f'{x(i / 100):.1f},{y(amp * math.sin(2 * math.pi * i / 100)):.1f}' for i in range(101))
+    out.append(f'<polyline points="{curve}" fill="none" stroke="#b3401f" stroke-width="2"/>')
+    out.append(f'<text x="{x(0.02):.1f}" y="{y(-top * 0.86):.1f}" fill="#b3401f">Curve: fitted wobble, {amp:.0f} microarcseconds</text></svg>')
+    return '\n'.join(out) + '\n'
+
+
+def verdict(t):
+    d = t.get('detail', {})
+    if t['name'] in LEADS:
+        return 'Not in Gaia’s orbit tables. Lead.'
+    if d.get('S_with_acceleration', 99) < 6:
+        return 'Gaia lists a longer orbit or a steady acceleration; the shift is not tied to the transit period.'
+    return 'Gaia already lists an orbit near this period.'
+
+
+def page(d):
+    T = {t['name']: t for t in d['targets']}
+    det = sorted((t for t in d['targets'] if t['detected']), key=lambda t: -t['fit']['S'])
+    quiet = [t for t in d['targets'] if not t['detected']]
+    limits = sorted(t['mass95_mjup'] for t in quiet if t['mass95_mjup'])
+    med = statistics.median(limits)
+    below13 = [t for t in quiet if t['mass95_mjup'] and t['mass95_mjup'] < 13]
+    below80 = sum(1 for m in limits if m < 80)
+    a, b = T[LEADS[0]], T[LEADS[1]]
+    da, db = a['detail'], b['detail']
+    n = d['n_tested']
+    thr = 0.01 / n
+
+    def mass(t):
+        return f"{t['mass_fit_mjup']:.0f} ± {t['detail']['mass_error_mjup']:.0f}" if t.get('mass_fit_mjup') else 'no reliable distance'
+
+    rows = ''.join(
+        f"<tr><td>{e(t['name'])}</td><td>{t['period']:.1f}</td><td>{uas(t['fit']['amp_mas'])} ± {uas(t['fit']['sigma_mas'])}</td><td>{mass(t)}</td>"
+        f"<td>{round(2000 * t['fit']['wrong_ephemeris_fraction'])} of 2,000</td><td>{e(verdict(t))}</td></tr>" for t in det)
+    all_rows = ''.join(
+        f"<tr><td>{e(t['name'])}{' (' + e(t['kepler_name']) + ')' if t['kepler_name'] else ''}</td><td>{t['period']:.1f}</td><td>{t['radius_earth'] or ''}</td>"
+        f"<td>{uas(t['fit']['amp_mas'])} ± {uas(t['fit']['sigma_mas'])}</td><td>{'%.0f' % t['mass95_mjup'] if t['mass95_mjup'] else 'n/a'}</td></tr>"
+        for t in sorted(quiet, key=lambda t: t['name']))
+    low = ', '.join(f"{e(t['name'])} (below {t['mass95_mjup']:.0f})" for t in sorted(below13, key=lambda t: t['mass95_mjup']))
+    by = d['boyajian']['fits']
+    by5 = [f for f in by if f['period'] > 1000]
+    by776 = next(f for f in by if f['period'] < 1000)
+    desc = (f"Gaia DR4 position measurements show the star of Kepler candidate K00422.01 shifting in step with its 809-day transits, as a small star "
+            f"of about {a['mass_fit_mjup'] / 1047.6:.2f} solar masses would make it. Unconfirmed; spectra would settle it.")
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(d['page_title'])} — Science Sleuth</title><meta name="description" content="{e(desc)}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case table{{display:block;overflow-x:auto}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case"><p class="category">Space · Planet candidates</p>
+<h2>{e(d['page_title'])}</h2>
+<p>Probably one, and possibly a second. The Kepler telescope found planet candidates by the dip in light when something crosses a star. A dip gives the size of the crossing body, not its mass, and the smallest stars are about as wide as Jupiter. The Gaia telescope measures star positions, and its measurements show the star of candidate K00422.01 shifting back and forth by {uas(a['fit']['amp_mas'])} ± {uas(a['fit']['sigma_mas'])} microarcseconds in step with Kepler’s {a['period']:.0f}-day transits. A companion of about {a['mass_fit_mjup'] / 1047.6:.2f} times the Sun’s mass ({mass(a)} Jupiter masses) would pull the star that far. That is a small red star, not a planet. K05805.01 shows a weaker shift of {uas(b['fit']['amp_mas'])} ± {uas(b['fit']['sigma_mas'])} microarcseconds at its {b['period']:.0f}-day period.</p>
+<p>Neither result is confirmed. Gaia’s own catalogue lists no orbit for either star, and we found no published mass for either candidate. A few spectra of each star, spread over a year, would settle both.</p>
+<figure><picture><source media="(max-width:600px)" srcset="assets/gaia-koi-wobble-mobile.svg"><img src="assets/gaia-koi-wobble.svg" width="720" height="400" alt="Position shift of the star of K00422.01 against the phase of the 809-day orbit. The points follow a sine curve of about 108 microarcseconds that crosses zero at the transit."></picture><figcaption>K00422.01’s star: each point is one Gaia visit, after removing the star’s steady motion and parallax. Only the {da['n_points_used']} of {a['fit']['n']} visits whose scan direction sees at least half of the shift are drawn. Bars are one standard error.</figcaption></figure>
+<h3>What was already known, and what this adds</h3>
+<p>Gaia’s fourth data release (<a href="{GAIA}">DR4</a>, 2 December 2026) includes orbits for stars whose wobble Gaia detected without outside help. By mid-December <a href="{PRIOR_KOI}">an independent project</a> matched every Kepler candidate against those orbits and reported that K02677.01 and K05833.01 are small stars, with K05850.01 unresolved. That result is theirs, not ours.</p>
+<p>This check looks for wobbles too small for Gaia’s own search. DR4 also publishes the individual position measurements. For a transiting candidate the period and timing are already known and the orbit is seen edge-on, so only two numbers are left to fit: how far the star shifts and in which direction on the sky. We fitted those two numbers for {n} candidates: every one in NASA’s <a href="{KOI_TABLE}">Kepler candidate table</a> with a period of {d['selection']['period_days'][0]:.0f} to {d['selection']['period_days'][1]:.0f} days and a radius of at least {d['selection']['radius_min_earth']:.0f} Earth radii, plus K05850.01, which is smaller.</p>
+<h3>Eight stars shift when fitted at the transit period</h3>
+<div class="tw"><table><thead><tr><th>Candidate</th><th>Period (days)</th><th>Shift (microarcseconds)</th><th>Companion mass if dark (Jupiters)</th><th>Wrong periods that fit as well</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p>A star counts here if the chance of so large a shift from noise alone is below 1 in {round(1 / thr):,} (0.01 divided by the {n} candidates). The fit recovers all three candidates from the earlier project. For K01096.01 and K01192.01 the shift disappears once the model allows a steady acceleration, so those stars have a companion on a longer orbit that is not the transiting body. One hundred Jupiter masses is about a tenth of the Sun’s mass. The masses for stars Gaia already lists are too low, because a companion that shines pulls the measured centre of light back toward itself.</p>
+<h3>Why K00422.01 is the stronger lead</h3>
+<ul><li><strong>Timing.</strong> A second fit left the timing of the wobble free. It put {uas(abs(da['free_phase_terms'][1]))} microarcseconds in the part tied to the transit and {uas(abs(da['free_phase_terms'][2]))} and {uas(abs(da['free_phase_terms'][3]))} (each ± {uas(da['free_phase_errors'][2])}) in the part that should be empty for a circular, edge-on orbit.</li>
+<li><strong>Period.</strong> With the period left free, the best fit is at {da['best_scan_period']:.0f} days. Gaia watched for only 2.3 orbits, so it cannot tell that from {a['period']:.0f}.</li>
+<li><strong>Not a longer orbit.</strong> Allowing a steady acceleration leaves the result unchanged (statistic {da['S_with_acceleration']:.1f} against {a['fit']['S']:.1f}).</li>
+<li><strong>Wrong periods.</strong> Of 2,000 random periods and timings tried on the same star, {round(2000 * a['fit']['wrong_ephemeris_fraction'])} fit as well.</li>
+<li><strong>Both halves.</strong> The first and second halves of the Gaia data give shifts of {uas(math.hypot(*da['half_fits'][0]))} and {uas(math.hypot(*da['half_fits'][1]))} microarcseconds in the same direction.</li>
+<li><strong>Size.</strong> Kepler’s 1.6% dip implies a body of {a['radius_earth']:.1f} Earth radii, or 0.13 of the Sun’s radius. A star of 0.12 solar masses is about that wide.</li></ul>
+<p>K05805.01 is weaker. Its chance value is about 1 in {round(1 / b['fit']['p_chi2'], -3):,.0f}, just past the line, and Kepler saw only three shallow transits. None of 2,000 wrong periods fit as well, both halves of the data agree, and with an acceleration allowed the statistic falls from {b['fit']['S']:.1f} to {db['S_with_acceleration']:.1f}. The implied companion is {mass(b)} Jupiter masses.</p>
+<h3>What would test this</h3>
+<p>A companion this heavy makes its star move toward and away from us by about {da['rv_semi_amplitude_kms']:.1f} kilometres per second over the orbit, for both K00422.01 and K05805.01. A planet as heavy as Jupiter would move it by less than a hundredth of that. Both stars are near magnitude 14.6, within reach of many spectrographs. Radial-velocity surveys have already shown that <a href="{SANTERNE}">about half of Kepler’s giant candidates with periods under 400 days</a> are stars or other false positives; these two lie beyond that survey’s period range.</p>
+<h3>The other {len(quiet)} candidates</h3>
+<p>None shows a shift. The typical upper limit on a dark companion is {med:.0f} Jupiter masses, and {below80} of {len(limits)} limits fall below 80, roughly where stars begin. So for about half of these candidates Gaia cannot rule out even a small star, and for most of the rest it rules out only stars. Only {len(below13)} fall below 13, the usual line between planets and brown dwarfs: {low}. These limits assume a circular orbit. {len(quiet) - len(limits)} stars have no reliable Gaia distance and get no limit.</p>
+<details><summary>All {len(quiet)} limits</summary><div class="tw"><table><thead><tr><th>Candidate</th><th>Period (days)</th><th>Radius (Earths)</th><th>Fitted shift (microarcseconds)</th><th>95% mass limit (Jupiters)</th></tr></thead><tbody>{all_rows}</tbody></table></div></details>
+<h3>Check against a published result: Boyajian’s star</h3>
+<p>A <a href="{TABBY_PAPER}">2026 paper</a> proposed a companion of about 9 Jupiter masses around Boyajian’s star from one transit and a set of velocities. On 7 December <a href="{PRIOR_TABBY}">a pre-registered test</a> of Gaia DR4 found no wobble and set limits of {d['boyajian']['published_limit_mjup'][0]} to {d['boyajian']['published_limit_mjup'][1]} Jupiter masses. Our code, run on the same star, also finds no wobble, with limits of {min(f['mass95_mjup'] for f in by5):.1f} to {max(f['mass95_mjup'] for f in by5):.1f} at the same five periods. Ours are higher because we use a more cautious definition of the limit. At the {by776['period']:.0f}-day period <a href="https://arxiv.org/abs/2609.02726">proposed separately</a>, which that test did not cover, our limit is {by776['mass95_mjup']:.1f}.</p>
+<details><summary>Method, limits and sources</summary><ul>
+<li><strong>The detection rule changed after the first run.</strong> The plan was to judge each fit against fits of every star with the other candidates’ periods. Real binaries fit many wrong periods, which stretched that comparison (its top 0.1% reaches {d['null']['quantiles']['0.999']:.0f} where noise alone gives {d['null']['chi2_quantiles']['0.999']:.1f}). We switched to the chance value from the fit itself plus the wrong-period test on each star. The sample and the model were fixed before any data were read.</li>
+<li>Circular orbits are assumed. An eccentric orbit would change the shape of the wobble and the mass. The masses also assume the companion gives off no light.</li>
+<li>Star masses come from the Kepler table. For K00422.01’s star the table gives {a['star_mass']} solar masses; if the star is heavier, the companion is heavier in proportion to the star’s mass to the power two-thirds. For K05805.01 the table gives a {b['star_mass']} solar-mass star nearly four times the Sun’s width, and a 0.14 solar-mass companion would cause a dip about twice as deep as Kepler saw unless the mass is at the low end of its range.</li>
+<li>Each Gaia visit is the weighted mean of the detector readings Gaia itself used. Extra noise is added until the fit’s scatter matches its errors.</li>
+<li>Each star is the brightest Gaia source within {d['selection']['match_radius_arcsec']:.0f}″ of the Kepler position. Both leads have one Gaia source there and a goodness-of-fit value (RUWE) of {a['gaia']['ruwe']:.2f} and {b['gaia']['ruwe']:.3f}, so a single-star model already fits them well; the wobble is small.</li>
+<li>Literature search: web searches for both candidates by Kepler and catalogue number on 22 December 2026, and the earlier project’s result files. This was not a full review, and a mass may exist in a paper or an observing log we did not find.</li>
+<li>We did not examine the Kepler light curves for a second, shallower dip half an orbit later, which a small star would also cause.</li></ul>
+<p>Data: NASA Exoplanet Archive <a href="{KOI_TABLE}">Kepler candidate table</a>; Gaia DR4 <a href="{DATALINK}">epoch astrometry</a>, retrieved {e(d['retrieved'])}. <a href="data/gaia-koi-wobble.json">All fit results</a> · <a href="{REPO}data/evidence/gaia-koi-wobble/normal_points.json">Gaia measurements used</a> · <a href="{REPO}scripts/gaia_koi_wobble.py">Fit code</a> · <a href="{REPO}scripts/gaia_koi_wobble_fetch.py">Download code</a></p></details>
+<p><a href="gaia-dr4.html">← Gaia DR4 check of three Kepler candidates</a> · <a href="./">All investigations</a></p>
+</main><footer><a href="./">Science Sleuth</a><span>Data checked 22 December 2026</span></footer><script src="navigation.js?v=1"></script></body></html>
+'''
+
+
+def main():
+    d = json.loads(DATA.read_text())
+    d['page_title'] = 'Are two of Kepler’s long-period giant planet candidates small stars?'
+    T = {t['name']: t for t in d['targets']}
+    (DOCS / 'assets/gaia-koi-wobble.svg').write_text(chart(T[LEADS[0]], True))
+    (DOCS / 'assets/gaia-koi-wobble-mobile.svg').write_text(chart(T[LEADS[0]], False))
+    (DOCS / 'gaia-koi-wobble.html').write_text(page(d))
+    print('wrote docs/gaia-koi-wobble.html')
+
+
+if __name__ == '__main__':
+    main()
