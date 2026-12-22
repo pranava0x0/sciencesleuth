@@ -140,6 +140,7 @@ Open items:
 - The verdict thresholds were fixed after the first pixel-fit run, not before. The page says so.
 - K02770.01's offset is 2.6 standard errors by bootstrap or 2.9 by the chi-squared rise:: now reported as “cannot tell” (anything from 2.5 to 3 is treated as too close to call, since the 3 line was set after the first run). A second baseline in the script gives about 4.0; NASA's own centroid flags for this candidate are not yet printed on the page.
 - K03508.01 is unresolved. NASA's out-of-transit offset is 4.7 standard errors with 1 of 3 difference images usable; ours is 1.7 with 7 quarters. A 16th-magnitude neighbor at 4.9 arcseconds is in the aperture in 3 of 7 quarters. The meaning assumed for two archive centroid columns was inferred from report labels, not confirmed.
+- K02770.01 has two imaging entries on [ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=KIC%2010917043) (Robo-AO, 3.0 mag at 3.0"; Lick IRCal, 5.4 mag at 1"); the page now lists them. K03508.01's ExoFOP holdings were not checked.
 
 ## Vanished-stars check (20 Dec 2026)
 
