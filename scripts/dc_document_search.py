@@ -1,7 +1,7 @@
 """Inspect public case-search forms and oversight exhibits; save bytes before extraction."""
 from pathlib import Path
 from html.parser import HTMLParser
-import hashlib,json,re,subprocess,urllib.request,datetime
+import hashlib,json,re,subprocess,urllib.request,urllib.parse,datetime
 BASE=Path('source-audit/document-first');BASE.mkdir(parents=True,exist_ok=True)
 SOURCES=[
 ('cab-search','https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx'),
@@ -29,7 +29,16 @@ def main():
             if ext=='.html':
                 parser=Forms();parser.feed(raw.decode(errors='replace'))
                 # Only structure and public linked resources; omit hidden state values.
-                print('CAB_HTML '+raw.decode(errors='replace'))
+                if name=='cab-form-script':
+                    for query in ['invoice AND duplicate','invoice AND equipment']:
+                        query_id='duplicate' if 'duplicate' in query else 'equipment'
+                        endpoint='https://app.cab.dc.gov/CabAsp/SearchDocs.aspx?minLevel=0&OriginalURL=Entire_Board_Database.aspx'
+                        body=urllib.parse.urlencode(dict(searchtype='fulltext',parmCount='1',parm1='83',searchterms=query,from_date='',to_date='')).encode()
+                        request=urllib.request.Request(endpoint,data=body,headers={'User-Agent':'Mozilla/5.0','Content-Type':'application/x-www-form-urlencoded'})
+                        with urllib.request.urlopen(request,timeout=90) as response:result=response.read()
+                        (BASE/('cab-'+query_id+'.html')).write_bytes(result)
+                        parsed=Forms();parsed.feed(result.decode(errors='replace'))
+                        print('CASE_SEARCH '+json.dumps(dict(query=query,sha256=hashlib.sha256(result).hexdigest(),links=parsed.links[:45],text=re.sub('<[^>]+>',' ',result.decode(errors='replace'))[:12000])))
                 print('FORM_STRUCTURE '+json.dumps(dict(name=name,fields=[{k:v for k,v in f.items() if k!='value'} for f in parser.fields],links=parser.links)))
             else:
                 out=BASE/(name+'-native.txt')
@@ -39,7 +48,15 @@ def main():
                 record['pages']=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1])
                 embedded=subprocess.run(['pdfdetach','-list',str(p)],text=True,capture_output=True,timeout=30)
                 record['embedded_files']=embedded.stdout
-                print('DOCUMENT_CONTENTS '+json.dumps(dict(name=name,embedded_files=embedded.stdout,first_pages=[x[:1600] for x in pages[:5]],thin_pages=sum(len(x.strip())<80 for x in pages[:record['pages']]))))
+                print('DOCUMENT_CONTENTS '+json.dumps(dict(name=name,embedded_files=embedded.stdout,first_pages=[x[:300] for x in pages[:2]],thin_pages=sum(len(x.strip())<80 for x in pages[:record['pages']]))))
+                if name=='dgs-attachments':
+                    for number in [26,27]+list(range(53,74)):
+                        child=BASE/('dgs-attachment-%02d.pdf'%number)
+                        subprocess.run(['pdfdetach','-save',str(number),'-o',str(child),str(p)],check=True,timeout=30)
+                        textfile=child.with_suffix('.txt')
+                        subprocess.run(['pdftotext','-layout',str(child),str(textfile)],check=True,timeout=60)
+                        text=textfile.read_text(errors='replace')
+                        print('EMBEDDED_TEXT '+json.dumps(dict(number=number,sha256=hashlib.sha256(child.read_bytes()).hexdigest(),text=text[:12000])))
                 candidates=[]
                 for i,page in enumerate(pages):
                     lower=page.lower()
