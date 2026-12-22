@@ -42,9 +42,9 @@
   "side_mismatch": 1521,
   "spread_sd_posted_as_se": 41,
   "spread_se_posted_as_sd": 220,
-  "t_test_fits_standard_error": 12,
-  "t_test_p_large_arms_far": 20,
-  "t_test_p_small_arms_near": 23,
+  "t_test_fits_standard_error": 9,
+  "t_test_p_large_arms_far": 17,
+  "t_test_p_small_arms_near": 10,
   "with_both_limits": 205010,
   "with_readable_p": 260215
  },
@@ -282,18 +282,18 @@
   "spread_sd_posted_as_se": 19
  },
  "t_test_recomputed": {
-  "recomputed": 4350,
-  "matches posted p": 3645,
-  "matches neither": 693,
-  "matches only if the spread is a standard error": 12,
-  "trials_fitting_standard_error": 12,
+  "recomputed": 3660,
+  "matches posted p": 3168,
+  "matches neither": 483,
+  "matches only if the spread is a standard error": 9,
+  "trials_fitting_standard_error": 9,
   "arms_far_apart_but_p_large": {
-   "analyses": 20,
-   "trials": 20
+   "analyses": 17,
+   "trials": 17
   },
   "arms_close_but_p_small": {
-   "analyses": 23,
-   "trials": 19
+   "analyses": 10,
+   "trials": 8
   }
  },
  "breakdown": {
@@ -776,5 +776,5 @@
    }
   ]
  },
- "flagged_records": 1380
+ "flagged_records": 1361
 }

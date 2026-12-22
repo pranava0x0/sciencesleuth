@@ -83,6 +83,9 @@ def main():
     arms = dict(oparam='MEAN', odisp='Standard Deviation', meas=[dict(v='5', sd='2', n='30'), dict(v='5.2', sd='2', n='30')])
     assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided')) is not None
     assert t.welch(dict(arms, statisticalMethod='One-sample t-test (within group)')) is None
+    # A crossover study has the same people in both arms, so its t-test is not recomputed as independent samples.
+    assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided'), 'CROSSOVER') is None
+    assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided'), None) is None
     # Inclusive bounds allow their endpoint: "p >= 1" and "p ≤ 0" are possible, "p > 1" and "p < 0" are not.
     assert t.impossible(rec(pValue='>=1')) == [] and t.impossible(rec(pValue='≤ 0')) == []
     assert t.impossible(rec(pValue='>1')) == ['p_above_one'] and t.impossible(rec(pValue='<0')) == ['p_below_zero']
