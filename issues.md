@@ -88,7 +88,7 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 
 ## Washington tide-gauge check (20 Dec 2026)
 
-- NOAA's flood-level file gives no unit or datum. Feet above station datum was inferred because it reproduces NOAA's annual counts (245 against 246 days). Confirm with NOAA.
+- NOAA's flood-level file gives no unit or datum. Feet above station datum was inferred because it reproduces NOAA's annual counts (245 against 246 days). A second check now supports it: the file's Weather Service levels (9.85, 11.05, 11.55) minus mean lower low water (4.55 ft, [datum list](https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8594900/datums.json?units=english)) equal the [Weather Service stages](https://api.water.noaa.gov/nwps/v1/gauges/WASD2) of 5.3, 6.5 and 7.0 ft above mean lower low water. The 9.85 ft level is the stage set on [7 April 2025](https://www.weather.gov/marfc/NewFloodStages2025); the page calls its use for 1931-2025 a sensitivity check. The pre-2025 Weather Service minor stage is not confirmed.
 - Our counts use hourly values in local standard time and differ from NOAA's by 2 or more days in 6 years; NOAA's day boundary and data source are unverified.
 - The river rule is a flow percentile on one gauge, not a storm model. Storms can raise tide and river together.
 - The sea-level counterfactual uses one straight-line trend, which includes land sinking. Gauge benchmark history and the 1927-30 gap are unchecked. Baltimore and Annapolis are regional, not independent, controls.
