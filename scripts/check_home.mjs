@@ -57,7 +57,7 @@ try {
     await call('Page.navigate',{url:origin+'/'});
     await evaluate("new Promise(resolve=>{const done=()=>{if(document.readyState==='complete')resolve();else setTimeout(done,50)};done()})");
     const count=await evaluate("document.querySelectorAll('#cases>article').length");
-    assert.equal(count,17); // DOM before screenshots.
+    assert.equal(count,18); // DOM before screenshots.
     for(const category of ['spending','science','documents','all']){
       await evaluate("document.querySelector('[data-category=\""+category+"\"]').click()");
       const state=await evaluate("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,shown:[...document.querySelectorAll('#cases>article')].filter(x=>getComputedStyle(x).display!=='none').map(x=>x.dataset.category),pressed:document.querySelector('.category-filters [aria-pressed=true]').dataset.category})");
