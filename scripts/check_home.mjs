@@ -121,7 +121,7 @@ try {
         assert.ok(await evaluate("document.querySelectorAll('.page-jumps a').length")>=2);
       }
       if(page==='dc-fraud-methods.html'){
-        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'Suspicious transactions in DC spending');
+        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'How do auditors look for fraud in spending records?');
         assert.equal(await evaluate("document.querySelectorAll('.case-examples>section').length"),7);
         await evaluate("document.querySelector('.case-examples').closest('details').open=true");
         const filter=await evaluate("document.querySelector('.table-search input')!==null");
