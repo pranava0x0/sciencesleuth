@@ -176,3 +176,67 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Navigation and school-order review — 21 December 2026
+
+- Duplicate home navigation: replace the separate category strip and directory with one subject menu. All investigation links remain in submenus. Responsive Chrome checks cover filtering, keyboard dismissal, focus and menu bounds.
+- Menu generation: check both the homepage and shared runtime menu for stale output. Do not rewrite generator-owned case headers; the shared navigation script normalizes them. A regression proves check mode detects stale JavaScript without writing and rebuilds are idempotent.
+- Modified clicks: home category filtering must not intercept Ctrl/Cmd/Shift/Alt-clicks or non-primary clicks.
+- Source extraction: a failed extraction could otherwise leave stale text paired with a new original. Each acquisition now gets a distinct timestamped directory; output is associated only after successful extraction. Required PDF acquisition/extraction failures make the workflow fail while preserving available evidence.
+- Linked-order deduplication: lower-version conflicts previously raised or disappeared depending on row order. Select maximum versions first, then validate only those versions. Current financial conflicts raise; contradictory nonempty agency labels are reported and excluded. Tests cover reordered obsolete conflicts, duplicate commodity rows and revisions.
+- Privacy regression: a public source URL containing /home/ was mistaken for a local filesystem path. Remove URL tokens before scanning for local paths; other privacy checks still run.
+- Evidence limit: order groups and contract-price schedules do not prove evasion, actual delivery or competitive procurement. The 2022 agreement, itemized invoices and receiving reports remain missing.
+
+- Signed laptop schedule: the repair-service line prints $362,924.40, but its quantity and unit price multiply to $362,942.40. Preserve both figures; the signed grand total matches the calculated extension. The price-audit test checks the exact $18 discrepancy rather than hiding it.
+
+## Quantity and supplier follow-up review
+
+- Source failure handling: a failed alternate-payment query wrote an error into the success path and let acquisition finish successfully. Error captures now have separate filenames and the required acquisition fails after preserving diagnostics. Tests cover timeout and out-of-scope responses.
+- Funding-group identity: one mixed Capital/Local title could satisfy both sides of a pair. The check now requires distinct latest order roots with separate, unambiguous funding labels. Tests cover mixed labels, revisions and valid pairs.
+- Reconciliation display: initial prose asserted a match regardless of computed differences. Rendering now follows dollar and quantity comparisons; counterexamples cover extra payment dollars and changed deliverable quantities.
+- Repeated-amount detection: different decimal scales and date padding could split equivalent values into different groups. Group on Decimal amounts and parsed ISO dates. A regression checks $1,848.80 versus 1848.8.
+- Calculated bundle quantities now use the audited price field throughout, including the voucher table; no inferred quantity is described as a receipt.
+
+## Reading layout follow-up
+- Text-only investigation links inherited the thumbnail grid, squeezing headings into the first column. Use a full-width row when no image is present.
+- Narrative tables inherited a nonwrapping first column and forced widths. Use stacked case descriptions and allow quantitative-table labels to wrap.
+- Automatic phone accordions hid the evidence and created inconsistent reading across devices. Keep substantive sections visible and use section links; retain optional methods and downloads.
+
+- Independent review caught an asynchronous rendering regression: converting a disclosure inside a DC review tab removed its live summary identifier. Exclude application tab panels and preserve summary IDs elsewhere; browser checks now wait for populated groups and report rows.
+- Required delivery-source extraction now fails when text is unavailable, even if the original download succeeded. A regression covers preserved PDF bytes with failed extraction.
+
+
+## Original-search review fixes
+- Confirmed-planet TIC identifiers were compared in different formats; canonical numeric IDs now match TOI and confirmed-only entries. A regression covers both.
+- Procurement search selected arbitrary duplicate agencies and relied only on row counts. It now excludes substantive conflicts, selects the latest PO version, compares object-ID inventories before/after paging, and uses the shared date correction. Fixtures cover each failure.
+- Cached response filenames did not bind bytes to their request. Stored request metadata now prevents a changed query from relabeling earlier data.
+- Hardware follow-up omitted a version suffix and treated missing response fields as empty searches. Both full and base agreement references are queried; matching variants are retained and invalid response shapes fail.
+- Unread contract attachments could leave a green run. Download/extraction errors now stop it; successful exports retain original PDFs, native text and separate OCR. A corrupt long text layer triggers OCR without overwriting the native extraction.
+- Verification: scripts/test_novel_search.py, complete standard-library test sweep, compile checks and responsive Chrome checks.
+
+## Washington heat record check (22 Dec 2026)
+
+- New page `dc-heat-record.html`. The 2014-2015 Reagan National sensor fault is reported second-hand only (a 2015 weather blog quoting the Sterling office head); the Washington Post articles and any NWS statement were not opened. The data show a shift of 1.3-2.2°F in daily highs against Dulles, BWI and Beltsville in that window, but only 0.4°F against Martinsburg; why is unexplained.
+- Station-history breaks come from a rule applied to HOMR records by hand and are hard-coded in the script. HOMR coordinates for Beltsville change several times and its 1995 relocation and 2001 coordinate change may be the same move; both are treated as breaks. The within-break trends have very wide ranges.
+- Beltsville reads its thermometers at 8 am, so its days are offset from the airports' midnight days. Time-of-observation effects were not modelled.
+- Theil-Sen slopes of integer count differences land on round values (0.0, +2.0 per decade). Martinsburg's 75°F-night range has a lower end of exactly 0.0 and is reported as not excluding zero.
+- The 75°F-night reading depends on the interval method. The planned range just includes zero; 3-year blocks, a residual block bootstrap and least squares with a Newey-West error all exclude it. Those three were added after the result was seen and are labelled so on the page.
+- The rebuild takes about 45 seconds (2,000 bootstrap resamples for 60 series in pure Python).
+
+## T Coronae Borealis plate reproduction (22 Dec 2026)
+
+- New page `tcrb-dip.html`: DASCH automated magnitudes show T CrB 0.81 ± 0.08 mag fainter on 11 plates from 12 March to 5 August 1945 than on 27 plates from 8 March 1943 to 16 July 1944 (the windows are wider, but sparse bins are not averaged); four comparison stars on the same plates change by at most 0.03. A reproduction of Schaefer (2023), who gives about 1.0 mag (10.7 to 11.7) from hand measurements of the same plates; the automated levels run 0.17–0.3 mag brighter than his and the reason was not examined.
+- The comparison-star rule was amended before any lightcurve was downloaded: DASCH's `v_flag` is set on almost every catalogue star, so requiring it clear left none. Only four stars meet the amended rule within 40 arcmin, and they are bluer (B−V 0.81–0.97) than T CrB (1.32).
+- The six-month dip reading (Pei and others 2026) has only 4 usable plates, 3 in one bin, so the pre-set rule gives no test; its 3-plate fade is 0.79 mag. The last bin before the eruption has one plate.
+- Most 1940s plates of this field are meteor-camera plates and are rejected; including them gives 0.77 mag. Plate images were not inspected.
+- The star's current status is stated only from Pei and others (no eruption as of 11 July 2026). AAVSO data were not used because whether the download needs an account is unresolved.
+- `scripts/stellar_outburst.py` builds its "severe" AFLAGS mask from shifts 7, 10, 25, 27 and 28, which in daschlab's 1-based numbering are bits 8 (bad plate quality), 11 (multiple-exposure blend), 26 (suspected defect), 28 (rejected blend) and 29 (large smoothing correction). Not changed here; confirm these were the intended flags.
+
+## Federal simplified acquisition threshold (federal-sat, 22 December 2026)
+
+- New page `federal-sat.html`: new federal contract awards (base transactions, types A–D) just under $250,000 fell from 2.69× to 2.09× the baseline after the threshold rose to $350,000 on 1 October 2025; just under $350,000 rose from 1.44× to 2.25×. Round amounts without a rule ($200,000, $300,000, $400,000) changed by −0.12 to 0.00. The pre-registered rule for "moved" held; the old pile has not gone.
+- Narrowed design: monthly downloads use the API's award-total filter ($50,000 to $20 million), because a full month is about half a million transactions. Two unfiltered months show the filter keeps about 98% of base awards in range; awards whose total later left that span are missing.
+- The after period is 11 months and stops at August 2026 because Defense Department data are published after 90 days. Re-run `scripts/federal_sat_fetch.py` with a later `LAST_MONTH` to extend it; the before/after test is fixed in `scripts/federal_sat.py`.
+- Confounds not tested: the funding lapse (1 October–11 November 2025; a sensitivity drops those months), the micro-purchase and commercial-procedure changes in the same rule, and the FAR rewrite deviations adopted by agencies on different dates (the Defense Department's Part 13 deviation from 1 February 2026).
+- Contingency-operation thresholds are not separated. 41 U.S.C. 134 was not re-read; the change, date and citation were read from the Federal Register XML (90 FR 41872).
+- Local checks: `python3 -m compileall` fails on `scripts/dc_card_limits.py` under the Xcode Python 3.9 (backslash in an f-string); it passes under Python 3.12, as in CI. `scripts/check_home.mjs` fails its keyboard-focus outline check with the local Chrome for Testing build on `origin/main` as well; all other home-page checks pass with 16 cards.

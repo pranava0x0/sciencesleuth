@@ -247,7 +247,7 @@ def analyze():
 
     return dict(
         retrieved=council['retrieved'],
-        title='Why do 215 purchase orders stop just under $1 million?',
+        title="Did separate monthly migrant contracts avoid Council review?",
         status='New check of public records. No finding that Council review was avoided.',
         sources=dict(purchase_orders=PASS, law=LAW, review_criteria=CRITERIA, payments=PAYMENTS, council_records='https://lims.dccouncil.gov/'),
         population=src['population'],
@@ -390,12 +390,13 @@ def page(d):
     cl_agencies = '; '.join(f"{e(a['agency'])} {a['periods']}" for a in cl2['by_agency'])
     cc = cl2['council']
     cl_council = (f"The Council lookup covers {cc['contracts_searched']} of these {cl2['near_contracts']} contracts; {cc['with_record']} have a filing that names the number." if cc['contracts_searched'] else 'These contracts were not in the Council lookup.')
-    head = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="DC purchase orders pile up just below the $1 million line where Council approval starts. One migrant-services vendor had four monthly contracts at the same amount."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
+    head = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="Four contracts for consecutive months of SAMU migrant services were each $992,874.51. That repeated service is the concern to investigate; a citywide pile-up below $1 million cannot establish avoided review. The published records still do not explain why the work was contracted month by month."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
 <p class="category">DC spending · Council review of large contracts</p>
 '''.format(title=e(d['title']))
     body = f'''<h2>{e(d['title'])}</h2>
+<p>Four contracts for consecutive months of SAMU migrant services were each $992,874.51. That repeated service is the concern to investigate; a citywide pile-up below $1 million cannot establish avoided review. The published records still do not explain why the work was contracted month by month.</p>
 <p>DC law requires the Council to approve any contract that spends more than $1 million in 12 months. The test applies to a contract, not to a single purchase order. In purchase-order records for 2022–2025, {hp['near_count']} orders fall between $990,000 and $999,999.99. Only {hp['just_above_count']} fall in the $10,000 above the line, and {hp['exactly_1m']} are exactly $1 million.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/dc-million-line-mobile.svg"><img src="assets/dc-million-line.svg" alt="Bar chart of purchase orders in $10,000 ranges. Ranges from $800,000 to $950,000 hold about {hp['baseline_mean']:.0f} orders each; $990,000 to $999,999.99 holds {hp['near_count']}. Ranges above $1 million hold far fewer."></picture><figcaption>The bar just above the line includes the {hp['exactly_1m']} orders of exactly $1 million. <a href="data/dc-million-line.json">Counts</a> from the <a href="{PASS}">city's purchase-order records</a>; the rule is <a href="{LAW}">DC Code § 1-204.51(b)</a>.</figcaption></figure>
 <p><strong>New check.</strong> Most of these orders have an ordinary explanation. A letter contract lets work start before final terms are set, and <a href="{CRITERIA}">the law</a> lets the Council approve it later with the final contract; {hp['letter_contract_titles']} order titles say “letter contract”. The most common amounts are {amounts}. An order just under the line does not show that review was avoided.</p>

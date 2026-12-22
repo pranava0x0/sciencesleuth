@@ -1,0 +1,518 @@
+{
+  "question": "Can ambiguous fragment joins be left blank?",
+  "source": "https://www.ece.lsu.edu/xinli/DocReassembly/index.html",
+  "archive_sha256": "d00ca3aabff4d099f716cc5f98ac9bef9e841bd2a891f8303e44cd27271ee364",
+  "cases": [
+    {
+      "case": "real1_27",
+      "possible_joins": 26,
+      "full_path_correct": 19,
+      "prediction_sha256": "92d001bf74691ee93da9a151b35b2b9d65e6c5acdcdcec7f719cea295f2018c9",
+      "thresholds": [
+        {
+          "minimum_margin": 0,
+          "proposed": 17,
+          "correct": 15,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.07186515402358785,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "19",
+              "margin": 0.2157419883279856,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "4",
+              "right": "3",
+              "margin": 0.010665255528710968,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "5",
+              "right": "7",
+              "margin": 0.04141970309148973,
+              "vertical_shift": 1,
+              "correct": true
+            },
+            {
+              "left": "6",
+              "right": "11",
+              "margin": 0.0942329837804095,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "7",
+              "right": "2",
+              "margin": 0.020566923305463898,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "10",
+              "right": "13",
+              "margin": 0.015069125853096797,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "11",
+              "right": "12",
+              "margin": 0.024642818547332787,
+              "vertical_shift": -1,
+              "correct": false
+            },
+            {
+              "left": "12",
+              "right": "4",
+              "margin": 0.05370668633766114,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "14",
+              "right": "17",
+              "margin": 0.01493447373629219,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "16",
+              "right": "15",
+              "margin": 0.06474020095899488,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "18",
+              "right": "16",
+              "margin": 0.15725090331453298,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "19",
+              "right": "20",
+              "margin": 0.01866962842664545,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "20",
+              "right": "23",
+              "margin": 0.016562608152677984,
+              "vertical_shift": 1,
+              "correct": true
+            },
+            {
+              "left": "21",
+              "right": "25",
+              "margin": 0.05938226711202399,
+              "vertical_shift": -8,
+              "correct": false
+            },
+            {
+              "left": "22",
+              "right": "21",
+              "margin": 0.0733215375319209,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "23",
+              "right": "22",
+              "margin": 0.10168075428772032,
+              "vertical_shift": 0,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.05,
+          "proposed": 9,
+          "correct": 8,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.07186515402358785,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "19",
+              "margin": 0.2157419883279856,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "6",
+              "right": "11",
+              "margin": 0.0942329837804095,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "12",
+              "right": "4",
+              "margin": 0.05370668633766114,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "16",
+              "right": "15",
+              "margin": 0.06474020095899488,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "18",
+              "right": "16",
+              "margin": 0.15725090331453298,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "21",
+              "right": "25",
+              "margin": 0.05938226711202399,
+              "vertical_shift": -8,
+              "correct": false
+            },
+            {
+              "left": "22",
+              "right": "21",
+              "margin": 0.0733215375319209,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "23",
+              "right": "22",
+              "margin": 0.10168075428772032,
+              "vertical_shift": 0,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.1,
+          "proposed": 3,
+          "correct": 3,
+          "links": [
+            {
+              "left": "2",
+              "right": "19",
+              "margin": 0.2157419883279856,
+              "vertical_shift": -1,
+              "correct": true
+            },
+            {
+              "left": "18",
+              "right": "16",
+              "margin": 0.15725090331453298,
+              "vertical_shift": 0,
+              "correct": true
+            },
+            {
+              "left": "23",
+              "right": "22",
+              "margin": 0.10168075428772032,
+              "vertical_shift": 0,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.2,
+          "proposed": 1,
+          "correct": 1,
+          "links": [
+            {
+              "left": "2",
+              "right": "19",
+              "margin": 0.2157419883279856,
+              "vertical_shift": -1,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.3,
+          "proposed": 0,
+          "correct": 0,
+          "links": []
+        },
+        {
+          "minimum_margin": 0.5,
+          "proposed": 0,
+          "correct": 0,
+          "links": []
+        }
+      ]
+    },
+    {
+      "case": "real2_56",
+      "possible_joins": 55,
+      "full_path_correct": 4,
+      "prediction_sha256": "c0ef09cc33287a83d9f25a24eeed83904b3742196d04d88db9997b8b705962c7",
+      "thresholds": [
+        {
+          "minimum_margin": 0,
+          "proposed": 2,
+          "correct": 0,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.41661073234690876,
+              "vertical_shift": -8,
+              "correct": false
+            },
+            {
+              "left": "49",
+              "right": "52",
+              "margin": 0.02034257162596165,
+              "vertical_shift": 3,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.05,
+          "proposed": 1,
+          "correct": 0,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.41661073234690876,
+              "vertical_shift": -8,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.1,
+          "proposed": 1,
+          "correct": 0,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.41661073234690876,
+              "vertical_shift": -8,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.2,
+          "proposed": 1,
+          "correct": 0,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.41661073234690876,
+              "vertical_shift": -8,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.3,
+          "proposed": 1,
+          "correct": 0,
+          "links": [
+            {
+              "left": "0",
+              "right": "1",
+              "margin": 0.41661073234690876,
+              "vertical_shift": -8,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.5,
+          "proposed": 0,
+          "correct": 0,
+          "links": []
+        }
+      ]
+    },
+    {
+      "case": "real3_39",
+      "possible_joins": 38,
+      "full_path_correct": 6,
+      "prediction_sha256": "e0708fcc738a84e3a6cc7863298e7456a64a895c2e1ea7e4be3752c4b848428d",
+      "thresholds": [
+        {
+          "minimum_margin": 0,
+          "proposed": 7,
+          "correct": 2,
+          "links": [
+            {
+              "left": "1",
+              "right": "2",
+              "margin": 0.34432524238440826,
+              "vertical_shift": 3,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "3",
+              "margin": 0.4257592805447179,
+              "vertical_shift": 5,
+              "correct": true
+            },
+            {
+              "left": "4",
+              "right": "9",
+              "margin": 0.030009319765095185,
+              "vertical_shift": 1,
+              "correct": false
+            },
+            {
+              "left": "17",
+              "right": "11",
+              "margin": 0.004560009810216691,
+              "vertical_shift": -1,
+              "correct": false
+            },
+            {
+              "left": "27",
+              "right": "31",
+              "margin": 0.035907984178471714,
+              "vertical_shift": 1,
+              "correct": false
+            },
+            {
+              "left": "29",
+              "right": "34",
+              "margin": 0.03175882984122502,
+              "vertical_shift": 0,
+              "correct": false
+            },
+            {
+              "left": "32",
+              "right": "30",
+              "margin": 0.01299298318688132,
+              "vertical_shift": -1,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.05,
+          "proposed": 2,
+          "correct": 2,
+          "links": [
+            {
+              "left": "1",
+              "right": "2",
+              "margin": 0.34432524238440826,
+              "vertical_shift": 3,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "3",
+              "margin": 0.4257592805447179,
+              "vertical_shift": 5,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.1,
+          "proposed": 2,
+          "correct": 2,
+          "links": [
+            {
+              "left": "1",
+              "right": "2",
+              "margin": 0.34432524238440826,
+              "vertical_shift": 3,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "3",
+              "margin": 0.4257592805447179,
+              "vertical_shift": 5,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.2,
+          "proposed": 2,
+          "correct": 2,
+          "links": [
+            {
+              "left": "1",
+              "right": "2",
+              "margin": 0.34432524238440826,
+              "vertical_shift": 3,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "3",
+              "margin": 0.4257592805447179,
+              "vertical_shift": 5,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.3,
+          "proposed": 2,
+          "correct": 2,
+          "links": [
+            {
+              "left": "1",
+              "right": "2",
+              "margin": 0.34432524238440826,
+              "vertical_shift": 3,
+              "correct": true
+            },
+            {
+              "left": "2",
+              "right": "3",
+              "margin": 0.4257592805447179,
+              "vertical_shift": 5,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "minimum_margin": 0.5,
+          "proposed": 0,
+          "correct": 0,
+          "links": []
+        }
+      ]
+    }
+  ],
+  "method": "Existing mixed boundary cost, shift ±8 pixels. Retain only reciprocal cheapest links; require both row and column alternatives to be worse by the specified fractional margin.",
+  "limits": [
+    "These three benchmark puzzles and earlier aggregate scores were already examined. This is an exploratory method comparison, not an untouched validation set.",
+    "All six thresholds were fixed in code before this run; no threshold is selected as a reliable operating point from these same scores.",
+    "The authors supplied upright, segmented fragments. No recovered text or new historical fact is claimed.",
+    "No OCR, inpainting, source image redistribution, or published solver code is used."
+  ],
+  "archive": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50881200480/artifacts/17473095645"
+}
