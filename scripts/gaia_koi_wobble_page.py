@@ -81,8 +81,10 @@ def verdict(t):
 
 def page(d):
     T = {t['name']: t for t in d['targets']}
-    det = sorted((t for t in d['targets'] if t['detected']), key=lambda t: -t['free_phase']['S'])
-    quiet = [t for t in d['targets'] if not t['detected']]
+    usable = [t for t in d['targets'] if t.get('usable')]      # candidates without usable Gaia data have no fit and are listed apart
+    untested = sorted(t['name'] for t in d['targets'] if not t.get('usable'))
+    det = sorted((t for t in usable if t['detected']), key=lambda t: -t['free_phase']['S'])
+    quiet = [t for t in usable if not t['detected']]
     limits = sorted(t['mass95_mjup'] for t in quiet if t['mass95_mjup'])
     med = statistics.median(limits)
     below13 = [t for t in quiet if t['mass95_mjup'] and t['mass95_mjup'] < 13]
@@ -131,6 +133,7 @@ def page(d):
         control_text = f"No star passed in any of the {c['runs']} runs ({c['runs'] * c['quiet_stars']:,} scrambled star-and-period pairs, two fits each)."
     desc = (f"Gaia DR4 position measurements show the star of Kepler candidate K00422.01 shifting in step with its 809-day transits, as a small star "
             f"of about {a['mass_fit_mjup'] / 1047.6:.2f} solar masses would make it. Unconfirmed; spectra would settle it.")
+    untested_text = (f'<p>Not tested, for lack of usable Gaia measurements: {e(", ".join(untested))}. These are not counted as showing no wobble.</p>\n' if untested else '')
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(d['page_title'])} — Science Sleuth</title><meta name="description" content="{e(desc)}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case table{{display:block;overflow-x:auto}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case"><p class="category">Space · Planet candidates</p>
 <h2>{e(d['page_title'])}</h2>
 <p>Probably. The Kepler telescope found planet candidates by the dip in light when something crosses a star. A dip gives the size of the crossing body, not its mass, and the smallest stars are about as wide as Jupiter. The Gaia telescope measures star positions, and its measurements show the star of candidate K00422.01 shifting back and forth by {uas(a['fit']['amp_mas'])} ± {uas(a['fit']['sigma_mas'])} microarcseconds in step with Kepler’s {a['period']:.0f}-day transits. A companion of about {a['mass_fit_mjup'] / 1047.6:.2f} times the Sun’s mass ({mass(a)} Jupiter masses) would pull the star that far. That is a small red star, not a planet.</p>
@@ -157,7 +160,7 @@ def page(d):
 <p>A companion this heavy makes K00422.01’s star move toward and away from us by about {da['rv_semi_amplitude_kms']:.1f} kilometres per second over the orbit. A planet as heavy as Jupiter would move it by less than a hundredth of that. The star is near magnitude 14.7, within reach of many spectrographs. Radial-velocity surveys have already shown that <a href="{SANTERNE}">about half of Kepler’s giant candidates with periods under 400 days</a> are stars or other false positives; K00422.01 lies beyond that survey’s period range.</p>
 <h3>The other {len(quiet)} candidates</h3>
 <p>None passes. The typical upper limit on a dark companion is {med:.0f} Jupiter masses, and {below80} of {len(limits)} limits fall below 80, roughly where stars begin. So for about half of these candidates Gaia cannot rule out even a small star, and for most of the rest it rules out only stars. Only {len(below13)} limits fall below 13, the usual line between planets and brown dwarfs: {low}. These limits assume a circular orbit; K03811.01 shows that a stretched orbit can hide from that fit. {len(quiet) - len(limits)} stars have no reliable Gaia distance and get no limit.</p>
-<details><summary>All {len(quiet)} limits</summary><div class="tw"><table><thead><tr><th>Candidate</th><th>Period (days)</th><th>Radius (Earths)</th><th>Fitted shift (microarcseconds)</th><th>95% mass limit (Jupiters)</th></tr></thead><tbody>{all_rows}</tbody></table></div></details>
+{untested_text}<details><summary>All {len(quiet)} limits</summary><div class="tw"><table><thead><tr><th>Candidate</th><th>Period (days)</th><th>Radius (Earths)</th><th>Fitted shift (microarcseconds)</th><th>95% mass limit (Jupiters)</th></tr></thead><tbody>{all_rows}</tbody></table></div></details>
 <h3>Check against a published result: Boyajian’s star</h3>
 <p>A <a href="{TABBY_PAPER}">2026 paper</a> proposed a companion of about 9 Jupiter masses around Boyajian’s star from one transit and a set of velocities. On 7 December <a href="{PRIOR_TABBY}">a pre-registered test</a> of Gaia DR4 found no wobble and set limits of {d['boyajian']['published_limit_mjup'][0]} to {d['boyajian']['published_limit_mjup'][1]} Jupiter masses. Our code, run on the same star, also finds no wobble, with limits of {min(f['mass95_mjup'] for f in by5):.1f} to {max(f['mass95_mjup'] for f in by5):.1f} at the same five periods. Ours are higher because we use a more cautious definition of the limit. At the {by776['period']:.0f}-day period <a href="https://arxiv.org/abs/2609.02726">proposed separately</a>, which that test did not cover, our limit is {by776['mass95_mjup']:.1f}.</p>
 <details><summary>Method, limits and sources</summary><ul>
