@@ -1,5 +1,26 @@
-# Visual system
-Warm paper, white rounded cards, bold system-sans headings and three pastel subject tints (spending amber, science blue, documents pink) used for labels and image backgrounds. No remote fonts, gradients, decorative images or runtime dependencies. Home page: compact cards (three columns on wide screens, 76px thumbnails and two-line summaries on phones) and a directory of every page built by `scripts/site_index.py`, open beside the cards on wide screens and folded on phones, so any page is one click from home. The menu is a row of links on wide screens and a dropdown on phones. Case pages lead with a literal question title, a short result and a source image or measurement plot; methods, limits and earlier results sit in native disclosures. On phones, case pages longer than three screens fold each section under its heading (`navigation.js`); links to an anchor open the section they point to. Signed difference images keep negative values and show their own colour scales; plots have portrait variants for phones. Visible keyboard focus.
+# Reading and exploring investigations
 
+Use warm paper, dark ink and restrained green, with a generous reading measure and clear type hierarchy. Titles may use a serif; controls and body text use system fonts. Avoid decorative status pills, invented scores and unrelated illustrations.
 
-Home page revision: Spending, Science and Documents appear before a short explanation of the site. Use plain text tabs with an underline for the active subject. Investigation rows have a source image, a subject label, a serif title and a concrete summary. No status badges, pastel image backgrounds, hover lift or rounded article cards. Keep summaries visible in full on phones. The complete directory stays beside the rows at 1200px and above and folds below that width. Case-page category labels and method disclosures use plain text and rules rather than pills and cards.
+## Start with the answer
+Each case opens with the question, a short answer, the concrete result and the unresolved point. Put a source beside the claim. Show the most useful record, comparison or timeline next. Do not open with a methods catalogue or a list of flags.
+
+## Keep the evidence visible
+Findings, contract terms, comparisons and substantive follow-up stay expanded on phones and desktops. Never automatically turn headings into accordions. Reserve disclosures for long methods, full downloads and earlier attempts; label what they contain. Do not nest disclosures.
+
+Use a short “On this page” link list for long articles. Anchors clear the sticky header. Optional interactions should answer a question: filter transaction rows, compare documents or move through dated evidence. Essential findings work without JavaScript.
+
+## One navigation system
+Spending, Science and Documents remain in one shared header menu. Submenus are for navigation, not for hiding article content. Paused projects are linked from the research backlog, not the active subject menu. Keep full titles and summaries visible. Unresolved work remains accessible, while paused work is explicitly in the research backlog.
+
+## Layout and tables
+Use consistent investigation rows. A row without an image occupies the full content width. Never leave text in an empty thumbnail column. Keep prose around 65–75 characters per line. Narrative case comparisons use stacked sections, not cramped tables. Quantitative tables wrap labels and scroll within their own labelled region on small screens.
+
+## Evidence and attribution
+Distinguish this site's measurements from published discoveries by other teams. Feature results, not novelty claims. Original images and extracted text remain separate; diagrams must identify themselves as diagrams. Controls never imply a source proves more than it does.
+
+## Verification
+Check tablet, phone and desktop widths. Count rendered content first. Open the affected views and test keyboard navigation, anchors, disclosures and filters. Check table cells and card text widths, not just page overflow. A page can have no overflow and still be unreadable.
+
+## Describe the contribution
+Separate our measurements and follow-ups from previously reported findings. A catalog absence does not establish a new planet. A screen flag does not establish a new case. Keep negative controls and failed tests available, but do not fill the highlights with outside discoveries presented as substitutes for our work.

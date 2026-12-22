@@ -1,73 +1,79 @@
 'use strict';
-// Shared by every page: the menu, and section folding on phones.
+// menu:start
+const subjectNavigation = "<nav aria-label=\"Main menu\"><a href=\"./\" data-category=\"all\">All investigations</a><details class=\"subject-menu\" data-subject=\"spending\"><summary>Spending</summary><div class=\"submenu\"><a href=\"./?category=spending\" data-category=\"spending\">Spending highlights</a><section><h3>DC spending</h3><ul><li><a href=\"dc-review.html\">DC spending, 2022–2025</a></li><li><a href=\"dc-archive.html\">DC records</a></li><li><a href=\"dc-contracts.html\">$2.84m was paid before officials sought retroactive approval</a></li><li><a href=\"dc-employee-vendor.html\">A parks employee approved his own company’s work</a></li><li><a href=\"dc-library.html\">A suspended vendor’s library contract was renewed</a></li><li><a href=\"dc-detectors.html\">Card purchases and orders worth checking</a></li><li><a href=\"dc-streetcar.html\">Did DC recover the streetcar payments the Inspector General challenged?</a></li><li><a href=\"dc-school-contracts.html\">Did later school contracts fix the insurance problem?</a></li><li><a href=\"dc-card-limits.html\">Did schools split purchases across card charges?</a></li><li><a href=\"dc-million-line.html\">Did separate monthly migrant contracts avoid Council review?</a></li><li><a href=\"dc-hardware-orders.html\">Five hardware orders, five $100,000 vouchers</a></li><li><a href=\"dc-vendors.html\">How much did DC spend with four vendors from these checks?</a></li><li><a href=\"dc-oah.html\">Officials had undisclosed ties to a moving contractor</a></li><li><a href=\"dc-school-laptops.html\">One bidder for $13.5m of school laptops</a></li><li><a href=\"dc-fraud-methods.html\">Suspicious transactions in DC spending</a></li><li><a href=\"dc-snow.html\">The city skipped competing quotes after an earlier warning</a></li><li><a href=\"dc-overlapping-jobs.html\">Was the $165,000 ethics fine collected?</a></li><li><a href=\"dc-stay.html\">Were $315,572 in mistaken rent payments refunded?</a></li><li><a href=\"dc-100k-line.html\">Were two $99,900 training orders one purchase?</a></li><li><a href=\"dc-vendor-profiles.html\">What did DC buy from these vendors, and who are they?</a></li><li><a href=\"dc-case-studies.html\">What do public records say about the patterns the checks flag?</a></li><li><a href=\"dc-year-end.html\">Which DC agencies place the most purchase orders in the last two weeks of the fiscal year?</a></li><li><a href=\"dc-card-outliers.html\">Which DC card charges stand out for reasons other than the limit?</a></li><li><a href=\"dc-caps.html\">Why do DC&#x27;s spending caps exist, and does passing them matter?</a></li><li><a href=\"dc-veic.html\">Why does one company hold most of Energy and Environment&#x27;s purchase orders?</a></li><li><a href=\"dc-card-charges.html\">Why one electrical job produced four card charges</a></li><li><a href=\"dc.html\">Why were ten school orders each just under $10,000?</a></li></ul></section><section><h3>State and federal spending</h3><ul><li><a href=\"federal.html\">55 lab-service orders went to one supplier without competition</a></li><li><a href=\"md-board-line.html\">Can Maryland payment records reveal purchases split to avoid review?</a></li><li><a href=\"federal-sat.html\">Did the pile of federal contract awards just under $250,000 move to $350,000?</a></li><li><a href=\"va-purchase-limits.html\">Were Virginia purchases split to stay below $10,000?</a></li><li><a href=\"wa-sole-source.html\">Were Washington contracts divided to avoid competition?</a></li></ul></section></div></details><details class=\"subject-menu\" data-subject=\"science\"><summary>Science</summary><div class=\"submenu\"><a href=\"./?category=science\" data-category=\"science\">Science highlights</a><section><h3>Space</h3><ul><li><a href=\"stellar.html\">Did V630 Cassiopeiae erupt in 1982?</a></li><li><a href=\"tcrb-dip.html\">Do Harvard plates alone show T Coronae Borealis fading before its 1946 eruption?</a></li><li><a href=\"vanished-stars.html\">Do the vanished stars on 1950s Palomar plates show up on other plates?</a></li><li><a href=\"roman-kepler.html\">Does a Roman telescope image show a second star next to K07833.01?</a></li><li><a href=\"gaia-dr4.html\">Does Gaia DR4 show a hidden companion to three Kepler candidates, or an outburst of V630 Cas?</a></li><li><a href=\"kepler-two-more.html\">Does the dimming of K02770.01 and K03508.01 come from the star Kepler was watching?</a></li><li><a href=\"kepler.html\">K07833.01</a></li></ul></section><section><h3>Environment</h3><ul><li><a href=\"cherry-bloom.html\">Can late-winter temperature alone predict when Washington&#x27;s cherry blossoms peak?</a></li><li><a href=\"river-tunnels.html\">Did low-oxygen days in the Anacostia River fall after DC Water’s sewer tunnels opened?</a></li><li><a href=\"dc-tide-floods.html\">Have high-tide flood days in Washington, DC multiplied?</a></li><li><a href=\"river-oxygen.html\">Noon checks missed low river oxygen</a></li><li><a href=\"dc-heat-record.html\">Since 1961, has Reagan National Airport gained 90°F days and 75°F nights faster than nearby stations?</a></li></ul></section></div></details><details class=\"subject-menu\" data-subject=\"documents\"><summary>Documents</summary><div class=\"submenu\"><a href=\"./?category=documents\" data-category=\"documents\">Documents highlights</a><section><h3>Documents</h3><ul><li><a href=\"shredded.html\">Rejoining ancient papyrus fragments</a></li></ul></section></div></details><a href=\"ideas.html\">Research backlog</a><a href=\"contributions.html\">What each investigation adds</a></nav>";
+// menu:end
+// One shared menu; generators with an older fallback get the current menu too.
 const siteMenu = document.querySelector('.site-menu');
 if (siteMenu) {
-  const toggle = siteMenu.querySelector('summary');
-  const wide = matchMedia('(min-width: 1100px)');
-  const inline = () => siteMenu.classList.contains('inline');
-  const sync = () => { siteMenu.classList.toggle('inline', wide.matches); siteMenu.open = wide.matches; };
-  sync();
-  wide.addEventListener('change', sync);
+  const toggle = siteMenu.querySelector(':scope > summary');
+  const oldNav = siteMenu.querySelector('nav');
+  if (oldNav) oldNav.outerHTML = subjectNavigation;
+  const wide = matchMedia('(min-width: 1000px)');
+  const subjects = [...siteMenu.querySelectorAll('.subject-menu')];
+  const closeSubjects = () => subjects.forEach(subject => {subject.open = false;});
+  const sync = () => {closeSubjects();siteMenu.classList.toggle('inline', wide.matches);siteMenu.open = wide.matches;};
+  sync();wide.addEventListener('change', sync);
+  subjects.forEach(subject => subject.addEventListener('toggle', () => {
+    if (subject.open) subjects.filter(other => other !== subject).forEach(other => {other.open = false;});
+  }));
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && siteMenu.open && !inline()) {
-      siteMenu.open = false;
-      toggle.focus();
-    }
+    if (event.key !== 'Escape') return;
+    const open = subjects.find(subject => subject.open);
+    if (open) {open.open = false;open.querySelector('summary').focus();}
+    else if (!wide.matches && siteMenu.open) {siteMenu.open = false;toggle.focus();}
   });
   document.addEventListener('click', event => {
-    if (!inline() && !siteMenu.contains(event.target)) siteMenu.open = false;
+    if (!siteMenu.contains(event.target)) {closeSubjects();if (!wide.matches) siteMenu.open = false;}
   });
-  siteMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { if (!inline()) siteMenu.open = false; }));
+  siteMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    closeSubjects();if (!wide.matches) siteMenu.open = false;
+  }));
 }
 
-// On phones, a page longer than three screens folds each section under its heading.
-function foldSections(main) {
-  const isEnd = node => node.matches && node.matches('.links, footer');
-  const fold = (heading, rest, host) => {
-    const details = document.createElement('details');
-    details.className = 'auto';
-    const summary = document.createElement('summary');
-    host.insertBefore(details, heading);
-    summary.append(heading);
-    details.append(summary, ...rest);
-    return details;
-  };
-  let count = 0;
-  main.querySelectorAll(':scope > section').forEach(section => {
-    const heading = section.querySelector(':scope > h3');
-    if (heading && heading === section.firstElementChild) { fold(heading, [...section.children].slice(1), section); count++; }
+// Article evidence is visible. Only explicitly supplementary material folds.
+const caseMain = document.querySelector('main.case');
+if (caseMain) {
+  const supplementary = /method|sources|limits|coverage|earlier|previous|measurements|how this check|download|search reports|selection, data/i;
+  [...caseMain.querySelectorAll('details')].reverse().forEach(detail => {
+    const summary=detail.querySelector(':scope > summary');
+    if(!summary || detail.matches('.review-row,.order-review') || detail.closest('[role=tabpanel]')) return;
+    if(supplementary.test(summary.textContent)){detail.classList.add('reference');return;}
+    const section=document.createElement('section'), heading=document.createElement('h3');
+    section.className='reading-section';
+    if(detail.id)section.id=detail.id;
+    heading.textContent=summary.textContent;
+    if(summary.id)heading.id=summary.id;
+    section.append(heading,...[...detail.childNodes].filter(node=>node!==summary));
+    detail.replaceWith(section);
   });
-  [...main.querySelectorAll(':scope > h3')].forEach(heading => {
-    const rest = [];
-    for (let node = heading.nextElementSibling; node && node.tagName !== 'H3' && node.tagName !== 'SECTION' && !isEnd(node); node = node.nextElementSibling) rest.push(node);
-    if (rest.length) { fold(heading, rest, main); count++; }
-  });
-  if (count) {
-    const note = document.createElement('p');
-    note.className = 'fold-note';
-    note.textContent = `${count} section${count === 1 ? "" : "s"} below. Tap a heading to open it.`;
-    main.querySelector('details.auto').before(note);
+  // Navigation only includes headings outside optional references and tab panels.
+  const headings=[...caseMain.querySelectorAll('h3')].filter(h=>!h.closest('details,[role=tabpanel]')).slice(0,6);
+  if(headings.length>=2) {
+    const links=document.createElement('nav');links.className='page-jumps';links.setAttribute('aria-label','On this page');
+    const label=document.createElement('strong');label.textContent='On this page';links.append(label);
+    headings.forEach((h,i)=>{
+      if(!h.id){let id='section-'+(i+1);while(document.getElementById(id))id+='-next';h.id=id;}
+      const link=document.createElement('a');link.href='#'+h.id;link.textContent=h.dataset.shortTitle||h.textContent;links.append(link);
+    });
+    const lead=caseMain.querySelector(':scope > .answer')||caseMain.querySelector(':scope > p:not(.category)');
+    (lead||caseMain.querySelector('h2')).after(links);
   }
-  return count;
+  // Filter only long static tables; dynamic review tables keep their existing controls.
+  caseMain.querySelectorAll('.connection table').forEach((table,i)=>{
+    const rows=[...table.querySelectorAll('tbody > tr')];
+    if(rows.length<12 || table.querySelector('[id]') || table.closest('[role=tabpanel]'))return;
+    const label=document.createElement('label'),input=document.createElement('input'),count=document.createElement('output');
+    label.className='table-search';label.append('Find a row');input.type='search';input.placeholder='Agency, supplier or amount';input.setAttribute('aria-label','Find a row in table '+(i+1));
+    count.setAttribute('aria-live','polite');label.append(input,count);table.parentElement.before(label);
+    const filter=()=>{const q=input.value.trim().toLocaleLowerCase();let n=0;rows.forEach(row=>{row.hidden=!row.textContent.toLocaleLowerCase().includes(q);if(!row.hidden)n++;});count.textContent=n+' of '+rows.length+' rows';};
+    input.addEventListener('input',filter);filter();
+  });
 }
 function openTarget() {
-  if (location.hash.length < 2) return;
-  let target;
-  try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (error) { return; }
-  if (!target) return;
-  const inner = target.querySelector(':scope > details.auto');
-  if (inner) inner.open = true;
-  for (let d = target.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
+  if(location.hash.length<2)return;
+  let target;try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}
+  if(!target)return;
+  for(let d=target.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
   target.scrollIntoView();
 }
-const caseMain = document.querySelector('main.case');
-if (caseMain && matchMedia('(max-width: 700px)').matches && caseMain.scrollHeight > innerHeight * 3 && foldSections(caseMain)) {
-  openTarget();
-  addEventListener('hashchange', openTarget);
-}
-// Colour the category label by subject.
-document.querySelectorAll('.case .category').forEach(label => {
-  const text = label.textContent.toLowerCase();
-  if (/spending/.test(text)) label.classList.add('spending');
-  else if (/document/.test(text)) label.classList.add('documents');
-});
+if(caseMain){openTarget();addEventListener('hashchange',openTarget);}

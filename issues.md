@@ -177,6 +177,43 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
 
+## Navigation and school-order review — 21 December 2026
+
+- Duplicate home navigation: replace the separate category strip and directory with one subject menu. All investigation links remain in submenus. Responsive Chrome checks cover filtering, keyboard dismissal, focus and menu bounds.
+- Menu generation: check both the homepage and shared runtime menu for stale output. Do not rewrite generator-owned case headers; the shared navigation script normalizes them. A regression proves check mode detects stale JavaScript without writing and rebuilds are idempotent.
+- Modified clicks: home category filtering must not intercept Ctrl/Cmd/Shift/Alt-clicks or non-primary clicks.
+- Source extraction: a failed extraction could otherwise leave stale text paired with a new original. Each acquisition now gets a distinct timestamped directory; output is associated only after successful extraction. Required PDF acquisition/extraction failures make the workflow fail while preserving available evidence.
+- Linked-order deduplication: lower-version conflicts previously raised or disappeared depending on row order. Select maximum versions first, then validate only those versions. Current financial conflicts raise; contradictory nonempty agency labels are reported and excluded. Tests cover reordered obsolete conflicts, duplicate commodity rows and revisions.
+- Privacy regression: a public source URL containing /home/ was mistaken for a local filesystem path. Remove URL tokens before scanning for local paths; other privacy checks still run.
+- Evidence limit: order groups and contract-price schedules do not prove evasion, actual delivery or competitive procurement. The 2022 agreement, itemized invoices and receiving reports remain missing.
+
+- Signed laptop schedule: the repair-service line prints $362,924.40, but its quantity and unit price multiply to $362,942.40. Preserve both figures; the signed grand total matches the calculated extension. The price-audit test checks the exact $18 discrepancy rather than hiding it.
+
+## Quantity and supplier follow-up review
+
+- Source failure handling: a failed alternate-payment query wrote an error into the success path and let acquisition finish successfully. Error captures now have separate filenames and the required acquisition fails after preserving diagnostics. Tests cover timeout and out-of-scope responses.
+- Funding-group identity: one mixed Capital/Local title could satisfy both sides of a pair. The check now requires distinct latest order roots with separate, unambiguous funding labels. Tests cover mixed labels, revisions and valid pairs.
+- Reconciliation display: initial prose asserted a match regardless of computed differences. Rendering now follows dollar and quantity comparisons; counterexamples cover extra payment dollars and changed deliverable quantities.
+- Repeated-amount detection: different decimal scales and date padding could split equivalent values into different groups. Group on Decimal amounts and parsed ISO dates. A regression checks $1,848.80 versus 1848.8.
+- Calculated bundle quantities now use the audited price field throughout, including the voucher table; no inferred quantity is described as a receipt.
+
+## Reading layout follow-up
+- Text-only investigation links inherited the thumbnail grid, squeezing headings into the first column. Use a full-width row when no image is present.
+- Narrative tables inherited a nonwrapping first column and forced widths. Use stacked case descriptions and allow quantitative-table labels to wrap.
+- Automatic phone accordions hid the evidence and created inconsistent reading across devices. Keep substantive sections visible and use section links; retain optional methods and downloads.
+
+- Independent review caught an asynchronous rendering regression: converting a disclosure inside a DC review tab removed its live summary identifier. Exclude application tab panels and preserve summary IDs elsewhere; browser checks now wait for populated groups and report rows.
+- Required delivery-source extraction now fails when text is unavailable, even if the original download succeeded. A regression covers preserved PDF bytes with failed extraction.
+
+
+## Original-search review fixes
+- Confirmed-planet TIC identifiers were compared in different formats; canonical numeric IDs now match TOI and confirmed-only entries. A regression covers both.
+- Procurement search selected arbitrary duplicate agencies and relied only on row counts. It now excludes substantive conflicts, selects the latest PO version, compares object-ID inventories before/after paging, and uses the shared date correction. Fixtures cover each failure.
+- Cached response filenames did not bind bytes to their request. Stored request metadata now prevents a changed query from relabeling earlier data.
+- Hardware follow-up omitted a version suffix and treated missing response fields as empty searches. Both full and base agreement references are queried; matching variants are retained and invalid response shapes fail.
+- Unread contract attachments could leave a green run. Download/extraction errors now stop it; successful exports retain original PDFs, native text and separate OCR. A corrupt long text layer triggers OCR without overwriting the native extraction.
+- Verification: scripts/test_novel_search.py, complete standard-library test sweep, compile checks and responsive Chrome checks.
+
 ## Washington heat record check (22 Dec 2026)
 
 - New page `dc-heat-record.html`. The 2014-2015 Reagan National sensor fault is reported second-hand only (a 2015 weather blog quoting the Sterling office head); the Washington Post articles and any NWS statement were not opened. The data show a shift of 1.3-2.2°F in daily highs against Dulles, BWI and Beltsville in that window, but only 0.4°F against Martinsburg; why is unexplained.
