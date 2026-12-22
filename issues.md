@@ -177,10 +177,13 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 
 ## Gaia DR4 wobble check of long-period Kepler giant candidates (22 Dec 2026)
 
-- New page `gaia-koi-wobble.html`: 126 candidates fitted at the known transit period and phase. Two leads not in Gaia's orbit tables: K00422.01 (108 ± 18 microarcseconds, about 0.12 solar masses) and K05805.01 (55 ± 13, borderline). Neither is confirmed; both need spectra.
-- The detection rule was changed after the first run (pooled wrong-period comparison replaced by the fit's chance value plus a per-star wrong-period test). The page says so.
-- Circular orbits and dark companions are assumed. Star masses come from the Kepler table and were not rechecked against Gaia luminosities; K00422.01's star looks brighter than a 0.99 solar-mass dwarf at its distance.
-- Kepler light curves were not examined for a secondary eclipse. No radial velocities were searched for in archives.
-- Literature check was web searches only. Prior work by others (all KOIs against Gaia's published orbits; the Boyajian's star astrometry test) is linked on the page.
+- New page `gaia-koi-wobble.html`: 126 candidates fitted at the known transit period. One lead: K00422.01 (108 ± 18 microarcseconds, about 0.12 solar masses if dark). Unconfirmed; needs spectra. It was already listed among likely false positives in 2015 (Planet Hunters VIII, pixel offset); the mass estimate is what is new.
+- K05805.01 passes the rule but is weak: scrambled periods give passes that strong on other stars (15 of 200 control runs have a pass; strongest 24.9 against its 19.0).
+- K03811.01 passes the free-timing fit strongly. It is a known double-lined eclipsing binary (Santerne et al. 2016), so it is a check of the method, not a finding. NASA's table still calls it a candidate.
+- K01375.01 (Kepler-1746 b, a confirmed planet) passes the free-timing fit at its own period, but Gaia resolves a second star within 2 arcseconds and such stars give false passes. Not followed up; could be worth a separate look.
+- The detection rule was changed twice after the first run. The page says so and reports the scrambled-period control for the final rule.
+- Circular orbits and dark companions are assumed for masses and limits. A stretched orbit can hide from the transit-timed fit (K03811.01 did).
+- Star masses come from the Kepler table and were not rechecked. Kepler light curves were not examined for a secondary eclipse or pixel offset. No radial velocities were searched for in archives.
+- Literature check for K00422.01 covered the sources listed on the page; it was not a full review.
 - The four mass limits below 13 Jupiter masses were not individually checked for a correct star match.
 - `scripts/test_gaia_koi_wobble.py` needs NumPy and SciPy and is skipped in the workflow; the page test runs there.

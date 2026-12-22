@@ -17,10 +17,17 @@ class WobblePage(unittest.TestCase):
         subprocess.run([sys.executable, str(ROOT / 'scripts/gaia_koi_wobble_page.py')], check=True, capture_output=True)
         self.assertEqual(before, [p.read_bytes() for p in files])
 
-    def test_leads_are_the_detections_gaia_does_not_list(self):
-        leads = sorted(t['name'] for t in self.d['targets'] if t['detected'] and not t['gaia_lists_motion'])
-        self.assertEqual(leads, ['K00422.01', 'K05805.01'])
-        self.assertEqual(self.html.count('Lead.</td>'), 2)
+    def test_every_pass_gaia_does_not_list_has_a_stated_reading(self):
+        unlisted = sorted(t['name'] for t in self.d['targets'] if t['detected'] and not t['gaia_lists_motion'])
+        self.assertEqual(unlisted, ['K00422.01', 'K01375.01', 'K03811.01', 'K05805.01'])
+        for words in ('Lead. Gaia lists no orbit', 'Weak. Scrambled periods', 'Known eclipsing pair', 'Not reliable'):
+            self.assertIn(words, self.html)
+
+    def test_control_separates_the_lead_from_the_weak_case(self):
+        c, t = self.d['control'], self.t
+        self.assertGreater(t['K00422.01']['fit']['S'], c['strongest_circular_S'])
+        self.assertLess(t['K05805.01']['fit']['S'], c['strongest_circular_S'])
+        self.assertIn(f"In {c['runs_with_any_pass']} of the {c['runs']} runs", self.html)
 
     def test_headline_numbers_match_results(self):
         a = self.t['K00422.01']
@@ -38,7 +45,7 @@ class WobblePage(unittest.TestCase):
 
     def test_no_claim_of_confirmation(self):
         text = re.sub(r'<[^>]+>', ' ', self.html)
-        self.assertIn('Neither result is confirmed', text)
+        self.assertIn('it is not confirmed', text)
         self.assertNotIn('we discovered', text.lower())
 
 
