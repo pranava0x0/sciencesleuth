@@ -13,6 +13,7 @@ listed owner of the vendor AND the donor's stated employer is that vendor. Other
 counted, not named. Standard library only.
 """
 import argparse
+import html
 import json
 import re
 import time
@@ -57,13 +58,30 @@ FAVOR = dict(
     category_share=0.5, category_usd=2_000_000, category_suppliers=5,
     nocontract_share=0.5, nocontract_usd=500_000)
 
+# Committees whose names do not say the office, or say it misleadingly. Read from the city's own candidate field and
+# campaign finance reports. 'independent', 'party' and 'other' are not affiliated with a Mayor, Attorney General or
+# councilmember, so the pay-to-play test does not run on them.
+OFFICES = {
+    'DC PROUD 2019': 'mayor', 'DC PROUD 2023': 'exempt',   # the law exempts inaugural and transition committees organized in 2022
+    'JANEESE FOR DC TRANSITION COMMITTEE': 'mayor', 'JANEESE FOR DC INAUGURAL COMMITTEE': 'mayor',
+    'SPIVA FOR DC AG': 'attorney general', 'KARL RACINE 2018': 'attorney general',
+    'KENYAN MCDUFFIE 2018': 'council', 'KENYAN MCDUFFIE 2022': 'council', 'FRIENDS OF ROBERT WHITE': 'council', 'DIONNE FOR DC': 'council',
+    'MARCUS GOODWIN FOR DC': 'council', 'MARCUS GOODWIN FOR DC 2020': 'council', 'RE-ELECT BRANDON TODD 2020': 'council', 'ELISSA 2018': 'council',
+    'VINCE GRAY 2020': 'council', 'ANITA BONDS 2018': 'council', 'CHEH 2018': 'council', 'ALLEN FOR DC': 'council',
+    'COMMITTEE TO RE - ELECT ZACHARY PARKER 2026': 'council', 'RE-ELECT TRAYON WHITE 2024': 'council', "PHIL'S FUND FOR CITIZEN SERVICE": 'council',
+    'RE-ELECT MURIEL BOWSER OUR MAYOR': 'mayor',
+    'NEIGHBORS UNITED FOR WARD 6': 'independent', 'WARD 1 RESIDENTS FOR BRIANNE': 'independent', 'COMMITTEE TO RECALL CHARLES ALLEN': 'independent',
+    'PAUL STRAUSS': 'other', 'ANKIT JAIN FOR SENATE': 'other', 'OYE 4 DC': 'other', 'KINLOW FOR US SENATOR': 'other',
+}
+GOVERNMENT = re.compile(r'\b(GENERAL SERVICES? ADMINISTRATION|US TREASURY|DISTRICT OF COLUMBIA|DC WATER|WASHINGTON METROPOLITAN AREA TRANSIT|GOVERNMENT OF|COUNTY|STATE OF)\b')
+
 LEGAL = {'INC', 'INCORPORATED', 'LLC', 'CORP', 'CORPORATION', 'CO', 'COMPANY', 'LTD', 'LIMITED', 'LP', 'LLP', 'PC', 'PLLC', 'THE', 'LC', 'PLC'}
 NO_CONTRACT = {'', 'N/A', 'NA', 'NONE', 'TBD', 'PO', 'SMALL PURCHASE', 'NO CONTRACT', '0'}
 
 
 def company_key(name):
     """'The Example Co., Inc.' -> 'EXAMPLE'. Only spelling and legal form are removed, never real words."""
-    s = re.sub(r"[.'’]", '', (name or '').upper()).replace('&', ' AND ')
+    s = re.sub(r"[.'’]", '', html.unescape(name or '').upper()).replace('&', ' AND ')
     s = re.sub(r'\bL\s+L\s+C\b', 'LLC', re.sub(r'[^A-Z0-9]+', ' ', s))
     words = [w for w in s.split() if w not in LEGAL]
     return ' '.join(words)
@@ -71,7 +89,7 @@ def company_key(name):
 
 def company_keys(name):
     """Every name a record gives: both sides of 'doing business as'."""
-    parts = re.split(r'\bD\s*/?\s*B\s*/?\s*A\b\.?|\bT/A\b', (name or '').upper())
+    parts = re.split(r'\bD\s*/?\s*B\s*/?\s*A\b\.?|\bT/A\b', html.unescape(name or '').upper())
     return {k for k in map(company_key, parts) if len(k) >= 3}
 
 
@@ -110,8 +128,13 @@ def employer_match(employer, keys):
 def office(committee, extra=None):
     """Which office a committee is for, read from its name. Unclear names return '' and are listed for review."""
     c = (committee or '').upper()
-    if extra and c.strip() in extra:
-        return extra[c.strip()]
+    known = {**OFFICES, **(extra or {})}.get(' '.join(c.split()))
+    if known:
+        return known
+    if re.search(r'\bIEC\b|INDEPENDENT EXP|\bPAC\b', c):
+        return 'independent'
+    if re.search(r'\bDEMOCRAT|\bREPUBLICAN|\bGREEN PARTY', c):
+        return 'party'
     if re.search(r'\bATTORNEY GENERAL\b|\b(FOR|4) AG\b', c):
         return 'attorney general'
     if re.search(r'\bMAYOR(AL)?\b', c):
@@ -224,11 +247,12 @@ def clean_contracts(rows):
 
 
 def noncompetitive(method):
-    """True, False, or None when the record does not say. Special rules (exempt, emergency, sole source) are not competition."""
+    """True, False, or None when the record does not say. Human Care Agreements are None: the city signs one with every
+    provider that qualifies, so they are neither a bidding contest nor a favor to one company."""
     m = (method or '').lower()
-    if not m:
+    if not m or 'human care' in m:
         return None
-    if re.search(r'sole|non-?\s*compet|noncompet|emergency|exempt|unsolicited|human care', m):
+    if re.search(r'sole|non-?\s*compet|noncompet|emergency|exempt|unsolicited', m):
         return True
     if re.search(r'compet|sealed|bid|proposal|quot|ifb|rfp|small purchase|schedule|gsa|cooperative', m):
         return False
@@ -271,7 +295,7 @@ def favor(orders, contracts, certified=(), p=FAVOR):
     cbe = {key: r for r in certified for key in company_keys(r['BUSINESSNAME'])}
     out = []
     for k, x in v.items():
-        if x['total'] < p['min_total']:
+        if x['total'] < p['min_total'] or GOVERNMENT.search(k):
             continue
         mine = con.get(k, [])
         said = [c for c in mine if noncompetitive(c['method']) is not None]
@@ -295,7 +319,7 @@ def favor(orders, contracts, certified=(), p=FAVOR):
         c = cbe.get(k)
         out.append(dict(key=k, name=x['names'].most_common(1)[0][0], total=round(x['total']), orders=x['orders'], years=len(x['years']),
                         agencies=[(a, round(t)) for a, t in x['agencies'].most_common(3)], signs=len(flags), flags=flags,
-                        contracts=len(mine), method_known=len(said), set_aside=sum('aside' in c['market'].lower() for c in mine),
+                        contracts=len(mine), method_known=len(said), service_agreements=sum('human care' in c['method'].lower() for c in mine), set_aside=sum('aside' in c['market'].lower() for c in mine),
                         certified_points=c['PROPOSALPOINTS'] if c else None))
     out.sort(key=lambda r: (-r['signs'], -r['total']))
     return out
@@ -318,6 +342,17 @@ def rule_window(contracts, gift_day, kind):
     return hit if kind in {'mayor', 'council', 'attorney general'} and sum(c['amount'] for c in hit) >= RULE_FLOOR else []
 
 
+def rule_orders(rows, gift_day, kind):
+    """Weaker sign than rule_window: the vendor's orders in the year before the gift, from agencies under the Mayor.
+    Building contracts are mostly missing from the contract table, so orders are the only trace of them. An order can sit
+    under a contract signed before the rule began, which is exempt, so this only says where to look."""
+    if kind != 'mayor' or gift_day < RULE_START:
+        return None
+    hit = [(a, c) for d, a, ag, c in rows if ag not in NOT_MAYORAL and max(RULE_START, gift_day - timedelta(days=365)) <= d <= gift_day]
+    usd = round(sum(a for a, _ in hit))
+    return dict(orders=len(hit), usd=usd, contracts=sorted({c for _, c in hit if c})[:8]) if usd >= RULE_FLOOR else None
+
+
 def links(orders, contracts, contributions, owners, certified, offices=None):
     """Gifts tied to each vendor, by grade:
       A  the company itself gave (same name after removing legal form)
@@ -325,9 +360,12 @@ def links(orders, contracts, contributions, owners, certified, offices=None):
       C  people who stated this company as employer gave (counted, never named)
       D  someone with a listed owner's name gave with another or no employer (counted, never named; may be a stranger)
     """
-    keys, total = defaultdict(set), Counter()
+    keys, total, placed = defaultdict(set), Counter(), defaultdict(list)
     for r in orders:
         k = company_key(r['SUPPLIER']); total[k] += r['POTOTAL']; keys[k] |= company_keys(r['SUPPLIER']) | {k}
+        d = day(r.get('ORDEREDDATE'))
+        if d:
+            placed[k].append((d, r['POTOTAL'], (r['AGENCY_ACRONYM'] or '').strip(), (r['CONTRACTNUMBER'] or '').strip()))
     con = defaultdict(list)
     for c in contracts:
         con[c['vendor']].append(c); keys[c['vendor']] |= company_keys(c['name']) | {c['vendor']}
@@ -392,12 +430,13 @@ def links(orders, contracts, contributions, owners, certified, offices=None):
         grades = {x: [g for g in gs if g['grade'] == x] for x in 'ABCD'}
         for g in grades['A'] + grades['B']:
             g['covered_by'] = [(c['number'], round(c['amount']), c['award'].isoformat(), c['end'].isoformat(), c['agency']) for c in rule_window(con.get(v, []), date.fromisoformat(g['date']), g['office'])]
+            g['recent_orders'] = rule_orders(placed.get(v, []), date.fromisoformat(g['date']), g['office'])
         named = grades['A'] + grades['B']
         res.append(dict(key=v, orders_total=round(total[v]), contracts=len(con.get(v, [])),
                         sums={x: dict(gifts=len(y), usd=round(sum(g['amount'] for g in y), 2)) for x, y in grades.items()},
                         by_recipient=Counter({c: round(sum(g['amount'] for g in named if g['committee'] == c), 2) for c in {g['committee'] for g in named}}).most_common(),
-                        named=sorted(named, key=lambda g: g['date']), rule_checks=sum(bool(g['covered_by']) for g in named)))
-    res.sort(key=lambda r: (-r['rule_checks'], -(r['sums']['A']['usd'] + r['sums']['B']['usd']), r['key']))
+                        named=sorted(named, key=lambda g: g['date']), rule_checks=sum(bool(g['covered_by']) for g in named), order_checks=sum(bool(g['recent_orders']) and not g['covered_by'] for g in named)))
+    res.sort(key=lambda r: (-r['rule_checks'], -r['order_checks'], -(r['sums']['A']['usd'] + r['sums']['B']['usd']), r['key']))
     return res
 
 
@@ -428,7 +467,7 @@ def main():
             if not office(g['COMMITTEENAME'], offices):
                 unclear[g['COMMITTEENAME']] += g['AMOUNT'] or 0
         save('unclear-offices.json', unclear.most_common())
-        print(len(rows), 'vendors with any gift;', sum(bool(r['named']) for r in rows), 'with a grade A or B gift;', sum(bool(r['rule_checks']) for r in rows), 'to check against the pay-to-play rule;', len(unclear), 'committees with no clear office')
+        print(len(rows), 'vendors with any gift;', sum(bool(r['named']) for r in rows), 'with a grade A or B gift;', sum(bool(r['rule_checks']) for r in rows), 'to check against the pay-to-play rule by contract,', sum(bool(r['order_checks']) for r in rows), 'with recent orders to look at;', len(unclear), 'committees with no clear office')
 
 
 if __name__ == '__main__':

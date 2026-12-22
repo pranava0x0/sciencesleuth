@@ -33,8 +33,12 @@ class Names(unittest.TestCase):
         self.assertIsNone(f.person_key('Acme Paint LLC'))
 
     def test_office(self):
-        self.assertEqual([f.office(x) for x in ('Zed for Mayor', 'Zed Ward 5', 'Zed for Attorney General', 'Friends of Zed', 'Zed for State Board of Education Ward 2')],
-                         ['mayor', 'council', 'attorney general', '', 'school board'])
+        self.assertEqual([f.office(x) for x in ('Zed for Mayor', 'Zed Ward 5', 'Zed for Attorney General', 'Friends of Zed', 'Zed for State Board of Education Ward 2', 'Ward 4 Democrats', 'DC Proud 2023', 'Example DC IEC')],
+                         ['mayor', 'council', 'attorney general', '', 'school board', 'party', 'exempt', 'independent'])
+
+    def test_method(self):
+        self.assertEqual([f.noncompetitive(m) for m in ('Sole Source', 'Exempt From Competition', 'Competitive Sealed Bid (IFB)', 'Human Care Agreements', '')], [True, True, False, None, None])
+        self.assertEqual(f.company_key('A &amp; B Paint, Inc.'), f.company_key('A and B Paint'))
 
 
 class Links(unittest.TestCase):
@@ -61,6 +65,14 @@ class Links(unittest.TestCase):
         self.assertFalse(f.rule_window(c(2.4e5, '2024-01-01', '2024-12-31'), date(2024, 5, 1), 'mayor'))
         self.assertFalse(f.rule_window(c(3e5, '2022-11-08', '2024-12-31'), date(2024, 5, 1), 'mayor'))
         self.assertFalse(f.rule_window(c(3e5, '2024-01-01', '2024-12-31', ag='OAG'), date(2024, 5, 1), 'mayor'))
+
+
+    def test_orders_only(self):
+        rows = [(date(2026, 3, 1), 3e5, 'DGS', 'X1'), (date(2026, 3, 1), 9e5, 'OAG', 'X2')]
+        self.assertEqual(f.rule_orders(rows, date(2026, 11, 20), 'mayor')['usd'], 300_000)
+        self.assertIsNone(f.rule_orders(rows, date(2026, 2, 1), 'mayor'))
+        self.assertIsNone(f.rule_orders(rows, date(2027, 3, 2), 'mayor'))
+        self.assertIsNone(f.rule_orders(rows, date(2026, 11, 20), 'exempt'))
 
 
 class Favor(unittest.TestCase):
