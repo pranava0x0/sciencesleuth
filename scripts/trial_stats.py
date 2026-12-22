@@ -368,9 +368,15 @@ def spread_check(a, model):
     return 'standard error', verdict, r_se
 
 
-def welch(a):
-    """Recompute a two-sample t-test from posted arm means, SDs and counts. Returns p or None."""
+def welch(a, model='PARALLEL'):
+    """Recompute a two-sample t-test from posted arm means, SDs and counts. Returns p or None.
+
+    Only parallel-group studies: in a crossover or other design the same people are in both arms, and a
+    paired test on them can be valid where the independent-samples test disagrees.
+    """
     ms = a.get('meas') or []
+    if model != 'PARALLEL':
+        return None
     if len(ms) != 2 or str(a.get('oparam')).upper() != 'MEAN' or str(a.get('odisp')).upper().replace(' ', '_') != 'STANDARD_DEVIATION':
         return None
     method = str(a.get('statisticalMethod', '')).lower()
@@ -483,7 +489,7 @@ def main():
             if verdict.startswith('fits standard'):
                 flag('spread_' + ('se_posted_as_sd' if label == 'standard deviation' else 'sd_posted_as_se'), a, None, f'ratio {r:.2f}')
 
-        w = welch(a)
+        w = welch(a, st.get('model'))
         pp = parse_p(a.get('pValue'))
         if w and pp and 0 <= pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')):
             comp, pv = pp
