@@ -48,7 +48,7 @@ Binary follow-up: no AO/speckle image or contrast curve recovered from migrated 
 ## Independent review, 2026-12-20
 Every investigation was rechecked; card and purchase-order figures were rerun by code against the live city layers for the first time. Open items:
 - Order dates: FIXED 2026-12-20. The layer's timestamps carry the Eastern offset twice (four or five hours late). scripts/dc_dates.py corrects them; the $100,000, $1 million, year-end, card-limit and case-study pages and the order detectors use it, and order queries now start and end at 05:00 on the published clock (local midnight). No orders fall in the early hours of 1 January 2022 to 2026, so detector inputs and population counts are unchanged. Year-end inputs were corrected from 125 boundary orders and 461 early-hour focus orders read again from the layer (data/evidence/dc-year-end/date-fix.json). Not regenerated, because their raw downloads are not in the repository: the four-year screen, the exclusion screen, the same-day history clusters and the purchases page. Their scripts now use the helper; rerun them from the raw downloads before relying on their dates.
-- SAMU First Response: the city's contract list has 38 contracts. CW119312 is a one-month $677,000 contract, not a $6.3m one. CW113915 ($5,956,700.52, February 2024 to January 2025) is cited by no order and has no Council record found; whether it was used is unknown.
+- SAMU First Response: the city's contract list has 38 contracts. CW119312 is a one-month $677,000 contract, not a $6.3m one. CW113915 ("All Migrant Service", $5,956,700.52, 1 February 2024 to 31 January 2025, awarded 4 January 2024, set-aside, no documents posted; [portal record](https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMTM5MTXCpkJhc2UgUGVyaW9k)) is cited by no order. No Council record naming it was found, which is not a finding; whether it was used is unknown.
 - $1 million check: DONE 2026-12-21 for the contract list (249 periods from $990,000 to $999,999.99, 7.8 times baseline; 8.4 times with round amounts removed), shown in a disclosure on the page. Vendor-per-12-month sums are the `contract_series` detector. Council lookup covers only 23 of the 154 near-line contracts.
 - ABC Technical Solution: the 25 October 2023 same-day group (nine charges, $28,783) was followed by three refunds totalling $11,236.56 within 14 days. Netting DONE 2026-12-21: same-day refunds remove none of the 123 groups; taking all refunds within 14 days out of each group leaves at least 113.
 - Card charges at $4,900 to $4,999.99 were already 2.8 times the baseline in 2009–2013, when the limit was $2,500. 450 charges are exactly $5,000.00 and are outside the pile-up count.
@@ -67,7 +67,8 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 ## Maryland Board line check (20 Dec 2026)
 
 - Maryland publishes no award-level contract or purchase-order file. The payments file is annual agency-vendor totals, so the page tests a weaker question than the one asked.
-- The Board delegation rule as now posted shows $500,000 for some General Services and Transportation contract types until 2030. The effective date is not confirmed; FY2026 may be affected.
+- The Board delegation rule as now posted shows $500,000 for some General Services and Transportation contract types, reverting to $200,000 on 31 December 2030 ([COMAR 21.02.01.04](https://regs.maryland.gov/us/md/exec/comar/21.02.01.04)). It took effect on 31 August 2026 ([Maryland Register 53:17](https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx), notice 26-029-F), after FY2026 ended, so no payment year tested is affected. Whether the line was $200,000 throughout 2019-2023 is still unverified (the 2020 and 2023 amendments to the chapter were not opened).
+- The payments file is not strictly one row per agency-vendor pair per year: 84 pairs have two or more rows in FY2019 (169 of 20,067 rows) and 72 in FY2025 (147 of 23,221). FY2025 and FY2026 Fiscal Period and Date columns are placeholders. The page says so.
 - The agenda scan reads only the 2026 agendas posted on the Board home page. One gave no text. Agendas for 2019-2025 and eMMA award pages are unchecked (eMMA sits behind a captcha).
 - Payee names that do not look like organizations are withheld at freeze time with a keyword rule (1,520 of 6,530 names). It is not a guarantee.
 
@@ -75,7 +76,7 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 
 - eVA files are line-level with versioned orders, replacement rows for cancelled lines and a fiscal-year layout; the order-total rule is in the script.
 - Universities follow their own purchasing manuals; the check reads only the state agency manual.
-- The 2022 and 2024 amendments to Va. Code 2.2-4303 were not retrieved. Manual page numbers were read with a PDF library outside the standard-library pipeline.
+- The 2022 and 2024 amendments to Va. Code 2.2-4303 are now read: [2022 c. 360](https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB964) (HB 964, eVA electronic bids, effective 1 July 2023), [2024 c. 438](https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB311) (HB 311, local electronic bids, effective 1 January 2025) and [2024 c. 544](https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0544) (HB 1116, non-transportation construction $200,000 to $300,000). None changes the $200,000 goods and services ceiling or any $10,000 figure; the $10,000 single quotation is in the state manual, not the statute. Manual page numbers were read with a PDF library outside the standard-library pipeline.
 - Round-number controls at $5,000 (1.7 times) and $25,000 (1.4 times) are unexplained; the pile-up could partly be vendors pricing just under $10,000. The Veterans Services and Norfolk State examples have no documents explaining the amounts.
 
 ## Washington contracts check (20 Dec 2026)
@@ -87,7 +88,7 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 
 ## Washington tide-gauge check (20 Dec 2026)
 
-- NOAA's flood-level file gives no unit or datum. Feet above station datum was inferred because it reproduces NOAA's annual counts (245 against 246 days). Confirm with NOAA.
+- NOAA's flood-level file gives no unit or datum. Feet above station datum was inferred because it reproduces NOAA's annual counts (245 against 246 days). A second check now supports it: the file's Weather Service levels (9.85, 11.05, 11.55) minus mean lower low water (4.55 ft, [datum list](https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8594900/datums.json?units=english)) equal the [Weather Service stages](https://api.water.noaa.gov/nwps/v1/gauges/WASD2) of 5.3, 6.5 and 7.0 ft above mean lower low water. The 9.85 ft level is the stage set on [7 April 2025](https://www.weather.gov/marfc/NewFloodStages2025); the page calls its use for 1931-2025 a sensitivity check. The pre-2025 Weather Service minor stage is not confirmed.
 - Our counts use hourly values in local standard time and differ from NOAA's by 2 or more days in 6 years; NOAA's day boundary and data source are unverified.
 - The river rule is a flow percentile on one gauge, not a storm model. Storms can raise tide and river together.
 - The sea-level counterfactual uses one straight-line trend, which includes land sinking. Gauge benchmark history and the 1927-30 gap are unchecked. Baltimore and Annapolis are regional, not independent, controls.
@@ -123,7 +124,7 @@ Added `docs/dc-fraud-methods.html` (built by `scripts/dc_methods_page.py`) and s
 Open items:
 - The 14 contract-years with orders over $1 million, a listed amount under it and no Council filing found by number or vendor name have not been checked against contract files. A listed amount may be one period or one agency's ceiling.
 - 11 flagged contract-years were not searched at the Council because the lookup covers the first 60 rows.
-- Why 1,302 orders are between $9,900 and $9,999 is not checked. A search summary says 27 DCMR chapter 18 requires three written quotations over $10,000; the regulation text would not open, so it is recorded in `data/rules/thresholds.json` as unverified and no check uses it.
+- Why 1,302 orders are between $9,900 and $9,999 is not checked. The rule text is now read: [27 DCMR 1800.3](https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=27-1800) allows purchases of $10,000 or less without competitive quotations, and 1800.4 requires at least three written quotations from over $10,000 to $100,000 (current text effective 28 June 2013, 60 DCR 9716). The pile sits at the no-quotation line; why orders pile there is still not checked. Whether the tiers existed before 2013 is not established. `data/rules/thresholds.json` records the rule as verified; no check uses it yet.
 - Thresholds are per jurisdiction in `data/rules/thresholds.json` (owner note, 2026-12-20: thresholds differ by jurisdiction). The six new checks read it; the older card and order checks keep their own numbers, and a test checks those match the file. Virginia, Maryland and Washington have no entries yet.
 - The Council vendor-name search matches the name in titles only; filings under another spelling are missed.
 - Privacy scan of the full git history, 2026-12-21: no secrets, private emails, Social Security numbers or home addresses found. Found and fixed in the current files: 97 order rows with a phone number typed in the contract field, one supplier entered as a bare street address, and 27 contract-list vendors with person-like names (83 records). Still in earlier commits: the unmasked first version of `orders-by-contract.json` (about 1,980 supplier names that may be people) and the three items above; removing them needs a history rewrite and force-push, which the owner has not approved. Left as is: four nonprofits’ employer identification numbers quoted from IRS listings on the vendor page, and a local folder path in `docs/RUNLOG.md`.
@@ -139,6 +140,7 @@ Open items:
 - The verdict thresholds were fixed after the first pixel-fit run, not before. The page says so.
 - K02770.01's offset is 2.6 standard errors by bootstrap or 2.9 by the chi-squared rise:: now reported as “cannot tell” (anything from 2.5 to 3 is treated as too close to call, since the 3 line was set after the first run). A second baseline in the script gives about 4.0; NASA's own centroid flags for this candidate are not yet printed on the page.
 - K03508.01 is unresolved. NASA's out-of-transit offset is 4.7 standard errors with 1 of 3 difference images usable; ours is 1.7 with 7 quarters. A 16th-magnitude neighbor at 4.9 arcseconds is in the aperture in 3 of 7 quarters. The meaning assumed for two archive centroid columns was inferred from report labels, not confirmed.
+- K02770.01 has two imaging entries on [ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=KIC%2010917043) (Robo-AO, 3.0 mag at 3.0"; Lick IRCal, 5.4 mag at 1"); the page now lists them. K03508.01's ExoFOP holdings were not checked.
 
 ## Vanished-stars check (20 Dec 2026)
 
@@ -174,6 +176,33 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Washington heat record check (22 Dec 2026)
+
+- New page `dc-heat-record.html`. The 2014-2015 Reagan National sensor fault is reported second-hand only (a 2015 weather blog quoting the Sterling office head); the Washington Post articles and any NWS statement were not opened. The data show a shift of 1.3-2.2°F in daily highs against Dulles, BWI and Beltsville in that window, but only 0.4°F against Martinsburg; why is unexplained.
+- Station-history breaks come from a rule applied to HOMR records by hand and are hard-coded in the script. HOMR coordinates for Beltsville change several times and its 1995 relocation and 2001 coordinate change may be the same move; both are treated as breaks. The within-break trends have very wide ranges.
+- Beltsville reads its thermometers at 8 am, so its days are offset from the airports' midnight days. Time-of-observation effects were not modelled.
+- Theil-Sen slopes of integer count differences land on round values (0.0, +2.0 per decade). Martinsburg's 75°F-night range has a lower end of exactly 0.0 and is reported as not excluding zero.
+- The 75°F-night reading depends on the interval method. The planned range just includes zero; 3-year blocks, a residual block bootstrap and least squares with a Newey-West error all exclude it. Those three were added after the result was seen and are labelled so on the page.
+- The rebuild takes about 45 seconds (2,000 bootstrap resamples for 60 series in pure Python).
+
+## T Coronae Borealis plate reproduction (22 Dec 2026)
+
+- New page `tcrb-dip.html`: DASCH automated magnitudes show T CrB 0.81 ± 0.08 mag fainter on 11 plates from 12 March to 5 August 1945 than on 27 plates from 8 March 1943 to 16 July 1944 (the windows are wider, but sparse bins are not averaged); four comparison stars on the same plates change by at most 0.03. A reproduction of Schaefer (2023), who gives about 1.0 mag (10.7 to 11.7) from hand measurements of the same plates; the automated levels run 0.17–0.3 mag brighter than his and the reason was not examined.
+- The comparison-star rule was amended before any lightcurve was downloaded: DASCH's `v_flag` is set on almost every catalogue star, so requiring it clear left none. Only four stars meet the amended rule within 40 arcmin, and they are bluer (B−V 0.81–0.97) than T CrB (1.32).
+- The six-month dip reading (Pei and others 2026) has only 4 usable plates, 3 in one bin, so the pre-set rule gives no test; its 3-plate fade is 0.79 mag. The last bin before the eruption has one plate.
+- Most 1940s plates of this field are meteor-camera plates and are rejected; including them gives 0.77 mag. Plate images were not inspected.
+- The star's current status is stated only from Pei and others (no eruption as of 11 July 2026). AAVSO data were not used because whether the download needs an account is unresolved.
+- `scripts/stellar_outburst.py` builds its "severe" AFLAGS mask from shifts 7, 10, 25, 27 and 28, which in daschlab's 1-based numbering are bits 8 (bad plate quality), 11 (multiple-exposure blend), 26 (suspected defect), 28 (rejected blend) and 29 (large smoothing correction). Not changed here; confirm these were the intended flags.
+
+## Federal simplified acquisition threshold (federal-sat, 22 December 2026)
+
+- New page `federal-sat.html`: new federal contract awards (base transactions, types A–D) just under $250,000 fell from 2.69× to 2.09× the baseline after the threshold rose to $350,000 on 1 October 2025; just under $350,000 rose from 1.44× to 2.25×. Round amounts without a rule ($200,000, $300,000, $400,000) changed by −0.12 to 0.00. The pre-registered rule for "moved" held; the old pile has not gone.
+- Narrowed design: monthly downloads use the API's award-total filter ($50,000 to $20 million), because a full month is about half a million transactions. Two unfiltered months show the filter keeps about 98% of base awards in range; awards whose total later left that span are missing.
+- The after period is 11 months and stops at August 2026 because Defense Department data are published after 90 days. Re-run `scripts/federal_sat_fetch.py` with a later `LAST_MONTH` to extend it; the before/after test is fixed in `scripts/federal_sat.py`.
+- Confounds not tested: the funding lapse (1 October–11 November 2025; a sensitivity drops those months), the micro-purchase and commercial-procedure changes in the same rule, and the FAR rewrite deviations adopted by agencies on different dates (the Defense Department's Part 13 deviation from 1 February 2026).
+- Contingency-operation thresholds are not separated. 41 U.S.C. 134 was not re-read; the change, date and citation were read from the Federal Register XML (90 FR 41872).
+- Local checks: `python3 -m compileall` fails on `scripts/dc_card_limits.py` under the Xcode Python 3.9 (backslash in an f-string); it passes under Python 3.12, as in CI. `scripts/check_home.mjs` fails its keyboard-focus outline check with the local Chrome for Testing build on `origin/main` as well; all other home-page checks pass with 16 cards.
 
 ## Airport thermometers and the 2020 flight collapse (22 Dec 2026)
 
