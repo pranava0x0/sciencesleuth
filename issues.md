@@ -174,3 +174,12 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Federal simplified acquisition threshold (federal-sat, 22 December 2026)
+
+- New page `federal-sat.html`: new federal contract awards (base transactions, types A–D) just under $250,000 fell from 2.69× to 2.09× the baseline after the threshold rose to $350,000 on 1 October 2025; just under $350,000 rose from 1.44× to 2.25×. Round amounts without a rule ($200,000, $300,000, $400,000) changed by −0.12 to 0.00. The pre-registered rule for "moved" held; the old pile has not gone.
+- Narrowed design: monthly downloads use the API's award-total filter ($50,000 to $20 million), because a full month is about half a million transactions. Two unfiltered months show the filter keeps about 98% of base awards in range; awards whose total later left that span are missing.
+- The after period is 11 months and stops at August 2026 because Defense Department data are published after 90 days. Re-run `scripts/federal_sat_fetch.py` with a later `LAST_MONTH` to extend it; the before/after test is fixed in `scripts/federal_sat.py`.
+- Confounds not tested: the funding lapse (1 October–11 November 2025; a sensitivity drops those months), the micro-purchase and commercial-procedure changes in the same rule, and the FAR rewrite deviations adopted by agencies on different dates (the Defense Department's Part 13 deviation from 1 February 2026).
+- Contingency-operation thresholds are not separated. 41 U.S.C. 134 was not re-read; the change, date and citation were read from the Federal Register XML (90 FR 41872).
+- Local checks: `python3 -m compileall` fails on `scripts/dc_card_limits.py` under the Xcode Python 3.9 (backslash in an f-string); it passes under Python 3.12, as in CI. `scripts/check_home.mjs` fails its keyboard-focus outline check with the local Chrome for Testing build on `origin/main` as well; all other home-page checks pass with 16 cards.
