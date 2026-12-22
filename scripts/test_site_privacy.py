@@ -44,7 +44,10 @@ class Repository(unittest.TestCase):
         for n in names:
             if n.endswith(('.py', '.md', '.html', '.json', '.csv', '.js', '.css', '.txt', '.svg')) and n != 'scripts/test_site_privacy.py':
                 try:
-                    if local.search((root / n).read_text(errors='ignore')):
+                    text = (root / n).read_text(errors='ignore')
+                    # A public source URL can contain /home/ without being a local path.
+                    text = re.sub(r"""https?://[^\s<>"']+""", "", text)
+                    if local.search(text):
                         hits.append(n)
                 except FileNotFoundError:
                     pass

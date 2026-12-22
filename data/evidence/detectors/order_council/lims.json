@@ -2,7 +2,7 @@
  "query": "order_council/lims",
  "url": "https://lims.dccouncil.gov/searchresult/documentSearch=true&searchString=%22<contract>%22",
  "retrieved": "2026-12-20",
- "capture": "Searched in a browser on 2026-12-20: each contract number in quotes, with document text included. Titles and figures copied from the result list; VEIC records come from the VEIC case study. Reclassified on 2026-12-20 after review: three term notes relied on the date of an order's latest revision, which is not its award date.",
+ "capture": "Searched in a browser on 2026-12-20: each contract number in quotes, with document text included. Titles and figures copied from the result list; VEIC records come from the VEIC case study. Reclassified on 2026-12-20 after review: three term notes relied on the date of an order's latest revision, which is not its award date. Relabelled on 2026-12-21 after reading the introduction PDFs: CA25-0299 and CA25-0567 are filings for other Capitol Paving contracts; only CA25-0219 is the DCKA-2022-C-0069 filing.",
  "fields": [
   "contract",
   "kind",
@@ -210,12 +210,12 @@
     [
      "CA25-0299",
      "2023-06-29",
-     "Same contract"
+     "Different contract: DCKA-2023-C-0019, $7,668,087.60 (feeder 15166); cites DCKA-2022-C-0069 only on PDF p. 58"
     ],
     [
      "CA25-0567",
      "2023-12-20",
-     "Same contract, $9,597,662.40"
+     "Different contract: cover letter for DCKA-2023-C-0042, $16,103,485.90 (feeder 15001); PDF pp. 2-64 repeat the DCKA-2022-C-0069 filing"
     ]
    ],
    "The order, $9,750,505.61, is $152,843.21 (1.6%) above the amount filed, and no modification filing was found. Whether an increase of this size needed its own filing was not checked.",

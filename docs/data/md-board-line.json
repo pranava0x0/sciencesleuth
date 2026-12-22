@@ -1,11 +1,12 @@
 {
  "retrieved": "2026-12-20",
- "title": "Do Maryland state payments pile up just under $200,000, the Board of Public Works approval line?",
+ "title": "Can Maryland payment records reveal purchases split to avoid review?",
  "status": "New check of public records. No finding that Board review was avoided.",
  "sources": {
   "dataset": "https://opendata.maryland.gov/d/7syw-q4cy",
   "bpw_chart": "https://procurement.maryland.gov/wp-content/uploads/sites/12/2024/04/DGS-OSP-BPW-Approval-Authority-Chart-Revised-10-17-2024.pdf",
   "comar_delegation": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04",
+  "comar_delegation_notice": "https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx",
   "comar_small_procurement": "https://regs.maryland.gov/us/md/exec/comar/21.05.07.01",
   "statute": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
   "emma_help": "https://mdprocurement.freshdesk.com/support/solutions/articles/70000589263-viewing-awarded-contracts-vendor-",
@@ -73,9 +74,10 @@
   {
    "rule": "Board delegation to agencies, current COMAR text",
    "amount": 500000,
-   "applies": "Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Read in the regulation on 20 December 2026; adoption date not confirmed here and after most of the years studied.",
-   "in_force": "Not confirmed",
-   "source": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04"
+   "applies": "Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Effective 31 August 2026 (Maryland Register 53:17, notice 26-029-F), after fiscal year 2026 ended, so it does not touch the payment years tested.",
+   "in_force": "2026-08-31",
+   "source": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04",
+   "notice": "https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx"
   },
   {
    "rule": "Small procurement, general",
@@ -770,6 +772,43 @@
    }
   ],
   "near_records_with_withheld_name": 266
+ },
+ "row_structure": {
+  "source": "https://opendata.maryland.gov/d/7syw-q4cy",
+  "retrieved": "2026-12-22",
+  "rule": "Agency-vendor name pairs with more than one row in a fiscal year, the rows they cover, and the distinct Fiscal Period and Date values.",
+  "queries": {
+   "repeated_pairs": "$select=agency_name,vendor_name,count(*) as n&$where=fiscal_year='YYYY'&$group=agency_name,vendor_name&$having=count(*)>1",
+   "placeholders": "$select=fiscal_period,date,count(*) as n&$where=fiscal_year='YYYY'&$group=fiscal_period,date"
+  },
+  "repeated_pairs": {
+   "2019": {
+    "pairs": 84,
+    "rows": 169,
+    "all_rows": 20067
+   },
+   "2025": {
+    "pairs": 72,
+    "rows": 147,
+    "all_rows": 23221
+   }
+  },
+  "placeholders": {
+   "2025": [
+    {
+     "fiscal_period": "1",
+     "date": "2025-01-01",
+     "rows": 23221
+    }
+   ],
+   "2026": [
+    {
+     "fiscal_period": "1",
+     "date": "2026-01-01",
+     "rows": 23166
+    }
+   ]
+  }
  },
  "repeat_pairs": {
   "pairs_two_or_more_years": 113,

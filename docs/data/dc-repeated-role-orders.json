@@ -1,0 +1,443 @@
+{
+  "retrieved_utc": "2026-12-21T17:36:49.381066+00:00",
+  "source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+IN+%28%27OST%2C+INC.%27%2C%27OST+INC%27%2C%27OST%2C+INC%27%29+AND+FISCALYEAR+IN+%28%272022%27%2C%272023%27%2C%272024%27%2C%272025%27%2C%272026%27%29%29+AND+OBJECT_ID+%3E+0&outFields=OBJECT_ID%2CPONUMBER%2CSTATUS%2CCONTRACTNUMBER%2CSUPPLIER%2CPOTOTAL%2CFISCALYEAR%2CAGENCY_ACRONYM%2CORDEREDDATE%2CPOTITLE%2CREQUISTIONNUMBER&orderByFields=OBJECT_ID&resultRecordCount=2000&f=json",
+  "archive_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859/artifacts/17463587218",
+  "rule": "Latest distinct PO roots within OCFO; same fiscal year, contract, role code and amount, with separate Capital and Local labels. Mixed-label titles are excluded.",
+  "scope": "Targeted OST supplier lookup for FY2022–2026, not all District staffing.",
+  "interpretation": "Role codes are job categories, not employee identifiers. Multiple people, different service dates or funding allocations can explain separate orders. Need assigned-person counts, hourly rates, timesheets, invoices and funding allocations before assessing duplicate billing.",
+  "groups": [
+    {
+      "fiscal_year": "2024",
+      "contract": "CFOPD-22-C-021",
+      "role": "A263",
+      "each_amount": "325228.80",
+      "orders": [
+        {
+          "OBJECT_ID": 3453,
+          "PONUMBER": "PO697219",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 325228.8,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1697193057000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A263: Orcle ERP Cld Prod Spec - Local",
+          "REQUISTIONNUMBER": "RK256641"
+        },
+        {
+          "OBJECT_ID": 92501,
+          "PONUMBER": "PO696085-V2",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 325228.8,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1697513531000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A263: Orcle ERP Cld Prod Spec - Capital",
+          "REQUISTIONNUMBER": "RK256644-V2"
+        },
+        {
+          "OBJECT_ID": 185794,
+          "PONUMBER": "PO695762",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 325228.8,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1696293497000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A263: Orcle ERP Cld Prod Spec - Local",
+          "REQUISTIONNUMBER": "RK256640"
+        },
+        {
+          "OBJECT_ID": 201907,
+          "PONUMBER": "PO695737",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 325228.8,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1696294570000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A263: Orcle ERP Cld Prod Spec - Local",
+          "REQUISTIONNUMBER": "RK256637"
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2024",
+      "contract": "CFOPD-22-C-021",
+      "role": "A266",
+      "each_amount": "277451.20",
+      "orders": [
+        {
+          "OBJECT_ID": 120749,
+          "PONUMBER": "PO695739",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 277451.2,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1696268235000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A266: Orcle Cloud Rprt Spclist - Local",
+          "REQUISTIONNUMBER": "RK256645"
+        },
+        {
+          "OBJECT_ID": 136989,
+          "PONUMBER": "PO695761",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 277451.2,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1696268214000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A266: Orcle Cloud Rprt Spclist - Local",
+          "REQUISTIONNUMBER": "RK256650"
+        },
+        {
+          "OBJECT_ID": 185797,
+          "PONUMBER": "PO695847-V2",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 277451.2,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1697514803000,
+          "POTITLE": "FY24 - Continuation - OCIO - MSP Program - A266: Orcle Cloud Rprt Spclist - Capital",
+          "REQUISTIONNUMBER": "RK256648-V2"
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2025",
+      "contract": "CFOPD-22-C-021",
+      "role": "T016",
+      "each_amount": "381888.00",
+      "orders": [
+        {
+          "OBJECT_ID": 52164,
+          "PONUMBER": "PO715199",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 381888,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727984642000,
+          "POTITLE": "FY25 - OCIO - Continuation - T016: Oracle Cloud ERP Func Arch - Capital",
+          "REQUISTIONNUMBER": "RK287632"
+        },
+        {
+          "OBJECT_ID": 226094,
+          "PONUMBER": "PO715212",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 381888,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727984262000,
+          "POTITLE": "FY25 - OCIO - Continuation - T016: Oracle Cloud ERP Func Arch - Local",
+          "REQUISTIONNUMBER": "RK287598"
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2025",
+      "contract": "CFOPD-22-C-021",
+      "role": "T018",
+      "each_amount": "331718.40",
+      "orders": [
+        {
+          "OBJECT_ID": 3441,
+          "PONUMBER": "PO715215",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727985728000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018: Oracle Cloud ERP FS - Capital",
+          "REQUISTIONNUMBER": "RK287650"
+        },
+        {
+          "OBJECT_ID": 39924,
+          "PONUMBER": "PO714605",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727798912000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local",
+          "REQUISTIONNUMBER": "RK287566"
+        },
+        {
+          "OBJECT_ID": 64207,
+          "PONUMBER": "PO714585",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727798889000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local",
+          "REQUISTIONNUMBER": "RK287168"
+        },
+        {
+          "OBJECT_ID": 76226,
+          "PONUMBER": "PO714610",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727800144000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local",
+          "REQUISTIONNUMBER": "RK287585"
+        },
+        {
+          "OBJECT_ID": 80344,
+          "PONUMBER": "PO715234",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727990584000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local",
+          "REQUISTIONNUMBER": "RK287199"
+        },
+        {
+          "OBJECT_ID": 141046,
+          "PONUMBER": "PO714608",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727800130000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018: Oracle Cloud ERP FS - Capital",
+          "REQUISTIONNUMBER": "RK287812"
+        },
+        {
+          "OBJECT_ID": 169493,
+          "PONUMBER": "PO715219",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727986058000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018: Oracle Cloud ERP FS - Capital",
+          "REQUISTIONNUMBER": "RK287820"
+        },
+        {
+          "OBJECT_ID": 197864,
+          "PONUMBER": "PO715231",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727990064000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local",
+          "REQUISTIONNUMBER": "RK287569"
+        },
+        {
+          "OBJECT_ID": 246404,
+          "PONUMBER": "PO715195",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2025",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1727983151000,
+          "POTITLE": "FY25 - OCIO - Continuation - T018: Oracle cloud ERP Func Spec - Local",
+          "REQUISTIONNUMBER": "RK287580"
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2026",
+      "contract": "CFOPD-22-C-021",
+      "role": "Q002",
+      "each_amount": "276515.20",
+      "orders": [
+        {
+          "OBJECT_ID": 161218,
+          "PONUMBER": "PO733110",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 276515.2,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1762193521000,
+          "POTITLE": "FY26 - OCIO - Continuation - Q002: IA & SS-Master - Local (ITAM)",
+          "REQUISTIONNUMBER": "RK312301"
+        },
+        {
+          "OBJECT_ID": 205906,
+          "PONUMBER": "PO731968",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 276515.2,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1760688162000,
+          "POTITLE": "FY26 - OCIO - Continuation - Q002: IA & SS Master - Capital (ISG)",
+          "REQUISTIONNUMBER": "RK313195"
+        },
+        {
+          "OBJECT_ID": 254465,
+          "PONUMBER": "PO731107",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 276515.2,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1759456582000,
+          "POTITLE": "FY26 - OCIO - Continuation - Q002: IA & SS-Master - Local (ITAM)",
+          "REQUISTIONNUMBER": "RK312290"
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2026",
+      "contract": "CFOPD-22-C-021",
+      "role": "T016",
+      "each_amount": "381888.00",
+      "orders": [
+        {
+          "OBJECT_ID": 56133,
+          "PONUMBER": "PO732310",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 381888,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1761186410000,
+          "POTITLE": "FY26 - OCIO - Continuation - T016: OC ERP Func Arch - Capital (ESG)",
+          "REQUISTIONNUMBER": "RK313040"
+        },
+        {
+          "OBJECT_ID": 230162,
+          "PONUMBER": "PO731137",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 381888,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1759459274000,
+          "POTITLE": "FY26 - OCIO - Continuation - T016: OC ERP Func Arch - Local (ESG)",
+          "REQUISTIONNUMBER": "RK312531"
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2026",
+      "contract": "CFOPD-22-C-021",
+      "role": "T018",
+      "each_amount": "331718.40",
+      "orders": [
+        {
+          "OBJECT_ID": 104575,
+          "PONUMBER": "PO731405",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1759979305000,
+          "POTITLE": "FY26 - OCIO - Continuation - T018: Ora Prod/Fun Spec - Local (ESG)",
+          "REQUISTIONNUMBER": "RK313033"
+        },
+        {
+          "OBJECT_ID": 177708,
+          "PONUMBER": "PO732311",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1761186486000,
+          "POTITLE": "FY26 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local (ESG)",
+          "REQUISTIONNUMBER": "RK312927"
+        },
+        {
+          "OBJECT_ID": 189926,
+          "PONUMBER": "PO731401",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1759980393000,
+          "POTITLE": "FY26 - OCIO - Continuation - T018 Oracle Cloud ERP Func Spec - Local (ESG)",
+          "REQUISTIONNUMBER": "RK312795"
+        },
+        {
+          "OBJECT_ID": 230153,
+          "PONUMBER": "PO734100-V3",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1774409635000,
+          "POTITLE": "FY26 - OFOS - Continuation - T018: Oracle Cloud ERP FS - Capital",
+          "REQUISTIONNUMBER": "RK315856-V3"
+        },
+        {
+          "OBJECT_ID": 230158,
+          "PONUMBER": "PO731126",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1759458681000,
+          "POTITLE": "FY26 - OCIO - Continuation - T018: OC ERP FS - Capital (ESG)",
+          "REQUISTIONNUMBER": "RK313051"
+        },
+        {
+          "OBJECT_ID": 242312,
+          "PONUMBER": "PO731734",
+          "STATUS": "Receiving",
+          "CONTRACTNUMBER": "CFOPD-22-C-021",
+          "SUPPLIER": "OST, INC.",
+          "POTOTAL": 331718.4,
+          "FISCALYEAR": "2026",
+          "AGENCY_ACRONYM": "OCFO",
+          "ORDEREDDATE": 1760500048000,
+          "POTITLE": "FY26 - OCIO - Continuation - T018: OC ERP FS - Capital (ESG)",
+          "REQUISTIONNUMBER": "RK313047"
+        }
+      ]
+    }
+  ]
+}
