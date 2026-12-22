@@ -76,6 +76,12 @@ def parse_p(x):
     return comp, float(m.group(3).replace('−', '-'))
 
 
+def inclusive_p(x):
+    """True when a posted bound includes its endpoint: "p <= 0.05", "p ≥ 1"."""
+    m = P_RE.match(str(x)) if x is not None else None
+    return bool(m and (m.group(2)[:1] in ('≤', '≥') or (m.group(2)[:1] in ('<', '>') and '=' in m.group(2))))
+
+
 def two_sided_p(z):
     return math.erfc(abs(z) / math.sqrt(2))
 
@@ -190,9 +196,11 @@ def impossible(a):
     est, lo, hi = num(a.get('paramValue')), num(a.get('ciLowerLimit')), num(a.get('ciUpperLimit'))
     p = parse_p(a.get('pValue'))
     # A bound is impossible only if no p-value between 0 and 1 satisfies it: "< 1.5" is odd but possible.
-    if p and ((p[0] == '=' and p[1] > 1) or (p[0] == '>' and p[1] >= 1)):
+    # "p >= 1" and "p <= 0" still allow the endpoint, so they are possible.
+    incl = inclusive_p(a.get('pValue'))
+    if p and ((p[0] == '=' and p[1] > 1) or (p[0] == '>' and (p[1] > 1 or (p[1] == 1 and not incl)))):
         out.append('p_above_one')
-    elif p and ((p[0] == '=' and p[1] < 0) or (p[0] == '<' and p[1] <= 0)):
+    elif p and ((p[0] == '=' and p[1] < 0) or (p[0] == '<' and (p[1] < 0 or (p[1] == 0 and not incl)))):
         out.append('p_below_zero')
     if family(a) == 'ratio' and any(v is not None and v < 0 for v in (est, lo, hi)):
         # A negative estimate cannot be a ratio. A negative limit beside a positive estimate can be: an
@@ -245,7 +253,8 @@ def classify(a):
     if comp == '=':
         below = pv < alpha if pv != alpha else None
     elif comp == '<':
-        below = True if pv <= alpha else None      # "p < 0.10" does not say which side of 0.05
+        # "p < 0.10" does not say which side of 0.05, and "p <= 0.05" allows 0.05 itself.
+        below = True if pv < alpha or (pv == alpha and not inclusive_p(a.get('pValue'))) else None
     else:
         below = False if pv >= alpha else None     # "p > 0.01" does not either
     if below is None:
