@@ -270,7 +270,7 @@ def explain(kind, a, imp):
 
 
 CLUSTER = re.compile(r'cluster|\bclinics?\b|\bclinic[- ]level|\bpractices?\b|site[- ]level|per[- ]site|\bschools?\b|\bvillages?\b|'
-                     r'\bcommunit(y|ies)\b|\bhouseholds?\b|\bwards?\b|hospital[- ]level|\bfacilit(y|ies)\b|classroom|'
+                     r'\bcommunit(y|ies)\b(?![- ]acquired)|\bhouseholds?\b|\bwards?\b|hospital[- ]level|\bfacilit(y|ies)\b|classroom|'
                      r'per[- ]clinician|\bproviders?\b|group[- ]randomi[sz]|stepped[- ]wedge', re.I)
 
 
