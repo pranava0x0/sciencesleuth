@@ -67,7 +67,8 @@ Every investigation was rechecked; card and purchase-order figures were rerun by
 ## Maryland Board line check (20 Dec 2026)
 
 - Maryland publishes no award-level contract or purchase-order file. The payments file is annual agency-vendor totals, so the page tests a weaker question than the one asked.
-- The Board delegation rule as now posted shows $500,000 for some General Services and Transportation contract types until 2030. The effective date is not confirmed; FY2026 may be affected.
+- The Board delegation rule as now posted shows $500,000 for some General Services and Transportation contract types, reverting to $200,000 on 31 December 2030 ([COMAR 21.02.01.04](https://regs.maryland.gov/us/md/exec/comar/21.02.01.04)). It took effect on 31 August 2026 ([Maryland Register 53:17](https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx), notice 26-029-F), after FY2026 ended, so no payment year tested is affected. Whether the line was $200,000 throughout 2019-2023 is still unverified (the 2020 and 2023 amendments to the chapter were not opened).
+- The payments file is not strictly one row per agency-vendor pair per year: 84 pairs have two or more rows in FY2019 (169 of 20,067 rows) and 72 in FY2025 (147 of 23,221). FY2025 and FY2026 Fiscal Period and Date columns are placeholders. The page says so.
 - The agenda scan reads only the 2026 agendas posted on the Board home page. One gave no text. Agendas for 2019-2025 and eMMA award pages are unchecked (eMMA sits behind a captcha).
 - Payee names that do not look like organizations are withheld at freeze time with a keyword rule (1,520 of 6,530 names). It is not a guarantee.
 
