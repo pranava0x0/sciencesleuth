@@ -248,3 +248,11 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 
 ## TIC 120977099 deeper-check review
 - Shuffled samples initially retained destination errors instead of their original uncertainties, and surrogate searches used a different BLS oversampling default. Both are fixed: paired flux/error permutation and explicit oversample=5 throughout. Identity-shuffle and unequal-uncertainty fixtures run before the corrected null. The earlier run's null statistics are superseded.
+
+## Contact details in evidence exports — fixed in draft PR20
+- The text privacy check omitted emails, and raw source mirrors, images and CI exports bypassed it. Removed the identified contact-bearing files and document image; retained issuing-source citations and private source copies. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
+- Privacy checks now fail on detected contacts, unreviewed downloadable documents or unreadable images. Committed pages are checked before generators run. Tests cover encoded emails, mailto links, unchanged clean inputs, contact-bearing inputs and OCR failures. The current audit found no contacts in text or 55 site images. Earlier Git history is not purged by file deletion.
+
+## Fresh-survivor pixel uncertainty — fixed
+- Missing events differed by pixel, but the original SEM used the global event count. This could overstate a sparsely observed pixel's significance. The correction uses per-pixel finite counts, excludes fewer than three events from peak selection and preserves missing values as null.
+- The unequal-coverage fixture and live pixel rerun passed. The result remains a descriptive difference-image diagnostic, not a calibrated source localization or planet validation.

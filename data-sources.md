@@ -32,20 +32,27 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 - CW105702 base documents are available through the contract-detail document IDs. The published agreement's page 3 states a $10m annual ceiling, while the portal's base/first-option metadata lists $950,000. The original and extraction are archived separately. Do not treat a metadata ceiling as an independently verified contract limit.
 - Targeted OST, IdeaCrew and Taoti order histories were fetched across FY2022–2026. Seven OST groups share role code, year, contract and amount across separate Capital/Local labels after current-version selection. Role codes do not establish employee identity.
 - OCFO's published contract inventory labels the staffing arrangement competitive and records Local and Capital funding. Council records show a $40m staffing option and a $13.5m IdeaCrew option. These are reasons to inspect task allocations and staffing records, not infer missing approval or steering from supplier concentration.
-- Source captures and rerun outputs: https://github.com/pranava0x0/sciencesleuth/actions/runs/50859657859/artifacts/17463587218 (90-day Actions retention). Curated inputs and worksheets retain hashes, query URLs and record identifiers.
+- Unreviewed source-capture artifacts have been withdrawn from public access because documents can contain staff contact details. Curated inputs and worksheets retain hashes, issuing-source URLs and record identifiers.
 
 ## School delivery follow-up
 - The award page links the executed contract only. Exact voucher/PO searches and the DCPS oversight response did not supply itemized invoices or receipts. This is a bounded unsuccessful search, not proof the records do not exist.
 - Contract pages 8 and 14 specify shipment tracking, intake inspection and the administrator's records. Oversight page 108 identifies the annual device inventory as another cross-check. These records are now named in the draft request.
-- Originals and text extracts: https://github.com/pranava0x0/sciencesleuth/actions/runs/50869458189/artifacts/17467995936. The curated scope and hashes are in docs/data/dc-delivery-search.json. No supplier login or private portal data accessed.
+- Originals and text extracts are retained privately. The curated scope, issuing-source URLs and hashes are in docs/data/dc-delivery-search.json. No supplier login or private portal data was accessed.
 
 
 ## New hardware and planet searches
-- Hardware sources: permanent originals, native text and OCR are under data/evidence/dc-hardware-orders/. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
+- Hardware source provenance is under data/evidence/dc-hardware-orders/. Contact-bearing originals, native text and OCR are retained privately and excluded from the current public tree. The order screen and curated voucher records are in docs/data/dc-hardware-orders.json. Null invoice fields do not establish that invoices do not exist.
 - Both the full C14711-V2 reference and base C14711 are searched. The historical CW110259 competitive award is counterevidence against inferring the procurement route from the amount alone.
 - TESS: two MAST inventory approaches timed out. The official public AWS mirror works. Normal science sector 107 is identified by DRN 145; the numerically larger sector 1751 is a short comet observation and is unsuitable for the chosen baseline criterion.
-- The bounded Sector 107 search inspected 120 uncatalogued target files from the first 1,000 object keys and searched 29 eligible light curves. This selection is not a complete sky or sector sample. Frozen output: data/research/planet-search-107.json; original FITS are in the associated Actions artifact.
+- The bounded Sector 107 search inspected 120 uncatalogued target files from the first 1,000 object keys and searched 29 eligible light curves. This selection is not a complete sky or sector sample. Frozen output: data/research/planet-search-107.json; source URLs and input hashes identify the original FITS; superseded broad artifacts were removed because they bundled unreviewed catalog contact data.
 - A TOI/confirmed-table exclusion does not cover community candidates, eclipsing binaries, papers or unpublished work. No worldwide novelty assertion is supported by those exclusions.
 
 - Follow-up of TIC 11637334 used PDC and SAP flux, three detrending windows, local event baselines and original sectors 3, 30, 97 and 107. The fixed ephemeris did not repeat consistently; an inverted full search was stronger. Results are in docs/data/planet-vetting-11637334.json. Period uncertainty limits interpretation of old-sector non-detections; this is not a planet candidate or a definitive astrophysical classification.
 
+
+## Fresh targets and invoice exhibits
+- Completed 500 additional distinct stars in sectors 104/105; combined frozen samples contain 989 distinct TICs. Results: data/research/fresh-star-results.md. TIC 17632938 remains an unresolved, crowded repeating signal, not a confirmed planet.
+- The DGS 2026 attachment bundle contains 83 embedded files. Inspection covered procurement/protest attachments 26–27 and vendor evaluations 53–73. No invoice/receiving-report pair was identified in those selected files; seven pages in attachment 26 remain unresolved. Do not treat the rest of the bundle as searched.
+- EOM and BOE 2026 bundles had no invoice-screen hits in readable text, but two EOM and eleven BOE pages remain unresolved after OCR. Original URLs, hashes and coverage: data/research/dc-invoice-search-2026-12-22.json.
+- The Contract Appeals Board interface returned zero for both targeted searches and broad controls (invoice, contract). This interface is not a verified negative source; retry only after establishing a working control.
+- Public source exports must contain curated claims or scientific measurements, not raw staff or observer contacts. Source-capture CI jobs remain paused until a private archive/export path exists. Raw text must not be emitted to public logs.

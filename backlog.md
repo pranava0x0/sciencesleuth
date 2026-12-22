@@ -71,3 +71,8 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 
 - [ ] Resolve the remaining six TESS signals with period uncertainty, pixel localization, shape and correlated-noise tests; no new planet is established.
 - [ ] Obtain Cardozo and OSSE invoices and receiving reports to distinguish separate purchases from duplication; voucher identity alone cannot settle this.
+
+## Fresh-search follow-up
+- [x] Search 500 previously unsearched eligible stars in sectors 104/105, apply the early variability gate, and test the strongest survivors. Combined coverage is 989 distinct stars; see data/research/fresh-star-results.md.
+- [ ] For TIC 17632938, obtain independent photometry and calibrated neighbor/source localization. The single-sector crowded signal is not a planet confirmation. TIC 123269198 is deprioritized after SAP and repeat-sector checks.
+- [ ] Establish private source storage before re-enabling document-capture CI. Do not upload unreviewed documents, OCR, contact-bearing images or catalog responses to public artifacts or logs.
