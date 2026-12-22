@@ -28,6 +28,7 @@ from scipy import optimize, stats
 ROOT = Path(__file__).resolve().parents[1]
 EVID = ROOT / 'data/evidence/gaia-koi-wobble/normal_points.json'
 OUT = ROOT / 'docs/data/gaia-koi-wobble.json'
+STAR_PARAMS = ROOT / 'data/evidence/gaia-koi-wobble/gaia_star_parameters.json'
 
 BKJD0 = 2454833.0            # Kepler times are BJD minus this
 GAIA0 = 2455197.5            # Gaia epoch times are days since J2010.0 (TCB)
@@ -233,7 +234,7 @@ def detail(pts, t, f):
     size = max(semi_major, ecc['size_mas'] * (1 + ecc['eccentricity'])) if t['fit']['S'] < 0.5 * S4 else f['amp_mas']
     a1 = f['amp_mas'] / f['parallax_mas']
     plx = to_float(t.get('gaia', {}).get('parallax'))
-    m_free = companion_mass(semi_major, plx, P, t['star_mass'] or 1.0) if plx else None
+    m_free = companion_mass(semi_major, plx, P, t.get('star_mass_used') or t['star_mass'] or 1.0) if plx else None
     return dict(S_with_acceleration=S_acc, S_free_phase=S4, S_free_phase_with_acceleration=S4_acc,
                 random_period_fraction_free=float(np.mean(np.array(random_periods) >= S4)),
                 scan_period_range=[float(near.min()), float(near.max())], free_semi_major_mas=semi_major, free_axis_ratio=semi_minor / semi_major if semi_major else None,
@@ -307,7 +308,7 @@ def run(src):
         usable = sid in stars and len(stars[sid]) >= MIN_TRANSITS
         targets.append(dict(name=t['kepoi_name'], kepler_name=t.get('kepler_name') or '', disposition=t['koi_disposition'], source_id=sid,
                             period=float(t['koi_period']), t0_day=float(t['koi_time0bk']) + BKJD0 - GAIA0, radius_earth=to_float(t['koi_prad']),
-                            n_transits_kepler=to_float(t.get('koi_num_transits')), star_mass=to_float(t.get('koi_smass')),
+                            n_transits_kepler=to_float(t.get('koi_num_transits')), star_mass=to_float(t.get('koi_smass')), star_radius=to_float(t.get('koi_srad')),
                             kepmag=to_float(t.get('koi_kepmag')), n_gaia_within=t.get('n_gaia_within'), usable=usable))
     tested = [t for t in targets if t['usable']]
     for t in tested:
@@ -326,6 +327,10 @@ def run(src):
     n = len(tested)
     threshold = ALPHA_FAMILY / (N_TESTS * n)
     failed = src.get('gaia_tables_failed')
+    star_params = {}
+    if STAR_PARAMS.exists() and src.get('use_star_params', True):
+        sp = json.loads(STAR_PARAMS.read_text())
+        star_params = {sid: dict(zip(sp['columns'], v)) for sid, v in sp['stars'].items()}
     checked = {str(x).split('.')[-1] for x in src.get('gaia_tables_checked', [])}
     unchecked = sorted((ORBIT_TABLES - checked) | (ORBIT_TABLES & {str(x).split(':')[0].split('.')[-1] for x in failed or []}))
     for t in tested:
@@ -338,8 +343,18 @@ def run(src):
         t['gaia'] = dict(g_mag=to_float(g.get('phot_g_mean_mag')), ruwe=to_float(g.get('ruwe')), parallax=plx, parallax_error=plx_err,
                          sep_arcsec=to_float(g.get('sep')), matched_transits=to_float(g.get('astrometric_matched_transits')))
         ok = plx and plx_err and plx / plx_err >= 5
-        mass = t['star_mass'] or 1.0
-        t['star_mass_assumed'] = t['star_mass'] is None
+        # Star mass: Gaia DR4's own estimate where it has one (the Kepler table's can be far off for evolved stars), else the table, else 1.
+        ap = star_params.get(t['source_id'])
+        t['star_mass_kepler_table'], t['star_radius_kepler_table'] = t['star_mass'], t.get('star_radius')
+        t['star_mass_gaia'], t['star_radius_gaia'] = (ap['mass_flame'], ap['radius_flame']) if ap else (None, None)
+        mass = t['star_mass_gaia'] or t['star_mass'] or 1.0
+        t['star_mass_source'] = 'gaia' if t['star_mass_gaia'] else 'kepler table' if t['star_mass'] else 'assumed'
+        t['star_mass_assumed'] = t['star_mass_source'] == 'assumed'
+        t['star_mass_used'] = mass
+        if t['star_radius_gaia'] and t.get('star_radius') and t['radius_earth']:
+            t['radius_earth_gaia_star'] = t['radius_earth'] * t['star_radius_gaia'] / t['star_radius']
+        m95_table = companion_mass(f['amp95_mas'], plx, t['period'], t['star_mass'] or 1.0) if ok else None
+        t['mass95_mjup_kepler_table_star'] = m95_table / MJUP if m95_table else None
         m95 = companion_mass(f['amp95_mas'], plx, t['period'], mass) if ok else None
         mfit = companion_mass(f['amp_mas'], plx, t['period'], mass) if ok else None
         t['mass95_mjup'] = m95 / MJUP if m95 else None
