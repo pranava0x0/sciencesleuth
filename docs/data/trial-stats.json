@@ -27,18 +27,18 @@
  "studies_with_results": 76818,
  "counts": {
   "analyses_with_p_or_interval": 315132,
-  "comparable": 90390,
+  "comparable": 90386,
   "limits_reversed": 1,
   "negative_limit_registry_label": 60,
-  "negative_limit_typed_label": 38,
+  "negative_limit_typed_label": 37,
   "negative_ratio_registry_label": 83,
-  "negative_ratio_typed_label": 66,
+  "negative_ratio_typed_label": 65,
   "p_above_one": 429,
   "p_below_zero": 58,
   "p_large_ci_far": 274,
   "p_small_ci_near": 55,
   "ratio_with_limits_registry_label": 30588,
-  "ratio_with_limits_typed_label": 20068,
+  "ratio_with_limits_typed_label": 20032,
   "side_mismatch": 1521,
   "spread_sd_posted_as_se": 41,
   "spread_se_posted_as_sd": 220,
@@ -49,17 +49,17 @@
   "with_readable_p": 260215
  },
  "p_versus_interval": {
-  "comparable_analyses": 90390,
+  "comparable_analyses": 90386,
   "comparable_trials": 7442,
   "agree_percent": 97.95,
   "mild_disagreement": {
    "flagged": 1521,
-   "of": 90390,
+   "of": 90386,
    "percent": 1.68
   },
   "gross_disagreement": {
    "flagged": 329,
-   "of": 90390,
+   "of": 90386,
    "percent": 0.36,
    "trials": 102
   },
@@ -116,7 +116,7 @@
    "trials": 42
   },
   "negative_ratio_typed_label": {
-   "analyses": 66,
+   "analyses": 65,
    "trials": 14
   },
   "negative_limit_registry_label": {
@@ -124,8 +124,8 @@
    "trials": 31
   },
   "negative_limit_typed_label": {
-   "analyses": 38,
-   "trials": 24
+   "analyses": 37,
+   "trials": 23
   }
  },
  "spread_label_check": {
@@ -307,7 +307,7 @@
     "comparable": 1
    },
    "INDUSTRY": {
-    "comparable": 76977,
+    "comparable": 76974,
     "side_mismatch": 1058,
     "unexplained": 88,
     "explained": 165
@@ -322,7 +322,7 @@
     "explained": 12
    },
    "OTHER": {
-    "comparable": 10859,
+    "comparable": 10858,
     "side_mismatch": 385,
     "explained": 42,
     "unexplained": 22
@@ -344,13 +344,13 @@
     "side_mismatch": 3
    },
    "PRIMARY": {
-    "comparable": 14343,
+    "comparable": 14340,
     "unexplained": 20,
     "side_mismatch": 297,
     "explained": 37
    },
    "SECONDARY": {
-    "comparable": 73602,
+    "comparable": 73601,
     "side_mismatch": 1178,
     "unexplained": 89,
     "explained": 181
@@ -404,7 +404,7 @@
     "explained": 6
    },
    "2017": {
-    "comparable": 7052,
+    "comparable": 7049,
     "side_mismatch": 119,
     "unexplained": 5,
     "explained": 48
@@ -451,7 +451,7 @@
     "unexplained": 2
    },
    "2025": {
-    "comparable": 5068,
+    "comparable": 5067,
     "unexplained": 3,
     "side_mismatch": 107,
     "explained": 22
@@ -477,7 +477,7 @@
     "unexplained": 1
    },
    "ratio": {
-    "comparable": 22886,
+    "comparable": 22882,
     "side_mismatch": 393,
     "unexplained": 14,
     "explained": 39
@@ -491,7 +491,7 @@
     "explained": 114
    },
    "sponsor-typed label": {
-    "comparable": 42659,
+    "comparable": 42655,
     "side_mismatch": 578,
     "unexplained": 75,
     "explained": 105
@@ -777,5 +777,5 @@
    }
   ]
  },
- "flagged_records": 1359
+ "flagged_records": 1357
 }
