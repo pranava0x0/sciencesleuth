@@ -151,5 +151,12 @@ class FetchCoversFreeze(unittest.TestCase):
         self.assertIn('td.CATALOG_RADIUS', src)
 
 
+class FetchResume(unittest.TestCase):
+    def test_file_without_manifest_entry_is_fetched_again(self):
+        src = (Path(__file__).resolve().parent / 'tcrb_dip_fetch.py').read_text()
+        self.assertIn('name not in manifest', src)   # an interrupted run leaves a file with no entry
+        self.assertLess(src.index("mpath.write_text"), src.index("if fresh:"))   # manifest saved before the pause
+
+
 if __name__ == '__main__':
     unittest.main()
