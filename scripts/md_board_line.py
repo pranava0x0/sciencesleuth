@@ -29,6 +29,7 @@ DOCS = ROOT / 'docs'
 DATASET = 'https://opendata.maryland.gov/d/7syw-q4cy'
 BPW_CHART = 'https://procurement.maryland.gov/wp-content/uploads/sites/12/2024/04/DGS-OSP-BPW-Approval-Authority-Chart-Revised-10-17-2024.pdf'
 COMAR_DELEG = 'https://regs.maryland.gov/us/md/exec/comar/21.02.01.04'
+MDR_5317 = 'https://dsd.maryland.gov/MDRIssues/5317/Assembled.aspx'   # Maryland Register 53:17, notice 26-029-F
 COMAR_DEF = 'https://regs.maryland.gov/us/md/exec/comar/21.05.07.01'
 COMAR_SPLIT = 'https://regs.maryland.gov/us/md/exec/comar/21.05.07.05'
 STATUTE = 'https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf'
@@ -98,6 +99,14 @@ def freeze():
         source=DATASET, dataset_name=view['name'], rows_updated_epoch=view['rowsUpdatedAt'], retrieved=manifest['retrieved_utc'][:10],
         by_fiscal_year=[dict(fiscal_year=int(t['fiscal_year']), records=int(t['n']), total=t['total']) for t in totals if int(t['fiscal_year']) in YEARS],
         partial_fiscal_year_2027=next(dict(records=int(t['n']), total=t['total']) for t in totals if t['fiscal_year'] == '2027')), indent=1) + '\n')
+    pairs = {y: json.loads((RAW / f'repeated-pairs-{y}.json').read_text()) for y in ('2019', '2025')}
+    dates = {y: json.loads((RAW / f'placeholders-{y}.json').read_text()) for y in ('2025', '2026')}
+    count = {t['fiscal_year']: int(t['n']) for t in totals}
+    old = json.loads((EVID / 'row-structure.json').read_text())
+    old.update(retrieved=manifest['retrieved_utc'][:10],
+               repeated_pairs={y: dict(pairs=len(g), rows=sum(int(x['n']) for x in g), all_rows=count[y]) for y, g in pairs.items()},
+               placeholders={y: [dict(fiscal_period=x['fiscal_period'], date=x['date'][:10], rows=int(x['n'])) for x in g] for y, g in dates.items()})
+    (EVID / 'row-structure.json').write_text(json.dumps(old, indent=1) + '\n')
     print('froze', len(rows), 'rows,', sum(v is None for v in vendors), 'of', len(vendors), 'vendor names withheld')
 
 
@@ -195,14 +204,14 @@ def analyze():
 
     return dict(
         retrieved=pop['retrieved'],
-        title='Do Maryland state payments pile up just under $200,000, the Board of Public Works approval line?',
+        title="Can Maryland payment records reveal purchases split to avoid review?",
         status='New check of public records. No finding that Board review was avoided.',
-        sources=dict(dataset=DATASET, bpw_chart=BPW_CHART, comar_delegation=COMAR_DELEG, comar_small_procurement=COMAR_DEF, statute=STATUTE, emma_help=EMMA_HELP, section_15_111_reports=DLS),
+        sources=dict(dataset=DATASET, bpw_chart=BPW_CHART, comar_delegation=COMAR_DELEG, comar_delegation_notice=MDR_5317, comar_small_procurement=COMAR_DEF, statute=STATUTE, emma_help=EMMA_HELP, section_15_111_reports=DLS),
         population=dict(records_fy2019_2026=sum(p['records'] for p in pop['by_fiscal_year']), by_fiscal_year=pop['by_fiscal_year'], partial_fy2027=pop['partial_fiscal_year_2027'],
                         records_150k_to_250k=len(rows), records_under_400k=sum(tot1k.values())),
         thresholds=[
             dict(rule='Board of Public Works approval', amount=200_000, applies='Contracts above $200,000 by any method, counting the base amount plus all renewal options; construction and similar items may be delegated to the Department of General Services up to $200,000 under the Department’s own delegation.', in_force='2019–2025 (the Department of General Services chart updated 1 October 2025 still shows it)', source=BPW_CHART),
-            dict(rule='Board delegation to agencies, current COMAR text', amount=500_000, applies='Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Read in the regulation on 20 December 2026; adoption date not confirmed here and after most of the years studied.', in_force='Not confirmed', source=COMAR_DELEG),
+            dict(rule='Board delegation to agencies, current COMAR text', amount=500_000, applies='Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Effective 31 August 2026 (Maryland Register 53:17, notice 26-029-F), after fiscal year 2026 ended, so it does not touch the payment years tested.', in_force='2026-08-31', source=COMAR_DELEG, notice=MDR_5317),
             dict(rule='Small procurement, general', amount_before=50_000, amount_after=100_000, changed='2023-10-01', source=STATUTE, note='Raised from $25,000 to $50,000 by Chapters 588 and 589 of 2017 and to $100,000 by Chapter 161 of 2023, effective 1 October 2023.'),
             dict(rule='Small procurement, construction by General Services or Transportation; Natural Resources capital and maintenance', amount_before=100_000, amount_after=200_000, changed='2023-10-01', source=FNOTE_2023),
         ],
@@ -216,6 +225,7 @@ def analyze():
         small_procurement=small, small_procurement_max_deviation=small_dev,
         agencies=dict(overall_share=round(overall_share, 3), top=agencies),
         vendors=dict(organizations=vendors_org, near_records_with_withheld_name=withheld_near),
+        row_structure=json.loads((EVID / 'row-structure.json').read_text()),
         repeat_pairs=dict(pairs_two_or_more_years=len(repeat), pairs_three_or_more_years=len(repeat3),
                           top=[dict(agency=a, vendor=v, years_just_under=ny, amounts=[dict(fiscal_year=r['fy'], amount=str(r['amount'])) for r in rs]) for a, v, ny, rs in repeat_out[:6]]),
         examples=examples, agenda_scan=agenda,
@@ -318,7 +328,7 @@ def money(x, places=0):
 
 def page(d):
     hd, sp = d['headline'], d['small_procurement']
-    ag, rp = d['agencies'], d['repeat_pairs']
+    ag, rp, rs = d['agencies'], d['repeat_pairs'], d['row_structure']['repeated_pairs']
     n = lambda x: f'{x:,}'
     pl = hd['placebo_rank']
     link = lambda u, t: f'<a href="{u}">{t}</a>'
@@ -328,7 +338,7 @@ def page(d):
                   [[e(r['period']), f'{r["at_50k"]["below"]:,} ({r["at_50k"]["ratio"]:.2f})', f'{r["at_100k"]["below"]:,} ({r["at_100k"]["ratio"]:.2f})', f'{r["at_200k"]["below"]:,} ({r["at_200k"]["ratio"]:.2f})'] for r in sp])
     thr = table(['Rule', 'Amount', 'Source'],
                 [['Board of Public Works approval of a contract', 'Above $200,000, 2019–2025', link(BPW_CHART, 'Department of General Services chart') + ' · ' + link(COMAR_DELEG, 'COMAR 21.02.01.04')],
-                 ['Board delegation in current regulation text', '$500,000 for several General Services and Transportation contract types until 31 December 2030', link(COMAR_DELEG, 'COMAR 21.02.01.04')],
+                 ['Board delegation in current regulation text', '$500,000 for several General Services and Transportation contract types from 31 August 2026, reverting to $200,000 on 31 December 2030', link(COMAR_DELEG, 'COMAR 21.02.01.04') + ' · ' + link(MDR_5317, 'Maryland Register 53:17')],
                  ['Small procurement, general', '$50,000 until 30 September 2023; $100,000 from 1 October 2023', link(STATUTE, '§ 13-109') + ' · ' + link(FNOTE_2023, 'fiscal note') + ' · ' + link(COMAR_DEF, 'COMAR 21.05.07.01')],
                  ['Small procurement, construction by General Services or Transportation; Natural Resources capital and maintenance', '$100,000 until 30 September 2023; $200,000 from 1 October 2023', link(FNOTE_2023, 'fiscal note') + ' · ' + link(CH161, 'Chapter 161 of 2023')],
                  ['Splitting a purchase to stay in small procurement', 'Prohibited', link(COMAR_SPLIT, 'COMAR 21.05.07.05') + ' · ' + link(STATUTE, '§ 13-109(c)')]])
@@ -350,17 +360,18 @@ def page(d):
     exact_vn = ', '.join(f'{e(title_case(a["vendor"]))} ({a["count"]})' for a in hd['exact_vendors'][:3])
     rc = hd['round_amount_counts']
     checked = long_date(d['retrieved'])
-    head = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="Maryland state payments do not pile up just under the $200,000 Board of Public Works line. Payments of exactly $200,000 are common, and the state does not publish contract awards as open data."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
+    head = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="These records cannot answer the question: they combine an agency’s payments to a vendor across a whole year and contain no award dates or project identifiers. The absence of a pile-up below $200,000 does not clear individual purchases. The distribution check below is background, not a finding about compliance."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
 <p class="category">Maryland spending · State contracts</p>
 '''.format(title=e(d['title']))
     body = f'''<h2>{e(d['title'])}</h2>
+<p>These records cannot answer the question: they combine an agency’s payments to a vendor across a whole year and contain no award dates or project identifiers. The absence of a pile-up below $200,000 does not clear individual purchases. The distribution check below is background, not a finding about compliance.</p>
 <p>In Maryland, a state contract above $200,000 generally needs approval by the Board of Public Works (the Governor, the Comptroller and the Treasurer). We looked for a pile-up just below that amount in {n(d['population']['records_fy2019_2026'])} payment records for fiscal years 2019–2026. We found no unusual one. {n(hd['near_count'])} records fall between $190,000 and $199,999.99, {hd['ratio_to_adjacent']:.2f} times the average of the two $10,000 ranges beside it. The state does not publish contract awards as open data, so this tests payment totals, which is a weaker question.</p>
-<figure><picture><source media="(max-width: 600px)" srcset="assets/md-board-line-mobile.svg"><img src="assets/md-board-line.svg" alt="Bar chart of Maryland state payment records in $10,000 ranges from $100,000 to $300,000. Counts fall steadily; the range from $190,000 to $199,999.99 holds {n(hd['near_count'])}, level with its neighbors. A red segment marks {hd['exactly_200k']} records of exactly $200,000."></picture><figcaption>Each record is the total one agency paid one vendor in one fiscal year. <a href="data/md-board-line.json">Counts</a> from the <a href="{DATASET}">state payments file</a>; the line is from the {link(BPW_CHART, 'Department of General Services approval chart')}.</figcaption></figure>
+<figure><picture><source media="(max-width: 600px)" srcset="assets/md-board-line-mobile.svg"><img src="assets/md-board-line.svg" alt="Bar chart of Maryland state payment records in $10,000 ranges from $100,000 to $300,000. Counts fall steadily; the range from $190,000 to $199,999.99 holds {n(hd['near_count'])}, level with its neighbors. A red segment marks {hd['exactly_200k']} records of exactly $200,000."></picture><figcaption>Each record is usually the total one agency paid one vendor in one fiscal year; a few pairs have more than one row. <a href="data/md-board-line.json">Counts</a> from the <a href="{DATASET}">state payments file</a>; the line is from the {link(BPW_CHART, 'Department of General Services approval chart')}.</figcaption></figure>
 <p><strong>New check.</strong> A pile-up below a review line can have ordinary causes: an agency caps a first purchase, a price list is set to fit a limit, or a grant is awarded in a round amount. Here the counts fall smoothly across $200,000. The only spike is at exactly $200,000 ({n(hd['exactly_200k'])} records, {hd['share_exactly_200k_of_band'] * 100:.1f}% of records from $150,000 to $250,000). It comes mostly from grant-type payments by {exact_ag}, such as {exact_vn}. Round grant amounts are the likely reason. Just above the line, from $200,000.01 to $209,999.99, there are {n(hd['just_above_count'])} records. We repeated the comparison at {pl['boundaries_tested']} other $10,000 boundaries from $60,000 to $389,999.99. {pl['boundaries_with_higher_ratio']} of them show a bigger relative pile-up than the {pl['ratio_at_200k']:.2f} at $200,000, so that figure is within the usual spread.</p>
-<p><strong>What this does not show.</strong> A payment total is not a contract. One $200,000 contract paid over several years looks like several small totals, and several small contracts paid in one year can look like one large total. We could not test whether one agency made repeated awards to one vendor within 12 months that together passed $200,000, because the file has no award dates. Nothing here shows any purchase avoided Board review, and the null result does not clear any particular contract.</p>
-<details><summary>Thresholds and when they changed</summary><p>The Board approval line was $200,000 for the whole period. Small procurement, the quick buying method for low-value purchases, was $50,000 until 30 September 2023 and $100,000 from 1 October 2023. A 2025 law (Chapter 601 of 2025, effective 1 October 2025) changed other thresholds but the Department of General Services chart updated that day still shows $200,000 for the Board. The regulation as now posted gives agencies more room, up to $500,000 for some contract types until the end of 2030; we did not confirm when that took effect. Some purchases need no Board approval at any amount, such as General Services supplies, and contracts funded with general obligation bonds need it at any amount.</p>{thr}</details>
+<p><strong>What this does not show.</strong> A payment total is not a contract. One $200,000 contract paid over several years looks like several small totals, and several small contracts paid in one year can look like one large total. We could not test whether one agency made repeated awards to one vendor within 12 months that together passed $200,000, because the file has no award dates. The file is not strictly one row per agency and vendor per year: {rs['2019']['pairs']} pairs appear on two or more rows in fiscal year 2019 ({rs['2019']['rows']} of {n(rs['2019']['all_rows'])} rows) and {rs['2025']['pairs']} in fiscal year 2025 ({rs['2025']['rows']} of {n(rs['2025']['all_rows'])} rows). In fiscal years 2025 and 2026 the Fiscal Period and Date columns hold the same placeholder on every row (period 1, 1 January), so they give no timing within the year ({link(DATASET, 'state payments file')}, grouped on {long_date(d['row_structure']['retrieved'])}). Nothing here shows any purchase avoided Board review, and the null result does not clear any particular contract.</p>
+<details><summary>Thresholds and when they changed</summary><p>The Board approval line was $200,000 for the whole period. Small procurement, the quick buying method for low-value purchases, was $50,000 until 30 September 2023 and $100,000 from 1 October 2023. A 2025 law (Chapter 601 of 2025, effective 1 October 2025) changed other thresholds but the Department of General Services chart updated that day still shows $200,000 for the Board. The regulation as now posted gives agencies more room, up to $500,000 for some contract types, reverting to $200,000 on 31 December 2030 ({link(COMAR_DELEG, 'COMAR 21.02.01.04')}). That change took effect on 31 August 2026 ({link(MDR_5317, 'Maryland Register 53:17')}, notice 26-029-F), after fiscal year 2026 ended on 30 June 2026, so it does not touch the payment years tested. Some purchases need no Board approval at any amount, such as General Services supplies, and contracts funded with general obligation bonds need it at any amount.</p>{thr}</details>
 <details><summary>Did the pile-up move when small procurement doubled?</summary><p>Counts of records just under each limit, with the ratio to the two neighboring ranges. The small procurement limit rose from $50,000 to $100,000 on 1 October 2023, which falls inside fiscal year 2024.</p>{small}<p class="small">A ratio near 1 means no pile-up. Every ratio under $50,000 and $100,000 is within {d['small_procurement_max_deviation']:.2f} of 1, before and after the change, so the data shows no sign of purchases moving to the new limit.</p></details>
 <details><summary>By fiscal year</summary>{by_year}</details>
 <details><summary>Agencies and vendors with records just under $200,000</summary><p>Across all agencies, {hd['near_count'] / (d['population']['records_150k_to_250k']) * 100:.1f}% of records from $150,000 to $250,000 sit in the $190,000 range. Agencies with the most records there:</p>{agencies_t}<p class="small">Agency names are as typed in the file; three renamed offices are merged. {n(d['vendors']['near_records_with_withheld_name'])} of the {n(hd['near_count'])} records are for payees whose names do not look like organizations and are withheld.</p></details>

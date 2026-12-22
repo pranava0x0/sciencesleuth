@@ -303,8 +303,10 @@ class ContractSynthetic(unittest.TestCase):
         self.assertEqual(rules.band_under(100_000), [90_000, 100_000])
         with self.assertRaises(KeyError):
             rules.amount('va', 'council_approval')           # no borrowed lines for a jurisdiction with no entry
+        self.assertEqual(rules.amount('dc', 'quotes_required'), 10_000)   # 27 DCMR 1800.4, read 2026-12-21
+        unread = {'dc': {'thresholds': [{'key': 'quotes_required', 'amount': 10_000, 'from': None, 'to': None, 'verified': False}]}}
         with self.assertRaises(ValueError):
-            rules.amount('dc', 'quotes_required')            # recorded from a search summary only
+            rules.amount('dc', 'quotes_required', rules=unread)   # an entry whose source was not opened cannot drive a check
         self.assertEqual(card_cap.PARAMS['limits'][1][1], rules.amount('dc', 'card_single_purchase', '2024-06-01'))
         self.assertEqual(card_splits.PARAMS['max_charge'], rules.amount('dc', 'card_single_purchase', '2024-06-01'))
         self.assertEqual(order_council.PARAMS['line'], rules.amount('dc', 'council_approval'))
