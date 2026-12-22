@@ -45,7 +45,7 @@ function foldSections(main) {
   if (count) {
     const note = document.createElement('p');
     note.className = 'fold-note';
-    note.textContent = `${count} sections below. Tap a heading to open it.`;
+    note.textContent = `${count} section${count === 1 ? "" : "s"} below. Tap a heading to open it.`;
     main.querySelector('details.auto').before(note);
   }
   return count;
