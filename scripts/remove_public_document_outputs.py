@@ -19,3 +19,17 @@ for run in RUNS:
             print('Removed superseded public source artifact',item['id'])
     request('/actions/runs/%s/logs'%run,'DELETE')
     print('Removed superseded raw-document log',run)
+
+# Inventory remaining raw-source runs without printing any source content.
+for workflow in ('school-sources.yml','spending-followup.yml','delivery-records.yml',
+                 'additional-dc.yml','hardware-lead.yml','tic120977099.yml','novel-search.yml'):
+    page=1
+    while True:
+        runs=request('/actions/workflows/'+workflow+'/runs?per_page=100&page='+str(page))['workflow_runs']
+        for run in runs:
+            if run['head_branch']!='codex/one-menu-linked-purchases':continue
+            items=request('/actions/runs/%s/artifacts'%run['id'])['artifacts']
+            print('SOURCE_OUTPUT_INVENTORY '+json.dumps(dict(workflow=workflow,run=run['id'],
+                  conclusion=run['conclusion'],artifacts=[dict(id=x['id'],name=x['name'],bytes=x['size_in_bytes']) for x in items])))
+        if len(runs)<100:break
+        page+=1

@@ -2,7 +2,7 @@ name: Remove public raw-document outputs
 on:
   push:
     branches: [codex/one-menu-linked-purchases]
-    paths: [.github/workflows/remove-public-document-outputs.yml]
+    paths: [scripts/remove_public_document_outputs.py, .github/workflows/remove-public-document-outputs.yml]
 permissions:
   contents: read
   actions: write
