@@ -160,5 +160,24 @@ class SavedData(unittest.TestCase):
         self.assertEqual(before, [p.read_bytes() for p in files])
 
 
+class FetchLock(unittest.TestCase):
+    def test_failed_download_releases_its_lock(self):
+        import tempfile
+        from unittest import mock
+        import federal_sat_fetch as f
+        with tempfile.TemporaryDirectory() as d:
+            calls = []
+
+            def boom(*a, **k):
+                calls.append(a)
+                raise RuntimeError('network down')
+            with mock.patch.object(f, 'RAW', Path(d)), mock.patch.object(f, 'http', boom):
+                for _ in range(2):   # the second run must try again, not skip a locked month
+                    with self.assertRaises(RuntimeError):
+                        f.fetch_job('2024-01', '2024-01-01', '2024-01-31', None)
+            self.assertEqual(len(calls), 2)
+            self.assertEqual(list(Path(d).glob('*.lock')), [])
+
+
 if __name__ == '__main__':
     unittest.main()

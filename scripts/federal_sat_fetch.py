@@ -105,32 +105,35 @@ def fetch_job(slug, start, end, amounts):
         os.close(os.open(RAW / f'{slug}.lock', os.O_CREAT | os.O_EXCL))
     except FileExistsError:
         return None
-    filters = {'award_type_codes': ['A', 'B', 'C', 'D'], 'time_period': [{'start_date': start, 'end_date': end, 'date_type': 'action_date'}]}
-    if amounts:
-        filters['award_amounts'] = amounts
-    body = {'filters': filters, 'columns': COLUMNS, 'file_format': 'csv', 'limit': 500000}
-    for attempt in range(3):
-        resp = json.loads(http(API, body))
-        (RAW / f'{slug}.request.json').write_text(json.dumps(dict(request=body, response=resp), indent=1))
-        while True:
-            time.sleep(15)
-            st = json.loads(http(resp['status_url']))
-            if st.get('status') == 'finished':
-                break
-            if st.get('status') == 'failed':
-                break
-        (RAW / f'{slug}.status.json').write_text(json.dumps(st, indent=1))
-        if st.get('status') != 'finished':
-            time.sleep(60 * (attempt + 1))
-            continue
-        if st.get('total_rows') and st['total_rows'] >= 500000:
-            raise RuntimeError(f'{slug}: {st["total_rows"]} rows reached the download limit; split the period')
-        tmp = out.with_suffix('.part')
-        tmp.write_bytes(http(resp['file_url']))
-        tmp.rename(out)
-        (RAW / f'{slug}.lock').unlink()
-        return out
-    raise RuntimeError(f'{slug}: download job failed three times')
+    lock = RAW / f'{slug}.lock'
+    try:   # release the lock on failure too, so a later run retries this job
+        filters = {'award_type_codes': ['A', 'B', 'C', 'D'], 'time_period': [{'start_date': start, 'end_date': end, 'date_type': 'action_date'}]}
+        if amounts:
+            filters['award_amounts'] = amounts
+        body = {'filters': filters, 'columns': COLUMNS, 'file_format': 'csv', 'limit': 500000}
+        for attempt in range(3):
+            resp = json.loads(http(API, body))
+            (RAW / f'{slug}.request.json').write_text(json.dumps(dict(request=body, response=resp), indent=1))
+            while True:
+                time.sleep(15)
+                st = json.loads(http(resp['status_url']))
+                if st.get('status') == 'finished':
+                    break
+                if st.get('status') == 'failed':
+                    break
+            (RAW / f'{slug}.status.json').write_text(json.dumps(st, indent=1))
+            if st.get('status') != 'finished':
+                time.sleep(60 * (attempt + 1))
+                continue
+            if st.get('total_rows') and st['total_rows'] >= 500000:
+                raise RuntimeError(f'{slug}: {st["total_rows"]} rows reached the download limit; split the period')
+            tmp = out.with_suffix('.part')
+            tmp.write_bytes(http(resp['file_url']))
+            tmp.rename(out)
+            return out
+        raise RuntimeError(f'{slug}: download job failed three times')
+    finally:
+        lock.unlink(missing_ok=True)
 
 
 def sha256(p):
