@@ -177,7 +177,7 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 
 ## T Coronae Borealis plate reproduction (22 Dec 2026)
 
-- New page `tcrb-dip.html`: DASCH automated magnitudes show T CrB 0.81 ± 0.08 mag fainter from March 1945 to the eruption than in December 1942–November 1944; four comparison stars on the same plates change by at most 0.03. A reproduction of Schaefer (2023), who gives about 1.0 mag (10.7 to 11.7) from hand measurements of the same plates; the automated levels run 0.17–0.3 mag brighter than his and the reason was not examined.
+- New page `tcrb-dip.html`: DASCH automated magnitudes show T CrB 0.81 ± 0.08 mag fainter on 11 plates from 12 March to 5 August 1945 than on 27 plates from 8 March 1943 to 16 July 1944 (the windows are wider, but sparse bins are not averaged); four comparison stars on the same plates change by at most 0.03. A reproduction of Schaefer (2023), who gives about 1.0 mag (10.7 to 11.7) from hand measurements of the same plates; the automated levels run 0.17–0.3 mag brighter than his and the reason was not examined.
 - The comparison-star rule was amended before any lightcurve was downloaded: DASCH's `v_flag` is set on almost every catalogue star, so requiring it clear left none. Only four stars meet the amended rule within 40 arcmin, and they are bluer (B−V 0.81–0.97) than T CrB (1.32).
 - The six-month dip reading (Pei and others 2026) has only 4 usable plates, 3 in one bin, so the pre-set rule gives no test; its 3-plate fade is 0.79 mag. The last bin before the eruption has one plate.
 - Most 1940s plates of this field are meteor-camera plates and are rejected; including them gives 0.77 mag. Plate images were not inspected.

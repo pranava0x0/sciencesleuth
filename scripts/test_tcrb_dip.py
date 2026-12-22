@@ -124,6 +124,19 @@ class SavedData(unittest.TestCase):
         self.assertNotIn('AAVSO International Database', self.html)
         self.assertNotIn('Co-Authored', self.html)
 
+    def test_page_dates_are_those_of_the_plates_averaged(self):
+        ev = td.load_evidence()
+        pts = list(td.accepted(ev['stars'][0]).values())
+        for name in ('baseline', 'dip'):
+            lo, hi = td.window_bounds(name)
+            inside = [jd for jd, _ in pts if lo <= jd < hi]
+            used = [jd for jd in inside if sum(td.bin_of(x) == td.bin_of(jd) for x in inside) >= td.MIN_PER_BIN]
+            m = self.d['main'][name]
+            self.assertEqual(len(used), m['plates'])
+            self.assertEqual((td.jd_date(min(used)).isoformat(), td.jd_date(max(used)).isoformat()), (m['first_plate'], m['last_plate']))
+            self.assertIn('from %s to %s' % (td.long_date(m['first_plate']), td.long_date(m['last_plate'])), self.html)
+        self.assertEqual(self.d['main']['dip']['last_plate'], '1945-08-05')
+
     def test_rebuild_is_stable(self):
         files = [ROOT / 'docs/data/tcrb-dip.json', ROOT / 'docs/tcrb-dip.html', ROOT / 'docs/assets/tcrb-dip.svg', ROOT / 'docs/assets/tcrb-dip-mobile.svg']
         before = [p.read_bytes() for p in files]

@@ -5,6 +5,7 @@
    "bin": 18,
    "comparison_change_median": 0.000645,
    "end": "1940-07-01",
+   "first_plate": "1940-04-02",
    "mean": 10.193952,
    "mid_jd": 2429754.99045,
    "plates": 13,
@@ -15,6 +16,7 @@
    "bin": 17,
    "comparison_change_median": 0.05839,
    "end": "1940-10-23",
+   "first_plate": "1940-07-03",
    "mean": 10.314536,
    "mid_jd": 2429868.77475,
    "plates": 4,
@@ -25,6 +27,7 @@
    "bin": 16,
    "comparison_change_median": -0.081817,
    "end": "1941-02-13",
+   "first_plate": "1940-12-09",
    "mean": 10.255084,
    "mid_jd": 2429982.55905,
    "plates": 2,
@@ -35,6 +38,7 @@
    "bin": 15,
    "comparison_change_median": 0.050811,
    "end": "1941-06-07",
+   "first_plate": "1941-03-05",
    "mean": 10.165499,
    "mid_jd": 2430096.34335,
    "plates": 8,
@@ -45,6 +49,7 @@
    "bin": 14,
    "comparison_change_median": -0.010544,
    "end": "1941-09-29",
+   "first_plate": "1941-06-11",
    "mean": 10.387469,
    "mid_jd": 2430210.12765,
    "plates": 4,
@@ -55,6 +60,7 @@
    "bin": 13,
    "comparison_change_median": -0.065956,
    "end": "1942-01-21",
+   "first_plate": "1942-01-19",
    "mean": 10.161957,
    "mid_jd": 2430323.91195,
    "plates": 1,
@@ -65,6 +71,7 @@
    "bin": 12,
    "comparison_change_median": 0.054736,
    "end": "1942-05-15",
+   "first_plate": "1942-02-15",
    "mean": 10.546842,
    "mid_jd": 2430437.69625,
    "plates": 6,
@@ -75,6 +82,7 @@
    "bin": 11,
    "comparison_change_median": 0.084721,
    "end": "1942-09-05",
+   "first_plate": "1942-06-19",
    "mean": 10.542921,
    "mid_jd": 2430551.48055,
    "plates": 5,
@@ -91,6 +99,7 @@
    "bin": 9,
    "comparison_change_median": -0.060449,
    "end": "1943-04-21",
+   "first_plate": "1943-03-08",
    "mean": 10.443502,
    "mid_jd": 2430779.04915,
    "plates": 3,
@@ -101,6 +110,7 @@
    "bin": 8,
    "comparison_change_median": -0.039347,
    "end": "1943-08-13",
+   "first_plate": "1943-04-25",
    "mean": 10.431759,
    "mid_jd": 2430892.83345,
    "plates": 7,
@@ -117,6 +127,7 @@
    "bin": 6,
    "comparison_change_median": 0.008769,
    "end": "1944-03-27",
+   "first_plate": "1944-01-22",
    "mean": 10.529747,
    "mid_jd": 2431120.40205,
    "plates": 4,
@@ -127,6 +138,7 @@
    "bin": 5,
    "comparison_change_median": 0.022923,
    "end": "1944-07-19",
+   "first_plate": "1944-04-30",
    "mean": 10.71795,
    "mid_jd": 2431234.18635,
    "plates": 13,
@@ -137,6 +149,7 @@
    "bin": 4,
    "comparison_change_median": -0.09512,
    "end": "1944-11-10",
+   "first_plate": "1944-07-20",
    "mean": 10.558659,
    "mid_jd": 2431347.97065,
    "plates": 2,
@@ -147,6 +160,7 @@
    "bin": 3,
    "comparison_change_median": -0.170631,
    "end": "1945-03-04",
+   "first_plate": "1945-02-28",
    "mean": 10.790915,
    "mid_jd": 2431461.75495,
    "plates": 1,
@@ -157,6 +171,7 @@
    "bin": 2,
    "comparison_change_median": -0.00333,
    "end": "1945-06-25",
+   "first_plate": "1945-03-12",
    "mean": 11.36266,
    "mid_jd": 2431575.53925,
    "plates": 8,
@@ -167,6 +182,7 @@
    "bin": 1,
    "comparison_change_median": -0.028458,
    "end": "1945-10-17",
+   "first_plate": "1945-07-13",
    "mean": 11.323452,
    "mid_jd": 2431689.32355,
    "plates": 3,
@@ -177,6 +193,7 @@
    "bin": 0,
    "comparison_change_median": -0.127073,
    "end": "1946-02-07",
+   "first_plate": "1946-01-14",
    "mean": 11.403399,
    "mid_jd": 2431802.60785,
    "plates": 1,
@@ -236,6 +253,8 @@
     7,
     3
    ],
+   "first_plate": "1943-03-08",
+   "last_plate": "1944-07-16",
    "level": 10.53074,
    "plates": 27,
    "plates_in_window": 29
@@ -299,6 +318,8 @@
     3,
     8
    ],
+   "first_plate": "1945-03-12",
+   "last_plate": "1945-08-05",
    "level": 11.343056,
    "plates": 11,
    "plates_in_window": 12
@@ -369,6 +390,8 @@
      8,
      4
     ],
+    "first_plate": "1940-07-03",
+    "last_plate": "1942-05-05",
     "level": 10.353586,
     "plates": 22,
     "plates_in_window": 25
@@ -432,6 +455,8 @@
      3,
      8
     ],
+    "first_plate": "1945-03-12",
+    "last_plate": "1945-08-05",
     "level": 11.343056,
     "plates": 11,
     "plates_in_window": 12
@@ -455,6 +480,8 @@
      7,
      3
     ],
+    "first_plate": "1943-03-08",
+    "last_plate": "1944-07-16",
     "level": 10.53074,
     "plates": 27,
     "plates_in_window": 29
@@ -518,6 +545,8 @@
      3,
      8
     ],
+    "first_plate": "1945-03-12",
+    "last_plate": "1945-08-05",
     "level": 11.343056,
     "plates": 11,
     "plates_in_window": 12
@@ -542,6 +571,8 @@
      26,
      10
     ],
+    "first_plate": "1943-03-08",
+    "last_plate": "1944-08-09",
     "level": 10.55051,
     "plates": 80,
     "plates_in_window": 81
@@ -605,6 +636,8 @@
      9,
      14
     ],
+    "first_plate": "1945-03-12",
+    "last_plate": "1945-08-05",
     "level": 11.32242,
     "plates": 23,
     "plates_in_window": 25
@@ -628,6 +661,8 @@
      7,
      3
     ],
+    "first_plate": "1943-03-08",
+    "last_plate": "1944-07-16",
     "level": 10.53074,
     "plates": 27,
     "plates_in_window": 29
@@ -690,6 +725,8 @@
     "counts": [
      3
     ],
+    "first_plate": "1945-07-13",
+    "last_plate": "1945-08-05",
     "level": 11.323452,
     "plates": 3,
     "plates_in_window": 4
