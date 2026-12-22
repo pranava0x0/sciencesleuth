@@ -352,7 +352,9 @@ def part_wa(raw, out):
 def part_va(raw, out):
     import sqlite3
     db = sqlite3.connect(raw / 'va-check.db')
-    if not db.execute("select 1 from sqlite_master where name='r'").fetchone():
+    # user_version is set only after every year is in, so an interrupted import is rebuilt, not reused
+    if db.execute('pragma user_version').fetchone()[0] != 1:
+        db.execute('drop table if exists r')
         db.execute('create table r(o,l,st,d,t real,e,en,v,tt,c)')
         for y in range(2022, 2026):
             with (raw / f'va{y}.csv').open(newline='', encoding='utf-8-sig') as f:
@@ -367,8 +369,9 @@ def part_va(raw, out):
                         v[4] = num(v[4])
                         yield v
                 db.executemany('insert into r values(?,?,?,?,?,?,?,?,?,?)', rec())
-            db.commit()
             print('va', y, flush=True)
+        db.execute('pragma user_version = 1')
+        db.commit()
     # one copy of each line (latest file wins), then lines summed to order versions
     lines = {}
     orders = collections.defaultdict(lambda: [0.0, '9999', '', '', '', '', ''])
