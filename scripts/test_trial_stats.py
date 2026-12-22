@@ -34,6 +34,17 @@ def main():
     # A real, large odds ratio is not mistaken for a percentage scale.
     a = rec(pValue='<0.001', paramType='Odds Ratio (OR)', paramValue='77.76', ciLowerLimit='47.49', ciUpperLimit='127.33')
     assert t.classify(a)[0] == 'agree'
+    # Under a sponsor-typed label the same numbers could be a percentage; with no sign of that the record is left out.
+    typed = rec(pValue='<0.001', paramType='Hazard Ratio', paramValue='77.76', ciLowerLimit='47.49', ciUpperLimit='127.33')
+    assert t.classify(typed)[0] is None
+    pc = rec(pValue='0.50', paramType='Ratio of geometric means', estimateComment='Ratio expressed as a percentage', paramValue='98.1', ciPctValue='90', ciLowerLimit='93.5', ciUpperLimit='102.8')
+    assert t.classify(pc)[0] == 'agree'
+    # Negative p-values are impossible; unpaired t-tests are not paired ones.
+    assert t.impossible(rec(pValue='-0.05')) == ['p_below_zero'] and t.classify(rec(pValue='-0.05', paramValue='1', ciLowerLimit='0', ciUpperLimit='2'))[0] is None
+    assert t.welch(dict(oparam='MEAN', odisp='Standard Deviation', statisticalMethod='Unpaired t-test',
+                        meas=[dict(v='10', sd='2', n='50'), dict(v='11', sd='2', n='50')])) is not None
+    assert t.welch(dict(oparam='MEAN', odisp='Standard Deviation', statisticalMethod='Paired t-test',
+                        meas=[dict(v='10', sd='2', n='50'), dict(v='11', sd='2', n='50')])) is None
     # Interval that just includes zero with p = 0.04 is a mild disagreement only.
     a = rec(pValue='0.04', paramValue='1.0', ciLowerLimit='-0.05', ciUpperLimit='2.05')
     assert t.classify(a)[0] == 'side_mismatch'

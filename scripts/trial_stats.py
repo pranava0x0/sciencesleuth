@@ -61,7 +61,7 @@ def num(x):
     return v if math.isfinite(v) else None
 
 
-P_RE = re.compile(r'^\s*(p\s*)?([<>=≤≥]{0,2})\s*([0-9]*\.?[0-9]+(?:[eE][-+]?[0-9]+)?)\s*$', re.I)
+P_RE = re.compile(r'^\s*(p\s*)?([<>=≤≥]{0,2})\s*([-−]?[0-9]*\.?[0-9]+(?:[eE][-+]?[0-9]+)?)\s*$', re.I)
 
 
 def parse_p(x):
@@ -73,7 +73,7 @@ def parse_p(x):
         return None
     comp = m.group(2) or '='
     comp = '<' if comp[0] in '<≤' else '>' if comp[0] in '>≥' else '='
-    return comp, float(m.group(3))
+    return comp, float(m.group(3).replace('−', '-'))
 
 
 def two_sided_p(z):
@@ -152,8 +152,11 @@ def implied(a):
     if fam == 'ratio':
         if lo <= 0:
             return None
-        # A few records post ratios as percentages (100 = no difference).
+        # Some sponsor-typed ratios are posted as percentages (100 = no difference). The numbers alone cannot
+        # tell a percentage near 100 from a genuinely large ratio, so the record has to say so.
         if not standard(a) and lo > 40 and hi < 250 and (est is None or est > 40):
+            if not re.search(r'%|percent', text_of(a) + ' ' + str(a.get('unit') or '')):
+                return None
             null = 100.0
         else:
             null = 1.0
@@ -185,7 +188,7 @@ def impossible(a):
     p = parse_p(a.get('pValue'))
     if p and p[1] > 1:
         out.append('p_above_one')
-    elif p and p[1] == 0 and p[0] == '<':
+    elif p and (p[1] < 0 or (p[1] == 0 and p[0] == '<')):
         out.append('p_below_zero')
     if lo is not None and hi is not None:
         if lo > hi:
@@ -223,7 +226,7 @@ def classify(a):
     """Return (flag or None, details) for the p-value versus interval comparison."""
     p = parse_p(a.get('pValue'))
     imp = implied(a)
-    if not p or not imp or p[1] > 1:
+    if not p or not imp or not 0 <= p[1] <= 1:
         return None, imp
     comp, pv = p
     if imp['excludes'] and imp['p_hi'] < FAR_P and comp != '<' and pv >= LARGE_P:
@@ -338,7 +341,7 @@ def welch(a):
     if len(ms) != 2 or str(a.get('oparam')).upper() != 'MEAN' or str(a.get('odisp')).upper().replace(' ', '_') != 'STANDARD_DEVIATION':
         return None
     method = str(a.get('statisticalMethod', '')).lower()
-    if 't-test' not in method or 'paired' in method:
+    if 't-test' not in method or re.search(r'(?<!un)paired', method):
         return None
     vals = [(num(m.get('v')), num(m.get('sd')), num(m.get('n'))) for m in ms]
     if any(v is None or s is None or n is None or n < 2 or s <= 0 for v, s, n in vals):
@@ -443,7 +446,7 @@ def main():
 
         w = welch(a)
         pp = parse_p(a.get('pValue'))
-        if w and pp and pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')):
+        if w and pp and 0 <= pp[1] <= 1 and clean_scope(a) and '1 sided' not in str(a.get('statisticalMethod')):
             comp, pv = pp
             t_counts['recomputed'] += 1
             lo, hi = min(w['welch'], w['pooled']), max(w['welch'], w['pooled'])
