@@ -73,7 +73,8 @@ def build():
     near = ', '.join(f'{ag(a)} {n}' for a, n in aw['near_limit']['by_agency'])
     kinds = oc['kinds']
     order_rows = [[e(o['po']), ag(o['agency']), money(o['amount']), e(kinds.get(o['kind'], o['kind'])), e(o['note']),
-                   ', '.join(f'<a href="https://lims.dccouncil.gov/Legislation/{e(x[0])}">{e(x[0])}</a>' for x in o['records']) or 'None']
+                   ', '.join(f'<a href="https://lims.dccouncil.gov/Legislation/{e(x[0])}">{e(x[0])}</a>'
+                             + (' (for a different contract)' if x[2].startswith('Different contract') else '') for x in o['records']) or 'None']
                   for o in oc['orders']]
     lc = oc['line_comparison']
     cnt = oc['counts']
