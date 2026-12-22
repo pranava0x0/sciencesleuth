@@ -5,6 +5,7 @@ import hashlib,json,re,subprocess,urllib.request,datetime
 BASE=Path('source-audit/document-first');BASE.mkdir(parents=True,exist_ok=True)
 SOURCES=[
 ('cab-search','https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx'),
+('cab-form-script','https://app.cab.dc.gov/CabAsp/scripts/YCLib.js'),
 ('dgs-attachments','https://dccouncil.gov/wp-content/uploads/2026/02/attachments-1.pdf'),
 ('eom-attachments','https://dccouncil.gov/wp-content/uploads/2026/03/EOM-Combined-Attachments-1.pdf'),
 ('boe-attachments','https://dccouncil.gov/wp-content/uploads/2026/03/BOE-Attachments-for-POH-responses.pdf')]
@@ -35,7 +36,7 @@ def main():
                 subprocess.run(['pdftotext','-layout',str(p),str(out)],check=True,timeout=120)
                 pages=out.read_text(errors='replace').split('\f')
                 info=subprocess.check_output(['pdfinfo',str(p)],text=True,timeout=30)
-                record['pages']=int(re.search(r'^Pages:\\s+(\\d+)',info,re.M)[1])
+                record['pages']=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1])
                 embedded=subprocess.run(['pdfdetach','-list',str(p)],text=True,capture_output=True,timeout=30)
                 record['embedded_files']=embedded.stdout
                 print('DOCUMENT_CONTENTS '+json.dumps(dict(name=name,embedded_files=embedded.stdout,first_pages=[x[:1600] for x in pages[:5]],thin_pages=sum(len(x.strip())<80 for x in pages[:record['pages']]))))
@@ -53,4 +54,5 @@ def main():
         records.append(record)
         (BASE/'manifest.json').write_text(json.dumps(records,indent=2)+'\n')
     print('DOCUMENT_SUMMARY '+json.dumps([{k:v for k,v in r.items() if k!='candidate_pages'} for r in records]))
+    if any('error' in r for r in records):raise SystemExit('Capture or extraction incomplete; see saved manifest')
 if __name__=='__main__':main()
