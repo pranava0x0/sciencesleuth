@@ -77,6 +77,12 @@ def main():
     assert t.arm_size_test(dict(meas=[dict(v='1', sd='0.16', n='194'), dict(v='2', sd='0.22', n='92')])) == 'se'
     assert t.arm_size_test(dict(meas=[dict(v='1', sd='2.1', n='194'), dict(v='2', sd='2.0', n='92')])) == 'sd'
     assert t.arm_size_test(dict(meas=arms)) is None
+    # A positive ratio with a negative limit can be an interval computed without logs; it is counted apart.
+    assert t.impossible(rec(paramType='Odds Ratio (OR)', paramValue='20.1', ciLowerLimit='-0.5', ciUpperLimit='40.7')) == ['negative_limit_registry_label']
+    # A one-sample or within-group t-test is not a comparison of the two arms and is not recomputed.
+    arms = dict(oparam='MEAN', odisp='Standard Deviation', meas=[dict(v='5', sd='2', n='30'), dict(v='5.2', sd='2', n='30')])
+    assert t.welch(dict(arms, statisticalMethod='t-test, 2 sided')) is not None
+    assert t.welch(dict(arms, statisticalMethod='One-sample t-test (within group)')) is None
     # A 90% interval is compared with 0.10, not 0.05.
     a90 = rec(pValue='0.0801', paramValue='1.75', ciPctValue='90', ciLowerLimit='0.105', ciUpperLimit='3.395')
     assert t.classify(a90)[0] == 'agree'

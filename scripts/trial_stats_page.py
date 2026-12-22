@@ -67,6 +67,7 @@ def main():
     unexplained = reasons.get('unexplained', {'analyses': 0, 'trials': 0})
     explained = gross['flagged'] - unexplained['analyses']
     neg = imp['negative_ratio_registry_label']
+    lim = imp['negative_limit_registry_label']['analyses'] + imp['negative_limit_typed_label']['analyses']
     stamp = d['source'].get('api_version', {}).get('dataTimestamp', '')[:10]
     reason_rows = ''.join(f"<tr><td>{E(r[0].upper() + r[1:])}</td><td>{n(v['analyses'])}</td><td>{n(v['trials'])}</td></tr>"
                           for r, v in reasons.items())
@@ -101,7 +102,7 @@ def main():
 <p>Reading the gross cases shows most are not contradictory statistics. {n(explained)} of the {n(gross['flagged'])} have an ordinary explanation the record itself reveals, most often a ratio posted under a label that says difference. The remaining {n(unexplained['analyses'])} come from {unexplained['trials']} trials, and one trial accounts for more than half of them. Some of those are one-sided p-values not described as such, and some have the estimate typed into the p-value field.</p>
 <div class="tw"><table><thead><tr><th>Likely reason for a gross disagreement</th><th>Posted comparisons</th><th>Trials</th></tr></thead><tbody>{reason_rows}</tbody></table></div>
 <h3>Values that cannot be what the label says</h3>
-<p>An odds ratio, risk ratio or hazard ratio cannot be negative. {n(neg['analyses'])} posted results in {neg['trials']} trials carry one of those three registry labels with a negative estimate or interval limit; they are differences filed under the wrong type. Another {n(imp['negative_ratio_typed_label']['analyses'])} in {imp['negative_ratio_typed_label']['trials']} trials do the same under a ratio label the sponsor typed. {n(imp['p_above_one']['analyses'])} posted p-values in {imp['p_above_one']['trials']} trials are greater than 1; most come from one trial that entered Bayesian probabilities as percentages.</p>
+<p>An odds ratio, risk ratio or hazard ratio cannot be negative. {n(neg['analyses'])} posted results in {neg['trials']} trials carry one of those three registry labels with a negative estimate, which fits a difference filed under the wrong type. Another {n(imp['negative_ratio_typed_label']['analyses'])} in {imp['negative_ratio_typed_label']['trials']} trials do the same under a ratio label the sponsor typed. A further {n(lim)} results have a positive estimate and a negative interval limit. We do not count those as mislabelled: an interval worked out directly on the ratio, without taking logarithms, can run below zero. {n(imp['p_above_one']['analyses'])} posted p-values in {imp['p_above_one']['trials']} trials are greater than 1; most come from one trial that entered Bayesian probabilities as percentages.</p>
 <div class="tw"><table><thead><tr><th>Trial</th><th>Outcome</th><th>Posted type</th><th>Posted estimate (interval)</th></tr></thead><tbody>{neg_rows}</tbody></table></div>
 <h3 id="prior">Who found this first, and what this page adds</h3>
 <p>Researchers increasingly read the registry by program rather than by eye, to build meta-analyses and to train and test software. A program takes the label at its word.</p>
