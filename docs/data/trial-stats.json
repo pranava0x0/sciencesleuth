@@ -40,8 +40,7 @@
   "ratio_with_limits_registry_label": 30588,
   "ratio_with_limits_typed_label": 20032,
   "side_mismatch": 1521,
-  "spread_sd_posted_as_se": 41,
-  "spread_se_posted_as_sd": 220,
+  "spread_se_posted_as_sd": 217,
   "t_test_fits_standard_error": 8,
   "t_test_p_large_arms_far": 16,
   "t_test_p_small_arms_near": 10,
@@ -130,42 +129,28 @@
  },
  "spread_label_check": {
   "standard error": {
-   "outcomes_checked": 15260,
-   "trials": 2016,
-   "fits label": 15093,
-   "fits neither": 126,
+   "outcomes_checked": 105,
+   "trials": 25,
+   "set aside: averages may be correlated": 15173,
    "set aside: possible cluster design": 301,
-   "set aside: difference on another scale": 18,
-   "fits standard deviation instead": 41,
+   "fits label": 104,
+   "set aside as possibly correlated with a mismatch": 41,
+   "fits neither": 1,
    "set aside with a mismatch": 4
   },
   "standard deviation": {
-   "outcomes_checked": 5678,
+   "outcomes_checked": 5675,
    "trials": 1076,
    "set aside: possible cluster design": 154,
    "fits label": 5300,
    "set aside with a mismatch": 12,
-   "fits standard error instead": 220,
+   "fits standard error instead": 217,
    "fits neither": 158,
-   "set aside: difference on another scale": 50,
-   "set aside on another scale with a mismatch": 9
+   "set aside: difference on another scale": 53,
+   "set aside on another scale with a mismatch": 12
   }
  },
  "spread_unequal_arm_test": {
-  "standard error": {
-   "fits label": {
-    "se": 2610,
-    "sd": 174
-   },
-   "fits neither": {
-    "sd": 21,
-    "se": 9
-   },
-   "fits standard deviation instead": {
-    "sd": 1,
-    "se": 1
-   }
-  },
   "standard deviation": {
    "fits label": {
     "sd": 554,
@@ -179,56 +164,14 @@
     "se": 3,
     "sd": 11
    }
+  },
+  "standard error": {
+   "fits label": {
+    "se": 2
+   }
   }
  },
  "spread_ratio_histogram": {
-  "standard error": {
-   "-2.0": 0,
-   "-1.9": 0,
-   "-1.8": 0,
-   "-1.7": 1,
-   "-1.6": 0,
-   "-1.5": 0,
-   "-1.4": 2,
-   "-1.3": 1,
-   "-1.2": 14,
-   "-1.1": 8,
-   "-1.0": 3,
-   "-0.9": 11,
-   "-0.8": 11,
-   "-0.7": 3,
-   "-0.6": 8,
-   "-0.5": 14,
-   "-0.4": 58,
-   "-0.3": 260,
-   "-0.2": 823,
-   "-0.1": 7632,
-   "0.0": 6287,
-   "0.1": 86,
-   "0.2": 5,
-   "0.3": 6,
-   "0.4": 2,
-   "0.5": 0,
-   "0.6": 2,
-   "0.7": 1,
-   "0.8": 3,
-   "0.9": 7,
-   "1.0": 4,
-   "1.1": 0,
-   "1.2": 0,
-   "1.3": 0,
-   "1.4": 0,
-   "1.5": 0,
-   "1.6": 0,
-   "1.7": 0,
-   "1.8": 0,
-   "1.9": 7,
-   "2.0": 0,
-   "2.1": 1,
-   "2.2": 0,
-   "2.3": 0,
-   "2.4": 0
-  },
   "standard deviation": {
    "-2.0": 16,
    "-1.9": 3,
@@ -259,8 +202,8 @@
    "0.6": 5,
    "0.7": 13,
    "0.8": 59,
-   "0.9": 60,
-   "1.0": 46,
+   "0.9": 59,
+   "1.0": 44,
    "1.1": 25,
    "1.2": 18,
    "1.3": 2,
@@ -275,11 +218,58 @@
    "2.2": 0,
    "2.3": 1,
    "2.4": 1
+  },
+  "standard error": {
+   "-2.0": 0,
+   "-1.9": 0,
+   "-1.8": 0,
+   "-1.7": 0,
+   "-1.6": 0,
+   "-1.5": 0,
+   "-1.4": 0,
+   "-1.3": 0,
+   "-1.2": 0,
+   "-1.1": 0,
+   "-1.0": 0,
+   "-0.9": 0,
+   "-0.8": 0,
+   "-0.7": 0,
+   "-0.6": 1,
+   "-0.5": 0,
+   "-0.4": 0,
+   "-0.3": 1,
+   "-0.2": 5,
+   "-0.1": 35,
+   "0.0": 61,
+   "0.1": 2,
+   "0.2": 0,
+   "0.3": 0,
+   "0.4": 0,
+   "0.5": 0,
+   "0.6": 0,
+   "0.7": 0,
+   "0.8": 0,
+   "0.9": 0,
+   "1.0": 0,
+   "1.1": 0,
+   "1.2": 0,
+   "1.3": 0,
+   "1.4": 0,
+   "1.5": 0,
+   "1.6": 0,
+   "1.7": 0,
+   "1.8": 0,
+   "1.9": 0,
+   "2.0": 0,
+   "2.1": 0,
+   "2.2": 0,
+   "2.3": 0,
+   "2.4": 0
   }
  },
  "spread_flag_trials": {
-  "spread_se_posted_as_sd": 73,
-  "spread_sd_posted_as_se": 19
+  "spread_se_posted_as_sd": 72,
+  "spread_sd_posted_as_se": 0
  },
  "t_test_recomputed": {
   "recomputed": 3542,
@@ -777,5 +767,5 @@
    }
   ]
  },
- "flagged_records": 1357
+ "flagged_records": 1313
 }

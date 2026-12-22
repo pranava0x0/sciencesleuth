@@ -9,20 +9,20 @@
       "near_10000": 497,
       "exactly_10000": 341,
       "minimum_date": "2022-01-01",
-      "maximum_date": "2022-12-31",
-      "sha256": "15897760904c8a6054e73365f5c0b07bee4d47a6591dd92650c5ee08cfd22a3f"
+      "maximum_date": "2022-12-30",
+      "sha256": "e3aebc59f395f19b3d21ad6e0d4e837dfadb51147ae40f1fdc984e495418aa95"
     },
     {
       "year": 2023,
-      "raw_rows": 21623,
+      "raw_rows": 21622,
       "rows_without_po": 0,
-      "orders": 19413,
-      "positive_orders": 18841,
+      "orders": 19412,
+      "positive_orders": 18840,
       "near_10000": 577,
       "exactly_10000": 347,
       "minimum_date": "2023-01-01",
       "maximum_date": "2023-12-29",
-      "sha256": "b923794bfc4b7da6eb12010e052fdbe88a9b0f0348520ebb39a0ac3321883c4a"
+      "sha256": "6e4293f7993fcd29ce7c82f14532145dcf4e2c3dd990f35747947b38332d2f2d"
     },
     {
       "year": 2024,
@@ -34,19 +34,19 @@
       "exactly_10000": 269,
       "minimum_date": "2024-01-02",
       "maximum_date": "2024-12-31",
-      "sha256": "248b93626e99d414a6e3b9f757c0d05fdfd848077706b5cb233982fab10fb86b"
+      "sha256": "0afeb0e27992d0fcb3504d5e9f2dd111f8b8aaee9f944204d179d3b9e2c79241"
     },
     {
       "year": 2025,
-      "raw_rows": 15862,
+      "raw_rows": 15861,
       "rows_without_po": 9,
-      "orders": 14921,
-      "positive_orders": 14419,
+      "orders": 14920,
+      "positive_orders": 14418,
       "near_10000": 383,
       "exactly_10000": 215,
       "minimum_date": "2025-01-01",
       "maximum_date": "2025-12-31",
-      "sha256": "ae3677be4d95773d6accf14799485893c4a994952f3190938a4d26fcac96e0fa"
+      "sha256": "f877ebd7af2e3fe5c25824cf1ef48004548649079cee59a3544a4a78b1372c52"
     }
   ],
   "groups": [
@@ -1128,47 +1128,6 @@
       "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
     },
     {
-      "id": "g-bda8dde37d",
-      "year": 2022,
-      "date": "2022-06-09",
-      "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
-      "agency": "GA0",
-      "agency_name": "District of Columbia Public Schools",
-      "count": 3,
-      "total": "29985.75",
-      "reason": "Repeated amounts near $10,000",
-      "review_group": "Amount pattern",
-      "missing_contract_fields": 1,
-      "shared_requester": false,
-      "orders": [
-        {
-          "po": "PO665427",
-          "amount": 9997.14,
-          "title": "Garrison ES ESSER II School Supplies",
-          "requisition": "RK211597",
-          "contract": "C12714-V2",
-          "status": "Received"
-        },
-        {
-          "po": "PO665428",
-          "amount": 9990.75,
-          "title": "OSIS_FY22_FYTP_ARP837_Uniform Khaki Pants & Navy Shirts _Promote Equity",
-          "requisition": "RK209463",
-          "contract": "N/A",
-          "status": "Receiving"
-        },
-        {
-          "po": "PO665493",
-          "amount": 9997.86,
-          "title": "2029_Cluster 8_ESSER II_ Cardozo_ US Office Solutions-20",
-          "requisition": "RK208015",
-          "contract": "C16856-V3",
-          "status": "Received"
-        }
-      ],
-      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
-    },
-    {
       "id": "g-0bb7d0dc9c",
       "year": 2023,
       "date": "2023-08-28",
@@ -1415,9 +1374,50 @@
       "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
     },
     {
+      "id": "g-8309b46761",
+      "year": 2025,
+      "date": "2025-10-28",
+      "vendor": "SPECTRUM MANAGEMENT, LLC",
+      "agency": "AM0",
+      "agency_name": "Department of General Services",
+      "count": 3,
+      "total": "30000.00",
+      "reason": "Repeated amounts near $10,000",
+      "review_group": "Amount pattern",
+      "missing_contract_fields": 0,
+      "shared_requester": true,
+      "orders": [
+        {
+          "po": "PO732784",
+          "amount": 10000.0,
+          "title": "FY26-FMD_CMC REIMBURSABLE SVCS 10/1/25-9/30/26 @ DUNBAR_OPERATING [DCAM-21-NC-RFQ-0002Q TO15] (Spect",
+          "requisition": "RK316019",
+          "contract": "DCAM-21-NC-RFQ-0002Q TO15",
+          "status": "Receiving"
+        },
+        {
+          "po": "PO732835",
+          "amount": 10000.0,
+          "title": "FY26-FMD_CMC REIMBURSABLE SVCS 10/1/25-9/30/26 @ ROOSEVELT HS_OPERATING [DCAM-21-NC-RFQ-0002Q TO17] ",
+          "requisition": "RK316022",
+          "contract": "DCAM-21-NC-RFQ-0002Q TO17",
+          "status": "Received"
+        },
+        {
+          "po": "PO732840",
+          "amount": 10000.0,
+          "title": "FY26- FMD_CMC REIMURSABLE SVCS 10/1/25-9/30/26 @ COOLIDGE HS_OPERATING [DCAM-21-NC-RFQ-0002Q TO14] (",
+          "requisition": "RK316041",
+          "contract": "DCAM-21-NC-RFQ-0002Q TO14",
+          "status": "Receiving"
+        }
+      ],
+      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
+    },
+    {
       "id": "g-c7a15a98f1",
       "year": 2022,
-      "date": "2022-01-15",
+      "date": "2022-01-14",
       "vendor": "AMERICAN PARKOUR COMPANY",
       "agency": "GA0",
       "agency_name": "District of Columbia Public Schools",
@@ -1516,7 +1516,7 @@
     {
       "id": "g-b7016e3755",
       "year": 2022,
-      "date": "2022-06-09",
+      "date": "2022-06-08",
       "vendor": "HI-TECH SOLUTION  INC.",
       "agency": "GA0",
       "agency_name": "District of Columbia Public Schools",
@@ -1542,6 +1542,39 @@
           "requisition": "RK210728",
           "contract": "C12265-V7",
           "status": "Received"
+        }
+      ],
+      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
+    },
+    {
+      "id": "g-cb6c5349ea",
+      "year": 2022,
+      "date": "2022-06-08",
+      "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
+      "agency": "GA0",
+      "agency_name": "District of Columbia Public Schools",
+      "count": 2,
+      "total": "19987.89",
+      "reason": "Repeated amounts near $10,000",
+      "review_group": "Amount pattern",
+      "missing_contract_fields": 1,
+      "shared_requester": false,
+      "orders": [
+        {
+          "po": "PO665427",
+          "amount": 9997.14,
+          "title": "Garrison ES ESSER II School Supplies",
+          "requisition": "RK211597",
+          "contract": "C12714-V2",
+          "status": "Received"
+        },
+        {
+          "po": "PO665428",
+          "amount": 9990.75,
+          "title": "OSIS_FY22_FYTP_ARP837_Uniform Khaki Pants & Navy Shirts _Promote Equity",
+          "requisition": "RK209463",
+          "contract": "N/A",
+          "status": "Receiving"
         }
       ],
       "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
@@ -1582,7 +1615,7 @@
     {
       "id": "g-ae481353da",
       "year": 2022,
-      "date": "2022-08-23",
+      "date": "2022-08-22",
       "vendor": "METROPOLITAN OFFICE PRODUCTS",
       "agency": "GA0",
       "agency_name": "District of Columbia Public Schools",
@@ -2341,7 +2374,7 @@
     {
       "id": "g-1baf403c14",
       "year": 2023,
-      "date": "2023-08-02",
+      "date": "2023-08-01",
       "vendor": "PRECISION CAPITAL PARTNERS, LLC",
       "agency": "GA0",
       "agency_name": "District of Columbia Public Schools",
@@ -2366,6 +2399,39 @@
           "title": "Cluster5_MauryElem_FY23_ESSER3_NeedBy_6/30/2023_Student Spanish Supplies_Educate the Whole Child",
           "requisition": "RK249831",
           "contract": "C14575-V9",
+          "status": "Received"
+        }
+      ],
+      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
+    },
+    {
+      "id": "g-f9147833ac",
+      "year": 2023,
+      "date": "2023-08-01",
+      "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
+      "agency": "GA0",
+      "agency_name": "District of Columbia Public Schools",
+      "count": 2,
+      "total": "19905.53",
+      "reason": "Repeated amounts near $10,000",
+      "review_group": "Amount pattern",
+      "missing_contract_fields": 0,
+      "shared_requester": false,
+      "orders": [
+        {
+          "po": "PO691307",
+          "amount": 9998.76,
+          "title": "C8_Ballou_FY24 Summer Advance_Office Supplies Funds 7111005/400447/40004_Educational Supplies",
+          "requisition": "RK249712",
+          "contract": "C12714-V2",
+          "status": "Received"
+        },
+        {
+          "po": "PO691441",
+          "amount": 9906.77,
+          "title": "C1_Leckie_FY22_ESSER 3_CLASSROOM SUPPLIES_TWO",
+          "requisition": "RK248183",
+          "contract": "C16856-V4",
           "status": "Received"
         }
       ],
@@ -2636,39 +2702,6 @@
       "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
     },
     {
-      "id": "g-41a2f939e0",
-      "year": 2024,
-      "date": "2024-08-15",
-      "vendor": "SKY LLC DBA/US OFFICE SOLUTIONS",
-      "agency": "GA0",
-      "agency_name": "District of Columbia Public Schools",
-      "count": 2,
-      "total": "19721.77",
-      "reason": "Repeated amounts near $10,000",
-      "review_group": "Amount pattern",
-      "missing_contract_fields": 0,
-      "shared_requester": true,
-      "orders": [
-        {
-          "po": "PO712039",
-          "amount": 9722.85,
-          "title": "Cluster 9_FY22_McKinley Middle School_NonPateo_Startup_Empower Our People",
-          "requisition": "RK278900",
-          "contract": "C16856-V5",
-          "status": "Received"
-        },
-        {
-          "po": "PO712107",
-          "amount": 9998.92,
-          "title": "Cluster 9_FY24_McKinley Tech HS_Local_US Office_Empower Our People",
-          "requisition": "RK282848",
-          "contract": "C19623",
-          "status": "Received"
-        }
-      ],
-      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
-    },
-    {
       "id": "g-8a3c10e4ca",
       "year": 2024,
       "date": "2024-08-28",
@@ -2862,6 +2895,39 @@
           "requisition": "RK286335",
           "contract": "N/A",
           "status": "Received"
+        }
+      ],
+      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
+    },
+    {
+      "id": "g-9a7ac0dc62",
+      "year": 2024,
+      "date": "2024-11-25",
+      "vendor": "SPECTRUM MANAGEMENT, LLC",
+      "agency": "AM0",
+      "agency_name": "Department of General Services",
+      "count": 2,
+      "total": "20000.00",
+      "reason": "Repeated amounts near $10,000",
+      "review_group": "Amount pattern",
+      "missing_contract_fields": 0,
+      "shared_requester": true,
+      "orders": [
+        {
+          "po": "PO718716",
+          "amount": 10000.0,
+          "title": "FY25-FMD_CMC REIMBURSABLE SERVICES 10/1/24-1/19/25 @ ROOSEVELT HS_OPERATING (DCAM-24-NC-EM-0061)",
+          "requisition": "RK291582",
+          "contract": "DCAM-24-NC-EM-0061",
+          "status": "Received"
+        },
+        {
+          "po": "PO718721",
+          "amount": 10000.0,
+          "title": "FY25-FMD_CMC REIMBURSABLE SERVICES 10/1/24-12/15/24 @ COOLIDGE HS_OPERATING [DCAM-24-NC-EM-0059]",
+          "requisition": "RK291587",
+          "contract": "DCAM-24-NC-EM-0059",
+          "status": "Receiving"
         }
       ],
       "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
@@ -3164,39 +3230,6 @@
       "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
     },
     {
-      "id": "g-897dfee710",
-      "year": 2025,
-      "date": "2025-10-28",
-      "vendor": "SPECTRUM MANAGEMENT, LLC",
-      "agency": "AM0",
-      "agency_name": "Department of General Services",
-      "count": 2,
-      "total": "20000.00",
-      "reason": "Repeated amounts near $10,000",
-      "review_group": "Amount pattern",
-      "missing_contract_fields": 0,
-      "shared_requester": true,
-      "orders": [
-        {
-          "po": "PO732784",
-          "amount": 10000.0,
-          "title": "FY26-FMD_CMC REIMBURSABLE SVCS 10/1/25-9/30/26 @ DUNBAR_OPERATING [DCAM-21-NC-RFQ-0002Q TO15] (Spect",
-          "requisition": "RK316019",
-          "contract": "DCAM-21-NC-RFQ-0002Q TO15",
-          "status": "Receiving"
-        },
-        {
-          "po": "PO732835",
-          "amount": 10000.0,
-          "title": "FY26-FMD_CMC REIMBURSABLE SVCS 10/1/25-9/30/26 @ ROOSEVELT HS_OPERATING [DCAM-21-NC-RFQ-0002Q TO17] ",
-          "requisition": "RK316022",
-          "contract": "DCAM-21-NC-RFQ-0002Q TO17",
-          "status": "Received"
-        }
-      ],
-      "limitation": "Contract fields and titles do not establish whether competitive requirements applied. Invoices and ordering authority are needed."
-    },
-    {
       "id": "g-5fae2bfbaa",
       "year": 2023,
       "date": "2023-05-18",
@@ -3379,7 +3412,7 @@
     {
       "id": "g-b916444e75",
       "year": 2022,
-      "date": "2022-06-09",
+      "date": "2022-06-08",
       "vendor": "METROPOLITAN OFFICE PRODUCTS",
       "agency": "GA0",
       "agency_name": "District of Columbia Public Schools",

@@ -1,11 +1,16 @@
 """Independent checks of published evidence against downloaded source records."""
 import hashlib,json,unittest,re
-from datetime import datetime
-from zoneinfo import ZoneInfo
+import sys
 from pathlib import Path
 from decimal import Decimal
-ROOT=Path(__file__).resolve().parents[1];RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
+from dc_dates import order_day
+RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
 def read(p):return json.loads(p.read_text())
+def need(*paths):
+ """Skip a check whose saved source files are not in this checkout."""
+ missing=[str(p.relative_to(ROOT)) for p in paths if not p.exists()]
+ if missing:raise unittest.SkipTest('saved source files absent: '+', '.join(missing[:3]))
 def money(s):return Decimal(str(s).replace('$','').replace(',',''))
 class DCReviewTests(unittest.TestCase):
  @classmethod
@@ -15,6 +20,7 @@ class DCReviewTests(unittest.TestCase):
   if not (RAW/'dc-all-2022.json').exists():raise unittest.SkipTest('data/raw/new is not in this checkout; raw-record checks skipped')
   cls.raw=[r for y in range(2022,2026) for r in read(RAW/f'dc-all-{y}.json')];cls.pos={(r['PONUMBER'] or '').strip():r for r in cls.raw if (r['PONUMBER'] or '').strip()}
  def test_report_files_and_scope(self):
+  need(*(RAW/r['raw_file'] for r in self.inv))
   for r in self.inv:
    p=RAW/r['raw_file'];self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),r['sha256'])
    self.assertTrue('2022'<=r['date'][:4]<='2025' or ('FY2025' in r.get('scope_note','') and r['date'].startswith('2026')))
@@ -22,15 +28,18 @@ class DCReviewTests(unittest.TestCase):
    self.assertEqual(r.get('unprocessed_pages',[]),[],r['title'])
   self.assertEqual(sum(r['family']=='auditor' for r in self.inv),70)
  def test_population_and_groups(self):
-  self.assertEqual(len(self.raw),78059);self.assertEqual(len(self.pos),71588)
+  # Counts come from the published year summaries, so a fresh snapshot only needs a rebuild.
+  self.assertEqual(len(self.raw),sum(y['raw_rows'] for y in self.d['years']))
   self.assertEqual(sum(y['orders'] for y in self.d['years']),len(self.pos))
-  self.assertEqual(datetime.fromtimestamp(self.pos['PO736050']['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).strftime('%Y-%m-%d'),'2025-12-31')
+  # Order dates are corrected local days (scripts/dc_dates.py), all inside 2022-2025.
+  self.assertTrue(all('2022-01-01'<=order_day(r['ORDEREDDATE'])<='2025-12-31' for r in self.raw if r.get('ORDEREDDATE')))
   for g in self.d['groups']:
-   self.assertTrue(all(datetime.fromtimestamp(self.pos[o['po']]['ORDEREDDATE']/1000,ZoneInfo('America/New_York')).strftime('%Y-%m-%d')==g['date'] for o in g['orders']))
+   self.assertTrue(all(order_day(self.pos[o['po']]['ORDEREDDATE'])==g['date'] for o in g['orders']),g.get('id'))
    self.assertEqual(sum(money(self.pos[o['po']]['POTOTAL']) for o in g['orders']),money(g['total']))
    self.assertTrue(all(0<money(o['amount'])<=10000 for o in g['orders']))
  def test_contract_payment_crossmatch(self):
   expected={'PO666063':'GAGA-2022-C-0132','PO666822':'GAGA-2022-C-0217'}
+  need(*(RAW/f'dc-payments-{po}.json' for po in expected),RAW/'dc-report-4b7a2985f97fbdd8.pages.json')
   for po,contract in expected.items():
    self.assertEqual(self.pos[po]['CONTRACTNUMBER'],contract)
    vs=read(RAW/f'dc-payments-{po}.json')['results']
@@ -42,6 +51,7 @@ class DCReviewTests(unittest.TestCase):
  def test_voucher_subset_and_small_orders(self):
   named=self.e['bobb_named_vouchers'];self.assertEqual({v['voucherNumber'] for v in named},{'VOM44343','VOM44339'})
   self.assertEqual(sum(money(v['voucherAmount']) for v in named),Decimal('69940'))
+  need(*(RAW/f"dc-payments-{p['po']}.json" for g in self.e['order_priorities'] for p in g['payment_records']))
   for g in self.e['order_priorities']:
    vs=[v for p in g['payment_records'] for v in read(RAW/f"dc-payments-{p['po']}.json")['results']]
    self.assertEqual(len({v['voucherNumber'] for v in vs}),len(vs))

@@ -1,5 +1,6 @@
 name: Delivery record sources
 on:
+  workflow_dispatch:
   push:
     branches: [codex/one-menu-linked-purchases]
     paths: [scripts/dc_delivery_sources.py, .github/workflows/delivery-records.yml]

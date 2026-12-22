@@ -16,7 +16,7 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 
 ## School purchasing follow-up — 21 December 2026
 
-- Original PDFs, native text and OCR page images/text are preserved separately in a timestamped archive. See [manifest](docs/data/dc-school-source-manifest.json) for hashes, source URLs, failed attempts and archive link. The Actions archive has a 90-day retention setting; download it for permanent retention.
+- Masked copies, public links, directions and original checksums are in [data/evidence/source-documents](data/evidence/source-documents/README.md). See the [manifest](docs/data/dc-school-source-manifest.json) for retrieval times and failed attempts. The extracted text and page images were deleted with the original download; remake them from the PDFs.
 - Laser Art: exact public contract-portal queries for C1652 and C1652-V5 returned zero results. Supplier-name searches returned CW107849 (2023 base and 2024 option), not the agreement effective for the August 2022 orders. This is a missing public document, not proof that no agreement existed. Do not use the later agreement to establish the earlier ordering rules.
 - The 2023 Laser Art agreement is scanned. Poppler rasterization followed by Tesseract produced 33 pages; pages 2–3 were checked against saved images for ordering and ceiling-price provisions.
 - The 2025 DCPS bulk and Dunbar contracts have usable native text and itemized schedules. Invoices and signed receiving reports were not obtained.
@@ -32,12 +32,12 @@ Working inputs and commands: [new investigation methods](docs/NEW-METHODS.md). F
 - CW105702 base documents are available through the contract-detail document IDs. The published agreement's page 3 states a $10m annual ceiling, while the portal's base/first-option metadata lists $950,000. The original and extraction are archived separately. Do not treat a metadata ceiling as an independently verified contract limit.
 - Targeted OST, IdeaCrew and Taoti order histories were fetched across FY2022–2026. Seven OST groups share role code, year, contract and amount across separate Capital/Local labels after current-version selection. Role codes do not establish employee identity.
 - OCFO's published contract inventory labels the staffing arrangement competitive and records Local and Capital funding. Council records show a $40m staffing option and a $13.5m IdeaCrew option. These are reasons to inspect task allocations and staffing records, not infer missing approval or steering from supplier concentration.
-- Unreviewed source-capture artifacts have been withdrawn from public access because documents can contain staff contact details. Curated inputs and worksheets retain hashes, issuing-source URLs and record identifiers.
+- Source captures: [data/evidence/source-documents](data/evidence/source-documents/README.md). The rerun outputs were deleted with the original download; `scripts/run_detectors.py --date 2026-12-21` gives the same 20 summaries. Curated inputs and worksheets retain hashes, query URLs and record identifiers.
 
 ## School delivery follow-up
 - The award page links the executed contract only. Exact voucher/PO searches and the DCPS oversight response did not supply itemized invoices or receipts. This is a bounded unsuccessful search, not proof the records do not exist.
 - Contract pages 8 and 14 specify shipment tracking, intake inspection and the administrator's records. Oversight page 108 identifies the annual device inventory as another cross-check. These records are now named in the draft request.
-- Originals and text extracts are retained privately. The curated scope, issuing-source URLs and hashes are in docs/data/dc-delivery-search.json. No supplier login or private portal data was accessed.
+- Copies and directions: [data/evidence/source-documents](data/evidence/source-documents/README.md). The curated scope and hashes are in docs/data/dc-delivery-search.json. No supplier login or private portal data accessed.
 
 
 ## New hardware and planet searches

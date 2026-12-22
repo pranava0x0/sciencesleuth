@@ -58,7 +58,7 @@ def methods_block():
     out+='<p>For IdeaCrew, the Council records a $13.5 million option for ongoing system support, development and staffing. That is relevant context for repeated Health Benefit Exchange orders. Bid evaluations, task-order allocations and amendments are still needed to assess how the work was awarded. '+a("https://dccouncil.gov/week-8-18-8-22-2025/","Council record, CA26-357")+'.</p></details>'
     out+='<details><summary>What the wider run can and cannot establish</summary>'
     out+=table(["Check","Result"],[[x["name"].replace("_"," "),x["summary"]] for x in run["checks"]],"data/dc-spending-playbook-run.json","Full run summaries; archived files retain inputs and parameters")
-    out+='<p>The rerun uses saved evidence, while the school and selected-supplier follow-ups use new public queries. Invoice duplicates, delivered quantities, employee relationships and bid coordination cannot be cleared from those records. '+a(run["archive_url"],"Run archive")+'; '+a("data/dc-school-reconciliation.json","Unavailable school checks")+'.</p></details></section>'
+    out+='<p>The rerun uses saved evidence, while the school and selected-supplier follow-ups use new public queries. Invoice duplicates, delivered quantities, employee relationships and bid coordination cannot be cleared from those records. '+a(run["archive_url"],"Source documents and directions")+'; '+a("data/dc-school-reconciliation.json","Unavailable school checks")+'.</p></details></section>'
     return out
 def insert(page,start,end,block,before):
     content=start+block+end

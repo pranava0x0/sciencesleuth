@@ -4,14 +4,17 @@
   python3 scripts/site_privacy.py --check  # list what would change and exit 1 if anything would
 
 Owner's rule: do not publish staff contact details, including emails, phone numbers
-or street addresses. Original documents remain outside the served site; citations
-link to the issuing source. Public-contract names are not contact details.
+or street addresses. Documents are published as copies with those details covered;
+names on public contracts are shown. Files under data/ are not touched here.
+It also redirects dead links listed in link_redirects.py.
 This text gate does not inspect raster images. Standard library only."""
 import hashlib
 import json
 import re
 import sys
 from pathlib import Path
+
+from link_redirects import redirect
 
 DOCS = Path(__file__).resolve().parent.parent / 'docs'
 TYPES = ('.html', '.json', '.csv', '.md', '.js', '.txt', '.svg')
@@ -56,6 +59,8 @@ def main(check=False):
             continue
         text = f.read_text(errors='ignore')
         new = scrub(text)
+        if f.suffix == '.html':
+            new = redirect(new)
         if new != text:
             changed.append(str(f.relative_to(DOCS)))
             if not check:

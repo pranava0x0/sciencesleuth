@@ -1,5 +1,6 @@
 name: Hardware lead source check
 on:
+  workflow_dispatch:
   push:
     branches: [codex/one-menu-linked-purchases]
     paths:
