@@ -7,6 +7,9 @@ permissions:
   contents: read
 jobs:
   capture:
+    # Paused: the runner would discard the documents it reads. Run locally with
+    # private storage until a covered export exists.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -27,6 +30,3 @@ jobs:
           sudo apt-get install -y -qq poppler-utils tesseract-ocr
       - name: Inspect documents
         run: python3 scripts/dc_document_search.py
-      - name: Keep raw evidence out of public artifacts
-        if: always()
-        run: echo "Raw source bytes and OCR are excluded from public artifacts. Only source hashes and coverage are printed."
