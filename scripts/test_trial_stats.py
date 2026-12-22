@@ -65,6 +65,10 @@ def main():
     assert verdict == 'fits standard error instead' and 6.5 < r < 7.5
     assert t.spread_check(wide, 'CROSSOVER') is None
     small = dict(wide, meas=[dict(m, n='12') for m in arms])
+    # A difference posted in other units than the arm averages (0.6 against arms 0.05 apart) is set aside.
+    units = rec(oparam='MEAN', odisp='Standard Deviation', paramValue='0.6', ciLowerLimit='0.3', ciUpperLimit='1.0',
+                meas=[dict(g='a', v='0.38', sd='0.19', n='82'), dict(g='b', v='0.33', sd='0.18', n='82')])
+    assert t.other_scale(units) and not t.other_scale(ok) and not t.other_scale(wide)
     assert t.spread_check(small, 'PARALLEL') is None
     # Cluster designs are set aside; unequal arms give a second test.
     assert t.maybe_cluster(wide, {'title': 'A cluster-randomised trial of hand washing'}) and not t.maybe_cluster(wide, {'title': 'Drug A versus placebo'})
