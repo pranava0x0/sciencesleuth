@@ -1,5 +1,6 @@
 name: Planet signal follow-up
 on:
+  workflow_dispatch:
   push:
     branches: [codex/one-menu-linked-purchases]
     paths: [scripts/planet_vet.py, .github/workflows/planet-vet.yml]
