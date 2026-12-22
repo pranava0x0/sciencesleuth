@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-22",
+ "openorbit": {
+  "paper": "https://arxiv.org/abs/2612.30798",
+  "catalogue": "https://caltech.box.com/s/m90be6hpsjypknrwswkfvw2npiqfotc3",
+  "file": "OpenOrbit_v2.4.fits",
+  "rows": 4141690,
+  "method": "Binary search on source_id (the table is sorted by it) using byte-range reads; the file was not downloaded whole.",
+  "absent": [
+   "K00422.01",
+   "K01375.01",
+   "K03811.01"
+  ],
+  "positive_control": {
+   "candidate": "K05833.01",
+   "found": true,
+   "period_days": 441.56,
+   "eccentricity": 0.386,
+   "a0_mas": 0.284,
+   "flag": "ok",
+   "our_transit_period_days": 440.2
+  },
+  "not_checked": "The other 122 stars, including K05805.01."
+ },
+ "gaia_companion_hunt": {
+  "repository": "https://github.com/Ekeichi/gaia-companion-hunt",
+  "files": [
+   "step3_dr4/hunt/candidates.csv",
+   "step3_dr4/hunt/vet_summary.csv",
+   "step3_dr4/hunt/published_orbits.csv"
+  ],
+  "result": "None of the 125 Gaia source ids in this study appears in any of the three files."
+ }
+}
