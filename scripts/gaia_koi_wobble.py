@@ -34,6 +34,9 @@ REF_DAY = (2017.5 - 2010.0) * 365.25
 MJUP = 9.5463e-4             # Jupiter mass in solar masses
 ALPHA_FAMILY = 0.01          # chance of any false alarm in the whole sample that we accept
 MIN_TRANSITS = 30
+WRONG_DRAWS = 2000           # random wrong periods and phases tried on each star
+ORBIT_TABLES = {'nss_two_body_orbit', 'nss_acceleration_astro', 'nss_non_linear_spectro', 'gaia_exoplanet_candidates'}
+AU_KM = 1.495978707e8
 BOYAJIAN_ID = '2081900940499099136'
 # Madurga-Favieres et al. 2026 (MNRAS 550, stag1273): transit time, star mass and allowed period windows;
 # 776.1 d is the recurrence proposed by Socas-Navarro 2026 (arXiv:2609.02726).
@@ -96,6 +99,54 @@ def fit(pts, period, t0_day, free_phase=False):
                 parallax_mas=float(beta[2]), n=len(y), chi2=chi2)
 
 
+def quick_S(pts, period, t0_day, jitter, free_phase=False, accel=False):
+    """Orbit statistic with the noise level held fixed (fast; used for scans and wrong-ephemeris draws)."""
+    X = design(pts, period, t0_day, free_phase)
+    if accel:
+        yr = (pts[:, 0] - REF_DAY) / 365.25
+        X = np.column_stack([X[:, :5], pts[:, 1] * yr ** 2, pts[:, 2] * yr ** 2, X[:, 5:]])
+    k = 4 if free_phase else 2
+    beta, cov, _ = wls(X, pts[:, 4], np.hypot(pts[:, 5], jitter))
+    orb, oc = beta[-k:], cov[-k:, -k:]
+    return float(orb @ np.linalg.solve(oc, orb)), orb, oc
+
+
+def wrong_ephemeris_fraction(pts, f, source_id):
+    """Share of random wrong periods (150 to 2000 d) and phases that fit this star at least as well."""
+    rng = np.random.default_rng(int(source_id) % (2 ** 32))
+    draws = [quick_S(pts, rng.uniform(150, 2000), rng.uniform(0, 2000), f['jitter_mas'])[0] for _ in range(WRONG_DRAWS)]
+    return float(np.mean(np.array(draws) >= f['S']))
+
+
+def detail(pts, t, f):
+    """Extra checks and chart data for a star whose wobble passes the detection rule."""
+    P, t0, jit = t['period'], t['t0_day'], f['jitter_mas']
+    A, B = f['orbit']
+    S_acc = quick_S(pts, P, t0, jit, accel=True)[0]
+    S4, orb4, oc4 = quick_S(pts, P, t0, jit, free_phase=True)
+    periods = np.arange(150.0, 2500.0, 5.0)
+    scan = [quick_S(pts, p, t0, jit, free_phase=True)[0] for p in periods]
+    half = pts[:, 0] < np.median(pts[:, 0])
+    halves = [fit(pts[sel], P, t0)['orbit'] for sel in (half, ~half)]
+    # Residuals from the five-parameter part of the full fit, divided by how much of the wobble each scan direction sees.
+    X = design(pts, P, t0)
+    beta = wls(X, pts[:, 4], np.hypot(pts[:, 5], jit))[0]
+    resid = pts[:, 4] - X[:, :5] @ beta[:5]
+    proj = (A * pts[:, 1] + B * pts[:, 2]) / f['amp_mas']
+    keep = np.abs(proj) > 0.5
+    phase = ((pts[:, 0] - t0) / P) % 1.0
+    points = [[round(float(ph), 4), round(float(r / g), 4), round(float(e / abs(g)), 4)]
+              for ph, r, g, e in zip(phase[keep], resid[keep], proj[keep], np.hypot(pts[keep, 5], jit))]
+    a1 = f['amp_mas'] / f['parallax_mas']
+    return dict(S_with_acceleration=S_acc, S_free_phase=S4, free_phase_terms=[float(v) for v in orb4],
+                free_phase_errors=[float(v) for v in np.sqrt(np.diag(oc4))],
+                best_scan_period=float(periods[int(np.argmax(scan))]), scan_periods=[float(p) for p in periods[::4]], scan_S=[float(v) for v in scan[::4]],
+                half_fits=[[float(v) for v in h] for h in halves], position_angle_deg=float(np.degrees(np.arctan2(A, B)) % 180),
+                star_orbit_au=a1, rv_semi_amplitude_kms=float(2 * np.pi * a1 * AU_KM / (P * 86400)),
+                mass_error_mjup=(t.get('mass_fit_mjup') or 0) * f['sigma_mas'] / f['amp_mas'] if f['amp_mas'] else None,
+                folded_points=sorted(points), n_points_used=int(keep.sum()))
+
+
 def amplitude_limit(amp, cov2, conf=0.95):
     """Upper limit on the true amplitude: the `conf` credible bound for a flat prior on (A, B).
     Uses the larger principal error of (A, B), so the limit holds for any orbit orientation.
@@ -149,13 +200,10 @@ def run(src):
                 null.append(fit(pts, t['period'], t['t0_day'])['S'])
     null = np.sort(np.array(null))
     n = len(tested)
-    # If the null statistics run larger than chi-squared predicts, shrink every S by the ratio at the 90th percentile.
-    inflate = max(1.0, float(np.quantile(null, 0.9)) / float(stats.chi2.ppf(0.9, 2))) if len(null) >= 50 else 1.0
     for t in tested:
         f, g = t['fit'], src['stars'][t['source_id']]['gaia']
         f['p_chi2'] = float(stats.chi2.sf(f['S'], 2))
-        f['p_calibrated'] = float(stats.chi2.sf(f['S'] / inflate, 2))
-        f['null_fraction_above'] = float(np.mean(null >= f['S'])) if len(null) else None
+        f['wrong_ephemeris_fraction'] = wrong_ephemeris_fraction(stars[t['source_id']], f, t['source_id'])
         t['free_phase']['p_chi2'] = float(stats.chi2.sf(t['free_phase']['S'], 4))
         X = design(stars[t['source_id']], t['period'], t['t0_day'])
         cov2 = wls(X, stars[t['source_id']][:, 4], np.hypot(stars[t['source_id']][:, 5], f['jitter_mas']))[1][5:, 5:]
@@ -170,12 +218,18 @@ def run(src):
         mfit = companion_mass(f['amp_mas'], plx, t['period'], mass) if ok else None
         t['mass95_mjup'] = m95 / MJUP if m95 else None
         t['mass_fit_mjup'] = mfit / MJUP if mfit else None
-        t['detected'] = bool(f['p_calibrated'] < ALPHA_FAMILY / n)
+        t['gaia_tables'] = sorted(k.split('.')[-1] for k, rows in src.get('gaia_table_rows', {}).items() if any(r.get('source_id') == t['source_id'] for r in rows))
+        t['detected'] = bool(f['p_chi2'] < ALPHA_FAMILY / n)
+        t['gaia_lists_motion'] = bool(set(t['gaia_tables']) & ORBIT_TABLES)
+
+    for t in tested:
+        if t['detected']:
+            t['detail'] = detail(stars[t['source_id']], t, t['fit'])
 
     out = dict(title='Does Gaia DR4 see the wobble of stars with long-period Kepler giant-planet candidates?',
                retrieved=src.get('retrieved'), release=src.get('release'), sources=src.get('sources'), selection=src.get('selection'),
                n_candidates=len(targets), n_tested=n, n_untested=len(targets) - n,
-               detection_rule=f'calibrated p below {ALPHA_FAMILY}/{n}', null_inflation=inflate,
+               detection_rule=f'chi-squared p below {ALPHA_FAMILY}/{n}',
                null=dict(n=len(null), quantiles={str(q): float(np.quantile(null, q)) for q in (0.5, 0.9, 0.99, 0.999)} if len(null) else {},
                          chi2_quantiles={str(q): float(stats.chi2.ppf(q, 2)) for q in (0.5, 0.9, 0.99, 0.999)}),
                gaia_tables_checked=src.get('gaia_tables_checked', []),
@@ -197,7 +251,7 @@ def run(src):
 
 def rounded(o):
     if isinstance(o, float):
-        return float(f'{o:.4g}')
+        return float(f'{o:.4g}') if math.isfinite(o) else None
     if isinstance(o, dict):
         return {k: rounded(v) for k, v in o.items()}
     if isinstance(o, list):
@@ -208,7 +262,7 @@ def rounded(o):
 def main():
     out = run(json.loads(EVID.read_text()))
     OUT.write_text(json.dumps(rounded(out), indent=1) + '\n')
-    det = [t['name'] for t in out['targets'] if t.get('detected')]
+    det = [t['name'] + ('' if t['gaia_lists_motion'] else ' (not in Gaia orbit tables)') for t in out['targets'] if t.get('detected')]
     print(f"{out['n_tested']} tested, {out['n_untested']} without usable Gaia data, {len(det)} detections: {', '.join(det)}")
 
 
