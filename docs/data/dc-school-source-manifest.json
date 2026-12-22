@@ -1,0 +1,499 @@
+{
+  "captured_utc": "2026-12-21",
+  "archive_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50854169554/artifacts/17461416523",
+  "retention": "GitHub Actions artifact, configured retention 90 days; download for permanent retention.",
+  "preservation": "Original bytes saved before extraction. Original SHA-256 checked again after extraction. Native text and OCR page images/text are separate files in a timestamped run directory. Failed fetches are recorded, not treated as empty evidence.",
+  "visual_verification": [
+    {
+      "source": "laser-2023-agreement",
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "scope": "Ordering and pricing provisions checked against saved page images; remaining OCR is not individually verified."
+    }
+  ],
+  "sources": [
+    {
+      "name": "laser-2023-agreement",
+      "source_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDc4NDnCpkJhc2UgUGVyaW9kwqZ7ODU2RkMxNjAtNDcyMy00NjVGLThBMDEtMkI2OTBCMzk1MTQyfQ%3D%3D",
+      "retrieved_utc": "2026-12-21T17:08:26.297206+00:00",
+      "ocr": true,
+      "request_payload": null,
+      "final_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDc4NDnCpkJhc2UgUGVyaW9kwqZ7ODU2RkMxNjAtNDcyMy00NjVGLThBMDEtMkI2OTBCMzk1MTQyfQ%3D%3D",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/laser-2023-agreement.pdf",
+      "original_sha256": "73f3c7cb4d88a350bc2e7f7310d502640532cfc6efffbc2e7e7ba57f8c2347a4",
+      "bytes": 1228590,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "ocr/laser-2023-agreement/combined.txt",
+      "extracted_sha256": "fb0dcef3e28e2f49e61642c111c9faa300f3ff701fb0a3b9cc3c7d1c19708a34",
+      "page_breaks": 33,
+      "extraction_status": "OCR extracted; needs page-image verification",
+      "ocr_dpi": 150,
+      "ocr_language": "eng",
+      "ocr_engine": "tesseract 5.5.0",
+      "ocr_pages": [
+        {
+          "image": "ocr/laser-2023-agreement/page-01.png",
+          "image_sha256": "7da4324d7b6b862ce77223de16b17ef19643c2ae9ff16691b031025ff15c692c",
+          "text": "ocr/laser-2023-agreement/page-01.txt",
+          "text_sha256": "185be35afa42b3fdf62ae180375754f466558273fe4369d1aa63a983ee1beb41"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-02.png",
+          "image_sha256": "1c8c20d64aaf8a9abb3911b4778ce0a7e62742b798bed80b9a0ddaacdd0c1546",
+          "text": "ocr/laser-2023-agreement/page-02.txt",
+          "text_sha256": "122eabc1b29fb19bf95a3b282964510252b61a036095e04e53252652e1867de6"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-03.png",
+          "image_sha256": "1c57aff60c9560b1c03f22f1523adada926244b3d7a08382ac60cbe727472ed1",
+          "text": "ocr/laser-2023-agreement/page-03.txt",
+          "text_sha256": "c5a8ec875668748e0fb768da5e67a76bdf96359e35e43e2fd57f4a05bf7f1fbb"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-04.png",
+          "image_sha256": "27a118e9646c408aa13702110292a3720bd123f9db2d2e73689f9c3096aac799",
+          "text": "ocr/laser-2023-agreement/page-04.txt",
+          "text_sha256": "0d6ef8a840e7ae38bde4dd880d0cacfa452bdf47885f706733cf178f87465394"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-05.png",
+          "image_sha256": "ffe267fd4ef2e81d1869852082e8ec01e837d3c56cb3b48a44fc7082dc42b4e8",
+          "text": "ocr/laser-2023-agreement/page-05.txt",
+          "text_sha256": "0108d0c5b5c69e2f24f50ffd46ce810d23348858e357dbbff74e308e0f649009"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-06.png",
+          "image_sha256": "1ca2830267a9055372de07816b5e1abde06af8709aba9df20131280bcc7b1006",
+          "text": "ocr/laser-2023-agreement/page-06.txt",
+          "text_sha256": "d956e67045419fa7332eb600dbc1b603459851494b14a21bd85849558fb8cb55"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-07.png",
+          "image_sha256": "39fb6de1d49eafd11c295df76c152cbcbf44a58b0794457efc2327b6a4553dbf",
+          "text": "ocr/laser-2023-agreement/page-07.txt",
+          "text_sha256": "a1dcba19f64b218c328a6e1cd2a85fceb0cf6d7c5d89a0c895b5f58d53d03b60"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-08.png",
+          "image_sha256": "52a615ba23ed771fcddbe47c7a43065b04ed4130425e40cd5f9b887094b3b786",
+          "text": "ocr/laser-2023-agreement/page-08.txt",
+          "text_sha256": "57b94ecd5c7dfc39ffc45c95c411b5de36d9e3b452b67279e3f0fcd755aa0cf7"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-09.png",
+          "image_sha256": "53dd5eaa996b5cc9fc6fe0cf6cbba1c7d0e68fee401ff822aed18e45925a38c0",
+          "text": "ocr/laser-2023-agreement/page-09.txt",
+          "text_sha256": "e773e204e16f4088b03cc58c4b6cecc32a046c2056ee56023f524d821dc4f320"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-10.png",
+          "image_sha256": "45609a18e2e7523dce3c49c0cace503185169c70902369df6d4adb99c648fd62",
+          "text": "ocr/laser-2023-agreement/page-10.txt",
+          "text_sha256": "eb87f266a6002257f10229830ee515a0af5facafec7074ba0492499f755006f4"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-11.png",
+          "image_sha256": "5b4e67d722db8e3a227b178d6e545ea834aede93d98727b16d9ddf4bc131b097",
+          "text": "ocr/laser-2023-agreement/page-11.txt",
+          "text_sha256": "c09b5105e28b33591458074d7f5ddbcf3a7aa7b15f97690e0a300f4d552c3198"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-12.png",
+          "image_sha256": "f3ba59209ef2d784c841861a49aa403e0ff842b2246eaf946d64908dcb237869",
+          "text": "ocr/laser-2023-agreement/page-12.txt",
+          "text_sha256": "f674dcaff4286949ce501aaa571ed7923e945331af19745a839be2e8f9ac8f9c"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-13.png",
+          "image_sha256": "7deb070a0c0f411d460b5857e2d3064baabc10a52b0c300b3804dc9183d6037d",
+          "text": "ocr/laser-2023-agreement/page-13.txt",
+          "text_sha256": "96ca47bb0f30c57e0c6c20ba6105bc0c10b8e9dceca7416241b8202a078673e1"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-14.png",
+          "image_sha256": "91d889896a38745cab670af2add64d26dc509c96e844a3932111cb625f76786b",
+          "text": "ocr/laser-2023-agreement/page-14.txt",
+          "text_sha256": "fd1a78cba41e79dd81dc178f8f37ca0fc48a15909b0e0ced1a660b36d899fdc8"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-15.png",
+          "image_sha256": "3e2e36cd3bcf7320a3ab11919e743592906f3254bc58acafda498fd15e4e75ff",
+          "text": "ocr/laser-2023-agreement/page-15.txt",
+          "text_sha256": "9af39c09ca32ccbe5ca54da3f27241989267bfcc72349eaa68c03ac047283418"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-16.png",
+          "image_sha256": "5729b671a57a1aa8ed1579cffe7993144469a693cc43221735430c7a09fdbe33",
+          "text": "ocr/laser-2023-agreement/page-16.txt",
+          "text_sha256": "bd6184f34c07208939321208b6bf1535a1b824bdd653d498c8301bd235c364fb"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-17.png",
+          "image_sha256": "8faf1c0ec75e9cebf3a173e4caa26baca70aa813c8b5079ea09a92a49db0ae14",
+          "text": "ocr/laser-2023-agreement/page-17.txt",
+          "text_sha256": "7bb6448ca70f39e85245142000eca4cf893463c1ab13269a952789a660325f10"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-18.png",
+          "image_sha256": "c75b7dfb9d5141ab1e216777ca775379f8e41b7b0a020d92d0155bdd19b38de8",
+          "text": "ocr/laser-2023-agreement/page-18.txt",
+          "text_sha256": "2b4514611e8f6c9d8bb6ade4cd9c95fe108ce1293f965a51c98d8d6c58a3b362"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-19.png",
+          "image_sha256": "80011559f66729b3733d77e934ae367e54ead44ede23cb990010c5c2aa8e352b",
+          "text": "ocr/laser-2023-agreement/page-19.txt",
+          "text_sha256": "d56f22610a9b373fbb8d65a0274d1d45d76df78cd011934543b6a32b175ac92e"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-20.png",
+          "image_sha256": "630ab9e9627687704d041357ef642121811f4bc36ada6e9da9eb67c02d5b669c",
+          "text": "ocr/laser-2023-agreement/page-20.txt",
+          "text_sha256": "b420ebf63c256324bcd5f56d8cd6876bb9abf7282984b5dc0844be7910fbcf92"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-21.png",
+          "image_sha256": "21c0faa7b4e88139549dcd2da532b1bd8f94b18b1e53393e99f5b3c6309b2440",
+          "text": "ocr/laser-2023-agreement/page-21.txt",
+          "text_sha256": "7809e37c163d13bbb0cc5d7951c0ad5bad29ddc16e5bdaae93c939516b98bd3e"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-22.png",
+          "image_sha256": "2df472ccad60a7e141c469cb318d52ceb7a04b7af44c73b0d8a3f8e8e7e1e5e1",
+          "text": "ocr/laser-2023-agreement/page-22.txt",
+          "text_sha256": "f2a877db54c58ab0a56f525d90c127ca2bc2bf1be209e8407f3e637f01a62cb4"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-23.png",
+          "image_sha256": "997dc2f92ff176fdddf38bb0a4bda937eb4cc0085cccfe50be5b263f1e6e14f7",
+          "text": "ocr/laser-2023-agreement/page-23.txt",
+          "text_sha256": "a0a595aa36c7e623cfe41dbb809ab93b4683a99ab5535069bde43f0a8f6e80d5"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-24.png",
+          "image_sha256": "b3b88ed524818f50e6d07087f91d667285e6b6651cf0fd57c20a7101ff01fea6",
+          "text": "ocr/laser-2023-agreement/page-24.txt",
+          "text_sha256": "93e63b2189e08a61d5a4181907f2385923e3a9bb10f7a8b1b27c8924780fef80"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-25.png",
+          "image_sha256": "89806d13e046f1b6c34b55e1e6fd90f60ba9be1ff6626a9c2a13873d4340ace5",
+          "text": "ocr/laser-2023-agreement/page-25.txt",
+          "text_sha256": "fc28ddaf02eca12deabecfa40861ba16cff1e77f8303758ddcca03e4b405b12b"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-26.png",
+          "image_sha256": "21efd2982da2e5fc193419973d3040ec4d9e75b75b3c2eea112a35c52fdcc9ef",
+          "text": "ocr/laser-2023-agreement/page-26.txt",
+          "text_sha256": "50e4451bdcaa42716b9bfa9062fa8c5221ee6136489670f35ed3ba9999e40b70"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-27.png",
+          "image_sha256": "c04d17a23b2ca22b7003c5a8228def5bdcdb84cc95b1d1d0cd2a0fd9b80d86f3",
+          "text": "ocr/laser-2023-agreement/page-27.txt",
+          "text_sha256": "ec52a1934146be03ddd9cebb24e555fa12f06975397b4174fcbd68d19c6b0339"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-28.png",
+          "image_sha256": "7a5240d17598abc9aa8430933751045ef71db6c78c72b4156091201c434a2d0e",
+          "text": "ocr/laser-2023-agreement/page-28.txt",
+          "text_sha256": "11a734f0e969c6906935a5fcb4419ef25f8198586232ed5aea6a181be36db98a"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-29.png",
+          "image_sha256": "7f55a6a056aa720d192bc812f512e274822ad81606a464c4dbffa8d498fa8dce",
+          "text": "ocr/laser-2023-agreement/page-29.txt",
+          "text_sha256": "211227e1332ab642977824482c5f40863e816f05ffcc1f9b1a257c052ec7716c"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-30.png",
+          "image_sha256": "5cc859d1f403360f9da7347b563bbfd4ee629c961c49d59117670d907f87f00f",
+          "text": "ocr/laser-2023-agreement/page-30.txt",
+          "text_sha256": "1a88ceda3686d92e79422b733367059d549f0c13d2f092f92900734fa5a1ce2c"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-31.png",
+          "image_sha256": "3ba07fdc4b3ad27231ce6f9b950fa6ab1dc026f2a04e8941f244175c6a07df2b",
+          "text": "ocr/laser-2023-agreement/page-31.txt",
+          "text_sha256": "e6004cce90456e079d7f44f926c3f93b6b4a52e3d30c1e6233ac051a90fac817"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-32.png",
+          "image_sha256": "c0b8fbd5f04d71e2894e3352e1db9a8923d0c90d354d9167cd8543bb95e1f67d",
+          "text": "ocr/laser-2023-agreement/page-32.txt",
+          "text_sha256": "d70d60fe7c813d8e129179f86500bd4be253b01d4eff824e28406724d4ba89d2"
+        },
+        {
+          "image": "ocr/laser-2023-agreement/page-33.png",
+          "image_sha256": "7fa01b8e950891a55d4b1ef3f0ac495d7873f980d0d6939c04d2f46269789bc3",
+          "text": "ocr/laser-2023-agreement/page-33.txt",
+          "text_sha256": "dddda4c90b9ddebca5235af9ddff79e505b4859b12a07d473c7d631ce773aaa5"
+        }
+      ]
+    },
+    {
+      "name": "2025-student-staff",
+      "source_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0142%20MVS.pdf",
+      "retrieved_utc": "2026-12-21T17:09:01.425833+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0142%20MVS.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/2025-student-staff.pdf",
+      "original_sha256": "32f533bf9cd7eeade98994ba5532b1352ca175e22fed25d0bfbcc1380028bbad",
+      "bytes": 467929,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "extracted/2025-student-staff.txt",
+      "extracted_sha256": "83ad867cd0917edc591d3f77e1688174d969cc5acf48636303ee1720afd5700a",
+      "page_breaks": 36,
+      "extraction_status": "text layer extracted; not OCR"
+    },
+    {
+      "name": "2025-dunbar",
+      "source_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-T-0233_Task%20Order_Dunbar%20HS_MVS_Fully%20Executed.pdf",
+      "retrieved_utc": "2026-12-21T17:09:01.544334+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-T-0233_Task%20Order_Dunbar%20HS_MVS_Fully%20Executed.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/2025-dunbar.pdf",
+      "original_sha256": "0daf9bc9669dd31e01c63cd0af2592ae07074b9d7858eacb85a8e162bc3a9956",
+      "bytes": 532547,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "extracted/2025-dunbar.txt",
+      "extracted_sha256": "51b0c112d48c3e16de51ec8475c2886fa0951c084937a14fa3b2b6a06bd5a158",
+      "page_breaks": 12,
+      "extraction_status": "text layer extracted; not OCR"
+    },
+    {
+      "name": "2024-emergency",
+      "source_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2024-E-0478_MVS_Contract.pdf",
+      "retrieved_utc": "2026-12-21T17:09:01.621147+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2024-E-0478_MVS_Contract.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/2024-emergency.pdf",
+      "original_sha256": "95aefb33bccb5bab529de2cb6ea16c4b603b1e1de4e413939203447ef5fb8e16",
+      "bytes": 434146,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "extracted/2024-emergency.txt",
+      "extracted_sha256": "697ce733ab6d146f7c7febd6aad5ce8aa2fba113c00ff550033e640bb3f5ee80",
+      "page_breaks": 33,
+      "extraction_status": "text layer extracted; not OCR"
+    },
+    {
+      "name": "phelps-2018-order-report",
+      "source_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20January%2015%202019.REV__0.pdf",
+      "retrieved_utc": "2026-12-21T17:09:01.920018+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20January%2015%202019.REV__0.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/phelps-2018-order-report.pdf",
+      "original_sha256": "90b90d06d60eb4c75304e93b18590cf15fa481201fced2d2408739529b9efb16",
+      "bytes": 8851942,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "extracted/phelps-2018-order-report.txt",
+      "extracted_sha256": "dcaabaf31f8b7cde65cfd87cbc3de38d6f4713d092ac6749223888bc6b295e07",
+      "page_breaks": 897,
+      "extraction_status": "text layer extracted; not OCR"
+    },
+    {
+      "name": "procurement-procedures-manual",
+      "source_url": "https://www.governmentattic.org/60docs/GovDCppmUndate.pdf",
+      "retrieved_utc": "2026-12-21T17:09:04.654346+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "name": "dell-west-chester-2025-quote",
+      "source_url": "https://www.westchesteroh.org/home/showpublisheddocument/15095/638942325912170000",
+      "retrieved_utc": "2026-12-21T17:09:04.879491+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "dell-csuci-2025-quote",
+      "source_url": "https://www.csuci.edu/its/compquotes/documents/20251211-p2425h.pdf",
+      "retrieved_utc": "2026-12-21T17:09:05.052907+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "linked-school-orders-live",
+      "source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=PONUMBER%20IN%20('PO722484'%2C'PO722485'%2C'PO722492'%2C'PO712860'%2C'PO712808')&outFields=PONUMBER,POTOTAL,POTITLE,CONTRACTNUMBER,AGENCY_ACRONYM,SUPPLIER,ORDEREDDATE&f=pjson",
+      "retrieved_utc": "2026-12-21T17:09:05.513845+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=PONUMBER%20IN%20('PO722484'%2C'PO722485'%2C'PO722492'%2C'PO712860'%2C'PO712808')&outFields=PONUMBER,POTOTAL,POTITLE,CONTRACTNUMBER,AGENCY_ACRONYM,SUPPLIER,ORDEREDDATE&f=pjson",
+      "status": 200,
+      "content_type": "text/plain;charset=UTF-8",
+      "original": "original/linked-school-orders-live.json",
+      "original_sha256": "bf994dff41036769334fa8041717db43ae2d8224e3701a57f50cb5617acacbc5",
+      "bytes": 2688
+    },
+    {
+      "name": "dell-williamson-2025-quote",
+      "source_url": "https://public.destinyhosted.com/wilcodocs/2025/COM/20251125_1944/38619_Dell_Q-3000195743414.1_FY26_Bulk_order_1_Redacted.pdf",
+      "retrieved_utc": "2026-12-21T17:09:05.909514+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://public.destinyhosted.com/wilcodocs/2025/COM/20251125_1944/38619_Dell_Q-3000195743414.1_FY26_Bulk_order_1_Redacted.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/dell-williamson-2025-quote.pdf",
+      "original_sha256": "2f9cc3134610b1c03afd290d83fb3b19a64e915f4b0dfa4eb7548aac55b72e31",
+      "bytes": 214150,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "extracted/dell-williamson-2025-quote.txt",
+      "extracted_sha256": "ab4e21f57d6e98477623a6bc6bb793a0ea29d9577fd2db61d62980013ade48c0",
+      "page_breaks": 15,
+      "extraction_status": "text layer extracted; not OCR"
+    },
+    {
+      "name": "dell-weatherford-2025-quote",
+      "source_url": "https://wc.edu/about/administration-departments/board-of-trustees/files/FInal%20Board%20Packet%20May%202025.pdf",
+      "retrieved_utc": "2026-12-21T17:09:06.468974+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://wc.edu/about/administration-departments/board-of-trustees/files/FInal%20Board%20Packet%20May%202025.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "original": "original/dell-weatherford-2025-quote.pdf",
+      "original_sha256": "d75f6e0fe006681b2c771cc4099678cf831b49231e10875ea3f487c2bbd1d635",
+      "bytes": 13197209,
+      "extraction_command": "pdftotext -layout",
+      "extraction_exit": 0,
+      "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "extracted": "extracted/dell-weatherford-2025-quote.txt",
+      "extracted_sha256": "f0a28d8749b2f830877ecdd27bc86f98d7eda304e9f9b6bb5a59d93f04ea7acf",
+      "page_breaks": 157,
+      "extraction_status": "text layer extracted; not OCR"
+    },
+    {
+      "name": "search-C1652",
+      "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "retrieved_utc": "2026-12-21T17:09:07.002917+00:00",
+      "ocr": false,
+      "request_payload": {
+        "FilterBy": [
+          {
+            "name": "ContractNumber",
+            "value": "C1652"
+          }
+        ],
+        "OrderBy": []
+      },
+      "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "original": "original/search-C1652.json",
+      "original_sha256": "3d47ce42c55a61ea4742a9fdf9e42dcc109fbd83caf1749624dbbcf0323c2e94",
+      "bytes": 145,
+      "result_count": 0
+    },
+    {
+      "name": "search-C1652-V5",
+      "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "retrieved_utc": "2026-12-21T17:09:07.094042+00:00",
+      "ocr": false,
+      "request_payload": {
+        "FilterBy": [
+          {
+            "name": "ContractNumber",
+            "value": "C1652-V5"
+          }
+        ],
+        "OrderBy": []
+      },
+      "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "original": "original/search-C1652-V5.json",
+      "original_sha256": "86c4996298df9d3f2ea51c6076cd46f1c804f704060081e395381cd250e55244",
+      "bytes": 148,
+      "result_count": 0
+    },
+    {
+      "name": "supplier-directory",
+      "source_url": "https://contracts.ocp.dc.gov/api/contracts/suppliers",
+      "retrieved_utc": "2026-12-21T17:09:07.272839+00:00",
+      "ocr": false,
+      "request_payload": null,
+      "final_url": "https://contracts.ocp.dc.gov/api/contracts/suppliers",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "original": "original/supplier-directory.json",
+      "original_sha256": "e89efb6b47aa1c5e681ce134dd40a363a74cddda6d83299599564ab097218ea7",
+      "bytes": 94656
+    },
+    {
+      "name": "search-laser-supplier-0",
+      "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "retrieved_utc": "2026-12-21T17:09:07.474228+00:00",
+      "ocr": false,
+      "request_payload": {
+        "FilterBy": [
+          {
+            "name": "Supplier",
+            "value": "LASER ART INC"
+          }
+        ],
+        "OrderBy": []
+      },
+      "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "original": "original/search-laser-supplier-0.json",
+      "original_sha256": "4c3732af4b1d78cd481934516fa166c2be5cf435c9cbd7b4e5c6ec2e430f5671",
+      "bytes": 818,
+      "result_count": 2
+    },
+    {
+      "name": "search-laser-supplier-1",
+      "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "retrieved_utc": "2026-12-21T17:09:07.676591+00:00",
+      "ocr": false,
+      "request_payload": {
+        "FilterBy": [
+          {
+            "name": "Supplier",
+            "value": "Laser Art, Inc."
+          }
+        ],
+        "OrderBy": []
+      },
+      "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "original": "original/search-laser-supplier-1.json",
+      "original_sha256": "52a6980ebca85e376fea933286bd56574160beada8ca9b96cb541b5820bd7b79",
+      "bytes": 148,
+      "result_count": 0
+    }
+  ]
+}

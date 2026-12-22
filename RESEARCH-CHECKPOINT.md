@@ -86,8 +86,13 @@ Not yet reconciled, and worth doing before publishing more from this branch:
   $1 million page's note on letter contracts; link it there if it is published.
 - The FEMS 2004 card-splitting case was not added to the card page because the
   only copy found is an archived PDF that could not be reopened on 19 December.
+  Reopened on 21 December: it is Inspector General report OIG No. 02-1-03MA
+  (4 May 2004), not an Auditor report ([archived PDF](https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf), PDF p. 1). The
+  SHA-256 matches `dc-fems-card-splitting-history.json`; the splitting text is on
+  PDF pp. 18-20 (p. 20: six transactions of $2,499.70; 15 of 22 sampled
+  cardholders split purchases). A past official finding, not a new one.
 - The $1 million page's mobile chart cut off its dashed-line note at 500 px; fixed here by wrapping it onto two lines (not yet live).
-- The Council catalog confirms the $1 million page's CA25-0055 (28 February 2023) for the Humane Rescue Alliance and adds CA25-0403 (15 September 2023), four days before the $3.1m CW104540 order. The page does not mention CA25-0403 yet.
+- The Council catalog confirms the $1 million page's CA25-0055 (28 February 2023) for the Humane Rescue Alliance. CA25-0403 (15 September 2023) is Modification M0002 to CW104540 for part of option period one, not to exceed $4,785,522, 1 October 2023 to 30 June 2024 ([introduction PDF](https://lims.dccouncil.gov/downloads/LIMS/53765/Introduction/CA25-0403-Introduction.pdf?Id=174604), p. 1). The 19 September 2023 $3,112,724 order equals the base period, which the same filing says was approved as CA25-0055 (p. 3). CA25-0403 is not the approval for the $3.1m order; the $1 million page needs no change.
 - The card page now cites the OCP contracts portal (26 ABC contracts, none at DCPS, no C16077) and an empty Council catalog search for the company.
 
 ### Independent checks added later on 19 December
@@ -126,7 +131,8 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   Walker-Tyson files confirmed (the BEGA spreadsheet dates could not be
   reopened). The $10,000 limit's October 29, 2025 date rests only on LIMS
   hearing attachment 150FE589-4E5E-4EB6-9B52-6764F4F6742B, page 252, which
-  downloads rather than opens here.
+  downloads rather than opens here. Read on 21 December: the row says "went
+  into effect 10/29/2025"; its end-date column reads 10/29/26. Still one source.
 - Library spot check (`docs/data/dc-history-library-spotcheck.json`): 25 random
   entries all exist with matching titles; 6 dates differ from the document
   (five OIG catalog dates off by one or two days, one Auditor WordPress date
@@ -173,7 +179,7 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   kept outside the repo.
   - $10,000 start date: OCP testimony (Feb and Apr 2026), the FY2025 PAR and
     the Public Works committee's FY27 budget report do not give it.
-- Still unverified: the 2004 FEMS audit (web.archive.org copy only).
+- The 2004 FEMS report was reopened on 21 December: OIG No. 02-1-03MA, 4 May 2004 ([archived PDF](https://web.archive.org/web/20040908133444id_/http://oig.dc.gov:80/news/PDF/release/FEMS_Procurement_Report_Final.pdf), PDF pp. 1, 18-20). Only the web.archive.org copy exists; the oig.dc.gov address returns 404.
 - $1 million page vs the Council catalog: of the 106 near-$1 million orders the
   page lists with no Council record by contract number, 38 (30 vendors) have a
   Council contract filing naming the same vendor within 400 days of the order
@@ -185,7 +191,11 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
   orders have none in the window, so the page's 'no record' result mostly
   stands. Two rows on the page could be marked as found.
   The catalog has no title naming SAMU or migrant services at all, which agrees
-  with the page's SAMU finding.
+  with the page's SAMU finding. CW113915 is on the OCP contracts portal ("All
+  Migrant Service", Human Services, $5,956,700.52, 1 February 2024 to 31
+  January 2025, awarded 4 January 2024, set-aside, no documents posted;
+  [portal record](https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMTM5MTXCpkJhc2UgUGVyaW9k)).
+  No Council record naming CW113915 or CW119312 was found; that absence is not a finding.
 
 ## Local evidence locations
 
@@ -260,7 +270,7 @@ Notes from the session that built the $1 million, $100,000 and fiscal-year-end p
 - The purchase-order contract field is typed by hand ("TBD", "CW11932", "SMALL PURCHASE"). A cited number is not proof of a competed contract.
 
 **Open leads, each needing records not yet read**
-- SAMU First Response: why January to April 2024 were four separate contracts at $992,874.51, and whether any Council filing covers CW119312 ($6.3m across 12 orders).
+- SAMU First Response: why January to April 2024 were four separate contracts at $992,874.51, and whether any Council filing covers CW119312. CW119312 itself is a one-month $677,000 contract for August 2024 ([portal record](https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMTkzMTLCpkJhc2UgUGVyaW9k)); $6.3m is the total of 12 orders that cite the number.
 - State education office and CitySchools Collaborative: two $99,900 training orders on consecutive days in September 2024, no contract named. Quotations or a sole-source finding would settle it.
 - General Services: 31 of 326 year-end first orders show no payment under their own number, against 6 of 326 other orders. Needs receiving records.
 - Fire and EMS PO713764 ("URGENT FY24 YEAR END", $84,408): no payment; the same amount was paid under PO721366 in February 2025. Unknown whether one replaced the other.
@@ -304,7 +314,9 @@ Suggested order: 1, 2, 5 (data paths are known and work reuses existing code), t
   - `order_council`: Council records searched for the 15 most-revised orders of $1 million or more. 4 filed at each step, 3 approved after the fact (Chiaramonte PSCC B26-0034, Fort Myer St. Elizabeths B24-0828, Modaxo DMV B26-0378), 1 above the amount filed (Capitol Paving +$152,843.21), 3 that cannot be checked against the filed term because the order file gives only the latest revision date (IdeaCrew Sept. 2024 order, SAIC Nov. 2025 order, MLK Library; reclassified in the 20 December review), 3 none found (Fort Myer DCKA-2018-C-0006, Archer Western DCKA-2017-C-0755, Capitol Bridge CW84178), 1 grant-like number.
 - Data gap: the OIG counted about $244m paid with emergency cards from March 2020 to September 2021 (21-1-29MA(b)), but the public card layer holds $13.7m in all charges for 2020 and $21.6m for 2021, so emergency cards are not in it.
 - New page `docs/dc-caps.html` (`scripts/dc_caps_page.py`); case studies gain a "The cap behind it" line; detectors page shows all 14 checks.
-- Open: the $10,000 limit date (29 Oct 2025) still rests on one OCP attachment; option-year filings for IdeaCrew from October 2024; whether the Capitol Paving increase needed approval.
+- Open: the $10,000 limit date (29 Oct 2025) still rests on one OCP attachment, not a policy text: Attachment 18 of OCP's FY25-26 oversight responses ([LIMS attachment](https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/150FE589-4E5E-4EB6-9B52-6764F4F6742B), PDF p. 252) says the policy "went into effect 10/29/2025", while the same row's end-date column reads 10/29/26. Whether the Capitol Paving increase needed approval.
+- IdeaCrew filings now found for each step of DCHBX-2025-C-0001: [CA25-0967](https://lims.dccouncil.gov/Legislation/CA25-0967) (base, $8.5m), [CA26-0235](https://lims.dccouncil.gov/Legislation/CA26-0235) (retroactive increase to $12m), [CA26-0357](https://lims.dccouncil.gov/Legislation/CA26-0357) (option year one, $13.5m), [CA26-0997](https://lims.dccouncil.gov/Legislation/CA26-0997) (option year two, $26m). The order-versus-filing comparison is still not done.
+- Capitol Paving: CA25-0299 and CA25-0567 were mislabelled as the same contract; they are filings for DCKA-2023-C-0019 and DCKA-2023-C-0042 (relabelled 21 December). Only CA25-0219 is the DCKA-2022-C-0069 filing.
 
 ## Order-date correction (20 Dec 2026, before PR 2 merge)
 
