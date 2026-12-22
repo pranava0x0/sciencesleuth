@@ -174,3 +174,11 @@ Regression tests: `scripts/test_review_regressions.py`. The baseline CI run repr
 - PR 4: no additional high-confidence bug found in the reviewed analysis paths. The known temperature-window limitation remains documented.
 
 Coverage was a bounded source review of all six PRs, with failure-path tests. Raw astronomical inputs and external scientific conclusions were not independently revalidated.
+
+## Washington heat record check (22 Dec 2026)
+
+- New page `dc-heat-record.html`. The 2014-2015 Reagan National sensor fault is reported second-hand only (a 2015 weather blog quoting the Sterling office head); the Washington Post articles and any NWS statement were not opened. The data show a shift of 1.3-2.2°F in daily highs against Dulles, BWI and Beltsville in that window, but only 0.4°F against Martinsburg; why is unexplained.
+- Station-history breaks come from a rule applied to HOMR records by hand and are hard-coded in the script. HOMR coordinates for Beltsville change several times and its 1995 relocation and 2001 coordinate change may be the same move; both are treated as breaks. The within-break trends have very wide ranges.
+- Beltsville reads its thermometers at 8 am, so its days are offset from the airports' midnight days. Time-of-observation effects were not modelled.
+- Theil-Sen slopes of integer count differences land on round values (0.0, +2.0 per decade). Martinsburg's 75°F-night range has a lower end of exactly 0.0 and is reported as not excluding zero.
+- The rebuild takes about 30 seconds (2,000 bootstrap resamples for 60 series in pure Python).
