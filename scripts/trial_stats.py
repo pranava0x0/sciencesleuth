@@ -303,6 +303,23 @@ def arm_size_test(a):
     return 'se' if abs(observed - if_se) < abs(observed) else 'sd'
 
 
+def other_scale(a):
+    """Is the posted difference on another scale than the arm averages (for example other units)?
+
+    A difference of means should be close to the difference of the two posted averages, in either
+    order. If it is more than three times as large and further away than 1.5 of the interval's own
+    standard errors, the spread test would compare unlike things, so the record is set aside.
+    """
+    ms = a.get('meas') or []
+    est, lo, hi, pct = (num(a.get(k)) for k in ('paramValue', 'ciLowerLimit', 'ciUpperLimit', 'ciPctValue'))
+    vals = [num(m.get('v')) for m in ms]
+    if len(vals) != 2 or None in vals or None in (est, lo, hi, pct) or not 50 <= pct < 100 or not lo < hi:
+        return False
+    d = abs(vals[0] - vals[1])
+    se_ci = (hi - lo) / (2 * N01.inv_cdf(0.5 + pct / 200))
+    return abs(est) > 3 * d and abs(abs(est) - d) > 1.5 * se_ci
+
+
 def spread_check(a, model):
     """Is the posted arm spread a standard deviation or a standard error? The interval decides.
 
@@ -433,6 +450,11 @@ def main():
             spread[sp[0]]['set aside: possible cluster design'] += 1
             if sp[1].startswith('fits standard'):
                 spread[sp[0]]['set aside with a mismatch'] += 1
+        elif sp and key not in spread_seen and other_scale(a):
+            spread_seen.add(key)
+            spread[sp[0]]['set aside: difference on another scale'] += 1
+            if sp[1].startswith('fits standard'):
+                spread[sp[0]]['set aside on another scale with a mismatch'] += 1
         elif sp and key not in spread_seen:
             spread_seen.add(key)
             label, verdict, r = sp

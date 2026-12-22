@@ -174,6 +174,8 @@ def main():
         print('already complete; use --refresh to download again')
         return
     mode = 'at' if state['pages'] else 'wt'
+    if not state['pages'] and state_path.exists():
+        state_path.unlink()   # a fresh or refreshed run must not leave the previous run's checkpoint beside emptied files
     # A run killed between checkpoints leaves rows, or half a gzip member, past the last
     # checkpoint. Cut each file back to the size recorded with that checkpoint.
     for n, size in (state.get('offsets') or {}).items():
