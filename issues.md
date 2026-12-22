@@ -240,3 +240,25 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Confounds not tested: the funding lapse (1 October–11 November 2025; a sensitivity drops those months), the micro-purchase and commercial-procedure changes in the same rule, and the FAR rewrite deviations adopted by agencies on different dates (the Defense Department's Part 13 deviation from 1 February 2026).
 - Contingency-operation thresholds are not separated. 41 U.S.C. 134 was not re-read; the change, date and citation were read from the Federal Register XML (90 FR 41872).
 - Local checks: `python3 -m compileall` fails on `scripts/dc_card_limits.py` under the Xcode Python 3.9 (backslash in an f-string); it passes under Python 3.12, as in CI. `scripts/check_home.mjs` fails its keyboard-focus outline check with the local Chrome for Testing build on `origin/main` as well; all other home-page checks pass with 16 cards.
+
+## Airport thermometers and the 2020 flight collapse (22 Dec 2026)
+
+- Negative result. 56 hub airports against 495 nearby stations, hourly, 2015–2024: April–December 2020 ran −0.01°C against the usual difference (ordinary years −0.10 to +0.05). None of the ten planned comparisons passes two standard deviations.
+- One comparison chosen after looking does stand out: April–December against January–February of the same year, −0.17°C in 2020 (2.8 SDs). Most of it appears at 1–4 am too, when hubs have almost no passenger flights, and it comes from an unexplained high in December 2019 to February 2020. Treated as a lead only.
+- Flight counts are national totals, not per airport. A per-airport count (FAA operations data) would allow a dose test; the FAA site was not reachable from the build machine.
+- Seven ordinary years is a small sample for the spread. Station moves and sensor changes were not looked up.
+- Hourly monthly means cannot see a brief spike from one aircraft, so the page says nothing about single record highs.
+- The first pass used daily highs and lows (2008–2025) and gave the same answer with more noise; it is described on the page but its code is not in the repository.
+- Literature search found no published test of this question, but searches from the build machine could not reach Crossref or OpenAlex.
+
+## Wind farms and night temperatures at weather stations (22 Dec 2026)
+
+- Negative result. 48 stations that gained five or more turbines within 5 km: night lows +0.00°C against neighbours (−0.10 to +0.10). 15 with a turbine within 2 km: +0.07°C (−0.14 to +0.28). Placebo scatter per station is 0.36°C.
+- Only seven stations have three or more turbines within 2 km (+0.20°C at night, but +0.25°C by day too), and none stands inside a large wind farm, so the in-farm effect reported by field campaigns is not tested.
+- Fixed after review (22 Dec): distance groups first counted only turbines built by the year after arrival, which put New Raymer, Colorado (eight turbines within 2 km added in 2011, inside its comparison years) in the 2 to 5 km group. Groups now count turbines built through the end of the six later years.
+- Summer lows rose 0.08°C at all stations, but summer highs rose 0.07°C too, which is not the night-only pattern; neither is distinguishable from zero.
+- Turbine matching ran in a browser because the build machine cannot reach the USGS site; `scripts/wind_farm_stations_match.js` reproduces it, and the output was saved by hand. Rerunning later will pick up newer turbines.
+- Arrival is known by year only; wind direction was not used; neighbours were not screened for turbines beyond the 5 km list; station moves were not looked up.
+- 18 of 80 matched stations dropped for thin data and 4 for a change in reading time.
+- Literature: a 2026 review preprint (wes-2026-118) cites no before-and-after study from routine stations; only the first 100,000 characters of it were read.
+- Earlier work added 22 Dec: Liu and others 2021 (doi 10.1007/s00376-021-0290-0) used routine station records at one Chinese wind farm (affected against unaffected station, 1981-2018; night warming up to 0.95°C). Only the abstract and press release were read, so its station distances and before-and-after periods are not confirmed. The page no longer says no routine-station study exists.
