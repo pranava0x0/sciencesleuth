@@ -362,6 +362,9 @@ def power_of_ten_units(a):
 
 UNADJUSTED = re.compile(r't[- ]?test|\banova\b|wilcoxon|mann|kruskal', re.I)
 ADJUSTED = re.compile(r'ancova|covaria|mixed|mmrm|repeated|regress|least[- ]squares?|\bls ?m|\bls\b|adjust|model|estimating|\bgee\b|stratif|baseline as', re.I)
+# "Unadjusted" and "no adjustment" say that nothing was adjusted. "No further adjustment" does not.
+NOT_ADJUSTED = re.compile(r'\bun-?adjusted\b|\bnon-?adjusted\b|\b(?:no|not|without)\s+(?:any\s+)?'
+                          r'(?:(?:covariates?|baseline|statistical|multiplicity)\s+)?adjust\w*', re.I)
 
 
 def independent_means(a):
@@ -373,7 +376,7 @@ def independent_means(a):
     the record must say the averages are plain means and name a test that adjusts for nothing.
     """
     return (str(a.get('oparam')).upper() == 'MEAN' and bool(UNADJUSTED.search(str(a.get('statisticalMethod') or '')))
-            and not ADJUSTED.search(text_of(a)))
+            and not ADJUSTED.search(NOT_ADJUSTED.sub(' ', text_of(a))))
 
 
 def spread_check(a, model):

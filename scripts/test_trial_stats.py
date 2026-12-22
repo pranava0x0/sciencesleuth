@@ -84,6 +84,11 @@ def main():
     plain = dict(lsm, oparam='MEAN', statisticalMethod='t-test, 2 sided')
     assert t.independent_means(plain) and not t.independent_means(dict(plain, statisticalMethod='ANCOVA'))
     assert not t.independent_means(dict(plain, paramType='LS Mean Difference')) and not t.independent_means(dict(plain, statisticalMethod=None))
+    # Wording that rules adjustment out must not count as adjustment, but adjusted tests stay excluded.
+    for method in ('Unadjusted t-test', 't-test, no adjustment', 't-test without covariate adjustment', 't-test, not adjusted for multiplicity'):
+        assert t.independent_means(dict(plain, statisticalMethod=method)), method
+    for method in ('Adjusted t-test', 't-test, no further adjustment', 't-test, unadjusted p; ANCOVA model'):
+        assert not t.independent_means(dict(plain, statisticalMethod=method)), method
     # Cluster designs are set aside; unequal arms give a second test.
     assert t.maybe_cluster(wide, {'title': 'A cluster-randomised trial of hand washing'}) and not t.maybe_cluster(wide, {'title': 'Drug A versus placebo'})
     assert t.arm_size_test(dict(meas=[dict(v='1', sd='0.16', n='194'), dict(v='2', sd='0.22', n='92')])) == 'se'
