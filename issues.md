@@ -245,3 +245,6 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Automatic follow-up reimported the CLI module, splitting manifests between timestamped directories. The CLI now registers its active module before importing follow-up code. Existing artifacts retained both directories.
 - Arbitrary targets inherited a fixed comparison-sector list. Follow-up now inventories every sector from 1 to 107 and processes up to four newest available comparison sectors, recording the complete bounded inventory. Target-specific progress filenames prevent overwrites.
 - Verification: the expanded search and broader follow-up both executed successfully; standard-library and browser regression checks passed at the code commit.
+
+## TIC 120977099 deeper-check review
+- Shuffled samples initially retained destination errors instead of their original uncertainties, and surrogate searches used a different BLS oversampling default. Both are fixed: paired flux/error permutation and explicit oversample=5 throughout. Identity-shuffle and unequal-uncertainty fixtures run before the corrected null. The earlier run's null statistics are superseded.
