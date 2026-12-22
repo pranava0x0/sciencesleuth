@@ -14,9 +14,9 @@ LINE = rules.amount(JURISDICTION, 'council_approval')
 SMALL = rules.amount(JURISDICTION, 'small_purchase')
 RULE = ('The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded '
         '(D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it '
-        'and whether work was divided to stay under it, which D.C. Code 2-352.02 forbids.')
+        'and whether one requirement was divided to stay under it. D.C. Code 2-354.07 forbids dividing a requirement to use small-purchase procedures (up to $100,000).')
 SOURCES = [{'label': 'D.C. Code 1-204.51', 'url': 'https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51'},
-           {'label': 'D.C. Code 2-352.02', 'url': 'https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02'},
+           {'label': 'D.C. Code 2-354.07', 'url': 'https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07'},
            {'label': 'City contract list', 'url': 'https://contracts.ocp.dc.gov/contracts/search'}]
 
 

@@ -41,6 +41,9 @@ def orders(name,where):
             return out
         next_id=max(r["OBJECT_ID"] for r in rows)
         if next_id<=last:raise ValueError("Pagination did not advance")
+        # OBJECT_ID repeats, so an id cut by the page end is read again in full.
+        if data.get("exceededTransferLimit") and min(r["OBJECT_ID"] for r in rows)<next_id:
+            rows=[r for r in rows if r["OBJECT_ID"]<next_id];next_id=max(r["OBJECT_ID"] for r in rows)
         last=next_id;out.extend(rows)
         if not data.get("exceededTransferLimit"):return out
     raise ValueError("Pagination cap reached: "+name)
