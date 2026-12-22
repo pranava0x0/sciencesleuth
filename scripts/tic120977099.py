@@ -31,6 +31,12 @@ def summary(t,f,e,p,d,epoch):
         harmonic_delta_log_likelihood=float(s['harmonic_delta_log_likelihood']),
         odd_even_sigma=float(abs(s['depth_odd'][0]-s['depth_even'][0])/math.hypot(s['depth_odd'][1],s['depth_even'][1])),
         secondary_z=float(s['depth_phased'][0]/s['depth_phased'][1]))
+def permute_blocks(t,f,e,rng):
+    indices=np.arange(len(t))
+    for ids in np.split(indices,np.flatnonzero(np.diff(t)>.1)+1):
+        blocks=[ids[i:i+12] for i in range(0,len(ids),12)]
+        indices[ids]=np.concatenate([blocks[k] for k in rng.permutation(len(blocks))])
+    return f[indices],e[indices]
 def run():
     prior=json.loads((src.ROOT/'data/research/repeat-vet-120977099.json').read_text())
     target=prior['target'];paths={}
@@ -60,16 +66,23 @@ def run():
                     original_ephemeris=summary(t,f,e,target['period_days'],target['duration_hours']/24,target['epoch_btjd']))
             if column=='PDCSAP_FLUX' and window==1.5:
                 training=(p,d,epoch)
-                row['inverted_max_z']=float(np.max(BoxLeastSquares(tt,2-ff,ee).power(periods,durations,objective='snr').depth_snr))
+                row['inverted_max_z']=float(np.max(BoxLeastSquares(tt,2-ff,ee).power(periods,durations,objective='snr',oversample=5).depth_snr))
                 rng=np.random.default_rng(120977099);maxima=[]
                 # Reorder 4-hour blocks within each contiguous observing segment.
-                segments=np.split(np.arange(len(tt)),np.flatnonzero(np.diff(tt)>.1)+1)
+                # A paired permutation retains each sample's noise weight.
+                class Identity:
+                    def permutation(self,n):return np.arange(n)
+                identity_f,identity_e=permute_blocks(tt,ff,ee,Identity())
+                assert np.array_equal(identity_f,ff) and np.array_equal(identity_e,ee)
+                identity_power=BoxLeastSquares(tt,identity_f,identity_e).power(periods,durations,objective='snr',oversample=5)
+                assert np.array_equal(identity_power.depth_snr,power.depth_snr)
+                fixture_t=np.arange(48)/72;fixture_f=np.arange(48,dtype=float);fixture_e=10.**(fixture_f%4)
+                pf,pe=permute_blocks(fixture_t,fixture_f,fixture_e,np.random.default_rng(7))
+                assert np.array_equal(pe,10.**(pf%4)), 'Flux and uncertainty pairing lost'
+                print('NULL_SELF_CHECK passed',flush=True)
                 for trial in range(64):
-                    null=ff.copy()
-                    for ids in segments:
-                        blocks=[ids[i:i+12] for i in range(0,len(ids),12)]
-                        order=rng.permutation(len(blocks));null[ids]=ff[np.concatenate([blocks[k] for k in order])]
-                    maxima.append(float(np.max(BoxLeastSquares(tt,null,ee).power(periods,durations,objective='snr').depth_snr)))
+                    null,nullerr=permute_blocks(tt,ff,ee,rng)
+                    maxima.append(float(np.max(BoxLeastSquares(tt,null,nullerr).power(periods,durations,objective='snr',oversample=5).depth_snr)))
                 observed=float(power.depth_snr[j])
                 row['block_null']=dict(block_hours=4,trials=64,maxima=maxima,observed_z=observed,exceedances=sum(x>=observed for x in maxima),
                     limit='Conditional null for this detrended light curve; blocks shorter than some tested dips; not survey-wide false-alarm probability.')
