@@ -29,7 +29,18 @@
   "parallax_mas": 0.5875,
   "phot_g_mean_mag": 14.72,
   "radial_velocity_kms": -13.4,
-  "radial_velocity_error_kms": 3.03
+  "radial_velocity_error_kms": 3.03,
+  "radius_flame": 1.54,
+  "radius_flame_range": [
+   1.48,
+   1.6
+  ],
+  "mass_flame": 1.24,
+  "mass_flame_range": [
+   1.18,
+   1.27
+  ],
+  "mass_gspphot": 1.16
  },
  "kepler_transits_observed": 2,
  "kepler_transits_note": "With this period and first crossing at day 250.6 (BJD - 2454833), crossings fall on days 250.6 and 1059.6; the next, day 1868.7, is after Kepler stopped near day 1591. The table value of 4 cannot be a count of observed crossings.",
@@ -37,12 +48,12 @@
   "value": 1.54,
   "low": 1.45,
   "high": 1.7,
-  "basis": "Our estimates from Gaia DR4 brightness, distance, reddening and temperature give 1.57 (Gaia photometric distance) to 1.72 (parallax distance); Gaia surface gravity with a 1.13 solar-mass star gives 1.53. The project validation check reports 1.54 from Gaia DR4 and 1.53 from Berger et al. 2018. The Kepler table value of 1.047 is too small for a star this luminous."
+  "basis": "Gaia DR4 (ap_xp, FLAME) gives 1.54 (1.48 to 1.60). Our own estimates from Gaia brightness, distance, reddening and temperature give 1.57 to 1.72, and Gaia surface gravity gives about 1.5. The project validation check reports 1.53 from Berger et al. 2018. The Kepler table value of 1.047 is too small for a star this luminous."
  },
  "star_mass_msun": {
-  "value": 1.13,
-  "low": 1.0,
-  "high": 1.25,
-  "basis": "TESS Input Catalog v8 value reported by the project validation check (not re-read by us); Gaia surface gravity with radius 1.54 gives 1.15."
+  "value": 1.2,
+  "low": 1.1,
+  "high": 1.3,
+  "basis": "Gaia DR4 gives 1.24 (FLAME) and 1.16 (GSP-Phot); the project validation check reports 1.13 from the TESS Input Catalog v8. The Kepler table gives 0.993."
  }
 }
