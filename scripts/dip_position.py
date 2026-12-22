@@ -28,19 +28,23 @@ def event_differences(time, flux, period, epoch, duration_hours):
     number = np.round((time - epoch) / period)
     hours = (time - epoch - number * period) * 24
     cadence = np.median(np.diff(time)) * 24
+    # A pixel that is mostly missing is left out; it must not cost whole frames.
+    usable = np.isfinite(flux).mean(axis=0) > .5
+    complete = np.isfinite(flux[:, usable]).all(axis=1)
+    need_in, need_side = .4 * duration_hours / cadence, .65 * duration_hours / cadence
     differences, events = [], []
     for event in np.unique(number):
-        inside = (number == event) & (abs(hours) < .4 * duration_hours)
-        beside = (number == event) & (abs(hours) > .7 * duration_hours) & (abs(hours) < 2 * duration_hours)
-        need_in, need_side = .4 * duration_hours / cadence, .65 * duration_hours / cadence
-        if (inside.sum() < need_in or (hours[beside] < 0).sum() < need_side
+        here = (number == event) & complete
+        inside = here & (abs(hours) < .4 * duration_hours)
+        beside = here & (abs(hours) > .7 * duration_hours) & (abs(hours) < 2 * duration_hours)
+        if (not usable.any() or inside.sum() < need_in or (hours[beside] < 0).sum() < need_side
                 or (hours[beside] > 0).sum() < need_side):
             continue
-        ok = np.isfinite(flux[beside]).all(axis=(1, 2))
-        design = np.c_[np.ones(ok.sum()), hours[beside][ok]]
-        line = np.linalg.lstsq(design, flux[beside][ok].reshape(ok.sum(), -1), rcond=None)[0]
-        expected = (line[0] + line[1] * hours[inside].mean()).reshape(flux.shape[1:])
-        differences.append(expected - np.nanmean(flux[inside], axis=0))
+        design = np.c_[np.ones(beside.sum()), hours[beside]]
+        line = np.linalg.lstsq(design, flux[beside][:, usable], rcond=None)[0]
+        image = np.full(flux.shape[1:], np.nan)
+        image[usable] = line[0] + line[1] * hours[inside].mean() - flux[inside][:, usable].mean(axis=0)
+        differences.append(image)
         events.append(int(event))
     return np.array(differences), events
 

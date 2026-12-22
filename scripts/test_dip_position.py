@@ -17,8 +17,10 @@ class DipPosition(unittest.TestCase):
         drift = 1 + .01 * np.sin(time / 3)[:, None, None]
         return time, flux * drift + rng.normal(0, 1, flux.shape)
 
-    def offset(self, dimmer):
+    def offset(self, dimmer, damage=None):
         time, flux = self.series(dimmer)
+        if damage:
+            damage(flux)
         differences, events = dp.event_differences(time, flux, 1, .5, 1)
         self.assertGreaterEqual(len(events), 10)
         found = dp.locate(differences, resamples=40)
@@ -30,6 +32,12 @@ class DipPosition(unittest.TestCase):
 
     def test_dip_on_the_star_stays_on_the_star(self):
         self.assertEqual(self.offset(0), 'consistent with this star')
+
+    def test_missing_pixel_does_not_discard_the_event(self):
+        def damage(flux):
+            flux[:, 0, 0] = np.nan
+            flux[::50, 5, 5] = np.nan
+        self.assertEqual(self.offset(1, damage), 'not from this star')
 
     def test_few_events_give_no_position(self):
         self.assertIsNone(dp.locate(np.ones((dp.MIN_EVENTS - 1, 11, 11))))
