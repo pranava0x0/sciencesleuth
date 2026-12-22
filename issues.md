@@ -184,3 +184,13 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Hourly monthly means cannot see a brief spike from one aircraft, so the page says nothing about single record highs.
 - The first pass used daily highs and lows (2008–2025) and gave the same answer with more noise; it is described on the page but its code is not in the repository.
 - Literature search found no published test of this question, but searches from the build machine could not reach Crossref or OpenAlex.
+
+## Wind farms and night temperatures at weather stations (22 Dec 2026)
+
+- Negative result. 48 stations that gained five or more turbines within 5 km: night lows +0.00°C against neighbours (−0.10 to +0.10). 14 with a turbine within 2 km: +0.01°C (−0.17 to +0.19). Placebo scatter per station is 0.36°C.
+- Only six stations have three or more turbines within 2 km, and none stands inside a large wind farm, so the in-farm effect reported by field campaigns is not tested.
+- Summer lows rose 0.08°C at all stations, but summer highs rose 0.07°C too, which is not the night-only pattern; neither is distinguishable from zero.
+- Turbine matching ran in a browser because the build machine cannot reach the USGS site; `scripts/wind_farm_stations_match.js` reproduces it, and the output was saved by hand. Rerunning later will pick up newer turbines.
+- Arrival is known by year only; wind direction was not used; neighbours were not screened for turbines beyond the 5 km list; station moves were not looked up.
+- 18 of 80 matched stations dropped for thin data and 4 for a change in reading time.
+- Literature: a 2026 review preprint (wes-2026-118) cites no before-and-after study from routine stations; only the first 100,000 characters of it were read.
