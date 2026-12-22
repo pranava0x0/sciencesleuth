@@ -261,3 +261,4 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Arrival is known by year only; wind direction was not used; neighbours were not screened for turbines beyond the 5 km list; station moves were not looked up.
 - 18 of 80 matched stations dropped for thin data and 4 for a change in reading time.
 - Literature: a 2026 review preprint (wes-2026-118) cites no before-and-after study from routine stations; only the first 100,000 characters of it were read.
+- Earlier work added 22 Dec: Liu and others 2021 (doi 10.1007/s00376-021-0290-0) used routine station records at one Chinese wind farm (affected against unaffected station, 1981-2018; night warming up to 0.95°C). Only the abstract and press release were read, so its station distances and before-and-after periods are not confirmed. The page no longer says no routine-station study exists.
