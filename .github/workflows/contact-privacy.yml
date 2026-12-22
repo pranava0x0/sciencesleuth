@@ -9,6 +9,8 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      OMP_THREAD_LIMIT: '1'
     steps:
       - name: Check out exact commit
         env:

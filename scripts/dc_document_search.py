@@ -41,7 +41,7 @@ def extract_pdf(p):
     if pending:ocrdir.mkdir(exist_ok=True)
     def ocr(i):
         stem=ocrdir/('page-%04d'%(i+1))
-        subprocess.run(['pdftoppm','-f',str(i+1),'-l',str(i+1),'-singlefile','-r','150','-png',str(p),str(stem)],check=True,timeout=90)
+        subprocess.run(['pdftoppm','-f',str(i+1),'-l',str(i+1),'-singlefile','-scale-to','2200','-png',str(p),str(stem)],check=True,timeout=90)
         subprocess.run(['tesseract',str(stem)+'.png',str(stem)],check=True,timeout=90,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         return i,stem.with_suffix('.txt').read_text()
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
