@@ -125,7 +125,7 @@ class FrozenResults(unittest.TestCase):
         outside = re.sub(r'<details>.*?</details>', '', h, flags=re.S)
         for t in re.findall(r'<table>.*?</table>', outside, re.S):
             self.assertLessEqual(len(re.findall(r'<th>', t)), 4)
-        for svg, size in (('dc-heat-record.svg', 'width="720" height="360"'), ('dc-heat-record-mobile.svg', 'width="420" height="560"')):
+        for svg, size in (('dc-heat-record.svg', 'width="720" height="360"'), ('dc-heat-record-mobile.svg', 'width="280" height="560"')):
             self.assertIn(size, (ROOT / 'docs/assets' / svg).read_text())
         self.assertIn('dc-heat-record.html', (ROOT / 'docs/index.html').read_text())
 
