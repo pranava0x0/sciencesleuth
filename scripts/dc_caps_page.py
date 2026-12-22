@@ -73,7 +73,8 @@ def build():
     near = ', '.join(f'{ag(a)} {n}' for a, n in aw['near_limit']['by_agency'])
     kinds = oc['kinds']
     order_rows = [[e(o['po']), ag(o['agency']), money(o['amount']), e(kinds.get(o['kind'], o['kind'])), e(o['note']),
-                   ', '.join(f'<a href="https://lims.dccouncil.gov/Legislation/{e(x[0])}">{e(x[0])}</a>' for x in o['records']) or 'None']
+                   ', '.join(f'<a href="https://lims.dccouncil.gov/Legislation/{e(x[0])}">{e(x[0])}</a>'
+                             + (' (for a different contract)' if x[2].startswith('Different contract') else '') for x in o['records']) or 'None']
                   for o in oc['orders']]
     lc = oc['line_comparison']
     cnt = oc['counts']
@@ -101,7 +102,7 @@ def build():
 {table(['Cap', 'What the checks found', 'Does it matter?'], summary)}
 
 <h3 id="card-limit">Why does the card limit exist, and how often is it passed?</h3>
-<p>{e(by['card_limit']['cap'])}.</p>
+<p>{e(by['card_limit']['cap'])}. Sources: the <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf">2021 CFO audit</a> (PDF p. 6) and <a href="https://lims.dccouncil.gov/Hearings/API/Public/DownloadAttachment/150FE589-4E5E-4EB6-9B52-6764F4F6742B">OCP's oversight attachments</a> (PDF p. 252).</p>
 {rule_block(by['card_limit'], src)}
 <p><strong>How often:</strong> {cc['charges']} charges in 2022–2025 were above the default limit on their date, {money(cc['total'])} or {cc['share_of_dollars']:.1%} of card dollars. The share of charges rose each year, from {recent[0]['share_of_charges']:.2%} in 2022 to {recent[3]['share_of_charges']:.2%} in 2025. From 2009 to 2013, when the limit was $2,500, it was {min(y['share_of_charges'] for y in early):.1%} to {max(y['share_of_charges'] for y in early):.1%} of charges.</p>
 <p><strong>Is it a big deal?</strong> Mostly not, on size. The FY2012 auditors, who checked charges against each cardholder's own limit, reported charges past those limits totaling $11,850. The file shows {yrs[2012]['over_n']} charges ({money(yrs[2012]['over_total'])}) in calendar 2012 above the $2,500 default. The gap suggests most charges above the default were on cards with raised limits, though the auditors may have tested a sample. The exceptions worth asking about are the few far above any ordinary raised limit: Public Works' dealer charges, a {money(catering['amount'])} catering charge and the Police coin purchase, each in the <a href="dc-case-studies.html">case studies</a>.</p>
