@@ -1,11 +1,11 @@
 {
  "checked": "2026-12-21",
- "links": 1052,
+ "links": 1051,
  "counts": {
-  "blocked": 38,
-  "broken": 17,
-  "error": 12,
-  "ok": 985
+  "blocked": 39,
+  "broken": 11,
+  "error": 11,
+  "ok": 990
  },
  "rule": "HEAD then GET; 401/403/405/406/429 counted as blocked, 404/410 as broken, network and 5xx failures as error",
  "problems": [
@@ -45,16 +45,6 @@
    "error": null,
    "final_url": null,
    "verdict": "blocked",
-   "pages": [
-    "dc-vendor-profiles.html"
-   ]
-  },
-  {
-   "url": "https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx,",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
    "pages": [
     "dc-vendor-profiles.html"
    ]
@@ -100,31 +90,11 @@
    ]
   },
   {
-   "url": "https://archive.stsci.edu/pub/kepler/target_pixel_files/0073/007300182/",
-   "status": 503,
-   "error": null,
-   "final_url": null,
-   "verdict": "error",
-   "pages": [
-    "kepler.html"
-   ]
-  },
-  {
    "url": "https://bega.dc.gov/search",
    "status": 403,
    "error": null,
    "final_url": null,
    "verdict": "blocked",
-   "pages": [
-    "dc-vendor-profiles.html"
-   ]
-  },
-  {
-   "url": "https://bega.dc.gov/search,",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
    "pages": [
     "dc-vendor-profiles.html"
    ]
@@ -140,11 +110,11 @@
    ]
   },
   {
-   "url": "https://cab.dc.gov/search/node,",
-   "status": 404,
+   "url": "https://cab.dc.gov/search/node",
+   "status": 403,
    "error": null,
    "final_url": null,
-   "verdict": "broken",
+   "verdict": "blocked",
    "pages": [
     "dc-vendor-profiles.html"
    ]
@@ -520,16 +490,6 @@
    ]
   },
   {
-   "url": "https://www.epa.gov/climate-indicators/climate-change-indicators-cherry-blossom-bloom-dates-washington-dc",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "cherry-bloom.html"
-   ]
-  },
-  {
    "url": "https://www.gao.gov/assets/a76724.html",
    "status": 403,
    "error": null,
@@ -623,16 +583,6 @@
    ]
   },
   {
-   "url": "https://www.ncei.noaa.gov/access/search/data-search/daily-summaries",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "cherry-bloom.html"
-   ]
-  },
-  {
    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743",
    "status": 400,
    "error": null,
@@ -640,16 +590,6 @@
    "verdict": "error",
    "pages": [
     "river-tunnels.html"
-   ]
-  },
-  {
-   "url": "https://www.oig.dc.gov/oig-services/reports",
-   "status": 404,
-   "error": null,
-   "final_url": null,
-   "verdict": "broken",
-   "pages": [
-    "dc-archive.html"
    ]
   },
   {
@@ -686,6 +626,7 @@
  "ok": [
   "http://www.abctsi.com/",
   "http://www.abctsi.com/procurement.cfm",
+  "https://19january2025snapshot.epa.gov/climate-indicators/cherry-blossoms",
   "https://51st.news/gas-explosion-1433-columbia-tenants-housing-affordability/",
   "https://api.starglass.cfa.harvard.edu/public/plates/p/dnb03344",
   "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8594900/floodlevels.json",
@@ -700,6 +641,7 @@
   "https://api.usaspending.gov/api/v2/recipient/8fc32b54-1e83-4c0e-64f9-4dd7d03455c4-C/?year=all",
   "https://api.usaspending.gov/api/v2/recipient/94853e7b-47ae-4c69-ac86-da9d0b9824ca-P/?year=all",
   "https://api.usaspending.gov/api/v2/recipient/f8741bd5-d69c-f3e0-69b9-093f0f15566a-C/?year=all",
+  "https://app.cab.dc.gov/CabAsp/Entire_Board_Database.aspx",
   "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.125",
   "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.140",
   "https://app.leg.wa.gov/RCW/default.aspx?cite=39.26.210",
@@ -711,6 +653,7 @@
   "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003850464/",
   "https://archive.stsci.edu/pub/kepler/lightcurves/",
   "https://archive.stsci.edu/pub/kepler/lightcurves/0073/007300182/",
+  "https://archive.stsci.edu/pub/kepler/target_pixel_files/0073/007300182/",
   "https://arxiv.org/abs/0911.1326",
   "https://arxiv.org/abs/1710.06758",
   "https://arxiv.org/abs/1911.05068",
@@ -1548,6 +1491,7 @@
   "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/DCSS_11-22-13_0.pdf",
   "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20January%2015%202019.REV__0.pdf",
   "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20July%2015%202019.REV_.pdf",
+  "https://oig.dc.gov/audit-reports",
   "https://oig.dc.gov/newsroom/press-release/vendor-office-supplies-found-guilty-bribery-dcps",
   "https://oig.dc.gov/search?search_api_fulltext=APCO",
   "https://oig.dc.gov/search?search_api_fulltext=CitySchools",
@@ -1644,6 +1588,7 @@
   "https://www.nbcnews.com/nightly-news/did-small-town-treasurer-commit-big-time-fraud-fund-horse-flna1b6021875",
   "https://www.nbcwashington.com/news/local/dc-has-spent-over-20-million-on-migrant-crisis-in-past-year/3384352/",
   "https://www.nbcwashington.com/news/local/former-hra-volunteers-claim-they-were-let-go-after-raising-concerns-about-shelter-conditions/3561034/",
+  "https://www.ncei.noaa.gov/cdo-web/",
   "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
   "https://www.oig.dc.gov/sites/default/files/Documents/OIG%20Management%20Implication%20Report%2023-R-002%20--%20Contracts%20in%20Excess%20of%20%241%20Million%20Awarded%20Without%20Council%20Approval.pdf",
   "https://www.oig.dc.gov/sites/default/files/Reports/DCOIG_Report_2026-ES-01_0.pdf",
