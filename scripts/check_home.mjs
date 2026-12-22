@@ -27,7 +27,7 @@ let socket;
 try {
   const endpoint = await new Promise((resolve,reject)=>{
     let stderr='';
-    const timer=setTimeout(()=>reject(Error('Chrome startup timeout')),15000);
+    const timer=setTimeout(()=>reject(Error('Chrome startup timeout')),45000);
     browser.stderr.on('data',b=>{stderr+=b.toString();const m=stderr.match(/DevTools listening on (ws:\/\/\S+)/);
       if(m){clearTimeout(timer);resolve(m[1]);}});
     browser.on('error',reject);
