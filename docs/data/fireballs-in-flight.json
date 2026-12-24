@@ -8,6 +8,10 @@
   "distance_km": 36743,
   "speed_across_view_km_s": 9.5,
   "speed_error_km_s": 0.8,
+  "speed_range_any_four_bands_km_s": [
+   7.7,
+   10.9
+  ],
   "speed_between_bands_km_s": [
    4.2,
    8.4,
@@ -409,6 +413,10 @@
   "distance_km": 39820,
   "speed_across_view_km_s": 12.8,
   "speed_error_km_s": 0.4,
+  "speed_range_any_four_bands_km_s": [
+   12.4,
+   13.1
+  ],
   "speed_between_bands_km_s": [
    10.9,
    12.9,
@@ -680,6 +688,10 @@
   "distance_km": 40841,
   "speed_across_view_km_s": 9.9,
   "speed_error_km_s": 1.2,
+  "speed_range_any_four_bands_km_s": [
+   9.9,
+   9.9
+  ],
   "speed_between_bands_km_s": [
    14.3,
    6.5,
