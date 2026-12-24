@@ -1,0 +1,39 @@
+{
+ "sensors": {
+  "waves": 6,
+  "waves_alarmed": 5,
+  "no_wave": 10,
+  "no_wave_alarmed": 0,
+  "strong_earthquakes": 57,
+  "earthquakes_alarmed": 5,
+  "within_minutes": 30
+ },
+ "heights": {
+  "cases": 12,
+  "in_range": 9,
+  "formula_miss": 2.77,
+  "guess_m": 37,
+  "guess_miss": 3.27
+ },
+ "timing": {
+  "signs": 14,
+  "in_range": 8,
+  "needed": 9
+ },
+ "slopes": {
+  "mapped": 239,
+  "readable": 216,
+  "collapsed": 1,
+  "slope_years": 1088,
+  "rate_per_year": [
+   9.9e-05,
+   0.000919,
+   0.004297
+  ],
+  "hidden_usable": 3,
+  "hidden_found": 1,
+  "other_slides": 9,
+  "nearest_km": 0.6,
+  "others_within_500m": 0
+ }
+}
