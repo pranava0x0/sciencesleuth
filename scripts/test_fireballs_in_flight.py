@@ -71,17 +71,18 @@ class Page(unittest.TestCase):
         for path, text in self.outputs.items():
             self.assertEqual(path.read_text(encoding='utf-8'), text, path.name)
 
-    def test_every_moving_spot_is_absent_in_the_other_frames(self):
-        """Swap the frames: nothing at the fireball's positions ten minutes before or after."""
+    def test_every_spot_is_absent_ten_minutes_before_and_after(self):
+        """Compare only the two neighboring frames, so a lasting spot would show up."""
         for key, event in f.EVENTS.items():
-            for band in event['head_bands']:
-                frames = self.saved[key]['bands'][str(band)]
-                here = self.found[key]['spots'][str(band)]['head']
-                zero = [1e6 * a for a in f.scan_angles(event['latitude'], event['longitude'], event['listed_height_km'], event['satellite_longitude'])]
-                for other, rest in (('before', 'after'), ('after', 'before')):
-                    swapped = dict(event=frames[other], before=frames['event'], after=frames[rest])
-                    for spot in f.find_spots(swapped):
-                        self.assertGreater(math.hypot(spot['x'] - zero[0] - here['x'], spot['y'] - zero[1] - here['y']), 60, (key, band, other))
+            zero = [1e6 * a for a in f.scan_angles(event['latitude'], event['longitude'], event['listed_height_km'], event['satellite_longitude'])]
+            for band, record in self.found[key]['spots'].items():
+                here = record['head'] or (record['all'] or [None])[0]
+                if not here:
+                    continue
+                frames = self.saved[key]['bands'][band]
+                for frame, other in (('before', 'after'), ('after', 'before')):
+                    for spot in f.find_spots(dict(event=frames[frame], before=frames[other], after=frames[other])):
+                        self.assertGreater(math.hypot(spot['x'] - zero[0] - here['x'], spot['y'] - zero[1] - here['y']), 60, (key, band, frame))
 
     def test_true_band_order_fits_best(self):
         for key, event in self.found.items():
@@ -91,8 +92,9 @@ class Page(unittest.TestCase):
     def test_text_matches_measurements(self):
         html = self.outputs[f.DOCS / 'fireballs-in-flight.html']
         speeds = [round(e['speed_across_view_km_s']) for e in self.found.values()]
-        self.assertIn('about {}, {} and {} kilometers per second'.format(*speeds), html)
-        self.assertEqual((min(speeds), max(speeds)), (10, 13))   # quoted on the home page
+        self.assertTrue(6 <= speeds[0] <= 11)
+        self.assertIn(f'6 to 11 kilometers per second in 2020, about {speeds[1]} in 2021 and about {speeds[2]} in 2025', html)
+        self.assertIn(f'between about 6 and {max(speeds)} km per second', (f.DOCS / 'index.html').read_text(encoding='utf-8'))
         self.assertEqual(len(self.found['2020']['bands_with_spot']), 16)
         for tag in ('details', 'table', 'figure', 'p', 'td'):
             self.assertEqual(len(re.findall(f'<{tag}[ >]', html)), html.count(f'</{tag}>'), tag)

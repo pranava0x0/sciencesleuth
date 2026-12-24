@@ -142,7 +142,7 @@ def himawari(moment, centre, half=2000e-6):
 
 
 def lightning_mapper(satellite, moment, latitude, longitude):
-    """Light detections within 1.5 degrees and two seconds: time, latitude, longitude, energy (fJ)."""
+    """Light detections within 1.5 degrees, from 1 s before to 4 s after: time, latitude, longitude, energy (fJ)."""
     rows, files = [], []
     for name in listing('noaa-' + satellite, f'GLM-L2-LCFA/{moment:%Y/%j/%H}/'):
         if not -25 <= (start_time(name) - moment).total_seconds() <= 5:
