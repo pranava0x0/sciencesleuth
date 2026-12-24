@@ -91,6 +91,11 @@ class Page(unittest.TestCase):
                 for frame in ('before', 'after'):
                     self.assertLess(peak(frame), .5 * peak('event'), (key, band, frame))
 
+    def test_search_table_matches_the_three_fireballs(self):
+        search = f.search_table()
+        self.assertEqual(search['goes']['within_2_s'], [f"{e['time']} {e['satellite']}" for e in f.EVENTS.values()])
+        self.assertEqual(search['himawari']['within_2_s'], ['2021-12-10T01:19:05 himawari8'])
+
     def test_true_band_order_fits_best(self):
         for key, event in self.found.items():
             self.assertEqual(event['orders_fitting_as_well'], 1, key)

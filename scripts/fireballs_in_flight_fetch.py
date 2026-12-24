@@ -20,7 +20,7 @@ import urllib.request
 import h5py
 import numpy as np
 
-from fireballs_in_flight import EVENTS, EVIDENCE, HIMAWARI, scan_angles
+from fireballs_in_flight import EVENTS, EVIDENCE, HIMAWARI, NEAR_MISS, scan_angles
 
 HALF = 650e-6   # half width of the saved square, in radians seen from the satellite (about 25 km)
 FRAMES = {'before': -10, 'event': 0, 'after': 10}
@@ -118,10 +118,10 @@ def crop(satellite, name, centre):
                 'counts': [int(v) for v in counts.ravel()]}
 
 
-def himawari(moment, centre, half=2000e-6):
-    """Band 12 of Himawari-8, the tenth of the disk that holds the place."""
-    name = (f'AHI-L1b-FLDK/{moment:%Y/%m/%d/%H%M}/HS_H08_{moment:%Y%m%d_%H%M}_B12_FLDK_R20_S{HIMAWARI["segment"]:02d}10.DAT.bz2')
-    raw = bz2.decompress(get('https://noaa-himawari8.s3.amazonaws.com/' + name))
+def himawari(moment, centre, half=2000e-6, number=8, band=12, segment=HIMAWARI['segment']):
+    """One 2 km band of a Himawari satellite, the tenth of the disk that holds the place."""
+    name = f'AHI-L1b-FLDK/{moment:%Y/%m/%d/%H%M}/HS_H{number:02d}_{moment:%Y%m%d_%H%M}_B{band:02d}_FLDK_R20_S{segment:02d}10.DAT.bz2'
+    raw = bz2.decompress(get(f'https://noaa-himawari{number}.s3.amazonaws.com/{name}'))
     blocks, at = {}, 0
     for _ in range(struct.unpack('<H', raw[3:5])[0]):
         blocks[raw[at]] = at
@@ -182,7 +182,15 @@ def main():
             other = scan_angles(event['latitude'], event['longitude'], event['listed_height_km'], HIMAWARI['longitude'], sweep='y')
             began = dt.datetime.fromisoformat(HIMAWARI['frame'])
             saved['himawari_band_12'] = {f: himawari(began + dt.timedelta(minutes=m), other) for f, m in FRAMES.items()}
-        (EVIDENCE / f'{key}.json').write_text(json.dumps(saved, separators=(',', ':')) + '\n')
+        write(key, saved)
+    centre = scan_angles(NEAR_MISS['latitude'], NEAR_MISS['longitude'], NEAR_MISS['height_km'], HIMAWARI['longitude'], sweep='y')
+    began = dt.datetime.fromisoformat(NEAR_MISS['frame'])
+    write('near-miss-2024', {'time': NEAR_MISS['time'], 'satellite': 'himawari9', 'bands': {
+        str(b): {f: himawari(began + dt.timedelta(minutes=m), centre, HALF, 9, b, NEAR_MISS['segment']) for f, m in FRAMES.items()} for b in NEAR_MISS['bands']}})
+
+
+def write(name, saved):
+    (EVIDENCE / f'{name}.json').write_text(json.dumps(saved, separators=(',', ':')) + '\n')
 
 
 if __name__ == '__main__':

@@ -10,6 +10,7 @@ from band to band, is a moving object; shift divided by the time between bands i
 across the line of sight.
 """
 import base64
+import csv
 import itertools
 import json
 import math
@@ -35,6 +36,8 @@ EVENTS = {
                  energy_kt=0.082, listed_height_km=41, head_bands=(5, 2, 1, 3), second_spot=(5,)),
 }
 HIMAWARI = dict(longitude=140.7, frame='2021-12-10T01:10:00', segment=9)
+# The closest other match in the search: Himawari-9 passed about 2.5 s before the listed time.
+NEAR_MISS = dict(time='2024-06-18T13:51:19', latitude=44.3, longitude=173.2, height_km=35, frame='2024-06-18T13:50:00', segment=2, bands=(5, 6, 7, 12))
 
 # Seconds between each band and band 9, from NOAA's documentation of the camera, and the
 # speed (microradians per second) at which the camera's view sweeps across a scene.
@@ -256,6 +259,24 @@ def mapper_2020(saved):
     return dict(detections=len(rows), first_s=rows[0][0], last_s=rows[-1][0])
 
 
+def search_table():
+    """Counts from the list search (scripts/fireballs_in_flight_search.py)."""
+    with open(EVIDENCE / 'search.csv', newline='') as f:
+        rows = list(csv.DictReader(f))
+    counts = {}
+    for name in ('goes', 'himawari'):
+        chosen = [r for r in rows if r['satellite'].startswith(name)]
+        counts[name] = dict(pairings=len(chosen), within_2_s=[f"{r['time_utc']} {r['satellite']}" for r in chosen if r['within_2_s'] == 'yes'])
+    return counts
+
+
+def near_miss():
+    """Spots near the listed place in the Himawari-9 pictures of June 2024, per band."""
+    bands = json.loads((EVIDENCE / 'near-miss-2024.json').read_text())['bands']
+    centre = [1e6 * a for a in scan_angles(NEAR_MISS['latitude'], NEAR_MISS['longitude'], NEAR_MISS['height_km'], HIMAWARI['longitude'], sweep='y')]
+    return {b: sum(math.hypot(s['x'] - centre[0], s['y'] - centre[1]) < 450 for s in find_spots(frames)) for b, frames in bands.items()}
+
+
 def results():
     saved = {k: json.loads((EVIDENCE / f'{k}.json').read_text()) for k in EVENTS}
     out, spots = {}, {}
@@ -335,7 +356,7 @@ def chart(saved, found, phone=False):
 
 # --- page -----------------------------------------------------------------------------------
 
-def page(found):
+def page(found, search):
     a, b, c = found['2020'], found['2021'], found['2025']
     # The 2020 fit is poor (several overexposed colors), so the page gives a range instead of one value.
     span = '{:.0f} to {:.0f}'.format(*a['speed_range_any_four_bands_km_s'])
@@ -369,7 +390,7 @@ def page(found):
 <p>We found the 2020 fireball by accident while looking for something else. We then went through NASA’s list from July 2017 on, worked out when each satellite’s camera passed over each place, and opened the pictures where the two times nearly matched.</p>
 <p>The speed comes from a detail of the camera. It records 16 colors of light, visible and infrared, one after another, spread over about 1.3 seconds. Something standing still appears in the same place in every color. Something moving appears in a slightly different place each time. The distance between those places, divided by the time between them, is the speed.</p>
 <h3>The results</h3>
-<p>We checked 247 pairings of a listed fireball with a US satellite that could see it. In three, the camera passed over the place within about two seconds of the fireball, and all three pictures show it: a bright spot that is absent ten minutes before and after. A fourth match, from Japan’s Himawari-9 satellite in June 2024, showed no clear fireball. Our estimate of the camera’s timing was off by a second or two, so we may have missed others.</p>
+<p>We checked {search['goes']['pairings']} pairings of a listed fireball with a US satellite that could see it. In three, the camera passed over the place within about two seconds of the fireball, and all three pictures show it: a bright spot that is absent ten minutes before and after. We also checked {search['himawari']['pairings']} pairings with Japan’s Himawari satellites. One of them matched, for the 2021 fireball. The next closest, in June 2024, was about 2.5 seconds early and showed no clear fireball. Our estimate of the US camera’s timing was off by about a second, so we may have missed others.</p>
 <div class="table-wrap"><table><thead><tr><th>Date and time (UTC) and place</th><th>Energy, tons of TNT</th><th>Satellite</th><th>Colors showing the fireball or its glow</th><th>Speed across the view, km/s</th></tr></thead><tbody>{seen}</tbody></table></div>
 <p>The 2020 fireball is the clearest: it shows in all 16 colors, and a separate lightning detector on the same satellite recorded its flash. The 2021 fireball may also appear in a picture from Japan’s Himawari-8 satellite. If so, two viewpoints put it about {(heights[0] + heights[-1]) / 2:.0f} km above the ground, close to NASA’s {b['two_satellite_position']['listed_height_km']} km. The 2025 fireball was <a href="https://www.abc.net.au/news/2025-04-22/green-flash-likely-meteor-not-lyrids-shower-over-qld-nsw/105200466">seen by many people in Australia</a>.</p>
 <p>In 2020 several later infrared (heat) pictures, and in 2021 one, show a glow left behind after the bright front had moved on. In 2025 a glow stayed at one point throughout.</p>
@@ -380,7 +401,7 @@ def page(found):
 <details><summary>Position of the spot in each color</summary><p>Positions are in microradians east and north of the place NASA lists, as seen from the satellite; one microradian is about 40 meters there. “Moving” marks the colors used for the speed. “Glow” marks spots more than one pixel (56 microradians) behind the moving front. “Near front” marks spots close to it that we did not use, because the heat pictures mix the front with its glow.</p><div class="table-wrap"><table><thead><tr><th>Color</th><th>Seconds after first color</th><th>2020</th><th>2021</th><th>2025</th></tr></thead><tbody>{bands}</tbody></table></div></details>
 <details><summary>How the speed was measured</summary><p>For each color we subtract the brighter of the pictures ten minutes earlier and later, take out slow cloud changes, and keep groups of pixels at least five times brighter than the noise. The brightness-weighted center of each group is its position. A straight line fitted to position against time gives the speed. Time offsets between colors come from NOAA’s documentation of the camera.</p><p>As a test, we shuffled the color times into every possible order. The true order fits best each time. That is weak evidence for 2025, which has only 24 possible orders, and for 2020, where the second-best order fits nearly as well (a misfit of {a['second_best_chi2']} against {a['fit_chi2']}).</p><div class="table-wrap"><table><thead><tr><th>Fireball</th><th>Colors used</th><th>Speed, km/s</th><th>Speed between successive colors, km/s</th><th>Misfit (chi-squared) for degrees of freedom</th><th>Orders that fit as well</th></tr></thead><tbody>{fits}</tbody></table></div><p>The ± values assume steady motion, which the 2020 and 2025 fits do not support well. For 2020 the table shows the fit to all six colors. Fits to any four or more of them give {span} km/s, the range quoted above. In 2025 the 1.6 µm picture shows two spots. The brighter one sits where the heat colors also show a fixed glow, so we treat it as a flare and use the second spot.</p><p><strong>Height in 2021.</strong> We draw a line from each satellite to its spot and find where the lines pass closest. The first three GOES-17 colors give {heights[0]} to {heights[-1]} km. The Himawari-8 spot is {b['two_satellite_position']['himawari_spot']['pixels']} pixels in one color (9.6 µm). An unrelated spot this bright would land in the right place by chance about 1 to 3 percent of the time, by a separate estimate that is not in the published code.</p><p><strong>Lightning detector in 2020.</strong> It recorded {mapper['detections']:,} detections from {mapper['first_s']:.1f} to {mapper['last_s']:.1f} seconds after the listed time, along the same path as the camera’s spots but 0.9 seconds later than our estimate of the camera time. We have not explained that offset. It does not affect the speeds, which depend only on the time between colors.</p></details>
 <details><summary>Other searches</summary><p>A search of NASA’s <a href="https://neo-bolide.ndc.nasa.gov/">list of fireballs seen by the lightning detectors</a> found four more in flight, two of them less certain. They are not analyzed on this page. About 35 spacecraft and rocket re-entries gave nothing new. We checked 12 large fireballs for dust trails. The only real trail we found had already been published. The check also missed a trail that was already known, so it could have missed others. One streak that looked like a dust trail over New Zealand in 2022 turned out to be low cloud.</p><p>We did not check NASA’s fireball website for pictures of these three, or most social media.</p></details>
-<details><summary>Data and code</summary><p>Pictures: NOAA’s public archives of <a href="https://registry.opendata.aws/noaa-goes/">GOES-16, 17 and 18</a> and <a href="https://registry.opendata.aws/noaa-himawari/">Himawari-8</a>. Fireball list: <a href="https://cneos.jpl.nasa.gov/fireballs/">NASA Jet Propulsion Laboratory</a>, copy of 18 December 2026.</p><p><a href="data/fireballs-in-flight.json" download>All measurements (JSON)</a> · <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/fireballs-in-flight">Saved picture crops</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireballs_in_flight_fetch.py">Download script</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireballs_in_flight.py">Analysis script</a></p></details>
+<details><summary>Data and code</summary><p>Pictures: NOAA’s public archives of <a href="https://registry.opendata.aws/noaa-goes/">GOES-16, 17 and 18</a> and <a href="https://registry.opendata.aws/noaa-himawari/">Himawari-8</a>. Fireball list: <a href="https://cneos.jpl.nasa.gov/fireballs/">NASA Jet Propulsion Laboratory</a>, copy of 18 December 2026.</p><p><a href="data/fireballs-in-flight.json" download>All measurements (JSON)</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/fireballs-in-flight/search.csv">Every pairing checked (CSV)</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireballs_in_flight_search.py">Search script</a> · <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/fireballs-in-flight">Saved picture crops</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireballs_in_flight_fetch.py">Download script</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireballs_in_flight.py">Analysis script</a></p></details>
 <p><a href="./">← All investigations</a></p>
 </main><footer><a href="./">Science Sleuth</a><span>Data retrieved 24 December 2026</span></footer><script src="navigation.js?v=3"></script></body></html>
 '''
@@ -388,10 +409,12 @@ def page(found):
 
 def outputs():
     found, saved = results()
-    return {DOCS / 'data/fireballs-in-flight.json': json.dumps(found, indent=1, ensure_ascii=False) + '\n',
+    search = search_table()
+    record = dict(found, search=search, near_miss_2024_spots_by_band=near_miss())
+    return {DOCS / 'data/fireballs-in-flight.json': json.dumps(record, indent=1, ensure_ascii=False) + '\n',
             DOCS / 'assets/fireballs-in-flight.svg': chart(saved, found),
             DOCS / 'assets/fireballs-in-flight-mobile.svg': chart(saved, found, phone=True),
-            DOCS / 'fireballs-in-flight.html': page(found)}
+            DOCS / 'fireballs-in-flight.html': page(found, search)}
 
 
 def main(check=False):
