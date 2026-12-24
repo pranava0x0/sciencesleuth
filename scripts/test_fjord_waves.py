@@ -56,6 +56,7 @@ class FjordWaves(unittest.TestCase):
             self.assertIn(part, self.text)
         self.assertIn('5 of 6 waves detected', self.text)
         self.assertIn('1 of the 216 slopes', self.text)
+        self.assertIn('Our first version did not support a 30-minute claim.', self.text)
 
 
 if __name__ == '__main__':
