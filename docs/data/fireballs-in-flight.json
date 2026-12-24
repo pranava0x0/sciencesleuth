@@ -1,0 +1,955 @@
+{
+ "2020": {
+  "time_utc": "2020-10-23T20:51:38",
+  "satellite": "GOES-16",
+  "latitude": 30.0,
+  "longitude": -71.9,
+  "energy_tons_tnt": 1100,
+  "distance_km": 36743,
+  "speed_across_view_km_s": 9.5,
+  "speed_error_km_s": 0.8,
+  "speed_between_bands_km_s": [
+   4.2,
+   8.4,
+   15.5,
+   7.0,
+   2.0
+  ],
+  "head_bands": [
+   6,
+   5,
+   2,
+   1,
+   3,
+   4
+  ],
+  "fit_chi2": 42.6,
+  "fit_degrees_of_freedom": 8,
+  "orders_fitting_as_well": 1,
+  "orders_tried": 720,
+  "second_best_chi2": 51.6,
+  "bands_with_spot": [
+   6,
+   12,
+   11,
+   5,
+   10,
+   15,
+   2,
+   9,
+   1,
+   8,
+   14,
+   3,
+   7,
+   13,
+   16,
+   4
+  ],
+  "spots": {
+   "6": {
+    "seconds_from_band_9": -0.642,
+    "color": "2.2 µm",
+    "head": {
+     "x": -77.0,
+     "y": -69.6,
+     "strength": 92.7,
+     "pixels": 6,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": -77.0,
+      "y": -69.6,
+      "strength": 92.7,
+      "pixels": 6,
+      "flagged": true
+     },
+     {
+      "x": 174.1,
+      "y": 197.8,
+      "strength": 7.4,
+      "pixels": 2,
+      "flagged": false
+     },
+     {
+      "x": -217.9,
+      "y": 280.5,
+      "strength": 5.7,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "12": {
+    "seconds_from_band_9": -0.542,
+    "color": "9.6 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -92.9,
+      "y": -35.6,
+      "strength": 111.5,
+      "pixels": 11,
+      "flagged": false
+     }
+    ]
+   },
+   "11": {
+    "seconds_from_band_9": -0.535,
+    "color": "8.4 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -82.6,
+      "y": -57.1,
+      "strength": 46.5,
+      "pixels": 9,
+      "flagged": false
+     }
+    ]
+   },
+   "5": {
+    "seconds_from_band_9": -0.359,
+    "color": "1.6 µm",
+    "head": {
+     "x": -62.9,
+     "y": -99.1,
+     "strength": 111.3,
+     "pixels": 17,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": -62.9,
+      "y": -99.1,
+      "strength": 111.3,
+      "pixels": 17,
+      "flagged": true
+     },
+     {
+      "x": 168.2,
+      "y": 201.7,
+      "strength": 19.4,
+      "pixels": 10,
+      "flagged": false
+     },
+     {
+      "x": 85.3,
+      "y": 232.7,
+      "strength": 10.2,
+      "pixels": 4,
+      "flagged": false
+     }
+    ]
+   },
+   "10": {
+    "seconds_from_band_9": -0.267,
+    "color": "7.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -63.6,
+      "y": -93.0,
+      "strength": 233.4,
+      "pixels": 12,
+      "flagged": false
+     }
+    ]
+   },
+   "15": {
+    "seconds_from_band_9": -0.256,
+    "color": "12.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -70.1,
+      "y": -81.0,
+      "strength": 64.9,
+      "pixels": 12,
+      "flagged": false
+     }
+    ]
+   },
+   "2": {
+    "seconds_from_band_9": -0.055,
+    "color": "red",
+    "head": {
+     "x": -32.8,
+     "y": -162.3,
+     "strength": 146.5,
+     "pixels": 26,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": -32.8,
+      "y": -162.3,
+      "strength": 146.5,
+      "pixels": 26,
+      "flagged": true
+     },
+     {
+      "x": 169.0,
+      "y": 208.5,
+      "strength": 46.7,
+      "pixels": 45,
+      "flagged": false
+     },
+     {
+      "x": 144.5,
+      "y": 317.4,
+      "strength": 33.1,
+      "pixels": 8,
+      "flagged": false
+     }
+    ]
+   },
+   "9": {
+    "seconds_from_band_9": 0,
+    "color": "6.9 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -30.1,
+      "y": -172.0,
+      "strength": 152.4,
+      "pixels": 15,
+      "flagged": false
+     }
+    ]
+   },
+   "1": {
+    "seconds_from_band_9": 0.179,
+    "color": "blue",
+    "head": {
+     "x": 8.5,
+     "y": -252.6,
+     "strength": 70.0,
+     "pixels": 4,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": 8.5,
+      "y": -252.6,
+      "strength": 70.0,
+      "pixels": 4,
+      "flagged": false
+     },
+     {
+      "x": 152.5,
+      "y": 214.9,
+      "strength": 29.5,
+      "pixels": 16,
+      "flagged": false
+     },
+     {
+      "x": -194.3,
+      "y": 280.0,
+      "strength": 13.0,
+      "pixels": 10,
+      "flagged": false
+     }
+    ]
+   },
+   "8": {
+    "seconds_from_band_9": 0.267,
+    "color": "6.2 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -41.0,
+      "y": -150.3,
+      "strength": 443.1,
+      "pixels": 13,
+      "flagged": false
+     }
+    ]
+   },
+   "14": {
+    "seconds_from_band_9": 0.319,
+    "color": "11.2 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -41.4,
+      "y": -146.1,
+      "strength": 126.9,
+      "pixels": 17,
+      "flagged": false
+     }
+    ]
+   },
+   "3": {
+    "seconds_from_band_9": 0.402,
+    "color": "near-infrared",
+    "head": {
+     "x": 28.7,
+     "y": -289.9,
+     "strength": 94.6,
+     "pixels": 10,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": 28.7,
+      "y": -289.9,
+      "strength": 94.6,
+      "pixels": 10,
+      "flagged": true
+     },
+     {
+      "x": 167.8,
+      "y": 207.7,
+      "strength": 30.4,
+      "pixels": 11,
+      "flagged": false
+     },
+     {
+      "x": 85.9,
+      "y": 232.8,
+      "strength": 12.7,
+      "pixels": 4,
+      "flagged": false
+     }
+    ]
+   },
+   "7": {
+    "seconds_from_band_9": 0.535,
+    "color": "3.9 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -52.5,
+      "y": -119.5,
+      "strength": 799.7,
+      "pixels": 26,
+      "flagged": false
+     }
+    ]
+   },
+   "13": {
+    "seconds_from_band_9": 0.551,
+    "color": "10.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -35.8,
+      "y": -158.0,
+      "strength": 133.1,
+      "pixels": 18,
+      "flagged": false
+     }
+    ]
+   },
+   "16": {
+    "seconds_from_band_9": 0.579,
+    "color": "13.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -48.8,
+      "y": -128.0,
+      "strength": 99.2,
+      "pixels": 10,
+      "flagged": false
+     }
+    ]
+   },
+   "4": {
+    "seconds_from_band_9": 0.642,
+    "color": "1.4 µm",
+    "head": {
+     "x": 35.5,
+     "y": -301.4,
+     "strength": 499.8,
+     "pixels": 11,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": 35.5,
+      "y": -301.4,
+      "strength": 499.8,
+      "pixels": 11,
+      "flagged": false
+     }
+    ]
+   }
+  },
+  "lightning_mapper": {
+   "detections": 1013,
+   "first_s": 0.01,
+   "last_s": 1.984
+  }
+ },
+ "2021": {
+  "time_utc": "2021-12-10T01:19:05",
+  "satellite": "GOES-17",
+  "latitude": -47.5,
+  "longitude": 172.6,
+  "energy_tons_tnt": 170,
+  "distance_km": 39820,
+  "speed_across_view_km_s": 12.8,
+  "speed_error_km_s": 0.4,
+  "speed_between_bands_km_s": [
+   10.9,
+   12.9,
+   12.3,
+   14.7
+  ],
+  "head_bands": [
+   6,
+   5,
+   2,
+   1,
+   3
+  ],
+  "fit_chi2": 4.1,
+  "fit_degrees_of_freedom": 6,
+  "orders_fitting_as_well": 1,
+  "orders_tried": 120,
+  "second_best_chi2": 25.9,
+  "bands_with_spot": [
+   6,
+   12,
+   5,
+   2,
+   1,
+   3,
+   7
+  ],
+  "spots": {
+   "6": {
+    "seconds_from_band_9": -0.642,
+    "color": "2.2 µm",
+    "head": {
+     "x": -68.0,
+     "y": 45.9,
+     "strength": 54.5,
+     "pixels": 6,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": -68.0,
+      "y": 45.9,
+      "strength": 54.5,
+      "pixels": 6,
+      "flagged": true
+     }
+    ]
+   },
+   "12": {
+    "seconds_from_band_9": -0.542,
+    "color": "9.6 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -82.9,
+      "y": 4.8,
+      "strength": 22.4,
+      "pixels": 3,
+      "flagged": false
+     }
+    ]
+   },
+   "11": {
+    "seconds_from_band_9": -0.535,
+    "color": "8.4 µm",
+    "head": null,
+    "all": []
+   },
+   "5": {
+    "seconds_from_band_9": -0.359,
+    "color": "1.6 µm",
+    "head": {
+     "x": -94.2,
+     "y": -26.7,
+     "strength": 32.5,
+     "pixels": 4,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": -94.2,
+      "y": -26.7,
+      "strength": 32.5,
+      "pixels": 4,
+      "flagged": true
+     }
+    ]
+   },
+   "10": {
+    "seconds_from_band_9": -0.267,
+    "color": "7.3 µm",
+    "head": null,
+    "all": []
+   },
+   "15": {
+    "seconds_from_band_9": -0.256,
+    "color": "12.3 µm",
+    "head": null,
+    "all": []
+   },
+   "2": {
+    "seconds_from_band_9": -0.055,
+    "color": "red",
+    "head": {
+     "x": -138.7,
+     "y": -114.3,
+     "strength": 19.7,
+     "pixels": 5,
+     "flagged": true
+    },
+    "all": [
+     {
+      "x": -138.7,
+      "y": -114.3,
+      "strength": 19.7,
+      "pixels": 5,
+      "flagged": true
+     },
+     {
+      "x": 247.5,
+      "y": -76.3,
+      "strength": 5.4,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "9": {
+    "seconds_from_band_9": 0,
+    "color": "6.9 µm",
+    "head": null,
+    "all": []
+   },
+   "1": {
+    "seconds_from_band_9": 0.179,
+    "color": "blue",
+    "head": {
+     "x": -165.5,
+     "y": -181.3,
+     "strength": 14.8,
+     "pixels": 1,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": -165.5,
+      "y": -181.3,
+      "strength": 14.8,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "8": {
+    "seconds_from_band_9": 0.267,
+    "color": "6.2 µm",
+    "head": null,
+    "all": []
+   },
+   "14": {
+    "seconds_from_band_9": 0.319,
+    "color": "11.2 µm",
+    "head": null,
+    "all": []
+   },
+   "3": {
+    "seconds_from_band_9": 0.402,
+    "color": "near-infrared",
+    "head": {
+     "x": -213.9,
+     "y": -247.0,
+     "strength": 6.0,
+     "pixels": 3,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": -213.9,
+      "y": -247.0,
+      "strength": 6.0,
+      "pixels": 3,
+      "flagged": false
+     }
+    ]
+   },
+   "7": {
+    "seconds_from_band_9": 0.535,
+    "color": "3.9 µm",
+    "head": null,
+    "all": [
+     {
+      "x": -151.5,
+      "y": -140.4,
+      "strength": 16.6,
+      "pixels": 3,
+      "flagged": false
+     }
+    ]
+   },
+   "13": {
+    "seconds_from_band_9": 0.551,
+    "color": "10.3 µm",
+    "head": null,
+    "all": []
+   },
+   "16": {
+    "seconds_from_band_9": 0.579,
+    "color": "13.3 µm",
+    "head": null,
+    "all": []
+   },
+   "4": {
+    "seconds_from_band_9": 0.642,
+    "color": "1.4 µm",
+    "head": null,
+    "all": []
+   }
+  },
+  "two_satellite_position": {
+   "goes_band": {
+    "6": {
+     "latitude": -47.47,
+     "longitude": 172.59,
+     "height_km": 27.6,
+     "lines_miss_by_km": 0.7
+    },
+    "12": {
+     "latitude": -47.47,
+     "longitude": 172.59,
+     "height_km": 28.5,
+     "lines_miss_by_km": 2.3
+    },
+    "5": {
+     "latitude": -47.47,
+     "longitude": 172.58,
+     "height_km": 29.2,
+     "lines_miss_by_km": 3.6
+    }
+   },
+   "himawari_spot": {
+    "strength": 13.5,
+    "pixels": 4
+   },
+   "listed_height_km": 27.5
+  }
+ },
+ "2025": {
+  "time_utc": "2025-04-21T09:27:34",
+  "satellite": "GOES-18",
+  "latitude": -29.1,
+  "longitude": 151.6,
+  "energy_tons_tnt": 82,
+  "distance_km": 40841,
+  "speed_across_view_km_s": 9.9,
+  "speed_error_km_s": 1.2,
+  "speed_between_bands_km_s": [
+   14.3,
+   6.5,
+   9.6
+  ],
+  "head_bands": [
+   5,
+   2,
+   1,
+   3
+  ],
+  "fit_chi2": 23.3,
+  "fit_degrees_of_freedom": 4,
+  "orders_fitting_as_well": 1,
+  "orders_tried": 24,
+  "second_best_chi2": 60.2,
+  "bands_with_spot": [
+   6,
+   12,
+   11,
+   5,
+   10,
+   15,
+   2,
+   9,
+   1,
+   8,
+   14,
+   3,
+   7,
+   13,
+   16
+  ],
+  "spots": {
+   "6": {
+    "seconds_from_band_9": -0.642,
+    "color": "2.2 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 139.5,
+      "y": -130.0,
+      "strength": 169.9,
+      "pixels": 7,
+      "flagged": false
+     }
+    ]
+   },
+   "12": {
+    "seconds_from_band_9": -0.542,
+    "color": "9.6 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 131.9,
+      "y": -136.2,
+      "strength": 134.9,
+      "pixels": 9,
+      "flagged": false
+     }
+    ]
+   },
+   "11": {
+    "seconds_from_band_9": -0.535,
+    "color": "8.4 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 141.4,
+      "y": -127.6,
+      "strength": 30.0,
+      "pixels": 7,
+      "flagged": false
+     },
+     {
+      "x": 127.2,
+      "y": -364.9,
+      "strength": 5.1,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "5": {
+    "seconds_from_band_9": -0.359,
+    "color": "1.6 µm",
+    "head": {
+     "x": 205.8,
+     "y": -26.1,
+     "strength": 210.7,
+     "pixels": 10,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": 139.9,
+      "y": -130.1,
+      "strength": 1051.6,
+      "pixels": 11,
+      "flagged": false
+     },
+     {
+      "x": 205.8,
+      "y": -26.1,
+      "strength": 210.7,
+      "pixels": 10,
+      "flagged": false
+     }
+    ]
+   },
+   "10": {
+    "seconds_from_band_9": -0.267,
+    "color": "7.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 149.2,
+      "y": -116.1,
+      "strength": 73.5,
+      "pixels": 9,
+      "flagged": false
+     }
+    ]
+   },
+   "15": {
+    "seconds_from_band_9": -0.256,
+    "color": "12.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 145.9,
+      "y": -119.1,
+      "strength": 30.0,
+      "pixels": 6,
+      "flagged": false
+     }
+    ]
+   },
+   "2": {
+    "seconds_from_band_9": -0.055,
+    "color": "red",
+    "head": {
+     "x": 261.4,
+     "y": 65.6,
+     "strength": 42.5,
+     "pixels": 4,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": 261.4,
+      "y": 65.6,
+      "strength": 42.5,
+      "pixels": 4,
+      "flagged": false
+     }
+    ]
+   },
+   "9": {
+    "seconds_from_band_9": 0,
+    "color": "6.9 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 143.2,
+      "y": -130.2,
+      "strength": 12.5,
+      "pixels": 3,
+      "flagged": false
+     }
+    ]
+   },
+   "1": {
+    "seconds_from_band_9": 0.179,
+    "color": "blue",
+    "head": {
+     "x": 281.2,
+     "y": 97.1,
+     "strength": 6.9,
+     "pixels": 1,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": 281.2,
+      "y": 97.1,
+      "strength": 6.9,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "8": {
+    "seconds_from_band_9": 0.267,
+    "color": "6.2 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 145.1,
+      "y": -122.2,
+      "strength": 37.8,
+      "pixels": 5,
+      "flagged": false
+     }
+    ]
+   },
+   "14": {
+    "seconds_from_band_9": 0.319,
+    "color": "11.2 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 143.4,
+      "y": -130.5,
+      "strength": 23.3,
+      "pixels": 5,
+      "flagged": false
+     },
+     {
+      "x": 127.2,
+      "y": -364.9,
+      "strength": 8.4,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "3": {
+    "seconds_from_band_9": 0.402,
+    "color": "near-infrared",
+    "head": {
+     "x": 309.2,
+     "y": 141.9,
+     "strength": 20.5,
+     "pixels": 2,
+     "flagged": false
+    },
+    "all": [
+     {
+      "x": 309.2,
+      "y": 141.9,
+      "strength": 20.5,
+      "pixels": 2,
+      "flagged": false
+     }
+    ]
+   },
+   "7": {
+    "seconds_from_band_9": 0.535,
+    "color": "3.9 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 142.4,
+      "y": -121.1,
+      "strength": 329.8,
+      "pixels": 17,
+      "flagged": false
+     }
+    ]
+   },
+   "13": {
+    "seconds_from_band_9": 0.551,
+    "color": "10.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 136.7,
+      "y": -134.4,
+      "strength": 37.1,
+      "pixels": 6,
+      "flagged": false
+     },
+     {
+      "x": 127.2,
+      "y": -364.9,
+      "strength": 10.5,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "16": {
+    "seconds_from_band_9": 0.579,
+    "color": "13.3 µm",
+    "head": null,
+    "all": [
+     {
+      "x": 127.2,
+      "y": -140.9,
+      "strength": 6.1,
+      "pixels": 1,
+      "flagged": false
+     }
+    ]
+   },
+   "4": {
+    "seconds_from_band_9": 0.642,
+    "color": "1.4 µm",
+    "head": null,
+    "all": []
+   }
+  }
+ }
+}

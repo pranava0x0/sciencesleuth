@@ -441,6 +441,16 @@
       "known": "The underlying order and payment records were public.",
       "work": "We identified a new group of identically titled orders, matched their vouchers and checked the agreements and an earlier competitive award.",
       "limit": "No prior account of this specific group surfaced in the recorded search. Invoices and the agreements authorizing these orders remain missing."
+    },
+    {
+      "id": "fireballs-in-flight",
+      "page": "fireballs-in-flight.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "NASA already listed all three fireballs, and other researchers had shown that a weather satellite’s color pictures can catch a meteor and reveal motion.",
+      "work": "We found the pictures of these three fireballs and measured their speeds across the satellite’s view.",
+      "limit": "We found no earlier report of these pictures; the search was limited, and no meteor scientist has reviewed the result.",
+      "title": "Did weather satellites photograph fireballs in flight?"
     }
   ]
 }
