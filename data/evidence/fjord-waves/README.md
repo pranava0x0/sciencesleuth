@@ -13,6 +13,6 @@
 
 Limits set for the sensor test, on 23 December 2026:
 - Before the slides were scored: a fast warning is supported only if most waves set off an alarm by 30 minutes and at most 1 slide without a wave does.
-- After the slides were scored, but before any earthquake was checked: the result fails if more than 10% of the strong earthquakes set off an alarm.
+- After the slides were scored, but before any earthquake was checked in this version of the test: the result fails if more than 10% of the strong earthquakes set off an alarm.
 
-Two things are typed in, not computed: the first run's earthquake counts (5 alarms from 57) in `scripts/fjord_waves.py`, and the speed of the Ellsworth slope on the radar map, an average of 0.3 mm a year, tied for lowest of the 239.
+Three things are typed in, not computed: the first run's earthquake counts (5 alarms from 57) and its Karrat Fjord earthquakes (2 alarms from 3) in `scripts/fjord_waves.py`, and the speed of the Ellsworth slope on the radar map, an average of 0.3 mm a year, tied for lowest of the 239.
