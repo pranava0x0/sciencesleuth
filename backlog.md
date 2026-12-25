@@ -77,3 +77,8 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 - [x] Check where the TIC 17632938 dips come from: about 24 arcseconds away, not that star. TIC 160991022 is a known active binary nearby, and TIC 123269198 failed the raw-flux and repeat-sector checks. No planet candidate remains.
 - [ ] Optional: name the faint star that dims every 0.7274 days near RA 264.609, Dec −43.651.
 - [ ] Establish private source storage before re-enabling document-capture CI. Do not upload unreviewed documents, OCR, contact-bearing images or catalog responses to public artifacts or logs.
+
+## Integrity audit follow-up
+- [x] Reproduce masked supplier coverage and exact-ID linkage counts, retain ambiguous IDs as exclusions, and record a derivative-hash/row-index ledger without reconstructing identities.
+- [x] Capture official Gaia recheck responses with queries and hashes: two tables responded; two remain unavailable. Preserve that limit; the earlier manual recheck is not a saved response.
+- [ ] Recover the remaining Roman inputs before claiming a full image-analysis reproduction. See data/research/roman-source-recheck.json; WCS and seven recovered-file hashes pass, eight input checks remain skipped.

@@ -33,7 +33,7 @@ Python 3 standard library suffices for the data rebuild. Frozen second-pass sour
 
 The deeper Kepler analysis uses scientific Python in a separate environment. See [the method and reproduction commands](docs/KEPLER-METHOD.md), [measured results](docs/data/kepler-analysis.json), and [plotted data](docs/data/kepler-cutouts.json). It downloads 38 original FITS/calibration files with checksum verification. Figures are generated from those measurements, not from NASA report screenshots. The code does not claim a newly discovered or validated planet.
 
-The Roman check uses a separate scientific Python environment (`.venv-roman`). See [the method and reproduction commands](docs/ROMAN-METHOD.md) and [results](docs/data/roman-kepler-field.json). `python3 scripts/roman_page.py` rebuilds the page from the results file with the standard library only. It does not claim a companion, a planet or a discovery.
+The Roman check uses scientific Python with the optional readers pinned in `requirements-roman.txt` (alongside `requirements-kepler.txt`). See [the method and reproduction commands](docs/ROMAN-METHOD.md) and [results](docs/data/roman-kepler-field.json). `python3 scripts/roman_page.py` rebuilds the page from the results file with the standard library only. It does not claim a companion, a planet or a discovery.
 
 PDF figures were rendered from downloaded source PDFs using bundled Poppler/PDFium tools; no generative imagery. Re-rendering figures requires a PDF renderer, but rebuilding data does not. NASA source figures and Gutenberg text are public domain. Met photographs are linked from the museum's public-domain API. The publisher notice appears only as a 21-word cropped excerpt; the full notice is linked. The Sidney Paget illustration is public domain, with source attribution. Raw PDFs remain local.
 
@@ -42,3 +42,15 @@ GitHub Pages serves `main:/docs`. No runtime API calls beyond loading static JSO
 ## Privacy
 
 Everything here comes from public records, and each saved file names its source. Names on public contracts and orders are shown. Phone numbers and street addresses are not shown on the site: `python3 scripts/site_privacy.py` hides them in `docs/` and must run after any page or data build (`scripts/test_site_privacy.py` checks it). Requester, buyer and cardholder fields are never saved. Working notes are not published.
+
+## Snapshot validation
+
+The [DC source recheck](data/research/dc-snapshot-recheck.json) records the fresh official capture used by the four annual input hashes. Its aggregate results reproduce the earlier publication; the original 22 December bytes were not recovered. Keep annual inputs in private storage and select that directory explicitly:
+
+```sh
+DC_ORDER_RAW=/path/to/private/annual-inputs python3 scripts/test_dc_review.py
+```
+
+The directory must contain `dc-all-2022.json` through `dc-all-2025.json` with the published hashes. Other payment/report caches still come from `data/raw/new`. An older annual cache fails hash validation; it must not be relabelled as the newer snapshot. `DC_ORDER_RAW` also selects annual inputs for `scripts/dc_four_years.py`; apply the existing privacy transform after any build before publishing.
+
+For the [Roman source recheck](data/research/roman-source-recheck.json), seven files were recovered with exact published hashes. Set `ROMAN_DATA` to the private input directory. Missing inputs produce explicit skips; WCS and synthetic checks do not establish a full rerun of the image analysis.

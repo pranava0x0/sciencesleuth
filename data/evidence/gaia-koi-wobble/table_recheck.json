@@ -16,5 +16,8 @@
  "rows_returned": 0,
  "all_requests_succeeded": true,
  "positive_control": "The same query for the stars of K05833.01 and K01192.01 returned the K05833.01 row from nss_two_body_orbit.",
- "note": "Run by hand in a browser after review found that the download code did not save failed table requests."
+ "note": "Run by hand in a browser after review found that the download code did not save failed table requests.",
+ "evidence_type": "manual_transcription",
+ "original_response_preserved": false,
+ "verification_status": "Reported browser result; cannot independently verify response bytes from this record"
 }

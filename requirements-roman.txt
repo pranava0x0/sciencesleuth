@@ -1,0 +1,14 @@
+# Optional Roman WCS verification; use with requirements-kepler.txt.
+asdf==6.0.0
+asdf-astropy==0.12.0
+asdf_coordinates_schemas==0.5.1
+asdf_standard==1.5.0
+asdf_transform_schemas==0.6.0
+asdf_wcs_schemas==0.5.0
+attrs==26.1.0
+gwcs==1.0.4
+jmespath==1.1.0
+lz4==4.4.5
+rad==1.2.1
+roman_datamodels==1.2.0
+semantic-version==2.10.0

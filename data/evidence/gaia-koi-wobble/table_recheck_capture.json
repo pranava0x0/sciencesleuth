@@ -1,0 +1,75 @@
+{
+  "purpose": "Bounded attempt to verify the manually transcribed orbit-table recheck; no orbit absence is inferred from unavailable responses.",
+  "requests": [
+    {
+      "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "query": "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved_utc": "2026-12-25T20:49:56.403906+00:00",
+      "http_status": 200,
+      "content_type": "text/csv",
+      "final_url": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "status": "validated_csv",
+      "sha256": "e4cbb34a8e76ec53a0497803ba8af38aaeb1419e0182946ac0aa9d1bc1e09837",
+      "bytes": 30,
+      "original_storage": "private git metadata directory",
+      "source_ids": [
+        "2131133948754549376"
+      ]
+    },
+    {
+      "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "query": "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved_utc": "2026-12-25T20:49:56.404603+00:00",
+      "http_status": 503,
+      "status": "http_error",
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+      "bytes": 1151,
+      "original_storage": "private git metadata directory"
+    },
+    {
+      "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "query": "SELECT source_id FROM gaiadr4.nss_non_linear_spectro WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved_utc": "2026-12-25T20:49:57.340760+00:00",
+      "http_status": 200,
+      "content_type": "text/csv",
+      "final_url": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "status": "validated_csv",
+      "sha256": "f6db5247aff1b01ec5aa88f24c7204a524a23efcdf81fb1bd13ca234533c090f",
+      "bytes": 10,
+      "original_storage": "private git metadata directory",
+      "source_ids": []
+    },
+    {
+      "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "query": "SELECT source_id FROM gaiadr4.gaia_exoplanet_candidates WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved_utc": "2026-12-25T20:50:02.615063+00:00",
+      "http_status": 503,
+      "status": "http_error",
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+      "bytes": 1151,
+      "original_storage": "private git metadata directory"
+    },
+    {
+      "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "query": "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved_utc": "2026-12-25T20:50:52.420915+00:00",
+      "http_status": 503,
+      "status": "http_error",
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+      "bytes": 1151,
+      "original_storage": "private git metadata directory"
+    },
+    {
+      "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "query": "SELECT source_id FROM gaiadr4.gaia_exoplanet_candidates WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved_utc": "2026-12-25T20:50:52.421302+00:00",
+      "http_status": 503,
+      "status": "http_error",
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+      "bytes": 1151,
+      "original_storage": "private git metadata directory"
+    }
+  ],
+  "evidence_type": "official_request_capture",
+  "original_response_storage": "Private originals; this record contains status, exact queries, SHA-256 and parsed star IDs only."
+}

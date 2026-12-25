@@ -11,6 +11,8 @@ import math
 import os
 import sys
 import unittest
+import tempfile
+from unittest import mock
 
 import numpy as np
 
@@ -124,8 +126,11 @@ class Downloads(unittest.TestCase):
     def test_hashes(self):
         m = json.load(open(os.path.join(DATA, "manifest.json")))
         for f in m["files"]:
-            p = os.path.join(DATA, f["file"])
-            if os.path.exists(p) and f["bytes"] < 5e6:
+            with self.subTest(file=f["file"]):
+                p = os.path.join(DATA, f["file"])
+                if not os.path.exists(p):
+                    self.skipTest("original input absent: " + f["file"])
+                self.assertEqual(os.path.getsize(p), f["bytes"], f["file"])
                 self.assertEqual(rk.sha256(p), f["sha256"], f["file"])
 
     def test_target_on_detector(self):
@@ -141,6 +146,31 @@ class Downloads(unittest.TestCase):
             w = f["roman"]["wcs_l2"]
             x, y = w.invert(296.78555, 42.880291)
         self.assertTrue(0 < x < 4088 and 0 < y < 4088)
+
+
+class DownloadValidationRegression(unittest.TestCase):
+    def run_inventory(self, entries, present=None):
+        with tempfile.TemporaryDirectory() as folder:
+            with open(os.path.join(folder, 'manifest.json'), 'w') as f:
+                json.dump({'files': entries}, f)
+            for name, body in (present or {}).items():
+                with open(os.path.join(folder, name), 'wb') as f:
+                    f.write(body)
+            result = unittest.TestResult()
+            with mock.patch.object(sys.modules[__name__], 'DATA', folder), mock.patch.object(Downloads, '__unittest_skip__', False, create=True):
+                Downloads('test_hashes').run(result)
+            return result
+
+    def test_absent_input_is_reported_as_skipped(self):
+        result = self.run_inventory([{'file': 'missing.asdf', 'bytes': 3, 'sha256': 'not-used'}])
+        self.assertEqual(len(result.skipped), 1)
+        self.assertIn('original input absent', result.skipped[0][1])
+
+    def test_large_declared_input_cannot_silently_bypass_validation(self):
+        result = self.run_inventory([{'file': 'large.asdf', 'bytes': 6000000, 'sha256': 'not-used'}],
+                                    {'large.asdf': b'abc'})
+        self.assertEqual(len(result.failures), 1)
+        self.assertEqual(result.skipped, [])
 
 
 @unittest.skipUnless(os.path.exists(rk.OUT_JSON), "result JSON absent")
