@@ -20,7 +20,7 @@ class WobblePage(unittest.TestCase):
     def test_every_pass_gaia_does_not_list_has_a_stated_reading(self):
         unlisted = sorted(t['name'] for t in self.d['targets'] if t['detected'] and not t['gaia_lists_motion'])
         self.assertEqual(unlisted, ['K00422.01', 'K01375.01', 'K03811.01'])
-        for words in ('Lead. Gaia lists no orbit', 'Known eclipsing pair', 'Not reliable'):
+        for words in ('Unconfirmed mass estimate.', 'Known eclipsing pair', 'Not reliable'):
             self.assertIn(words, self.html)
 
     def test_control_separates_the_lead_from_the_weak_case(self):
@@ -35,6 +35,20 @@ class WobblePage(unittest.TestCase):
     def test_page_says_whether_gaia_table_lookups_failed(self):
         self.assertIsNone(self.d['gaia_tables_failed'])
         self.assertIn('does not record whether any request', self.html)
+
+    def test_recheck_provenance_does_not_imply_complete_coverage(self):
+        manual = json.loads((ROOT / 'data/evidence/gaia-koi-wobble/table_recheck.json').read_text())
+        self.assertEqual(manual['evidence_type'], 'manual_transcription')
+        self.assertFalse(manual['original_response_preserved'])
+        capture = json.loads((ROOT / 'data/evidence/gaia-koi-wobble/table_recheck_capture.json').read_text())
+        requests = capture['requests']
+        self.assertEqual(sum(r['status'] == 'validated_csv' for r in requests), 2)
+        self.assertEqual(sum(r['http_status'] == 503 for r in requests), 4)
+        for phrase in ('manual transcription', 'original responses were not preserved', 'HTTP 503',
+                       'remains unverified', 'table_recheck_capture.json'):
+            self.assertIn(phrase, self.html)
+        self.assertNotIn('Every request succeeded and returned no rows', self.html)
+        self.assertNotIn('Gaia lists no orbit', self.html)
 
     def test_headline_numbers_match_results(self):
         a = self.t['K00422.01']

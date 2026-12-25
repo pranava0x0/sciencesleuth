@@ -49,7 +49,9 @@ class Directory(unittest.TestCase):
         text = (si.DOCS / 'contributions.html').read_text()
         section = text.split('<section aria-labelledby="planet-search">', 1)[1].split('</section>', 1)[0]
         self.assertIn(f'{len(targets)} distinct stars', section)
-        self.assertIn('No planet candidate remains', section)
+        self.assertIn('No new planet is established', section)
+        self.assertIn('others remain unvalidated', section)
+        self.assertIn('expanded-investigation-results.md', section)
         self.assertIn('fresh-star-results.md', section)
         self.assertNotIn('29 eligible TESS light curves', section)
 

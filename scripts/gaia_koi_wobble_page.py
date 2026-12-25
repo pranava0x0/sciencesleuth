@@ -66,8 +66,8 @@ def chart(t, wide):
 
 
 READINGS = {
-    'K00422.01': 'Lead. Gaia lists no orbit and no mass is published.',
-    'K03811.01': 'Known eclipsing pair of stars (two sets of spectral lines, 2016). Gaia lists no orbit; the fit finds it unaided.',
+    'K00422.01': 'Unconfirmed mass estimate. Orbit-table coverage remains incomplete.',
+    'K03811.01': 'Known eclipsing pair of stars (two sets of spectral lines, 2016). The fit recovers its motion; orbit-table coverage remains incomplete.',
     'K01375.01': 'Not reliable: Gaia resolves a second star within 2″, and such pairs give false passes.',
     'K01096.01': 'Gaia lists a longer orbit (about 1,830 days); the shift mostly follows that, not the transit period.',
     'K01192.01': 'Gaia lists a steady acceleration; the shift is not tied to the transit period.',
@@ -108,12 +108,15 @@ def page(d):
         table_note = ('<strong>These Gaia tables could not be checked in this run, so “not listed by Gaia” is unverified for every candidate:</strong> '
                       + e(', '.join(d['gaia_tables_unchecked'])) + '.' + (' Failures: ' + e('; '.join(failed)) + '.' if failed else ''))
     elif failed is None:
-        r = json.loads(RECHECK.read_text())
-        table_note = ('The saved copy of the 22 December download does not record whether any request to Gaia’s orbit tables failed, so a missed row '
-                      f"cannot be excluded from that file alone. We therefore asked Gaia again for the {len(r['candidates'])} passing stars it does not list "
-                      f"({e(', '.join(r['candidates']))}) in the {len(r['tables'])} tables used here. Every request succeeded and returned no rows, and the same "
-                      f'query returned a known orbit for a listed star (<a href="{REPO}data/evidence/gaia-koi-wobble/table_recheck.json">record</a>). '
-                      'The other candidates were not asked again.')
+        table_note = ('The saved copy of the 22 December download does not record whether any request to Gaia’s orbit tables failed. '
+                      'The <a href="' + REPO + 'data/evidence/gaia-koi-wobble/table_recheck.json">22 December recheck</a> '
+                      'is a manual transcription; the original responses were not preserved. '
+                      'In the <a href="' + REPO + 'data/evidence/gaia-koi-wobble/table_recheck_capture.json">25 December archive check</a>, '
+                      'nss_two_body_orbit and nss_non_linear_spectro returned valid responses for the three passing stars and two controls. '
+                      'Neither table returned a row for those three stars; the orbit table returned the known-orbit control. '
+                      'Requests to nss_acceleration_astro and gaia_exoplanet_candidates returned HTTP 503 on both attempts. '
+                      '<strong>Whether Gaia lists motion in those unavailable tables remains unverified.</strong> '
+                      'The other candidates were not queried again.')
     elif failed:
         table_note = 'Requests to these Gaia tables failed, so “not listed by Gaia” is unverified for them: ' + e('; '.join(failed)) + '.'
     else:
@@ -161,11 +164,11 @@ def page(d):
 <figure><picture><source media="(max-width:600px)" srcset="assets/gaia-koi-wobble-mobile.svg"><img src="assets/gaia-koi-wobble.svg" width="720" height="400" alt="Position shift of the star of K00422.01 against the phase of the 809-day orbit. The points follow a sine curve of about 108 microarcseconds that crosses zero at the transit."></picture><figcaption>K00422.01’s star: each point is one Gaia visit, after removing the star’s steady motion and parallax. Only the {da['n_points_used']} of {a['fit']['n']} visits whose scan direction sees at least half of the shift are drawn. Bars are one standard error. The curve is the simpler circular-orbit fit ({uas(a['fit']['amp_mas'])} ± {uas(a['fit']['sigma_mas'])} microarcseconds); the stretched orbit fits better.</figcaption></figure>
 <h3>How the test works, and who did what first</h3>
 <p>Gaia’s fourth data release (<a href="{GAIA}">DR4</a>, 2 December 2026) includes orbits for stars whose wobble Gaia detected without outside help. By mid-December <a href="{PRIOR_KOI}">an independent project</a> had matched every Kepler candidate against those orbits and reported that K02677.01 and K05833.01 are small stars, with K05850.01 unresolved. <a href="{CHINI}">A second project</a> reported the same two independently. Those results are theirs. <a href="{NICHHER}">A third</a>, posted on 22 December, argues that 19 candidates whose stars have Gaia orbits at other periods could not survive as planets; three of them (K06526.01, K07750.01 and K08046.01) are in our sample, where none shows a wobble at its own transit period.</p>
-<p>This check looks for wobbles Gaia’s own search did not list. DR4 also publishes the individual position measurements. For a transiting candidate the period and the time of crossing are already known and the orbit is seen edge-on, so little is left to fit. We ran two fits on {n} candidates: one that assumes a circular orbit timed by the transit (two unknowns), and one that keeps the period but leaves the timing free (four unknowns), which also catches stretched orbits. The sample is every candidate in NASA’s <a href="{KOI_TABLE}">Kepler table</a> with a period of {d['selection']['period_days'][0]:.0f} to {d['selection']['period_days'][1]:.0f} days and a radius of at least {d['selection']['radius_min_earth']:.0f} Earth radii, plus K05850.01, which is smaller.</p>
+<p>This check fits wobbles at the Kepler transit periods; Gaia catalogue coverage remains incomplete. DR4 also publishes the individual position measurements. For a transiting candidate the period and the time of crossing are already known and the orbit is seen edge-on, so little is left to fit. We ran two fits on {n} candidates: one that assumes a circular orbit timed by the transit (two unknowns), and one that keeps the period but leaves the timing free (four unknowns), which also catches stretched orbits. The sample is every candidate in NASA’s <a href="{KOI_TABLE}">Kepler table</a> with a period of {d['selection']['period_days'][0]:.0f} to {d['selection']['period_days'][1]:.0f} days and a radius of at least {d['selection']['radius_min_earth']:.0f} Earth radii, plus K05850.01, which is smaller.</p>
 <h3>{n_det.capitalize()} stars pass; one is a new lead</h3>
 <div class="tw"><table><thead><tr><th>Candidate</th><th>Transit period (days)</th><th>Fit that passes</th><th>Best period with period left free (range)</th><th>Wobble size (microarcseconds)</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p>A star passes if the chance of so large a shift from noise alone is below 1 in {round(1 / thr):,} in either fit (0.01 shared across the {n} candidates and the two fits). {n_listed.capitalize()} of the {n_det} are in Gaia’s own orbit or acceleration tables, including all three from the earlier project.</p>
-<p>K03811.01 is a useful test of the method. Gaia lists no orbit for it, yet the free-timing fit finds a wobble whose best period is {dk['best_scan_period']:.0f} days against Kepler’s {k['period']:.1f}, along a straight line as an edge-on orbit requires. It is not a discovery: <a href="{SOPHIE}">spectra published in 2016</a> showed two sets of lines and classed it as a pair of eclipsing stars. NASA’s table still lists it as a candidate.</p>
+<p>K03811.01 is a useful test of the method. The saved sample contains no orbit for it, with catalogue coverage still unverified, yet the free-timing fit finds a wobble whose best period is {dk['best_scan_period']:.0f} days against Kepler’s {k['period']:.1f}, along a straight line as an edge-on orbit requires. It is not a discovery: <a href="{SOPHIE}">spectra published in 2016</a> showed two sets of lines and classed it as a pair of eclipsing stars. NASA’s table still lists it as a candidate.</p>
 <h3>Why K00422.01 holds up</h3>
 <ul><li><strong>Timing.</strong> With the timing left free, the fit puts {uas(abs(da['free_phase_terms'][1]))} microarcseconds in the part tied to the transit and {uas(abs(da['free_phase_terms'][2]))} and {uas(abs(da['free_phase_terms'][3]))} (each ± {uas(da['free_phase_errors'][2])}) in the part that should be empty for a circular, edge-on orbit.</li>
 <li><strong>Period.</strong> With the period left free, the best fit is at {da['best_scan_period']:.0f} days. Gaia watched for only 2.3 orbits, so anything from {da['scan_period_range'][0]:.0f} to {da['scan_period_range'][1]:.0f} fits about as well.</li>

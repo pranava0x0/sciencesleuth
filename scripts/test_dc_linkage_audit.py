@@ -8,6 +8,16 @@ class Linkage(unittest.TestCase):
         self.assertEqual(contract_key('CW12345 / CW12345'), 'CW12345')
         self.assertEqual(contract_key('cw 12345 - Mod 2'), 'CW12345')
 
+    def test_identical_multi_id_fields_still_excluded(self):
+        field = 'CW12345 / CW67890'
+        result = audit([dict(contract=field, vendor='Example LLC')],
+                       [dict(contract=field, supplier='Example LLC', orders=1)])
+        row = result['ledger'][0]
+        self.assertEqual(row['basis'], 'excluded')
+        self.assertEqual(row['contract_rows'], [])
+        self.assertEqual(row['supplier_link'], 'unverified_no_contract_link')
+        self.assertEqual(row['reason'], 'multiple_contract_ids')
+
     def test_independent_masks_and_multiple_contract_rows(self):
         c = [dict(contract='CW12345', vendor=MASK+' 1'), dict(contract='CW12345', vendor=MASK+' 1')]
         o = [dict(contract='CW12345', supplier=MASK+' 1', orders=2),

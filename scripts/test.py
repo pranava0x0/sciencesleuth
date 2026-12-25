@@ -1,4 +1,5 @@
-import unittest,json,subprocess,sys,hashlib,re
+import unittest,json,subprocess,sys,hashlib,re,tempfile
+from analyze import pilot_manifest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 RAW=ROOT/'data/raw'
@@ -31,5 +32,27 @@ class Pilots(unittest.TestCase):
  # analyze.py rewrites docs/cases.json and docs/manifest.json.
  @unittest.skipUnless(cache_matches_manifest(),'data/raw cache absent or newer than the snapshot in docs/manifest.json')
  def test_idempotent(self):
-  p=ROOT/'docs/cases.json';before=p.read_bytes();subprocess.run([sys.executable,'scripts/analyze.py'],cwd=ROOT,stdout=subprocess.DEVNULL,check=True);self.assertEqual(before,p.read_bytes())
+  paths=[ROOT/'docs/cases.json',ROOT/'docs/manifest.json']
+  before=[p.read_bytes() for p in paths]
+  try:
+   subprocess.run([sys.executable,'scripts/analyze.py'],cwd=ROOT,stdout=subprocess.DEVNULL,check=True)
+   self.assertEqual(before,[p.read_bytes() for p in paths])
+  finally:
+   for p,b in zip(paths,before):p.write_bytes(b)
+class ManifestScope(unittest.TestCase):
+ def test_unrelated_cache_files_are_not_published(self):
+  with tempfile.TemporaryDirectory() as folder:
+   root=Path(folder);raw=root/'data/raw';raw.mkdir(parents=True)
+   for name in INPUTS+['kepler.json.url']:(raw/name).write_text('fixture')
+   (raw/'met').mkdir();(raw/'met/one.json').write_text('{}')
+   (raw/'private-receipt.txt').write_text('private fixture')
+   destination=root/'manifest.json'
+   historical={'file':'data/raw/historical.json','sha256':'historical-hash','bytes':7}
+   destination.write_text(json.dumps([historical]))
+   first=pilot_manifest(root,raw,destination)
+   self.assertNotIn('data/raw/private-receipt.txt',[r['file'] for r in first])
+   self.assertIn(historical,first)
+   self.assertEqual(len(first),8)
+   destination.write_text(json.dumps(first))
+   self.assertEqual(first,pilot_manifest(root,raw,destination))
 if __name__=='__main__':unittest.main()

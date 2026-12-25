@@ -28,7 +28,11 @@ class DCReviewTests(unittest.TestCase):
    self.assertEqual(r.get('unprocessed_pages',[]),[],r['title'])
   self.assertEqual(sum(r['family']=='auditor' for r in self.inv),70)
  def test_population_and_groups(self):
-  # Counts come from the published year summaries, so a fresh snapshot only needs a rebuild.
+  # Validate provenance before comparing totals: a newer or altered cache is not the published snapshot.
+  for y in self.d['years']:
+   source=RAW/f"dc-all-{y['year']}.json"
+   self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(),y['sha256'],
+                    f"{source.name}: local bytes differ from the published snapshot; preserve and verify before rebuilding")
   self.assertEqual(len(self.raw),sum(y['raw_rows'] for y in self.d['years']))
   self.assertEqual(sum(y['orders'] for y in self.d['years']),len(self.pos))
   # Order dates are corrected local days (scripts/dc_dates.py), all inside 2022-2025.

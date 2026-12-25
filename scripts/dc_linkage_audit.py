@@ -29,7 +29,7 @@ def audit(contracts, orders):
         previous_key = 'CW' + previous[1] if previous else ' '.join(row['contract'].upper().split())
         if key is None and previous_key in by:
             counts['formerly_matched_ambiguous_groups'] += 1
-        basis = 'exact' if row['contract'] in by else 'normalised' if key in by else 'excluded'
+        basis = 'excluded' if key is None else 'exact' if row['contract'] in by else 'normalised' if key in by else 'excluded'
         candidates = by[row['contract']] if basis == 'exact' else by.get(key, [])
         masked = row['supplier'].startswith(MASK) or any(contracts[j]['vendor'].startswith(MASK) for j in candidates)
         vendors = {contracts[j]['vendor'] for j in candidates}
