@@ -50,11 +50,25 @@ class FjordWaves(unittest.TestCase):
     def test_miss_counts_over_and_under_alike(self):
         self.assertAlmostEqual(fw.miss([dict(predicted_m='10', observed_m='5'), dict(predicted_m='5', observed_m='10')]), 2)
 
+    def test_sensor_counts_come_from_the_saved_daily_scores(self):
+        slides, quakes = fw.rerun()
+        self.assertEqual((len(slides), len(quakes), sum(quakes)), (16, 50, 5))
+        self.assertEqual({k: v['alarms'] for k, v in slides.items() if any(v['alarms'])},
+                         {'tracy': [15], 'dickson-sep': [15], 'dickson-oct': [15], 'pedersen': [30], 'karrat': [20], 'assapaat': [15, None]})
+
+    def test_an_alarm_must_beat_every_ordinary_day(self):
+        row = lambda v: {'p': [None, [v, 60], None, None, [99, 60], None, None]}
+        self.assertEqual(fw.first_alarm(row(5), [row(4), row(3)]), 15)
+        self.assertIsNone(fw.first_alarm(row(4), [row(4), row(3)]))
+        self.assertIsNone(fw.first_alarm(row(5), []))
+
     def test_page_leads_with_the_answer_and_the_limits(self):
         self.assertIn('Not yet, with the public data we tested.', self.text)
         for part in ('The challenge', 'The goal', 'What we did', 'What we found', 'What this does not show'):
             self.assertIn(part, self.text)
         self.assertIn('5 of 6 waves detected', self.text)
+        self.assertIn('False alarms from 1 of 10 slides without a wave, and from 5 of 50 earthquakes', self.text)
+        self.assertIn('We ran the test twice', self.text)
         self.assertIn('1 of the 216 slopes', self.text)
         self.assertIn('Our first version did not support a 30-minute claim.', self.text)
 

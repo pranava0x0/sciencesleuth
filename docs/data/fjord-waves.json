@@ -3,10 +3,18 @@
   "waves": 6,
   "waves_alarmed": 5,
   "no_wave": 10,
-  "no_wave_alarmed": 0,
-  "strong_earthquakes": 57,
+  "no_wave_alarmed": 1,
+  "strong_earthquakes": 50,
   "earthquakes_alarmed": 5,
-  "within_minutes": 30
+  "within_minutes": 30,
+  "first_run": {
+   "waves": 6,
+   "waves_alarmed": 5,
+   "no_wave": 10,
+   "no_wave_alarmed": 0,
+   "strong_earthquakes": 57,
+   "earthquakes_alarmed": 5
+  }
  },
  "heights": {
   "cases": 12,

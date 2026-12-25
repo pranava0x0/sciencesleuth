@@ -13,12 +13,41 @@ ROOT = Path(__file__).resolve().parent.parent
 EVID = ROOT / 'data/evidence/fjord-waves'
 DOCS = ROOT / 'docs'
 GUESS_M = 37  # typical wave height across the 35 cases used to build the formula
-STRONG_QUAKES, QUAKE_ALARMS = 57, 5  # earthquakes that shook the sensors as hard as a slide
+FIRST_RUN_QUAKES, FIRST_RUN_QUAKE_ALARMS = 57, 5  # the first run kept only these totals
+CHECKS = (10, 15, 20, 30, 60, 120, 240)  # minutes after the slide at which the sensors are scored
 
 
 def read(name):
     with open(EVID / name, newline='') as f:
         return list(csv.DictReader(f))
+
+
+def first_alarm(event, days, limit=30):
+    """First check, up to the limit, at which the main score beats every ordinary day. Each score is [strength, rhythm in seconds]."""
+    for i, minute in enumerate(CHECKS):
+        ordinary = [d['p'][i][0] for d in days if d['p'][i]]
+        if minute <= limit and event['p'][i] and ordinary and event['p'][i][0] > max(ordinary):
+            return minute
+    return None
+
+
+def rerun():
+    """Score the second run of the sensor test from its saved daily scores."""
+    load = lambda path: json.loads(path.read_text())
+    folder = EVID / 'sensor-rerun'
+    slides, quakes = {}, []
+    for path in sorted(folder.glob('*.json')):
+        if path.stem == 'summary':
+            continue
+        data = load(path)
+        if path.stem.startswith('quakes-'):
+            quakes += [q for q in data if q['strong']]
+            continue
+        # Assapaat has two possible start times but is one slide.
+        name = 'assapaat' if path.stem.startswith('assapaat') else path.stem
+        slides.setdefault(name, {'kind': data['kind'], 'alarms': []})['alarms'].append(first_alarm(data, data['days']))
+    # The script stored each earthquake's first alarm, scored against the ordinary days of the slide at the same stations.
+    return slides, [q['first_alarm_p'] is not None and q['first_alarm_p'] <= 30 for q in quakes]
 
 
 def rate_range(events, years):
@@ -53,8 +82,10 @@ def miss(rows, guess=None):
 
 def results():
     sensors, slopes, hidden = read('sensor-test.csv'), read('slopes.csv'), read('hidden-slides.csv')
-    waves = [r for r in sensors if r['outcome'] == 'wave']
-    dry = [r for r in sensors if r['outcome'] == 'no wave']
+    slides, quakes = rerun()
+    hits = lambda kind: [any(a is not None for a in x['alarms']) for x in slides.values() if x['kind'] == kind]
+    waves, dry = hits('wave'), hits('no wave')
+    first = lambda kind: [bool(r['first_alarm_min']) for r in sensors if r['outcome'] == kind]
     heights = [r for r in read('wave-heights.csv') if r['group'] == 'confined water']
     leads, near = read('lead-times.csv'), read('nearest-slopes.csv')
     readable = [r for r in slopes if r['result'] != 'unreadable']
@@ -62,10 +93,11 @@ def results():
     years = slope_years(slopes)
     low, high = rate_range(len(collapsed), years)
     usable = [r for r in hidden if r['usable'] == 'yes']
-    alarms = lambda rows: sum(bool(r['first_alarm_min']) for r in rows)
     return {
-        'sensors': {'waves': len(waves), 'waves_alarmed': alarms(waves), 'no_wave': len(dry), 'no_wave_alarmed': alarms(dry),
-                    'strong_earthquakes': STRONG_QUAKES, 'earthquakes_alarmed': QUAKE_ALARMS, 'within_minutes': 30},
+        'sensors': {'waves': len(waves), 'waves_alarmed': sum(waves), 'no_wave': len(dry), 'no_wave_alarmed': sum(dry),
+                    'strong_earthquakes': len(quakes), 'earthquakes_alarmed': sum(quakes), 'within_minutes': 30,
+                    'first_run': {'waves': len(first('wave')), 'waves_alarmed': sum(first('wave')), 'no_wave': len(first('no wave')), 'no_wave_alarmed': sum(first('no wave')),
+                                  'strong_earthquakes': FIRST_RUN_QUAKES, 'earthquakes_alarmed': FIRST_RUN_QUAKE_ALARMS}},
         'heights': {'cases': len(heights), 'in_range': sum(float(r['low_m']) <= float(r['observed_m']) <= float(r['high_m']) for r in heights),
                     'formula_miss': round(miss(heights), 2), 'guess_m': GUESS_M, 'guess_miss': round(miss(heights, GUESS_M), 2)},
         'timing': {'signs': len(leads), 'in_range': sum(r['inside_predicted_range'] == 'yes' for r in leads), 'needed': 9},
@@ -105,6 +137,7 @@ def one_in(rate, step):
 
 def page(d):
     s, h, t, a = d['sensors'], d['heights'], d['timing'], d['slopes']
+    f = s['first_run']
     low, mid, high = a['rate_per_year']
     title = 'Can anyone be warned before a landslide makes a giant wave?'
     old = (DOCS / 'wind-farm-stations.html').read_text()
@@ -123,11 +156,12 @@ def page(d):
 <li><strong>Watched moving slopes.</strong> US government scientists used satellite radar to map <a href="https://doi.org/10.5066/P1B64SZT">{a['mapped']} Alaska slopes that were moving between 2019 and 2021</a>. The map came out in 2026, so this test looks back; nobody had it as a warning. We compared satellite photos of each one, mostly from 2021 and 2026, to see which had collapsed.</li></ul>
 <h3>What we found</h3>
 <div class="connection"><table><thead><tr><th>Question</th><th>Result</th><th>Useful for warning?</th></tr></thead><tbody>
-<tr><td>Can sensors pick up a wave within {s['within_minutes']} minutes?</td><td>{s['waves_alarmed']} of {s['waves']} waves detected. No alarm for the {s['no_wave']} slides without a wave. {s['earthquakes_alarmed']} false alarms from {s['strong_earthquakes']} earthquakes that shook the sensors about as hard as a slide.</td><td>Promising, for places far from the slide</td></tr>
+<tr><td>Can sensors pick up a wave within {s['within_minutes']} minutes?</td><td>{s['waves_alarmed']} of {s['waves']} waves detected. False alarms from {s['no_wave_alarmed']} of {s['no_wave']} slides without a wave, and from {s['earthquakes_alarmed']} of {s['strong_earthquakes']} earthquakes that shook the sensors about as hard as a slide.</td><td>Promising, for places far from the slide</td></tr>
 <tr><td>Can the size of a slide predict the height of its wave?</td><td>{h['in_range']} of {h['cases']} heights fell in the predicted range, but the top of each range is about 12 times the bottom.</td><td>Only as a rough guide</td></tr>
 <tr><td>Can warning signs, such as cracks, predict when a slope will fall?</td><td>For {t['in_range']} of {t['signs']} warning signs, the slope fell within the predicted time. We had set {t['needed']} as the pass mark.</td><td>No</td></tr>
 <tr><td>Does a map of moving slopes show which will fall?</td><td>{a['collapsed']} of the {a['readable']} slopes we could check collapsed in about five years.</td><td>Not on its own</td></tr></tbody></table></div>
 <p><strong>Thirty minutes is late.</strong> In water 300 meters deep a wave travels at roughly 200 km per hour, so it can cover about 100 km before the sensors pick it up.</p>
+<p><strong>False alarms are at the limit we allowed.</strong> Before the test we set a limit of 1 false alarm for every 10 strong earthquakes, and {s['earthquakes_alarmed']} of {s['strong_earthquakes']} is exactly that. We ran the test twice, because we had not kept the daily scores from the first run. Both runs caught {s['waves_alarmed']} of {s['waves']} waves. The first had {['no', 'one'][f['no_wave_alarmed']]} false alarm from the {f['no_wave']} slides without a wave, and {f['earthquakes_alarmed']} from {f['strong_earthquakes']} earthquakes. We report the second run because anyone can check it.</p>
 <p><strong>Being on the map is a weak warning.</strong> The one slope that collapsed was beside Ellsworth Glacier. <a href="https://www.alaskasnewssource.com/2022/09/20/scientists-intrigued-by-2-southeast-alaska-landslides-1-week/">News reports described it at the time</a>. <a href="https://nhess.copernicus.org/articles/25/2045/2025/">Earlier research</a> describes a moving slope beside this glacier, apparently the same one. It moved at about 80 meters a year in 2009, and about 30 meters in total from 2014 to 2021. The radar map listed it as one of the slowest, but that method can miss fast movement. Photos from 13 days before the collapse show no sudden speed-up.</p>
 <p>One collapse is about 1 slope in {one_in(mid, 100)} each year. With only one to count, a plausible range is 1 in {one_in(high, 10)} to 1 in {one_in(low, 1000)}. We also checked {a['other_slides']} other Alaska slides since 2022 whose rough location is known. None is known to have begun on a mapped slope; the nearest was about {a['nearest_km']} km away. Only two were a fair test: the map probably could not have seen the others, or their exact position is unknown.</p>
 <figure><picture><source media="(max-width: 600px)" srcset="assets/fjord-waves-mobile.svg"><img src="assets/fjord-waves.svg" alt="Chart of {h['cases']} landslide waves. {h['in_range']} of the {h['cases']} measured heights fall inside wide predicted ranges."></picture><figcaption>Each step along the bottom is ten times higher. On average the formula missed by a factor of {h['formula_miss']:.1f}, little better than guessing {h['guess_m']} meters every time ({h['guess_miss']:.1f}). One very small slide accounts for the difference.</figcaption></figure>
@@ -137,12 +171,12 @@ def page(d):
 <li>Collapses could be missed in the photos. An AI model compared them. We hid {a['hidden_usable']} known slides among them without saying how many or which, and it found {a['hidden_found']}. The true collapse rate could be higher.</li></ul>
 <p><strong>What others had already done.</strong> The sloshing signal was known: a 2023 wave in Greenland <a href="https://www.science.org/doi/10.1126/science.adm9247">shook sensors around the world for nine days</a>, and a research team has presented <a href="https://meetingorganizer.copernicus.org/EGU26/session/56098">a live detector for one fjord</a>. Our part is counting hits and false alarms across several fjords, and checking what became of the mapped slopes. We found no earlier study that did either, though a search can miss one.</p>
 <details><summary>Methods, data and limits</summary>
-<p><strong>Sensors.</strong> We used up to five public stations per slide, mostly 50 to 800 km away and up to about 1,300 km in Greenland. An alarm means the slow rhythm was stronger than on every ordinary day we checked at the same stations, 50 to 60 days for each slide. The missed wave was Taan Fiord, Alaska, in 2015. One of the five hits, Karrat Fjord in Greenland, is weak, because two of the three earthquakes we checked there also set off an alarm. A second detector, written separately, confirmed only the two Dickson Fjord waves within 30 minutes, and Tracy Arm at 60. We kept the results for each slide but not the daily scores behind them, so this test must be rerun to be checked in full. Two older Dickson Fjord waves are left out because their start times are unknown.</p>
+<p><strong>Sensors.</strong> We used five public stations per slide, about 50 to 1,100 km away. An alarm means the slow rhythm was stronger than on every ordinary day we checked at the same stations, 50 to 60 days for each slide. The missed wave was Taan Fiord, Alaska, in 2015. One of the hits, Karrat Fjord in Greenland, is weak: its alarm sounded at 20 minutes but not at 15 or 30. We could not test earthquakes there in the second run because a station lacked data, and in the first run two of three set off an alarm. The false alarm among slides without a wave was Assapaat, Greenland, in 2021. It narrowly beat the strongest ordinary day at 15 minutes and was gone by 20. A second detector, written separately, confirmed only the two Dickson Fjord waves within 30 minutes, and Tracy Arm and Karrat at 60. It also gave a false alarm for Peters Dome, Alaska. We did not keep the first run's lists of stations and earthquakes, so we cannot trace every difference between the runs. Two older Dickson Fjord waves are left out because their start times are unknown.</p>
 <p><strong>Formulas.</strong> For slides into confined water, wave height is about 23 meters times the cube root of the volume in millions of cubic meters. One height, for Vaigat in Greenland, was itself calculated by earlier researchers and not measured. The timing score depends on how old accounts are read, and a second reading scored 11 of 14.</p>
 <p><strong>Slopes.</strong> Clouds, snow or shadow hid {a['mapped'] - a['readable']} of the {a['mapped']} slopes. The rate uses {a['slope_years']:,} slope-years. Collapses much smaller than Ellsworth, about 10 million tons, are easy to miss at 10 meters per pixel. "No sudden speed-up" means less than about 3 meters of movement in the year before.</p>
-<p><a href="data/fjord-waves.json">Main results as data</a>. <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/fjord-waves">Input tables and code</a>. Sensor data: <a href="https://service.iris.edu/">EarthScope</a>. Photos: <a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/">Sentinel-2</a>. This page was drafted with an AI assistant (Claude).</p></details>
+<p><a href="data/fjord-waves.json">Main results as data</a>. <a href="https://github.com/pranava0x0/sciencesleuth/tree/main/data/evidence/fjord-waves">Input tables, daily sensor scores and code</a>. Sensor data: <a href="https://service.iris.edu/">EarthScope</a>. Photos: <a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/">Sentinel-2</a>. This page was drafted with an AI assistant (Claude).</p></details>
 <p><a href="./">← All investigations</a></p>
-</main><footer><a href="./">Science Sleuth</a><span>Data checked 24 December 2026</span></footer><script src="navigation.js?v=1"></script></body></html>
+</main><footer><a href="./">Science Sleuth</a><span>Data checked 25 December 2026</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
 
 
