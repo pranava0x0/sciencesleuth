@@ -37,8 +37,11 @@ def vendor_key(name):
 
 def contract_key(s):
     """The contract number inside a hand-typed order field, e.g. 'CW119312 - Mod 2' -> 'CW119312'."""
-    m = re.search(r'\bCW\s?-?(\d{4,6})\b', (s or '').upper())
-    return f'CW{m[1]}' if m else ' '.join((s or '').upper().split())
+    ids = set(re.findall(r'\bCW\s?-?(\d{4,6})\b', (s or '').upper()))
+    # Several identifiers in one field do not identify a single agreement.
+    if len(ids) > 1:
+        return None
+    return 'CW' + next(iter(ids)) if ids else ' '.join((s or '').upper().split())
 
 
 def d(iso):
