@@ -1,0 +1,188 @@
+{
+ "slides": [
+  [
+   "tracy",
+   "wave",
+   "AK.R32K AK.S32K AK.S31K AK.U33K AK.V35K",
+   60,
+   36.86,
+   15,
+   60
+  ],
+  [
+   "dickson-sep",
+   "wave",
+   "DK.SCO GE.DAG DK.ANGG II.BORG DK.ISOG",
+   60,
+   24.56,
+   15,
+   30
+  ],
+  [
+   "dickson-oct",
+   "wave",
+   "DK.SCO GE.DAG II.BORG DK.ILULI IU.SFJD",
+   60,
+   17.04,
+   15,
+   30
+  ],
+  [
+   "pedersen",
+   "wave",
+   "AK.BRSE AK.BRLK AK.SLK AK.CNP AK.HOM",
+   53,
+   8.05,
+   30,
+   null
+  ],
+  [
+   "karrat",
+   "wave",
+   "DK.ILULI DK.KULLO GE.SUMG IU.SFJD DK.ICESG",
+   60,
+   32.06,
+   20,
+   60
+  ],
+  [
+   "taan",
+   "wave",
+   "AK.BAGL AK.GRNC AK.LOGN AK.CYK AK.BARK",
+   50,
+   21.23,
+   null,
+   null
+  ],
+  [
+   "iliamna-2016",
+   "no wave",
+   "TA.O19K AK.HOM TA.N19K AK.CNP TA.O18K",
+   60,
+   8.11,
+   null,
+   null
+  ],
+  [
+   "iliamna-2019",
+   "no wave",
+   "TA.O19K AK.HOM TA.N19K AK.CNP TA.O18K",
+   60,
+   11.42,
+   null,
+   null
+  ],
+  [
+   "iliamna-2021",
+   "no wave",
+   "AK.O19K AK.HOM AK.N19K AK.CNP AK.O18K",
+   60,
+   1.43,
+   null,
+   null
+  ],
+  [
+   "iliamna-2026-08",
+   "no wave",
+   "AK.O19K AK.HOM AK.CNP AK.O18K AK.BRLK",
+   60,
+   5.46,
+   null,
+   null
+  ],
+  [
+   "iliamna-2026-11",
+   "no wave",
+   "AK.O19K AK.O18K AK.BRLK AK.Q19K AK.CAPN",
+   60,
+   3.04,
+   null,
+   null
+  ],
+  [
+   "peters-dome",
+   "no wave",
+   "AK.CAST AK.PPLA AK.L22K AK.CUT AK.CHUM",
+   60,
+   2.52,
+   null,
+   20
+  ],
+  [
+   "joffre-1",
+   "no wave",
+   "US.NLWA US.NEW US.HAWA IU.COR US.BMO",
+   60,
+   -0.52,
+   null,
+   null
+  ],
+  [
+   "joffre-2",
+   "no wave",
+   "US.NLWA US.NEW US.HAWA IU.COR US.BMO",
+   60,
+   5.65,
+   null,
+   null
+  ],
+  [
+   "assapaat-0604",
+   "no wave",
+   "DK.NUUG IU.SFJD GE.SUMG DK.NUUK DK.ISOG",
+   60,
+   -4.57,
+   15,
+   null
+  ],
+  [
+   "assapaat-0704",
+   "no wave",
+   "DK.NUUG IU.SFJD GE.SUMG DK.NUUK DK.ISOG",
+   60,
+   -4.91,
+   null,
+   null
+  ],
+  [
+   "lamplugh",
+   "no wave",
+   "AK.BESE TA.P30M AK.JIS AK.PNL AK.BCP",
+   60,
+   16.97,
+   null,
+   null
+  ]
+ ],
+ "quakes": {
+  "tracy": {
+   "all": 19,
+   "strong": 12,
+   "alarms_all": 1,
+   "alarms_strong": 1,
+   "second_detector_strong": 0
+  },
+  "dickson": {
+   "all": 15,
+   "strong": 14,
+   "alarms_all": 2,
+   "alarms_strong": 2,
+   "second_detector_strong": 1
+  },
+  "karrat": {
+   "all": 0,
+   "strong": 0,
+   "alarms_all": 0,
+   "alarms_strong": 0,
+   "second_detector_strong": 0
+  },
+  "pedersen": {
+   "all": 25,
+   "strong": 24,
+   "alarms_all": 2,
+   "alarms_strong": 2,
+   "second_detector_strong": 0
+  }
+ },
+ "megabytes": 2060
+}
