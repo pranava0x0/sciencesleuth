@@ -80,4 +80,5 @@ Implementation: fixed same-supplier/date/amount and repeated-invoice checks; no 
 
 ## Integrity audit follow-up
 - [x] Reproduce masked supplier coverage and exact-ID linkage counts, retain ambiguous IDs as exclusions, and record a derivative-hash/row-index ledger without reconstructing identities.
-- [ ] Capture a verifiable official Gaia response with exact queries, retrieval metadata and original SHA-256 in authorized private storage; the existing manual recheck is not a saved response.
+- [x] Capture official Gaia recheck responses with queries and hashes: two tables responded; two remain unavailable. Preserve that limit; the earlier manual recheck is not a saved response.
+- [ ] Recover the remaining Roman inputs before claiming a full image-analysis reproduction. See data/research/roman-source-recheck.json; WCS and seven recovered-file hashes pass, eight input checks remain skipped.

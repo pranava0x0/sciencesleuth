@@ -1,5 +1,5 @@
 """Screen all returned 2022–2025 PASS rows; amounts alone do not set priority."""
-import json,re,hashlib,csv,io
+import json,re,hashlib,csv,io,os
 from collections import defaultdict,Counter
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -9,7 +9,7 @@ import sys as _sys
 from pathlib import Path as _Path
 _sys.path.insert(0, str(_Path(__file__).resolve().parent))
 from dc_dates import order_day  # noqa: E402  (order timestamps carry the Eastern offset twice)
-ROOT=Path(__file__).resolve().parents[1];RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
+ROOT=Path(__file__).resolve().parents[1];RAW=Path(os.environ.get('DC_ORDER_RAW',ROOT/'data/raw/new'));OUT=ROOT/'docs/data'
 def day(r):return order_day(r['ORDEREDDATE'])
 def amount(rs):return str(sum(Decimal(str(r['POTOTAL'])) for r in rs).quantize(Decimal('.01')))
 def valid_contract(s):return (s or '').strip().upper() not in ['', 'N/A','NA','NONE','NO','PO','PO ISSUE','NOT APPLICABLE']

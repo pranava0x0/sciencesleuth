@@ -1,0 +1,140 @@
+{
+  "evidence_type": "official_source_hash_recheck",
+  "published_result_date": "2026-12-20",
+  "original_manifest_recovered": false,
+  "requests": [
+    {
+      "file": "r01087_p_v02036001001010_298p42x59y65_f146_asn.json",
+      "url": "https://stpubdata.s3.amazonaws.com/roman/public/1087/L3/r01087_p_v02036001001010_298p42x59y65_f146_asn.json",
+      "expected_sha256": "d0e8142c9f87ef82c007481473a72dfffec0efda0987fd89cb1b2ed766774387",
+      "retrieved_utc": "2026-12-25T21:10:00.554057+00:00",
+      "http_status": 200,
+      "content_type": "binary/octet-stream",
+      "bytes": 1704,
+      "sha256": "d0e8142c9f87ef82c007481473a72dfffec0efda0987fd89cb1b2ed766774387",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    },
+    {
+      "file": "r0108702036001001010_0001_wfi05_f146_wcs.asdf",
+      "url": "https://stpubdata.s3.amazonaws.com/roman/public/1087/L2/r0108702036001001010_0001_wfi05_f146_wcs.asdf",
+      "expected_sha256": "56ff6e49a4d00bbfbe126e71cb6dbf7d5ddd22c0b213883ce2d65e2ca5a6055b",
+      "retrieved_utc": "2026-12-25T21:10:00.554530+00:00",
+      "http_status": 200,
+      "content_type": "binary/octet-stream",
+      "bytes": 51268,
+      "sha256": "56ff6e49a4d00bbfbe126e71cb6dbf7d5ddd22c0b213883ce2d65e2ca5a6055b",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    },
+    {
+      "file": "r0108702036001001010_0002_wfi05_f146_wcs.asdf",
+      "url": "https://stpubdata.s3.amazonaws.com/roman/public/1087/L2/r0108702036001001010_0002_wfi05_f146_wcs.asdf",
+      "expected_sha256": "1f847219a3f207312f46757d0edf82769430ef3f99a0f0182008e426ababc6ce",
+      "retrieved_utc": "2026-12-25T21:10:00.758141+00:00",
+      "http_status": 200,
+      "content_type": "binary/octet-stream",
+      "bytes": 51269,
+      "sha256": "1f847219a3f207312f46757d0edf82769430ef3f99a0f0182008e426ababc6ce",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    },
+    {
+      "file": "r01087_p_v02036001001010_298p42x59y65_f146_cat.parquet",
+      "url": "https://stpubdata.s3.amazonaws.com/roman/public/1087/L4/r01087_p_v02036001001010_298p42x59y65_f146_cat.parquet",
+      "expected_sha256": "831836e293546f8b8e738b7054713c89955fd3eddbc63a32943ab07dc1743d50",
+      "retrieved_utc": "2026-12-25T21:16:04.049814+00:00",
+      "http_status": 200,
+      "bytes": 1655005,
+      "sha256": "831836e293546f8b8e738b7054713c89955fd3eddbc63a32943ab07dc1743d50",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    },
+    {
+      "file": "r0108702036001001010_0001_wfi05_f146_cat.parquet",
+      "url": "https://stpubdata.s3.amazonaws.com/roman/public/1087/L4/r0108702036001001010_0001_wfi05_f146_cat.parquet",
+      "expected_sha256": "a84c737a182976cc9bd41184ba19371bb22e8469ad60b71d81d4fb6bc553ca1c",
+      "retrieved_utc": "2026-12-25T21:16:04.050117+00:00",
+      "http_status": 200,
+      "bytes": 3724379,
+      "sha256": "a84c737a182976cc9bd41184ba19371bb22e8469ad60b71d81d4fb6bc553ca1c",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    },
+    {
+      "file": "r0108702036001001010_0002_wfi05_f146_cat.parquet",
+      "url": "https://stpubdata.s3.amazonaws.com/roman/public/1087/L4/r0108702036001001010_0002_wfi05_f146_cat.parquet",
+      "expected_sha256": "8de25b621c08d0d09f0581bee9fd7450b73da9fce5c3a544a9bf18b46b319033",
+      "retrieved_utc": "2026-12-25T21:16:04.256173+00:00",
+      "http_status": 200,
+      "bytes": 3721283,
+      "sha256": "8de25b621c08d0d09f0581bee9fd7450b73da9fce5c3a544a9bf18b46b319033",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    },
+    {
+      "file": "gaia_dr3_wfi05.csv",
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "expected_sha256": "8328b7b9cae4a3ebbe79c165a798d7606a0cdce52d72fcf5524d299e6b233f11",
+      "retrieved_utc": "2026-12-25T21:16:04.351901+00:00",
+      "adql": "select source_id,ra,dec,ra_error,dec_error,pmra,pmdec,pmra_error,pmdec_error,parallax,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe,astrometric_params_solved,ipd_frac_multi_peak,ipd_gof_harmonic_amplitude,phot_bp_rp_excess_factor\nfrom gaiadr3.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.772,42.907,0.2))",
+      "http_status": 503,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+      "original_storage": "private git metadata directory",
+      "status": "http_error"
+    },
+    {
+      "file": "koi_cumulative.csv",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+kepoi_name,kepid,koi_disposition,koi_pdisposition,koi_score,koi_kepmag,koi_period,koi_depth,koi_prad,koi_steff,ra,dec+from+cumulative",
+      "expected_sha256": "996bcc127bd879b08f993e158563eb8c339f72a845e41eb0bec0674f42adf060",
+      "retrieved_utc": "2026-12-25T21:16:04.511889+00:00",
+      "http_status": 200,
+      "bytes": 1082169,
+      "sha256": "996bcc127bd879b08f993e158563eb8c339f72a845e41eb0bec0674f42adf060",
+      "original_storage": "private git metadata directory",
+      "status": "matches_published_hash"
+    }
+  ],
+  "not_retrieved": [
+    {
+      "file": "r01087_p_v02036001001010_298p42x59y65_f146_coadd.asdf",
+      "bytes": 502597335,
+      "reason": "large image/calibration source; not fetched in this bounded validation"
+    },
+    {
+      "file": "r0108702036001001010_0001_wfi05_f146_cal.asdf",
+      "bytes": 207206764,
+      "reason": "large image/calibration source; not fetched in this bounded validation"
+    },
+    {
+      "file": "r0108702036001001010_0002_wfi05_f146_cal.asdf",
+      "bytes": 207111920,
+      "reason": "large image/calibration source; not fetched in this bounded validation"
+    },
+    {
+      "file": "r0108702036001001010_0001_wfi05_f146_uncal.asdf",
+      "bytes": 206134013,
+      "reason": "large image/calibration source; not fetched in this bounded validation"
+    },
+    {
+      "file": "r0108702036001001010_0002_wfi05_f146_uncal.asdf",
+      "bytes": 206135895,
+      "reason": "large image/calibration source; not fetched in this bounded validation"
+    },
+    {
+      "file": "roman_wfi_saturation_0068.asdf",
+      "bytes": 64687713,
+      "reason": "large image/calibration source; not fetched in this bounded validation"
+    },
+    {
+      "file": "mast_program1087_l2.ecsv",
+      "bytes": 4541327,
+      "reason": "generated catalogue table requires an archived original or a separate query rebuild"
+    }
+  ],
+  "limits": [
+    "Only matching byte streams are used as recovered inputs. A missing or changed file is not counted as verified.",
+    "No Roman photometry or contrast-curve analysis was rerun. Source availability and WCS checks do not establish full result reproduction."
+  ]
+}

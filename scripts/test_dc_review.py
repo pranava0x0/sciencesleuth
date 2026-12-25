@@ -1,11 +1,12 @@
 """Independent checks of published evidence against downloaded source records."""
 import hashlib,json,unittest,re
-import sys
+import sys,os
 from pathlib import Path
 from decimal import Decimal
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from dc_dates import order_day
 RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
+ORDER_RAW=Path(os.environ.get('DC_ORDER_RAW',RAW))
 def read(p):return json.loads(p.read_text())
 def need(*paths):
  """Skip a check whose saved source files are not in this checkout."""
@@ -17,8 +18,8 @@ class DCReviewTests(unittest.TestCase):
  def setUpClass(cls):
   cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json');cls.d=read(OUT/'dc-four-years.json')
   # The raw downloads are not committed. Skip, rather than error, where they are absent.
-  if not (RAW/'dc-all-2022.json').exists():raise unittest.SkipTest('data/raw/new is not in this checkout; raw-record checks skipped')
-  cls.raw=[r for y in range(2022,2026) for r in read(RAW/f'dc-all-{y}.json')];cls.pos={(r['PONUMBER'] or '').strip():r for r in cls.raw if (r['PONUMBER'] or '').strip()}
+  if not (ORDER_RAW/'dc-all-2022.json').exists():raise unittest.SkipTest('data/raw/new is not in this checkout; raw-record checks skipped')
+  cls.raw=[r for y in range(2022,2026) for r in read(ORDER_RAW/f'dc-all-{y}.json')];cls.pos={(r['PONUMBER'] or '').strip():r for r in cls.raw if (r['PONUMBER'] or '').strip()}
  def test_report_files_and_scope(self):
   need(*(RAW/r['raw_file'] for r in self.inv))
   for r in self.inv:
@@ -30,7 +31,7 @@ class DCReviewTests(unittest.TestCase):
  def test_population_and_groups(self):
   # Validate provenance before comparing totals: a newer or altered cache is not the published snapshot.
   for y in self.d['years']:
-   source=RAW/f"dc-all-{y['year']}.json"
+   source=ORDER_RAW/f"dc-all-{y['year']}.json"
    self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(),y['sha256'],
                     f"{source.name}: local bytes differ from the published snapshot; preserve and verify before rebuilding")
   self.assertEqual(len(self.raw),sum(y['raw_rows'] for y in self.d['years']))
@@ -71,6 +72,20 @@ class DCReviewPublishedTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json')
+ def test_recheck_provenance_matches_published_snapshot_hashes(self):
+  d=read(ROOT/'data/research/dc-snapshot-recheck.json')
+  years=read(OUT/'dc-four-years.json')['years']
+  self.assertFalse(d['later_original_capture_recovered'])
+  self.assertFalse(d['published_values_changed'])
+  self.assertEqual(len(d['captures']),80)
+  self.assertEqual(len(d['years']),4)
+  self.assertEqual(len(years),4)
+  for actual,saved in zip(years,d['years']):
+   self.assertEqual(actual['year'],saved['year'])
+   self.assertEqual(actual['sha256'],saved['current_sha256'])
+   self.assertEqual(actual['raw_rows'],saved['current_rows'])
+   self.assertEqual(saved['previous_published_rows'],saved['current_rows'])
+   self.assertEqual(sum(c['rows'] for c in d['captures'] if c['year']==actual['year']),actual['raw_rows'])
  def test_inventory_scope(self):
   self.assertEqual(sum(r['family']=='auditor' for r in self.inv),70)
   for r in self.inv:self.assertTrue('2022'<=r['date'][:4]<='2025' or ('FY2025' in r.get('scope_note','') and r['date'].startswith('2026')),r['title'])
