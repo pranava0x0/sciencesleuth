@@ -308,3 +308,8 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Order dates: the four-year order screen was rebuilt with corrected local dates (98 groups, was 97). Three group ids are gone and four are new.
 - Gaia DR4 transits: Gaia-TROI-00951 (KIC 3850464) shows no dip in 18 Kepler quarters; the data cannot separate a Gaia false alarm from eclipses that began after 2013. Gaia-TROI-00967 is Kepler false positive K06930.01; the 1.25 period ratio is unexplained. Gaia and Kepler never overlap in time.
 - Link check of 21 Dec (`data/evidence/link-check/latest.json`) predates the merges of 22 Dec: 1,051 links, 11 broken. `scripts/link_redirects.py` now sends five dead addresses to checked replacements. Not fixed: the removed July 2022 DCSS award PDF on dc-card-limits (no archived copy found). Rerun `scripts/site_links.py` on a machine with open internet.
+
+## Contribution search coverage — review fix
+- Code/content bug: contributions.html still described only 29 stars, although four checked-in sector-search records contain 989 distinct TIC identifiers and fresh-star-results.md rejects the previous leading signals.
+- Fixed the canonical contribution section to report the deduplicated coverage, no remaining planet candidate, TIC 17632938's off-target dip position, and the bounded-sample limits. Linked the existing results and evidence; no new experiment or discovery is claimed.
+- Regression: test_site_index.py recomputes the count from all four frozen records and checks coverage, outcome and evidence link. It failed before the edit. All 42 tests in site-index, privacy, novel-search and review-regression suites passed, along with the privacy checker and a local HTTP entry-point check.

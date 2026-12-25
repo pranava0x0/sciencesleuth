@@ -37,6 +37,22 @@ class Directory(unittest.TestCase):
         self.assertEqual(sorted(listed), sorted(p.name for p in si.DOCS.glob('*.html') if p.name not in ('index.html', 'contributions.html')))
         self.assertIn(f'>{len(listed)} investigations<', text)
 
+    def test_planet_search_summary_matches_recorded_coverage_and_outcome(self):
+        import json
+        root = si.DOCS.parent
+        searches = ('104-fresh', '105-fresh', '106-expanded', '107-expanded')
+        targets = {
+            str(row['tic'])
+            for search in searches
+            for row in json.loads((root / 'data/research' / f'planet-search-{search}.json').read_text())['ranked']
+        }
+        text = (si.DOCS / 'contributions.html').read_text()
+        section = text.split('<section aria-labelledby="planet-search">', 1)[1].split('</section>', 1)[0]
+        self.assertIn(f'{len(targets)} distinct stars', section)
+        self.assertIn('No planet candidate remains', section)
+        self.assertIn('fresh-star-results.md', section)
+        self.assertNotIn('29 eligible TESS light curves', section)
+
     def test_paused_ppp_is_available_from_backlog_not_active_menu(self):
         self.assertNotIn('href="ppp.html"', si.block())
         self.assertIn('href="ppp.html"', (si.DOCS / 'ideas.html').read_text())
