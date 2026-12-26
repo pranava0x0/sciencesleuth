@@ -501,6 +501,26 @@
       "work": "We compared pairs of equal voucher amounts and checked response IDs and order dates.",
       "limit": "Four of 14 full-value pairs passing both checks reused a voucher. Payment clearance remains unknown.",
       "title": "Why do two DC payment rows show the full order amount?"
+    },
+    {
+      "id": "piranesi",
+      "page": "piranesi.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "The Met publishes intact etchings from Piranesi’s Imaginary Prisons.",
+      "work": "We compared 12,640 possible edge pairs after removing strips from eight prints.",
+      "limit": "On uneven strips the rule kept four of 56 true joins and no false joins.",
+      "title": "Can a computer rejoin strips from Piranesi’s prison prints?"
+    },
+    {
+      "id": "island-dates",
+      "page": "island-dates.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "A published map identifies ground with a high vegetation index on Robert Island.",
+      "work": "We tested repeat satellite coverage at 2,735 locations and removed each date in turn.",
+      "limit": "Omitting February 2 left 61 of 510 repeat locations in the expanded Landsat test. Plant cover remains unknown.",
+      "title": "How much of Robert Island’s repeat coverage depends on one day?"
     }
   ]
 }
