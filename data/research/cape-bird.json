@@ -1,0 +1,313 @@
+{
+  "points": {
+    "head56": [
+      76,
+      9,
+      168,
+      20
+    ],
+    "headNZ": [
+      76,
+      8,
+      168,
+      20
+    ],
+    "cape56": [
+      77,
+      8,
+      165,
+      35
+    ],
+    "capeNZ": [
+      77,
+      10,
+      166,
+      41
+    ],
+    "headUS": [
+      76,
+      8,
+      168,
+      20
+    ],
+    "capeUS": [
+      77,
+      10,
+      166,
+      41
+    ],
+    "mount56": [
+      77,
+      15,
+      166,
+      45
+    ],
+    "head89": [
+      76,
+      8,
+      168,
+      20
+    ],
+    "cape89": [
+      77,
+      10,
+      166,
+      41
+    ],
+    "mount89": [
+      77,
+      17,
+      166,
+      43
+    ]
+  },
+  "locators": {
+    "head56": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=68",
+    "headNZ": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=112783",
+    "cape56": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=71",
+    "capeNZ": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=112797",
+    "headUS": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=122456",
+    "capeUS": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=122545",
+    "mount56": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=71",
+    "head89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=25",
+    "cape89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=26",
+    "mount89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=26"
+  },
+  "chart": {
+    "publisher": "Land Information New Zealand",
+    "title": "Cape Bird, ANTTopo50-MD13, edition 1.00",
+    "published": 2012,
+    "scale": "1:50000",
+    "note": "1993 imagery with limited 2012 updates. Crown copyright reserved. Grid readings only.",
+    "url": "https://data.pgc.umn.edu/maps/antarctica/linz/02/pdf/Cape%20Bird.pdf",
+    "bytes": 5023125,
+    "sha256": "4e673db36f2a8f2bb980ee6f7a0f1fcaff826a2fb26d585facb7f949198d07fa",
+    "projection": "EPSG:5479",
+    "parameters": "https://www.linz.govt.nz/guidance/geodetic-system/coordinate-systems-used-new-zealand/projections/ross-sea-region-projections",
+    "raster_wh": [
+      7136,
+      9978
+    ],
+    "square_pixels_sw_ne": [
+      [
+        5861,
+        6653
+      ],
+      [
+        6097,
+        6416
+      ]
+    ],
+    "square_sw_m": [
+      7091000,
+      5090000
+    ],
+    "crosses": [
+      {
+        "dms": [
+          77,
+          10,
+          166,
+          40
+        ],
+        "pixel": [
+          5830,
+          6612
+        ]
+      },
+      {
+        "dms": [
+          77,
+          10,
+          166,
+          45
+        ],
+        "pixel": [
+          6320,
+          6644
+        ]
+      }
+    ],
+    "reading": "Page 1, origin at upper left. Select the 1 km cell containing the northern apex of the drawn shoreline under the Cape Bird label. Southwest and northeast pixel intersections rounded visually. Check the graticule crosses at 77°10′ S. Compare distances on grid to the entire square, then pad by one cell in every direction."
+  },
+  "format": "Coordinates in points are [south degrees, south minutes, east degrees, east minutes]. The separate NZGB notice uses signed decimal degrees. NZ and US are national components of the SCAR Composite Gazetteer of Antarctica. Values are name points, not survey fixes.",
+  "sources": {
+    "1956": {
+      "title": "Geographic Names of Antarctica, Gazetteer 14, January 1956, revised edition, US Board on Geographic Names",
+      "catalog": "https://pubs.usgs.gov/publication/70039165",
+      "bytes": 49268921,
+      "sha256": "363472543c6b93475127d37e5a69196cc72808d240f4d01caa3304e9a59c05a2",
+      "page_notes": "Cape and Mount, PDF 71 printed 61 left. Head, PDF 68 printed 58 left, approximate. Nautical miles, PDF 18 printed 8. Corrections PDF 5–7.",
+      "bird_render_sha256": "a79ba336661ee25758573fea7bd15ff1d27a3abc9f226951c4fcdf40ad6a1363",
+      "mount_bird_wording": "about 7 mi. S. of Cape Bird",
+      "units": "Nautical miles for decisions, printed page 8, PDF page 18",
+      "unit_url": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=18"
+    },
+    "1989": {
+      "title": "Gazetteer of the Antarctic, fourth edition, 1989, NSF 89-98",
+      "catalog": "https://pubs.usgs.gov/publication/7000091",
+      "bytes": 15460076,
+      "sha256": "b79245ebe7e75cda6137f53ee083cc40b887aa63a6655fef478ecad36f93babd",
+      "page_notes": "Cape and Mount, PDF 26 printed 12 left. Head, PDF 25 printed 11 left.",
+      "bird_render_sha256": "0cdfdfa831bf8721365de0968d6f960ad1c7a86e5e5cf4f291441f81cbd094d6",
+      "name_note": "Printed page 11 lists Cape Bernacchi as a variant of Bernacchi Head on Franklin Island. Bernacchi, Cape also has a separate entry for the Victoria Land coastal feature. See 1956 printed page 58 for the disambiguation."
+    },
+    "SCAR": "Australian Antarctic Data Centre, SCAR Composite Gazetteer of Antarctica. New Zealand and US component points reformatted and distances derived. CC BY 4.0. Discovery transcriptions. NZ entries checked in search extracts. Direct record access unavailable in this replay.",
+    "motivation": "https://transfer.data.aad.gov.au/aadc-maps/public/new_zealand/GPM_16_fred_Ross.pdf",
+    "NZGB": {
+      "publisher": "New Zealand Geographic Board, Toitū Te Whenua Land Information New Zealand",
+      "url": "https://www.linz.govt.nz/our-work/new-zealand-geographic-board/recent-place-name-decisions/nzgb-notices-march-2026",
+      "title": "Amendments to official Antarctic geographic names",
+      "gazetted": "2026-03-06",
+      "schedule": 14,
+      "amended_notice": "New Zealand Gazette, 11 May 2012, No. 53, page 1477, Notice of valid Antarctic names",
+      "feature": "Bernacchi Head",
+      "column": "Corrected/improved coordinates",
+      "signed_decimal_lat_lon": [
+        -76.17949,
+        168.39024
+      ],
+      "use": "Separate comparison from head56, using the indexed official notice. The original headNZ is SCAR New Zealand record 112783. The notice date is not an observation date."
+    }
+  },
+  "protocol": {
+    "sha256": "aee2fa7ee8073a4017e5832f40fd75c343fc67319b386f315d6c722d38513a82",
+    "paired_input_sha256": "642937ead7544682601eacc629835b7ac1adcc077b9cfb754ddde0c62f258aee",
+    "later_input_sha256": "d7deef491f2aa755c8ab830c8f8407c5777e871acc02ab696c2ab001a92cfc46",
+    "sphere_radius_km": 6371.0088,
+    "target": "head56 to headNZ, 6 through 10 km inclusive and bearing strictly between 90 and 180 degrees",
+    "control": "cape56 to capeNZ, strictly under 3 km",
+    "scope": "Local plan, prior knowledge of the motivating note and NZ snippets. No independent timestamp. The adjacent entry, 1989 and chart comparisons and hypothetical longitude are exploratory. The 2026 NZGB position is a separate sensitivity check. The original SCAR endpoints are unchanged."
+  },
+  "results": {
+    "original": {
+      "target": false,
+      "control": false
+    },
+    "arcs": {
+      "head56_headNZ": {
+        "km": 1.8533,
+        "bearing": 0.0,
+        "nmi": 1.001
+      },
+      "cape56_capeNZ": {
+        "km": 27.4536,
+        "bearing": 98.295,
+        "nmi": 14.824
+      },
+      "cape56_mount56": {
+        "km": 31.5491,
+        "bearing": 114.847,
+        "nmi": 17.035
+      },
+      "hypothesis_mount56": {
+        "km": 13.6078,
+        "bearing": 162.508,
+        "nmi": 7.348
+      },
+      "hypothesis_capeNZ": {
+        "km": 4.4558,
+        "bearing": 146.338,
+        "nmi": 2.406
+      },
+      "cape89_mount89": {
+        "km": 12.9986,
+        "bearing": 176.401,
+        "nmi": 7.019
+      },
+      "mount56_mount89": {
+        "km": 3.7955,
+        "bearing": 192.414,
+        "nmi": 2.049
+      }
+    },
+    "overlay": {
+      "cape56": {
+        "grid_m": [
+          7064212.2,
+          5095317.5
+        ],
+        "square_km": [
+          27.134,
+          28.292
+        ],
+        "expanded_km": [
+          26.0,
+          29.473
+        ]
+      },
+      "hypothesis": {
+        "grid_m": [
+          7089041.8,
+          5094009.2
+        ],
+        "square_km": [
+          3.59,
+          4.982
+        ],
+        "expanded_km": [
+          2.226,
+          6.384
+        ]
+      },
+      "cape89": {
+        "grid_m": [
+          7091289.7,
+          5090141.7
+        ],
+        "square_km": [
+          0.0,
+          1.114
+        ],
+        "expanded_km": [
+          0.0,
+          2.526
+        ]
+      },
+      "mount56": {
+        "grid_m": [
+          7092344.6,
+          5080754.3
+        ],
+        "square_km": [
+          9.252,
+          10.334
+        ],
+        "expanded_km": [
+          8.246,
+          11.488
+        ]
+      },
+      "mount89": {
+        "grid_m": [
+          7091288.9,
+          5077093.5
+        ],
+        "square_km": [
+          12.907,
+          13.925
+        ],
+        "expanded_km": [
+          11.907,
+          15.004
+        ]
+      }
+    },
+    "cross_errors_m": [
+      10.0,
+      5.3
+    ],
+    "rounding_1956": {
+      "max_change_km": 2.2641,
+      "min_separation_nmi": 15.8127
+    },
+    "separate_head56_to_nzgb2026": {
+      "km": 3.6114,
+      "bearing": 155.257,
+      "distance_ok": false,
+      "direction_ok": true,
+      "target": false
+    }
+  },
+  "notes": "Angles clockwise from true north, distances in km and nautical miles. Overlay ranges use grid km. Hypothesis changes only the cape longitude in the 1956 pair by +1 degree. It is not a recorded coordinate. The 1956 rounding bound assumes at most half an arcminute per axis at each point. It is a post-hoc sensitivity, not a historical precision estimate."
+}
