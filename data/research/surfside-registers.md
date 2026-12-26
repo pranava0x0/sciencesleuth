@@ -52,3 +52,23 @@ python3 -B scripts/surfside_registers.py
 python3 -B scripts/test_surfside_registers.py
 .venv-kepler/bin/python3 -B scripts/surfside_registers.py --live
 ```
+
+## Follow-up through October 24, 2024
+
+26 December 2026 · Science Sleuth · base 893d510
+
+**All 25 groups kept the same 66 checks** at the September 30 and October 24 cutoffs. We froze the groups as of August 30 and allowed no new positive checks. We chose the next two reports in the [town archive](https://www.townofsurfsidefl.gov/departments-services/finance/check-registers) to test sensitivity to delayed reversals. An earlier search suggested the outcome before this replay.
+
+The report through September 30 contains 159 rows and the report through October 24 contains 135. The [replay](../../scripts/surfside_followup.py) pins the original summer receipt and source files by SHA-256. It excludes the shorter August report, checks both readers against each other and reconciles counts and signed totals with the printed summaries in memory.
+
+We applied the original reversal rule to the frozen group members alone. At each cutoff we compared the exact set of members in each group with the August baseline. Checking only the number of groups would miss a group that shrank but still repeated. The [public receipt](surfside-followup.json) gives one membership verdict covering both dates.
+
+August 31 remains uncovered. Reversals in reporting gaps or after October 24 could change the result. The registers cannot establish bank clearance, duplicate obligations, repayment, loss or misconduct.
+
+The first command checks the public receipt against its fixed schema and the summer baseline. The second runs offline regressions. Only the live replay reads the original PDFs and verifies membership. It retains no transaction records.
+
+```sh
+python3 -B scripts/surfside_followup.py
+python3 -B scripts/test_surfside_followup.py
+.venv-kepler/bin/python3 -B scripts/surfside_followup.py --live
+```
