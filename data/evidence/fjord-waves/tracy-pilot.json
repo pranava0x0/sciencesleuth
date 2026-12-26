@@ -1,0 +1,328 @@
+{
+  "catalog": {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=text&starttime=2026-01-01&endtime=2026-04-01&minmagnitude=5.3&maxmagnitude=7.5&latitude=57.85&longitude=-133.07&maxradiuskm=1500&orderby=time-asc",
+    "bytes": 359,
+    "sha256": "6ee2095c3507d0f490667c472f7402aa917b2028c08799ff614135f257608ffd"
+  },
+  "target": [
+    57.85,
+    -133.07
+  ],
+  "candidates": [
+    {
+      "id": "us7000rluk",
+      "time": "2026-01-01T06:46:54.742Z",
+      "lat": 60.5362,
+      "lon": -140.0494,
+      "mag": 5.7,
+      "km": 496.76639095164484
+    },
+    {
+      "id": "us7000rlum",
+      "time": "2026-01-01T06:54:58.529Z",
+      "lat": 60.5426,
+      "lon": -140.1891,
+      "mag": 5.3,
+      "km": 503.52246405141034
+    }
+  ],
+  "months": [
+    {
+      "month": "2026-01",
+      "id": "us7000rluk",
+      "prior": {
+        "center": "2025-12-31T06:46:54Z",
+        "records": [
+          {
+            "id": "AK.R32K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=R32K&loc=--&cha=LH?&starttime=2025-12-31T00:46:54&endtime=2025-12-31T07:16:53",
+            "bytes": 158720,
+            "sha256": "fdb8518f709727d24ae8b664ac8f5df54209fa6d170ef391bea992eafc46f006",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.S32K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=S32K&loc=--&cha=LH?&starttime=2025-12-31T00:46:54&endtime=2025-12-31T07:16:53",
+            "bytes": 161792,
+            "sha256": "5a80d35d156319585b00f31db9a93230ec8bf14971b8df506962ff61d48769ea",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.S31K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=S31K&loc=--&cha=LH?&starttime=2025-12-31T00:46:54&endtime=2025-12-31T07:16:53",
+            "bytes": 159744,
+            "sha256": "517dd56b99f2821aa22c2b386a701369e4a3a38da7c4bc09eaa6c7c81a513f7d",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.U33K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=U33K&loc=--&cha=LH?&starttime=2025-12-31T00:46:54&endtime=2025-12-31T07:16:53",
+            "bytes": 164352,
+            "sha256": "e93788346ce2202f86d5d8fa59380fffabfae69a0000741cd5ccb542a53661c4",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.V35K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=V35K&loc=--&cha=LH?&starttime=2025-12-31T00:46:54&endtime=2025-12-31T07:16:53",
+            "bytes": 159744,
+            "sha256": "4f2250a175a8af065b404b60d58f09f287e85638d27e6ce5c36aa459f941998e",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "minute": 10,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 5.22,
+              "seconds": 66.1,
+              "count": 5
+            },
+            "v": null,
+            "reason": null
+          },
+          {
+            "minute": 15,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 7.88,
+              "seconds": 61.1,
+              "count": 5
+            },
+            "v": {
+              "db": 15.87,
+              "seconds": 153.8,
+              "count": 5
+            },
+            "reason": null
+          },
+          {
+            "minute": 20,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 7.34,
+              "seconds": 80.3,
+              "count": 5
+            },
+            "v": {
+              "db": 18.26,
+              "seconds": 160,
+              "count": 5
+            },
+            "reason": null
+          },
+          {
+            "minute": 30,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 5.76,
+              "seconds": 62.1,
+              "count": 5
+            },
+            "v": {
+              "db": 11.66,
+              "seconds": 164.7,
+              "count": 5
+            },
+            "reason": null
+          }
+        ]
+      },
+      "sequence": {
+        "center": "2026-01-01T06:46:54Z",
+        "records": [
+          {
+            "id": "AK.R32K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=R32K&loc=--&cha=LH?&starttime=2026-01-01T00:46:54&endtime=2026-01-01T07:16:53",
+            "bytes": 153600,
+            "sha256": "9a594f6a67ba983f7528aba4e2ecda4fb3b37762203e0e9925fef758b2ba9e24",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.S32K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=S32K&loc=--&cha=LH?&starttime=2026-01-01T00:46:54&endtime=2026-01-01T07:16:53",
+            "bytes": 154624,
+            "sha256": "090479dff9efb63c49a8d1e1a13932a069f017576ae2cdb9bfaa62ea86b04b31",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.S31K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=S31K&loc=--&cha=LH?&starttime=2026-01-01T00:46:54&endtime=2026-01-01T07:16:53",
+            "bytes": 156672,
+            "sha256": "a018e3bf837aa3586b991215f5eae1a3ed15bbde1ecdf68f72281d4cc74c8b1c",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.U33K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=U33K&loc=--&cha=LH?&starttime=2026-01-01T00:46:54&endtime=2026-01-01T07:16:53",
+            "bytes": 156160,
+            "sha256": "947546b87b5a66a1abb11ccb11f6dab238a39d402409ff208131330bd0a98baa",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          },
+          {
+            "id": "AK.V35K",
+            "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=AK&sta=V35K&loc=--&cha=LH?&starttime=2026-01-01T00:46:54&endtime=2026-01-01T07:16:53",
+            "bytes": 146944,
+            "sha256": "e5a36df652352a9013303710be4fdd904490cab3b6827c9138344bfa578eeab6",
+            "counts": [
+              23400,
+              23400,
+              23400
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "minute": 10,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 9.85,
+              "seconds": 40.2,
+              "count": 5
+            },
+            "v": null,
+            "reason": null
+          },
+          {
+            "minute": 15,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 7.09,
+              "seconds": 41,
+              "count": 5
+            },
+            "v": {
+              "db": -3.86,
+              "seconds": 153.8,
+              "count": 5
+            },
+            "reason": null
+          },
+          {
+            "minute": 20,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 5.55,
+              "seconds": 41,
+              "count": 5
+            },
+            "v": {
+              "db": -0.67,
+              "seconds": 200,
+              "count": 5
+            },
+            "reason": null
+          },
+          {
+            "minute": 30,
+            "ids": [
+              "AK.R32K",
+              "AK.S32K",
+              "AK.S31K",
+              "AK.U33K",
+              "AK.V35K"
+            ],
+            "p": {
+              "db": 7.62,
+              "seconds": 40.2,
+              "count": 5
+            },
+            "v": {
+              "db": 2.93,
+              "seconds": 133.3,
+              "count": 5
+            },
+            "reason": null
+          }
+        ]
+      },
+      "delta30_db": 1.86
+    },
+    {
+      "month": "2026-02",
+      "reason": "no qualifying origin"
+    },
+    {
+      "month": "2026-03",
+      "reason": "no qualifying origin"
+    }
+  ]
+}
