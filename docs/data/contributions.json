@@ -552,6 +552,16 @@
       "limit": "Six months failed the test. No lost manuscript was recovered.",
       "title": "Can rain in another town date an Oxford weather ledger?",
       "credit": "Met Office · Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "id": "solar-regions",
+      "page": "solar-regions.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The US Air Force and NOAA publish daily group numbers and solar coordinates.",
+      "work": "We recovered 69 of 70 hidden links and found one five-degree discrepancy among 151 eligible rows.",
+      "limit": "The links reuse 24 region numbers. The weekly table repeats the disputed row and leaves the cause open.",
+      "title": "Why does one sunspot group put the Sun’s central meridian five degrees away?"
     }
   ]
 }
