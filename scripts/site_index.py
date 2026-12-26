@@ -14,7 +14,7 @@ START, END = '<!-- directory:start -->', '<!-- directory:end -->'
 # (heading, filter category, test on (file stem, category label))
 GROUPS = [
     ('DC spending', 'spending', lambda stem, cat: stem.startswith('dc') and 'spending' in cat.lower() or stem in ('dc-review', 'dc-archive')),
-    ('State and federal spending', 'spending', lambda stem, cat: 'spending' in cat.lower()),
+    ('Local, state and federal spending', 'spending', lambda stem, cat: 'spending' in cat.lower()),
     ('Space', 'science', lambda stem, cat: cat.startswith('Space')),
     ('Environment', 'science', lambda stem, cat: cat.startswith('Environment')),
     ('Medicine', 'science', lambda stem, cat: cat.startswith('Medicine')),
