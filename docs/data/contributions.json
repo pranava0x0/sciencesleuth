@@ -541,6 +541,17 @@
       "work": "We measured 17 nautical miles between its printed coordinates and compared both editions with a later map.",
       "limit": "The Franklin Island prediction and Cape Bird control both failed. The cause of the coordinate discrepancy remains unknown.",
       "title": "How far was Cape Bird from Mount Bird in the 1956 gazetteer?"
+    },
+    {
+      "id": "rain-ledger",
+      "page": "rain-ledger.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The Met Office publishes dated monthly rain observations for Oxford and Ross-on-Wye.",
+      "work": "In a simulation, five of seven full years earned a correct date and the other two earned no date.",
+      "limit": "Six months failed the test. No lost manuscript was recovered.",
+      "title": "Can rain in another town date an Oxford weather ledger?",
+      "credit": "Met Office · Contains public sector information licensed under the Open Government Licence v3.0"
     }
   ]
 }

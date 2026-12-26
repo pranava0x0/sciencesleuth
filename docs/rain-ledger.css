@@ -1,0 +1,62 @@
+main.rain{max-width:985px}
+.rain [hidden]{display:none!important}
+.rain .ledger{
+  --blue:#194958;--rust:#863c1b;
+  margin-bottom:6px;padding:clamp(12px,3vw,30px);
+  background:#f5f2e7;border-block:3px double #707e78;color:#183936;
+}
+.ledger fieldset{margin:0;padding:0;border:0;min-width:0}
+.ledger legend{padding:0;font:600 clamp(18px,2vw,22px)/1.3 var(--display);margin-bottom:12px}
+.ledger label{
+  display:inline-flex;gap:7px;align-items:center;cursor:pointer;min-height:44px;
+  border:1px solid #627872;padding:7px 12px;background:#fffefa;font-weight:600
+}
+.ledger label:has(:checked){background:var(--blue);color:white}
+.ledger label:focus-within{outline:3px solid var(--rust);outline-offset:2px}
+.ledger input{accent-color:var(--blue);width:17px;height:17px;margin:0}
+.ledger .key{font-size:15px;max-width:65ch;margin:16px 0}
+.rain table{font-size:15px;font-variant-numeric:tabular-nums;line-height:1.4}
+.rain caption{text-align:left;color:var(--ink);font-weight:650;padding:10px 0}
+.rain th{color:#294643}
+.sheet{display:grid;grid-template-columns:1fr 1.65fr;gap:24px;align-items:start;border-top:1px solid #94a69d;margin-bottom:18px}
+.sheet .call{padding-top:15px;line-height:1.45}
+.call p{margin:0 0 12px}
+.call .reading{font-size:16px;font-weight:650}
+.call .pick{font:500 clamp(28px,3.5vw,38px)/1.05 var(--display)}
+.sheet[data-length="6"] .reading,.sheet[data-length="6"] .pick{color:var(--rust)}
+.sheet table{table-layout:fixed;border-bottom:1px solid #94a69d}
+.sheet th:first-child{width:4em}
+.sheet :is(td,th){padding:5px;border-bottom-color:#c4cec6;vertical-align:middle}
+.sheet thead th{border-bottom:2px solid #627872;line-height:1.2}
+.sheet tr>:nth-child(2){border-inline:1px solid #91a99e}
+.sheet td span{
+  display:block;padding-left:4px;font-weight:600;color:#12343f;
+  background:linear-gradient(90deg,#b8d8e6 var(--length),transparent var(--length))
+}
+.sheet td:nth-child(2) span{background:linear-gradient(90deg,#d5c699 var(--length),transparent var(--length))}
+.rain figcaption,.rain .credit{font-size:14px;line-height:1.55;color:#444e46}
+.rain .credit{margin-top:12px}
+.rain .counts{max-width:680px;margin:18px 0}
+.counts :is(th,td):not(:first-child){text-align:center}
+.counts tr:nth-child(2) td{background:#e1ece5;font-weight:bold}
+.counts tr:nth-child(5){border-top:2px solid var(--green)}
+.rain details{font-size:16px}
+.rain details p{max-width:72ch}
+.rain summary{min-height:44px}
+.books{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.books small{display:block;font-size:14px;font-weight:400}
+.books tbody tr:nth-child(8){border-top:2px solid var(--green)}
+.books tbody tr:nth-child(even){background:#eef3ed}
+.rain .sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:850px){.books{grid-template-columns:1fr}}
+@media(max-width:720px){
+  .sheet{display:block}
+  .sheet .call{font-size:15px}
+  .sheet .call p{margin-bottom:6px}
+  .sheet .call .reading{font-size:15px}
+  .sheet th:first-child{width:3.6em}
+  .rain :is(td,th){padding:6px 3px}
+  .rain table{font-size:14px}
+  .ledger label{font-size:15px;padding:7px 9px}
+  .counts thead th:not(:first-child){width:5em}
+}
