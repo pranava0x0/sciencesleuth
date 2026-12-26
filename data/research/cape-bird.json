@@ -59,6 +59,30 @@
       17,
       166,
       43
+    ],
+    "beaufort56": [
+      76,
+      55,
+      167,
+      5
+    ],
+    "franklin56": [
+      76,
+      7,
+      168,
+      20
+    ],
+    "cape81": [
+      77,
+      10,
+      166,
+      41
+    ],
+    "mount81": [
+      77,
+      17,
+      166,
+      43
     ]
   },
   "locators": {
@@ -71,7 +95,11 @@
     "mount56": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=71",
     "head89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=25",
     "cape89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=26",
-    "mount89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=26"
+    "mount89": "https://pubs.usgs.gov/msb/7000091/report.pdf#page=26",
+    "beaufort56": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=66",
+    "franklin56": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=143",
+    "cape81": "https://archive.org/download/GeographicNamesOfTheAntarctic/page/n154.jpg",
+    "mount81": "https://archive.org/download/GeographicNamesOfTheAntarctic/page/n154.jpg"
   },
   "chart": {
     "publisher": "Land Information New Zealand",
@@ -141,7 +169,23 @@
       "bird_render_sha256": "a79ba336661ee25758573fea7bd15ff1d27a3abc9f226951c4fcdf40ad6a1363",
       "mount_bird_wording": "about 7 mi. S. of Cape Bird",
       "units": "Nautical miles for decisions, printed page 8, PDF page 18",
-      "unit_url": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=18"
+      "unit_url": "https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=18",
+      "island_followup": {
+        "access": "Indexed USGS text only. Fresh direct PDF request returned HTTP 403. Approximate points and descriptions from the same book. No independent survey or visual confirmation of these two entries.",
+        "beaufort56": {
+          "pdf_page": 66,
+          "printed_page": 56,
+          "about_nmi_from_cape": 10,
+          "direction": "NNE"
+        },
+        "franklin56": {
+          "pdf_page": 143,
+          "printed_page": 133,
+          "about_nmi_from_cape": 60,
+          "direction": "N",
+          "about_length_nmi": 12
+        }
+      }
     },
     "1989": {
       "title": "Gazetteer of the Antarctic, fourth edition, 1989, NSF 89-98",
@@ -168,6 +212,29 @@
         168.39024
       ],
       "use": "Separate comparison from head56, using the indexed official notice. The original headNZ is SCAR New Zealand record 112783. The notice date is not an observation date."
+    },
+    "1981": {
+      "title": "Geographic Names of the Antarctic, compiled and edited by Fred G. Alberts, April 1981, NSF 81-5",
+      "catalog": "https://catalog.freelibrary.org/Record/387895",
+      "archive": "https://archive.org/details/GeographicNamesOfTheAntarctic/page/n154/mode/1up",
+      "access": "Read the title and both adjacent entries visually in the public Internet Archive page images. University of Minnesota Libraries scan dated October 2008. Hashes cover the individual JPEG responses only.",
+      "title_image": {
+        "url": "https://archive.org/download/GeographicNamesOfTheAntarctic/page/n0.jpg",
+        "bytes": 332703,
+        "sha256": "88e52e170bf5d58f4ffc466445d0b4902e1d0248ffc74102bc49a8bfa3d46d6d"
+      },
+      "entries_image": {
+        "url": "https://archive.org/download/GeographicNamesOfTheAntarctic/page/n154.jpg",
+        "bytes": 1077462,
+        "sha256": "12868018a9474f963f4950a4d5555d4c7d730f1cd2825dab8baa217d158968c7",
+        "printed_page": 76,
+        "column": "right",
+        "entries": [
+          "Bird, Cape",
+          "Bird, Mount"
+        ]
+      },
+      "limit": "Both later coordinates printed by April 1981. First appearance and reason for the change unknown."
     }
   },
   "protocol": {
@@ -219,6 +286,11 @@
         "km": 3.7955,
         "bearing": 192.414,
         "nmi": 2.049
+      },
+      "cape81_mount81": {
+        "km": 12.9986,
+        "bearing": 176.401,
+        "nmi": 7.019
       }
     },
     "overlay": {
@@ -307,6 +379,30 @@
       "distance_ok": false,
       "direction_ok": true,
       "target": false
+    },
+    "exploratory_islands_1956": {
+      "beaufort56": {
+        "min_nmi_fixed_latitudes": 13.01,
+        "cape56": {
+          "nmi": 24.04,
+          "bearing": 57.98
+        },
+        "hypothesis": {
+          "nmi": 14.65,
+          "bearing": 27.63
+        }
+      },
+      "franklin56": {
+        "min_nmi_fixed_latitudes": 61.04,
+        "cape56": {
+          "nmi": 71.99,
+          "bearing": 33.38
+        },
+        "hypothesis": {
+          "nmi": 65.7,
+          "bearing": 22.56
+        }
+      }
     }
   },
   "notes": "Angles clockwise from true north, distances in km and nautical miles. Overlay ranges use grid km. Hypothesis changes only the cape longitude in the 1956 pair by +1 degree. It is not a recorded coordinate. The 1956 rounding bound assumes at most half an arcminute per axis at each point. It is a post-hoc sensitivity, not a historical precision estimate."

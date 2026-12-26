@@ -35,7 +35,7 @@
 <fieldset><legend>Compare the entries</legend>
 <label><input type="radio" name="entry" value="early" checked> 1956 as printed</label>
 <label><input type="radio" name="entry" value="trial"> Try 166° instead of 165°</label>
-<label><input type="radio" name="entry" value="later"> 1989 as printed</label>
+<label><input type="radio" name="entry" value="later"> 1981 and 1989 as printed</label>
 </fieldset>
 <div aria-live="polite" aria-atomic="true">
 <p><strong id="distance">17.04</strong> nautical miles</p>
@@ -46,8 +46,8 @@
 <h3>What does the old page actually say?</h3>
 <p>The <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=71">January 1956 scan, printed page 61</a>, shows <strong>165°35′ E</strong> for Cape Bird. The next entry gives 166°45′ E for Mount Bird. We checked the printed digits against the searchable text. Both agree. The <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=5">front corrections</a> list neither entry.</p>
 <table>
-<caption>Coordinates printed in the two US gazetteers</caption>
-<thead><tr><th scope="col">Place</th><th scope="col">1956</th><th scope="col">1989</th></tr></thead>
+<caption>Coordinates in three US gazetteers</caption>
+<thead><tr><th scope="col">Place</th><th scope="col">1956</th><th scope="col">1981 and 1989</th></tr></thead>
 <tbody>
 <tr><th scope="row">Cape Bird</th><td>77°08′ S<br>165°35′ E</td><td>77°10′ S<br>166°41′ E</td></tr>
 <tr><th scope="row">Mount Bird</th><td>77°15′ S<br>166°45′ E</td><td>77°17′ S<br>166°43′ E</td></tr>
@@ -55,13 +55,29 @@
 </tbody></table>
 <p class="note">One nautical mile (nmi) is 1.852 km. We calculated the last row from the printed positions.</p>
 <p>Could rounding explain the gap? If each printed latitude and longitude was rounded to the nearest minute, the two places would still be at least <strong>15.8 nautical miles apart</strong>. The original survey uncertainty could be larger.</p>
-<p>Changing just the cape’s degree from 165 to 166 brings the 1956 separation down to <strong>7.35 nautical miles</strong>. That fits the approximate distance, though the mountain would still lie a little east of due south. The <a href="https://pubs.usgs.gov/msb/7000091/report.pdf#page=26">1989 edition, printed page 12</a>, changes the minutes too. Its two positions are almost directly north and south of each other.</p>
+<p>Changing just the cape’s degree from 165 to 166 brings the 1956 separation down to <strong>7.35 nautical miles</strong>. That fits the approximate distance, though the mountain would still lie a little east of due south.</p>
+<p><strong>Both later positions were in print by April 1981.</strong> We checked the <a href="https://archive.org/download/GeographicNamesOfTheAntarctic/page/n0.jpg">title page of National Science Foundation volume NSF 81-5</a> and read the adjacent entries in the right column of <a href="https://archive.org/download/GeographicNamesOfTheAntarctic/page/n154.jpg">printed page 76</a>. Both agree with the <a href="https://pubs.usgs.gov/msb/7000091/report.pdf#page=26">1989 edition, printed page 12</a>. The scans leave the date and cause of the change open.</p>
+<h3>Does the same change fit two nearby islands?</h3>
+<p>Two other entries in the 1956 book describe islands relative to Cape Bird. Adding one degree to the cape’s listed longitude brings both distances and directions closer to those descriptions. <strong>Neither distance matches exactly.</strong></p>
+<table>
+<caption>Distance and initial bearing from Cape Bird</caption>
+<thead><tr><th scope="col">Island</th><th scope="col">Printed<br>165°35′ E</th><th scope="col">Hypothetical<br>166°35′ E</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=66">Beaufort</a></th><td>24.04 nmi<br>57.98°</td><td>14.65 nmi<br>27.63°</td></tr>
+<tr><th scope="row"><a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=143">Franklin</a></th><td>71.99 nmi<br>33.38°</td><td>65.70 nmi<br>22.56°</td></tr>
+</tbody></table>
+<p>The book puts Beaufort about 10 nautical miles north-northeast and Franklin about 60 nautical miles north. Even at the same longitude, the listed latitudes put Beaufort 13.01 nautical miles from the cape. Franklin itself spans about 12 nautical miles from north to south. The descriptions leave the exact endpoints open.</p>
+<p class="note">We used indexed text for these two entries. This exploratory check compares approximate points within one book. It supplies no independent survey evidence.</p>
+<details><summary>Island coordinates, methods and access limits</summary>
+<p>Beaufort is listed at about 76°55′ S, 167°05′ E (printed page 56, PDF 66). Franklin is at about 76°07′ S, 168°20′ E (printed page 133, PDF 143). This is the island entry, distinct from Bernacchi Head. A fresh request for the 1956 PDF returned HTTP 403, so we could not inspect these two page images.</p>
+<p>Bearings run clockwise from true north. North-northeast centers on 22.5°. We kept the cape at 77°08′ S and held both islands fixed. The shortest distance at fixed latitudes lies along a shared meridian.</p>
+</details>
 <h3>Which position fits the mapped headland?</h3>
 <p>We located the northern tip of the drawn shoreline under the Cape Bird label on <a href="https://data.pgc.umn.edu/maps/antarctica/linz/02/pdf/Cape%20Bird.pdf">New Zealand’s 2012 Cape Bird sheet</a>. We used the entire one-kilometer grid square around that tip so the comparison would not depend on choosing one precise spot.</p>
 <dl class="grid-test">
 <div><dt>1956 as printed</dt><dd>27.1–28.3 km away</dd></div>
 <div><dt>1956 with 166°</dt><dd>3.6–5.0 km away</dd></div>
-<div><dt>1989 as printed</dt><dd>Inside the square</dd></div>
+<div><dt>1981 and 1989 as printed</dt><dd>Inside the square</dd></div>
 </dl>
 <p>Even widening the square by a kilometer on every side leaves the printed 1956 position about 26 km or more away. The later map helps distinguish the two locations. It cannot tell us why the older longitude was printed or when it first appeared.</p>
 <details><summary>Map methods, grid checks and uncertainty</summary>
@@ -78,7 +94,7 @@
 <p><strong>Does the amended position change the result?</strong> In a separate check we used the <a href="https://www.linz.govt.nz/our-work/new-zealand-geographic-board/recent-place-name-decisions/nzgb-notices-march-2026">New Zealand Geographic Board’s March 6, 2026 notice</a>. Schedule 14 gives Bernacchi Head as 76.17949° S, 168.39024° E. From the same 1956 starting point that is <strong>3.61 km southeast at 155.26°</strong>. The direction fits, but the distance still falls short of 6 km.</p>
 <p>We could not identify the earlier map behind that note. Our test compared name points for one headland. Its failure cannot settle the survey question. Nor does the change in the Cape Bird entry establish a printing error or physical movement.</p>
 <details><summary>Test rules, sources and remaining gaps</summary>
-<p>The local plan fixed the two names and thresholds before the historical pairs were collected. The map note and some New Zealand records were already known. There is no independent timestamp. The Mount Bird calculation, rounding check, hypothetical degree, 1989 comparison and map check all came after the failed test.</p>
+<p>The local plan fixed the two names and thresholds before the historical pairs were collected. The map note and some New Zealand records were already known. There is no independent timestamp. The Mount Bird calculation, rounding check, hypothetical degree, island comparisons, later editions and map check all came after the failed test.</p>
 <p>We used a sphere of radius 6,371.0088 km, measuring initial direction clockwise from true north. The target required 6 through 10 km and a bearing strictly between 90° and 180°.</p>
 <p>The <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=68">1956 Bernacchi Head entry</a> gives about 76°09′ S, 168°20′ E. The <a href="https://pubs.usgs.gov/msb/7000091/report.pdf#page=25">1989 entry</a> gives 76°08′ S, 168°20′ E. It lists <i>Cape Bernacchi</i> as a historical variant for Bernacchi Head on Franklin Island. A separate <i>Bernacchi, Cape</i> entry refers to the Victoria Land coast. The 1956 book explains that the committee chose “Head” to distinguish the two places.</p>
 <p>The original comparison used the New Zealand records for <a href="https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=112783">Bernacchi Head</a> and <a href="https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=112797">Cape Bird</a> in the SCAR Composite Gazetteer of Antarctica. Both original inputs agree with the 1989 US entries. We checked indexed extracts because the direct records did not reopen. Coordinates reformatted and distances calculated from data served by the Australian Antarctic Data Centre under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
@@ -97,7 +113,7 @@
   const views = {
     early:[60.13,64.81,'17.04','The 1956 coordinates put the cape northwest of the mountain, well outside the circle.'],
     trial:[218.59,63.01,'7.35','Hypothetical only. With 166°35′ E the cape lies just outside the circle, west of due north.'],
-    later:[239.73,62.98,'7.02','The 1989 cape at 166°41′ E is almost exactly seven nautical miles north of the mountain.']
+    later:[239.73,62.98,'7.02','In both 1981 and 1989 the cape at 166°41′ E lies almost exactly seven nautical miles north of the mountain.']
   };
   function update(){
     const [x,y,d,text] = views[figure.querySelector('input:checked').value];

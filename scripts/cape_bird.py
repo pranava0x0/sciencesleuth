@@ -98,11 +98,29 @@ def crossings(chart):
     return out
 
 
+def island_checks(p):
+    """Exploratory 1956 name points. Hold both latitudes and each island fixed."""
+    comparisons = {}
+    for island in ('beaufort56', 'franklin56'):
+        destination = p[island]
+        # On the sphere, aligning the longitudes minimizes the central angle
+        # at fixed latitudes. This bound says nothing about the nearest shore.
+        delta = abs(destination[0] - p['cape56'][0])
+        row = dict(min_nmi_fixed_latitudes=round(RADIUS*radians(delta)/1.852, 2))
+        for origin in ('cape56', 'hypothesis'):
+            km, bearing = arc(p[origin], destination)
+            row[origin] = dict(nmi=round(km/1.852, 2), bearing=round(bearing, 2))
+        comparisons[island] = row
+    return comparisons
+
+
 def calculate(data):
     p = {name:point(dms) for name,dms in data['points'].items()}
     for name in ['cape','head']:
         if not p[name+'NZ']==p[name+'US']==p[name+'89']:
             raise ValueError('Comparison records disagree')
+    if (p['cape81'],p['mount81']) != (p['cape89'],p['mount89']):
+        raise ValueError('Recheck the later editions before sharing their diagram')
     lat,lon = p['cape56']
     p['hypothesis'] = lat,lon+1
     km,bearing = arc(p['head56'],p['headNZ'])
@@ -110,7 +128,7 @@ def calculate(data):
     arcs = {}
     for start,end in [('head56','headNZ'),('cape56','capeNZ'),('cape56','mount56'),
                       ('hypothesis','mount56'),('hypothesis','capeNZ'),
-                      ('cape89','mount89'),('mount56','mount89')]:
+                      ('cape89','mount89'),('mount56','mount89'),('cape81','mount81')]:
         dist,az = arc(p[start],p[end])
         arcs[start+'_'+end] = dict(km=round(dist,4),bearing=round(az,3),nmi=round(dist/1.852,3))
     chart = data['chart']
@@ -123,7 +141,8 @@ def calculate(data):
     return dict(original=decision(km,bearing,control),arcs=arcs,overlay=positions,
                 cross_errors_m=crossings(chart),
                 rounding_1956=rounding_bound(p['cape56'],p['mount56']),
-                separate_head56_to_nzgb2026=amended_head(p['head56'],data['sources']['NZGB']))
+                separate_head56_to_nzgb2026=amended_head(p['head56'],data['sources']['NZGB']),
+                exploratory_islands_1956=island_checks(p))
 
 
 def verify():
