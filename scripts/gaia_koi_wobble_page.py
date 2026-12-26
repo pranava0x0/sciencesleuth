@@ -12,6 +12,8 @@ import math
 import statistics
 from pathlib import Path
 
+from gaia_response_check import ACKNOWLEDGEMENT
+
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 DATA = DOCS / 'data/gaia-koi-wobble.json'
@@ -66,8 +68,8 @@ def chart(t, wide):
 
 
 READINGS = {
-    'K00422.01': 'Unconfirmed mass estimate. Orbit-table coverage remains incomplete.',
-    'K03811.01': 'Known eclipsing pair of stars (two sets of spectral lines, 2016). The fit recovers its motion; orbit-table coverage remains incomplete.',
+    'K00422.01': 'Unconfirmed mass estimate. No match in four rechecked tables.',
+    'K03811.01': 'Known eclipsing pair of stars (two sets of spectral lines, 2016). The fit recovers its motion. Four tables rechecked.',
     'K01375.01': 'Not reliable: Gaia resolves a second star within 2″, and such pairs give false passes.',
     'K01096.01': 'Gaia lists a longer orbit (about 1,830 days); the shift mostly follows that, not the transit period.',
     'K01192.01': 'Gaia lists a steady acceleration; the shift is not tied to the transit period.',
@@ -115,8 +117,11 @@ def page(d):
                       'nss_two_body_orbit and nss_non_linear_spectro returned valid responses for the three passing stars and two controls. '
                       'Neither table returned a row for those three stars; the orbit table returned the known-orbit control. '
                       'Requests to nss_acceleration_astro and gaia_exoplanet_candidates returned HTTP 503 on both attempts. '
-                      '<strong>Whether Gaia lists motion in those unavailable tables remains unverified.</strong> '
-                      'The other candidates were not queried again.')
+                      'The <a href="' + REPO + 'data/evidence/gaia-dr4/response-check.json">26 December responses</a> '
+                      'include the expected acceleration for K01192.01. The planet-candidate table returned no matches. '
+                      'Across both dates, none of the four tables returned a row for K00422.01, K01375.01 or K03811.01. '
+                      'The 26 December orbit request failed, so that comparison uses the 25 December result. '
+                      'Coverage for the other 121 stars remains unverified.')
     elif failed:
         table_note = 'Requests to these Gaia tables failed, so “not listed by Gaia” is unverified for them: ' + e('; '.join(failed)) + '.'
     else:
@@ -168,7 +173,7 @@ def page(d):
 <h3>{n_det.capitalize()} stars pass; one is a new lead</h3>
 <div class="tw"><table><thead><tr><th>Candidate</th><th>Transit period (days)</th><th>Fit that passes</th><th>Best period with period left free (range)</th><th>Wobble size (microarcseconds)</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p>A star passes if the chance of so large a shift from noise alone is below 1 in {round(1 / thr):,} in either fit (0.01 shared across the {n} candidates and the two fits). {n_listed.capitalize()} of the {n_det} are in Gaia’s own orbit or acceleration tables, including all three from the earlier project.</p>
-<p>K03811.01 is a useful test of the method. The saved sample contains no orbit for it, with catalogue coverage still unverified, yet the free-timing fit finds a wobble whose best period is {dk['best_scan_period']:.0f} days against Kepler’s {k['period']:.1f}, along a straight line as an edge-on orbit requires. It is not a discovery: <a href="{SOPHIE}">spectra published in 2016</a> showed two sets of lines and classed it as a pair of eclipsing stars. NASA’s table still lists it as a candidate.</p>
+<p>K03811.01 is a useful test of the method. The four rechecked tables returned no entry for it, yet the free-timing fit finds a wobble whose best period is {dk['best_scan_period']:.0f} days against Kepler’s {k['period']:.1f}, along a straight line as an edge-on orbit requires. It is not a discovery: <a href="{SOPHIE}">spectra published in 2016</a> showed two sets of lines and classed it as a pair of eclipsing stars. NASA’s table still lists it as a candidate.</p>
 <h3>Why K00422.01 holds up</h3>
 <ul><li><strong>Timing.</strong> With the timing left free, the fit puts {uas(abs(da['free_phase_terms'][1]))} microarcseconds in the part tied to the transit and {uas(abs(da['free_phase_terms'][2]))} and {uas(abs(da['free_phase_terms'][3]))} (each ± {uas(da['free_phase_errors'][2])}) in the part that should be empty for a circular, edge-on orbit.</li>
 <li><strong>Period.</strong> With the period left free, the best fit is at {da['best_scan_period']:.0f} days. Gaia watched for only 2.3 orbits, so anything from {da['scan_period_range'][0]:.0f} to {da['scan_period_range'][1]:.0f} fits about as well.</li>
@@ -199,9 +204,9 @@ def page(d):
 <li>Each star is the brightest Gaia source within {d['selection']['match_radius_arcsec']:.0f}″ of the Kepler position. K00422.01 has one Gaia source there and a goodness-of-fit value (RUWE) of {a['gaia']['ruwe']:.2f}, so a single-star model already fits it well; the wobble is small.</li>
 <li>Literature search for K00422.01 (also KOI-422, KIC 9214713), 22 December 2026: the Planet Hunters long-period paper (found), the SOPHIE survey of giant candidates under 400 days and its appendix (absent, as expected from its period cut), one long-term velocity survey of cool giant candidates (absent from the text we could read), the earlier Gaia DR4 project’s result files (absent), and web searches. We also looked the star up in two independent searches of the same Gaia measurements that did not use transit times: the <a href="{OPENORBIT}">OpenOrbit catalogue</a> of 4.1 million orbits (18 December 2026) and the candidate lists of the <a href="{HUNT}">gaia-companion-hunt</a> project (19 December). Neither lists K00422.01’s star, K03811.01’s or K01375.01’s, while OpenOrbit does list K05833.01’s with a 442-day orbit that matches ours (<a href="{REPO}data/evidence/gaia-koi-wobble/prior_catalogue_check.json">record</a>). A wobble this small can fall below the threshold of a search that does not know the period in advance, so their silence neither supports nor contradicts ours. This was not a full review, and velocities may sit in an observing archive we did not search.</li>
 <li>We did not ourselves examine the Kepler light curves; the transit duration and depth are NASA’s table values.</li></ul>
-<p>Data: NASA Exoplanet Archive <a href="{KOI_TABLE}">Kepler candidate table</a>; Gaia DR4 <a href="{DATALINK}">epoch astrometry</a>, retrieved {e(d['retrieved'])}. <a href="data/gaia-koi-wobble.json">All fit results</a> · <a href="{REPO}data/evidence/gaia-koi-wobble/normal_points.json">Gaia measurements used</a> · <a href="{REPO}scripts/gaia_koi_wobble.py">Fit code</a> · <a href="{REPO}scripts/gaia_koi_wobble_fetch.py">Download code</a></p></details>
+<p>Data: NASA Exoplanet Archive <a href="{KOI_TABLE}">Kepler candidate table</a>; Gaia DR4 <a href="{DATALINK}">epoch astrometry</a>, retrieved {e(d['retrieved'])}. <a href="data/gaia-koi-wobble.json">All fit results</a> · <a href="{REPO}data/evidence/gaia-koi-wobble/normal_points.json">Gaia measurements used</a> · <a href="{REPO}scripts/gaia_koi_wobble.py">Fit code</a> · <a href="{REPO}scripts/gaia_koi_wobble_fetch.py">Download code</a></p>{ACKNOWLEDGEMENT}</details>
 <p><a href="gaia-dr4.html">← Gaia DR4 check of three Kepler candidates</a> · <a href="./">All investigations</a></p>
-</main><footer><a href="./">Science Sleuth</a><span>Data checked 22 December 2026</span></footer><script src="navigation.js?v=1"></script></body></html>
+</main><footer><a href="./">Science Sleuth</a><span>Original analysis 22 December 2026 · Archive check 26 December 2026</span></footer><script src="navigation.js?v=1"></script></body></html>
 """
 
 

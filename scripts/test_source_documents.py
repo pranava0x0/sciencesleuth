@@ -1,4 +1,9 @@
+import io
 import json
+from contextlib import redirect_stdout
+from unittest.mock import patch
+
+import source_documents
 import re
 import unittest
 
@@ -19,6 +24,53 @@ class SourceDocuments(unittest.TestCase):
 
     def test_copies_exist_and_match(self):
         self.assertEqual(problems(self.register), [])
+
+    def test_unpinned_or_unreviewed_copies_fail(self):
+        copies = [r for r in self.items if r.get("copy")]
+        self.assertEqual(len(copies), 34)
+        self.assertEqual(sum(bool(r.get("transformation")) for r in copies), 8)
+        copies[0].pop("copy_sha256")
+        copies[1]["copy_sha256"] = "0"*64
+        self.assertEqual(len(problems(self.register)), 2)
+
+    def test_cli_reports_missing_checksum_without_rendering(self):
+        item = next(r for r in self.items if r.get("copy"))
+        del item["copy_sha256"]
+        for args in (["tool","--check"], ["tool"]):
+            out = io.StringIO()
+            with patch("sys.argv",args), patch.object(source_documents,"load",return_value=self.register), \
+                    patch.object(source_documents,"render",side_effect=AssertionError), redirect_stdout(out):
+                self.assertEqual(source_documents.main(),1)
+            self.assertEqual(out.getvalue().strip(), "missing copy checksum: "+item["copy"])
+
+    def test_epa_downloads_and_originals_are_distinct(self):
+        sources = json.loads((ROOT/"docs/data/federal-epa-lab.json").read_text())["document_sources"]
+        self.assertEqual(len(sources),5)
+        for source in sources:
+            item, = [r for r in self.items if r.get("copy") == "docs/"+source["local"]]
+            self.assertEqual(item["original_sha256"], source["sha256"])
+            self.assertEqual(item["copy_sha256"], source["copy_sha256"])
+            self.assertNotEqual(source["sha256"],source["copy_sha256"])
+            if source["local"].endswith("-rfq.pdf"):
+                self.assertRegex(item["prior_copy_sha256"], r"^[a-f0-9]{64}$")
+                self.assertNotIn(item["prior_copy_sha256"],[source["sha256"],source["copy_sha256"]])
+
+    def test_epa_redactions(self):
+        try:
+            import epa_rfq_redaction as pdf
+        except ModuleNotFoundError:
+            self.skipTest("PDF audit dependencies unavailable")
+        for item in pdf.records():
+            pdf.check((ROOT/item["copy"]).read_bytes())
+        with pdf.fitz.open() as doc:
+            doc.new_page().insert_text((50,50),"@")
+            with self.assertRaisesRegex(ValueError,"contact"):
+                pdf.check(doc.tobytes())
+        with pdf.fitz.open() as doc:
+            doc.new_page()
+            doc.set_metadata({"author":"test"})
+            with self.assertRaisesRegex(ValueError,"metadata"):
+                pdf.check(doc.tobytes())
 
     def test_no_file_in_the_folder_is_unlisted(self):
         listed = {item["copy"] for item in self.items if "copy" in item}

@@ -1,7 +1,13 @@
 {
  "title": "Do the Gaia DR4 transit candidates in the Kepler field show up in Kepler data?",
  "retrieved": "2026-12-22",
- "capture": "Queries run in a browser on the owner's computer (the archives are unreachable from the cloud workspace); results transcribed unchanged.",
+ "capture": "Original browser transcription. Original response bytes unavailable.",
+ "recheck": {
+  "date": "2026-12-26",
+  "transit_rows_matched": 2,
+  "box_verified": false,
+  "kepler_repeated": false
+ },
  "box": {
   "rows": 214,
   "transit_rows": 106,

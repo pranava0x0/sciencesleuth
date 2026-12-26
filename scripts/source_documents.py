@@ -16,8 +16,10 @@ INTRO = """# Where the source documents come from
 Each document below was public when it was saved. For each one you get the publisher's link, directions in case the link moves, and a copy where one can be shared.
 
 - **Checksum of the original** is the SHA-256 of the file as the publisher served it. Download it from the publisher and compare to confirm you have the same file.
-- **Copies here are masked.** Names of private individuals and staff, signatures, phone numbers, emails and tax numbers are covered. A masked copy therefore has a different checksum from the original. Prices, quantities, dates, contract numbers and companies are unchanged.
+- **Copy checksum** identifies the exact reviewed file here. A matching hash alone cannot establish that a redaction is complete. Some search responses have matching original and copy hashes even when the filename includes `masked`. A filename alone cannot establish what changed.
 - `register.json` holds the same list for programs, with checksums of the copies.
+
+The [reviewed copy list](../reviewed-documents.json) identifies the exact files covered by the privacy review. A directory named `original` can contain a masked copy. The checksums below distinguish the two versions. Missing publisher checksums remain unknown.
 
 This file is written by `scripts/source_documents.py`. Edit `register.json`, not this page.
 """
@@ -41,6 +43,11 @@ def render(register):
         if item.get("copy"):
             depth = "../../../" + item["copy"]
             lines.append(f"- **Copy here:** [{Path(item['copy']).name}]({depth})")
+            lines.append(f"- **Checksum of this copy:** `{item['copy_sha256']}`")
+            if item.get("prior_copy_sha256"):
+                lines.append(f"- **Earlier copy before repair:** `{item['prior_copy_sha256']}`")
+            if item.get("transformation"):
+                lines.append(f"- {item['transformation']}")
         if item["original_sha256"]:
             lines.append(f"- **Checksum of the original:** `{item['original_sha256']}`")
         if item.get("note"):
@@ -51,21 +58,29 @@ def render(register):
 def problems(register):
     """Copies that are missing or do not match their recorded checksum."""
     found = []
+    reviewed = json.loads((FOLDER.parent / "reviewed-documents.json").read_text())["files"]
     for item in register["documents"]:
         if "copy" not in item:
             continue
         path = ROOT / item["copy"]
         if not path.is_file():
             found.append(f"missing copy: {item['copy']}")
-        elif item.get("copy_sha256") and hashlib.sha256(path.read_bytes()).hexdigest() != item["copy_sha256"]:
+        elif not item.get("copy_sha256"):
+            found.append(f"missing copy checksum: {item['copy']}")
+        elif reviewed.get(item["copy"]) != item["copy_sha256"]:
+            found.append(f"reviewed checksum differs: {item['copy']}")
+        elif hashlib.sha256(path.read_bytes()).hexdigest() != item["copy_sha256"]:
             found.append(f"changed copy: {item['copy']}")
     return found
 
 
 def main():
     register = load()
+    found = problems(register)
+    if found:
+        print("\n".join(found))
+        return 1
     if "--check" in sys.argv:
-        found = problems(register)
         if (FOLDER / "README.md").read_text() != render(register):
             found.append("README.md is out of date")
         print("\n".join(found) or f"{len(register['documents'])} documents listed, all copies match")

@@ -379,7 +379,9 @@
    "directions": "Open https://contracts.ocp.dc.gov/ and search contract number CW110259. Choose the base period, then the attachments.",
    "original_sha256": "67dc2efc33d03e01a8dde39ad9ee047f724e79b17127973beb50b3b8d1f00dfb",
    "copy": "data/evidence/dc-hardware-orders/original/CW110259-document-1-0.pdf",
-   "note": "Search replies and payment records are listed in data/evidence/dc-hardware-orders/manifest.json."
+   "note": "Search replies and payment records are listed in data/evidence/dc-hardware-orders/manifest.json.",
+   "copy_sha256": "f54517cf7b0c6849681845c71b72c94de836a828a8e215c5e52729ca8f77af49",
+   "transformation": "Privacy-masked copy. The publisher checksum applies to the file before masking."
   },
   {
    "group": "Fire department hardware orders",
@@ -388,7 +390,9 @@
    "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7NDlFOUM1OTQtNzc0OS00QzM0LUFCREMtQUJBRjdENTREQjM4fQ%3D%3D",
    "directions": "Open https://contracts.ocp.dc.gov/ and search contract number CW110259. Choose the base period, then the attachments.",
    "original_sha256": "683a8e117130e526b1a5dcfffc71251c212fd34d055c56c3ae99d1de4e56d4d9",
-   "copy": "data/evidence/dc-hardware-orders/original/CW110259-document-1-1.pdf"
+   "copy": "data/evidence/dc-hardware-orders/original/CW110259-document-1-1.pdf",
+   "copy_sha256": "899f3a2649b88ec5a343bb0cea212a2f1a9c538f9cbc8bd277096a6852c46eba",
+   "transformation": "Privacy-masked copy. The publisher checksum applies to the file before masking."
   },
   {
    "group": "Fire department hardware orders",
@@ -397,7 +401,9 @@
    "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7NzQzOENBRkUtNTE1Ni00RTkwLTlDNjEtMjBENkU3RUEyRDczfQ%3D%3D",
    "directions": "Open https://contracts.ocp.dc.gov/ and search contract number CW110259. Choose the base period, then the attachments.",
    "original_sha256": "69ca80810dd7ea9e990d45ec0405afe7d3610ef41a8e4d54af9c4b72bdb43f74",
-   "copy": "data/evidence/dc-hardware-orders/original/CW110259-document-1-2.pdf"
+   "copy": "data/evidence/dc-hardware-orders/original/CW110259-document-1-2.pdf",
+   "copy_sha256": "7075c4d0d46c6f6afc91ac11de71d8cb46458910722c86110212032bdf77e937",
+   "transformation": "Privacy-masked copy. The publisher checksum applies to the file before masking."
   },
   {
    "group": "Federal laboratory purchases",
@@ -406,7 +412,10 @@
    "url": "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0003&agency=EPA",
    "directions": "Open the link, or search FedConnect public opportunities for 68HE0B25Q0003, then open the attachments.",
    "original_sha256": "3d3a3b0091f04e42098a177e44c1db9fea5ea7e1bbe62bec009e0eb7cf9e5558",
-   "copy": "docs/sources/epa-tsq-rfq.pdf"
+   "copy": "docs/sources/epa-tsq-rfq.pdf",
+   "copy_sha256": "8d91090ed5351bc3f97d2a94e3cd5387158632036c9c1e7ff4907d9113bbf664",
+   "transformation": "26 December 2026. The earlier masked copy retained email addresses. Starting from that copy, we removed 5 email tokens including service mailboxes on PDF pages 27, 37, 38, 38, 39 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image or change earlier Git history.",
+   "prior_copy_sha256": "96f05ad5bb46845582b9216180f487f8a79e41a9d593388ffaae4b46bbcc125e"
   },
   {
    "group": "Federal laboratory purchases",
@@ -415,7 +424,9 @@
    "url": "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0003&agency=EPA",
    "directions": "Open the link, or search FedConnect public opportunities for 68HE0B25Q0003, then open the attachments.",
    "original_sha256": "561b92af14d36e79157610121be1c121fcc2db7dda779103be44749a1d818271",
-   "copy": "docs/sources/epa-tsq-work.pdf"
+   "copy": "docs/sources/epa-tsq-work.pdf",
+   "copy_sha256": "e8b293ebe35fbf7c67df58baa4187dc6ae0456a6f4b53fb0e08ea5852ac0ade4",
+   "transformation": "Privacy-masked copy. The publisher checksum applies to the file before masking."
   },
   {
    "group": "Federal laboratory purchases",
@@ -424,7 +435,9 @@
    "url": "https://www.fedconnect.net/FedConnect/?doc=68HE0B25Q0121&agency=EPA",
    "directions": "Open the link, or search FedConnect public opportunities for 68HE0B25Q0121, then open the attachments.",
    "original_sha256": "df915f7b1ff4cfdbcdabcb0cd2bb06219bbbf0b7537f4544cc51d6e893b09b0f",
-   "copy": "docs/sources/epa-orbitrap-notice.pdf"
+   "copy": "docs/sources/epa-orbitrap-notice.pdf",
+   "copy_sha256": "83c5d3db7336e8926ad72f550f153cf4e0c194cb878d5fb3c17ad0cd9316f262",
+   "transformation": "Privacy-masked copy. The publisher checksum applies to the file before masking."
   },
   {
    "group": "Federal laboratory purchases",
@@ -433,7 +446,10 @@
    "url": "https://www.fedconnect.net/FedConnect/?doc=68HERH25Q0120&agency=EPA",
    "directions": "Open the link, or search FedConnect public opportunities for 68HERH25Q0120, then open the attachments.",
    "original_sha256": "99d745d8ea26c00f0683ba598c4c67461c7e14954533ab8461326acd817da541",
-   "copy": "docs/sources/epa-hq-rfq.pdf"
+   "copy": "docs/sources/epa-hq-rfq.pdf",
+   "copy_sha256": "68c62ccc4396a6ee31eb5a50d1c99a7e4a07661ae67d7af67ba4e79d8f85d333",
+   "transformation": "26 December 2026. The earlier masked copy retained email addresses. Starting from that copy, we removed 4 email tokens including service mailboxes on PDF pages 16, 19, 32, 33 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image or change earlier Git history.",
+   "prior_copy_sha256": "f214596a2e8ffd9d7024f285a5ca68b9c04392498885659b357e908cd42d6643"
   },
   {
    "group": "Federal laboratory purchases",
@@ -442,7 +458,9 @@
    "url": "https://www.fedconnect.net/FedConnect/?doc=68HERH25Q0120&agency=EPA",
    "directions": "Open the link, or search FedConnect public opportunities for 68HERH25Q0120, then open the attachments.",
    "original_sha256": "381510d7c95500850abf3917d3fd003124a98ef0b15c103eb2dc72bdd99e006f",
-   "copy": "docs/sources/epa-hq-initial-notice.docx"
+   "copy": "docs/sources/epa-hq-initial-notice.docx",
+   "copy_sha256": "21dbfa7293563e75c8dab05498b6669377c7c0583e16ad4617e36ced9cccce26",
+   "transformation": "Privacy-masked copy. The publisher checksum applies to the file before masking."
   }
  ]
 }
