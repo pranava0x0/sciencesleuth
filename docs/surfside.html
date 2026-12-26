@@ -11,7 +11,7 @@
 <p><strong>Two of 27 groups</strong> (7.4%) fell to a single check each when we matched reversals across months. Surfside’s summer 2024 registers show several checks for the same amount under the same payee code. A recurring bill could look exactly like this.</p>
 <figure class="tally">
 <fieldset>
-<legend>How far back should a reversal search?</legend>
+<legend>Which reversals count through August 30?</legend>
 <div class="choices">
 <label><input type="radio" name="window" value="none"> Ignore reversals</label>
 <label><input type="radio" name="window" value="month"> Same month</label>
@@ -28,7 +28,7 @@
 <figcaption>Each mark represents one group of checks. A crossed mark means just one check remains after matching. The marks show counts only.</figcaption>
 </figure>
 <h3>What changed across months?</h3>
-<p>We screened 608 positive regular checks. Before matching, 71 belonged to 27 groups with the same payee code and amount but different check numbers. Matching within each month found three reversals and left all 27 groups. Searching the full sample found eight reversals and left 66 checks in 25 groups.</p>
+<p>We screened 608 positive regular checks. Before matching, 71 belonged to 27 groups with the same payee code and amount but different check numbers. Matching within each month found three reversals and left all 27 groups. Searching across all three summer reports found eight reversals and left 66 checks in 25 groups.</p>
 <div class="balance">
 <table><caption>Only the two groups that stopped repeating</caption>
 <tbody>
@@ -38,6 +38,14 @@
 </tbody></table>
 </div>
 <p>We checked the amounts in memory and show only counts for these two groups to protect individual payment amounts. Without invoices and bank records, we cannot tell whether two checks covered the same obligation, whether funds cleared or whether anyone repaid money. The 25 remaining groups may cover routine obligations. This screen establishes no loss or misconduct.</p>
+<h3>Did later reversals change the 25 groups?</h3>
+<p><strong>All 25 groups kept the same 66 checks</strong> at both September 30 and October 24, 2024. We followed the groups as they stood on August 30. No later check could enter them.</p>
+<p>August 31 falls between reports. A reversal could fall in a gap or after October 24. These reports cannot tell us whether a check cleared.</p>
+<details><summary>Follow-up methods and sources through October 24</summary>
+<p>We chose the next two reports in the <a href="https://www.townofsurfsidefl.gov/departments-services/finance/check-registers">town register archive</a> to check for delayed reversals. We knew the expected result from an earlier search. The report through September 30 contains 159 rows. The report through October 24 contains 135.</p>
+<p>Two readers agreed on every row and the totals reconciled with the printed summaries. We applied the summer reversal rule only to the original groups. At each cutoff we compared every group’s members because a group can shrink and still repeat.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/surfside-followup.json">Cohort result</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/surfside_followup.py">Replay code and source hashes</a></p>
+</details>
 <h3>Why the “Regular” label misses reversals</h3>
 <p>The longer August report lists four negative amounts as “Regular.” They add to <strong>−$10,618.54</strong>, exactly the amount in its voided-check summary. A fifth row marked void has a zero amount. That explains the summary count of five.</p>
 <p>All four negatives matched June checks. For two, a different check with the same payee code and amount appears on the reversal date. That pattern is consistent with replacement checks. The reports give no reason for the changes.</p>
