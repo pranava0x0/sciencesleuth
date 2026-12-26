@@ -1,14 +1,14 @@
 {
- "note": "Documents checked by eye and by text search on 22 December 2026. Staff names, signatures, phone numbers and emails are covered in the federal and DC contract documents. An entry covers only the exact file with this SHA-256; a changed file must be reviewed again.",
+ "note": "The 22 December 2026 review missed email addresses in two EPA quote requests. On 26 December we redacted the remaining email tokens in both copies. See the source register for the scope and earlier hashes. Each checksum identifies only the reviewed bytes. A changed file requires fresh review.",
  "files": {
   "data/evidence/dc-hardware-orders/original/CW110259-document-1-0.pdf": "f54517cf7b0c6849681845c71b72c94de836a828a8e215c5e52729ca8f77af49",
   "data/evidence/dc-hardware-orders/original/CW110259-document-1-1.pdf": "899f3a2649b88ec5a343bb0cea212a2f1a9c538f9cbc8bd277096a6852c46eba",
   "data/evidence/dc-hardware-orders/original/CW110259-document-1-2.pdf": "7075c4d0d46c6f6afc91ac11de71d8cb46458910722c86110212032bdf77e937",
   "data/evidence/exofop-272708009.html": "06818c86fc4af1641bb0a244ea767603792f88ea94cf18dc5374bf8a5a9b0a0a",
   "docs/sources/epa-hq-initial-notice.docx": "21dbfa7293563e75c8dab05498b6669377c7c0583e16ad4617e36ced9cccce26",
-  "docs/sources/epa-hq-rfq.pdf": "f214596a2e8ffd9d7024f285a5ca68b9c04392498885659b357e908cd42d6643",
+  "docs/sources/epa-hq-rfq.pdf": "68c62ccc4396a6ee31eb5a50d1c99a7e4a07661ae67d7af67ba4e79d8f85d333",
   "docs/sources/epa-orbitrap-notice.pdf": "83c5d3db7336e8926ad72f550f153cf4e0c194cb878d5fb3c17ad0cd9316f262",
-  "docs/sources/epa-tsq-rfq.pdf": "96f05ad5bb46845582b9216180f487f8a79e41a9d593388ffaae4b46bbcc125e",
+  "docs/sources/epa-tsq-rfq.pdf": "8d91090ed5351bc3f97d2a94e3cd5387158632036c9c1e7ff4907d9113bbf664",
   "docs/sources/epa-tsq-work.pdf": "e8b293ebe35fbf7c67df58baa4187dc6ae0456a6f4b53fb0e08ea5852ac0ade4",
   "data/evidence/source-documents/2025-student-staff-masked.pdf": "4b87be78cc665e9a2bbc86f03a6caa1d57bed45b4ef81ac7ac93465a5a31ace8",
   "data/evidence/source-documents/2025-dunbar-masked.pdf": "2089bd421e64f0b415f3027ea58debd9c9971c60bae030ad7708499963e0cad4",

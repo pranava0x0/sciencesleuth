@@ -2,7 +2,28 @@
  "title": "Does Gaia DR4 show a hidden companion to three Kepler candidates, or an outburst of V630 Cas?",
  "release": "Gaia DR4, published 2 December 2026",
  "retrieved": "2026-12-21",
- "capture": "ADQL queries run in a browser on the owner's computer (the archive is unreachable from the cloud workspace); results transcribed unchanged. Cone radius 6 arcseconds around each Kepler Input Catalog position, or the DR3 position for V630 Cas.",
+ "capture": "Original browser transcription. Original response bytes unavailable.",
+ "recheck": {
+  "date": "2026-12-26",
+  "matched_photometry_rows": 4,
+  "empty_tables": [
+   "gaia_exoplanet_candidates",
+   "nss_multiplicity",
+   "nss_two_body_orbit"
+  ],
+  "conflicting_cones": [
+   "K02770.01"
+  ],
+  "unavailable": [
+   "K03508.01",
+   "K07833.01",
+   "V630 Cas",
+   "four/nss_acceleration_astro",
+   "four/nss_non_linear_spectro",
+   "four/nss_resolved_pair"
+  ],
+  "complete": false
+ },
  "queries": {
   "cone": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(<ra>,<dec>))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(<ra>,<dec>,6/3600))",
   "nss": "SELECT source_id FROM gaiadr4.<table> WHERE source_id IN (<four target ids>) for nss_two_body_orbit, nss_acceleration_astro, nss_non_linear_spectro, nss_multiplicity, nss_resolved_pair, gaia_exoplanet_candidates",

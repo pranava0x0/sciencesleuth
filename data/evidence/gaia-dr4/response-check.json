@@ -1,0 +1,412 @@
+{
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "credit": "ESA/Gaia/DPAC",
+  "credit_terms": "https://gea.esac.esa.int/archive/documentation/GDR4/Miscellaneous/sec_credit_and_citation_instructions/",
+  "responses": [
+    {
+      "name": "K07833.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(296.7855566420269,42.880289160097874))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(296.7855566420269,42.880289160097874,6/3600))",
+      "retrieved": "2026-12-26T15:12:00.902990+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "K02770.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(290.25385,48.360821))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(290.25385,48.360821,6/3600))",
+      "retrieved": "2026-12-26T15:12:00.937998+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "K03508.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(293.62357,42.129639))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(293.62357,42.129639,6/3600))",
+      "retrieved": "2026-12-26T15:12:01.692010+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "V630 Cas",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(357.2163196992763,51.4608592827911))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(357.2163196992763,51.4608592827911,6/3600))",
+      "retrieved": "2026-12-26T15:12:01.811000+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "photometry",
+      "query": "SELECT source_id, phot_g_n_obs, phot_g_mean_mag, phot_g_flux_median, phot_g_flux_min, phot_g_flux_max, phot_g_pc05, phot_g_pc95, phot_g_flux_standard_deviation, phot_g_const_prob, phot_g_n_outlier FROM gaiadr4.all_source_photometry WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:02.479764+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_two_body_orbit",
+      "query": "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:04.934223+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 10,
+      "sha256": "f6db5247aff1b01ec5aa88f24c7204a524a23efcdf81fb1bd13ca234533c090f",
+      "rows": 0,
+      "csv": "source_id\n"
+    },
+    {
+      "name": "four/nss_acceleration_astro",
+      "query": "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:03.135788+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_non_linear_spectro",
+      "query": "SELECT source_id FROM gaiadr4.nss_non_linear_spectro WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:07.093791+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_multiplicity",
+      "query": "SELECT source_id FROM gaiadr4.nss_multiplicity WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:13.789470+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 10,
+      "sha256": "f6db5247aff1b01ec5aa88f24c7204a524a23efcdf81fb1bd13ca234533c090f",
+      "rows": 0,
+      "csv": "source_id\n"
+    },
+    {
+      "name": "four/nss_resolved_pair",
+      "query": "SELECT source_id FROM gaiadr4.nss_resolved_pair WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:27.129454+00:00",
+      "http": "000",
+      "exit": 28,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "four/gaia_exoplanet_candidates",
+      "query": "SELECT source_id FROM gaiadr4.gaia_exoplanet_candidates WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:12:26.679831+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 10,
+      "sha256": "f6db5247aff1b01ec5aa88f24c7204a524a23efcdf81fb1bd13ca234533c090f",
+      "rows": 0,
+      "csv": "source_id\n"
+    },
+    {
+      "name": "five/nss_two_body_orbit",
+      "query": "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved": "2026-12-26T15:12:27.504028+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "five/nss_acceleration_astro",
+      "query": "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved": "2026-12-26T15:12:35.764174+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 30,
+      "sha256": "7adc11c34c83f47e0d9e388644b4d73d6b5f6ed7b297104d7819705ac92bf59b",
+      "rows": 1,
+      "csv": "source_id\n2052844219733288448\n"
+    },
+    {
+      "name": "five/nss_non_linear_spectro",
+      "query": "SELECT source_id FROM gaiadr4.nss_non_linear_spectro WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved": "2026-12-26T15:12:31.501429+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 10,
+      "sha256": "f6db5247aff1b01ec5aa88f24c7204a524a23efcdf81fb1bd13ca234533c090f",
+      "rows": 0,
+      "csv": "source_id\n"
+    },
+    {
+      "name": "five/gaia_exoplanet_candidates",
+      "query": "SELECT source_id FROM gaiadr4.gaia_exoplanet_candidates WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved": "2026-12-26T15:12:40.907740+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 10,
+      "sha256": "f6db5247aff1b01ec5aa88f24c7204a524a23efcdf81fb1bd13ca234533c090f",
+      "rows": 0,
+      "csv": "source_id\n"
+    },
+    {
+      "name": "box",
+      "query": "SELECT c.source_id, c.gaia_candidate_id, c.known_system, c.origin, c.solution_type, s.ra, s.dec, s.phot_g_mean_mag FROM gaiadr4.gaia_exoplanet_candidates c JOIN gaiadr4.gaia_source s ON s.source_id=c.source_id WHERE s.ra BETWEEN 279 AND 302 AND s.dec BETWEEN 36 AND 53",
+      "retrieved": "2026-12-26T15:12:36.490715+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "periods",
+      "query": "SELECT source_id, transit_reference_time, transit_period, transit_depth, transit_duration, num_in_transit FROM gaiadr4.vari_planetary_transit WHERE source_id IN (2052756774202254720, 2126832075152553472)",
+      "retrieved": "2026-12-26T15:12:43.787464+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 258,
+      "sha256": "97206737988e48c6d7de883d3d81c0f575f232f4e29f2fb09bc163bf371b024b",
+      "rows": 2,
+      "csv": "source_id,transit_reference_time,transit_period,transit_depth,transit_duration,num_in_transit\n2052756774202254720,2716.0140204705554,2.2241003514078552,7.536895,0.106516235,14\n2126832075152553472,2730.0948221629483,1.4187214482308543,7.7952566,0.04638519,17\n"
+    },
+    {
+      "name": "K07833.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(296.7855566420269,42.880289160097874))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(296.7855566420269,42.880289160097874,6/3600))",
+      "retrieved": "2026-12-26T15:13:18.962984+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "K02770.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(290.25385,48.360821))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(290.25385,48.360821,6/3600))",
+      "retrieved": "2026-12-26T15:13:20.037091+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "K03508.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(293.62357,42.129639))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(293.62357,42.129639,6/3600))",
+      "retrieved": "2026-12-26T15:13:20.768753+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "V630 Cas",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(357.2163196992763,51.4608592827911))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(357.2163196992763,51.4608592827911,6/3600))",
+      "retrieved": "2026-12-26T15:13:20.758878+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "photometry",
+      "query": "SELECT source_id, phot_g_n_obs, phot_g_mean_mag, phot_g_flux_median, phot_g_flux_min, phot_g_flux_max, phot_g_pc05, phot_g_pc95, phot_g_flux_standard_deviation, phot_g_const_prob, phot_g_n_outlier FROM gaiadr4.all_source_photometry WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:13:34.028983+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 600,
+      "sha256": "6765109f6e1fad4d5ca9ed4bce30f06f147f9ec075fa5f577985b71940c37db3",
+      "rows": 4,
+      "csv": "source_id,phot_g_n_obs,phot_g_mean_mag,phot_g_flux_median,phot_g_flux_min,phot_g_flux_max,phot_g_pc05,phot_g_pc95,phot_g_flux_standard_deviation,phot_g_const_prob,phot_g_n_outlier\n2129425891801700608,747,15.566524,10544.495,10247.03,10740.967,10446.57,10646.562,60.875378,2.7266318E-5,6\n1944248097659113088,1284,16.183561,5977.9253,3662.7537,9116.484,4538.2856,8200.947,1025.2283,0.0,1\n2077726064791658752,677,14.316014,33346.746,32798.105,33824.35,33185.67,33526.98,112.091194,5.722306E-10,1\n2077210462561453952,718,14.313203,33434.38,33105.34,33876.758,33245.918,33630.773,115.99321,4.450088E-15,4\n"
+    },
+    {
+      "name": "four/nss_acceleration_astro",
+      "query": "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:13:21.635118+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_non_linear_spectro",
+      "query": "SELECT source_id FROM gaiadr4.nss_non_linear_spectro WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:13:22.343123+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_resolved_pair",
+      "query": "SELECT source_id FROM gaiadr4.nss_resolved_pair WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:13:23.149695+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "five/nss_two_body_orbit",
+      "query": "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved": "2026-12-26T15:13:24.354660+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "box",
+      "query": "SELECT c.source_id, c.gaia_candidate_id, c.known_system, c.origin, c.solution_type, s.ra, s.dec, s.phot_g_mean_mag FROM gaiadr4.gaia_exoplanet_candidates c JOIN gaiadr4.gaia_source s ON s.source_id=c.source_id WHERE s.ra BETWEEN 279 AND 302 AND s.dec BETWEEN 36 AND 53",
+      "retrieved": "2026-12-26T15:13:25.154298+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "K07833.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(296.7855566420269,42.880289160097874))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(296.7855566420269,42.880289160097874,6/3600))",
+      "retrieved": "2026-12-26T15:15:29.467619+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "K02770.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(290.25385,48.360821))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(290.25385,48.360821,6/3600))",
+      "retrieved": "2026-12-26T15:15:39.181060+00:00",
+      "http": "200",
+      "exit": 0,
+      "bytes": 202,
+      "sha256": "00775da549fffc2501bbc441d0b110f1d7e31700363f0629d73c690e5ddfc3ee",
+      "rows": 0,
+      "csv": "sid,sep,phot_g_mean_mag,bp_rp,ruwe,ipd_frac_multi_peak,ipd_gof_harmonic_amplitude,astrometric_excess_noise,astrometric_params,blended,phot_variable_flag,phot_variable_best_class,parallax,parallax_error\n"
+    },
+    {
+      "name": "K03508.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(293.62357,42.129639))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(293.62357,42.129639,6/3600))",
+      "retrieved": "2026-12-26T15:15:30.166633+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "V630 Cas",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(357.2163196992763,51.4608592827911))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(357.2163196992763,51.4608592827911,6/3600))",
+      "retrieved": "2026-12-26T15:15:30.973893+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_acceleration_astro",
+      "query": "SELECT source_id FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:15:31.850616+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_non_linear_spectro",
+      "query": "SELECT source_id FROM gaiadr4.nss_non_linear_spectro WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:15:32.526672+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "four/nss_resolved_pair",
+      "query": "SELECT source_id FROM gaiadr4.nss_resolved_pair WHERE source_id IN (2077210462561453952,2129425891801700608,2077726064791658752,1944248097659113088)",
+      "retrieved": "2026-12-26T15:15:33.459416+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "five/nss_two_body_orbit",
+      "query": "SELECT source_id FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (2127468417506568192,2102490189082470528,2100654833597505280,2131133948754549376,2052844219733288448)",
+      "retrieved": "2026-12-26T15:15:34.314790+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "box",
+      "query": "SELECT c.source_id, c.gaia_candidate_id, c.known_system, c.origin, c.solution_type, s.ra, s.dec, s.phot_g_mean_mag FROM gaiadr4.gaia_exoplanet_candidates c JOIN gaiadr4.gaia_source s ON s.source_id=c.source_id WHERE s.ra BETWEEN 279 AND 302 AND s.dec BETWEEN 36 AND 53",
+      "retrieved": "2026-12-26T15:15:35.010962+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "decimal/K07833.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(296.7855566420269,42.880289160097874))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(296.7855566420269,42.880289160097874,0.001666666666666667))",
+      "retrieved": "2026-12-26T15:16:45.332914+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "decimal/K02770.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(290.25385,48.360821))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(290.25385,48.360821,0.001666666666666667))",
+      "retrieved": "2026-12-26T15:16:45.348540+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "decimal/K03508.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(293.62357,42.129639))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(293.62357,42.129639,0.001666666666666667))",
+      "retrieved": "2026-12-26T15:16:46.220375+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "decimal/V630 Cas",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(357.2163196992763,51.4608592827911))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(357.2163196992763,51.4608592827911,0.001666666666666667))",
+      "retrieved": "2026-12-26T15:16:46.088503+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "division",
+      "query": "SELECT source_id, 6/3600 AS quotient, 6.0/3600.0 AS decimal_radius FROM gaiadr4.gaia_source WHERE source_id=2129425891801700608",
+      "retrieved": "2026-12-26T15:16:46.808414+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "decimal/K02770.01",
+      "query": "SELECT CAST(source_id AS VARCHAR(20)) AS sid, DISTANCE(POINT(ra,dec),POINT(290.25385,48.360821))*3600 AS sep, phot_g_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, astrometric_params, blended, phot_variable_flag, phot_variable_best_class, parallax, parallax_error FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(290.25385,48.360821,0.001666666666666667))",
+      "retrieved": "2026-12-26T15:17:15.516973+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    },
+    {
+      "name": "division",
+      "query": "SELECT source_id, 6/3600 AS quotient, 6.0/3600.0 AS decimal_radius FROM gaiadr4.gaia_source WHERE source_id=2129425891801700608",
+      "retrieved": "2026-12-26T15:17:16.244510+00:00",
+      "http": "503",
+      "exit": 0,
+      "bytes": 1151,
+      "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380"
+    }
+  ]
+}
