@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many apparent repeat payments in Surfside disappear after reversals? — Science Sleuth</title>
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="surfside.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case register" id="main">
+<p class="category">Florida spending · Surfside</p>
+<h2>How many apparent repeat payments in Surfside disappear after reversals?</h2>
+<p><strong>Two of 27 groups</strong> (7.4%) fell to a single check each when we matched reversals across months. Surfside’s summer 2024 registers show several checks for the same amount under the same payee code. A recurring bill could look exactly like this.</p>
+<figure class="tally">
+<fieldset>
+<legend>How far back should a reversal search?</legend>
+<div class="choices">
+<label><input type="radio" name="window" value="none"> Ignore reversals</label>
+<label><input type="radio" name="window" value="month"> Same month</label>
+<label><input type="radio" name="window" value="all" checked> All three months</label>
+</div>
+</fieldset>
+<div class="slip">
+<div id="result" aria-live="polite" aria-atomic="true">
+<p><strong id="count">25</strong> of 27 groups still repeat</p>
+<p id="reason">Eight reversals matched. Five reached back to an earlier month.</p>
+</div>
+<div class="marks" aria-hidden="true"></div>
+</div>
+<figcaption>Each mark represents one group of checks. A crossed mark means just one check remains after matching. The marks show counts only.</figcaption>
+</figure>
+<h3>What changed across months?</h3>
+<p>We screened 608 positive regular checks. Before matching, 71 belonged to 27 groups with the same payee code and amount but different check numbers. Matching within each month found three reversals and left all 27 groups. Searching the full sample found eight reversals and left 66 checks in 25 groups.</p>
+<div class="balance">
+<table><caption>Only the two groups that stopped repeating</caption>
+<tbody>
+<tr><th scope="row">Positive checks before matching</th><td>5</td></tr>
+<tr><th scope="row">Checks offset by reversals</th><td>3</td></tr>
+<tr><th scope="row">Checks left, one per group</th><td>2</td></tr>
+</tbody></table>
+</div>
+<p>We checked the amounts in memory and show only counts for these two groups to protect individual payment amounts. Without invoices and bank records, we cannot tell whether two checks covered the same obligation, whether funds cleared or whether anyone repaid money. The 25 remaining groups may cover routine obligations. This screen establishes no loss or misconduct.</p>
+<h3>Why the “Regular” label misses reversals</h3>
+<p>The longer August report lists four negative amounts as “Regular.” They add to <strong>−$10,618.54</strong>, exactly the amount in its voided-check summary. A fifth row marked void has a zero amount. That explains the summary count of five.</p>
+<p>All four negatives matched June checks. For two, a different check with the same payee code and amount appears on the reversal date. That pattern is consistent with replacement checks. The reports give no reason for the changes.</p>
+<details><summary>Matching methods, controls and missing dates</summary>
+<p>We compared June 1–28, July 1–26 and August 1–30. Their ranges cover 84 of the 92 calendar days in June through August 2024. June 29–30, July 27–31 and August 31 fall outside them. Entries appear on 20 dates. A gap cannot establish that no payments occurred.</p>
+<p>The three reports contain 625 rows. We separated 608 positive regular checks, one bank draft, 11 negative regular entries and five zero-dollar voids. We required the same bank, check number and payee code, an earlier positive date and an exact opposite amount. Each row could match once. Three negatives lacked a match. Earlier checks and later reversals could fall outside these reports.</p>
+<p>Ignoring check number produced ten possible pairings for eight negatives, leaving two ambiguous. Requiring a later positive instead of an earlier one yielded zero matches. Increasing the required positive amount by one cent also yielded zero. These checks test the matching rule. They cannot establish whether any invoice was paid twice.</p>
+<p>In each remaining group the checks had distinct dates. We cannot link different codes to a common owner or distinguish separate invoices, installments and replacements. We examined only these selected reports, so 2 of 27 is a description of this sample.</p>
+</details>
+<h3>Where an extra $965,035.39 can come from</h3>
+<p>We chose Surfside because its archive lists two August reports starting on the same day. All 148 rows in the shorter report recur in the longer one. Adding both would give $2,084,931.17, overstating the longer register’s net by 86.17%. The town labels both date ranges.</p>
+<table class="overlap"><caption>August 2024, counting each entry once</caption>
+<thead><tr><th scope="col">Dates</th><th scope="col">Rows</th><th scope="col">Net amount</th></tr></thead>
+<tbody>
+<tr><th scope="row">August 1–23</th><td>148</td><td>$965,035.39</td></tr>
+<tr><th scope="row">August 24–30</th><td>22</td><td>$154,860.39</td></tr>
+<tr><th scope="row">August 1–30</th><td>170</td><td>$1,119,895.78</td></tr>
+</tbody></table>
+<p>None of the 22 later rows reused a number from the shorter report. We counted only the longer August report in the reversal analysis.</p>
+<details><summary>Sources, selection and independent checks</summary>
+<p>The original investigator reported setting a threshold of more than half the shorter report’s rows matching by bank, check number, date and signed amount. We had no independent timestamp and knew the result before repeating the check. The reversal analysis and the comparison of matching windows were exploratory.</p>
+<p>We read each official PDF twice, once by field position and once by reconstructed text lines. The readers agreed on every row, including payee code and payment type. We compared the August reports with repeated rows counted separately. We also reconciled payment counts and signed totals with each report’s final summary.</p>
+<p>The following links open the town’s original reports. The public evidence here contains only aggregates and source receipts.</p>
+<ul class="reports">
+<li><a href="https://www.townofsurfsidefl.gov/departments-services/finance/check-registers">Town of Surfside register archive</a></li>
+<li><a href="https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/financial-documents/check-registers/2024/06-all-check-register-june-1-28-2024.pdf">June 1–28 (PDF)</a> · 296 rows · $2,284,170.71</li>
+<li><a href="https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/financial-documents/check-registers/2024/07-all-check-register-july-1-26-2024.pdf">July 1–26 (PDF)</a> · 159 rows · $1,081,113.34</li>
+<li><a href="https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/financial-documents/check-registers/2024/08--all-check-register-august-1-23-2024.pdf">August 1–23 (PDF)</a> · 148 rows · $965,035.39</li>
+<li><a href="https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/financial-documents/check-registers/2024/08--all-check-register-august-1-30-2024.pdf">August 1–30 (PDF)</a> · 170 rows · $1,119,895.78</li>
+</ul>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/surfside-registers.json">Aggregate counts and file hashes</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/surfside-registers.md">Methods and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/surfside_registers.py">Reproduction code</a></p>
+</details>
+<p>Related investigation · <a href="dc-voucher-pairs.html">Why do two DC payment rows show the full order amount?</a></p>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const panel = document.querySelector('.tally');
+  const scenarios = {
+    none: [27, 'All 71 checks in the original groups count toward a repeat.'],
+    month: [27, 'Three reversals matched. All 27 groups still have at least two checks.'],
+    all: [25, 'Eight reversals matched. Five reached back to an earlier month.']
+  };
+  const marks = panel.querySelector('.marks');
+  for (let i=0; i<27; i++) marks.append(document.createElement('i'));
+  function render(){
+    const [count,reason] = scenarios[panel.querySelector('input:checked').value];
+    panel.querySelector('#count').textContent = count;
+    panel.querySelector('#reason').textContent = reason;
+    [...marks.children].forEach((mark,i)=>mark.classList.toggle('removed',i>=count));
+  }
+  panel.addEventListener('change',render);
+  panel.classList.add('active');
+  render();
+})();
+</script>
+</body></html>

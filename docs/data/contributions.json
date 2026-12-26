@@ -521,6 +521,16 @@
       "work": "We tested repeat satellite coverage at 2,735 locations and removed each date in turn.",
       "limit": "Omitting February 2 left 61 of 510 repeat locations in the expanded Landsat test. Plant cover remains unknown.",
       "title": "How much of Robert Island’s repeat coverage depends on one day?"
+    },
+    {
+      "id": "surfside",
+      "page": "surfside.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "Surfside publishes overlapping August registers and a summary of voided checks.",
+      "work": "We matched eight reversals to earlier checks and compared monthly and cross-month results.",
+      "limit": "Two of 27 groups fell to one check each. The records cannot establish duplicate obligations or bank clearance.",
+      "title": "How many apparent repeat payments in Surfside disappear after reversals?"
     }
   ]
 }
