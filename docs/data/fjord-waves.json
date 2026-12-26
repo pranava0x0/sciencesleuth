@@ -1,19 +1,86 @@
 {
+ "tracy_sequence": {
+  "id": "us7000rluk",
+  "delta30_db": 1.86,
+  "prior_peak_seconds": 62.1,
+  "sequence_peak_seconds": 40.2,
+  "prior_db": 5.76,
+  "sequence_db": 7.62
+ },
  "sensors": {
   "waves": 6,
   "waves_alarmed": 5,
   "no_wave": 10,
   "no_wave_alarmed": 1,
-  "strong_earthquakes": 50,
+  "no_wave_rule": "archived_either_assapaat_clock",
+  "no_wave_alarmed_paper_alignment": 0,
+  "assapaat_paper_origin": "2021-06-13T07:04:00Z",
+  "assapaat_first_alarm_minutes_by_origin": {
+   "2021-06-13T06:04:00Z": 15,
+   "2021-06-13T07:04:00Z": null
+  },
+  "strong_earthquakes": 48,
   "earthquakes_alarmed": 5,
+  "strong_site_pairs": 50,
+  "pairs_alarmed": 5,
+  "pairs_with_all_reference_days_later": 48,
+  "pairs_by_minute": {
+   "10": {
+    "scored": 5,
+    "alarmed": 0
+   },
+   "15": {
+    "scored": 44,
+    "alarmed": 3
+   },
+   "20": {
+    "scored": 50,
+    "alarmed": 3
+   },
+   "30": {
+    "scored": 50,
+    "alarmed": 2
+   }
+  },
+  "fixed_30_distinct": 2,
+  "both_20_and_30": {
+   "distinct": 1,
+   "waves": 3,
+   "no_wave": 0
+  },
+  "repeats": [
+   {
+    "time": "2021-09-16T17:51:55Z",
+    "lat": 55.071,
+    "lon": -156.4993,
+    "mag": 5.6,
+    "by_site": {
+     "tracy": false,
+     "pedersen": false
+    }
+   },
+   {
+    "time": "2021-10-11T09:10:25Z",
+    "lat": 56.2954,
+    "lon": -156.581,
+    "mag": 6.9,
+    "by_site": {
+     "tracy": true,
+     "pedersen": false
+    }
+   }
+  ],
+  "archive_sha256": "40d14a259f1b1ea100de611deaaae1fd0b08df8b0762c532148ec8698da823ec",
+  "over_ten_percent": true,
   "within_minutes": 30,
   "first_run": {
    "waves": 6,
    "waves_alarmed": 5,
    "no_wave": 10,
    "no_wave_alarmed": 0,
-   "strong_earthquakes": 57,
-   "earthquakes_alarmed": 5
+   "strong_earthquake_tests": 57,
+   "earthquake_tests_alarmed": 5,
+   "distinct_earthquakes": null
   }
  },
  "heights": {
