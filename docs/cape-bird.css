@@ -1,0 +1,36 @@
+main.bird{max-width:960px}
+.bird .plot{display:grid;grid-template-columns:1.55fr 1fr;gap:18px 30px;align-items:center;padding:22px;background:#eaf2f1;border-top:3px solid #174d5a}
+.drawing svg{width:100%;display:block}
+.drawing text{fill:#123b44;font:600 15px system-ui,sans-serif;paint-order:stroke;stroke:#eaf2f1;stroke-width:3px}
+#cape text{fill:#863513}
+.plot fieldset{display:none;border:0;padding:0;margin:0 0 15px;min-width:0}
+.ready fieldset{display:block}
+.plot legend{font-size:18px;font-weight:650;padding:0;margin-bottom:6px}
+.plot label{display:flex;align-items:center;gap:10px;padding:9px 6px;min-height:44px;border-bottom:1px solid #abc1bd;cursor:pointer;font-size:15px}
+.plot input{margin:0;accent-color:#184956;width:17px;height:17px;flex-shrink:0}
+.plot label:has(:checked){color:#103842;font-weight:650;background:#fff}
+.plot label:focus-within{outline:3px solid #863513;outline-offset:1px}
+.readout p{margin:0;line-height:1.4;color:#193f48;font-size:16px}
+#distance{font-size:34px;font-variant-numeric:tabular-nums;line-height:1.2}
+#reading{margin-top:6px;min-height:4.2em;font-size:15px}
+.bird figcaption{grid-column:1/-1;margin:0;border-top:1px solid #abc1bd;padding-top:12px;font-size:14px;color:#354f52}
+.bird table{font-variant-numeric:tabular-nums;max-width:640px;font-size:16px;line-height:1.5}
+.bird :is(th,td){vertical-align:middle;color:inherit}
+.bird caption{font-weight:600;text-align:left;margin:12px 0}
+.bird .note{font-size:14px;color:var(--muted)}
+.grid-test{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0;border-block:1px solid #a7bdbb}
+.grid-test div{padding:17px 8px 17px 0}
+.grid-test dt{font-size:15px;color:#405851}
+.grid-test dd{margin:2px 0 0;font-weight:650;color:#174d5a;font-size:18px}
+.bird .outcomes{padding-left:22px;max-width:760px}
+.outcomes li{padding:5px 0}
+@media(max-width:760px){
+  .bird .plot{grid-template-columns:1fr;gap:12px;padding:12px}
+  .drawing{max-width:460px;width:100%;margin:auto}
+  .grid-test{display:block}
+  .grid-test div{padding:9px 0}
+  .grid-test div+div{border-top:1px solid #d4d7d2}
+  .grid-test dd{font-size:16px}
+  .bird table{font-size:14px}
+  .bird :is(th,td){padding:9px 2px}
+}

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How far was Cape Bird from Mount Bird in the 1956 gazetteer? — Science Sleuth</title>
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="cape-bird.css">
+</head><body><a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case bird" id="main">
+<p class="category">Environment · Antarctic maps</p>
+<h2>How far was Cape Bird from Mount Bird in the 1956 gazetteer?</h2>
+<p>The book places Mount Bird “about 7 mi. S. of Cape Bird” on Antarctica’s Ross Island. Its <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=18">introduction</a> specifies nautical miles. The printed coordinates put the mountain <strong>17 nautical miles</strong> from the cape, mostly to the east. We found the discrepancy when a comparison we expected to stay within three kilometers failed.</p>
+<figure class="plot">
+<div class="drawing">
+<svg viewBox="0 0 354 261" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Cape Bird relative to Mount Bird</title>
+<desc id="plot-desc">The printed 1956 cape lies northwest of the mountain, well outside a seven nautical mile circle.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" x="21" y="18"><path d="M32 0H0V32" fill="none" stroke="#cbdad9" stroke-width="1.4"/></pattern></defs>
+<rect width="354" height="261" fill="url(#grid)"/>
+<circle cx="245" cy="146" r="82.97" fill="#d4e6e5" fill-opacity=".65" stroke="#236776" stroke-width="1.7" stroke-dasharray="4 4"/>
+<path d="M245 146V63" stroke="#236776" stroke-dasharray="2 4" stroke-width="1.5"/>
+<path d="M320 45V20l-4 9 4-3 4 3-4-9" stroke="#163d45" stroke-width="2"/>
+<text x="320" y="15" text-anchor="middle">N</text>
+<line id="join" x1="245" y1="146" x2="60.13" y2="64.81" stroke="#963e1d" stroke-width="2.5"/>
+<g id="cape" transform="translate(60.13 64.81)">
+<circle r="6" fill="#963e1d" stroke="white" stroke-width="1.5"/>
+<text text-anchor="middle" y="-15">Cape Bird</text>
+</g>
+<path d="M236 151l9-15 9 15Z" fill="#133d46" stroke="#fff" stroke-width="1.5"/>
+<text x="245" y="173" text-anchor="middle">Mount Bird</text>
+<text x="245" y="249" text-anchor="middle">7 nautical miles</text>
+<path d="M20 220v7h64v-7" fill="none" stroke="#163d45" stroke-width="2"/>
+<text x="52" y="249" text-anchor="middle">10 km</text>
+</svg>
+</div>
+<div class="readout">
+<fieldset><legend>Compare the entries</legend>
+<label><input type="radio" name="entry" value="early" checked> 1956 as printed</label>
+<label><input type="radio" name="entry" value="trial"> Try 166° instead of 165°</label>
+<label><input type="radio" name="entry" value="later"> 1989 as printed</label>
+</fieldset>
+<div aria-live="polite" aria-atomic="true">
+<p><strong id="distance">17.04</strong> nautical miles</p>
+<p id="reading">The 1956 coordinates put the cape northwest of the mountain, well outside the circle.</p>
+</div></div>
+<figcaption>Each view centers on that edition’s mountain. The dashed circle marks seven nautical miles in every direction. The second view changes only the cape’s longitude as a test. It is hypothetical.</figcaption>
+</figure>
+<h3>What does the old page actually say?</h3>
+<p>The <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=71">January 1956 scan, printed page 61</a>, shows <strong>165°35′ E</strong> for Cape Bird. The next entry gives 166°45′ E for Mount Bird. We checked the printed digits against the searchable text. Both agree. The <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=5">front corrections</a> list neither entry.</p>
+<table>
+<caption>Coordinates printed in the two US gazetteers</caption>
+<thead><tr><th scope="col">Place</th><th scope="col">1956</th><th scope="col">1989</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cape Bird</th><td>77°08′ S<br>165°35′ E</td><td>77°10′ S<br>166°41′ E</td></tr>
+<tr><th scope="row">Mount Bird</th><td>77°15′ S<br>166°45′ E</td><td>77°17′ S<br>166°43′ E</td></tr>
+<tr><th scope="row">Separation</th><td>17.04 nmi</td><td>7.02 nmi</td></tr>
+</tbody></table>
+<p class="note">One nautical mile (nmi) is 1.852 km. We calculated the last row from the printed positions.</p>
+<p>Could rounding explain the gap? If each printed latitude and longitude was rounded to the nearest minute, the two places would still be at least <strong>15.8 nautical miles apart</strong>. The original survey uncertainty could be larger.</p>
+<p>Changing just the cape’s degree from 165 to 166 brings the 1956 separation down to <strong>7.35 nautical miles</strong>. That fits the approximate distance, though the mountain would still lie a little east of due south. The <a href="https://pubs.usgs.gov/msb/7000091/report.pdf#page=26">1989 edition, printed page 12</a>, changes the minutes too. Its two positions are almost directly north and south of each other.</p>
+<h3>Which position fits the mapped headland?</h3>
+<p>We located the northern tip of the drawn shoreline under the Cape Bird label on <a href="https://data.pgc.umn.edu/maps/antarctica/linz/02/pdf/Cape%20Bird.pdf">New Zealand’s 2012 Cape Bird sheet</a>. We used the entire one-kilometer grid square around that tip so the comparison would not depend on choosing one precise spot.</p>
+<dl class="grid-test">
+<div><dt>1956 as printed</dt><dd>27.1–28.3 km away</dd></div>
+<div><dt>1956 with 166°</dt><dd>3.6–5.0 km away</dd></div>
+<div><dt>1989 as printed</dt><dd>Inside the square</dd></div>
+</dl>
+<p>Even widening the square by a kilometer on every side leaves the printed 1956 position about 26 km or more away. The later map helps distinguish the two locations. It cannot tell us why the older longitude was printed or when it first appeared.</p>
+<details><summary>Map methods, grid checks and uncertainty</summary>
+<p>Land Information New Zealand’s 1:50,000 sheet ANTTopo50-MD13, edition 1.00, uses 1993 imagery with limited updates in 2012. The map credits several sources, including geographic name records. Agreement may reflect shared sources. We compared with the shoreline rather than the placement of the lettering.</p>
+<p>We read grid lines at 7,091–7,092 km east and 5,090–5,091 km north. We projected each coordinate onto the <a href="https://www.linz.govt.nz/guidance/geodetic-system/coordinate-systems-used-new-zealand/projections/ross-sea-region-projections">McMurdo Sound Lambert Conformal 2000 grid</a>. Two marked latitude and longitude intersections agreed with the calculation to within 11 meters. That checks our grid reading only.</p>
+<p>The ranges run from the nearest to the farthest point in the square. They are grid distances. We applied the same modern reference system to the numerical coordinates without a historical datum correction. The earlier longitude falls west of this sheet. Its distance uses the extended grid. The square and its expansion are exploratory choices, with no claim of survey accuracy.</p>
+</details>
+<h3>How did a failed test on Franklin Island lead here?</h3>
+<p>A note on <a href="https://transfer.data.aad.gov.au/aadc-maps/public/new_zealand/GPM_16_fred_Ross.pdf">Davey’s 2004 Ross Sea map</a> reports that surveys put Franklin Island about eight kilometers southeast of its earlier mapped position. We asked whether the name point for Bernacchi Head, at the island’s southeastern end, showed a similar difference. We picked Cape Bird on another island as a control.</p>
+<ul class="outcomes">
+<li><strong>Bernacchi Head failed the prediction.</strong> We expected 6–10 km southeast. Our original input was the New Zealand entry in the Scientific Committee on Antarctic Research (SCAR) gazetteer. Its position, 76°08′ S, 168°20′ E, is 1.85 km due north of the approximate 1956 position.</li>
+<li><strong>Cape Bird failed the control.</strong> We expected less than 3 km. The difference was 27.45 km. Even the hypothetical change to 166° leaves 4.46 km.</li>
+</ul>
+<p><strong>Does the amended position change the result?</strong> In a separate check we used the <a href="https://www.linz.govt.nz/our-work/new-zealand-geographic-board/recent-place-name-decisions/nzgb-notices-march-2026">New Zealand Geographic Board’s March 6, 2026 notice</a>. Schedule 14 gives Bernacchi Head as 76.17949° S, 168.39024° E. From the same 1956 starting point that is <strong>3.61 km southeast at 155.26°</strong>. The direction fits, but the distance still falls short of 6 km.</p>
+<p>We could not identify the earlier map behind that note. Our test compared name points for one headland. Its failure cannot settle the survey question. Nor does the change in the Cape Bird entry establish a printing error or physical movement.</p>
+<details><summary>Test rules, sources and remaining gaps</summary>
+<p>The local plan fixed the two names and thresholds before the historical pairs were collected. The map note and some New Zealand records were already known. There is no independent timestamp. The Mount Bird calculation, rounding check, hypothetical degree, 1989 comparison and map check all came after the failed test.</p>
+<p>We used a sphere of radius 6,371.0088 km, measuring initial direction clockwise from true north. The target required 6 through 10 km and a bearing strictly between 90° and 180°.</p>
+<p>The <a href="https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=68">1956 Bernacchi Head entry</a> gives about 76°09′ S, 168°20′ E. The <a href="https://pubs.usgs.gov/msb/7000091/report.pdf#page=25">1989 entry</a> gives 76°08′ S, 168°20′ E. It lists <i>Cape Bernacchi</i> as a historical variant for Bernacchi Head on Franklin Island. A separate <i>Bernacchi, Cape</i> entry refers to the Victoria Land coast. The 1956 book explains that the committee chose “Head” to distinguish the two places.</p>
+<p>The original comparison used the New Zealand records for <a href="https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=112783">Bernacchi Head</a> and <a href="https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=112797">Cape Bird</a> in the SCAR Composite Gazetteer of Antarctica. Both original inputs agree with the 1989 US entries. We checked indexed extracts because the direct records did not reopen. Coordinates reformatted and distances calculated from data served by the Australian Antarctic Data Centre under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>The <a href="https://pubs.usgs.gov/publication/70039165">1956 publication history</a> names a 1947 predecessor and supplements in 1949 and 1951. We could not verify a Cape Bird entry in them. A dated source chart or editorial record tied to the entry could help distinguish a copied coordinate from a later revision.</p>
+<p>The US Board on Geographic Names published the 1956 revision. The <a href="https://pubs.usgs.gov/publication/7000091">1989 fourth edition</a> credits the Board, Defense Mapping Agency, US Geological Survey and National Science Foundation. The New Zealand sheet is Crown copyright. The diagram uses the gazetteer numbers alone.</p>
+</details>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/cape-bird.json">Coordinates and source receipts</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/cape-bird.md">Methods and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/cape_bird.py">Calculation code</a></p>
+<p>Related investigation · <a href="island-dates.html">How much of Robert Island’s repeat coverage depends on one day?</a></p>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const figure = document.querySelector('.plot');
+  const select = id => figure.querySelector('#'+id);
+  const views = {
+    early:[60.13,64.81,'17.04','The 1956 coordinates put the cape northwest of the mountain, well outside the circle.'],
+    trial:[218.59,63.01,'7.35','Hypothetical only. With 166°35′ E the cape lies just outside the circle, west of due north.'],
+    later:[239.73,62.98,'7.02','The 1989 cape at 166°41′ E is almost exactly seven nautical miles north of the mountain.']
+  };
+  function update(){
+    const [x,y,d,text] = views[figure.querySelector('input:checked').value];
+    select('join').setAttribute('x2',x);
+    select('join').setAttribute('y2',y);
+    select('cape').setAttribute('transform','translate('+x+' '+y+')');
+    select('distance').textContent=d;
+    select('reading').textContent=text;
+    select('plot-desc').textContent=text+' Separation is '+d+' nautical miles.';
+  }
+  figure.addEventListener('change',update);
+  figure.classList.add('ready');
+  update();
+})();
+</script></body></html>
