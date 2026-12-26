@@ -1,0 +1,1412 @@
+{
+  "source": "Joint USAF/NOAA Solar Region Summaries, Section I. Public US government fields. Analysis by Science Sleuth.",
+  "date_checked": "2026-12-26",
+  "protocol_sha256": "a66933f2c94e1d75abe7ea11c65b71570589815f3196e4ffe6a4b77c572a4807",
+  "original_scorer_sha256": "9b6c93f5237a0b42f52da3fe60d501996d3aa1cfa9b9e15e4c5e40730ea39ef2",
+  "format": "Daily rows in report order: four-character region number, latitude (north positive), central-meridian distance (west positive), Carrington longitude. Degrees. Issued 00:30 UTC. Locations valid 24:00 UTC on the preceding date.",
+  "receipts": "sha256 covers the NOAA response bytes. Viewer copies lack one trailing space. fields_sha256 covers compact JSON rows. Weekly entries are visual readings: observation date, region number, location, longitude. Weekly dates are issue dates.",
+  "weekly": [
+    {
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/weekly_reports/PRFs_of_SGD/2014/10/prf2040.pdf#page=10",
+      "sha256": "7607af084fd6e633e55c00a6ec63f1516c9b4d3ae2b79396aba0869fa4b25596",
+      "bytes": 425906,
+      "page": 10,
+      "issued": "2014-10-06",
+      "entries": [
+        [
+          "2014-10-02",
+          "2173",
+          "S13W85",
+          247
+        ]
+      ]
+    },
+    {
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/weekly_reports/PRFs_of_SGD/2014/10/prf2042.pdf#page=8",
+      "sha256": "2593020beb3c226e5cb3499ce7b617f6e1c8d8568349e36c17bdb8078a426624",
+      "bytes": 313801,
+      "page": 8,
+      "issued": "2014-10-20",
+      "entries": [
+        [
+          "2014-10-06",
+          "2184",
+          "S17E26",
+          80
+        ],
+        [
+          "2014-10-07",
+          "2184",
+          "S23E22",
+          71
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "linkage": {
+      "left": 83,
+      "right": 82,
+      "entrants": 12,
+      "candidates": 502,
+      "all_deletion_candidates": 2882,
+      "correct": 69,
+      "rejected_removed": 70,
+      "removed_alternatives": 370,
+      "graded_deletion_matrix_cells": 2566,
+      "absent_candidates": 62,
+      "rejected_orphan": 13,
+      "missed": 1,
+      "wrong": 0,
+      "false_orphan": 0,
+      "false_removed": 0,
+      "present": 70,
+      "absent": 13,
+      "recurring_ids": 24,
+      "pairs": 15
+    },
+    "passed": true,
+    "meridian": {
+      "rows": 165,
+      "tested": 151,
+      "untested_issue_days": [
+        12,
+        13,
+        14,
+        18,
+        19
+      ],
+      "flags": 1,
+      "detected": 151,
+      "invariant": 151
+    },
+    "controls_passed": true,
+    "replay_sha256": {
+      "predictions": "f352e3eff7a754f92524c95532ea0f8abb3acbff60a4ba3a53debb1c9088624d",
+      "grading": "d106171d4ae3f20bc4b51e4c57345b608b8d9d68079e284d4fd90dbad700f9d9",
+      "meridian": "17587177edfcd5f7d42ed883be93e139903d49aa058a8b92f1828383ecfceb5b"
+    }
+  },
+  "daily": [
+    {
+      "issued": "2014-10-01",
+      "valid_at_2400": "2014-09-30",
+      "bytes": 1040,
+      "sha256": "f2e4a23c3127eab4aa1ccd8ac395bd5595ac7f779a63bc05986b9ad01625fc11",
+      "fields_sha256": "97b8b24a4980ee541042e6e1682e3b4be2d4ad300e38b015f66ce8d141807223",
+      "rows": [
+        [
+          "2171",
+          -6,
+          83,
+          267
+        ],
+        [
+          "2172",
+          -10,
+          57,
+          242
+        ],
+        [
+          "2173",
+          -14,
+          66,
+          251
+        ],
+        [
+          "2175",
+          17,
+          79,
+          264
+        ],
+        [
+          "2176",
+          8,
+          25,
+          210
+        ],
+        [
+          "2177",
+          12,
+          -16,
+          169
+        ],
+        [
+          "2178",
+          -3,
+          -32,
+          153
+        ],
+        [
+          "2179",
+          -11,
+          -41,
+          144
+        ],
+        [
+          "2180",
+          12,
+          13,
+          197
+        ],
+        [
+          "2181",
+          -9,
+          -23,
+          160
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141001SRS.txt",
+      "viewer_copy_sha256": "9e9fb375f04106eaec4d9a9109882ecbee2d198f18a7e068f42f78ddf940397c"
+    },
+    {
+      "issued": "2014-10-02",
+      "valid_at_2400": "2014-10-01",
+      "bytes": 980,
+      "sha256": "fbeba09dbf4869403db685f45fe07254feadb49f9d95977cdda8b46137fd7184",
+      "fields_sha256": "d4cb1391b3c1be79ad4e5c9895e1e4aa522599f51dd2bd8537ea2c14be6f428d",
+      "rows": [
+        [
+          "2172",
+          -9,
+          69,
+          240
+        ],
+        [
+          "2173",
+          -14,
+          79,
+          250
+        ],
+        [
+          "2175",
+          18,
+          90,
+          261
+        ],
+        [
+          "2176",
+          9,
+          39,
+          210
+        ],
+        [
+          "2177",
+          12,
+          -3,
+          168
+        ],
+        [
+          "2178",
+          -2,
+          -19,
+          152
+        ],
+        [
+          "2179",
+          -11,
+          -29,
+          142
+        ],
+        [
+          "2180",
+          13,
+          27,
+          198
+        ],
+        [
+          "2181",
+          -12,
+          -10,
+          161
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141002SRS.txt",
+      "viewer_copy_sha256": "02331b73c3d1895b6751786abe60cc115fa52eb477a502b86547bd4c71e518df"
+    },
+    {
+      "issued": "2014-10-03",
+      "valid_at_2400": "2014-10-02",
+      "bytes": 887,
+      "sha256": "ca58fb54f80777714cf7f433bca02a9e56e0083eeb2c19b2818b120ad59ea2f2",
+      "fields_sha256": "95c051f2536b85a6d27b5b4208777a8f5d28f7e0f0aa7d340986ee84c2742de8",
+      "rows": [
+        [
+          "2172",
+          -8,
+          82,
+          239
+        ],
+        [
+          "2173",
+          -13,
+          85,
+          247
+        ],
+        [
+          "2176",
+          9,
+          52,
+          209
+        ],
+        [
+          "2177",
+          12,
+          11,
+          168
+        ],
+        [
+          "2178",
+          -2,
+          -5,
+          152
+        ],
+        [
+          "2179",
+          -10,
+          -15,
+          142
+        ],
+        [
+          "2181",
+          -11,
+          5,
+          162
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141003SRS.txt",
+      "viewer_copy_sha256": "568147e13bf54332de136e6da8ce8ad97294eed0905e6839529f93292e9cb6be"
+    },
+    {
+      "issued": "2014-10-04",
+      "valid_at_2400": "2014-10-03",
+      "bytes": 974,
+      "sha256": "7cc5874f35eac32769062e5744ce5cd738ada156437f983fb59deadc5dabff69",
+      "fields_sha256": "975c928895060b922e71b4e787982e6d00ca28deb9b159c34e693f3ab03adacd",
+      "rows": [
+        [
+          "2172",
+          -8,
+          91,
+          236
+        ],
+        [
+          "2176",
+          8,
+          66,
+          211
+        ],
+        [
+          "2177",
+          13,
+          27,
+          172
+        ],
+        [
+          "2178",
+          -1,
+          8,
+          153
+        ],
+        [
+          "2179",
+          -11,
+          -4,
+          141
+        ],
+        [
+          "2181",
+          -11,
+          17,
+          162
+        ],
+        [
+          "2182",
+          -13,
+          -25,
+          120
+        ],
+        [
+          "2183",
+          13,
+          -54,
+          91
+        ],
+        [
+          "2184",
+          -18,
+          -66,
+          79
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141004SRS.txt",
+      "viewer_copy_sha256": "d644dd13145468a08f3e8262408ef4d349a66ad08d9df9b194860be90de8400c"
+    },
+    {
+      "issued": "2014-10-05",
+      "valid_at_2400": "2014-10-04",
+      "bytes": 924,
+      "sha256": "80592a18efb932193d4b623be8ffbdc925a4851620a4e78dfba919997c168216",
+      "fields_sha256": "76d7124232fb37a53525550993050de2f892be5606e88d90e88b59cb12a7c686",
+      "rows": [
+        [
+          "2176",
+          7,
+          81,
+          213
+        ],
+        [
+          "2177",
+          12,
+          38,
+          170
+        ],
+        [
+          "2178",
+          -1,
+          23,
+          155
+        ],
+        [
+          "2179",
+          -10,
+          9,
+          141
+        ],
+        [
+          "2181",
+          -11,
+          30,
+          162
+        ],
+        [
+          "2182",
+          -14,
+          -11,
+          121
+        ],
+        [
+          "2183",
+          13,
+          -42,
+          90
+        ],
+        [
+          "2184",
+          -18,
+          -52,
+          80
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141005SRS.txt",
+      "viewer_copy_sha256": "ec3bd2cd9cb77123ae4cdb58259c8c5109b8f20f02d3f7f8e5b95ad905802dcb"
+    },
+    {
+      "issued": "2014-10-06",
+      "valid_at_2400": "2014-10-05",
+      "bytes": 931,
+      "sha256": "70db21ecc41f707a6ce7d800beaa71cc9bdf174a8e45dcf4bbce7b7076e1764f",
+      "fields_sha256": "0d45a75629bcf687862dbe89562a0c21a3c72444feab14fc045070a237d495c5",
+      "rows": [
+        [
+          "2176",
+          9,
+          92,
+          211
+        ],
+        [
+          "2177",
+          13,
+          54,
+          173
+        ],
+        [
+          "2178",
+          -1,
+          37,
+          156
+        ],
+        [
+          "2179",
+          -10,
+          24,
+          143
+        ],
+        [
+          "2181",
+          -12,
+          45,
+          164
+        ],
+        [
+          "2182",
+          -15,
+          2,
+          121
+        ],
+        [
+          "2183",
+          13,
+          -29,
+          89
+        ],
+        [
+          "2184",
+          -17,
+          -39,
+          79
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141006SRS.txt",
+      "viewer_copy_sha256": "20f99a89e7ca629edcd1b2c8d8aa35dcf1076b1bacd5f58a6ae83a3cffac1b74"
+    },
+    {
+      "issued": "2014-10-07",
+      "valid_at_2400": "2014-10-06",
+      "bytes": 854,
+      "sha256": "ff661f02bf366a55f01c9f5e7c164d0768539a919f81b64e602532e420e220a6",
+      "fields_sha256": "ab5468171c87eb24e231cac7773dac3deec5aed85d3ae7d007ec23769983e66d",
+      "rows": [
+        [
+          "2178",
+          -1,
+          51,
+          157
+        ],
+        [
+          "2181",
+          -11,
+          59,
+          165
+        ],
+        [
+          "2182",
+          -15,
+          16,
+          122
+        ],
+        [
+          "2183",
+          13,
+          -16,
+          90
+        ],
+        [
+          "2184",
+          -17,
+          -26,
+          80
+        ],
+        [
+          "2185",
+          -14,
+          -43,
+          63
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141007SRS.txt",
+      "viewer_copy_sha256": "d77dc4784bce06a01a86aba3d5fcd6c9ec4667f18044d705dbe16f14224c2320"
+    },
+    {
+      "issued": "2014-10-08",
+      "valid_at_2400": "2014-10-07",
+      "bytes": 867,
+      "sha256": "d212c06b3df1c624f9acc17f59231419ee46642bd070604e042a03a5d75f42a4",
+      "fields_sha256": "a75a524c233bb77c076e4ff6b3509c41e05ca790670f76e53c71ac30213facba",
+      "rows": [
+        [
+          "2178",
+          -2,
+          64,
+          155
+        ],
+        [
+          "2181",
+          -12,
+          73,
+          164
+        ],
+        [
+          "2182",
+          -15,
+          27,
+          119
+        ],
+        [
+          "2183",
+          13,
+          -2,
+          89
+        ],
+        [
+          "2184",
+          -23,
+          -22,
+          71
+        ],
+        [
+          "2186",
+          -19,
+          -73,
+          19
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141008SRS.txt",
+      "viewer_copy_sha256": "19ee7108762174232d7be47d06dce9009208f118dd648da8bcb6fac85b4727ae"
+    },
+    {
+      "issued": "2014-10-09",
+      "valid_at_2400": "2014-10-08",
+      "bytes": 836,
+      "sha256": "ec75f6d41baa0a3c9442f450fc268f14ae86e5c02e9433b38309b394170b2f2b",
+      "fields_sha256": "d6a43a18e402e2f6e99b15b4868b4e8af46fb457a2d50693ac8535a833fed99b",
+      "rows": [
+        [
+          "2178",
+          -3,
+          79,
+          158
+        ],
+        [
+          "2181",
+          -14,
+          88,
+          167
+        ],
+        [
+          "2182",
+          -16,
+          42,
+          121
+        ],
+        [
+          "2184",
+          -21,
+          -7,
+          72
+        ],
+        [
+          "2186",
+          -19,
+          -60,
+          19
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141009SRS.txt",
+      "viewer_copy_sha256": "4db96a21ec8111e869426f2d574dae5c339ae00608e6a827502f474fea7dc321"
+    },
+    {
+      "issued": "2014-10-10",
+      "valid_at_2400": "2014-10-09",
+      "bytes": 798,
+      "sha256": "fd7b63b2347c4d5c9771dc05ce7fa16d3ab8d244cffc89b952be186fc8cc71c5",
+      "fields_sha256": "08ca06a448e1d89de51dd06acfa8bbf9f0da5edf0109649dc68f689632b9ca83",
+      "rows": [
+        [
+          "2178",
+          -1,
+          93,
+          158
+        ],
+        [
+          "2182",
+          -14,
+          58,
+          123
+        ],
+        [
+          "2185",
+          -13,
+          -4,
+          62
+        ],
+        [
+          "2186",
+          -22,
+          -45,
+          20
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141010SRS.txt",
+      "viewer_copy_sha256": "34b8f168e465efdd989a846e70d861eee146ab019f5a2e90e84129dc56405ead"
+    },
+    {
+      "issued": "2014-10-11",
+      "valid_at_2400": "2014-10-10",
+      "bytes": 777,
+      "sha256": "eb379ac333af6e178da865b164be2c135b4ab658c6f0338d68d7e697d360dc4b",
+      "fields_sha256": "6a531ae4804f259a1cdef43b59e780f381af3f139cdd4f772590c74a7d46f587",
+      "rows": [
+        [
+          "2182",
+          -15,
+          69,
+          121
+        ],
+        [
+          "2184",
+          -13,
+          12,
+          65
+        ],
+        [
+          "2185",
+          -13,
+          10,
+          63
+        ],
+        [
+          "2186",
+          -20,
+          -34,
+          19
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141011SRS.txt",
+      "viewer_copy_sha256": "04f3a4ea5bf34d4682578370e96bab755712559918405ed9f50a25ba2362272f"
+    },
+    {
+      "issued": "2014-10-12",
+      "valid_at_2400": "2014-10-11",
+      "bytes": 766,
+      "sha256": "feb164aa4b39886332d8d9ae6394e814e8586da6057418331d5868395f6fe310",
+      "fields_sha256": "e85ea5ad7a7475adf5174e55f091daa2140827ddac2440f7af7ba3d2722aba2f",
+      "rows": [
+        [
+          "2182",
+          -15,
+          83,
+          124
+        ],
+        [
+          "2186",
+          -20,
+          -19,
+          21
+        ],
+        [
+          "2187",
+          -8,
+          -79,
+          320
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141012SRS.txt",
+      "viewer_copy_sha256": "e2444c3f81f4b9189a43fd12f545d663084e992a5fbc024efe1a51b0aa1a7763"
+    },
+    {
+      "issued": "2014-10-13",
+      "valid_at_2400": "2014-10-12",
+      "bytes": 755,
+      "sha256": "645168255017657fc5d8471dc69b0a20f7e7033ff8ba658557fd066496e5095b",
+      "fields_sha256": "a94bbc1b000ce23f90c510375072f4484ce2f503f0bd9e3ad8dc785d3d83a49c",
+      "rows": [
+        [
+          "2186",
+          -21,
+          -7,
+          19
+        ],
+        [
+          "2187",
+          -9,
+          -65,
+          321
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141013SRS.txt",
+      "viewer_copy_sha256": "a13403630b59c0c9ded17b1e5356fc05f7e74ac505da3aea3e27023fd0646a92"
+    },
+    {
+      "issued": "2014-10-14",
+      "valid_at_2400": "2014-10-13",
+      "bytes": 797,
+      "sha256": "bc34299ce3d4c969e4d4b879afab382577f175bf08836b8e2d7ed17e180bb09c",
+      "fields_sha256": "b894e3727b5940b17e41b04f9842623939de6883daf60b945f3e4b25fd3b8e06",
+      "rows": [
+        [
+          "2186",
+          -21,
+          6,
+          19
+        ],
+        [
+          "2187",
+          -10,
+          -54,
+          319
+        ],
+        [
+          "2188",
+          17,
+          13,
+          26
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141014SRS.txt",
+      "viewer_copy_sha256": "f3547114e66931032c201bd672ca5aa09e6b25fda961d564815387a7295863e1"
+    },
+    {
+      "issued": "2014-10-15",
+      "valid_at_2400": "2014-10-14",
+      "bytes": 811,
+      "sha256": "1d47f87ca4b06eb2d15bd8085947093925b26ba4494bcac1d3df8ea191967d20",
+      "fields_sha256": "5847d21c0c4201b28ed282af500618d1bbdf5271cc4ae85dbb6f4bf39c006556",
+      "rows": [
+        [
+          "2185",
+          -15,
+          59,
+          59
+        ],
+        [
+          "2186",
+          -21,
+          19,
+          19
+        ],
+        [
+          "2187",
+          -9,
+          -44,
+          316
+        ],
+        [
+          "2188",
+          17,
+          27,
+          27
+        ],
+        [
+          "2189",
+          21,
+          -18,
+          342
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141015SRS.txt",
+      "viewer_copy_sha256": "ac8302081510a459d83a12463aa2fe2173c5ce2543c6131f624b7d0e5b3614e4"
+    },
+    {
+      "issued": "2014-10-16",
+      "valid_at_2400": "2014-10-15",
+      "bytes": 867,
+      "sha256": "03dd572e20e0067d67ec07f62c073e3ccf96090a53379557f78cc1bae3cc87d2",
+      "fields_sha256": "85375af4d1aa8ab03070547b14d539987b9978d99789f77f6b994b68079f3a78",
+      "rows": [
+        [
+          "2185",
+          -15,
+          71,
+          58
+        ],
+        [
+          "2186",
+          -21,
+          32,
+          19
+        ],
+        [
+          "2187",
+          -10,
+          -29,
+          318
+        ],
+        [
+          "2188",
+          18,
+          42,
+          29
+        ],
+        [
+          "2189",
+          21,
+          -5,
+          342
+        ],
+        [
+          "2190",
+          23,
+          -46,
+          301
+        ],
+        [
+          "2191",
+          -13,
+          -41,
+          306
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141016SRS.txt",
+      "viewer_copy_sha256": "ed8cd87ebc7e45a35be9088d08c9bc9d86f53c1be3e9005338268fffddfafef7"
+    },
+    {
+      "issued": "2014-10-17",
+      "valid_at_2400": "2014-10-16",
+      "bytes": 816,
+      "sha256": "756ec41e07a8be7f6ebccda55e456f80dd752666b88df609522a275b3d7de70c",
+      "fields_sha256": "a842b38767b00ccfdf08ab14de762c24696a7634a6d22f250e860d2abd62404e",
+      "rows": [
+        [
+          "2186",
+          -20,
+          44,
+          17
+        ],
+        [
+          "2187",
+          -10,
+          -16,
+          317
+        ],
+        [
+          "2189",
+          23,
+          7,
+          340
+        ],
+        [
+          "2190",
+          22,
+          -33,
+          300
+        ],
+        [
+          "2191",
+          -14,
+          -30,
+          303
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141017SRS.txt",
+      "viewer_copy_sha256": "eafbeee671bdbbf8e6ac1d6a9d45672d75a995515371ceb286c5996eeed70525"
+    },
+    {
+      "issued": "2014-10-18",
+      "valid_at_2400": "2014-10-17",
+      "bytes": 792,
+      "sha256": "280772909a12373b1615e751734734f34f9ae02554583b7b1816180bfc58f025",
+      "fields_sha256": "e70608b1b74746e7d4decfcaf578f66d2df4619867a5d04324bd4575bb5f6724",
+      "rows": [
+        [
+          "2186",
+          -20,
+          57,
+          17
+        ],
+        [
+          "2187",
+          -9,
+          0,
+          320
+        ],
+        [
+          "2192",
+          -13,
+          -68,
+          252
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141018SRS.txt",
+      "viewer_copy_sha256": "3e5f0071b96842adf20be8b3aed8194062df1740234af874089235d5afb96c15"
+    },
+    {
+      "issued": "2014-10-19",
+      "valid_at_2400": "2014-10-18",
+      "bytes": 791,
+      "sha256": "f611f80ccd798bc756a29701d59929f78e36db08cc2b49dc6de288f9773bf10d",
+      "fields_sha256": "fc0a8ab4de2c5cdd9dd72c96d12249767f4576f64dec1f44cfa6f183cf8d35cc",
+      "rows": [
+        [
+          "2186",
+          -20,
+          70,
+          17
+        ],
+        [
+          "2187",
+          -9,
+          12,
+          319
+        ],
+        [
+          "2192",
+          -13,
+          -56,
+          251
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141019SRS.txt",
+      "viewer_copy_sha256": "61a3388592eddcae3d6acbfa90b2cd21686c67868b1fee34312692d0aaa91878"
+    },
+    {
+      "issued": "2014-10-20",
+      "valid_at_2400": "2014-10-19",
+      "bytes": 836,
+      "sha256": "b833dcc6d2878c8ab7e9fa8d560613c76ad25c4ce4bd2fd9f5fb6156d1779896",
+      "fields_sha256": "78f96acf8164598114fb256e432f11708682f49591daaf29966dcefb2779f3f5",
+      "rows": [
+        [
+          "2186",
+          -20,
+          84,
+          18
+        ],
+        [
+          "2187",
+          -9,
+          27,
+          321
+        ],
+        [
+          "2192",
+          -13,
+          -43,
+          251
+        ],
+        [
+          "2193",
+          5,
+          -10,
+          284
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141020SRS.txt",
+      "viewer_copy_sha256": "0a5c82b0d3d78c21ed727a3da63ed373832aeb2d22992746f7be05315c5d4a1c"
+    },
+    {
+      "issued": "2014-10-21",
+      "valid_at_2400": "2014-10-20",
+      "bytes": 801,
+      "sha256": "27d82e7ab5ffb7c2bf37e86e8952e862a8b0efeae0b961fea8e9ed49358eb087",
+      "fields_sha256": "e15bb57aa10a015962ae204504e74ac6e626b7a655693f2f6e211eeb197c9016",
+      "rows": [
+        [
+          "2187",
+          -8,
+          41,
+          321
+        ],
+        [
+          "2191",
+          -11,
+          24,
+          304
+        ],
+        [
+          "2192",
+          -13,
+          -30,
+          249
+        ],
+        [
+          "2193",
+          4,
+          4,
+          284
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141021SRS.txt",
+      "viewer_copy_sha256": "2aec5231d2e860ab2a74bd60345d7a1fa74a82fa151d09c8a7276637de3f53cf"
+    },
+    {
+      "issued": "2014-10-22",
+      "valid_at_2400": "2014-10-21",
+      "bytes": 819,
+      "sha256": "3b0f16b9aa1b26f69e232e395eb4e5fb43f2e40078a660e3c6ebbe79d688e2cd",
+      "fields_sha256": "64a151e7dfa716121e44cb56917cc63e4aefa160c6005de2c8901e645d861beb",
+      "rows": [
+        [
+          "2187",
+          -8,
+          53,
+          320
+        ],
+        [
+          "2192",
+          -14,
+          -19,
+          248
+        ],
+        [
+          "2193",
+          4,
+          18,
+          284
+        ],
+        [
+          "2194",
+          -13,
+          -58,
+          208
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141022SRS.txt",
+      "viewer_copy_sha256": "6086d825a8cb04105efc4579901c4b22a2b8405bd74b8c220b502f56fd471c48"
+    },
+    {
+      "issued": "2014-10-23",
+      "valid_at_2400": "2014-10-22",
+      "bytes": 832,
+      "sha256": "e6f53034a4a7d88afbe4d9d7abcc044fa39ffc5455aded0f9d9b3e999d423f88",
+      "fields_sha256": "366884855a9e1cdf3c5e9fc759370b226d3500fe9173a65b5d73e2d7141895d0",
+      "rows": [
+        [
+          "2187",
+          -10,
+          67,
+          321
+        ],
+        [
+          "2192",
+          -12,
+          -6,
+          248
+        ],
+        [
+          "2193",
+          5,
+          31,
+          285
+        ],
+        [
+          "2194",
+          -11,
+          -47,
+          207
+        ],
+        [
+          "2195",
+          8,
+          -70,
+          184
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141023SRS.txt",
+      "viewer_copy_sha256": "b5b13a98f393f55e23b6ce7372c412613437b4ed1ab13bdfa270acb6666eed9f"
+    },
+    {
+      "issued": "2014-10-24",
+      "valid_at_2400": "2014-10-23",
+      "bytes": 833,
+      "sha256": "c16eba8d524c7f45101da46f4f6f2e11fc21938004052a528282ef8732a37548",
+      "fields_sha256": "e642a29aed45f58c0e9b688e583fd8cf065b7fff4fafcc5c7e0cdbc7213fa2e0",
+      "rows": [
+        [
+          "2187",
+          -9,
+          81,
+          321
+        ],
+        [
+          "2192",
+          -14,
+          6,
+          247
+        ],
+        [
+          "2193",
+          6,
+          45,
+          285
+        ],
+        [
+          "2194",
+          -12,
+          -32,
+          208
+        ],
+        [
+          "2195",
+          7,
+          -59,
+          181
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141024SRS.txt",
+      "viewer_copy_sha256": "c59949aac3fa271e94a30ca46b829cd6cad5344ee7b08f8bff362467a956c201"
+    },
+    {
+      "issued": "2014-10-25",
+      "valid_at_2400": "2014-10-24",
+      "bytes": 902,
+      "sha256": "06fe27d757baf975181f142c44f0e4dc58076d46fa485d61372282f68b304245",
+      "fields_sha256": "04fd9cceb044d0ac9316defd6cf35bc43f35c4a3964203b8467ab8a64ab11a9c",
+      "rows": [
+        [
+          "2187",
+          -8,
+          93,
+          321
+        ],
+        [
+          "2192",
+          -12,
+          21,
+          249
+        ],
+        [
+          "2193",
+          7,
+          59,
+          287
+        ],
+        [
+          "2194",
+          -12,
+          -19,
+          208
+        ],
+        [
+          "2195",
+          8,
+          -47,
+          180
+        ],
+        [
+          "2196",
+          -3,
+          -66,
+          161
+        ],
+        [
+          "2197",
+          -12,
+          -62,
+          164
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141025SRS.txt",
+      "viewer_copy_sha256": "1b7b0ec70ac427cb9aa53f6d184614e3d734021649652bdf4443a3fac337aae7"
+    },
+    {
+      "issued": "2014-10-26",
+      "valid_at_2400": "2014-10-25",
+      "bytes": 828,
+      "sha256": "fd721ab8fbef7e2af3a4da8a03395167bed93228a2d2f135b49f9b58e3c745e3",
+      "fields_sha256": "7440ed7d61fb15dd66054b6240538b1d8f0ca0e30ac1f996b129e693445ae09b",
+      "rows": [
+        [
+          "2192",
+          -12,
+          34,
+          249
+        ],
+        [
+          "2193",
+          6,
+          74,
+          288
+        ],
+        [
+          "2194",
+          -12,
+          -5,
+          209
+        ],
+        [
+          "2195",
+          8,
+          -33,
+          182
+        ],
+        [
+          "2196",
+          -4,
+          -53,
+          161
+        ],
+        [
+          "2197",
+          -12,
+          -48,
+          167
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141026SRS.txt",
+      "viewer_copy_sha256": "3e6b566ffcc8521f993bff0e98d79f3156b6978a4ce532eeb8bfeb8154c61d6a"
+    },
+    {
+      "issued": "2014-10-27",
+      "valid_at_2400": "2014-10-26",
+      "bytes": 838,
+      "sha256": "632380ce74f9f294c8bc7f345e31eb3362d40eb639871d670e87d44423072e20",
+      "fields_sha256": "ad1eb2d935496d34041e3176a5e99afc8399c25ea733bc454dea9dc28207dacd",
+      "rows": [
+        [
+          "2192",
+          -12,
+          46,
+          248
+        ],
+        [
+          "2193",
+          6,
+          87,
+          289
+        ],
+        [
+          "2194",
+          -12,
+          9,
+          211
+        ],
+        [
+          "2195",
+          8,
+          -21,
+          181
+        ],
+        [
+          "2196",
+          -3,
+          -40,
+          162
+        ],
+        [
+          "2197",
+          -12,
+          -38,
+          164
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141027SRS.txt",
+      "viewer_copy_sha256": "83319060a104902f403a486f43217e30ec8c093a4fc0e798abb2a277165c53a4"
+    },
+    {
+      "issued": "2014-10-28",
+      "valid_at_2400": "2014-10-27",
+      "bytes": 795,
+      "sha256": "3d3c0fc070a7d8133db22719af09095873f5e7b4a31481754d3ea76626025f04",
+      "fields_sha256": "5508c143a8dae593b767b7740e6335d41b6d1554a2fd7dd0d85ac281f97b93b8",
+      "rows": [
+        [
+          "2192",
+          -12,
+          59,
+          247
+        ],
+        [
+          "2194",
+          -12,
+          23,
+          211
+        ],
+        [
+          "2195",
+          7,
+          -4,
+          184
+        ],
+        [
+          "2196",
+          -4,
+          -26,
+          162
+        ],
+        [
+          "2197",
+          -13,
+          -25,
+          163
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141028SRS.txt",
+      "viewer_copy_sha256": "7cd2be7979cfdda227be6ac10557e456725f3c70850bbdae418a0e87b39d28d5"
+    },
+    {
+      "issued": "2014-10-29",
+      "valid_at_2400": "2014-10-28",
+      "bytes": 838,
+      "sha256": "50cbea230eddc920fd8c68e99b5a0202e94b0db5b81dac8589a4d5cdff58c588",
+      "fields_sha256": "1a9d12ffecfdbc7afd99959c90ee4ea351f5d9c11ffe81db31c95018aebc8bda",
+      "rows": [
+        [
+          "2192",
+          -13,
+          71,
+          246
+        ],
+        [
+          "2194",
+          -11,
+          36,
+          211
+        ],
+        [
+          "2195",
+          8,
+          7,
+          182
+        ],
+        [
+          "2196",
+          -3,
+          -12,
+          162
+        ],
+        [
+          "2197",
+          -12,
+          -10,
+          164
+        ],
+        [
+          "2198",
+          -14,
+          18,
+          193
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141029SRS.txt",
+      "viewer_copy_sha256": "598fcd7347134d2135f28ab2774b8b879876e7bd4c09c3c82e9ce1bc14f36b3b"
+    },
+    {
+      "issued": "2014-10-30",
+      "valid_at_2400": "2014-10-29",
+      "bytes": 838,
+      "sha256": "06dcd35df7d30bfe0266592342c54f8820bfa665883ead42ac488b722522d6bf",
+      "fields_sha256": "084922a495929d2c0289cf899fc1274534be5da88e6516c6cc57bebd3bdb9259",
+      "rows": [
+        [
+          "2192",
+          -12,
+          84,
+          246
+        ],
+        [
+          "2194",
+          -11,
+          49,
+          211
+        ],
+        [
+          "2195",
+          8,
+          21,
+          182
+        ],
+        [
+          "2196",
+          -3,
+          0,
+          161
+        ],
+        [
+          "2197",
+          -13,
+          -1,
+          161
+        ],
+        [
+          "2198",
+          -13,
+          33,
+          194
+        ]
+      ],
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141030SRS.txt",
+      "viewer_copy_sha256": "d9fb84dae6ee1e8bfd73ad86f578b3b2bdf43f2c552eff36f22f65b094de1ec9"
+    }
+  ]
+}
