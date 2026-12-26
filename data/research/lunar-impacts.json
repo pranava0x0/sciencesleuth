@@ -1,0 +1,675 @@
+{
+  "checked": "2026-12-26",
+  "sources": {
+    "handbook": {
+      "title": "Apollo Scientific Experiments Data Handbook, August 1974, JSC-09166, NASA TM X-58131",
+      "rights": "https://ntrs.nasa.gov/citations/19760007062",
+      "file_length": 41808956,
+      "access": "Visual readings of the page images via HTTP 206 ranges. Byte spans below are inclusive, zero-based, from the successful two-page read. No full-PDF hash.",
+      "pages": [
+        {
+          "url": "https://ntrs.nasa.gov/api/citations/19760007062/downloads/19760007062.pdf#page=100",
+          "printed": "4-19",
+          "table": "4-I",
+          "page_object": 687
+        },
+        {
+          "url": "https://ntrs.nasa.gov/api/citations/19760007062/downloads/19760007062.pdf#page=103",
+          "printed": "4-22",
+          "table": "4-III",
+          "page_object": 708
+        }
+      ],
+      "ranges_sha256": [
+        [
+          0,
+          65535,
+          "d53dc26c77a0f5add74837d8185717d8b3161a58eb86d2fbdbd03da7955e8866"
+        ],
+        [
+          3211264,
+          3276799,
+          "b17b1b2c62a997d4f0b09a33c12eb8764f95105bb68915031f5b26e2ed1bf84f"
+        ],
+        [
+          3276800,
+          3342335,
+          "00def8d919f68251036ef3091623517acce79ac9887071e3f220b0eb0420af44"
+        ],
+        [
+          41615360,
+          41680895,
+          "b481c67eb1a8fbf22d78f39b56d092e79e76985dfc64dd5f9e8b91b14b763d57"
+        ],
+        [
+          41680896,
+          41746431,
+          "b2fbf56e9305ab0f475b7c9b75286c200ca1582c10f19c35e5650e304320cfe7"
+        ],
+        [
+          41746432,
+          41808955,
+          "dcbc70813d8974a8066b01b044d953e587ff7b90e3c9bbe159185b8c067e30c2"
+        ]
+      ]
+    },
+    "camera": {
+      "url": "https://lroc.im-ldi.com/data/support/downloads/2016_LROC_Coordinates_of_Human_Features.pdf#page=2",
+      "credit": "LROC Science Operations Team, Arizona State University, 28 July 2016. Five SIVB impact sites, latitude and east longitude.",
+      "bytes": 84848,
+      "sha256": "e6aa32a5baedb59864cf141026d2a7966ae1ce60ad0723ab3586fbe671d04827"
+    },
+    "nasa_catalog": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_impact.html",
+      "bytes": 6247,
+      "sha256": "b06ce8ebe8ccbf7df5e3848ed127497339b2618ee96fee4b63eda081d2439556",
+      "note": "Earth-received UT. Apollo 16 SIVB time estimated. Camera and catalog SIVB coordinates share a source."
+    },
+    "local_sha256": {
+      "stations.txt": "b8a5dd4b5b794992e7a797a216a02a3f94872b3a1ccfe3aeacc6b3c57108f688",
+      "impacts.txt": "472a45ef5c1c549e79b2c78d152c1ce136c1cbb78a0b789084a5926617892862",
+      "lpi-doc.txt": "a6e52d8d60d467350762d5568ebfecc96e3d4c4541e9790e6b920a9b495bce8c",
+      "lpi-alsep.txt": "4d28eef7b810f24636dd1b1ef38590f5b2d25ff921c8aa2697bd66d258b90184",
+      "journal.txt": "003ad118f2cace6979747ff75b3730f5a2ff11c33bbdf05f29d05bb056a62661",
+      "protocol.md": "8c069a23c97068a0ec093110faddeb2dc1036216af0ba131fbea7cfd9f4e4367",
+      "followup.md": "83916ed8c71b77a23736516eb943ce5f21a5c1c2f09cb80aa017dbed93f6328e",
+      "check.py": "363c0f85c9019b8d32e98de6f4a30c0ee4d126f5e8e07be7fc80358328471651",
+      "links.csv": "2d10b175763a0d695077981ae3aca1aac256383f1895a9523a7d5afcb172a48f",
+      "cells.csv": "6ea170b49bbc2d2fa23c62643dd26f492850dd9fefffbb2b5331195af72bc888",
+      "diagnostics.csv": "6ac16783a97029bfb21f6f50d6f3493b9683b4fa696da974965b33bef17b1539"
+    }
+  },
+  "format": "Degrees [latitude north positive, longitude east positive]. Observations in station order [12,14,15,16], [km, initial degrees clockwise from north] or null. All 18 pairs agree between retained NASA-indexed text and scan. Printed day 110 position is an extrapolation with ±0.33 degrees per axis. Indexed fields record one text extraction only.",
+  "stations": {
+    "12": [
+      -3.04,
+      -23.42
+    ],
+    "14": [
+      -3.65,
+      -17.48
+    ],
+    "15": [
+      26.08,
+      3.66
+    ],
+    "16": [
+      -8.97,
+      15.51
+    ]
+  },
+  "station_deployment_day": {"12": "1969-323", "14": "1971-036", "15": "1971-212", "16": "1972-112"},
+  "events": [
+    {
+      "day": "1969-324",
+      "indexed_label": "Apollo 12 LM",
+      "indexed_time": "22:17:17.7",
+      "indexed": [
+        -3.94,
+        -21.21
+      ],
+      "observations": [
+        [
+          73,
+          112
+        ],
+        null,
+        null,
+        null
+      ],
+      "printed_label": "Apollo 12 LM",
+      "printed": [
+        -3.94,
+        -21.21
+      ]
+    },
+    {
+      "day": "1970-105",
+      "indexed_label": "Apollo 13 SIVB",
+      "indexed_time": "01:09:41.0",
+      "indexed": [
+        -2.75,
+        -27.86
+      ],
+      "observations": [
+        [
+          135,
+          274
+        ],
+        null,
+        null,
+        null
+      ],
+      "printed_label": "Apollo 13 SIVB",
+      "printed": [
+        -2.75,
+        -27.86
+      ]
+    },
+    {
+      "day": "1971-035",
+      "indexed_label": "Apollo 14 SIVB",
+      "indexed_time": "07:40:55.4",
+      "indexed": [
+        -8.09,
+        -26.02
+      ],
+      "observations": [
+        [
+          172,
+          207
+        ],
+        null,
+        null,
+        null
+      ],
+      "printed_label": "Apollo 14 SIVB",
+      "printed": [
+        -8.09,
+        -26.02
+      ]
+    },
+    {
+      "day": "1971-038",
+      "indexed_label": "Apollo 14 LM",
+      "indexed_time": "00:45:25.7",
+      "indexed": [
+        -3.14,
+        -19.67
+      ],
+      "observations": [
+        [
+          114,
+          96
+        ],
+        [
+          67,
+          276
+        ],
+        null,
+        null
+      ],
+      "printed_label": "Apollo 14 LM",
+      "printed": [
+        -3.42,
+        -19.67
+      ]
+    },
+    {
+      "day": "1971-210",
+      "indexed_label": "Apollo 15 LM",
+      "indexed_time": "20:54:12.9",
+      "indexed": [
+        -1.51,
+        -11.81
+      ],
+      "observations": [
+        [
+          355,
+          83
+        ],
+        [
+          184,
+          69
+        ],
+        null,
+        null
+      ],
+      "printed_label": "Apollo 15 SIVB",
+      "printed": [
+        -1.51,
+        -11.81
+      ]
+    },
+    {
+      "day": "1971-215",
+      "indexed_label": "Ranger 7",
+      "indexed_time": "03:03:37.0",
+      "indexed": [
+        26.36,
+        0.25
+      ],
+      "observations": [
+        [
+          1130,
+          36
+        ],
+        [
+          1048,
+          29
+        ],
+        [
+          93,
+          276
+        ],
+        null
+      ],
+      "printed_label": "Apollo 15 LM",
+      "printed": [
+        26.36,
+        0.25
+      ]
+    },
+    {
+      "day": "1972-110",
+      "indexed_label": "Apollo 16 LM",
+      "indexed_time": "21:02:29.0",
+      "indexed": [
+        2.24,
+        0.3
+      ],
+      "observations": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "printed_label": "Apollo 16 SIVB",
+      "printed": [
+        2.24,
+        -24.49
+      ]
+    },
+    {
+      "day": "1972-345",
+      "indexed_label": "Apollo 16 SIVB",
+      "indexed_time": "20:32:42.3",
+      "indexed": [
+        -2.29,
+        -23.33
+      ],
+      "observations": [
+        [
+          338,
+          96
+        ],
+        [
+          157,
+          96
+        ],
+        [
+          1032,
+          209
+        ],
+        [
+          850,
+          278
+        ]
+      ],
+      "printed_label": "Apollo 17 SIVB",
+      "printed": [
+        -4.21,
+        -12.31
+      ]
+    },
+    {
+      "day": "1972-350",
+      "indexed_label": "Apollo 17 SIVB",
+      "indexed_time": "06:50:20.8",
+      "indexed": [
+        19.96,
+        30.5
+      ],
+      "observations": [
+        [
+          1750,
+          64
+        ],
+        [
+          1598,
+          61
+        ],
+        [
+          770,
+          98
+        ],
+        [
+          985,
+          27
+        ]
+      ],
+      "printed_label": "Apollo 17 LM",
+      "printed": [
+        19.96,
+        30.5
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "label": "Apollo 12 LM",
+      "date": "1969-11-20",
+      "ut": "22:17:17.7",
+      "position": [
+        -3.94,
+        -21.2
+      ]
+    },
+    {
+      "label": "Apollo 13 SIVB",
+      "date": "1970-04-15",
+      "ut": "01:09:41.0",
+      "position": [
+        -2.555,
+        -27.8875
+      ]
+    },
+    {
+      "label": "Apollo 14 SIVB",
+      "date": "1971-02-04",
+      "ut": "07:40:55.4",
+      "position": [
+        -8.181,
+        -26.0305
+      ]
+    },
+    {
+      "label": "Apollo 14 LM",
+      "date": "1971-02-07",
+      "ut": "00:45:25.7",
+      "position": [
+        -3.42,
+        -19.67
+      ]
+    },
+    {
+      "label": "Apollo 15 SIVB",
+      "date": "1971-07-29",
+      "ut": "20:58:42.9",
+      "position": [
+        -1.2897,
+        -11.8245
+      ]
+    },
+    {
+      "label": "Apollo 15 LM",
+      "date": "1971-08-03",
+      "ut": "03:03:37.0",
+      "position": [
+        26.36,
+        0.25
+      ]
+    },
+    {
+      "label": "Apollo 16 SIVB",
+      "date": "1972-04-19",
+      "ut": "21:02:04",
+      "position": [
+        1.921,
+        -24.623
+      ]
+    },
+    {
+      "label": "Apollo 17 SIVB",
+      "date": "1972-12-10",
+      "ut": "20:32:42.3",
+      "position": [
+        -4.1681,
+        -12.3307
+      ]
+    },
+    {
+      "label": "Apollo 17 LM",
+      "date": "1972-12-15",
+      "ut": "06:50:20.8",
+      "position": [
+        19.97,
+        30.49
+      ]
+    }
+  ],
+  "camera_east": {
+    "Apollo 13 SIVB": [
+      -2.555,
+      332.1125
+    ],
+    "Apollo 14 SIVB": [
+      -8.181,
+      333.9695
+    ],
+    "Apollo 15 SIVB": [
+      -1.2897,
+      348.1755
+    ],
+    "Apollo 16 SIVB": [
+      1.921,
+      335.377
+    ],
+    "Apollo 17 SIVB": [
+      -4.1681,
+      347.6693
+    ]
+  },
+  "alternate_index": {
+    "day345": [
+      [
+        -8.21,
+        -22.31
+      ],
+      [
+        -1.29,
+        -23.33
+      ]
+    ],
+    "day350_station12": [
+      1730,
+      64
+    ]
+  },
+  "results": {
+    "groups": {
+      "indexed": {
+        "12 14": {
+          "n": 13,
+          "nearest_same": 11,
+          "flag": 4,
+          "flag_1735": 4,
+          "flag_1738": 4,
+          "rotated_flag": 13
+        },
+        "15 16": {
+          "n": 5,
+          "nearest_same": 3,
+          "flag": 2,
+          "flag_1735": 2,
+          "flag_1738": 2,
+          "rotated_flag": 5
+        }
+      },
+      "printed": {
+        "12 14": {
+          "n": 13,
+          "nearest_same": 13,
+          "flag": 0,
+          "flag_1735": 0,
+          "flag_1738": 0,
+          "rotated_flag": 13
+        },
+        "15 16": {
+          "n": 5,
+          "nearest_same": 5,
+          "flag": 0,
+          "flag_1735": 0,
+          "flag_1738": 0,
+          "rotated_flag": 5
+        }
+      }
+    },
+    "links": {
+      "1969-324": {
+        "N": 1,
+        "lat": -3.939283,
+        "lon": -21.182715,
+        "spread_max_pair_km": null,
+        "nearest": "Apollo 12 LM",
+        "km": 0.523364,
+        "runner": "Apollo 14 LM",
+        "second_km": 48.408447,
+        "dated": "Apollo 12 LM",
+        "date_match": true,
+        "rotated": "Apollo 13 SIVB",
+        "rotated_km": 207.274662,
+        "rotated_match": false
+      },
+      "1970-105": {
+        "N": 1,
+        "lat": -2.72062,
+        "lon": -27.866169,
+        "spread_max_pair_km": null,
+        "nearest": "Apollo 13 SIVB",
+        "km": 5.063545,
+        "runner": "Apollo 16 SIVB",
+        "second_km": 171.686188,
+        "dated": "Apollo 13 SIVB",
+        "date_match": true,
+        "rotated": "Apollo 14 SIVB",
+        "rotated_km": 174.596226,
+        "rotated_match": false
+      },
+      "1971-035": {
+        "N": 1,
+        "lat": -8.089154,
+        "lon": -26.017646,
+        "spread_max_pair_km": null,
+        "nearest": "Apollo 14 SIVB",
+        "km": 2.811679,
+        "runner": "Apollo 13 SIVB",
+        "second_km": 177.048816,
+        "dated": "Apollo 14 SIVB",
+        "date_match": true,
+        "rotated": "Apollo 14 LM",
+        "rotated_km": 238.121059,
+        "rotated_match": false
+      },
+      "1971-038": {
+        "N": 2,
+        "lat": -3.421313,
+        "lon": -19.677882,
+        "spread_max_pair_km": 0.362973,
+        "nearest": "Apollo 14 LM",
+        "km": 0.241875,
+        "runner": "Apollo 12 LM",
+        "second_km": 48.671723,
+        "dated": "Apollo 14 LM",
+        "date_match": true,
+        "rotated": "Apollo 15 SIVB",
+        "rotated_km": 246.549341,
+        "rotated_match": false
+      },
+      "1971-210": {
+        "N": 2,
+        "lat": -1.510941,
+        "lon": -11.805789,
+        "spread_max_pair_km": 3.065686,
+        "nearest": "Apollo 15 SIVB",
+        "km": 6.732711,
+        "runner": "Apollo 17 SIVB",
+        "second_km": 82.12702,
+        "dated": "Apollo 15 SIVB",
+        "date_match": true,
+        "rotated": "Apollo 15 LM",
+        "rotated_km": 915.858898,
+        "rotated_match": false
+      },
+      "1971-215": {
+        "N": 3,
+        "lat": 26.395906,
+        "lon": 0.220682,
+        "spread_max_pair_km": 12.725067,
+        "nearest": "Apollo 15 LM",
+        "km": 1.349,
+        "runner": "Apollo 17 LM",
+        "second_km": 863.769074,
+        "dated": "Apollo 15 LM",
+        "date_match": true,
+        "rotated": "Apollo 17 SIVB",
+        "rotated_km": 997.345565,
+        "rotated_match": false
+      },
+      "1972-345": {
+        "N": 4,
+        "lat": -4.206226,
+        "lon": -12.264571,
+        "spread_max_pair_km": 7.617565,
+        "nearest": "Apollo 17 SIVB",
+        "km": 2.310011,
+        "runner": "Apollo 15 SIVB",
+        "second_km": 89.437419,
+        "dated": "Apollo 17 SIVB",
+        "date_match": true,
+        "rotated": "Apollo 17 LM",
+        "rotated_km": 1469.315284,
+        "rotated_match": false
+      },
+      "1972-350": {
+        "N": 4,
+        "lat": 20.070612,
+        "lon": 30.500769,
+        "spread_max_pair_km": 10.483549,
+        "nearest": "Apollo 17 LM",
+        "km": 3.066273,
+        "runner": "Apollo 15 LM",
+        "second_km": 862.168845,
+        "dated": "Apollo 17 LM",
+        "date_match": true,
+        "rotated": "Apollo 12 LM",
+        "rotated_km": 1702.335148,
+        "rotated_match": false
+      }
+    },
+    "median_km": 2.560845,
+    "unscored": [
+      "1972-110"
+    ],
+    "pairs": {
+      "12 14": {
+        "N": 2,
+        "lat": -4.158367,
+        "lon": -12.311549,
+        "spread_max_pair_km": 1.105448,
+        "nearest": "Apollo 17 SIVB",
+        "km": 0.650048,
+        "runner": "Apollo 15 SIVB",
+        "second_km": 88.229393
+      },
+      "15 16": {
+        "N": 2,
+        "lat": -4.254081,
+        "lon": -12.217587,
+        "spread_max_pair_km": 6.669201,
+        "nearest": "Apollo 17 SIVB",
+        "km": 4.301035,
+        "runner": "Apollo 15 SIVB",
+        "second_km": 90.67482
+      }
+    },
+    "day345_offsets": {
+      "indexed": 337.824322,
+      "printed": 1.4164
+    },
+    "alternate_misses": [
+      [
+        325.794544,
+        325.075566,
+        328.678954,
+        325.265972
+      ],
+      [
+        344.886816,
+        344.817203,
+        351.409722,
+        345.251253
+      ]
+    ],
+    "alternate_day350": {
+      "N": 4,
+      "lat": 20.021615,
+      "lon": 30.333175,
+      "spread_max_pair_km": 21.624705,
+      "nearest": "Apollo 17 LM",
+      "km": 4.734936,
+      "runner": "Apollo 15 LM",
+      "second_km": 858.118211
+    }
+  }
+}
