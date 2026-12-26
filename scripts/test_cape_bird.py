@@ -30,6 +30,8 @@ class Bird(unittest.TestCase):
     def test_printed_rows(self):
         self.assertEqual(self.d['points'],dict(head56=[76,9,168,20],head89=[76,8,168,20],
              headNZ=[76,8,168,20],headUS=[76,8,168,20],cape56=[77,8,165,35],
+             beaufort56=[76,55,167,5],franklin56=[76,7,168,20],
+             cape81=[77,10,166,41],mount81=[77,17,166,43],
              mount56=[77,15,166,45],cape89=[77,10,166,41],mount89=[77,17,166,43],
              capeNZ=[77,10,166,41],capeUS=[77,10,166,41]))
         self.assertIn('printed page 61',self.page)
@@ -46,6 +48,57 @@ class Bird(unittest.TestCase):
         self.assertFalse(c.decision(10.01,135,0)['target'])
         self.assertFalse(c.decision(5.99,135,0)['target'])
         self.assertEqual(self.result['original'],dict(target=False,control=False))
+
+    def test_1981_scan_and_chronology(self):
+        source = self.d['sources']['1981']
+        title,entry = source['title_image'],source['entries_image']
+        self.assertEqual((entry['printed_page'],entry['column'],entry['entries']),
+                         (76,'right',['Bird, Cape','Bird, Mount']))
+        self.assertEqual((title['bytes'],entry['bytes']),(332703,1077462))
+        self.assertIn('NSF 81-5',source['title'])
+        for image,leaf in [(title,0),(entry,154)]:
+            self.assertTrue(image['url'].endswith(f'/page/n{leaf}.jpg'))
+            self.assertRegex(image['sha256'],r'^[0-9a-f]{64}$')
+        for text in (self.page,c.FILE.with_suffix('.md').read_text()):
+            for value in (title['url'],entry['url'],'printed page 76','by April 1981'):
+                self.assertIn(value,text)
+        self.assertEqual(self.result['arcs']['cape81_mount81'],self.result['arcs']['cape89_mount89'])
+        altered = copy.deepcopy(self.d)
+        altered['points']['cape81'][3] += 1
+        with self.assertRaises(ValueError):
+            c.calculate(altered)
+
+    def test_island_geometry_and_sources(self):
+        later = self.result['exploratory_islands_1956']
+        source = self.d['sources']['1956']['island_followup']
+        self.assertIn('Indexed',source['access'])
+        self.assertEqual(source['franklin56']['about_length_nmi'],12)
+        for name,pdf,folio,dist,direction,minutes in [
+                ('beaufort56',66,56,10,'NNE',13),('franklin56',143,133,60,'N',61)]:
+            row = later[name]
+            ref = source[name]
+            self.assertEqual((ref['pdf_page'],ref['printed_page'],ref['about_nmi_from_cape'],
+                              ref['direction']),(pdf,folio,dist,direction))
+            lower = 6371.0088*math.radians(minutes/60)/1.852
+            self.assertEqual(row['min_nmi_fixed_latitudes'],round(lower,2))
+            self.assertGreater(lower,dist)
+            self.assertGreater(row['cape56']['nmi'],row['hypothesis']['nmi'])
+            self.assertGreater(row['hypothesis']['nmi'],lower)
+            self.assertTrue(self.d['locators'][name].endswith(f'#page={pdf}'))
+            for label,lon in [('cape56',165),('hypothesis',166)]:
+                d,az = vector((-77-8/60,lon+35/60),self.points[name])
+                self.assertEqual(row[label],dict(nmi=round(d/1.852,2),bearing=round(az,2)))
+                for text in (self.page,c.FILE.with_suffix('.md').read_text()):
+                    for value in (self.d['locators'][name],f'{d/1.852:.2f} nmi',f'{az:.2f}°','HTTP 403'):
+                        self.assertIn(value,text)
+
+    def test_islands_cannot_change_original_results(self):
+        altered = copy.deepcopy(self.d)
+        altered['points']['franklin56'] = altered['points']['head56']
+        result = c.calculate(altered)
+        key = 'exploratory_islands_1956'
+        self.assertNotEqual(result.pop(key),self.result[key])
+        self.assertEqual(result,{k:v for k,v in self.result.items() if k!=key})
 
     def test_independent_arcs(self):
         self.points['hypothesis'] = c.point([77,8,166,35])

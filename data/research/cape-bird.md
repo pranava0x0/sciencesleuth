@@ -25,11 +25,12 @@ The [New Zealand Geographic Board’s March 6, 2026 notice](https://www.linz.gov
 
 Using the same 1956 origin and spherical calculation gives **3.6114 km southeast at 155.26°**. This meets the direction rule and misses the 6 km lower distance bound. It is an exploratory comparison, separate from the original SCAR result. It does not date any change to the SCAR record or identify the baseline map used in the Franklin Island replot.
 
-## Reading the two editions
+## Reading the editions
 
-An earlier review could retrieve indexed text but could not inspect the page images. Subsequent inspection of both official scans resolves the digit and the folio. The PDF hashes and byte counts in the receipt come from the earlier full-source verification. This pass checked the two retained page render hashes, read those images and used selective page reads for additional context. The image hashes refer to those particular renderings. No original binary or render is bundled.
+An earlier review could retrieve indexed text but could not inspect the page images. Subsequent inspection of both official scans resolves the digit and the folio. The PDF hashes and byte counts in the receipt come from the earlier full-source verification. The original review checked the two retained page render hashes, read those images and used selective page reads for additional context. The image hashes refer to those particular renderings. No original binary or render is bundled.
 
 - [January 1956 revised Gazetteer 14, PDF page 71, printed page 61](https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=71). The left column prints 165°35′ E for Cape Bird and 166°45′ E for Mount Bird immediately below. The digit is on the printed page. No row shift or recognition discrepancy explains it. The [introductory unit convention](https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=18) uses nautical miles. The [front corrections on PDF pages 5–7](https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=5) do not list either entry.
+- **In print by April 1981.** The [title page](https://archive.org/download/GeographicNamesOfTheAntarctic/page/n0.jpg) identifies Fred G. Alberts, *Geographic Names of the Antarctic*, April 1981, NSF 81-5. The [library record](https://catalog.freelibrary.org/Record/387895) corroborates the edition. On [printed page 76](https://archive.org/download/GeographicNamesOfTheAntarctic/page/n154.jpg), right column, Bird, Cape reads 77°10′ S, 166°41′ E and Bird, Mount immediately below reads 77°17′ S, 166°43′ E. These give 7.02 nautical miles. We located the page with searchable text and read both lines visually. The [Internet Archive viewer](https://archive.org/details/GeographicNamesOfTheAntarctic/page/n154/mode/1up) numbers this leaf n154. The title page credits the University of Minnesota Libraries scan to October 2008. The receipt hashes the two JPEG responses, which the archive may regenerate. This establishes neither first appearance nor a survey date.
 - [1989 fourth edition, PDF page 26, printed page 12](https://pubs.usgs.gov/msb/7000091/report.pdf#page=26). The two adjacent rows give 166°41′ E and 166°43′ E. Their separation is 7.02 nautical miles. The cape and mountain name points differ between editions by 27.45 and 3.80 km respectively.
 - The [1956 publication history](https://pubs.usgs.gov/publication/70039165) identifies Special Publication 86, May 1947, and the 1949 and 1951 supplements. We could not confirm the entry in those earlier texts. No first appearance or correction date is inferred.
 
@@ -40,6 +41,19 @@ On the original 6,371.0088 km sphere, we used the haversine and initial bearing 
 If both axes at each end were rounded to the nearest minute, a path along each printed parallel and then its meridian bounds the position error by the half-minute arc length times one plus the cosine of latitude. The triangle inequality then limits the change in separation to 2.265 km, leaving at least 15.8 nautical miles. This addresses rounding alone. It assumes nothing about the quality of the original fixes.
 
 Changing only 165° to 166° reduces the computed distance to 7.35 nautical miles at 162.51°. That invented comparison still misses the original control at 4.46 km. Neither the test nor the following chart check demonstrates a typo.
+
+## Two additional descriptions in the 1956 book
+
+Follow-up on base c7d68a8. Both island entries refer to Cape Bird. We compared their approximate name points with the printed cape and the same hypothetical one-degree change. We used indexed USGS text only for these two entries. A fresh direct request for the 1956 PDF returned HTTP 403. The earlier visual checks of the Bird entries stand separately.
+
+| Island and approximate point | Description from Cape Bird | Printed 165°35′ E | Hypothetical 166°35′ E |
+| --- | --- | --- | --- |
+| [Beaufort, printed page 56, PDF 66](https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=66) · 76°55′ S, 167°05′ E | About 10 nautical miles north-northeast | 24.04 nmi at 57.98° | 14.65 nmi at 27.63° |
+| [Franklin, printed page 133, PDF 143](https://pubs.usgs.gov/fedgov/70039165/report.pdf#page=143) · 76°07′ S, 168°20′ E | About 60 nautical miles north | 71.99 nmi at 33.38° | 65.70 nmi at 22.56° |
+
+Both initial bearings move closer to the stated directions (22.5° and 0°). Both distances remain longer. Keeping the listed latitudes, the smallest possible separation is the meridian arc, radius times absolute latitude difference in radians. The 13′ and 61′ gaps alone give 13.01 and 61.04 nautical miles. No longitude change can exactly reproduce either nominal distance at these points.
+
+These descriptions are approximate. Franklin’s entry describes an island about 12 nautical miles long north to south. Its 80-mile reference concerns Victoria Land. We used the island point here and retained Bernacchi Head for the original test. The text does not fix survey endpoints. This is an exploratory check within one book, with possible shared sources. It cannot establish a typo, island movement or a unique replacement position.
 
 ## A later shoreline as a separate check
 
@@ -53,7 +67,7 @@ We applied [McMurdo Sound Lambert Conformal 2000](https://www.linz.govt.nz/guida
 | --- | ---: | ---: |
 | Printed 1956 | 27.13–28.29 | 26.00–29.47 |
 | Hypothetical 166° | 3.59–4.98 | 2.23–6.38 |
-| Printed 1989 | 0–1.11 | 0–2.53 |
+| Printed 1981 and 1989 | 0–1.11 | 0–2.53 |
 
 These are geometric ranges, not statistical intervals. A zero minimum means the projected point lies inside the square. The comparison cannot identify the working chart behind the 1956 entry, the feature definition used by an earlier compiler or physical movement.
 
