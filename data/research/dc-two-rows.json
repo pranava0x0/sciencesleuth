@@ -1,0 +1,408 @@
+{
+  "comparisons": {
+    "full": {
+      "agency_match": 1,
+      "both_labels": 1,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 7,
+      "missing": 6,
+      "pairs": 188,
+      "prior_screen": 1,
+      "repeated": 175,
+      "same_contract": 42,
+      "shared_reference": 7,
+      "supplier_match": 171,
+      "supplier_other_orders": 151,
+      "within45": 64
+    },
+    "full_outside_both": {
+      "agency_match": 1,
+      "both_labels": 1,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 6,
+      "missing": 5,
+      "pairs": 186,
+      "prior_screen": 0,
+      "repeated": 175,
+      "same_contract": 41,
+      "shared_reference": 7,
+      "supplier_match": 169,
+      "supplier_other_orders": 149,
+      "within45": 63
+    },
+    "full_without_prior": {
+      "agency_match": 1,
+      "both_labels": 1,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 6,
+      "missing": 5,
+      "pairs": 186,
+      "prior_screen": 0,
+      "repeated": 175,
+      "same_contract": 41,
+      "shared_reference": 7,
+      "supplier_match": 169,
+      "supplier_other_orders": 149,
+      "within45": 63
+    },
+    "half": {
+      "agency_match": 0,
+      "both_labels": 0,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 798,
+      "pairs": 799,
+      "prior_screen": 6,
+      "repeated": 1,
+      "same_contract": 114,
+      "shared_reference": 69,
+      "supplier_match": 677,
+      "supplier_other_orders": 690,
+      "within45": 194
+    },
+    "half_outside_both": {
+      "agency_match": 0,
+      "both_labels": 0,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 792,
+      "pairs": 793,
+      "prior_screen": 0,
+      "repeated": 1,
+      "same_contract": 113,
+      "shared_reference": 68,
+      "supplier_match": 671,
+      "supplier_other_orders": 685,
+      "within45": 193
+    },
+    "half_without_prior": {
+      "agency_match": 0,
+      "both_labels": 0,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 798,
+      "pairs": 799,
+      "prior_screen": 6,
+      "repeated": 1,
+      "same_contract": 114,
+      "shared_reference": 69,
+      "supplier_match": 677,
+      "supplier_other_orders": 690,
+      "within45": 194
+    },
+    "other": {
+      "agency_match": 1,
+      "both_labels": 0,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 54,
+      "missing": 1,
+      "pairs": 76,
+      "prior_screen": 1,
+      "repeated": 21,
+      "same_contract": 33,
+      "shared_reference": 7,
+      "supplier_match": 59,
+      "supplier_other_orders": 63,
+      "within45": 52
+    },
+    "other_outside_both": {
+      "agency_match": 1,
+      "both_labels": 0,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 53,
+      "missing": 1,
+      "pairs": 75,
+      "prior_screen": 0,
+      "repeated": 21,
+      "same_contract": 32,
+      "shared_reference": 7,
+      "supplier_match": 58,
+      "supplier_other_orders": 62,
+      "within45": 52
+    },
+    "other_without_prior": {
+      "agency_match": 1,
+      "both_labels": 0,
+      "clean_labels_distinct_unshared": 0,
+      "distinct": 54,
+      "missing": 1,
+      "pairs": 76,
+      "prior_screen": 1,
+      "repeated": 21,
+      "same_contract": 33,
+      "shared_reference": 7,
+      "supplier_match": 59,
+      "supplier_other_orders": 63,
+      "within45": 52
+    }
+  },
+  "diagnostics": {
+    "full": {
+      "agency": {
+        "excluding_all_largest": {
+          "distinct": 5,
+          "missing": 4,
+          "n": 149,
+          "repeated": 140
+        },
+        "groups": 46,
+        "largest": 39
+      },
+      "both_checks": {
+        "distinct": 5,
+        "missing": 5,
+        "n": 14,
+        "repeated": 4
+      },
+      "both_checks_linked": {
+        "distinct": 2,
+        "missing": 3,
+        "n": 6,
+        "repeated": 1
+      },
+      "chronology": {
+        "consistent": {
+          "distinct": 6,
+          "missing": 6,
+          "n": 180,
+          "repeated": 168
+        },
+        "early": {
+          "distinct": 1,
+          "missing": 0,
+          "n": 8,
+          "repeated": 7
+        },
+        "unknown": {
+          "distinct": 0,
+          "missing": 0,
+          "n": 0,
+          "repeated": 0
+        }
+      },
+      "contract": {
+        "excluding_all_largest": {
+          "distinct": 0,
+          "missing": 0,
+          "n": 0,
+          "repeated": 0
+        },
+        "groups": 42,
+        "largest": 1
+      },
+      "date_pair": {
+        "excluding_all_largest": {
+          "distinct": 7,
+          "missing": 6,
+          "n": 184,
+          "repeated": 171
+        },
+        "groups": 186,
+        "largest": 2
+      },
+      "label_agreement": 149,
+      "linked_unshared_with_digit_no_other_order": {
+        "distinct": 3,
+        "missing": 0,
+        "n": 137,
+        "repeated": 134
+      },
+      "linked_unshared_without_matching_contract": {
+        "distinct": 3,
+        "missing": 3,
+        "n": 105,
+        "repeated": 99
+      },
+      "one_per_supplier": {
+        "distinct": 3,
+        "missing": 2,
+        "n": 130,
+        "repeated": 125
+      },
+      "outside_both_unshared_linked": {
+        "distinct": 3,
+        "missing": 3,
+        "n": 140,
+        "repeated": 134
+      },
+      "response": {
+        "different": {
+          "distinct": 6,
+          "missing": 5,
+          "n": 15,
+          "repeated": 4
+        },
+        "same": {
+          "distinct": 1,
+          "missing": 1,
+          "n": 173,
+          "repeated": 171
+        },
+        "unknown": {
+          "distinct": 0,
+          "missing": 0,
+          "n": 0,
+          "repeated": 0
+        }
+      },
+      "supplier": {
+        "excluding_all_largest": {
+          "distinct": 7,
+          "missing": 5,
+          "n": 179,
+          "repeated": 167
+        },
+        "groups": 172,
+        "largest": 3
+      }
+    },
+    "half": {
+      "agency": {
+        "excluding_all_largest": {
+          "distinct": 433,
+          "missing": 0,
+          "n": 434,
+          "repeated": 1
+        },
+        "groups": 45,
+        "largest": 365
+      },
+      "both_checks": {
+        "distinct": 735,
+        "missing": 0,
+        "n": 735,
+        "repeated": 0
+      },
+      "both_checks_linked": {
+        "distinct": 554,
+        "missing": 0,
+        "n": 554,
+        "repeated": 0
+      },
+      "chronology": {
+        "consistent": {
+          "distinct": 741,
+          "missing": 0,
+          "n": 742,
+          "repeated": 1
+        },
+        "early": {
+          "distinct": 57,
+          "missing": 0,
+          "n": 57,
+          "repeated": 0
+        },
+        "unknown": {
+          "distinct": 0,
+          "missing": 0,
+          "n": 0,
+          "repeated": 0
+        }
+      },
+      "contract": {
+        "excluding_all_largest": {
+          "distinct": 108,
+          "missing": 0,
+          "n": 108,
+          "repeated": 0
+        },
+        "groups": 105,
+        "largest": 3
+      },
+      "date_pair": {
+        "excluding_all_largest": {
+          "distinct": 792,
+          "missing": 0,
+          "n": 793,
+          "repeated": 1
+        },
+        "groups": 699,
+        "largest": 6
+      },
+      "label_agreement": 658,
+      "linked_unshared_with_digit_no_other_order": {
+        "distinct": 598,
+        "missing": 0,
+        "n": 599,
+        "repeated": 1
+      },
+      "linked_unshared_without_matching_contract": {
+        "distinct": 509,
+        "missing": 0,
+        "n": 510,
+        "repeated": 1
+      },
+      "one_per_supplier": {
+        "distinct": 397,
+        "missing": 0,
+        "n": 398,
+        "repeated": 1
+      },
+      "outside_both_unshared_linked": {
+        "distinct": 598,
+        "missing": 0,
+        "n": 599,
+        "repeated": 1
+      },
+      "response": {
+        "different": {
+          "distinct": 792,
+          "missing": 0,
+          "n": 792,
+          "repeated": 0
+        },
+        "same": {
+          "distinct": 6,
+          "missing": 0,
+          "n": 7,
+          "repeated": 1
+        },
+        "unknown": {
+          "distinct": 0,
+          "missing": 0,
+          "n": 0,
+          "repeated": 0
+        }
+      },
+      "supplier": {
+        "excluding_all_largest": {
+          "distinct": 774,
+          "missing": 0,
+          "n": 775,
+          "repeated": 1
+        },
+        "groups": 505,
+        "largest": 6
+      }
+    }
+  },
+  "exclusive_outcomes": {
+    "ambiguous_order": 47,
+    "full": 188,
+    "half": 799,
+    "mixed_or_blank_vendorName": 347,
+    "nonpositive": 13,
+    "order_absent": 2407,
+    "other": 76,
+    "payment_total_differs": 391,
+    "same_date": 3208,
+    "subcent_order": 1,
+    "unequal": 11271
+  },
+  "order_keys": 167243,
+  "order_sha256": [
+    "6596e5bc9bf0690e64ccef2bba148ae7ea139ec1708fb864b5747f84e4ceae0e",
+    "dea2e47c7e47361c148a5a5cf9e071edcd23be6563a7081c328a62d1dbc3f6fc",
+    "330d1c79c3351ca9e423da7305a26db6c7311ed0ef9232046df57aec1648ac1a",
+    "e29b09013322c0d7057fcb7c6bd9d6a0ed8dbfe380dcd19afbf892c16aecffc7"
+  ],
+  "payment_sha256": "95a44c17bfe3f119cedc98a583af992fde9fbbce5fe7f0f360db1303c4a62090",
+  "protocol": "7ebb49ba01a3c981fa27ff2587dd2b2cef05ce6cccd9c4a06b1103fc454c2506",
+  "quality": {
+    "identical_pairs": 0,
+    "negative_voucher_rows": 1,
+    "two_row_negative": 0,
+    "versioned_payment_rows": 0
+  },
+  "rows": 889324,
+  "screen_groups": 417,
+  "screen_sha256": "b8fc726cf7276f7fb9e6983b8259c3451cb5845b915e2559ca3e40edfb39ba88",
+  "two_row_orders": 18748
+}

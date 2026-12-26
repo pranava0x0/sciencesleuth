@@ -1,0 +1,1533 @@
+{
+  "protocol": "7ebb49ba01a3c981fa27ff2587dd2b2cef05ce6cccd9c4a06b1103fc454c2506",
+  "credit": "Contains modified Copernicus Sentinel data (2023\u20132025)",
+  "epsg": 32721,
+  "bounds": [
+    361440,
+    3079520,
+    371680,
+    3089760
+  ],
+  "step_m": 20,
+  "thresholds": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "year": 2023,
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-59.661,-62.371,-59.660,-62.370&datetime=2023-01-01T00:00:00Z/2023-03-31T23:59:59Z&limit=100",
+      "search_sha256": "56e381ffe0ac4aeb76037d9017819ca4a6103f48ef7322eff3742261a7f63cf6",
+      "search_bytes": 1153459,
+      "matched": 54,
+      "continuation": {
+        "url": "https://earth-search.aws.element84.com/v1/search?datetime=2023-01-01T00%3A00%3A00Z%2F2023-03-31T23%3A59%3A59Z&collections=sentinel-2-l2a&bbox=-59.661%2C-62.371%2C-59.660%2C-62.370&limit=100&next=2023-01-03T13%3A19%3A57.740000Z%2CS2B_21EUL_20230103_0_L2A%2Csentinel-2-l2a",
+        "sha256": "632dabf1bf5cd482c214c1cda60f58ec8d9321d74c44e3f37021047769ecc2bb",
+        "bytes": 276,
+        "returned": 0
+      },
+      "scenes": [
+        {
+          "id": "S2B_21EUL_20230103_0_L2A",
+          "time": "2023-01-03T13:19:57.740000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230103_0_L2A/SCL.tif",
+            "header_sha256": "f48989dccc192a4abff18e076c5428811bc366218d21cb57adb12b1fbd8be1e6",
+            "offset": 455077,
+            "bytes": 9968,
+            "block_sha256": "d5bf2ae089d4d7af5d5e8e58dc35e4286736cb41497f9c750ef8cb3b3f9726f7"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230106_0_L2A",
+          "time": "2023-01-06T13:29:54.214000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230106_0_L2A/SCL.tif",
+            "header_sha256": "227986997f4be272ef427b1af3de98181b5ed5246321e5d07395e2b2cf69a7be",
+            "offset": 429710,
+            "bytes": 6889,
+            "block_sha256": "04c0c38dabd38eace1d160045fa813c471dbddbeac1b900cc82697f53db07408"
+          },
+          "cells": 1762,
+          "mask_sha256": "c8f1921d46155a5ae832c3479338c5cf114afff6cf89f353a0e08114ea79c210",
+          "packed": "eNrtnDFv00AUx325qIZSMEJCYihNxcxQhIQYoPZHycSIGJmIVaTCgFhZkMq3YGvNxsBHQGrYKwhCoi0kMaFNK4Kc6Hy/Ujfk/1saVfnnzu/evXt3fnYQ+LMcTDXnKtZj+12B+jmov8TktYew+T7Tzz+B5oPtmx9QvwfHr1mx/55pzJTrhRBCCCH+dTIohJg5BtuUu7KCEEIIIYQQQgjxH/GCyc0a1K8zffiZ6aMubL8D228zfSOD459qCgghJlCH+utQvwr1MMab91D/genPQ/0ivP6lHXb5G9/ZErvVQ3rb76ZM32f6PEcDaPKcLfJcnyB9C7Y/Se9SrxrnKdRPyL9ccrQJRaUtF313gm856C/sTfBtlwEYn+NGTvrMyzQuOWoD1ut6pf/Nk9s+NCrW4+0P1Fta71y1/pHfsB1/WvFbkUmXB+67uAD0ybHe3PRzmvTeUWJnPVbWi0/Toyp/a32af/dst+1zejHsrPm08W754EMaJOWu+/Dv/jBol9VHQ/3qcNKZl+XK9ZfSYP5gzWv75fVxeuiu1vPMYrAMH0wX45dOmDxFZSk2T6+RHwgH/Y9JrB7orwL9/YF+DmSire0sqCXuk7wojawl/ubf38wC458J2m8fE/J0UtTLm2OejrrsNHy9ftPdWAWzZ/Nx06Ql86MR878OivWm6TR7ev10zMxrOs2e/QfjrrRYP9rZMA7q48563zjoB0ve2qvA4Yt/h+shtRuBXS+VX4Yj/15YKRsuQ5hawEfxfofrESuVjlfuR9um6Kuhe25VmAZa99y+1i+O9879L7yL4L5tNYXbsJa7vtBU7mf7NpuULzi0X/jNyN1XCvUL0IHxw7inR/2sdajiB6FNCvUJ1MPbcnhfSI+s5ytePMJAcDLoxVCPn+Ze1hCeEkm1nkbbT5KS24kTvvxp15+pZIS+Q8TG8AdaMHtotZn+K20fXv8dxcPpx0Inoos/TsFnefBoCKz6TTFtNvjmS4o27zbP0AYk+tlBI9DYZStATCsWWMWIibdY6Ik2UPvh223UfrRbfvT+7DAtiq17jF5ygts2eHhgYb1XuAP1z2H/afCCenp2A2tKaLkh7j+1X1qxXojZpOqZBxc+HHmovlOxvupqNLrywLen4oOPGDpwAzpQBB2AlkMGOTVgdjtjBmh1mQFilj3lnRD5gG3jmyY0CN2C+kWop7f+Iqintw71llwhhBBCCCGEEEIIIYQQQgghhBBCCDHT/AKWuOEi"
+        },
+        {
+          "id": "S2B_21EUL_20230110_0_L2A",
+          "time": "2023-01-10T13:09:58.219000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230110_0_L2A/SCL.tif",
+            "header_sha256": "5cc9282c0dcbd2a9524f9944ad4d33ea869c39b2ff2561a01b673513e3f1f8b2",
+            "offset": 387825,
+            "bytes": 15778,
+            "block_sha256": "f2b7cf7c70200e2c533e75e2c7f56e41ab24eedd622bae668b3a480c75c7f687"
+          },
+          "cells": 369,
+          "mask_sha256": "30a7672ee1b774b9d5c9d120c3e9945ac4866326add53bde9aab5e12e5c2e226",
+          "packed": "eNrt3LFNw0AYhmHjRIkLRCgQooiEYYCIDiQQeJSMkQrdCHQ0zECBKBHyKIxASQExBTRQAW+c43Tv06T6fMnv39Y5PrsoelAVWoMS5kd95Zv1jL8L8+cwfwnzrzD/7CHQn40A8y08fbZs/AHMl7aA0jxyLQEytATItiWQFIcX33IitoojYSvFonvdJkly9ilJnj6luDbxP+NXcPxljTYwfrtboPzy8IXkr29naPz97v4JFaB7aOckf9YFtGbhpgvoB0y7wDrookX52SPr/wlcMULXNEhOsoqdRCd5dL3b8cdH89f8KZ5AMMPI+20v8v47oA00L6R/y4VLeastgSTlqLEEkiRJkiRJiuYI5hN/qryKnKf33hcwfxL5+0vfDALcQMvidDVi5mfUxNWR8+gNXSvpf3bDqrGFomriNg99vduYjh9sAUmSMkX/lqCPdFSJ5yVJkpSRxhJI+jW6mmAa+bLdJ7U/lZHzCbOHpJ/C7+IP6dcg2AaSJOVlknl+ZAtI+uodztcrow=="
+        },
+        {
+          "id": "S2B_21EUL_20230113_0_L2A",
+          "time": "2023-01-13T13:19:54.993000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230113_0_L2A/SCL.tif",
+            "header_sha256": "8d005de7e28decccc4544f03fa888c3f415b4d6ef1b1a0d5cd205723923bbd46",
+            "offset": 389083,
+            "bytes": 9620,
+            "block_sha256": "a69ba7e474a5d13c28b5a4a324bc179e4e6a0b6f6fcae316f8ab7ab3ce06fcb8"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230116_0_L2A",
+          "time": "2023-01-16T13:29:53.372000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230116_0_L2A/SCL.tif",
+            "header_sha256": "751cebe34963b36becbb8bc181a974d36b8566d2969aa8a2c4dc8f9bf5994c4c",
+            "offset": 864801,
+            "bytes": 19923,
+            "block_sha256": "49409a04c8eccd8e95d6732064b900d771b2a28effdc2aca0ad5812f91f64cf7"
+          },
+          "cells": 1,
+          "mask_sha256": "5a7491f9c1593027f5f3e79885e8e1dea7d2406b3030c8ca60b77e1a05bdd54d",
+          "packed": "eNrt0EERAAAMAiCj2D+lLXZ7QAQSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAl6oAgEsDTy8AIQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230120_0_L2A",
+          "time": "2023-01-20T13:09:59.703000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230120_0_L2A/SCL.tif",
+            "header_sha256": "595c1fc9d9e081b96bb4b2d33549df4f20cbfd61c981a062ff687ef35913215a",
+            "offset": 321026,
+            "bytes": 4545,
+            "block_sha256": "ea75d1992deed9fdbcb7cc7830bdb6c0d4befc1fd1da01c03e8a59c06fecf1b6"
+          },
+          "cells": 49,
+          "mask_sha256": "bce1cf71778796ecc55580cbb2c881b1fe94ca80e53d34a9895ff13c032a04a6",
+          "packed": "eNrt1LENgDAMRcFQRkKhzZiMwGiMklHoaX9hRbrrn+3KrQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHG84IO1X2N/FPbDxAwz7a/O+p/uf2vtH2J/F/SzuAQAAAAAAgJ8Pj/oEbQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230123_0_L2A",
+          "time": "2023-01-23T13:19:57.337000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230123_0_L2A/SCL.tif",
+            "header_sha256": "b71bc696f7309e15a16189ac551d89d0190b65a7a326958c38a5607c809eaf26",
+            "offset": 170470,
+            "bytes": 2867,
+            "block_sha256": "aa57a0d111acfe8de6f14fb80a6690e09e32aea5d6e56d975e546366418a1cc8"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230126_0_L2A",
+          "time": "2023-01-26T13:29:54.452000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230126_0_L2A/SCL.tif",
+            "header_sha256": "ae13fb6d559cddc6d2fd7c56e408e35a2a71bfb620ab98ba55bbf026882009ae",
+            "offset": 532714,
+            "bytes": 3866,
+            "block_sha256": "2a01d07c8ca65d4085688e95bc9a3ca5c6bb73a5f5f6299da1c40d4e41fdaf37"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230130_0_L2A",
+          "time": "2023-01-30T13:09:59.304000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/1/S2B_21EUL_20230130_0_L2A/SCL.tif",
+            "header_sha256": "44e20dbb2cce7c03ec763009f2eea5220184ac7b43053630b0c784f33ac7e45b",
+            "offset": 394402,
+            "bytes": 10262,
+            "block_sha256": "5c9751b32b4f88d5d904c5bbd33511e406592d12a25e7ec1619e11e397cd3b67"
+          },
+          "cells": 1,
+          "mask_sha256": "3f0d2f6534532d5e0ed4f2364d2367647863ca069e02a4cfac5030e902d8eb3f",
+          "packed": "eNrt0EERAAAMAiDtX9oKe+8gAgkAAAAAAAAAAAAAAAAAAAAAAAAAwGdVAAAAAAAAAAAAAADAyQCuggAC"
+        },
+        {
+          "id": "S2B_21EUL_20230202_0_L2A",
+          "time": "2023-02-02T13:19:56.060000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230202_0_L2A/SCL.tif",
+            "header_sha256": "a025593da70059305f1e7d689691186408fc972d0e09f49ac20372587b7734b7",
+            "offset": 270301,
+            "bytes": 1179,
+            "block_sha256": "441590a25d054340fd68cec7aa98c4a3a9e785cca6e8602ba0294a7646ee338d"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230205_0_L2A",
+          "time": "2023-02-05T13:29:54.142000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230205_0_L2A/SCL.tif",
+            "header_sha256": "103059f9b5e55743fc3325e7f6ea93186be1daf19210d7dcb906ba01359324ce",
+            "offset": 389944,
+            "bytes": 4019,
+            "block_sha256": "0b4bb9871b10cbc2266ea9f04893584495992f375c8dc3f5e40c86c87971db5f"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230209_0_L2A",
+          "time": "2023-02-09T13:10:00.378000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230209_0_L2A/SCL.tif",
+            "header_sha256": "81bedc543601d13fcbdd718401744a489b62b51641669ca508fa1ff4f443d3ab",
+            "offset": 462052,
+            "bytes": 13773,
+            "block_sha256": "05eeb4317cd2e82c614249c58ac47d65ec84346767742866fe3302b075b8c6ac"
+          },
+          "cells": 38,
+          "mask_sha256": "320815c7d3df5ab1821500d908639c1ab4e3c732d353f6481dc9402432542f7c",
+          "packed": "eNrt0zENwDAMRUF3KYeyCZRCCbRCKYcuGQviDx5ytz/JsuUqAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKDXaQUAbGJYAQAAWziesH/DAdK+7rBfzf0X9tcMLxj2NX0R9PkB+XcHpg=="
+        },
+        {
+          "id": "S2B_21EUL_20230212_0_L2A",
+          "time": "2023-02-12T13:19:57.839000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230212_0_L2A/SCL.tif",
+            "header_sha256": "e46ed601439e8c9c896a9be64f5e41f2eeffdc18e3421340c376d1e6e722f51f",
+            "offset": 783369,
+            "bytes": 9863,
+            "block_sha256": "b388191000c25553389f113520f56feec41ada276606a6362d0f8d1524234954"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230215_0_L2A",
+          "time": "2023-02-15T13:29:54.692000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230215_0_L2A/SCL.tif",
+            "header_sha256": "c1cd7fedc5c8aea8c8318b660f8bcd5ad369b6e58dc15703e2f66a4c446dd583",
+            "offset": 737752,
+            "bytes": 3434,
+            "block_sha256": "5815a3a2cb81a01b343460ca72ab48ac8795ba289f40baa016d28a9a3c7fc449"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230219_0_L2A",
+          "time": "2023-02-19T13:10:00.918000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230219_0_L2A/SCL.tif",
+            "header_sha256": "e854068bfad07b42fdec76416c3773ba0c5dbc118343a4c73779bb9a71b354ee",
+            "offset": 274671,
+            "bytes": 7915,
+            "block_sha256": "bbf855afe8c7a34699ba70546ebc17079548d07ee465d2e5edfa284fe06c2523"
+          },
+          "cells": 133,
+          "mask_sha256": "96b4f50d9e605ff47ca1ca496841bae031ad63b94ac389a2d8890be86ee73449",
+          "packed": "eNrt2sERwUAUBuBkGBzMUIICHJSQUpSgAAc620Ic6EAJDowz+8Qb8n0XufzZ5GXtWyNNAwAAAAAAAAAAAAAAAAAAAAAAAABvOihBpS45vwrml8njd6fgCfbB/DqY3yRPAPgvo2D+WNTwg0v5OL/HxprUqMSa1LTE1uhFiW2v2kuwfr4PAAAMTGwH3rS20AzLTAm+aKIEAAytHx+Sx8/+DxzTF/h/42Ck4ofifBe85u3zqFTlO4+dH+qV5qtZljp+NH9+fG6q8/eFvrZxdPdX+Npr7Dai+WcdEkx7PHebnH9FSc6f+87fAGs7Gjc="
+        },
+        {
+          "id": "S2B_21EUL_20230222_0_L2A",
+          "time": "2023-02-22T13:19:59.196000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230222_0_L2A/SCL.tif",
+            "header_sha256": "00cd89caa25c6d2c363ba8fc0fbe63adea3e5f6288a2602a75e4c8e050bfb9b0",
+            "offset": 772063,
+            "bytes": 15275,
+            "block_sha256": "bf3d1041722e87266c5eee9d326da0f3b3652b9f3f4aa0c1263b3f33f96b97f8"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230225_0_L2A",
+          "time": "2023-02-25T13:29:57.022000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/2/S2B_21EUL_20230225_0_L2A/SCL.tif",
+            "header_sha256": "ddbceb05a2bb182fb27586ebda12f3de0bb5fe39dae6b694092083024fd3b189",
+            "offset": 487760,
+            "bytes": 2498,
+            "block_sha256": "546a48ef365cb1b6bbd7ce7a6833cc3ff1b71b2aea0460b2792547f9bb765b30"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230301_0_L2A",
+          "time": "2023-03-01T13:10:02.712000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230301_0_L2A/SCL.tif",
+            "header_sha256": "ff10094cfd3c81fc9af758bc643dec88de72ad3af8e6e47febb19d54100dcbf8",
+            "offset": 56933,
+            "bytes": 1181,
+            "block_sha256": "9a11d3dba26fbe428bf215eb0c56574c200c5fd4f9f8d7e75416d3466779da39"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230304_0_L2A",
+          "time": "2023-03-04T13:20:01.376000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230304_0_L2A/SCL.tif",
+            "header_sha256": "0040cedfa6eba091c97f0e314e7d797e133557e350a5ad22f8a5293b2051e332",
+            "offset": 968347,
+            "bytes": 9201,
+            "block_sha256": "28d3472cd22019e564f78e4e58dfec3a327222582e63efa29b03726eed2b0e01"
+          },
+          "cells": 71,
+          "mask_sha256": "1a969770b8e7584152a6254f799e6137dc6a71edf77fe9dfed25319672dd8534",
+          "packed": "eNrt2LENg0AQRcFDTpCMHDtA0AIVuBZK2dJciktxD/xgA2byp5N2LzgYAwAAAAAAAAAAAAAAAAAAAAAAAAAAALiRubJ+D8/frAAAAADgipcRRB7V209fO+hURtArvf+/sD/Cfg37T9gvrlCrwwgAALils/kl/baCyNz8JbyFvwL2yvpn2E81/uT2CNY="
+        },
+        {
+          "id": "S2B_21EUL_20230307_0_L2A",
+          "time": "2023-03-07T13:29:59.890000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230307_0_L2A/SCL.tif",
+            "header_sha256": "85988158c6e327de73893f48c68e013243d38cb98a530dd8ed25e702709e3a39",
+            "offset": 492687,
+            "bytes": 2981,
+            "block_sha256": "86c54c280a3038bbe95a452b323c7075b46b8cc5c911ffa9e8a7a7923e5b2dfb"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230311_0_L2A",
+          "time": "2023-03-11T13:10:06.148000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230311_0_L2A/SCL.tif",
+            "header_sha256": "913a678470ac6057339d022fb5861d6b3f10951db3184de92414d03317cf64d1",
+            "offset": 403394,
+            "bytes": 10658,
+            "block_sha256": "f4049bef8950a4b5bb2ee18d7ebc99eec108aec420065b9c431ed3d3b66fd9ee"
+          },
+          "cells": 15,
+          "mask_sha256": "d33bb159d3c7af25237c967e09909e3b7d81c5aa2c383a47afa93ff868e1a661",
+          "packed": "eNrt18EJACAMBME8LMASUqql24KQl9xMCScssQoAGDkmSLZMEK1NIJ/IJ8gn8vmRbQIA+QRcn/L5qD2hzzvIp3wCAAAAAAAAAAAAAAAAAAAAAAAAAAAABLt12gKx"
+        },
+        {
+          "id": "S2B_21EUL_20230314_0_L2A",
+          "time": "2023-03-14T13:20:03.535000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230314_0_L2A/SCL.tif",
+            "header_sha256": "3881e1b6894ac98bf5515c2b33c8e3237a9940a35fdb0c9d6eecc56bb23518de",
+            "offset": 1251913,
+            "bytes": 17806,
+            "block_sha256": "c0489055fbb8592721c756a9c9b99df349f1d0d62381c2b9a76aba29db820dcf"
+          },
+          "cells": 279,
+          "mask_sha256": "50abe72099ff7061a1094381aa611b100833b7e8345e1aec78fcb8b562c14274",
+          "packed": "eNrt2jtuwkAUhWGbQXaKxFCOFIS8hJSUXkqWwAIoWEKW5KVkASlSpkiRigILlBkO6Nq+/9eBdGRrHtczYxcFAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNlbi/ko5l+O9AGWNAHmolRLmprvxPy7cb5jDMGroM7+3rZ6ydUPALxox7NwnXZDLvbG624A7iyM8wCAKanVvLharfvBH195+TDMf2TeQM8YMFgsXBt2qW/ggnj9QAfiLg1x60g6HbAHcQap11dPW0qxgAY1f2QM+9OK+Y24AtiK12/owpMnMa9++rUzzgP41+AL0U4sEx0tes/uyPZmnMcjtu+pKn9vK9R9kpwX90ml+0FPCwAj39i3D7y3lVZCY/K7ksu1PtbJj4DL+eyjsur8Z/ZR49RP6dWjiWfj67ub/uW3ln8V8/Fz1MURnojVo2ls81V+fj2j3tuI+S0TYNorWfUzcvFRVvyIefW9SDTOWxeT9NX+lcXzr3gDB28ztjLOj9LZHuYP+XYgdg=="
+        },
+        {
+          "id": "S2B_21EUL_20230317_0_L2A",
+          "time": "2023-03-17T13:30:00.348000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230317_0_L2A/SCL.tif",
+            "header_sha256": "399101e3fb9abc7fd91957f9092742fe35847a87e1d0457d4b97d06fc1cc9938",
+            "offset": 443214,
+            "bytes": 17189,
+            "block_sha256": "ec6d851947ffcbbfc1037e634f3a0346f834bba48366862e5717a8b8dfbe7041"
+          },
+          "cells": 4866,
+          "mask_sha256": "53081225445bc3ace95130b968b2fc500aaa7c44f713c34e8ed538f84fe06555",
+          "packed": "eNrtnUFvG8cVgGd2KA5RU1o6BRq6VrNEW/SY0skhLKKKm7hADgWK/IAeCPTgQw9m4R5oxBXHVYC2QGCll56MWj+gBx166KGo13UB5VDAPgRFgBrhGmkTAy0QAkqCDbTa6a4o2hxyljszTzVteR4gQBT5cXZm3nvz3tuZFULG4iCg/BpZgchzQP6bQP47QP4FIL8G5FeAfH3B8195yvW3bE3YipUTKg07BFasWLHyNEjNDoEVKwvIw31gpLTU9OVvqBVonIqX886yWvvf/y6Tv0HVeO9mIH+jqkJjtNwOATxCbjuRv6FYn1jKa1/V8XpDAE4YojFMgUgC5NtAA7rCnu1Uo46sWLFixYoVK1asWLEiSgnIVxCC5RkNIF8D82ihfJqmdGE8hmS6lTWMmpD2XwUOwfPA8fO2YbyLoHwH+A3DxfIOsNCBogVbUAPId2E4DoDtM2TlCV/lOFBFOGyOCYwvkSug5svAWpoLdBEUR8DZ32cQ3ShXeABwNDV3tQ/xEbVT1/qw8bvWB+kP/R2Md358EWY+MawWTmIvu/6vGbefnGXpKuUaLxR8i6FV5BkvVAcfZ/dd1o0HoJ/6jypgnX2DI5znAlT2e7YTtOQA4i8vQdW8fY1nVBxQ4iy/mPPel0rtO26C0JsS10BuK5gG4aWMvysZPfpXJQV6J+MlgWbV/aUSP3QT5sgCVU/l+hEPKQ9oKBvaT1RcW39I+HuUmfNhyhMZ732xrcj/A8scf/sLpMj/3n/k0ATVVOIp/8trMj6dV1+BT1yeSANFqsZzzmc+6KAaZiRWyV/anH/Kp/nUIl9j6dLcUjBAzu/wqaw3bT+bkRi1mUr7nLN3Hv3h7MPfLgVeWPZV+FvXJ6bt4W+Xh96wcAgOeR4d9dSfvIvNw7M7hUMw4oe90au0tReOoo4otSui2H8eHe3N75TResoH2cro7jFU76rx8VEYWKVso4NwiByaePsItSJSxI++4CgMcDcZT/sQIkL4Zro0/PdfuICvtjYneHp/ix/6ErK7f5szzIttqM28Gw95tDfYO0TO7h58xIf4P2ExH9AB5x8e8Zd5sJHt8z+zm1zlCd4PC1dmNyB3UhM64r3YP6yZfDXokUFCr7Ki/iMSoPOc3xt/W+wfapz7IB2aZEVtU8mlqB2zcUBzdB3Za37dV8pv+vuDB2NNG61EjfpIgRWDiKT/ZbA+GzP/SjG2bUcbPwtWN0ZVp8k3/NzeC9/s/YIPA9TWieAF3m1nfJ3J+Bz/0RH5T+KcrtYk/sOf5TezoZY15UgqcCGa+uzyzVvJEMldVUvevsDTwe0oXJV3QKUCSPq7w8/WDfk0gSOY7sWmiUw6awSRrfiCeSKShh+D+LxeItYQ+Z/GJHg4uLp86uafj7GvxQvjv50uo8hnM4qde2YJC4OFu8jjqBRIE/wcXvCLSbqM/Fxq7U6QUxkT+AG6cuH+Jiu80IkREw0oGJJt+UflPBXH2c2sB2sokCu2v5y98qvq/DfCJpswRzdEKC/SeFX2x0qvzdh4KNNZmrNKSRPk8uoZ1d5K/QLZBZbNom0Yv94p0NBHmiafwMa4cmV2KpFujwM9M97dGae3Zqcy3XfREsufn+LCS5byl3xkeqqxMioZGBcORrz5VtyvjFvGZny1Rm/HqGG8ZpRrW/FFwA0G+ts7H/0boP/104O/n/ssHX9HewoO/VydxxF5O7sQ7QUHZ86q3n3r87s+eklh0++Mpe9kfK9/8wPDrdzvpT9rsXfjz0pHkmcVJItU4us/vJEotY99SV0LH2xR/qHSkdrZ9pdS/3lwdffgmuGJ/szw3w/fiH5kqjwp/5MhjVeUPz0bu5yL0D7kPHeLb/U+NoXTqH7lxqdrkPPMpD/olQH3fjD/oPOtHcAF0KSJQlAHGi+DVtB2B3TrIc272yDeQ6cZhIc+jQDKt5Q/6Uu9QdOIvzX+nljH2mfzVudtYPcDIO8/tvalazQ13BpRfZSyGcnK/LwEFdUwDPiGGHdoh01CBRDfY3r89CYsPHJ6jrqZiZpyXzNxmA6PL4fzC0Mzgeq02wvn5dUKblPX+h0xg6GS+tN8XjqbOubHJIZnav41HHb11HcqLSfZqqmTqour7Nrry+mlP6fTfWGov1dy/4bQSw1T/nR1632JVs7rkMCX65tRalPfVstyZ6e6XlviKf8D47zjlVKCmvgPOpGOYE6vHLrQf5ryvZcPFVpn/gT/5TdJpMlPuTryJ9jqRR+kHhnA4wc+aFcm/SNr6uWMoq9zXvfremmvO6GcdYTOd+8FcxZGyRWzyeVk2ZXu6/XmKIDwceoGhVo2R4HQqd+ouFnBZsWGAt3po1O8btGBChNIQt3QRbw7T7rFfZzH43eZ3vClPRbVMSic47m8wjVOXRs0Vj1OacBwEi328ksYxjvFEcJ873lNqcKRb8vAh8BBdzRfMs2nwtHQNQwvEuvUKiSpMdHhT+T5bB9S7agPzzUgGfcZ1mIQvs5Qh8HU3thxdYpXmLllgZ4GL1PzNVkUoMF/XSPjmmNmvs5gzcpptenPnSXwWYa7QP5NIA9d+FpA/gqQ3wDywIMKqA9UANhGcaSyF1Cl8GIsnlaYNWutWqfJyqFWhD3bGPDklhsxIA9rnwJPXlFgmPzMS0kjP5MtVtObiTTD/iAnHVf9mtBlulm6IN0cnijynRoC8VZ9rTzLEiyY95WfZqfsQa3ojT9IrP98SsU+ms/KCRJo0cCD8sCkGT9Jg0nQCerMEyvs/zF0C+eZndjHJCdwqqD/+GkVyANSERfIe7p8KL6kug1OFQ6L792LF7cC4XGAPG1+0m8OkTfVf6LFc0aV3HGeAB8mhC4xWAAzy/eAvHrVPivtNQD8aAfJ9K5w3VOp06dgL2rOyPRpsAs7QB9RVwugGirb4efcxG+q+Lg5jyPM2xO1ppgdNpVcb/5dCbV9GdBwftE89MyD2kJWMVnInONbLteAxTso34L/q0vooyepjXetHEMc2QC22DtWXl+rRd4NgFYJ4rtAvqnefzwxb6cC/dSM7MG8MQUGovRAn5/MG4XTXR2DtHJS74cGgTgSkgqQEHYsRu8YL0mjoAubHhjElSc1rbdi5XHL/wDjP1L3"
+        },
+        {
+          "id": "S2B_21EUL_20230321_0_L2A",
+          "time": "2023-03-21T13:10:04.760000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230321_0_L2A/SCL.tif",
+            "header_sha256": "0c2d2c6707b700f5b0ca2fd5a023847ed576e3ed42992faf8ab18e962c520089",
+            "offset": 553764,
+            "bytes": 14650,
+            "block_sha256": "9479631d14bbbd9834f9e21f0fcf878f52def0930b474b269f5f2b64748323b9"
+          },
+          "cells": 267,
+          "mask_sha256": "3b54b83f5a3ec6f98bba0ff5067d39751f827bab3d81e386e6071e22059d9c61",
+          "packed": "eNrt3DFuwjAYhmGHRA1SK8jIwOBO7dgxI0foETgC3Tv4KD2Kj9KRMWPHDgytBK5sf22dkPcZQR92nN/GQcLGAAAAAAAAAAAAAACAeWnE/EbMPxXOAwAAAAAAAAAAIFPHEABApiVDAAAAkMxOPA8AAAAAAAAAmIpq6hcQf4LAs9jSQczvw2/V4kcn5Tsxv7pQRc7G52/+82IvWLjCJbs7f0nsUuO0rmQfw3EUV59BHMrBjMEmcFeTZqQVOxF7FEntwp1oI+qo8uFBiMkbH25fndqtOI+WLnP+boNLa5z1qWGbV/U2rfqqPrN02A3hN+21ePciNi8uN30tLTfNoH3t34qjf+/mXn+rwvkFSwAKuPu7j1b/Z6X+y6CZ7U19LHznSlTO9+Mfe7H9VzEvPgq371p+3RuUp64/5X4c82L+Tcwn9f+Q+wTnTjcp+4nXiV9SP+y51R8v1Pz12zEEGB11yzumow3k5d+VzT948QI89ZxZ9Gn73+3ZK4PY/oeYT9t/X9dzavU17T4BQsMiqA=="
+        },
+        {
+          "id": "S2B_21EUL_20230324_0_L2A",
+          "time": "2023-03-24T13:20:01.606000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230324_0_L2A/SCL.tif",
+            "header_sha256": "00a06247d99af9dc069dbca7d2f2ec886206f6db49e129da2da5d3fc2026bc57",
+            "offset": 351504,
+            "bytes": 9252,
+            "block_sha256": "d43b7df7598732ffd252c99e40d2a9fd81ece90a4b2426c09ac370ffd07ca945"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20230327_0_L2A",
+          "time": "2023-03-27T13:29:59.561000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230327_0_L2A/SCL.tif",
+            "header_sha256": "278d7bace8c958e83d01a1a725962665066e1a97ed9496d61802efe1234c439e",
+            "offset": 852430,
+            "bytes": 13582,
+            "block_sha256": "7ab5366783f2b57220b7094ce847893324aee0d86b343730b06fc8191d357622"
+          },
+          "cells": 489,
+          "mask_sha256": "ecb7fa1ccaf4f7cf28c57ddcfeb1f15589bee19f89d29ed314703459c018db9c",
+          "packed": "eNrt2r9Kw0AAx/FcE1uFYCIIioPJCwgd6xSLr+Ggb1DEwcncppOIT+IjRNx9AZf0DSouFbQ4dUvg9IccId/PmOaXu1zuT5ImCAAAAAAAAAQzMX+txXeWbvvlLduPx1r5hZi/cNwvbdl+6nj+ccv26cIpPhnZll8qp/zhVst+xq36UXIuNXOcfTX/EFq3A2R1S/1rt/zRVfP2Dcf8cKX1s7DU8oMbcZxnVssnYn5PLV88/yFLBQAAAAAAQG9si/kTMW/F/ELM13oTGvEYRmwD8yKewLOYr/zmQzE/qDyPgcDzGLJi79XKt0ZsfS2fBgdSvpjtSvmsjsTer+XnVS5d/nkl/e0azh+k6o/e71Ip//kklZ9859Lwz1YTqf2K1Viavso3bQUtP5Za/lUb/aXVZt9SnL3PxMl/X5y7czGvrl0Tz2tf7rn8NPB7/WMeYYDfUj+B2PRbfeP59MOO52/F/H23u493eQAA/6vp6Wb9uvWvc5CZikvQo3O+uYqX4i2A+sghLl6R5zy6w9AE4MYTawOaAH3prCMxr37b0fd3y+pbssTz9YsYggAAAAAAAB3D154AAAAAAAAAAAAAAADw6gexMju/"
+        },
+        {
+          "id": "S2B_21EUL_20230331_0_L2A",
+          "time": "2023-03-31T13:10:05.396000Z",
+          "baseline": "05.09",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2023/3/S2B_21EUL_20230331_0_L2A/SCL.tif",
+            "header_sha256": "fca4bc1d94ea917cb74183aa60435a2bbe41b59363d7211bbbe1d98cd7a5b7b3",
+            "offset": 508226,
+            "bytes": 18651,
+            "block_sha256": "286f1b724457174597dd9c644a59313c033219fc1ed0e7fc40437f60096b2bcb"
+          },
+          "cells": 647,
+          "mask_sha256": "699d8a877cb14a931bf0cbc33ae7182d6b0ac5bfb6e1a74ccae270bdfe553a85",
+          "packed": "eNrt2k9OwkAchuGWaWgTCcUdJiT0CCYudGFCj+HaI7g2gaXH4QgcwRvYI7B0odagiSBp6dBPOm18n5UBP1rmT3/ToZ4HAAAAAAAAAAAAAAAAAAAAAAAAAAAA7OnRBACANvHV/EL8gEzMp11t+dRxPnGcV43EthmXv2U1pm/L31rZ5Cflc2qltYwR8yH5v81H3Tp/Q77b+czx8cU1gTn5zfbhVU9w8jO0LmRNiDywqm8VdbusL+ZDMX8m5mPxCho3t4IYiPnCrgrFChauxfnjOO89i/k7MX/T8fy44zUxEPNGrAvyAH4V849iD0w9xyNo6LgEmYU2hvxM7IG1XNoLi+ARG46LI14tOpJYRP2sfL2fCPmNS3EOj+rnA9vZ4RdfA3qRlv/KWo3tt+KXJ7YLxI/iYw/KVj378uL80DY/XxT2W9+2Ps0zbQbOxCIwy7Vl7DTXqkicHz6BqkVGOM+faoyvnS/wvpRqZJwf7IHKi4B5OdyDlR9QsY6uvIoYcQSpO1l2O/Fwv+MQqne8jo9/bZcv3Ti8ssz//rfzn78uap3/9gIQ1ZopD7urguT4/Hz7xdI6x7//s/Hbczz+5Ts+97QmHIj54WZdNHKXD5NAypt1IG07mOVp7laaulv6fhBk7KENokbmvJ5Xf4jz6WoAAAD8E+pzZzw3BgAAAABtkor5pOsN8Ak1f1IP"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-59.661,-62.371,-59.660,-62.370&datetime=2024-01-01T00:00:00Z/2024-03-31T23:59:59Z&limit=100",
+      "search_sha256": "77d005c088d9a00d8bcf0ee744d10238aace30d944bd6e3110126cd19e000e03",
+      "search_bytes": 1149642,
+      "matched": 54,
+      "continuation": {
+        "url": "https://earth-search.aws.element84.com/v1/search?datetime=2024-01-01T00%3A00%3A00Z%2F2024-03-31T23%3A59%3A59Z&collections=sentinel-2-l2a&bbox=-59.661%2C-62.371%2C-59.660%2C-62.370&limit=100&next=2024-01-01T13%3A29%3A57.342000Z%2CS2B_21EUL_20240101_0_L2A%2Csentinel-2-l2a",
+        "sha256": "632dabf1bf5cd482c214c1cda60f58ec8d9321d74c44e3f37021047769ecc2bb",
+        "bytes": 276,
+        "returned": 0
+      },
+      "scenes": [
+        {
+          "id": "S2B_21EUL_20240101_0_L2A",
+          "time": "2024-01-01T13:29:57.342000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240101_0_L2A/SCL.tif",
+            "header_sha256": "1505ae967f27efe3c84bdc7bc2688477c2ba2183dc5f5946d865010ae5d58fa8",
+            "offset": 725721,
+            "bytes": 12228,
+            "block_sha256": "1afe04d78ecd349aa36dec0da9b25e8b4702abf2ba2007b8745e48a0d9565366"
+          },
+          "cells": 364,
+          "mask_sha256": "902a3b7932700d299dee8b6503d854bcddce3d8a6e7805a98f2b6f0687f06385",
+          "packed": "eNrt2zFOwlAcx/FXIOBglDjpLbiBxBOZuDg4dPBgPYnhCIwMhro7yPCL+Vv7+azkm77S8l4Dj9YAAAAAAAAAAAAAAAAotwr7xcTPPx3/08zfPwD4c7qxj/rlOET95iPsh0PWH/Zh32r7Y9av38Ljn8N+zPrluQ/H35cefxmef3eu7dtn2J/C/jXsn8N+F/bbKa8eQ3EfTp7tWNyfij98Y9r3xf0w7fHf9o0ZW4T3b/dSPAHdhf178fjTCTxdgNIFsHj+SB9eroofvnYNAAAAAIBK/+NH9uvifu4b2QHgt6TbCcPtuO0x7C/vSLr/8dWuZf1lD24yAACmZFvcA8zOZp/942A9hAPoXYNZW4f9TXG/cgkpVTwDf/92+wvZ5TQ2"
+        },
+        {
+          "id": "S2B_21EUL_20240105_0_L2A",
+          "time": "2024-01-05T13:10:01.809000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240105_0_L2A/SCL.tif",
+            "header_sha256": "dd22c51a1fe3fbf92aeea999cf872c1393395dcd622d573c595976b36c63a292",
+            "offset": 301658,
+            "bytes": 12075,
+            "block_sha256": "87eb724cd3523b36664bf1fac17da2830cf533b98c697e6996fd0c1c527ac417"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240108_0_L2A",
+          "time": "2024-01-08T13:19:58.206000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240108_0_L2A/SCL.tif",
+            "header_sha256": "8b516f32a36918c2cc9d67fdacab64caa4f5583fc892c5631b0b58518e590450",
+            "offset": 283360,
+            "bytes": 1179,
+            "block_sha256": "441590a25d054340fd68cec7aa98c4a3a9e785cca6e8602ba0294a7646ee338d"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240111_0_L2A",
+          "time": "2024-01-11T13:29:54.204000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240111_0_L2A/SCL.tif",
+            "header_sha256": "ea6b248fcb862c5ee7f7a1f9152e4e7330d98e5c99f7f407e6a7d255773159cf",
+            "offset": 842909,
+            "bytes": 8624,
+            "block_sha256": "dc1287ed37318f8df568ad462cf88d8ad699f0e05adad1182f18503f198ca44f"
+          },
+          "cells": 2063,
+          "mask_sha256": "44335a103a70c5a1b4f248bd6e614d1d0daadeeeebf146b09c953027bf801fe5",
+          "packed": "eNrtnL9v00AYhu/qqO4Q0rJ5CKRiAMYwIAVRmkiw91/oxtqBIUJRbLFUSJVgZEBiZGVkAg+MiB8DIyUdGKFBQsUVTo5z0hanLTT3vYIQ8T5SLGV4cvZ33919ZydRihBCCCGEEELIf0WHISDk77PQAD/AB/3boF9DAwDZesq7f2bCPiFTj2YICCGEEEIIIYSQfSKGgJB/miLoV2LMD0HfYJPMDOiXDHb6y6DfNxuI7hl7/VW5r0FfZX4Z8pVaQtLPRBrzY68G+RunkA6sm80i5vehEVyxfgQlYL+Cjf90GfSx54kmqUJ+2F3Mv43dfYX5HXD+Hm1/1tlPR+djsH0lun5PPgQG65cG/Gz0nAH8weGh2G8Nkljur2adVu/WhpNAw9nPjILXbUYHn+beflknLawGSlOkGioMlqGMOWAZA2iYdWASLqiO8SIkfJ0+4i+rTttDhrDNYuSJrC1BWiq6KK+BYpWqqL0mXgI7OlVx0Bb686brWX84E4iW8KSU6kjVxSWEMYntfz+S5r7ZTvx4/Em4cbgE7fUeeB2lV4XhN+b9Ux2XxeHvhSaxKfyL7Dg5/Fn81Fp4fPi8cc7fpKp5PZKmrwlNXzWla6D+mNgMcPVzdcLXpYrZVTUdu1xArmhs2QhsNUrKxde5bd+Kap+zk8jiy9hpzObT8bH1e+su/rNG3j+vlP/BZQr3n0d531ZN+u4dB3++crTqcgr/vZOG5e+5+vn4lXxczn4/UigWAwffN0cLzTHnb/3NBsp7LV7vvC82T/TWK8hXifi+hf82S92lMBJ+D9Lfzdovi+/b+IOCPbggPv9Bw7UK5lfFu2b/TXZcOMi2RefrzzacwUH0XbePfjMz5gLJsBk2mPnFBcmwzdWMp/fir937oZC1fykSbviGSlBV0op9cMa18t7a6r7711mPB1n8dSKK3X37uvJkPxLuZAPosnzH6N2yh0/yet3bsYd38nJb7yjo0ZDuWfkFtusXZv1PFoVeDLaL+uDdHtWdsI+e/w3QR3/8cDPC/BXQ12AC6WjafA2O9YlfcTxZf9JTFnz+o1OGdr7N0h9963yn8ZBwDcuH1XksHi3QDx9hU3C4ifXmoecFztS3MX9GrYH5WAX9uSn3CSGEEEIIIYQQQoiMgCEgUwzvKxJCCCHk/6EA+iXQn2UXEEIIIYQQQgghhBBCCPkzoA//0S+/tEEf/RvTOvrDaPR/XNFnAGP+gdcPULoJVQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240115_0_L2A",
+          "time": "2024-01-15T13:10:00.751000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240115_0_L2A/SCL.tif",
+            "header_sha256": "8d809f3d1c757d7f77887b104e89e58ed84ba054a24b0897a9b618033fbb5b1c",
+            "offset": 243102,
+            "bytes": 10754,
+            "block_sha256": "2ce6e669ad4ce5f8cef182fbd5ee7c4cc080c8048df7d77d8ddf382efacc7509"
+          },
+          "cells": 1536,
+          "mask_sha256": "3b82a40cb993b495ebe51a3cfbc9c29b46935dde0ab0fdce6e177c8d357c69cf",
+          "packed": "eNrtnb1u01AcR31tt07VqG6FhDJUSSQ6MCBRJIQqUTXuxsjIRPsIHTugxlsrFl6AgQdhsFi69gVAZioDEh4zVDFpGwYSh9g+Bcvkd4Yu7anv5/9++N7EsirDtQRiuWJ/DfoPmd7cg9k/gem/YroZQD9RF/iLrKsIak1XRSCEEEIIIRYKt+bP34L+IzUBIYQQQgghhBCiMGaX+Y7N/KX91hFKv/PxjPir94bIN73X34i/8vwLOjLg9D/HxPfTz9Eh8S9/hCQB5jwNUQN6l6L8W4/TLvL7Q9YBDr4zf2CJf0EE/ZfQP1QVCCH+L+j7JHpedRP69LzpWzh9/wSf32AjYKtA/cWs+JdR8puWlzXPbDZyt7PMhY7bgO3UhX7eE61rmxX77YD5nexlQpDbZxM4u70NAw2MNC3fahE/8OIG8be9+Pe6KrZs21j3B9PP3xkXbp44leWP8eZXn+U20yi79T0dBYe5jx/9ZX+qzZncUag7il7tGb/bsu7P9Y/M7BAQWA/m1kUyI9TYNxVp5vaN48zB5zaiN4Oluf6TP8S15tpS+b55PSq03bxbAI2M+Otau83cWwhOdmxkvnlf0J+oSecsvx9mDKXOfm7f3PjnE43IxMUq7fLDRAJy1v84AJnzCX+1mO+cTvgHOWPZOAB7p2G5WUx37PfYUGB3AuSHfsktkOBX5A9L+d1x/iOvZMKfrc+ciOaidxPCzYuyfie9/rnyqqzvD2cH05yz2GvoHTPmm5TdUfMyxmErKPD4jA1jc5Hbd9KsK35HBXxW+r5u+AkhhBDiTgjlIyLoBwvud6EPV8TWZljzDgwrwMD8G4VQUWPWa+4LzeAW2jdV+3QGGKsJC1EaB/qGdkC6L/8G+tt1r0EbHuYzp/DVSpos+CoQb2NAnw6itA9jP6m3jy+DwE8/xadh+7AD92AD7MAG5MMK8OBlIqsXOigLfsKy4F31WBaGJx4rwYStBJyIzeRHT9+BdUiPpNMj8T70vQX36UxWCCGEEEIIIYSoiNtrY+XxY7gkpxurdGOU7sv1od9Jqq0A52vEKiCGCdiIYAFA34kUBRYbm/6DsOYFgLsAfbt1DP3dmvv0xUCbDkIV+21L1Jmg4v5f8Xd7OvTlMIy/3lm16XeqvbfOT0fQE170kgs+3QALAJ9uqLgB4QZQLADZ8PnuXfs4gMHiq/q7qQvOH6Y+sXUP+gVPR12w8Wv6MFyx6p+e7g9gaymWf3tqvdSPWGvrJczvXLHuW+x01/TzTc7zsT8Bg7++Kw=="
+        },
+        {
+          "id": "S2B_21EUL_20240118_0_L2A",
+          "time": "2024-01-18T13:19:58.536000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240118_0_L2A/SCL.tif",
+            "header_sha256": "7ac510b75d72476fd99b9fb42c0a24e713d9d4aa181181fb58d014c149425cc5",
+            "offset": 394263,
+            "bytes": 1568,
+            "block_sha256": "f30ccc99c8d40802400499893743438c717098667a75e732d16b4d7fd1ac9401"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240121_0_L2A",
+          "time": "2024-01-21T13:29:55.817000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240121_0_L2A/SCL.tif",
+            "header_sha256": "6ed5441d073cc90a2c52cd44ec3fcc3eadbd6f53f036b19a07953ffd5a584934",
+            "offset": 269400,
+            "bytes": 5299,
+            "block_sha256": "b481af5f57c5685031ce06567508c380a10d89c7c77542112da638ad0ef53d7f"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240125_0_L2A",
+          "time": "2024-01-25T13:10:00.800000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240125_0_L2A/SCL.tif",
+            "header_sha256": "35ee02f0d7480f747c6ee3c98d648516391b326db700333a5ca44a7d07092a85",
+            "offset": 355926,
+            "bytes": 10034,
+            "block_sha256": "876d342c6dc95c2443082b6c4ffa25b15c8d004c09cc6b12d8bc132d232978ad"
+          },
+          "cells": 686,
+          "mask_sha256": "066432c3ed146667fe29f75855077abae9da40e68d43ce074d9376925c2a47b8",
+          "packed": "eNrtm7tuE0EYRme8K2cBa5NyiwhvSUHhDheRGCQeg8IVtClBQmS4SFBSUiDBI1CmQGI6HoN9BCMaU0CwHZBQhIDMMTuM/J3OxZnLP/cZrzFCiBxpoN8qhEIIIYQQQgghhBBCCCGEEEKIOEqaQIC+UxswXibNvSpwEs+g7yvmP0J+ZQYzlv9N1gDGw/hdSjyFNDB+05ZNQBOT1J9rChNCCLF9jKB/kW5g055/BjB6A5iAGebtV2X//s9Kk8Cn5R9tcvxWpM/blQ/3z9i/Dg9Q4475RYgM+853P/LQFgpUcRt+ZDxxUUNgHbZiefxZBBvd94qFiT8AX/DGfvHWRibQrMRXz431v+6Cf0p2uvLHi2UkZ1ElmK5jcH9kOg9WoXpvGQcXpa6sej2Hu+jsT+f/+CFUQv+U10wv4RUGLv95/fbM7xnzy8D8Xejf8cx/0veu1/2+Of65H1jzj+EmuP4b30dX59x4kztv4B5kAY8xt6Bfw/pfpptA6MNbXOsT9+Dcfcow7+FvjRBic+wpBH1SJfbpggTXL/sQ+scB+o75b2H530H/BDbAB+i/h/6NzMevNiCZT6CNQiiESAb9HyF91vRpq++33W+Z72D+bfYDKHEHxhF8AP2hERmDByBdAEqz7VNAyfynJyz7oznLf5o8/i5zP8BbgC6xT5/hPkL/E4z/Z+hP6DH+KvT3E8/hlAqOoCF+NziCY6AesYX0YAf+F6C4CyNwDP170KdjaBf69JNK3cUK0ceOP3dfCCGEEFvMC+h/hf5t6F+Dfq0uEAv9/PJK4tO6Xo0iOWQ6vek7+M/C4ZhedNCfwxJ07CNI29FvkGiHyt6nM6n+si6yoVAINgtcP+DTq30cmO9h9b16gBBCiJ4WHbxoCSHEGb4BNi1k3A=="
+        },
+        {
+          "id": "S2B_21EUL_20240128_0_L2A",
+          "time": "2024-01-28T13:19:57.444000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240128_0_L2A/SCL.tif",
+            "header_sha256": "2ed4758fafe7536fe9126e325cc03b57d19dc9f63ef15c8ea653fe636e852dda",
+            "offset": 606900,
+            "bytes": 10477,
+            "block_sha256": "b654f9053bdbd4a0832273a6d5e61241034ea0e37f04f61507d6d65522713686"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240131_0_L2A",
+          "time": "2024-01-31T13:29:53.650000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/1/S2B_21EUL_20240131_0_L2A/SCL.tif",
+            "header_sha256": "787be5991622b6ff42dc1d534e5679a52053146d2ae8e37d0df8fca47a2b9705",
+            "offset": 207609,
+            "bytes": 3597,
+            "block_sha256": "030f36a64dd9b4db5bf66cfe838c76bd6cd94479733bb5f375c204db2980fb7d"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240204_0_L2A",
+          "time": "2024-02-04T13:10:00.168000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240204_0_L2A/SCL.tif",
+            "header_sha256": "25db6eaec1f64386b914fc822646d646fcce6767343ab2db1596ff60935a4a01",
+            "offset": 82865,
+            "bytes": 1561,
+            "block_sha256": "a8da5e47cd60c7e0d7267393b64c5f836a1d416804db65e6a924b138074b0162"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240207_0_L2A",
+          "time": "2024-02-07T13:19:58.856000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240207_0_L2A/SCL.tif",
+            "header_sha256": "afb9169ab273a19d0da0e04a6be7e7541fbf6c7c1f4a645bf64287d32a29bff1",
+            "offset": 491555,
+            "bytes": 11376,
+            "block_sha256": "39aeddab99bab20cf1f922fe3834aca1e191fda653c969dc21fcb97685fa58ee"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240210_0_L2A",
+          "time": "2024-02-10T13:29:57.041000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240210_0_L2A/SCL.tif",
+            "header_sha256": "a9674986173531ea1cdc4dce0abdda66359bc56a8c298cc7879959e4220d9d54",
+            "offset": 749715,
+            "bytes": 4836,
+            "block_sha256": "9fbc9e5fea11be497089f71e1a9d207a6a203a7ed0a270439f3b5c877ec290fe"
+          },
+          "cells": 116,
+          "mask_sha256": "dd62dccdf4b915b8caa14cbe8311a6343b36b7fcc920b22df001e506d1bd2d99",
+          "packed": "eNrt2LsRgkAUBVAQRw0NDSzC0JCSLMCA0ijFUqxBL85j5Zz8zvJ5y52l6wAAAAAAAAAAAAAAAAAAAAAAAPiBKczPYf7lFWxMPxWPbNOG8O6Hufjtbds1zY9Z/vRM568yP+Xz16fznxZWmn+E+du3wX248MHup9XWDfPHteydXfGF+AiwQJfwuXOYvzeevxQ/vzX1ERtXfowqPoal+aF4/W40wwD/3LPp7/42KTcAAAAAAIDlvQFGRxIq"
+        },
+        {
+          "id": "S2B_21EUL_20240214_0_L2A",
+          "time": "2024-02-14T13:10:03.078000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240214_0_L2A/SCL.tif",
+            "header_sha256": "a9bc0506c9c3fa4702fd572798ae48b90602086f15740f6ceddb1d834be30f18",
+            "offset": 508575,
+            "bytes": 15801,
+            "block_sha256": "9137ede4fe5f06ae157f4f6c94e101b99e29e972484447e76e3ca342d19eb833"
+          },
+          "cells": 122,
+          "mask_sha256": "59d7cf6bd2f7916511f522e074c7abb7c164b889f98c3c8a08b12f502aeb34d1",
+          "packed": "eNrt3D1yglAUBlCMFhRMpExh4RIssxyXYUmRhbEUluIGoka+6OMN55TMfAxz4QJz+Wma+c5N5tiQ+AjzbZj/CfO7wvU7/LZwCPN/16X5S5gfyx4+af6ZXfW8TeH8dihcnXlHR7+U+sP6LukAAAAAwEINSrBm73gc+vXCdbc6JHLUAgC4ewWgBl7XW7dWCcDpEwAAAG4ZlIByzC4BAAAAFiAd0qRfvn2H+d4upArnsJlOj/PdKzst/K3u/Y2rwOeY5fdTlt+OeggAAAD+y1Q4n85p0omsiSrM11ae7yrPQ+XSS/CpcB4AANblCuQbDsk="
+        },
+        {
+          "id": "S2B_21EUL_20240217_0_L2A",
+          "time": "2024-02-17T13:20:00.434000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240217_0_L2A/SCL.tif",
+            "header_sha256": "97c35f91c17788dacf98506942291c3baf344904492f161fef95483a6487b658",
+            "offset": 342868,
+            "bytes": 6556,
+            "block_sha256": "6f1bd3f778ad9a2d49342721c6129e8f7234c44788c885196511a92e33395a99"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240220_0_L2A",
+          "time": "2024-02-20T13:29:57.300000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240220_0_L2A/SCL.tif",
+            "header_sha256": "fd11778e8b4038c6fbf6e5a25e4bcd48eef18bb142dcee0ad1f83844367e5106",
+            "offset": 576934,
+            "bytes": 10121,
+            "block_sha256": "651fbfd407dc1aca65e773dd66cb761c1818962937a34542471828a6140c22a3"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240224_0_L2A",
+          "time": "2024-02-24T13:10:01.797000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240224_0_L2A/SCL.tif",
+            "header_sha256": "555c60eb4f7dabcde49ad9c7dc22057e1ea6df5ad94030c44691d84d63523db4",
+            "offset": 228235,
+            "bytes": 6584,
+            "block_sha256": "03083c3596f0125a1c7f778f09e0bf3ca03e978e48143293c75ac434c5bce3c6"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240227_0_L2A",
+          "time": "2024-02-27T13:19:58.150000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/2/S2B_21EUL_20240227_0_L2A/SCL.tif",
+            "header_sha256": "c853ce393cbaa6ab6e45c1aaba09eab4e497ebcb662b861693115f76bcd327c2",
+            "offset": 527082,
+            "bytes": 3009,
+            "block_sha256": "29978ecb82241c558d832ca585bb0093b3bcfb669bf31fe59b23b6d4b7c7087f"
+          },
+          "cells": 139,
+          "mask_sha256": "9da643730788368dee27965a6aaa2d5ea9492a4a0b5368dd450c0468bc87fb49",
+          "packed": "eNrt1r2NwkAQBtCFQ+CAg5SAgBKoAFEKJaALToQuzaVQAAElYEwHO0gD8nuSN/t2vbM/dikAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8BHaWHzSBce/BvP36mRTymloa6fe/t1jpf+/BSe/7J9FcAXXXer+mx/r6/9sf6tH/hnyl/p8//Kl7Otn3tc+s/LT5HyuJpg/BPOrYH77hquj7IKdnHw/Gafo0cn773kd/2C+nJOvjp0tCDBaGyUg6f/jnJzfh/PHYA9dch7gK7Wjr0BjE9jBtWbB/NL6AcC3ewB6/hQy"
+        },
+        {
+          "id": "S2B_21EUL_20240301_0_L2A",
+          "time": "2024-03-01T13:29:54.088000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240301_0_L2A/SCL.tif",
+            "header_sha256": "a144d3897e4a9319cd9372fd31af3cc357ddf4419f5ceef2551b45d31315901c",
+            "offset": 489658,
+            "bytes": 4078,
+            "block_sha256": "a984baa15c95bd7c9a9baea129365781e1471b264e774a509527f31201c5a397"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240308_0_L2A",
+          "time": "2024-03-08T13:19:53.943000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240308_0_L2A/SCL.tif",
+            "header_sha256": "5531c9a154579904087a72cb730151bbd9514d60b8760be5633114214a41ed99",
+            "offset": 243882,
+            "bytes": 1267,
+            "block_sha256": "332abaf23d7f60f604e36a7f9d6b4d6b523852cf64dc682ef8c85f0b88fcff62"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240311_0_L2A",
+          "time": "2024-03-11T13:29:52.878000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240311_0_L2A/SCL.tif",
+            "header_sha256": "8341f07ec79b62ed35aa797dd1dba1659fb0e02bdd4d644ac33be480f4ce0f2a",
+            "offset": 259885,
+            "bytes": 5284,
+            "block_sha256": "ec90ea7d3fb665944a546ab5f306653af5b7cea5512174bb4533875dd8cb1a97"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240315_0_L2A",
+          "time": "2024-03-15T13:10:00.140000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240315_0_L2A/SCL.tif",
+            "header_sha256": "14d702d2239ecfe29e3f6775e66ef0e50d353f118f82cdd001eb61ec0d5884e1",
+            "offset": 234529,
+            "bytes": 3267,
+            "block_sha256": "7061aebe80804b9e20cc459f3395866abc3c4e20b6cebf44af085239b22d9c71"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240318_0_L2A",
+          "time": "2024-03-18T13:19:58.636000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240318_0_L2A/SCL.tif",
+            "header_sha256": "2724a5ffe61382e3fb1ec02e28c411a08bd759c50ad9f2ca7dcc45e7d4d5aaa8",
+            "offset": 182968,
+            "bytes": 1599,
+            "block_sha256": "9ded43eabc9208a6763c3a9fdb59fbe0169fa4d0c7191676feced5017cc78335"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240321_0_L2A",
+          "time": "2024-03-21T13:29:56.691000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240321_0_L2A/SCL.tif",
+            "header_sha256": "09cb38a26e7860c5ae5618b4ad4ab8784c2535ba44b4ba0e1ec7e0bd639b9d88",
+            "offset": 570690,
+            "bytes": 4628,
+            "block_sha256": "6ce517fe910e85ef9df5aef1aa5e5c3dde27af68324ba63ff89cc6bba39458a6"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240325_0_L2A",
+          "time": "2024-03-25T13:10:02.434000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240325_0_L2A/SCL.tif",
+            "header_sha256": "76cf15c20c6a48e3353ab4a66041b0b4f770162e12e728c07fd22a112fb77e2e",
+            "offset": 267857,
+            "bytes": 6350,
+            "block_sha256": "2cd11fe75a947eaec2c7174b306473981d26b740ee7c1e8eec0bc5091648d8ec"
+          },
+          "cells": 603,
+          "mask_sha256": "553dd6b9b1601d46ce8b90506aecb3bf86e2cc1e1062c594d755c4d7a742751a",
+          "packed": "eNrt3L1SE1EchvGzJGRTgNnCIgWTRG4AHCyc0Rl3hsaCa2DobFPaGNaxsHMoLbkEL0AdtOYiUlhQaifDqCR8KLbngTks+/waoHizez727P/ssAlBkiRJkiRJkiRJkiRJkiQlM7ILpKbq2gWNVtoFRFbz819wCCWXT5dPWX3e4FRtuXm/iVGp6p1/A9t/L3H+CWz/YIfl8wJelb9hB6zB/IB04Gz5zA9gB8AKprUPB5Dm4RLYpnew7yzfI/nZ2OVTOH4w35uCCVzN8+z4Q5Cf39KH32D7D+H5v2Ob990Oy/8C5z4/9CeQX5yN/y68gWzA9W8Dzr8BzNP1O9C8VE/X8+yySHb+bbdwNR25u6FMnKeqend/6mefZ8vnHsy/h3lQPeVw9czgzi1swfxXOH9OWP7+Mct3XrELMP/MStfVQ1Z6Z8/gBNiehDGIj4d/0DPh7U02AU++HKH80Q/Wfz9XUT578RrdgLKHFZo/rY8la/+k2CPxhV75AV2+4S2rXpfb+yTf7ffR8buPYf3HDp+8+hwlztP2P7f6lCRJkiRJ0i2xlDjfdgiktJf0wX9/+eJk06wnzquBqsT5MnFekqRbhG7IOzCfw38efhCVunhbvx9CEb/9OfuQR7SsyKJHLXbo1uGoj2GTd6zEmr39hA8RX7r9VUpwAcqu8/5LLcK9eMxbv9n03++tiH391fddYl48uHr8KH/b/BR+0ATmByRchLASlxxdVk/oS1foN7b0aOl5/uMUpMhKxA=="
+        },
+        {
+          "id": "S2B_21EUL_20240328_0_L2A",
+          "time": "2024-03-28T13:19:59.366000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240328_0_L2A/SCL.tif",
+            "header_sha256": "199855785e7af4aedccdcd7394f7869ce5d56ee9f6a3c7ea6f369ace10fb7021",
+            "offset": 175380,
+            "bytes": 2995,
+            "block_sha256": "5434affc704e825b90253108eb5ec16e50f504b9c8ac75416c95c667315c7d73"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20240331_0_L2A",
+          "time": "2024-03-31T13:29:55.805000Z",
+          "baseline": "05.10",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2024/3/S2B_21EUL_20240331_0_L2A/SCL.tif",
+            "header_sha256": "bf9d2ad76918cd77d4b43a14861cf2ff94c6adfc080e09b4b3d54d5480709a8f",
+            "offset": 664669,
+            "bytes": 8159,
+            "block_sha256": "d73fd5e0ad8ac5ed8a59b129e002bb96dcff629ac86d4136a8e0183285061b67"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-59.661,-62.371,-59.660,-62.370&datetime=2025-01-01T00:00:00Z/2025-03-31T23:59:59Z&limit=100",
+      "search_sha256": "c0b84974192fc0b8d40d4aaa39404397dfdde9ad0d2f7b48068d0f50dc108d7e",
+      "search_bytes": 1056548,
+      "matched": 50,
+      "continuation": {
+        "url": "https://earth-search.aws.element84.com/v1/search?datetime=2025-01-01T00%3A00%3A00Z%2F2025-03-31T23%3A59%3A59Z&collections=sentinel-2-l2a&bbox=-59.661%2C-62.371%2C-59.660%2C-62.370&limit=100&next=2025-01-02T13%3A19%3A59.273000Z%2CS2B_21EUL_20250102_0_L2A%2Csentinel-2-l2a",
+        "sha256": "a4570e55992312b64308a5e62b3694ef66c3c49adf8cacfc512f4913af2fdc94",
+        "bytes": 276,
+        "returned": 0
+      },
+      "scenes": [
+        {
+          "id": "S2B_21EUL_20250102_0_L2A",
+          "time": "2025-01-02T13:19:59.273000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250102_0_L2A/SCL.tif",
+            "header_sha256": "d15586fd4d61a66cd043306b97d1ded4a0fede5e2ba4b78a4c22556efc361a31",
+            "offset": 592982,
+            "bytes": 4500,
+            "block_sha256": "26bdf090a71b023d1554d3dfed03b77993f6f5fd477e62f71cb6f2dbda87e5e0"
+          },
+          "cells": 10,
+          "mask_sha256": "8fceeae770af73b79b0bcfcc865b05069ab1d33afa68f17929d04b7339d2dc9d",
+          "packed": "eNrt0qENAEAIBEEEEvH9V/s1oCBkxm/OXAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALbWif2P76QIAAAAAAMBNH0vlAEU="
+        },
+        {
+          "id": "S2B_21EUL_20250105_0_L2A",
+          "time": "2025-01-05T13:29:56.838000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250105_0_L2A/SCL.tif",
+            "header_sha256": "c2e2152b34281121537410ed4bf8f2bcded2a56e26e74842f799b7138c6610b8",
+            "offset": 555429,
+            "bytes": 5034,
+            "block_sha256": "7b054ff859d9c0e3e8b5ba915b50ef237cc454ad7531d6dee65068ee8af15503"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250109_0_L2A",
+          "time": "2025-01-09T13:10:01.999000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250109_0_L2A/SCL.tif",
+            "header_sha256": "692513718883e4d754ebb4596947230029903332dde48e4fb3edcce49214c234",
+            "offset": 222031,
+            "bytes": 7636,
+            "block_sha256": "9778926157bc2071d9c8a261d8e3fad64ef60309943d6047b8f0d7496ea1f935"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250112_0_L2A",
+          "time": "2025-01-12T13:19:58.800000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250112_0_L2A/SCL.tif",
+            "header_sha256": "1907afa6058e3309a20a9d18f25d2e27daeede62a28e53b400b6d2c5ef7d496a",
+            "offset": 131579,
+            "bytes": 1179,
+            "block_sha256": "1f9813db4c880e6424446795f1ef9a2804ec9e9a1bd43360d62685d2c7bcd618"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250115_0_L2A",
+          "time": "2025-01-15T13:29:55.114000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250115_0_L2A/SCL.tif",
+            "header_sha256": "6aa80e6ca54585d0a80f0871f81f3859265e8481596fcf5c5086b4430e8fda9c",
+            "offset": 421360,
+            "bytes": 7515,
+            "block_sha256": "49686d2cd902d4732387346cb2b63a1418e797e3ea0d946c69a5367a58fb7a55"
+          },
+          "cells": 265,
+          "mask_sha256": "be3c37be0b5ba3ec2bbf6659faa7558c52398952440eba75560bf69f0c9f5994",
+          "packed": "eNrt2j1OwzAYBmC3rtogKmCDAfFzA06AirgEAwtH4ARkZOAQHCVH6UEYgD1IEa+oBTyPlCXSK+fH/mxHKQUAAAAAftasD/NDmA+vvw5t77+8hPmzMH8e5vfSB9AbRAAAAH/I4UWYL23zyzB+ELa/CPPrxvnub3TjeZg/DfNXYT4chWWjkgH/TVr4V2E+/cx/Heaf+ix/G7Z/GeYfXqP4rBvCCxiy3pf2v7pp2n+HVR/mw+ef5uu2QdFJF/2LxqvuRWmszwZdOQnzR796zkv3rMdh/vG54dvP1XCzVYPN4ufAvwnavvs49r69/avlLZwE78dPTy7Cb2F+fLpdTM7X0bPryflVP1Y7u+3UxmejtXfizzarL0r3fGK+hpPw7Ku12v6QDfzzsCLsppwvC+xQ+lGxa9zhq1cIAAAAAAAAAAAAAAAAAAAAAOzYO8XLH5c="
+        },
+        {
+          "id": "S2B_21EUL_20250119_0_L2A",
+          "time": "2025-01-19T13:10:01.907000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250119_0_L2A/SCL.tif",
+            "header_sha256": "5f4bcd9ae0baa6c05d96289c6d8d1277e9e863d7e182ba81380f3a723168a37c",
+            "offset": 358175,
+            "bytes": 9224,
+            "block_sha256": "17c65f19aaac3f039b31102a1a94061c288486a7db20cfae6d945d13563d71aa"
+          },
+          "cells": 1,
+          "mask_sha256": "5597d73040a494f04baa24610a03bc3abd6942b7bf858301138d982304fc76d1",
+          "packed": "eNrt0DENAAAMA6BKqH+1NbFnCUgg4VIVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALw0a3gAEQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250122_0_L2A",
+          "time": "2025-01-22T13:20:00.639000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250122_0_L2A/SCL.tif",
+            "header_sha256": "f0f5bf4e47bb4d8d8ed3095450c20e33c9476006ae2295625003dd8f915c927f",
+            "offset": 372057,
+            "bytes": 3406,
+            "block_sha256": "9b05d390af1e9a0c3bdda7d2858a63085a508b155170a2c0c86e99428cf8ebeb"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250125_0_L2A",
+          "time": "2025-01-25T13:29:58.726000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250125_0_L2A/SCL.tif",
+            "header_sha256": "e1a3312be3109f1aae594a71bcc5b80ad6f554bce37fbc6152b21212b7c958bf",
+            "offset": 398939,
+            "bytes": 7161,
+            "block_sha256": "f198f0d10ce556d2d0424a74f56bbcfcc1053a40302f96bb8eef24d56898df64"
+          },
+          "cells": 8652,
+          "mask_sha256": "092848dac35860299944b349d209e8f8dc9be5809b44da9e261328604932d44a",
+          "packed": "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"
+        },
+        {
+          "id": "S2B_21EUL_20250129_1_L2A",
+          "time": "2025-01-29T13:10:04.649000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/1/S2B_21EUL_20250129_1_L2A/SCL.tif",
+            "header_sha256": "d82a862a2a3cb50a4060028aa356fff55626be07412c9447a1e6c250fb9398d3",
+            "offset": 483731,
+            "bytes": 7116,
+            "block_sha256": "6575aa2e738dfeb9059be9737760b157fd67acdc82c7f5baa2f33c888d94d4be"
+          },
+          "cells": 3215,
+          "mask_sha256": "dd216d2fea21e9f2f10a8353e49c11ace49e8be1e82060d7bd689128d0640aa3",
+          "packed": "eNrtnc9rJEUUx6u741TEdnpkwZ1lx/Qs7MGDSC6iQkgNHvw3NkcPHvagskjcrhjRPYh4V7x7Fy+CaV0PHkL26kHcDoLetIWoI9tMWT2ZTOZHd7q7vtEi5H1hWZKZT6qr6tV7r37NMEa6rGqB/AqGu8+BxT+L8e1NsP53QX4I8imZMIlUoo7l8iV1AYlEIpFIJBLpQskFeccyfx3k10B+hUyIRCKRSCQSiUQikUhW5EgA9pi/i2w5813v4TpSvuLqB4gXKkP4SO0dQeUrhWz5c5DPy08g61EqhswveiS3EF4oxH5ZsIfVP1Cqz6AOHEHN56kfseH/j5TYHwBxUrXaIH8LjBCKgTYKlp+B9b8D0S3wUJUHH8pC668GCH2FRdAYf6KN8QzkW09HUPHuBnaoz8uw8r0RVn8dohm7CezcKB1ibwInQ/Pye8DOTaTL30BSDM0jSaZQ2LaNUG2ID9VnHON/evIA8t+jUGcp5nmeysIjiB/m5ZvnaSoVKvbM+SgNlfTMB2GUhOp71/z4Yc7nG499Y16oL/T/A+P696KvJXNMezA6YmK0Y+4BoiELR98O2qZ5kBjqPP2b2DfNA4KcP5ShqQVEWT5PkCV7z69U+qZolPP3Sl69/1INPlRqJgtZneMr518iYyJR6cT8Ft8+qJyAilT772h4u/DFblxplhsx6+pOfG3ul1NjrM6uxg0cbrw+iYc78/xQZ2hna1xxP5yksTxmz8w88o2M8bMNw0kmU8Xpjy9szWW3QR2+w09milkgZ5tSG0fF8+fv7nen/KYfz87aRkxUGPY4em1M+faX+UN1TmcHUR3HsMZPpgHewawJ+ir+La7Rgae8MxPMXJZsi++q+Nx5dpy/C+ZTLSfOgoPK0JA3kPdmwQu++CPlH9UKLe6fsiAJe0rzvWo+952aX3ahnX3W+rQe/4sssvSVDv8wKTb5WYehm/hXzcvlV7vB55Xlr+jY4749ff45j9dde7yS53nscuPCp1tVV+OqpQm+I1m/hGePwkr75alkHa+E/6osPz/1EvxQOrKMF2Xzuxk+0YP8MVnMv1jd/fxnGcy4qXkXzreq+cOsxd5gxXyNzErzjL0z7Zf59q6RVwSxDnIvT57fW/SX1byfX6y69u7JhH5hbNSI617KZIeJHTn+Y835Yx8ejfmeAX9cx7fGb90uGNv1eHw5QYcax3zBuRepxFFpWYQ803sdx2o15AULzl7dFZb1SKmCBWOn/iJsVLRfsMT3z5iMlWcItTogPdvTlZh/RftW8D1Ws3/OS5L9v5LnW70FwGMkEolEIv0nGoB8bJeX4POj+YK82M0Hd79tvg/yAuSvScvjd8tyB4D1dxiJRLKljmV+9aI34IV3YJJ4q/yAkUgkkq0IJi97C6ANcNvyJJZ0PqE0BvnE8lwe4MfnMwA+wD5/1B/fxjEfh2s85837T3zwO9T/4YN9qP9D9R5kv4FyIePlIywKeGrnPmT9QYpZkLMvsPtQrQi8bMJ8aXn4k0gkEolEIpFIJJKpwK8kcbAP2GDBCJsQhVjx0M3hc5jOocuy6NlhlM8vS/gAn7MBwHf1Pw60Yb6oe3rxprF4wpj5xdf84grIM4z3Qf5Y6AdQRLKP+YAE43maYIN4CO4NjEAvdAt04uIvQ3DS7sJ0VW1yN/nKntkQdif8J4ZBiE9uGl59aMafeE/+APO+3q4Zf/3jSTtYCp4BOPAv+J6Ya5n3Qb4L8usgD+ZOtg/1OJa7H/2ygFXLfIeRLrHQ4bM4dbkDDr9tu1mwA363pwfyHJwF8Hvg82d264+2P/zdrE3tbzF32gR50dAABovJZLMGcBb5hkcD3MXozRt2gAQNSGIGsLzy08yBeaABuiDfAgfQUvbipRjfcBloBZzMLPEhmLw3HL9Lj3sX5Bv63xD0f8+D/Ktg/Zf4Wh9Tddr97y/+RqTY+AnB8cuTJviNpdFSdxnwX2H8lxY="
+        },
+        {
+          "id": "S2B_21EUL_20250201_0_L2A",
+          "time": "2025-02-01T13:20:01.860000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250201_0_L2A/SCL.tif",
+            "header_sha256": "38155a2ca8bfe9a4f993b48214ad47a255570b8f940b21a76c14b7a85c56fe5b",
+            "offset": 625851,
+            "bytes": 11650,
+            "block_sha256": "a9a1a9c3600cb380e79f198f73aa125409d945f1fc9a6bc78dc758bf8ba140ca"
+          },
+          "cells": 535,
+          "mask_sha256": "161b08722b2049c3ce6ae8b1ae95e7c8a6822818a57eb6b70abc5cb8ec287a3e",
+          "packed": "eNrt3D9Lw0AcxvFfem1TQa2TFpSawcFNRwWHOroVZxH1FXTSpWBmB3H0pTg4dNPR0TH4CoqLCA5GU6EgCLlnODXfz2BBeRpzd/zuT0rNAAAAAAAAAAAAAAAAUBlHYn5fzPfV/6CTVrn7FhjBAAAAFdKkCf6gGk2A6jr79htXKn+eeV64V7ysjvziLtPuOx6LZWNbzG+JHTcUT4uG1hso+YGtSLdw+vEWgmezxD9dtxex/Z8C57PA+RMxvxk037RO4MJbZ+6Bn0jMu5Q2RDBq5R+EzUfizOlGWr5d7dETat5Ui656znAcuN0TMf8fno2qY8DSwHnAW48m+IsaatET1yu74vXfjrT8asYYkIj9H4n9py6c6uLKo6XmxZOmBa0BOuKqpZVoG7ZOoi3Z893ahbhc3RMXvrdi/lAcwRvimnFppOV9nrWsT+WjsZb3OKuOrqbz5StQ7SHfaI+F8hebdYt8/nO+fP4utW5xUPFo6Vz5EpTPeovF9VupNco3QDuzKPk6b2iX33fEN5ODlqi243P/eZ+ln3XHHaTu0qsL7ouevPbbe7Ym691603Pve5VJ5xWNV23edA9r2ux9Wrx4F//JOdesb36maH/nm1/ua3v2eXG/086068fiZl/9OJJ6fTWvPqWIxft3BgAAAAAAAAAAAAAAAAAAgN+np79F4O8jsK2K5zdDj6HhT398B1wZRZ8="
+        },
+        {
+          "id": "S2B_21EUL_20250204_0_L2A",
+          "time": "2025-02-04T13:29:58.442000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250204_0_L2A/SCL.tif",
+            "header_sha256": "77ff5fc541033c23668737b2731c048c0dcfcbefa37a436b85701725933783b6",
+            "offset": 376823,
+            "bytes": 12894,
+            "block_sha256": "958bf0bd32bd9d3cece92df4b465edd133de191beb39536f0277bc1b50dc0e35"
+          },
+          "cells": 4064,
+          "mask_sha256": "5c022d6fe3e9c6c34339e2950ad95e9e48e8f17dbb59b65ac5ff1aff705b3386",
+          "packed": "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"
+        },
+        {
+          "id": "S2B_21EUL_20250208_0_L2A",
+          "time": "2025-02-08T13:10:04.173000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250208_0_L2A/SCL.tif",
+            "header_sha256": "b92fcffd9f6cb9ba5a2f5d9ca918cb38ec6655add9b6cf2d1ccd0854d456892d",
+            "offset": 82047,
+            "bytes": 4832,
+            "block_sha256": "53dc6373ae118023a208a6dc492f819a71c3c9cc9658762360d996a85f78364f"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250211_0_L2A",
+          "time": "2025-02-11T13:20:02.762000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250211_0_L2A/SCL.tif",
+            "header_sha256": "3f41eeaa9f373079fda8d8044e0c4bec39732b8b845086c993eb12c82ea12165",
+            "offset": 714476,
+            "bytes": 1288,
+            "block_sha256": "fb885bac80e2c85d28d3d06cc084ac7965296cc20fa746fc45700075f4a3da78"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250214_0_L2A",
+          "time": "2025-02-14T13:30:00.830000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250214_0_L2A/SCL.tif",
+            "header_sha256": "da642bfa4598127eb7ac01482062bca290ec10640a65f2cbf7cc6e52ef0e881c",
+            "offset": 234609,
+            "bytes": 2762,
+            "block_sha256": "e5abdca63528ded6498c97f5eff739da80d2308cee0749d4dbcff74c307c56f4"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250218_0_L2A",
+          "time": "2025-02-18T13:10:06.706000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250218_0_L2A/SCL.tif",
+            "header_sha256": "166885170b35663af34b76bc153826a5850026d85565782dfabbf8a28af0290a",
+            "offset": 421836,
+            "bytes": 4587,
+            "block_sha256": "b5e69b5199ae341251abec19aeb5f076d1d4a5a8156e841fb5277e67598793d7"
+          },
+          "cells": 17,
+          "mask_sha256": "84dd653c2c52cff47e6560f2b1d7b8e95c388d27d98273b0a9d5c23267d91c5d",
+          "packed": "eNrt0KENACAUQ8E/BoIwCcMxOhZLKkDc+Zc0rQIAAAAAAAAAAAAAAAAAAAAAAAAAgG8sFwAAXGph38N+hP18vB8AAAAAAAAAAA4bKSgBKw=="
+        },
+        {
+          "id": "S2B_21EUL_20250221_0_L2A",
+          "time": "2025-02-21T13:20:03.883000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250221_0_L2A/SCL.tif",
+            "header_sha256": "93badd0ac6afc61962569c93d87758ea201636062b93daebb9c314dc78c7d4d6",
+            "offset": 737660,
+            "bytes": 10097,
+            "block_sha256": "1fbc59a3eb786aed8ecdcde9bb1c7f8424f85b0565eea365bc2c7a98548e4ff1"
+          },
+          "cells": 3,
+          "mask_sha256": "bfcd64a065aee0728e8bce5620300a991ae68f81d7afe7d12c0846f10ccadfb9",
+          "packed": "eNrt0DEBAAAIw7BJQwr+VSCCD5K/TxMAAAAAAAAAAAAAAAAATuhlXxYCAAAAAAAAAAAAAAAAAAAAAAC/DZQSAKE="
+        },
+        {
+          "id": "S2B_21EUL_20250224_0_L2A",
+          "time": "2025-02-24T13:30:00.502000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250224_0_L2A/SCL.tif",
+            "header_sha256": "8bd50fa03291fbaaae494e85e254f17679a8c300831913356cb96ea2dff23c0e",
+            "offset": 229467,
+            "bytes": 3348,
+            "block_sha256": "35dd8308f0e0edc07f366c305dea305a10db6f1c0e0258fcf0b874bf282047fb"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250228_0_L2A",
+          "time": "2025-02-28T13:10:04.879000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/2/S2B_21EUL_20250228_0_L2A/SCL.tif",
+            "header_sha256": "bfc6ff1e8346bddab8e9a6211d6caa2c3342f5268347d69b85f8c23630437abc",
+            "offset": 255412,
+            "bytes": 13538,
+            "block_sha256": "e5847aa3166801221a322c0008f7855734b7ce2b24e5a7c671599929731586b8"
+          },
+          "cells": 397,
+          "mask_sha256": "2b4d44010264442cf6854b4944b9afc3e645cd678757fcd84aeb551e31f48c5b",
+          "packed": "eNrt271OwlAYxvFTINTEpnRsDIlsrmwyMHR09BJ6CYxOppfkJdQ76SUwOhokIZqUUM5T+3LS/29RE5+Unq+e91idAwAAAAAAAAAAAAAAAAAAAAAAAAAAAEI0Mc5HlZh3Yed7UIj5WsxXQU+ASLz9qBEbsHFvUr50G3H45CyDvlZifi3mM7oAAHgQAQDGQC0dNmL+BkoP9SPkIfffu5jfnr6rvfLJ6RYarQmm4t5l2ogtUVtOhcPNV/7xp712hrpYa3c9D3sRjdx4qUf3atff9Xgv29I3eQwmYt6/LUrTsZ8o624P+bmYT92rdz7+ye/E/IvUB4/C9Q8Lf+qeTefweMQVbTDWJ53dEPqztYuvv+SnNmrzzvujlVhgKY9B9RH6q34o1FJCqB8Of4ne+154dvzyZXwoMEZqDTEbewOKT9a41vITv3zRukZ75OUXaNRN3L2YXxjn44HzWzGfXPh5iEUjcbhdHY5Gsn/t3ZnxlExz2/xS/PxL8XCLV/JuiDoZUuPrr+hCAOdNB6vhqgvFkJ/GOC8qxfxOzK/F/UYm5vPu+daH2UPnBohafzPufO4WfbROn/2wA8B/d6n+vxWuXO/OdIM6YIqA2876zbHQiyvOblRURABgWjXtaEIAffsGkrUuzA=="
+        },
+        {
+          "id": "S2B_21EUL_20250303_0_L2A",
+          "time": "2025-03-03T13:20:02.471000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250303_0_L2A/SCL.tif",
+            "header_sha256": "80c9afb1a9e2df06d79f05e6a770bac5a6298f4119265782f2f66d88692565b2",
+            "offset": 713832,
+            "bytes": 6652,
+            "block_sha256": "8d4264995167c55ff0670949c5f65739af91460f00500452ef4f73fceb7eb0cd"
+          },
+          "cells": 15310,
+          "mask_sha256": "d8990d1d513a9b463b07f6b678d4b62b5c52f4161b2b58f8594b0864f31bcd4a",
+          "packed": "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"
+        },
+        {
+          "id": "S2B_21EUL_20250306_0_L2A",
+          "time": "2025-03-06T13:29:59.602000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250306_0_L2A/SCL.tif",
+            "header_sha256": "c58ad262f4398324b821df485bd80a81de832c0c9b64ec06cf7c791133252ad9",
+            "offset": 461303,
+            "bytes": 7562,
+            "block_sha256": "872531a133016f015665533d9fcf147d2e6a1681ffaffc673dad326f99ebcb73"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250310_0_L2A",
+          "time": "2025-03-10T13:10:04.385000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250310_0_L2A/SCL.tif",
+            "header_sha256": "4722e5447d02f80f9ba64762d1fd50a8fab8132d5ee0e9a48f5068330230aeb4",
+            "offset": 211113,
+            "bytes": 3301,
+            "block_sha256": "f2c70ce0cc0a3782f68fbb68ba137be141bef6142ca253cbad7d850fac7d5a6d"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250316_0_L2A",
+          "time": "2025-03-16T13:29:58.710000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250316_0_L2A/SCL.tif",
+            "header_sha256": "1be67c108b203dd8827fe89fdee0b34b00f468effdfa12f240f03cdce6c04b5e",
+            "offset": 538185,
+            "bytes": 1823,
+            "block_sha256": "b254fcf8a6a45a13e80b8a5c12141842490442e590c804a49a38009113f2c6a7"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        },
+        {
+          "id": "S2B_21EUL_20250323_0_L2A",
+          "time": "2025-03-23T13:20:02.366000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250323_0_L2A/SCL.tif",
+            "header_sha256": "ce655fc11b4d879ffd0c93a7b02ca814cf218e6e0b1dfc8b56755ee95edf0ef1",
+            "offset": 1207539,
+            "bytes": 21171,
+            "block_sha256": "19f01fb61d5c9564aabab9b22d71c62b3122ef9f31a2192aa9e5419baf267af6"
+          },
+          "cells": 259,
+          "mask_sha256": "1afaf81aff2432bedff28f68bb849ec72d8276640c7ba44121d46b69fed72a3f",
+          "packed": "eNrt2j1OAkEABlBWUSkMUloYQ0lJaUnpMTiCR+BYlmu8CHaWlJRqlMolYfmQwex7CZCQfMxmZnaYn+31AAAAAAAAAAAAAAAAAADgmGpVcALOwnyVXsBCG0B+JwIAAGCddhDpVs/5IswXbjgL9I1lmF+F+akmoIDbMP8Q5h8/X/Mg/x6W/xzm10XH//T/Bzo7dP33fDpleCqcn+nCdNxop68a1GHB9dZZ1+IY5Vfp9c/aVdf2698z/1cTr7F74j9p6gb9v78NJpv5f531squ6YS4x2j1/PmtYBk1b5Df1t2o9AH7X38/n9TxrweH+t+Ay7EFp/u7rbb99vOtDFL2H/oEmwPcdHHAGxa8gXXakO6XzMD8+9SYanHYPHBXuP5PCy+5BWHX9HjmbB9BJ6aHJRbh2vwvHnpEmBE5W6Slq+lhWFY7wvdJ5AI4sHLjTY81qmf1A9RbmX9N8WIEvumC3NZxktTqmugnLH/7+qtWG72XxGgyfyK3WYflbz3c+AMj5KK8="
+        },
+        {
+          "id": "S2B_21EUL_20250326_0_L2A",
+          "time": "2025-03-26T13:29:58.983000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250326_0_L2A/SCL.tif",
+            "header_sha256": "4be077eeac14d7a0aae17a394e15a8b4b570da8c55350b362a0a619f9637839e",
+            "offset": 539533,
+            "bytes": 11744,
+            "block_sha256": "f66b858ffc344c0865c93dc2025ac064ce66b1faed2a47597a37e9c9d9574d57"
+          },
+          "cells": 83,
+          "mask_sha256": "c978eb8016f5b4f948b5db1ce141dd0ce0448234801a55dcf107c59cc4a805ef",
+          "packed": "eNrt17ENg0AQRcGzCdwGJbgESqEEQjqgLSOacOgSCAmJib/EYTGTP+m02mCvFIDL+YR9H/ZD5X7N8jnrmyXsp7B/faP+Gc8fAICzdX/+/jbs35X7MeyzC748trAPf1Dld/P9BQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADnZHhQ5A"
+        },
+        {
+          "id": "S2B_21EUL_20250330_0_L2A",
+          "time": "2025-03-30T13:10:02.711000Z",
+          "baseline": "05.11",
+          "block": {
+            "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2025/3/S2B_21EUL_20250330_0_L2A/SCL.tif",
+            "header_sha256": "bb6c54cd98c859e8307e1c67680e984fc9d89db1f96e50af6c2311570564ae37",
+            "offset": 302983,
+            "bytes": 11077,
+            "block_sha256": "97674ad75edd08eaadd2f2433c412ce6afa40d2ec99540c2514015500dea356c"
+          },
+          "cells": 0,
+          "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+          "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+        }
+      ]
+    }
+  ],
+  "results": {
+    "february": {
+      "dates": [
+        8,
+        8,
+        9
+      ],
+      "per_year": [
+        [
+          169,
+          2,
+          0
+        ],
+        [
+          377,
+          0,
+          0
+        ],
+        [
+          4837,
+          179,
+          0
+        ]
+      ],
+      "common": [
+        0,
+        0,
+        0
+      ],
+      "common2_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+      "passes": false,
+      "without_day": {
+        "2023-02-02": 0,
+        "2023-02-05": 0,
+        "2023-02-09": 0,
+        "2023-02-12": 0,
+        "2023-02-15": 0,
+        "2023-02-19": 0,
+        "2023-02-22": 0,
+        "2023-02-25": 0,
+        "2024-02-04": 0,
+        "2024-02-07": 0,
+        "2024-02-10": 0,
+        "2024-02-14": 0,
+        "2024-02-17": 0,
+        "2024-02-20": 0,
+        "2024-02-24": 0,
+        "2024-02-27": 0,
+        "2025-02-01": 0,
+        "2025-02-04": 0,
+        "2025-02-08": 0,
+        "2025-02-11": 0,
+        "2025-02-14": 0,
+        "2025-02-18": 0,
+        "2025-02-21": 0,
+        "2025-02-24": 0,
+        "2025-02-28": 0
+      }
+    },
+    "summer": {
+      "dates": [
+        27,
+        27,
+        25
+      ],
+      "per_year": [
+        [
+          7488,
+          1394,
+          105
+        ],
+        [
+          5018,
+          596,
+          12
+        ],
+        [
+          21922,
+          7061,
+          3169
+        ]
+      ],
+      "common": [
+        2041,
+        111,
+        0
+      ],
+      "common2_sha256": "01b00da62a0c4bb2e7000c84d2f3c8444a0c88f5472f0ff8ce40e215afd56566",
+      "passes": true,
+      "without_day": {
+        "2023-01-03": 111,
+        "2023-01-06": 37,
+        "2023-01-10": 101,
+        "2023-01-13": 111,
+        "2023-01-16": 111,
+        "2023-01-20": 111,
+        "2023-01-23": 111,
+        "2023-01-26": 111,
+        "2023-01-30": 111,
+        "2023-02-02": 111,
+        "2023-02-05": 111,
+        "2023-02-09": 111,
+        "2023-02-12": 111,
+        "2023-02-15": 111,
+        "2023-02-19": 111,
+        "2023-02-22": 111,
+        "2023-02-25": 111,
+        "2023-03-01": 111,
+        "2023-03-04": 111,
+        "2023-03-07": 111,
+        "2023-03-11": 111,
+        "2023-03-14": 111,
+        "2023-03-17": 50,
+        "2023-03-21": 111,
+        "2023-03-24": 111,
+        "2023-03-27": 110,
+        "2023-03-31": 93,
+        "2024-01-01": 108,
+        "2024-01-05": 111,
+        "2024-01-08": 111,
+        "2024-01-11": 62,
+        "2024-01-15": 43,
+        "2024-01-18": 111,
+        "2024-01-21": 111,
+        "2024-01-25": 61,
+        "2024-01-28": 111,
+        "2024-01-31": 111,
+        "2024-02-04": 111,
+        "2024-02-07": 111,
+        "2024-02-10": 111,
+        "2024-02-14": 102,
+        "2024-02-17": 111,
+        "2024-02-20": 111,
+        "2024-02-24": 111,
+        "2024-02-27": 111,
+        "2024-03-01": 111,
+        "2024-03-08": 111,
+        "2024-03-11": 111,
+        "2024-03-15": 111,
+        "2024-03-18": 111,
+        "2024-03-21": 111,
+        "2024-03-25": 74,
+        "2024-03-28": 111,
+        "2024-03-31": 111,
+        "2025-01-02": 111,
+        "2025-01-05": 111,
+        "2025-01-09": 111,
+        "2025-01-12": 111,
+        "2025-01-15": 111,
+        "2025-01-19": 111,
+        "2025-01-22": 111,
+        "2025-01-25": 82,
+        "2025-01-29": 97,
+        "2025-02-01": 109,
+        "2025-02-04": 105,
+        "2025-02-08": 111,
+        "2025-02-11": 111,
+        "2025-02-14": 111,
+        "2025-02-18": 111,
+        "2025-02-21": 111,
+        "2025-02-24": 111,
+        "2025-02-28": 111,
+        "2025-03-03": 80,
+        "2025-03-06": 111,
+        "2025-03-10": 111,
+        "2025-03-16": 111,
+        "2025-03-23": 111,
+        "2025-03-26": 111,
+        "2025-03-30": 111
+      }
+    },
+    "interior": {
+      "dates": [
+        27,
+        27,
+        25
+      ],
+      "per_year": [
+        [
+          1923,
+          240,
+          17
+        ],
+        [
+          1213,
+          39,
+          0
+        ],
+        [
+          13006,
+          2665,
+          826
+        ]
+      ],
+      "common": [
+        419,
+        6,
+        0
+      ],
+      "common2_sha256": "aa0ffd179da071383e62df934add9676ee580ef86425619617e3cbf09467bfdc",
+      "passes": false,
+      "without_day": {
+        "2023-01-03": 6,
+        "2023-01-06": 0,
+        "2023-01-10": 6,
+        "2023-01-13": 6,
+        "2023-01-16": 6,
+        "2023-01-20": 6,
+        "2023-01-23": 6,
+        "2023-01-26": 6,
+        "2023-01-30": 6,
+        "2023-02-02": 6,
+        "2023-02-05": 6,
+        "2023-02-09": 6,
+        "2023-02-12": 6,
+        "2023-02-15": 6,
+        "2023-02-19": 6,
+        "2023-02-22": 6,
+        "2023-02-25": 6,
+        "2023-03-01": 6,
+        "2023-03-04": 6,
+        "2023-03-07": 6,
+        "2023-03-11": 6,
+        "2023-03-14": 6,
+        "2023-03-17": 6,
+        "2023-03-21": 6,
+        "2023-03-24": 6,
+        "2023-03-27": 6,
+        "2023-03-31": 0,
+        "2024-01-01": 6,
+        "2024-01-05": 6,
+        "2024-01-08": 6,
+        "2024-01-11": 6,
+        "2024-01-15": 0,
+        "2024-01-18": 6,
+        "2024-01-21": 6,
+        "2024-01-25": 0,
+        "2024-01-28": 6,
+        "2024-01-31": 6,
+        "2024-02-04": 6,
+        "2024-02-07": 6,
+        "2024-02-10": 6,
+        "2024-02-14": 6,
+        "2024-02-17": 6,
+        "2024-02-20": 6,
+        "2024-02-24": 6,
+        "2024-02-27": 6,
+        "2024-03-01": 6,
+        "2024-03-08": 6,
+        "2024-03-11": 6,
+        "2024-03-15": 6,
+        "2024-03-18": 6,
+        "2024-03-21": 6,
+        "2024-03-25": 6,
+        "2024-03-28": 6,
+        "2024-03-31": 6,
+        "2025-01-02": 6,
+        "2025-01-05": 6,
+        "2025-01-09": 6,
+        "2025-01-12": 6,
+        "2025-01-15": 6,
+        "2025-01-19": 6,
+        "2025-01-22": 6,
+        "2025-01-25": 3,
+        "2025-01-29": 6,
+        "2025-02-01": 6,
+        "2025-02-04": 6,
+        "2025-02-08": 6,
+        "2025-02-11": 6,
+        "2025-02-14": 6,
+        "2025-02-18": 6,
+        "2025-02-21": 6,
+        "2025-02-24": 6,
+        "2025-02-28": 6,
+        "2025-03-03": 3,
+        "2025-03-06": 6,
+        "2025-03-10": 6,
+        "2025-03-16": 6,
+        "2025-03-23": 6,
+        "2025-03-26": 6,
+        "2025-03-30": 6
+      }
+    }
+  }
+}

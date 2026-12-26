@@ -1,0 +1,162 @@
+{
+  "protocol": "1eef096ea3037b20a418684b4124f6fed0de4cd9a652b8e95e30c760ce3f5b13",
+  "source": {
+    "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/69074d7f-8f58-4cfb-a703-d94b5f54d580/content",
+    "sha256": "83b28b1b37b46c64a4e2b00bf2e7f74eddb629d95338d6a11d8aa8462ca70a18",
+    "bytes": 4903349,
+    "date": "2023-02-06",
+    "epsg": 32721,
+    "step": 1.6,
+    "top_left": [
+      358825.6,
+      3086851.2
+    ],
+    "shape": [
+      4903,
+      4381
+    ],
+    "finite": 603032,
+    "above": 603032,
+    "minimum": 0.20082814991474152,
+    "maximum": 0.9935483932495117,
+    "credit": "Gray et al. (2025), NDVI maps Robert Island, 2013\u20132023. University of Edinburgh. doi:10.7488/ds/7945. CC BY 4.0. Derived counts."
+  },
+  "nearest": "2023-02-05",
+  "comparisons": [
+    {
+      "shift_m": [
+        0,
+        0
+      ],
+      "inside": 80154,
+      "repeat_inside": 47,
+      "centers_inside": 160786,
+      "tests": [
+        {
+          "min_centers": 1,
+          "cells": 2735,
+          "nearest": 0,
+          "february": 1,
+          "summer_2023": 0,
+          "all_summers": 0
+        },
+        {
+          "min_centers": 10,
+          "cells": 2107,
+          "nearest": 0,
+          "february": 0,
+          "summer_2023": 0,
+          "all_summers": 0
+        }
+      ]
+    },
+    {
+      "shift_m": [
+        20,
+        0
+      ],
+      "inside": 80520,
+      "repeat_inside": 47,
+      "centers_inside": 166242,
+      "tests": [
+        {
+          "min_centers": 1,
+          "cells": 2793,
+          "nearest": 0,
+          "february": 0,
+          "summer_2023": 0,
+          "all_summers": 0
+        },
+        {
+          "min_centers": 10,
+          "cells": 2161,
+          "nearest": 0,
+          "february": 0,
+          "summer_2023": 0,
+          "all_summers": 0
+        }
+      ]
+    },
+    {
+      "shift_m": [
+        -20,
+        0
+      ],
+      "inside": 79788,
+      "repeat_inside": 47,
+      "centers_inside": 156093,
+      "tests": [
+        {
+          "min_centers": 1,
+          "cells": 2677,
+          "nearest": 0,
+          "february": 2,
+          "summer_2023": 0,
+          "all_summers": 0
+        },
+        {
+          "min_centers": 10,
+          "cells": 2056,
+          "nearest": 0,
+          "february": 1,
+          "summer_2023": 0,
+          "all_summers": 0
+        }
+      ]
+    },
+    {
+      "shift_m": [
+        0,
+        20
+      ],
+      "inside": 80373,
+      "repeat_inside": 47,
+      "centers_inside": 165269,
+      "tests": [
+        {
+          "min_centers": 1,
+          "cells": 2780,
+          "nearest": 0,
+          "february": 2,
+          "summer_2023": 0,
+          "all_summers": 0
+        },
+        {
+          "min_centers": 10,
+          "cells": 2151,
+          "nearest": 0,
+          "february": 1,
+          "summer_2023": 0,
+          "all_summers": 0
+        }
+      ]
+    },
+    {
+      "shift_m": [
+        0,
+        -20
+      ],
+      "inside": 79935,
+      "repeat_inside": 47,
+      "centers_inside": 155949,
+      "tests": [
+        {
+          "min_centers": 1,
+          "cells": 2691,
+          "nearest": 0,
+          "february": 0,
+          "summer_2023": 0,
+          "all_summers": 0
+        },
+        {
+          "min_centers": 10,
+          "cells": 2068,
+          "nearest": 0,
+          "february": 0,
+          "summer_2023": 0,
+          "all_summers": 0
+        }
+      ]
+    }
+  ]
+}

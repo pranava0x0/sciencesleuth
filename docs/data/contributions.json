@@ -461,6 +461,46 @@
       "work": "We found the pictures of these three fireballs and estimated their speeds across the satellite’s view.",
       "limit": "We found no earlier report of these pictures; the search was limited, and no meteor scientist has reviewed the result.",
       "title": "Did weather satellites photograph fireballs in flight?"
+    },
+    {
+      "id": "print-recovery",
+      "page": "print-recovery.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "The Met publishes scans of historical woodblock prints.",
+      "work": "We cut two groups of ten prints into strips and tested edge rejection and vertical alignment.",
+      "limit": "The search recovered 36 of 70 shifted joins without an accepted error. These are simulated cuts.",
+      "title": "Can a missing strip fool a paper reconstruction?"
+    },
+    {
+      "id": "robert-island",
+      "page": "robert-island.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "A WorldView-2 map and Sentinel-2 classifications cover part of Robert Island.",
+      "work": "We checked repeat coverage across three summers on a common grid.",
+      "limit": "None of 2,735 reference cells qualified. This cannot measure a vegetation trend.",
+      "title": "Did satellites repeatedly see the same ground on Robert Island?"
+    },
+    {
+      "id": "papyrus-photos",
+      "page": "papyrus-photos.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "Two Met papyrus photo filenames carry conflicting accession numbers.",
+      "work": "We compared photographs using separate regions for alignment and scoring.",
+      "limit": "The match favors Letter II. A failed control leaves paper identification unresolved.",
+      "title": "Which Heqanakht letter does this photograph show?"
+    },
+    {
+      "id": "dc-voucher-pairs",
+      "page": "dc-voucher-pairs.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "DC publishes voucher and purchase order records.",
+      "work": "We compared pairs of equal voucher amounts and checked response IDs and order dates.",
+      "limit": "Four of 14 full-value pairs passing both checks reused a voucher. Payment clearance remains unknown.",
+      "title": "Why do two DC payment rows show the full order amount?"
     }
   ]
 }
