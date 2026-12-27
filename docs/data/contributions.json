@@ -692,6 +692,16 @@
       "work": "Wind reach identified the westbound snapshot in 46 of 52 Atlantic pairs. Only 27 showed the expected switch in sides.",
       "limit": "Picking the earlier snapshot got 45 right. The Pacific sample was too small for a verdict.",
       "title": "Can a cyclone’s wind pattern tell you which way it traveled?"
+    },
+    {
+      "id": "ring-gaps",
+      "page": "ring-gaps.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Trees can lack a visible ring at a sampling point.",
+      "work": "Growth in two other forests picked five of ten decade peaks in missing rings at El Malpais.",
+      "limit": "The rule captured 39 of 135 missing rings and missed both biggest years. It found no peaks in six earlier decades.",
+      "title": "Can two forests tell us when rings went missing in a third?"
     }
   ]
 }
