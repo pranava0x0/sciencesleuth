@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can matching orders and payments prove delivery? — Science Sleuth</title>
+<meta name="description" content="A historical DC schools verdict shows why matching payment records cannot establish delivery. Paired simulations demonstrate the missing evidence.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="evidence.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case evidence">
+<p class="category">DC spending</p>
+<h2>Can matching orders and payments prove delivery?</h2>
+<p class="lead">A <a href="https://www.justice.gov/usao-dc/pr/former-district-columbia-public-schools-official-found-guilty-bribery-scheme">2025 federal verdict</a> documented that DC Public Schools paid in full for some short deliveries after false certifications. Public case summaries do not identify the affected orders, so historical detection rates are unknown.</p>
+
+<section class="evidence-card delivery" aria-labelledby="dc-chart">
+<h3 id="dc-chart">The same ledger can describe two different deliveries</h3>
+<p class="chart-note">In both simulations, 100 units are authorized, billed and certified. Only the independent count changes.</p>
+<div class="delivery-grid">
+<section>
+<h4>Full delivery</h4>
+<p>100 units counted</p>
+<div class="track" style="--fill:100%" aria-hidden="true"><span></span></div>
+<p>Ledger alerts <strong>0 of 12</strong><br>Count flags <strong>0 of 12</strong></p>
+</section>
+<section>
+<h4>Short delivery</h4>
+<p>60 units counted</p>
+<div class="track" style="--fill:60%" aria-hidden="true"><span></span></div>
+<p>Ledger alerts <strong>0 of 12</strong><br>Count flags <strong>12 of 12</strong></p>
+</section>
+</div>
+<p class="chart-note">Each of 12 comparable public-record rows was used in both scenarios. The rows’ actual fulfillment is unknown. The quantities and results above are simulated.</p>
+<p class="citations"><a href="https://www.justice.gov/usao-dc/pr/former-district-columbia-public-schools-official-found-guilty-bribery-scheme">Justice Department verdict summary</a> · <a href="https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16">DC purchase orders</a> · <a href="https://contracts.ocp.dc.gov/api/payments/search">DC payment export</a> · <a href="https://vendorportal.dc.gov/DCPayments">DC vendor portal</a></p>
+</section>
+
+<details>
+<summary>Historical sources and limits</summary>
+<p>The verdict supplied a documented example of delivery and payment diverging. The <a href="https://www.justice.gov/usao-dc/pr/former-district-columbia-public-schools-vendor-found-guilty-bribery-and-kickback-scheme">vendor verdict summary</a> describes office goods and janitorial supplies. The <a href="https://www.justice.gov/usao-dc/pr/former-dc-public-schools-official-sentenced-prison">sentencing summary</a> confirms the conduct, and the <a href="https://www.oig.dc.gov/newsroom/press-release/former-district-columbia-public-schools-official-found-guilty-bribery-scheme">DC Inspector General’s copy</a> carries the verdict announcement. The reviewed records lack identifiers and quantities for affected orders and verified full deliveries. No real-world share of detected short deliveries can be calculated.</p>
+</details>
+<details>
+<summary>Selection, simulation methods and limits</summary>
+<p>We used 2017–2023 as complete calendar years before the indictment. We filtered for office or janitorial supplies, exact order-to-payment links, a single clean positive voucher equal to the order face, and a receipt status. The <a href="https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16">order archive</a> and <a href="https://contracts.ocp.dc.gov/api/payments/search">payment export</a> have incomplete coverage. All 12 narrow comparison rows matched a fresh order lookup and a <a href="https://vendorportal.dc.gov/DCPayments">vendor portal</a> entry. The portal lacked invoice identifiers and dates for all 12. The three sources lacked an independent item count.</p>
+<p>The ledger rule checks for overpayment relative to the order, payment before the order date, repeated positive voucher amounts, or an unsupported receipt status. Rows were selected to pass it. Any rule using only the unchanged fields gives each pair the same decision. The separate count check assumes accurate quantities in the same units and a final reconciliation of backorders, substitutions, returns and credits.</p>
+<p class="citations"><a href="data/evidence-updates.json">Selection totals</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/evidence_updates.py">Reproduce the paired simulation</a></p>
+</details>
+<p class="related"><a href="dc-fraud-methods.html">Related investigation: what spending-record checks measure</a></p>
+</main>
+<footer><a href="./">Science Sleuth</a><span>27 December 2026</span></footer>
+<script src="navigation.js?v=3"></script>
+</body>
+</html>

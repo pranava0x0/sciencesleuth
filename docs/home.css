@@ -29,3 +29,14 @@ main#latest{display:block;max-width:1060px}
 }
 
 .case-grid>article:not(:has(>figure)){grid-template-columns:minmax(0,1fr)}
+
+#recent-evidence .case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#recent-evidence article{padding:12px 0 14px}
+#recent-evidence h3{font:400 clamp(19px,2.2vw,24px)/1.16 Georgia,serif;margin:0 0 5px}
+#recent-evidence h3 a{color:var(--ink);text-decoration:none}
+#recent-evidence h3 a:hover{text-decoration:underline}
+#recent-evidence .card-sources{font-size:13px;margin-top:4px}
+@media(max-width:700px){
+  #recent-evidence .case-grid{grid-template-columns:1fr;gap:0}
+  #recent-evidence article{padding:9px 0 11px}
+}
