@@ -672,6 +672,16 @@
       "work": "Assuming one pulse speed put the gauge at river mile 87 near mile 95 or 96 in four eligible windows.",
       "limit": "Two more windows lacked enough comparable readings, leaving both planned tests inconclusive.",
       "title": "Can a river pulse locate a gauge in the Grand Canyon?"
+    },
+    {
+      "id": "fault-width",
+      "page": "fault-width.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Parts of the San Andreas Fault creep at the surface while others stay locked.",
+      "work": "On withheld ground speeds, a narrow curve cut error by 56% in the creeping section and a broad curve cut it by 71% at Carrizo, each compared with the other curve.",
+      "limit": "Two selected sections cannot establish locking depth or predict earthquakes.",
+      "title": "How sharply does ground motion change across the San Andreas Fault?"
     }
   ]
 }

@@ -1,0 +1,25 @@
+.fault{--sharp:#a33d10;--wide:#075e86}
+.fault #profiles{scroll-margin-top:85px;margin:1.5rem 0;border-block:1px solid var(--line);padding:1rem 0}
+.fault .controls,.fault .key{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
+.fault label{font-weight:600}
+.fault button,.fault select{font:inherit;font-size:16px;background:white;color:var(--ink);padding:8px 10px;min-height:44px;border:1px solid #697568;max-width:100%;border-radius:3px;cursor:pointer}
+.fault button[data-show=true]{color:white;background:#234839}
+.fault :is(select,button):focus-visible{outline:3px solid #ad501d;outline-offset:3px}
+.fault .key{font-size:14px;margin:18px 0 0}
+.key span:before{content:"";display:inline-block;margin-right:7px;vertical-align:middle}
+.key .sharp:before,.key .wide:before{width:26px;border-top:3px solid var(--sharp)}
+.key .wide:before{border-top:3px dashed var(--wide)}
+.key .train:before,.key .test:before{width:10px;height:10px;background:#222923;transform:rotate(45deg)}
+.key .train:before{background:white;border-radius:50%;border:1.5px solid #667168}
+.plots,.fault .scores{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plots section{min-width:0}
+.fault .plots h3{font-size:23px;margin:18px 0 8px}
+.plots svg{display:block;width:100%;font:14px -apple-system,BlinkMacSystemFont,sans-serif;fill:#354137;background:#f0f1eb}
+.plots p,.fault figcaption{font-size:15px;line-height:1.5;margin:.6rem 0 0;font-variant-numeric:tabular-nums}
+.fault figcaption{color:#454d47;max-width:80ch}
+.fault .scores div{border-top:3px solid var(--sharp);padding:14px 0}
+.fault .scores div+div{border-color:var(--wide)}
+.fault .scores b{display:block;font:normal 32px Georgia,serif;color:var(--sharp);margin:.3em 0}
+.fault .scores div+div b{color:var(--wide)}
+.fault .audible{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:740px){.plots,.fault .scores{grid-template-columns:1fr;gap:6px}.fault .key{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fault .controls>*{width:100%}}
