@@ -622,6 +622,16 @@
       "work": "All three timing rules ranked January 15 first among 24 eligible dates. Only travel-time alignment cleared the 0.30 hPa threshold. We checked 15 Antarctic and three U.S. coastal records.",
       "limit": "The long route lacked coverage. Replaying one known eruption cannot establish a false alarm rate.",
       "title": "Can Antarctic barometers pick out the day Hunga erupted?"
+    },
+    {
+      "id": "folio-joins",
+      "page": "folio-joins.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "Printers used catchwords to preview the next page.",
+      "work": "Across six First Folio plays, we recovered 56 of 134 joins with no errors. Hiding each true successor in turn produced two false joins.",
+      "limit": "We simulated missing pages in a transcription. The rule failed our recovery and accuracy requirements.",
+      "title": "Can a missing page join Hamlet to The Tempest?"
     }
   ]
 }
