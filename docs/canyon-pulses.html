@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a river pulse locate a gauge in the Grand Canyon? — Science Sleuth</title>
+<meta name="description" content="A Colorado River gauge sits at mile 87. Timing changes in flow placed it near mile 95 or 96 in four windows. Two more windows lacked enough comparable readings.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="canyon-pulses.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case canyon">
+<p class="category">Environment · Colorado River</p>
+<h2>Can a river pulse locate a gauge in the Grand Canyon?</h2>
+<p>A gauge at <strong>river mile 87</strong> kept turning up near <strong>mile 95 or 96</strong> when we estimated its position by timing changes in flow. Assuming the pulse moved at one speed put the gauge too far downstream in all four windows we could score. Two more windows lacked enough comparable readings.</p>
+
+<section id="instrument" hidden>
+<h3 data-short-title="Time a pulse">Measure the canyon in hours</h3>
+<p>We timed matching changes in flow from Lees Ferry to the middle gauge and to a third gauge 225 river miles downstream. If the first leg takes 42% of the time, a constant speed would put the middle gauge 42% of the way along the river.</p>
+<div class="choose">
+<label>Observation window<select id="window">
+<optgroup label="Original test"><option value="2019-01">Jan 1–28, 2019</option><option value="2019-06">Jun 1–28, 2019</option><option value="2024-01" selected>Jan 1–28, 2024</option><option value="2024-06">Jun 1–28, 2024</option></optgroup>
+<optgroup label="Spring follow-up"><option value="2023-04">Apr 10–May 7, 2023</option><option value="2024-04">Apr 10–May 7, 2024</option></optgroup></select></label>
+<label>Signal<select id="signal"><option value="adjusted">Changes above or below routine</option><option value="raw">Unadjusted flow</option></select></label>
+</div>
+<figure>
+<svg id="ruler" role="img" aria-label="Estimated and mapped river miles"></svg>
+<div id="reading" role="status" aria-atomic="true"></div>
+<figcaption>Distance along the river, drawn straight. The timing comes from matching whole records. The gauge stays in place.</figcaption>
+</figure>
+<h3 data-short-title="Wrong-day matches">Could the match be a day off?</h3>
+<p>Glen Canyon Dam releases often follow a daily rhythm. Compare the best match between the two end gauges with one day earlier or later. In January 2024, try unadjusted flow first and then remove the daily routine.</p>
+<figure>
+<svg id="profile" role="img" aria-label="Correlation by time shift"></svg>
+<fieldset><legend>Shift the last gauge’s readings</legend>
+<div class="steps">
+<label><input type="radio" name="time" value="-24">Day earlier</label>
+<label><input type="radio" name="time" value="0" checked>Best match</label>
+<label><input type="radio" name="time" value="24">Day later</label>
+</div></fieldset>
+<p id="match" role="status" aria-atomic="true"></p>
+<figcaption>Correlation measures how closely the two patterns line up. A value of 1 means a perfect positive linear match. Negative hours put the downstream record first. Each signal has its own best delay.</figcaption>
+</figure>
+</section>
+
+<h3 data-short-title="What we found">The two legs gave different speeds</h3>
+<p>The <a href="https://pubs.usgs.gov/sir/2026/5010/sir20265010.pdf#page=13">U.S. Geological Survey map</a> places the three gauges at river miles 0, 87 and 225. We knew the middle mile in advance and kept it out of the position calculation.</p>
+<table><caption>Best delays after removing the usual daily pattern</caption>
+<thead><tr><th scope="col">Window</th><th scope="col">To middle</th><th scope="col">To end</th><th scope="col">Estimated mile</th></tr></thead>
+<tbody>
+<tr><th scope="row">Jan 2019</th><td>Too few</td><td>42.75 h</td><td>—</td></tr>
+<tr><th scope="row">Jun 2019</th><td>18 h</td><td>42.25 h</td><td>95.86</td></tr>
+<tr><th scope="row">Jan 2024</th><td>18.25 h</td><td>43.25 h</td><td>94.94</td></tr>
+<tr><th scope="row">Jun 2024</th><td>19.5 h</td><td>45.75 h</td><td>95.90</td></tr>
+<tr><th scope="row">Spring 2023</th><td>Too few</td><td>35.75 h</td><td>—</td></tr>
+<tr><th scope="row">Spring 2024</th><td>19.25 h</td><td>45.25 h</td><td>95.72</td></tr>
+</tbody></table>
+<p>In June 2019 the pattern took 18 hours to cover the first 87 miles and 24.25 hours to cover the next 138. That works out to 4.8 and 5.7 miles per hour. The second leg was faster in every eligible window. Assuming one speed gave too much distance to the slower leg.</p>
+<p><a href="https://pubs.usgs.gov/fs/FS-168-97/">Earlier dye experiments</a> showed that changes in flow can move through the canyon much faster than the water itself. We measured how long a pattern takes to reappear. Changing channel shape, tributaries, wave distortion and the way gauges estimate flow can all affect that timing.</p>
+<p>In January 2024 the raw end-to-end correlation was 0.838 at the best delay and 0.812 a day earlier. After removing the routine from three-hour changes, the corresponding scores were 0.610 and 0.312. The best match became easier to distinguish even though its score fell.</p>
+
+<h3 data-short-title="Missing data">How five missing readings cost 1,170 starting times</h3>
+<p>We required the same starting times for every possible delay. A missing downstream reading can rule out many starts because we test shifts up to three days in either direction. Five missing quarter hours at the middle gauge in January 2019 left only 750 of 1,920 starts for the first leg. We required 1,344.</p>
+<p>In spring 2023, during a <a href="https://www.usbr.gov/uc/progact/amp/ltemp.html">high-flow experiment</a>, the first leg had 1,261 starts. The end gauges still gave a strong match. Dropping April 24–28 as starting times changed their best delay from 35.75 to 40 hours. The release can still enter daily means and shifted downstream samples.</p>
+<p><strong>Both planned tests remain inconclusive.</strong> The original test required all four January and June windows. A separate timing prediction required both spring windows. Allowing different starts for different delays afterward gave mile 96.05 in January 2019 and mile 100 in spring 2023. That last estimate missed by 13 miles.</p>
+
+<details><summary>Methods and controls</summary>
+<p>We used the first 28 days of January and June in 2019 and 2024. We kept approved, unflagged discharge at exact quarter hours in Coordinated Universal Time. We excluded 481 readings between those slots. At each gauge we subtracted flow three hours earlier and then removed the average such change for that time of day across the window. This uses the full record and cannot serve as a real-time forecast.</p>
+<p>We compared the gauges in pairs across 577 delays, from −72 to +72 hours. We used days 5–24 for starting times. We required a unique positive delay away from the endpoints, correlation at least 0.50 and a lead of at least 0.05 over both the best nonpositive delay and the alternatives one day away. The two leg delays had to sum to within two hours of the direct measurement. The position had to be within ten miles of mile 87.</p>
+<p>All three eligible original windows passed those checks. Using unadjusted flow failed the January 2024 separation checks for all three pairs. The apparent position stayed too far downstream even after we removed each of four five-day blocks of starting times separately.</p>
+</details>
+<details><summary>Spring prediction and limits</summary>
+<p>We rounded the mean of the first three estimates to mile 95.5. Before opening the spring records we predicted the first leg would take 95.5 divided by 225 times the end-to-end delay, within one hour and closer than using 87 divided by 225. We chose April 10 through May 7 in 2023 to include the April 24–27 release and used the same dates in 2024.</p>
+<p>In spring 2024 the prediction gave 19.21 hours against 19.25 measured, compared with 17.50 from the mile ratio. The sampling interval was 15 minutes. The 2023 gap prevents a two-window verdict. Timing estimates share gauges and overlapping observations. The results cannot establish a general correction for other seasons or rivers.</p>
+</details>
+<details><summary>Sources and reproduction</summary>
+<p>U.S. Geological Survey, <a href="https://api.waterdata.usgs.gov/">National Water Information System</a>, continuous discharge, accessed December 27, 2026. Gauges at <a href="https://waterdata.usgs.gov/monitoring-location/USGS-09380000/">Lees Ferry</a>, <a href="https://waterdata.usgs.gov/monitoring-location/USGS-09402500/">near Grand Canyon</a> and <a href="https://waterdata.usgs.gov/monitoring-location/USGS-09404200/">above Diamond Creek</a>. The <a href="https://pubs.usgs.gov/publication/fs20263002/full">Lees Ferry station history</a> describes daily cycling. We drew the charts from our calculations.</p>
+<p>We saved each local plan before opening its study records. Neither plan has an independent timestamp. <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/canyon-pulses.md">Report, plans and source hashes</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/canyon_pulses.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script><script src="canyon-pulses.js"></script>
+</body></html>
