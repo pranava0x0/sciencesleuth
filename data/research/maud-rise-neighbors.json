@@ -1,0 +1,669 @@
+{
+  "plan_sha256": "4f96720bb6f1cb9f8eb03321a8100f0d03575b9ab4c9e58a030aae2719156654",
+  "original_sha256": "3864386bcd6b1894603be72e963f14d61c1fb57c8cea79bd511aa54dbe137689",
+  "accessed": "2026-12-27",
+  "source": "Fetterer et al. (2025), NSIDC Sea Ice Index v4, doi:10.7265/a98x-0f50, daily Southern Hemisphere concentration. Same units as maud-rise.json.",
+  "maps": {
+    "20170928": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/09_Sep/S_20170928_concentration_v4.0.tif",
+      "sha256": "a995c44b6e74fb12cbec20447573ccd06ee396ca0fc8e722499ff11a62a4c634",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53362,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              62,
+              127
+            ],
+            "km": 196.08,
+            "patch": 776,
+            "escape": 764
+          },
+          "diagonal": {
+            "rc": [
+              62,
+              127
+            ],
+            "km": 196.08,
+            "patch": 776,
+            "escape": 760
+          },
+          "wide": {
+            "rc": [
+              62,
+              127
+            ],
+            "km": 196.08,
+            "patch": 776,
+            "escape": 776
+          },
+          "single": {
+            "rc": [
+              63,
+              127
+            ],
+            "km": 184.2634,
+            "patch": 756,
+            "escape": 764
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              62,
+              167
+            ],
+            "km": 124.093,
+            "patch": 150,
+            "escape": 788
+          },
+          "diagonal": {
+            "rc": [
+              62,
+              167
+            ],
+            "km": 124.093,
+            "patch": 150,
+            "escape": 788
+          },
+          "wide": {
+            "rc": [
+              62,
+              167
+            ],
+            "km": 124.093,
+            "patch": 150,
+            "escape": 796
+          },
+          "single": {
+            "rc": [
+              64,
+              163
+            ],
+            "km": 20.2784,
+            "patch": 150,
+            "escape": 788
+          },
+          "cells50": 99,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 880,
+            "escape": 876
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 880,
+            "escape": 872
+          },
+          "wide": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 880,
+            "escape": 884
+          },
+          "single": {
+            "rc": [
+              65,
+              184
+            ],
+            "km": 187.2938,
+            "patch": 860,
+            "escape": 876
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20171029": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/10_Oct/S_20171029_concentration_v4.0.tif",
+      "sha256": "5846147b828e3e6879f8e89eeecc8a591f74f08fefe2f35d88fdbf6d437cace1",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 54394,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              65,
+              131
+            ],
+            "km": 72.5897,
+            "patch": 844,
+            "escape": 856
+          },
+          "diagonal": {
+            "rc": [
+              65,
+              131
+            ],
+            "km": 72.5897,
+            "patch": 844,
+            "escape": 856
+          },
+          "wide": {
+            "rc": [
+              65,
+              131
+            ],
+            "km": 72.5897,
+            "patch": 844,
+            "escape": 860
+          },
+          "single": {
+            "rc": [
+              64,
+              132
+            ],
+            "km": 67.2859,
+            "patch": 828,
+            "escape": 856
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              64,
+              161
+            ],
+            "km": 34.0276,
+            "patch": 150,
+            "escape": 872
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              161
+            ],
+            "km": 34.0276,
+            "patch": 150,
+            "escape": 872
+          },
+          "wide": {
+            "rc": [
+              64,
+              161
+            ],
+            "km": 34.0276,
+            "patch": 150,
+            "escape": 880
+          },
+          "single": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 872
+          },
+          "cells50": 108,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              66,
+              185
+            ],
+            "km": 153.7139,
+            "patch": 864,
+            "escape": 872
+          },
+          "diagonal": {
+            "rc": [
+              66,
+              185
+            ],
+            "km": 153.7139,
+            "patch": 864,
+            "escape": 872
+          },
+          "wide": {
+            "rc": [
+              66,
+              185
+            ],
+            "km": 153.7139,
+            "patch": 864,
+            "escape": 880
+          },
+          "single": {
+            "rc": [
+              66,
+              185
+            ],
+            "km": 153.7139,
+            "patch": 848,
+            "escape": 872
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20171004": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/10_Oct/S_20171004_concentration_v4.0.tif",
+      "sha256": "a65417d2ea825604c36fec091bd3b061821bd80a651186a1b5435b012c1362f8",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53146,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              61,
+              128
+            ],
+            "km": 190.9332,
+            "patch": 792,
+            "escape": 784
+          },
+          "diagonal": {
+            "rc": [
+              61,
+              128
+            ],
+            "km": 190.9332,
+            "patch": 792,
+            "escape": 784
+          },
+          "wide": {
+            "rc": [
+              61,
+              128
+            ],
+            "km": 190.9332,
+            "patch": 792,
+            "escape": 792
+          },
+          "single": {
+            "rc": [
+              65,
+              141
+            ],
+            "km": 184.8156,
+            "patch": 772,
+            "escape": 780
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              64,
+              164
+            ],
+            "km": 43.7365,
+            "patch": 150,
+            "escape": 780
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              164
+            ],
+            "km": 43.7365,
+            "patch": 150,
+            "escape": 780
+          },
+          "wide": {
+            "rc": [
+              64,
+              164
+            ],
+            "km": 43.7365,
+            "patch": 150,
+            "escape": 792
+          },
+          "single": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 780
+          },
+          "cells50": 114,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 712,
+            "escape": 780
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 712,
+            "escape": 780
+          },
+          "wide": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 712,
+            "escape": 792
+          },
+          "single": {
+            "rc": [
+              65,
+              184
+            ],
+            "km": 187.2938,
+            "patch": 684,
+            "escape": 780
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20171104": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/11_Nov/S_20171104_concentration_v4.0.tif",
+      "sha256": "88ffeb2d198950f394da3b24706af2f161841b8a957f428f0a22d726a56f872a",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 55080,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              66,
+              140
+            ],
+            "km": 157.7932,
+            "patch": 780,
+            "escape": 776
+          },
+          "diagonal": {
+            "rc": [
+              66,
+              140
+            ],
+            "km": 157.7932,
+            "patch": 780,
+            "escape": 776
+          },
+          "wide": {
+            "rc": [
+              66,
+              140
+            ],
+            "km": 157.7932,
+            "patch": 780,
+            "escape": 796
+          },
+          "single": {
+            "rc": [
+              66,
+              140
+            ],
+            "km": 157.7932,
+            "patch": 768,
+            "escape": 776
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              66,
+              163
+            ],
+            "km": 62.6899,
+            "patch": 150,
+            "escape": 776
+          },
+          "diagonal": {
+            "rc": [
+              66,
+              163
+            ],
+            "km": 62.6899,
+            "patch": 150,
+            "escape": 776
+          },
+          "wide": {
+            "rc": [
+              66,
+              163
+            ],
+            "km": 62.6899,
+            "patch": 150,
+            "escape": 796
+          },
+          "single": {
+            "rc": [
+              65,
+              162
+            ],
+            "km": 35.9715,
+            "patch": 150,
+            "escape": 776
+          },
+          "cells50": 148,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              66,
+              196
+            ],
+            "km": 150.0329,
+            "patch": 748,
+            "escape": 764
+          },
+          "diagonal": {
+            "rc": [
+              66,
+              196
+            ],
+            "km": 150.0329,
+            "patch": 748,
+            "escape": 760
+          },
+          "wide": {
+            "rc": [
+              66,
+              196
+            ],
+            "km": 150.0329,
+            "patch": 748,
+            "escape": 788
+          },
+          "single": {
+            "rc": [
+              65,
+              196
+            ],
+            "km": 162.3552,
+            "patch": 704,
+            "escape": 764
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    }
+  },
+  "cutoffs": [
+    300,
+    400,
+    500,
+    600,
+    700
+  ],
+  "series": {
+    "20170928": [
+      {
+        "n": 53,
+        "outside": false
+      },
+      {
+        "n": 78,
+        "outside": false
+      },
+      {
+        "n": 99,
+        "outside": false
+      },
+      {
+        "n": 144,
+        "outside": false
+      },
+      {
+        "n": 212,
+        "outside": false
+      }
+    ],
+    "20171029": [
+      {
+        "n": 70,
+        "outside": false
+      },
+      {
+        "n": 86,
+        "outside": false
+      },
+      {
+        "n": 108,
+        "outside": false
+      },
+      {
+        "n": 140,
+        "outside": false
+      },
+      {
+        "n": 178,
+        "outside": false
+      }
+    ],
+    "20171001": [
+      {
+        "n": 67,
+        "outside": false
+      },
+      {
+        "n": 87,
+        "outside": false
+      },
+      {
+        "n": 116,
+        "outside": false
+      },
+      {
+        "n": 165,
+        "outside": false
+      },
+      {
+        "n": 266,
+        "outside": false
+      }
+    ],
+    "20171101": [
+      {
+        "n": 43,
+        "outside": false
+      },
+      {
+        "n": 68,
+        "outside": false
+      },
+      {
+        "n": 92,
+        "outside": false
+      },
+      {
+        "n": 123,
+        "outside": false
+      },
+      {
+        "n": 160,
+        "outside": false
+      }
+    ],
+    "20171004": [
+      {
+        "n": 66,
+        "outside": false
+      },
+      {
+        "n": 86,
+        "outside": false
+      },
+      {
+        "n": 114,
+        "outside": false
+      },
+      {
+        "n": 143,
+        "outside": false
+      },
+      {
+        "n": 238,
+        "outside": false
+      }
+    ],
+    "20171104": [
+      {
+        "n": 90,
+        "outside": false
+      },
+      {
+        "n": 116,
+        "outside": false
+      },
+      {
+        "n": 148,
+        "outside": false
+      },
+      {
+        "n": 176,
+        "outside": false
+      },
+      {
+        "n": 286,
+        "outside": false
+      }
+    ]
+  }
+}
