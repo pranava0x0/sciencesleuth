@@ -572,6 +572,16 @@
       "work": "Four station paths point to the Apollo 17 crater. The printed handbook resolves a 338 km discrepancy in indexed text.",
       "limit": "The paths may share a calculation. They link known records without independently locating a new crater.",
       "title": "Which Apollo rocket hit the Moon on December 10, 1972?"
+    },
+    {
+      "id": "iceberg-b16",
+      "page": "iceberg-b16.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Brigham Young University lists Antarctic tracks with and without a leading zero.",
+      "work": "We compared six pairs. Only B016 and B16 stayed over 100 km apart in both months.",
+      "limit": "Both files repeat fixed positions. We cannot tell which iceberg each track represents.",
+      "title": "Do B016 and B16 track the same Antarctic iceberg?"
     }
   ]
 }
