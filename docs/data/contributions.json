@@ -602,6 +602,16 @@
       "work": "We found the boundary among 288 cuts and used its edges to put two other sets of eight maps in order.",
       "limit": "We simulated lost dates on consecutive maps. The edges alone cannot give an absolute date.",
       "title": "Can the edges of eight Antarctic ozone maps put them back in order?"
+    },
+    {
+      "id": "ice-barometers",
+      "page": "ice-barometers.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Five Antarctic weather station records share a catalog point.",
+      "work": "Each station’s January 2022 file header gives coordinates within 13.5 km of its January 2021 and 2023 header coordinates, yet 683 to 982 km from the catalog point.",
+      "limit": "The gaps compare records and cannot establish instrument movement. Pressure changes failed to distinguish the predicted regions. The cause of the shared value remains open.",
+      "title": "Do five Antarctic weather station files agree with their shared catalog point?"
     }
   ]
 }
