@@ -682,6 +682,16 @@
       "work": "On withheld ground speeds, a narrow curve cut error by 56% in the creeping section and a broad curve cut it by 71% at Carrizo, each compared with the other curve.",
       "limit": "Two selected sections cannot establish locking depth or predict earthquakes.",
       "title": "How sharply does ground motion change across the San Andreas Fault?"
+    },
+    {
+      "id": "wind-turn",
+      "page": "wind-turn.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Northern Hemisphere cyclones often have stronger winds on their right.",
+      "work": "Wind reach identified the westbound snapshot in 46 of 52 Atlantic pairs. Only 27 showed the expected switch in sides.",
+      "limit": "Picking the earlier snapshot got 45 right. The Pacific sample was too small for a verdict.",
+      "title": "Can a cyclone’s wind pattern tell you which way it traveled?"
     }
   ]
 }
