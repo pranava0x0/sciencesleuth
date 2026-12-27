@@ -582,6 +582,16 @@
       "work": "We compared six pairs. Only B016 and B16 stayed over 100 km apart in both months.",
       "limit": "Both files repeat fixed positions. We cannot tell which iceberg each track represents.",
       "title": "Do B016 and B16 track the same Antarctic iceberg?"
+    },
+    {
+      "id": "antarctic-clock",
+      "page": "antarctic-clock.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The Sun changes height throughout an Antarctic summer day.",
+      "work": "Daily temperature timing placed all eleven stations within 30° of their recorded longitude in two summers.",
+      "limit": "The allowance spans two hours either side of the target. Winter performance varied and nearby stations can be confused.",
+      "title": "Can a thermometer give away its longitude under the midnight sun?"
     }
   ]
 }
