@@ -652,6 +652,16 @@
       "work": "With gaps preserved, the east and west counts recovered both starting dates among 91 possibilities each.",
       "limit": "We simulated lost dates. Counting a fourth point that Galileo doubted turned February’s win into a tie.",
       "title": "Can Jupiter’s moons date a torn page of Galileo’s log?"
+    },
+    {
+      "id": "maud-rise",
+      "page": "maud-rise.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "An opening formed in the Weddell Sea ice near Maud Rise in 2017.",
+      "work": "At a 50% ice cover cutoff, the patch shrank from 116 to 92 grid cells between October 1 and November 1.",
+      "limit": "Moving both dates three days earlier or later reversed the comparison. These snapshots cannot establish a seasonal trend.",
+      "title": "Did the opening in Antarctica’s Weddell Sea shrink in a month?"
     }
   ]
 }
