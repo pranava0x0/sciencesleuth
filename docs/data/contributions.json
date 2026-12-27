@@ -662,6 +662,16 @@
       "work": "At a 50% ice cover cutoff, the patch shrank from 116 to 92 grid cells between October 1 and November 1.",
       "limit": "Moving both dates three days earlier or later reversed the comparison. These snapshots cannot establish a seasonal trend.",
       "title": "Did the opening in Antarctica’s Weddell Sea shrink in a month?"
+    },
+    {
+      "id": "canyon-pulses",
+      "page": "canyon-pulses.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Changes in flow travel downstream from Glen Canyon Dam.",
+      "work": "Assuming one pulse speed put the gauge at river mile 87 near mile 95 or 96 in four eligible windows.",
+      "limit": "Two more windows lacked enough comparable readings, leaving both planned tests inconclusive.",
+      "title": "Can a river pulse locate a gauge in the Grand Canyon?"
     }
   ]
 }
