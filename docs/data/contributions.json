@@ -592,6 +592,16 @@
       "work": "Daily temperature timing placed all eleven stations within 30° of their recorded longitude in two summers.",
       "limit": "The allowance spans two hours either side of the target. Winter performance varied and nearby stations can be confused.",
       "title": "Can a thermometer give away its longitude under the midnight sun?"
+    },
+    {
+      "id": "ozone-seam",
+      "page": "ozone-seam.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "NASA documents a time difference across the edges of daily ozone maps.",
+      "work": "We found the boundary among 288 cuts and used its edges to put two other sets of eight maps in order.",
+      "limit": "We simulated lost dates on consecutive maps. The edges alone cannot give an absolute date.",
+      "title": "Can the edges of eight Antarctic ozone maps put them back in order?"
     }
   ]
 }
