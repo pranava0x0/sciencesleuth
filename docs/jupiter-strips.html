@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Jupiter’s moons date a torn page of Galileo’s log? — Science Sleuth</title>
+<meta name="description" content="Hiding the dates on two sequences of Galileo’s observations left enough information to recover both starts. Erasing the gaps made the order harder to reconstruct.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="jupiter-strips.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case jupiter">
+<p class="category">Space · Historical astronomy</p>
+<h2>Can Jupiter’s moons date a torn page of Galileo’s log?</h2>
+<p>We hid the dates on two stretches of Galileo’s 1610 observations. Counting points on each side of Jupiter recovered <strong>both starting dates</strong> among 91 possibilities. Counting one more point that Galileo himself was unsure about turned February’s win into a tie. We simulated the damage using a published translation.</p>
+
+<section id="desk" hidden>
+<h3 data-short-title="Match the log">Slide the sky past the log</h3>
+<p>Try the best wrong date. Then choose February and count the faint point that Galileo sometimes thought he saw.</p>
+<div class="choices">
+<label>Log fragment<select id="strip"><option>January</option><option>February</option></select></label>
+<label>Reading order<select id="mode"><option>Original</option><option>Swap east and west</option><option>Reverse nights</option><option>Reverse and swap</option></select></label>
+</div>
+<label id="doubt" hidden><input id="extra" type="checkbox"> Count a fourth point east on February 8</label>
+<div class="shortcuts"><button id="right" type="button">Published date</button><button id="wrong" type="button">Best wrong date</button><button id="week" type="button">A week later</button></div>
+<label class="date" for="start">First calendar day <output id="when" for="start"></output></label>
+<input id="start" type="range" min="0" max="90" step="1" value="37">
+<div id="verdict" role="status" aria-atomic="true"></div>
+<figure>
+<figcaption>The striped disk is Jupiter. Each dot counts one point. East is left. Spacing is schematic. A dash means we skipped that night. Each extra or missing dot on either side costs one error.</figcaption>
+<table class="strips">
+<caption class="sr">Log and model by calendar day. Counts are east then west.</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Log</th><th scope="col">Model</th><th scope="col">Error</th></tr></thead>
+<tbody id="nightly"></tbody>
+</table>
+</figure>
+</section>
+
+<h3 data-short-title="Why the sides matter">What the total misses</h3>
+<p>On January 7 Galileo reported two points east of Jupiter and one west. The next evening he saw three to the west. A tally of three on each night loses the change that caught his attention.</p>
+<p>We compared each 17-day fragment with modern calculations of the moons’ positions. Each of 91 possible start dates had four possible readings, giving <strong>364 choices per fragment</strong>. Lower error wins.</p>
+<table class="scores">
+<caption>Errors with gaps preserved and doubtful points excluded</caption>
+<thead><tr><th scope="col">Published start</th><th scope="col">Right date and order</th><th scope="col">Best wrong start</th><th scope="col">Nights exact at right date</th></tr></thead>
+<tbody><tr><th scope="row">Jan 7</th><td>7</td><td>12 · Feb 21</td><td>8 of 14</td></tr>
+<tr><th scope="row">Feb 1</th><td>10</td><td>12 · Jan 27</td><td>7 of 15</td></tr></tbody>
+</table>
+<p>Both correct readings still won after dropping any one observed night. Using just the totals in forward order produced a three-way tie for January. Five wrong dates beat February’s real start.</p>
+<p><strong>One uncertain point can erase that advantage.</strong> On <a href="https://www.gutenberg.org/files/46036/46036-h/46036-h.htm#Page_59">February 8</a> Galileo described three eastern points and wondered if he could see a fourth. Counting it raises the error at February 1 from 10 to 11. It also lowers the error at January 27 from 12 to 11 with nights reversed and east and west swapped.</p>
+<p>We tried that change after scoring, along with every other single addition or deletion that left one to four points that night. Seven of 50 changes in February produced a tie. All 44 changes in January kept the correct answer alone in first place. These are possible edits, with no estimate of how likely each is.</p>
+<h3 data-short-title="Missing nights">What if the blank nights vanished too?</h3>
+<p>Cloud kept Galileo from observing on January 9 and 14. We also left out January 20 because he was unsure how many points he saw to the west. Could we put the three gaps back without knowing their dates?</p>
+<p>We tried all <strong>247,520</strong> ways to fit January’s 14 entries into the 17 days across all starts and readings. Two arrangements did better than the real one. Both kept January 7 as the start, but both filled January 9 and left January 12 blank instead.</p>
+<p>In February, two of 49,504 arrangements tied for first. One was right. The other moved a cloudy night from February 14 to February 12. The dates of individual entries can be uncertain even when the first date looks secure.</p>
+
+<h3 data-short-title="A week apart">Why try a week later?</h3>
+<p>Three of the moons take roughly a quarter week, half a week and one week to circle Jupiter. We predicted that a shift of seven days would fool the model more often than six or eight. The seven-day shift gave fewer errors in all four comparisons, earlier and later for each fragment. It still lost badly to the right date. The fourth moon takes nearly 17 days to orbit.</p>
+<details><summary>Methods, controls and failed checks</summary>
+<p>We used the opening sequence and the first 17 dates of the next month. We took the first clear count each evening and kept the gaps. The search ran from December 1, 1609 to March 1, 1610 for the first day. The dates were known to us. We wrote local plans before scoring, without independent timestamps. Erasing the gaps was a follow-up on the same entries.</p>
+<p>We used 18:00 Universal Time for every evening. This approximates an evening observation in Italy. Galileo recorded different times, sometimes much later. At 17:00 and 19:00 both full fragments still won. At 17:00 February lost its unique win in four of 15 single-night removals.</p>
+<p>We hid moons projected within two Jupiter radii of the center and merged neighbors less than a radius apart on the same side. With only a one-radius cutoff and no merging, errors rose from 7 to 12 and from 10 to 15 at the correct dates; February then fell to second place. The simple rule ignores eclipses and vertical separation. It cannot establish what Galileo’s telescope resolved.</p>
+<p>Astronomy Engine and the Jet Propulsion Laboratory’s Horizons service agreed on the model counts on all 107 nights at 18:00. They check the calculation using modern orbital models. The observations come from one published account.</p>
+</details>
+<details><summary>Sources and reproduction</summary>
+<p>Galileo Galilei, <a href="https://www.gutenberg.org/files/46036/46036-h/46036-h.htm#Page_45">The Sidereal Messenger</a>, translated by Edward Stafford Carlos, January 7–23 and February 1–17. We used the text alongside figures 1–21 and 31–51. The <a href="https://www.gutenberg.org/ebooks/46036">edition is public domain in the United States</a>. The diagrams here are our own.</p>
+<p><a href="https://doi.org/10.1140/epjh/s13129-026-00130-4">Earlier researchers compared Galileo’s drawings and angular measurements with calculated positions</a>. Our test asks how much dating information survives when we keep only counts and gaps.</p>
+<p><a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> · <a href="https://ssd.jpl.nasa.gov/horizons/">NASA/JPL Horizons</a> · <a href="https://ssd.jpl.nasa.gov/sats/elem/">Satellite orbits</a> · <a href="https://ssd.jpl.nasa.gov/planets/phys_par.html">Jupiter’s radius</a></p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/jupiter-strips.md">Report, plans and source checks</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/jupiter-strips-counts.json">Count ledger</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/jupiter_strips.py">Reproduction code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script type="application/json" id="ledger">{"strips":[["21","03","-","20","20","11","13","-","04","12","11","11","12","-","31","13","21"],["21","12","12","22","-","11","20","30","21","20","21","22","22","-","30","12","11"]],"sky":["11","22","12","22","31","30","22","21","22","01","02","22","31","13","12","13","12","02","30","40","21","31","22","31","12","20","31","12","12","13","22","04","01","21","11","31","21","21","13","21","30","21","31","13","12","04","12","11","11","22","13","31","12","21","31","20","21","21","21","02","12","22","21","12","02","22","04","13","21","30","21","20","31","13","22","11","31","13","12","12","03","13","12","31","12","31","21","12","22","22","40","21","21","12","12","13","02","31","13","22","12","21","12","12","40","22","31"]}</script>
+<script src="navigation.js?v=1"></script><script src="jupiter-strips.js"></script>
+</body></html>
