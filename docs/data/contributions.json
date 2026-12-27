@@ -642,6 +642,16 @@
       "work": "A 2018 model reduced squared error in the hourly difference between the lake ends by 11.08% in 2023. Restarting the clock raised it by 23.66%.",
       "limit": "Both comparisons use measured daily averages. Four other years agreed with the predicted direction of a slower change but cannot establish a cycle.",
       "title": "Can Lake Superior keep lunar time for five years?"
+    },
+    {
+      "id": "jupiter-strips",
+      "page": "jupiter-strips.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Galileo recorded points of light on either side of Jupiter.",
+      "work": "With gaps preserved, the east and west counts recovered both starting dates among 91 possibilities each.",
+      "limit": "We simulated lost dates. Counting a fourth point that Galileo doubted turned February’s win into a tie.",
+      "title": "Can Jupiter’s moons date a torn page of Galileo’s log?"
     }
   ]
 }
