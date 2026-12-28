@@ -1,0 +1,345 @@
+{
+ "note": "Heights from REMA strips (sites) and ICESat-2 ATL06 (laser). Measured values are written by scripts/ice_drops.py.",
+ "sites": [
+  {
+   "id": "venable",
+   "name": "Edge of Venable Ice Shelf",
+   "cell": "s74w088",
+   "lat": -73.245,
+   "lon": -87.781,
+   "halfKm": 9,
+   "beforeDate": "7 Jan 2016",
+   "afterDate": "2 Oct 2024",
+   "before": "SETSM_s2s041_WV03_20160107_1040010017A8D800_1040010016110000_2m_lsf_seg1",
+   "after": "SETSM_s2s041_WV02_20241002_1030010106497900_1030010106788800_2m_seg1",
+   "measured": {
+    "deepestM": 71.6,
+    "areaKm2": 32.78,
+    "volumeMillionM3": 627.0,
+    "surroundingScatterM": 1.7,
+    "coveredShare": 1.0
+   }
+  },
+  {
+   "id": "ninnis",
+   "name": "Ninnis Glacier",
+   "cell": "s69e147",
+   "lat": -68.648,
+   "lon": 147.055,
+   "halfKm": 9,
+   "beforeDate": "2 Oct 2018",
+   "afterDate": "1 Feb 2023",
+   "before": "SETSM_s2s041_WV02_20181002_1030010086110A00_10300100868ADC00_2m_lsf_seg2",
+   "after": "SETSM_s2s041_WV03_20230201_104001008129E600_10400100812CAD00_2m_seg1",
+   "measured": {
+    "deepestM": 44.8,
+    "areaKm2": 32.17,
+    "volumeMillionM3": 557.3,
+    "surroundingScatterM": 1.0,
+    "coveredShare": 1.0
+   }
+  },
+  {
+   "id": "byrd",
+   "name": "Marie Byrd Land coast",
+   "cell": "s76w137",
+   "lat": -75.394,
+   "lon": -136.529,
+   "halfKm": 7,
+   "beforeDate": "2 Apr 2018",
+   "afterDate": "30 Oct 2020",
+   "before": "SETSM_s2s041_WV01_20180402_102001006E7D3900_1020010072AEF300_2m_lsf_seg1",
+   "after": "SETSM_s2s041_WV02_20201030_10300100AF1B3100_10300100B0BF1500_2m_lsf_seg1",
+   "measured": {
+    "deepestM": 26.9,
+    "areaKm2": 17.48,
+    "volumeMillionM3": 227.1,
+    "surroundingScatterM": 1.2,
+    "coveredShare": 1.0
+   }
+  },
+  {
+   "id": "sabrina",
+   "name": "Inland of Moscow University Ice Shelf",
+   "cell": "s68e121",
+   "lat": -67.656,
+   "lon": 121.413,
+   "halfKm": 7,
+   "beforeDate": "7 Apr 2018",
+   "afterDate": "14 Dec 2024",
+   "before": "SETSM_s2s041_WV01_20180407_1020010071C1BD00_1020010073DE9E00_2m_lsf_seg1",
+   "after": "SETSM_s2s041_WV03_20241214_104001009D16C100_104001009E910E00_2m_seg1",
+   "measured": {
+    "deepestM": 21.3,
+    "areaKm2": 18.73,
+    "volumeMillionM3": 213.0,
+    "surroundingScatterM": 0.7,
+    "coveredShare": 1.0
+   }
+  },
+  {
+   "id": "hudson",
+   "name": "Hudson Mountains",
+   "cell": "s75w100",
+   "lat": -74.473,
+   "lon": -99.574,
+   "halfKm": 2,
+   "beforeDate": "6 Dec 2019",
+   "afterDate": "29 Dec 2019",
+   "before": "SETSM_s2s041_WV01_20191206_1020010092DFC300_102001008F3D2200_2m_lsf_seg1",
+   "after": "SETSM_s2s041_WV01_20191229_1020010092691E00_1020010092613600_2m_lsf_seg3",
+   "measured": {
+    "deepestM": 15.6,
+    "areaKm2": 0.19,
+    "volumeMillionM3": 1.9,
+    "surroundingScatterM": 0.2,
+    "coveredShare": 0.91
+   }
+  },
+  {
+   "id": "amery2024",
+   "name": "Amery Ice Shelf",
+   "cell": "s71e072",
+   "lat": -70.5625,
+   "lon": 72.5034,
+   "halfKm": 3,
+   "beforeDate": "18 Oct 2023",
+   "afterDate": "18 Dec 2024",
+   "before": "SETSM_s2s041_WV02_20231018_10300100EEB62400_10300100EECEBD00_2m_seg1",
+   "after": "SETSM_s2s041_WV01_20241218_10200101094F2A00_1020010109C5F400_2m_seg1",
+   "measured": {
+    "deepestM": 28.6,
+    "areaKm2": 0.94,
+    "volumeMillionM3": 14.5,
+    "surroundingScatterM": 0.8,
+    "coveredShare": 1.0
+   }
+  },
+  {
+   "id": "amery2023",
+   "name": "Upper Amery, 2023 trench",
+   "cell": "s72e067",
+   "lat": -71.921,
+   "lon": 67.871,
+   "halfKm": 3,
+   "beforeDate": "9 Sep 2023",
+   "afterDate": "25 Oct 2024",
+   "before": "SETSM_s2s041_WV02_20230909_10300100ED957500_10300100EDA9C400_2m_seg1",
+   "after": "SETSM_s2s041_WV01_20241025_10200101052B7900_10200101060A8600_2m_seg1",
+   "measured": {
+    "deepestM": 53.0,
+    "areaKm2": 0.34,
+    "volumeMillionM3": 8.2,
+    "surroundingScatterM": 0.6,
+    "coveredShare": 1.0
+   }
+  },
+  {
+   "id": "amery2021",
+   "name": "Upper Amery, 2021 hollow",
+   "cell": "s73e068",
+   "lat": -72.555,
+   "lon": 68.535,
+   "halfKm": 3,
+   "beforeDate": "16 Nov 2020",
+   "afterDate": "5 Oct 2021",
+   "before": "SETSM_s2s041_WV03_20201116_1040010062525C00_10400100627C7200_2m_lsf_seg1",
+   "after": "SETSM_s2s041_WV03_20211005_104001006D2CFC00_1040010070A8E000_2m_lsf_seg1",
+   "measured": {
+    "deepestM": 75.6,
+    "areaKm2": 1.04,
+    "volumeMillionM3": 28.4,
+    "surroundingScatterM": 0.3,
+    "coveredShare": 1.0
+   }
+  }
+ ],
+ "laser": {
+  "venable": {
+   "title": "laser height of the ice surface",
+   "unit": "metres above the reference ellipsoid",
+   "source": "ICESat-2 ATL06, ground track 1124, beam gt1, middle 1 km",
+   "heights": [
+    [
+     "2020-06-07",
+     154.7
+    ],
+    [
+     "2020-09-06",
+     154.7
+    ],
+    [
+     "2021-03-07",
+     153.8
+    ],
+    [
+     "2021-06-06",
+     153.0
+    ],
+    [
+     "2022-09-04",
+     149.0
+    ],
+    [
+     "2022-12-04",
+     147.1
+    ],
+    [
+     "2023-09-03",
+     139.5
+    ],
+    [
+     "2023-12-03",
+     135.0
+    ],
+    [
+     "2024-03-03",
+     130.5
+    ],
+    [
+     "2024-11-29",
+     116.8
+    ],
+    [
+     "2026-08-27",
+     87.2
+    ]
+   ]
+  },
+  "ninnis": {
+   "title": "laser height, relative to 2019–22",
+   "unit": "metres",
+   "source": "ICESat-2 ATL06, ground tracks 1244 and 1358, beam pair 2, mean over the sunken stretch",
+   "heights": [
+    [
+     "2019-06-18",
+     0.52
+    ],
+    [
+     "2019-06-26",
+     0.52
+    ],
+    [
+     "2019-09-17",
+     0.21
+    ],
+    [
+     "2019-09-24",
+     -0.03
+    ],
+    [
+     "2020-03-17",
+     -0.3
+    ],
+    [
+     "2020-06-23",
+     -0.03
+    ],
+    [
+     "2020-09-22",
+     -0.36
+    ],
+    [
+     "2021-03-15",
+     -0.2
+    ],
+    [
+     "2021-03-22",
+     -0.21
+    ],
+    [
+     "2021-06-14",
+     -0.1
+    ],
+    [
+     "2021-06-21",
+     -0.03
+    ],
+    [
+     "2021-12-12",
+     0.42
+    ],
+    [
+     "2021-12-20",
+     0.45
+    ],
+    [
+     "2022-03-21",
+     0.14
+    ],
+    [
+     "2022-06-12",
+     0.1
+    ],
+    [
+     "2022-06-20",
+     0.13
+    ],
+    [
+     "2022-09-11",
+     -9.36
+    ],
+    [
+     "2022-12-11",
+     -31.86
+    ],
+    [
+     "2022-12-18",
+     -33.07
+    ],
+    [
+     "2023-06-10",
+     -33.4
+    ],
+    [
+     "2023-09-17",
+     -28.67
+    ],
+    [
+     "2023-12-09",
+     -25.47
+    ],
+    [
+     "2024-03-09",
+     -21.94
+    ],
+    [
+     "2024-12-06",
+     -14.71
+    ],
+    [
+     "2024-12-14",
+     -14.5
+    ],
+    [
+     "2025-06-13",
+     -10.82
+    ],
+    [
+     "2025-12-05",
+     -8.44
+    ],
+    [
+     "2025-12-12",
+     -7.83
+    ],
+    [
+     "2026-03-05",
+     -7.27
+    ],
+    [
+     "2026-03-13",
+     -6.79
+    ],
+    [
+     "2026-06-04",
+     -7.29
+    ],
+    [
+     "2026-09-10",
+     -4.64
+    ]
+   ]
+  }
+ }
+}
