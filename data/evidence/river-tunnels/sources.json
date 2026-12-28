@@ -1,0 +1,201 @@
+{
+ "quotes": {
+  "art_date": "March 28, 2018",
+  "art_commissioned": "Today, the District of Columbia Water and Sewer Authority (DC Water) commissioned its 7-mile-long tunnel segment that will substantially reduce combined sewer overflows to the Anacostia River, dramatically improving the river\u2019s health.",
+  "art_80": "Combined with the new 225 million-gallon-per-day Wet Weather Treatment Facility at Blue Plains, this tunnel portion will reduce combined sewer overflows by more than 80 percent.",
+  "art_next": "The complete tunnel system will capture 98 percent of sewage overflows to the Anacostia.",
+  "nebt_operation": "The NEBT was placed in operation on September 15, 2023.",
+  "nebt_98": "It completes all the CSO controls required for the Anacostia River, providing a 98% reduction in CSO overflow volume in an average rainfall year.",
+  "prt_2030": "When completed in 2030, the tunnel will improve water quality and aesthetics of the Potomac River for the benefit of all."
+ },
+ "catalog": {
+  "01651827": {
+   "name": "Anacostia River nr Buzzard Point at Washington, DC",
+   "oxygen_series": [],
+   "parameters": [
+    "00010",
+    "00060",
+    "00065",
+    "00095",
+    "63160",
+    "63680",
+    "72137"
+   ]
+  },
+  "01651812": {
+   "name": "ANACOSTIA RIVER AT ANACOSTIA PARK BOAT RAMP, DC",
+   "oxygen_series": [
+    [
+     "dv",
+     "2023-04-12",
+     "2023-10-04"
+    ],
+    [
+     "qw",
+     "2023-05-02",
+     "2023-10-02"
+    ],
+    [
+     "uv",
+     "2023-04-11",
+     "2023-10-05"
+    ]
+   ],
+   "parameters": [
+    "00010",
+    "00065",
+    "00095",
+    "00300",
+    "00400",
+    "63680"
+   ]
+  }
+ },
+ "dcwater_page_sha256": {
+  "art": "b493adef0be55b9f21369d571ff72a4876f3d76716682ff4491e32d1158a428e",
+  "nebt": "b6373e8681dd553320c47d3cb1bbd37a90645a429e9b62c12b99b659c16954b5",
+  "prt": "ab757a22b96039b8fa77efc1d6e575fc5ba0fd9fc7ddd05b77406705ef891b96"
+ },
+ "tidal_continuous": {
+  "site": "01651812",
+  "qualifier_counts": {
+   "A": 50854
+  },
+  "readings": 50854,
+  "first": "2023-04-11T11:50:00.000-04:00",
+  "last": "2023-10-05T10:45:00.000-04:00",
+  "readings_per_hour": 12,
+  "needed_per_hour": 9
+ },
+ "riverdale_cadence": [
+  {
+   "year": 2008,
+   "readings_per_hour": 4,
+   "needed": 3
+  },
+  {
+   "year": 2009,
+   "readings_per_hour": 4,
+   "needed": 3
+  },
+  {
+   "year": 2010,
+   "readings_per_hour": 4,
+   "needed": 3
+  },
+  {
+   "year": 2011,
+   "readings_per_hour": 4,
+   "needed": 3
+  },
+  {
+   "year": 2012,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2013,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2014,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2015,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2016,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2017,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2018,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2019,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2020,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2021,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2022,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2023,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2024,
+   "readings_per_hour": 12,
+   "needed": 9
+  },
+  {
+   "year": 2025,
+   "readings_per_hour": 12,
+   "needed": 9
+  }
+ ],
+ "grab_stats": {
+  "doee_rows_selected_stations": 9054,
+  "no_depth_in_id": 3,
+  "median_start_hour": 10.88,
+  "earliest_start_hour": 9.15,
+  "latest_start_hour": 12.9
+ },
+ "raw_sha256": {
+  "dcwater-art-opening-2018.html": "b493adef0be55b9f21369d571ff72a4876f3d76716682ff4491e32d1158a428e",
+  "dcwater-nebt-project.html": "b6373e8681dd553320c47d3cb1bbd37a90645a429e9b62c12b99b659c16954b5",
+  "dcwater-potomac-tunnel-project.html": "ab757a22b96039b8fa77efc1d6e575fc5ba0fd9fc7ddd05b77406705ef891b96",
+  "dv-01649500-00010.json": "3e2099749ad0c03fae233db63002da8ee4ac7e1647d98cdf72a0c0e96106090a",
+  "dv-01649500-00060.json": "6a6379ce9288648ee0f7208252f10d4db67aa171b0e69605ee9f8d5add95d625",
+  "dv-01651000-00060.json": "6cfe8d51698c5bf00ed9b2777717b5ff94817ef5c59af3ec30f1e9fc3ff25c71",
+  "iv-01649500-00300-2008.json": "c04cf6a572a3417ea2d41bb7abe4701df209974bdee96343793a23c246cc5064",
+  "iv-01649500-00300-2009.json": "09558bd0fa1a6f566d56c7b903026b642daee780a3f12f5ab4c8f4c4708483bb",
+  "iv-01649500-00300-2010.json": "85c517732753da1333591f2195057f120935b45a3513cf6f291cabde41314548",
+  "iv-01649500-00300-2011.json": "b572a953f6aad59424cf572a20258cb569abbba0721b5f995842afdafc684dcc",
+  "iv-01649500-00300-2012.json": "7debde04f159db6beae544fd60d99b56f66f223ed1d6fdb59e1bf8a6df62302e",
+  "iv-01649500-00300-2013.json": "2357224bcec572454db9ccb6b47f7883fe2e2e15cdf4acd6656c14bbcb7a7815",
+  "iv-01649500-00300-2014.json": "a10bf449859ac6488afaf0b7e4e71587c8c4b647a231f64af4e5bdb4fd33d51f",
+  "iv-01649500-00300-2015.json": "70eb480317ae53b99cc5301ed10a7af75fee496e1a1a633a0397c12145dbc07c",
+  "iv-01649500-00300-2016.json": "cc4a7d0c2f21cbfab8616a29104b7ec0d66730bd514fb0b1d3f47fa53aacbf0a",
+  "iv-01649500-00300-2017.json": "8eeb5e14be5acc96c3b3390840394fa348892e841ff97f48a550813371afe6cb",
+  "iv-01649500-00300-2018.json": "70c29ae1419357bf3c00910365153c2776c0f03560b20a485219421818619476",
+  "iv-01649500-00300-2019.json": "10214e81076de1336d722d22b6b6131cfbd52a3d9cb8df881527410594753ee4",
+  "iv-01649500-00300-2020.json": "aac9a0adf16e920f3b911bc2dda16a9ac04711342cd3050ad9489e17005610b6",
+  "iv-01649500-00300-2021.json": "f2fac7d7ffc79e6d8cd4c82c2f45af8ba125b86ceeaf07cce43cef9daea0e16c",
+  "iv-01649500-00300-2022.json": "ff50494476223eb56dbddea5734d37b2591a317e831fdcc9a377870a915682d1",
+  "iv-01649500-00300-2023.json": "ea320b2e0acfb84830dc751a7243214d0288b7265a0d6c9d69d382ce7e932e1a",
+  "iv-01649500-00300-2024.json": "8e76ce4468c1a0fc0467bfcede0fa091af2c90c0659faf79b0a145789a81326b",
+  "iv-01649500-00300-2025.json": "54fa2387f2237c5b773e8ff21379c1bd65da9a199d5579f7771c2bfd25570168",
+  "iv-01651812-00300.json": "48c20e79bdc1d4f74cd6b4129f20f0a36d5da40a74af2ab14ccf5e6b92366411",
+  "noaa-dca-daily-2000-2025.json": "a45f06f2c82b9423659984888c338af524cd75872f050fdbc0c8ec1b10e314dc",
+  "site-catalog-01649500.rdb": "f604dd07b02e31ab379d2b5c4595e03cb4b93467a9273e4ccaabe209079910da",
+  "site-catalog-01651812.rdb": "755abdeb01e1d869628fd23d9297bce87b4d01a7c2ee551a1a54478d40c2568b",
+  "site-catalog-01651827.rdb": "4eb039d6f75805aeecbfb13b915fd21096d4897cbf4add74e91cb36bc1537567",
+  "wqp-tidal-do.csv": "e0e6615e6e84aa5ac1d4dedb1f959a1a5b81aa4e49bc0c2335bd82488322c143"
+ }
+}

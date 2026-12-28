@@ -1,0 +1,21 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "dcps_merchant_share",
+ "rows": [
+  {"merchant": "ABC TECHNICAL SOLUTION", "near": 147, "near_total": 731139.94, "other": 482, "other_total": 998293.16},
+  {"merchant": "IN *PRECISION CAPITAL", "near": 74, "near_total": 368231.00, "other": 1067, "other_total": 1602576.58},
+  {"merchant": "METROPOLITAN", "near": 51, "near_total": 253781.36, "other": 1051, "other_total": 1567375.63},
+  {"merchant": "METROPOLITAN OFFICE", "near": 16, "near_total": 79695.88, "other": 487, "other_total": 608635.50},
+  {"merchant": "METROPOLITAN OFFICE PR", "near": 3, "near_total": 14912.45, "other": 38, "other_total": 69300.48},
+  {"merchant": "U.S. OFFICE SOLUTIONS", "near": 47, "near_total": 233751.81, "other": 928, "other_total": 1291563.31},
+  {"merchant": "BLUEBAY OFFICE INC", "near": 42, "near_total": 208852.13, "other": 634, "other_total": 891720.83},
+  {"merchant": "ABC SUPPLY", "near": 37, "near_total": 183996.32, "other": 322, "other_total": 658485.82},
+  {"merchant": "TOTAL OFFICE PRODUCTS,", "near": 30, "near_total": 149404.77, "other": 728, "other_total": 897401.01},
+  {"merchant": "TOTAL OFFICE PRODUCTS", "near": 12, "near_total": 59857.24, "other": 132, "other_total": 192706.03},
+  {"merchant": "LASER ART INC", "near": 25, "near_total": 124896.84, "other": 431, "other_total": 622037.67},
+  {"merchant": "IN *GENERAL MERCHANDIS", "near": 19, "near_total": 94631.79, "other": 364, "other_total": 437759.79},
+  {"merchant": "IN *BRISCOE & WOODS SE", "near": 15, "near_total": 74708.95, "other": 136, "other_total": 228626.24}
+ ]
+}

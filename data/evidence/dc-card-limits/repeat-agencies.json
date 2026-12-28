@@ -1,0 +1,13 @@
+{
+ "retrieved": "2026-12-19",
+ "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+5000+AND+AGENCY+IN+(...)&groupByFieldsForStatistics=AGENCY,CASE+WHEN+TRANSACTION_AMOUNT%3E%3D4900+THEN+%27near%27+WHEN+TRANSACTION_AMOUNT%3C4800+THEN+%27base%27+ELSE+%27mid%27+END",
+ "rule": "near = $4,900 to $4,999.99; base = $4,000 to $4,799.99 (eight $100 ranges), 2022-2025.",
+ "rows": [
+  {"agency": "District of Columbia Public Schools", "short": "DCPS", "near": 735, "base": 855, "finding": "2003 DC Auditor audit found DCPS purchases split to stay under the card limit; cards were withdrawn in July 2003.", "finding_source": "card-audit-history.json (DCA 2003, printed page 11; 2005 follow-up)", "verified_here": true},
+  {"agency": "Fire & Emergency Medical Services", "short": "Fire and EMS", "near": 128, "base": 142, "finding": "2004 OIG procurement audit described split card purchases (uniforms, clothing, catering).", "finding_source": "dc-fems-card-splitting-history.json; only copy found is on web.archive.org, which could not be opened here", "verified_here": false},
+  {"agency": "Department of Human Services", "short": "Human Services", "near": 13, "base": 26, "finding": "OIG case 21-00708 (2025) substantiated an $18,938 requisition split into two under $10,000.", "finding_source": "dc-dhs-po-crosscheck.json (OIG report 2026-ES-02, PDF page 34)", "verified_here": true},
+  {"agency": "Office on Asian/Pacific Affairs", "short": "Asian and Pacific Islander Affairs", "near": 7, "base": 19, "finding": "A 2025 Council committee draft questioned grouped 2024 card charges.", "finding_source": "dc-purchase-card-context-checks.json (committee circulation draft)", "verified_here": false},
+  {"agency": "Child & Family Services Administration", "short": "Child and Family Services", "near": 8, "base": 29, "finding": "2008 DC Auditor audit found successive letter contracts that split service costs (contracts, not cards).", "finding_source": "dc-cfsa-letter-contract-history.json (DCA082008, Table II)", "verified_here": true}
+ ],
+ "note": "Youth Rehabilitation Services (four 2024 electrical charges an agency table says OCP approved splitting) has 18 near and 60 base charges in these years; see youth-rehabilitation-near.json. Corrected 2026-12-20: this note first said it had none, because the query used the agency name with one space and the layer spells it with two. Latino Affairs has 1 near and 2 base charges, too few to compare."
+}

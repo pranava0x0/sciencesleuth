@@ -1,0 +1,1107 @@
+{
+ "retrieved": "2026-12-20",
+ "title": "Do Maryland state payments pile up just under $200,000, the Board of Public Works approval line?",
+ "status": "New check of public records. No finding that Board review was avoided.",
+ "sources": {
+  "dataset": "https://opendata.maryland.gov/d/7syw-q4cy",
+  "bpw_chart": "https://procurement.maryland.gov/wp-content/uploads/sites/12/2024/04/DGS-OSP-BPW-Approval-Authority-Chart-Revised-10-17-2024.pdf",
+  "comar_delegation": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04",
+  "comar_small_procurement": "https://regs.maryland.gov/us/md/exec/comar/21.05.07.01",
+  "statute": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
+  "emma_help": "https://mdprocurement.freshdesk.com/support/solutions/articles/70000589263-viewing-awarded-contracts-vendor-",
+  "section_15_111_reports": "https://dlslibrary.state.md.us/publications/Exec/MDGS/SF15-111_2025.pdf"
+ },
+ "population": {
+  "records_fy2019_2026": 180693,
+  "by_fiscal_year": [
+   {
+    "fiscal_year": 2019,
+    "records": 20067,
+    "total": "30320726617.77"
+   },
+   {
+    "fiscal_year": 2020,
+    "records": 21520,
+    "total": "32926283982.95"
+   },
+   {
+    "fiscal_year": 2021,
+    "records": 23806,
+    "total": "34670078096.04"
+   },
+   {
+    "fiscal_year": 2022,
+    "records": 23979,
+    "total": "36656748837.50"
+   },
+   {
+    "fiscal_year": 2023,
+    "records": 22320,
+    "total": "39277722859.48"
+   },
+   {
+    "fiscal_year": 2024,
+    "records": 22614,
+    "total": "40390013646.72"
+   },
+   {
+    "fiscal_year": 2025,
+    "records": 23221,
+    "total": "43703480470.19"
+   },
+   {
+    "fiscal_year": 2026,
+    "records": 23166,
+    "total": "45536152938.14"
+   }
+  ],
+  "partial_fy2027": {
+   "records": 16062,
+   "total": "22685717885.36"
+  },
+  "records_150k_to_250k": 13197,
+  "records_under_400k": 146236
+ },
+ "thresholds": [
+  {
+   "rule": "Board of Public Works approval",
+   "amount": 200000,
+   "applies": "Contracts above $200,000 by any method, counting the base amount plus all renewal options; construction and similar items may be delegated to the Department of General Services up to $200,000 under the Department’s own delegation.",
+   "in_force": "2019–2025 (the Department of General Services chart updated 1 October 2025 still shows it)",
+   "source": "https://procurement.maryland.gov/wp-content/uploads/sites/12/2024/04/DGS-OSP-BPW-Approval-Authority-Chart-Revised-10-17-2024.pdf"
+  },
+  {
+   "rule": "Board delegation to agencies, current COMAR text",
+   "amount": 500000,
+   "applies": "Several contract types for the Departments of General Services and Transportation, reverting to $200,000 as of 31 December 2030. Read in the regulation on 20 December 2026; adoption date not confirmed here and after most of the years studied.",
+   "in_force": "Not confirmed",
+   "source": "https://regs.maryland.gov/us/md/exec/comar/21.02.01.04"
+  },
+  {
+   "rule": "Small procurement, general",
+   "amount_before": 50000,
+   "amount_after": 100000,
+   "changed": "2023-10-01",
+   "source": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
+   "note": "Raised from $25,000 to $50,000 by Chapters 588 and 589 of 2017 and to $100,000 by Chapter 161 of 2023, effective 1 October 2023."
+  },
+  {
+   "rule": "Small procurement, construction by General Services or Transportation; Natural Resources capital and maintenance",
+   "amount_before": 100000,
+   "amount_after": 200000,
+   "changed": "2023-10-01",
+   "source": "https://mgaleg.maryland.gov/2023RS/fnotes/bil_0003/hb0543.pdf"
+  }
+ ],
+ "headline": {
+  "line": 200000,
+  "near_count": 1384,
+  "exactly_200k": 244,
+  "just_above_count": 1208,
+  "adjacent_mean": 1237.0,
+  "ratio_to_adjacent": 1.12,
+  "baseline_rule": "Average of the eight $10,000 ranges from $150,000 to $189,999.99 and from $210,000 to $249,999.99",
+  "baseline_mean": 1272.8,
+  "ratio_to_baseline": 1.09,
+  "share_exactly_200k_of_band": 0.0185,
+  "bins": [
+   {
+    "floor": 100000,
+    "count": 3325,
+    "exact": 0
+   },
+   {
+    "floor": 110000,
+    "count": 2659,
+    "exact": 0
+   },
+   {
+    "floor": 120000,
+    "count": 2416,
+    "exact": 0
+   },
+   {
+    "floor": 130000,
+    "count": 2151,
+    "exact": 0
+   },
+   {
+    "floor": 140000,
+    "count": 1926,
+    "exact": 0
+   },
+   {
+    "floor": 150000,
+    "count": 1894,
+    "exact": 0
+   },
+   {
+    "floor": 160000,
+    "count": 1542,
+    "exact": 0
+   },
+   {
+    "floor": 170000,
+    "count": 1401,
+    "exact": 0
+   },
+   {
+    "floor": 180000,
+    "count": 1344,
+    "exact": 0
+   },
+   {
+    "floor": 190000,
+    "count": 1384,
+    "exact": 0
+   },
+   {
+    "floor": 200000,
+    "count": 1208,
+    "exact": 244
+   },
+   {
+    "floor": 210000,
+    "count": 1130,
+    "exact": 0
+   },
+   {
+    "floor": 220000,
+    "count": 990,
+    "exact": 0
+   },
+   {
+    "floor": 230000,
+    "count": 1005,
+    "exact": 0
+   },
+   {
+    "floor": 240000,
+    "count": 876,
+    "exact": 0
+   },
+   {
+    "floor": 250000,
+    "count": 1035,
+    "exact": 0
+   },
+   {
+    "floor": 260000,
+    "count": 840,
+    "exact": 0
+   },
+   {
+    "floor": 270000,
+    "count": 869,
+    "exact": 0
+   },
+   {
+    "floor": 280000,
+    "count": 754,
+    "exact": 0
+   },
+   {
+    "floor": 290000,
+    "count": 731,
+    "exact": 0
+   }
+  ],
+  "round_amount_counts": {
+   "160,000": 17,
+   "170,000": 12,
+   "180,000": 16,
+   "190,000": 6,
+   "200,000": 244,
+   "210,000": 28,
+   "220,000": 5,
+   "230,000": 5,
+   "240,000": 19
+  },
+  "by_year": [
+   {
+    "fiscal_year": 2019,
+    "near": 158,
+    "adjacent_mean": 135.0,
+    "ratio": 1.17,
+    "exactly_200k": 28,
+    "records": 20067
+   },
+   {
+    "fiscal_year": 2020,
+    "near": 158,
+    "adjacent_mean": 134.5,
+    "ratio": 1.17,
+    "exactly_200k": 21,
+    "records": 21520
+   },
+   {
+    "fiscal_year": 2021,
+    "near": 157,
+    "adjacent_mean": 139.5,
+    "ratio": 1.13,
+    "exactly_200k": 25,
+    "records": 23806
+   },
+   {
+    "fiscal_year": 2022,
+    "near": 181,
+    "adjacent_mean": 161.5,
+    "ratio": 1.12,
+    "exactly_200k": 28,
+    "records": 23979
+   },
+   {
+    "fiscal_year": 2023,
+    "near": 174,
+    "adjacent_mean": 153.5,
+    "ratio": 1.13,
+    "exactly_200k": 25,
+    "records": 22320
+   },
+   {
+    "fiscal_year": 2024,
+    "near": 184,
+    "adjacent_mean": 176.5,
+    "ratio": 1.04,
+    "exactly_200k": 51,
+    "records": 22614
+   },
+   {
+    "fiscal_year": 2025,
+    "near": 201,
+    "adjacent_mean": 167.0,
+    "ratio": 1.2,
+    "exactly_200k": 21,
+    "records": 23221
+   },
+   {
+    "fiscal_year": 2026,
+    "near": 171,
+    "adjacent_mean": 169.5,
+    "ratio": 1.01,
+    "exactly_200k": 45,
+    "records": 23166
+   }
+  ],
+  "placebo": [
+   {
+    "line": 60000,
+    "below": 9444,
+    "adjacent_below": 11026,
+    "adjacent_above": 5104,
+    "adjacent_mean": 8065.0,
+    "ratio": 1.17
+   },
+   {
+    "line": 70000,
+    "below": 6103,
+    "adjacent_below": 9444,
+    "adjacent_above": 4106,
+    "adjacent_mean": 6775.0,
+    "ratio": 0.9
+   },
+   {
+    "line": 80000,
+    "below": 5104,
+    "adjacent_below": 6103,
+    "adjacent_above": 3554,
+    "adjacent_mean": 4828.5,
+    "ratio": 1.06
+   },
+   {
+    "line": 90000,
+    "below": 4106,
+    "adjacent_below": 5104,
+    "adjacent_above": 3325,
+    "adjacent_mean": 4214.5,
+    "ratio": 0.97
+   },
+   {
+    "line": 100000,
+    "below": 3554,
+    "adjacent_below": 4106,
+    "adjacent_above": 2659,
+    "adjacent_mean": 3382.5,
+    "ratio": 1.05
+   },
+   {
+    "line": 110000,
+    "below": 3325,
+    "adjacent_below": 3554,
+    "adjacent_above": 2416,
+    "adjacent_mean": 2985.0,
+    "ratio": 1.11
+   },
+   {
+    "line": 120000,
+    "below": 2659,
+    "adjacent_below": 3325,
+    "adjacent_above": 2151,
+    "adjacent_mean": 2738.0,
+    "ratio": 0.97
+   },
+   {
+    "line": 130000,
+    "below": 2416,
+    "adjacent_below": 2659,
+    "adjacent_above": 1926,
+    "adjacent_mean": 2292.5,
+    "ratio": 1.05
+   },
+   {
+    "line": 140000,
+    "below": 2151,
+    "adjacent_below": 2416,
+    "adjacent_above": 1894,
+    "adjacent_mean": 2155.0,
+    "ratio": 1.0
+   },
+   {
+    "line": 150000,
+    "below": 1926,
+    "adjacent_below": 2151,
+    "adjacent_above": 1542,
+    "adjacent_mean": 1846.5,
+    "ratio": 1.04
+   },
+   {
+    "line": 160000,
+    "below": 1894,
+    "adjacent_below": 1926,
+    "adjacent_above": 1401,
+    "adjacent_mean": 1663.5,
+    "ratio": 1.14
+   },
+   {
+    "line": 170000,
+    "below": 1542,
+    "adjacent_below": 1894,
+    "adjacent_above": 1344,
+    "adjacent_mean": 1619.0,
+    "ratio": 0.95
+   },
+   {
+    "line": 180000,
+    "below": 1401,
+    "adjacent_below": 1542,
+    "adjacent_above": 1384,
+    "adjacent_mean": 1463.0,
+    "ratio": 0.96
+   },
+   {
+    "line": 190000,
+    "below": 1344,
+    "adjacent_below": 1401,
+    "adjacent_above": 1452,
+    "adjacent_mean": 1426.5,
+    "ratio": 0.94
+   },
+   {
+    "line": 200000,
+    "below": 1384,
+    "adjacent_below": 1344,
+    "adjacent_above": 1130,
+    "adjacent_mean": 1237.0,
+    "ratio": 1.12
+   },
+   {
+    "line": 210000,
+    "below": 1452,
+    "adjacent_below": 1384,
+    "adjacent_above": 990,
+    "adjacent_mean": 1187.0,
+    "ratio": 1.22
+   },
+   {
+    "line": 220000,
+    "below": 1130,
+    "adjacent_below": 1452,
+    "adjacent_above": 1005,
+    "adjacent_mean": 1228.5,
+    "ratio": 0.92
+   },
+   {
+    "line": 230000,
+    "below": 990,
+    "adjacent_below": 1130,
+    "adjacent_above": 876,
+    "adjacent_mean": 1003.0,
+    "ratio": 0.99
+   },
+   {
+    "line": 240000,
+    "below": 1005,
+    "adjacent_below": 990,
+    "adjacent_above": 1035,
+    "adjacent_mean": 1012.5,
+    "ratio": 0.99
+   },
+   {
+    "line": 250000,
+    "below": 876,
+    "adjacent_below": 1005,
+    "adjacent_above": 840,
+    "adjacent_mean": 922.5,
+    "ratio": 0.95
+   },
+   {
+    "line": 260000,
+    "below": 1035,
+    "adjacent_below": 876,
+    "adjacent_above": 869,
+    "adjacent_mean": 872.5,
+    "ratio": 1.19
+   },
+   {
+    "line": 270000,
+    "below": 840,
+    "adjacent_below": 1035,
+    "adjacent_above": 754,
+    "adjacent_mean": 894.5,
+    "ratio": 0.94
+   },
+   {
+    "line": 280000,
+    "below": 869,
+    "adjacent_below": 840,
+    "adjacent_above": 731,
+    "adjacent_mean": 785.5,
+    "ratio": 1.11
+   },
+   {
+    "line": 290000,
+    "below": 754,
+    "adjacent_below": 869,
+    "adjacent_above": 799,
+    "adjacent_mean": 834.0,
+    "ratio": 0.9
+   },
+   {
+    "line": 300000,
+    "below": 731,
+    "adjacent_below": 754,
+    "adjacent_above": 612,
+    "adjacent_mean": 683.0,
+    "ratio": 1.07
+   },
+   {
+    "line": 310000,
+    "below": 799,
+    "adjacent_below": 731,
+    "adjacent_above": 630,
+    "adjacent_mean": 680.5,
+    "ratio": 1.17
+   },
+   {
+    "line": 320000,
+    "below": 612,
+    "adjacent_below": 799,
+    "adjacent_above": 630,
+    "adjacent_mean": 714.5,
+    "ratio": 0.86
+   },
+   {
+    "line": 330000,
+    "below": 630,
+    "adjacent_below": 612,
+    "adjacent_above": 560,
+    "adjacent_mean": 586.0,
+    "ratio": 1.08
+   },
+   {
+    "line": 340000,
+    "below": 630,
+    "adjacent_below": 630,
+    "adjacent_above": 596,
+    "adjacent_mean": 613.0,
+    "ratio": 1.03
+   },
+   {
+    "line": 350000,
+    "below": 560,
+    "adjacent_below": 630,
+    "adjacent_above": 509,
+    "adjacent_mean": 569.5,
+    "ratio": 0.98
+   },
+   {
+    "line": 360000,
+    "below": 596,
+    "adjacent_below": 560,
+    "adjacent_above": 482,
+    "adjacent_mean": 521.0,
+    "ratio": 1.14
+   },
+   {
+    "line": 370000,
+    "below": 509,
+    "adjacent_below": 596,
+    "adjacent_above": 487,
+    "adjacent_mean": 541.5,
+    "ratio": 0.94
+   },
+   {
+    "line": 380000,
+    "below": 482,
+    "adjacent_below": 509,
+    "adjacent_above": 431,
+    "adjacent_mean": 470.0,
+    "ratio": 1.03
+   }
+  ],
+  "placebo_rank": {
+   "ratio_at_200k": 1.12,
+   "boundaries_tested": 33,
+   "boundaries_with_higher_ratio": 6
+  },
+  "exact_agencies": [
+   {
+    "agency": "DEPARTMENT OF COMMERCE",
+    "count": 59
+   },
+   {
+    "agency": "CAPITAL PROJECTS- OFFICE OF COMPTROLLER",
+    "count": 29
+   },
+   {
+    "agency": "DHCD-COMMUNITY DEVELOPMENT ADM- CAPITAL",
+    "count": 25
+   },
+   {
+    "agency": "DEPARTMENT OF GENERAL SERVICES- CAPITAL",
+    "count": 19
+   }
+  ],
+  "exact_vendors": [
+   {
+    "vendor": "MID SHORE REGIONAL COUNCIL",
+    "count": 7
+   },
+   {
+    "vendor": "TRI-COUNTY COUNCIL FOR SOUTHERN MARYLAND",
+    "count": 6
+   },
+   {
+    "vendor": "TRI-COUNTY COUNCIL FOR THE LOWER EASTERN SHORE MD",
+    "count": 5
+   },
+   {
+    "vendor": "FRITO-LAY INC",
+    "count": 4
+   }
+  ]
+ },
+ "small_procurement": [
+  {
+   "period": "Fiscal years 2019–2023",
+   "fiscal_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "at_50k": {
+    "line": 50000,
+    "below": 6935,
+    "adjacent_below": 10866,
+    "adjacent_above": 3771,
+    "adjacent_mean": 7318.5,
+    "ratio": 0.95
+   },
+   "at_100k": {
+    "line": 100000,
+    "below": 2119,
+    "adjacent_below": 2378,
+    "adjacent_above": 1642,
+    "adjacent_mean": 2010.0,
+    "ratio": 1.05
+   },
+   "at_200k": {
+    "line": 200000,
+    "below": 828,
+    "adjacent_below": 810,
+    "adjacent_above": 638,
+    "adjacent_mean": 724.0,
+    "ratio": 1.14
+   }
+  },
+  {
+   "period": "Fiscal year 2024",
+   "fiscal_years": [
+    2024
+   ],
+   "at_50k": {
+    "line": 50000,
+    "below": 1360,
+    "adjacent_below": 1908,
+    "adjacent_above": 748,
+    "adjacent_mean": 1328.0,
+    "ratio": 1.02
+   },
+   "at_100k": {
+    "line": 100000,
+    "below": 482,
+    "adjacent_below": 529,
+    "adjacent_above": 360,
+    "adjacent_mean": 444.5,
+    "ratio": 1.08
+   },
+   "at_200k": {
+    "line": 200000,
+    "below": 184,
+    "adjacent_below": 180,
+    "adjacent_above": 173,
+    "adjacent_mean": 176.5,
+    "ratio": 1.04
+   }
+  },
+  {
+   "period": "Fiscal years 2025–2026",
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "at_50k": {
+    "line": 50000,
+    "below": 2731,
+    "adjacent_below": 3751,
+    "adjacent_above": 1584,
+    "adjacent_mean": 2667.5,
+    "ratio": 1.02
+   },
+   "at_100k": {
+    "line": 100000,
+    "below": 953,
+    "adjacent_below": 1199,
+    "adjacent_above": 657,
+    "adjacent_mean": 928.0,
+    "ratio": 1.03
+   },
+   "at_200k": {
+    "line": 200000,
+    "below": 372,
+    "adjacent_below": 354,
+    "adjacent_above": 319,
+    "adjacent_mean": 336.5,
+    "ratio": 1.11
+   }
+  }
+ ],
+ "small_procurement_max_deviation": 0.08,
+ "agencies": {
+  "overall_share": 0.105,
+  "top": [
+   {
+    "agency": "MARYLAND DEPARTMENT OF HEALTH",
+    "near": 326,
+    "band": 3066,
+    "share": 0.106
+   },
+   {
+    "agency": "MARYLAND STATE DEPARTMENT OF EDUCATION",
+    "near": 244,
+    "band": 2038,
+    "share": 0.12
+   },
+   {
+    "agency": "DEPT OF HOUSING & COMMUNITY DEVELOPMENT",
+    "near": 75,
+    "band": 709,
+    "share": 0.106
+   },
+   {
+    "agency": "STATE HIGHWAY ADMIN",
+    "near": 74,
+    "band": 766,
+    "share": 0.097
+   },
+   {
+    "agency": "DEPARTMENT OF COMMERCE",
+    "near": 48,
+    "band": 417,
+    "share": 0.115
+   },
+   {
+    "agency": "DEPT OF PUBLIC SAFETY & CORRECTIONAL SVC",
+    "near": 35,
+    "band": 397,
+    "share": 0.088
+   },
+   {
+    "agency": "MARYLAND TRANSIT ADMINISTRATION",
+    "near": 28,
+    "band": 339,
+    "share": 0.083
+   },
+   {
+    "agency": "DEPARTMENT OF GENERAL SERVICES",
+    "near": 28,
+    "band": 219,
+    "share": 0.128
+   }
+  ]
+ },
+ "vendors": {
+  "organizations": [
+   {
+    "vendor": "49 OLD SOLOMONS ISLAND LLC",
+    "near": 6
+   },
+   {
+    "vendor": "PARKER FORESTRY SERVICES INC",
+    "near": 4
+   },
+   {
+    "vendor": "WASHINGTON COUNTY COMMISSIONERS",
+    "near": 4
+   },
+   {
+    "vendor": "CAS SEVERN INC",
+    "near": 4
+   },
+   {
+    "vendor": "VERIZON MARYLAND LLC",
+    "near": 4
+   },
+   {
+    "vendor": "SHI INTERNATIONAL CORP",
+    "near": 3
+   }
+  ],
+  "near_records_with_withheld_name": 266
+ },
+ "repeat_pairs": {
+  "pairs_two_or_more_years": 113,
+  "pairs_three_or_more_years": 11,
+  "top": [
+   {
+    "agency": "DEPARTMENT OF JUVENILE SERVICES",
+    "vendor": "49 OLD SOLOMONS ISLAND LLC",
+    "years_just_under": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "amounts": [
+     {
+      "fiscal_year": 2019,
+      "amount": "196659.18"
+     },
+     {
+      "fiscal_year": 2020,
+      "amount": "194878.02"
+     },
+     {
+      "fiscal_year": 2021,
+      "amount": "192576.36"
+     },
+     {
+      "fiscal_year": 2022,
+      "amount": "192576.36"
+     },
+     {
+      "fiscal_year": 2023,
+      "amount": "192576.36"
+     },
+     {
+      "fiscal_year": 2024,
+      "amount": "192576.36"
+     },
+     {
+      "fiscal_year": 2025,
+      "amount": "183922.75"
+     },
+     {
+      "fiscal_year": 2026,
+      "amount": "218197.85"
+     }
+    ]
+   },
+   {
+    "agency": "DEPARTMENT OF NATURAL RESOURCES",
+    "vendor": "PARKER FORESTRY SERVICES INC",
+    "years_just_under": [
+     2019,
+     2021,
+     2023,
+     2026
+    ],
+    "amounts": [
+     {
+      "fiscal_year": 2019,
+      "amount": "191524.00"
+     },
+     {
+      "fiscal_year": 2020,
+      "amount": "188691.20"
+     },
+     {
+      "fiscal_year": 2021,
+      "amount": "190748.00"
+     },
+     {
+      "fiscal_year": 2022,
+      "amount": "177211.20"
+     },
+     {
+      "fiscal_year": 2023,
+      "amount": "191152.80"
+     },
+     {
+      "fiscal_year": 2024,
+      "amount": "156667.20"
+     },
+     {
+      "fiscal_year": 2025,
+      "amount": "227535.33"
+     },
+     {
+      "fiscal_year": 2026,
+      "amount": "199495.23"
+     }
+    ]
+   },
+   {
+    "agency": "DEPARTMENT OF COMMERCE",
+    "vendor": "SALISBURY WICOMICO ARTS COUNCIL",
+    "years_just_under": [
+     2024,
+     2025,
+     2026
+    ],
+    "amounts": [
+     {
+      "fiscal_year": 2022,
+      "amount": "176477.00"
+     },
+     {
+      "fiscal_year": 2024,
+      "amount": "195989.00"
+     },
+     {
+      "fiscal_year": 2025,
+      "amount": "197938.00"
+     },
+     {
+      "fiscal_year": 2026,
+      "amount": "199919.00"
+     }
+    ]
+   },
+   {
+    "agency": "DEPARTMENT OF COMMERCE",
+    "vendor": "TALBOT COUNTY ARTS COUNCIL INC",
+    "years_just_under": [
+     2024,
+     2025,
+     2026
+    ],
+    "amounts": [
+     {
+      "fiscal_year": 2021,
+      "amount": "159760.00"
+     },
+     {
+      "fiscal_year": 2022,
+      "amount": "171497.00"
+     },
+     {
+      "fiscal_year": 2023,
+      "amount": "242764.00"
+     },
+     {
+      "fiscal_year": 2024,
+      "amount": "190577.00"
+     },
+     {
+      "fiscal_year": 2025,
+      "amount": "194466.00"
+     },
+     {
+      "fiscal_year": 2026,
+      "amount": "194518.00"
+     }
+    ]
+   },
+   {
+    "agency": "DEPARTMENT OF COMMERCE",
+    "vendor": "WORCESTER COUNTY ARTS COUNCIL INC",
+    "years_just_under": [
+     2024,
+     2025,
+     2026
+    ],
+    "amounts": [
+     {
+      "fiscal_year": 2021,
+      "amount": "228459.00"
+     },
+     {
+      "fiscal_year": 2022,
+      "amount": "172644.00"
+     },
+     {
+      "fiscal_year": 2024,
+      "amount": "191869.00"
+     },
+     {
+      "fiscal_year": 2025,
+      "amount": "193801.00"
+     },
+     {
+      "fiscal_year": 2026,
+      "amount": "195739.00"
+     }
+    ]
+   },
+   {
+    "agency": "MARYLAND DEPARTMENT OF HEALTH",
+    "vendor": "WYE OAK DIALYSIS LLC",
+    "years_just_under": [
+     2021,
+     2022,
+     2023
+    ],
+    "amounts": [
+     {
+      "fiscal_year": 2021,
+      "amount": "199099.06"
+     },
+     {
+      "fiscal_year": 2022,
+      "amount": "193863.41"
+     },
+     {
+      "fiscal_year": 2023,
+      "amount": "198264.12"
+     }
+    ]
+   }
+  ]
+ },
+ "examples": [
+  {
+   "agency": "DEPARTMENT OF JUVENILE SERVICES",
+   "vendor": "49 OLD SOLOMONS ISLAND LLC",
+   "years_just_under": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "series": [
+    {
+     "fiscal_year": 2019,
+     "amount": "196659.18"
+    },
+    {
+     "fiscal_year": 2020,
+     "amount": "194878.02"
+    },
+    {
+     "fiscal_year": 2021,
+     "amount": "192576.36"
+    },
+    {
+     "fiscal_year": 2022,
+     "amount": "192576.36"
+    },
+    {
+     "fiscal_year": 2023,
+     "amount": "192576.36"
+    },
+    {
+     "fiscal_year": 2024,
+     "amount": "192576.36"
+    },
+    {
+     "fiscal_year": 2025,
+     "amount": "183922.75"
+    },
+    {
+     "fiscal_year": 2026,
+     "amount": "218197.85"
+    }
+   ],
+   "agenda_search": {
+    "term": "OLD SOLOMONS ISLAND",
+    "matches": 0
+   }
+  },
+  {
+   "agency": "DEPARTMENT OF NATURAL RESOURCES",
+   "vendor": "PARKER FORESTRY SERVICES INC",
+   "years_just_under": [
+    2019,
+    2021,
+    2023,
+    2026
+   ],
+   "series": [
+    {
+     "fiscal_year": 2019,
+     "amount": "191524.00"
+    },
+    {
+     "fiscal_year": 2020,
+     "amount": "188691.20"
+    },
+    {
+     "fiscal_year": 2021,
+     "amount": "190748.00"
+    },
+    {
+     "fiscal_year": 2022,
+     "amount": "177211.20"
+    },
+    {
+     "fiscal_year": 2023,
+     "amount": "191152.80"
+    },
+    {
+     "fiscal_year": 2024,
+     "amount": "156667.20"
+    },
+    {
+     "fiscal_year": 2025,
+     "amount": "227535.33"
+    },
+    {
+     "fiscal_year": 2026,
+     "amount": "199495.23"
+    }
+   ],
+   "agenda_search": {
+    "term": "PARKER FORESTRY",
+    "matches": 0
+   }
+  }
+ ],
+ "agenda_scan": {
+  "meetings": 22,
+  "without_text": 1,
+  "characters": 7165123
+ },
+ "limitations": [
+  "The file holds one record for each agency, vendor and fiscal year. It is a total of what the agency paid, not a contract award, so it has no award date, procurement method or contract number.",
+  "The $200,000 line applies to a contract’s value over its whole term, base plus renewal options. A payment total can sit well below or above the contract’s value.",
+  "Some purchases need no Board approval at any amount (General Services supplies, for example), and others need it at any amount (contracts funded by general obligation bonds).",
+  "Payments to grant recipients, counties and housing owners are in the same file. Round grant amounts such as exactly $200,000 are common there.",
+  "Fiscal year 2026 ran from July 2025 to June 2026. Fiscal year 2027 is incomplete and not used. The file’s title still says it ends in 2024.",
+  "Vendor names that do not look like organizations are withheld from the frozen inputs and this page. Agency names are as typed in the file, with three renamed offices merged.",
+  "The Board agenda search covers only the agendas posted on the Board’s home page, reads the text layer of each PDF, and looks for two vendor names. A missing name is not proof that no approval exists."
+ ],
+ "next_records": [
+  "eMMA public contract records for the agency and vendor named in each example, which show the award amount, dates and options (the public list asks for a captcha, so it cannot be read by script)",
+  "Board of Public Works agendas for 2019–2025, searched by vendor name",
+  "The reports the Department of Legislative Services publishes on sole-source, emergency and expedited awards",
+  "A public-records request to the Department of General Services or the Department of Budget and Management for the purchase-order register with order date, amount and procurement method"
+ ],
+ "reproduce": "python3 scripts/md_board_line.py"
+}

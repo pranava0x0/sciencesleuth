@@ -1,0 +1,101 @@
+{
+ "name": "repeat_findings",
+ "category": "Repeat audit findings",
+ "question": "Do agencies with past card-splitting findings still show a pile-up under the limit?",
+ "run_date": "2026-12-20",
+ "params": {
+  "ratio_flag": 3.0
+ },
+ "inputs": {
+  "agency_near": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Charges 2022-01-01 to 2025-10-28: near = $4,900-$4,999.99; base = $4,000-$4,799.99 (eight $100 ranges). Groups with fewer than 5 charges are not returned.",
+   "query": "card_bunching/agency_near"
+  },
+  "findings": {
+   "retrieved": "2026-12-19",
+   "capture": null,
+   "query": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=TRANSACTION_DATE+%3E%3D+DATE+%272022-01-01%27+AND+TRANSACTION_DATE+%3C+DATE+%272026-01-01%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+TRANSACTION_AMOUNT+%3C+5000+AND+AGENCY+IN+(...)&groupByFieldsForStatistics=AGENCY,CASE+WHEN+TRANSACTION_AMOUNT%3E%3D4900+THEN+%27near%27+WHEN+TRANSACTION_AMOUNT%3C4800+THEN+%27base%27+ELSE+%27mid%27+END"
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "3 of 5 agencies with a past card-splitting finding still have 3.0\u00d7 or more charges per $100 just under $5,000 than from $4,000 to $4,799.",
+  "agencies": [
+   {
+    "agency": "District of Columbia Public Schools",
+    "past_finding": "2003 DC Auditor audit found DCPS purchases split to stay under the card limit; cards were withdrawn in July 2003.",
+    "source": "card-audit-history.json (DCA 2003, printed page 11; 2005 follow-up)",
+    "near_4900_4999": 702,
+    "base_4000_4799": 822,
+    "ratio": 6.8,
+    "flag": true
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "past_finding": "2004 OIG procurement audit described split card purchases (uniforms, clothing, catering).",
+    "source": "dc-fems-card-splitting-history.json; only copy found is on web.archive.org, which could not be opened here",
+    "near_4900_4999": 122,
+    "base_4000_4799": 136,
+    "ratio": 7.2,
+    "flag": true
+   },
+   {
+    "agency": "Department of Human Services",
+    "past_finding": "OIG case 21-00708 (2025) substantiated an $18,938 requisition split into two under $10,000.",
+    "source": "dc-dhs-po-crosscheck.json (OIG report 2026-ES-02, PDF page 34)",
+    "near_4900_4999": 13,
+    "base_4000_4799": 26,
+    "ratio": 4.0,
+    "flag": true
+   },
+   {
+    "agency": "Office on Asian/Pacific Affairs",
+    "past_finding": "A 2025 Council committee draft questioned grouped 2024 card charges.",
+    "source": "dc-purchase-card-context-checks.json (committee circulation draft)",
+    "near_4900_4999": 7,
+    "base_4000_4799": 19,
+    "ratio": 2.9,
+    "flag": false
+   },
+   {
+    "agency": "Child & Family Services Administration",
+    "past_finding": "2008 DC Auditor audit found successive letter contracts that split service costs (contracts, not cards).",
+    "source": "dc-cfsa-letter-contract-history.json (DCA082008, Table II)",
+    "near_4900_4999": 8,
+    "base_4000_4799": 29,
+    "ratio": 2.2,
+    "flag": false
+   }
+  ],
+  "flags": [
+   {
+    "agency": "District of Columbia Public Schools",
+    "past_finding": "2003 DC Auditor audit found DCPS purchases split to stay under the card limit; cards were withdrawn in July 2003.",
+    "source": "card-audit-history.json (DCA 2003, printed page 11; 2005 follow-up)",
+    "near_4900_4999": 702,
+    "base_4000_4799": 822,
+    "ratio": 6.8,
+    "flag": true
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "past_finding": "2004 OIG procurement audit described split card purchases (uniforms, clothing, catering).",
+    "source": "dc-fems-card-splitting-history.json; only copy found is on web.archive.org, which could not be opened here",
+    "near_4900_4999": 122,
+    "base_4000_4799": 136,
+    "ratio": 7.2,
+    "flag": true
+   },
+   {
+    "agency": "Department of Human Services",
+    "past_finding": "OIG case 21-00708 (2025) substantiated an $18,938 requisition split into two under $10,000.",
+    "source": "dc-dhs-po-crosscheck.json (OIG report 2026-ES-02, PDF page 34)",
+    "near_4900_4999": 13,
+    "base_4000_4799": 26,
+    "ratio": 4.0,
+    "flag": true
+   }
+  ]
+ }
+}

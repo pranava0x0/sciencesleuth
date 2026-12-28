@@ -1,0 +1,718 @@
+{
+ "name": "card_cap",
+ "category": "Charges above the card limit in effect",
+ "question": "How often do card charges go past the limit in effect on the day, and is it a big deal?",
+ "run_date": "2026-12-20",
+ "params": {
+  "limits": [
+   [
+    "2009-01-01",
+    2500
+   ],
+   [
+    "2014-09-02",
+    5000
+   ],
+   [
+    "2025-10-29",
+    10000
+   ]
+  ],
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "agency_flag_total": 100000,
+  "agency_flag_charges": 25,
+  "snow_window": [
+   "2016-01-15",
+   "2016-06-01"
+  ]
+ },
+ "inputs": {
+  "by_agency": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Charges dated 2022-2025 above the limit in effect, by agency.",
+   "query": "card_cap/by_agency"
+  },
+  "by_year": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Charges by calendar year, over or within the default limit in effect on the charge date.",
+   "query": "card_cap/by_year"
+  },
+  "snow_2016": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Office of Contracting & Procurement charges over $5,000 from 15 January to 31 May 2016, by seller.",
+   "query": "card_cap/snow_2016"
+  },
+  "caps": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  }
+ },
+ "queries": {
+  "by_year": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_AMOUNT+%3E+0&returnGeometry=false&groupByFieldsForStatistics=EXTRACT%28YEAR+FROM+TRANSACTION_DATE%29%2CCASE+WHEN+%28TRANSACTION_DATE+%3C+TIMESTAMP+%272014-09-02+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+2500%29+OR+%28TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272014-09-02+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+5000%29+OR+%28TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+10000%29+THEN+%27over%27+ELSE+%27within%27+END&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%5D",
+  "by_agency": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+%28%28TRANSACTION_DATE+%3C+TIMESTAMP+%272014-09-02+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+2500%29+OR+%28TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272014-09-02+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+5000%29+OR+%28TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+10000%29%29&returnGeometry=false&groupByFieldsForStatistics=AGENCY&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22mx%22%7D%5D",
+  "snow_2016": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272016-01-15+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272016-06-01+00%3A00%3A00%27+AND+AGENCY+%3D+%27Office+of+Contracting+%26+Procurement%27+AND+TRANSACTION_AMOUNT+%3E+5000&returnGeometry=false&groupByFieldsForStatistics=VENDOR_NAME&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22mx%22%7D%2C%7B%22statisticType%22%3A%22min%22%2C%22onStatisticField%22%3A%22TRANSACTION_DATE%22%2C%22outStatisticFieldName%22%3A%22first%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_DATE%22%2C%22outStatisticFieldName%22%3A%22last%22%7D%5D"
+ },
+ "result": {
+  "summary": "548 charges in 2022-2025 went past the limit in effect, $5,834,219.44 or 4.6% of card dollars; 12 agencies reach $100,000 or 25 charges. No raised limit is published, so none can be matched to an approval.",
+  "charges": 548,
+  "total": 5834219.44,
+  "share_of_dollars": 0.0461,
+  "by_year": [
+   {
+    "year": 2009,
+    "over_n": 554,
+    "over_total": 2072239.21,
+    "all_n": 27005,
+    "all_total": 15994297.72,
+    "share_of_charges": 0.02051,
+    "share_of_dollars": 0.1296,
+    "limit_at_year_end": 2500
+   },
+   {
+    "year": 2010,
+    "over_n": 382,
+    "over_total": 1663566.28,
+    "all_n": 31482,
+    "all_total": 17218541.07,
+    "share_of_charges": 0.01213,
+    "share_of_dollars": 0.0966,
+    "limit_at_year_end": 2500
+   },
+   {
+    "year": 2011,
+    "over_n": 414,
+    "over_total": 1735937.98,
+    "all_n": 32543,
+    "all_total": 17841163.43,
+    "share_of_charges": 0.01272,
+    "share_of_dollars": 0.0973,
+    "limit_at_year_end": 2500
+   },
+   {
+    "year": 2012,
+    "over_n": 562,
+    "over_total": 7252047.23,
+    "all_n": 31095,
+    "all_total": 22866829.92,
+    "share_of_charges": 0.01807,
+    "share_of_dollars": 0.3171,
+    "limit_at_year_end": 2500
+   },
+   {
+    "year": 2013,
+    "over_n": 441,
+    "over_total": 2066156.08,
+    "all_n": 29869,
+    "all_total": 16764523.73,
+    "share_of_charges": 0.01476,
+    "share_of_dollars": 0.1232,
+    "limit_at_year_end": 2500
+   },
+   {
+    "year": 2014,
+    "over_n": 359,
+    "over_total": 1414533.45,
+    "all_n": 33786,
+    "all_total": 19366363.35,
+    "share_of_charges": 0.01063,
+    "share_of_dollars": 0.073,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2015,
+    "over_n": 43,
+    "over_total": 509854.2,
+    "all_n": 30667,
+    "all_total": 18833597.54,
+    "share_of_charges": 0.0014,
+    "share_of_dollars": 0.0271,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2016,
+    "over_n": 211,
+    "over_total": 23385781.19,
+    "all_n": 48082,
+    "all_total": 52357665.15,
+    "share_of_charges": 0.00439,
+    "share_of_dollars": 0.4467,
+    "limit_at_year_end": 5000,
+    "emergency_total": 22570829.82
+   },
+   {
+    "year": 2017,
+    "over_n": 61,
+    "over_total": 555359.3,
+    "all_n": 43684,
+    "all_total": 27662348.36,
+    "share_of_charges": 0.0014,
+    "share_of_dollars": 0.0201,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2018,
+    "over_n": 133,
+    "over_total": 1397780.69,
+    "all_n": 37530,
+    "all_total": 25379415.78,
+    "share_of_charges": 0.00354,
+    "share_of_dollars": 0.0551,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2019,
+    "over_n": 103,
+    "over_total": 911947.75,
+    "all_n": 51908,
+    "all_total": 34449001.28,
+    "share_of_charges": 0.00198,
+    "share_of_dollars": 0.0265,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2020,
+    "over_n": 43,
+    "over_total": 348043.94,
+    "all_n": 19746,
+    "all_total": 13744898.08,
+    "share_of_charges": 0.00218,
+    "share_of_dollars": 0.0253,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2021,
+    "over_n": 51,
+    "over_total": 557665.04,
+    "all_n": 28381,
+    "all_total": 21557533.56,
+    "share_of_charges": 0.0018,
+    "share_of_dollars": 0.0259,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2022,
+    "over_n": 113,
+    "over_total": 1129584.63,
+    "all_n": 38687,
+    "all_total": 31295406.14,
+    "share_of_charges": 0.00292,
+    "share_of_dollars": 0.0361,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2023,
+    "over_n": 134,
+    "over_total": 2061151.63,
+    "all_n": 40138,
+    "all_total": 34262997.59,
+    "share_of_charges": 0.00334,
+    "share_of_dollars": 0.0602,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2024,
+    "over_n": 156,
+    "over_total": 1278457.74,
+    "all_n": 39366,
+    "all_total": 33954420.27,
+    "share_of_charges": 0.00396,
+    "share_of_dollars": 0.0377,
+    "limit_at_year_end": 5000
+   },
+   {
+    "year": 2025,
+    "over_n": 145,
+    "over_total": 1365025.44,
+    "all_n": 27555,
+    "all_total": 27099173.74,
+    "share_of_charges": 0.00526,
+    "share_of_dollars": 0.0504,
+    "limit_at_year_end": 10000
+   },
+   {
+    "year": 2026,
+    "over_n": 14,
+    "over_total": 258695.78,
+    "all_n": 30612,
+    "all_total": 32196573.77,
+    "share_of_charges": 0.00046,
+    "share_of_dollars": 0.008,
+    "limit_at_year_end": 10000
+   }
+  ],
+  "emergency_2016": {
+   "charges": 117,
+   "total": 22570829.82,
+   "largest_sellers": [
+    [
+     "TOTAL CIVIL CONSTRUCTI",
+     23,
+     10379419.02
+    ],
+    [
+     "C.W. STRITTMATTER, INC",
+     24,
+     4475467.5
+    ],
+    [
+     "JJ PRIME SERVICES LLC",
+     9,
+     1941129.01
+    ],
+    [
+     "HURB LANDSCAPING",
+     14,
+     1557607.0
+    ],
+    [
+     "CAPITOL PAVING OF DC I",
+     2,
+     933747.5
+    ],
+    [
+     "CITADEL FIRM LLC",
+     1,
+     669198.0
+    ]
+   ],
+   "note": "Office of Contracting & Procurement card payments to snow-removal, equipment and paving firms after Winter Storm Jonas."
+  },
+  "by_agency": [
+   [
+    "Department of Public Works",
+    34,
+    1167982.3,
+    88300.0
+   ],
+   [
+    "Unknown New Agency",
+    64,
+    561810.26,
+    22500.0
+   ],
+   [
+    "Metropolitan Police Department",
+    43,
+    529266.39,
+    24960.0
+   ],
+   [
+    "Office of Contracting & Procurement",
+    52,
+    439998.11,
+    13208.77
+   ],
+   [
+    "District of Columbia Public Schools",
+    51,
+    349573.32,
+    10000.0
+   ],
+   [
+    "Child & Family Services Administration",
+    44,
+    322859.83,
+    24492.0
+   ],
+   [
+    "Office of the Secretary",
+    28,
+    265972.62,
+    23638.5
+   ],
+   [
+    "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    9,
+    250265.45,
+    148562.66
+   ],
+   [
+    "Department of Youth Rehabilitation Services",
+    22,
+    246749.66,
+    24017.12
+   ],
+   [
+    "Fire & Emergency Medical Services",
+    21,
+    212017.22,
+    28220.0
+   ],
+   [
+    "Office of the Mayor",
+    25,
+    174175.0,
+    10000.0
+   ],
+   [
+    "Office of the State Superintendent of Education",
+    13,
+    113133.17,
+    15854.17
+   ],
+   [
+    "Board of Elections & Ethics",
+    12,
+    82857.08,
+    8994.37
+   ],
+   [
+    "Department of Parks & Recreation",
+    7,
+    82738.48,
+    25000.0
+   ],
+   [
+    "Office on Asian/Pacific Affairs",
+    10,
+    74340.65,
+    9999.99
+   ],
+   [
+    "Homeland Security/Emergency Management",
+    10,
+    70989.08,
+    9585.08
+   ],
+   [
+    "Department of Motor Vehicles",
+    2,
+    67004.92,
+    59680.0
+   ],
+   [
+    "DC Department of Human Resources",
+    5,
+    64773.0,
+    20515.0
+   ],
+   [
+    "Office of Latino Affairs",
+    7,
+    59280.41,
+    10000.0
+   ],
+   [
+    "Statehood Initiatives Agency",
+    6,
+    57069.77,
+    21973.06
+   ],
+   [
+    "District Department of Transportation",
+    5,
+    52618.5,
+    12300.0
+   ],
+   [
+    "Department of Employment Services",
+    8,
+    52309.17,
+    7500.0
+   ],
+   [
+    "Department of Human Services",
+    6,
+    50251.61,
+    9985.2
+   ],
+   [
+    "DEPARTMENT OF FORENSICS SCIENCES",
+    5,
+    39394.45,
+    10594.5
+   ],
+   [
+    "Office of the Attorney General",
+    3,
+    38879.51,
+    22369.9
+   ],
+   [
+    "Office of the Tenant Advocate",
+    4,
+    37519.87,
+    14747.1
+   ],
+   [
+    "DC Taxicab Commission",
+    5,
+    35123.01,
+    10329.47
+   ],
+   [
+    "Department of Housing & Community Development",
+    4,
+    28112.55,
+    9589.55
+   ],
+   [
+    "Department of Consumer & Regulatory Affairs",
+    3,
+    28110.25,
+    10000.0
+   ],
+   [
+    "Criminal Justice Coordinating Council",
+    4,
+    28046.0,
+    7920.0
+   ],
+   [
+    "Commission on Arts & Humanities",
+    3,
+    24532.16,
+    11585.5
+   ],
+   [
+    "Judicial Nomination Commission",
+    3,
+    20705.96,
+    8710.8
+   ],
+   [
+    "DC BD OF ETHICS AND GOVT ACCOUNTABILITY",
+    3,
+    20663.52,
+    7950.0
+   ],
+   [
+    "Department of Health",
+    2,
+    17995.4,
+    9995.4
+   ],
+   [
+    "DC Lottery & Charitable Games Control Board",
+    2,
+    15792.35,
+    9942.35
+   ],
+   [
+    "DC Public Library",
+    3,
+    15390.0,
+    5130.0
+   ],
+   [
+    "Department of Education",
+    2,
+    13480.31,
+    6895.0
+   ],
+   [
+    "District Department of the Environment",
+    2,
+    13259.56,
+    7410.0
+   ],
+   [
+    "Department of Mental Health",
+    2,
+    12890.15,
+    6662.15
+   ],
+   [
+    "Advisory Neighborhood Commission",
+    2,
+    12363.84,
+    6531.84
+   ],
+   [
+    "Office of Justice Grants Administration",
+    2,
+    11880.0,
+    6000.0
+   ],
+   [
+    "DC Office of Risk Management",
+    1,
+    9977.14,
+    9977.14
+   ],
+   [
+    "Office of Veterans Affairs",
+    1,
+    9940.22,
+    9940.22
+   ],
+   [
+    "Contract Appeals Board",
+    1,
+    8246.38,
+    8246.38
+   ],
+   [
+    "Office on Aging",
+    1,
+    7200.0,
+    7200.0
+   ],
+   [
+    "City Administrator/Deputy Mayor",
+    1,
+    6795.0,
+    6795.0
+   ],
+   [
+    "DEPUTY MAYOR FOR HEALTH & HUMAN SERVICES",
+    1,
+    6578.12,
+    6578.12
+   ],
+   [
+    "Department of Health Care Finance",
+    1,
+    6250.0,
+    6250.0
+   ],
+   [
+    "Office of Municipal Planning",
+    1,
+    6019.25,
+    6019.25
+   ],
+   [
+    "Office of the Chief Medical Examiner",
+    1,
+    6000.0,
+    6000.0
+   ],
+   [
+    "Office of Disability Rights",
+    1,
+    5038.44,
+    5038.44
+   ]
+  ],
+  "flags": [
+   {
+    "agency": "Department of Public Works",
+    "charges": 34,
+    "total": 1167982.3,
+    "largest": 88300.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Unknown New Agency",
+    "charges": 64,
+    "total": 561810.26,
+    "largest": 22500.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Metropolitan Police Department",
+    "charges": 43,
+    "total": 529266.39,
+    "largest": 24960.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Office of Contracting & Procurement",
+    "charges": 52,
+    "total": 439998.11,
+    "largest": 13208.77,
+    "approval": "not public"
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "charges": 51,
+    "total": 349573.32,
+    "largest": 10000.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Child & Family Services Administration",
+    "charges": 44,
+    "total": 322859.83,
+    "largest": 24492.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Office of the Secretary",
+    "charges": 28,
+    "total": 265972.62,
+    "largest": 23638.5,
+    "approval": "not public"
+   },
+   {
+    "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+    "charges": 9,
+    "total": 250265.45,
+    "largest": 148562.66,
+    "approval": "not public"
+   },
+   {
+    "agency": "Department of Youth Rehabilitation Services",
+    "charges": 22,
+    "total": 246749.66,
+    "largest": 24017.12,
+    "approval": "not public"
+   },
+   {
+    "agency": "Fire & Emergency Medical Services",
+    "charges": 21,
+    "total": 212017.22,
+    "largest": 28220.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Office of the Mayor",
+    "charges": 25,
+    "total": 174175.0,
+    "largest": 10000.0,
+    "approval": "not public"
+   },
+   {
+    "agency": "Office of the State Superintendent of Education",
+    "charges": 13,
+    "total": 113133.17,
+    "largest": 15854.17,
+    "approval": "not public"
+   }
+  ],
+  "rule": {
+   "cap": "Single card charge: $2,500 until 1 September 2014, then $5,000 for goods and $2,500 for services; an OCP attachment gives $10,000 from 29 October 2025 (not confirmed in a policy text we have read)",
+   "why": "A card buys without a purchase order, competition or a contracting officer. The limit keeps larger buys inside the purchase-order process, where those checks happen.",
+   "lawful_exceedance": "A cardholder can carry a higher single-purchase limit if the agency asks and the card program in the Office of Contracting and Procurement approves it. During a declared emergency the Chief Procurement Officer can raise limits or waive card rules.",
+   "who_approves": "The Office of Contracting and Procurement card program, under the Chief Procurement Officer",
+   "public_record": "Raised limits are not published, so a charge above the default limit cannot be matched to an approval from public data."
+  },
+  "audits": [
+   {
+    "source": {
+     "name": "OIG 13-1-06MA, FY2012 management letter (KPMG)",
+     "date": "2013",
+     "url": "https://oig.dc.gov/sites/default/files/Reports/13-1-06MA.pdf"
+    },
+    "finding": "The FY2012 auditors found charges above single-purchase limits totaling $11,850 at the Office of the Mayor and the Metropolitan Police Department, and monthly limits exceeded at Fire and EMS and the Office of Tax and Revenue."
+   },
+   {
+    "source": {
+     "name": "DC Auditor, Winter Storm Jonas spending",
+     "date": "11 January 2017",
+     "url": "https://dcauditor.org/wp-content/uploads/2023/08/Snow.Final_.Report.1.11.17.pdf"
+    },
+    "finding": "After the January 2016 storm the auditor found at least $93,071.03 in card surcharges the card policy bars; OCP said the Chief Procurement Officer waived that policy for the emergency. Cards were briefly shut off after reaching their maximum limit."
+   },
+   {
+    "source": {
+     "name": "OIG 21-1-29MA(b), COVID-19 emergency procurement risk assessment",
+     "date": "23 May 2022",
+     "url": "https://oig.dc.gov/sites/default/files/Reports/OIG%20Final%20Report%20No.%2021-1-29MA%28b%29%20--%20COVID%2019%20Emergency%20Procurement%20Risk%20Assessment.pdf"
+    },
+    "finding": "About $244 million ($243,852,543) of COVID-19 expense was paid with emergency cards from March 2020 to 30 September 2021. \u201cHard limits on P-Card transactions were abolished, and flexible limits were established based on need\u201d; charges reached $455,000."
+   },
+   {
+    "source": {
+     "name": "OCFO Office of Integrity and Oversight, purchase card audit 20-01-14",
+     "date": "1 February 2021",
+     "url": "https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/Final%20Report%20OLG%20P-Card%20Audit.pdf"
+    },
+    "finding": "The 2021 audit gives the $5,000 goods and $2,500 services limits under OCP Policy 9000.02 and Mayor's Order 2014-067."
+   }
+  ]
+ }
+}

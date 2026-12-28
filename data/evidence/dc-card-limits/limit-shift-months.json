@@ -1,0 +1,32 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-20",
+ "capture": "Live server-side statistics fetched by scripts/dc_card_limits.py --fetch.",
+ "query_id": "limit_shift_months",
+ "rule": "Charges above $5,000 and up to $10,000 by agencies other than DCPS, by month of transaction date, from January 2025.",
+ "months": {
+  "202501": 9,
+  "202502": 10,
+  "202503": 5,
+  "202504": 7,
+  "202505": 7,
+  "202506": 7,
+  "202507": 10,
+  "202508": 10,
+  "202509": 40,
+  "202510": 5,
+  "202511": 10,
+  "202512": 41,
+  "202601": 38,
+  "202602": 48,
+  "202603": 62,
+  "202604": 64,
+  "202605": 49,
+  "202606": 69,
+  "202607": 63,
+  "202608": 78,
+  "202609": 162,
+  "202610": 44,
+  "202611": 59
+ }
+}

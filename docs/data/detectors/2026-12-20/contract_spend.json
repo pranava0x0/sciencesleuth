@@ -1,0 +1,3673 @@
+{
+ "name": "contract_spend",
+ "category": "Orders past $1 million on contracts listed under $1 million",
+ "question": "Which contracts listed under $1 million have orders totalling more than $1 million in one fiscal year?",
+ "run_date": "2026-12-20",
+ "params": {
+  "line": 1000000,
+  "list_top": 60
+ },
+ "inputs": {
+  "contracts": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_contract_list_fetch.py. Vendor names that look like a person\u2019s are replaced by numbered placeholders.",
+   "query": null
+  },
+  "orders": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_orders_by_contract_fetch.py.",
+   "query": null
+  },
+  "council": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "59 contracts whose listed amounts are all under $1 million have orders totalling more than $1 million in a fiscal year (77 contract-years). In 69 contract-years every order went to one supplier; 69 of those are not standing agreements. Among those 69, a Council filing names the contract number in 21, names only the vendor in 23, and none was found for 14.",
+  "council_counts": {
+   "none found": 14,
+   "names the vendor only": 23,
+   "not searched": 11,
+   "names the contract": 21
+  },
+  "contract_years": 77,
+  "contracts": 59,
+  "single_supplier_contract_years": 69,
+  "rows": [
+   {
+    "contract": "CW119312",
+    "fiscal_year": "2025",
+    "orders": 11,
+    "orders_total": 5661740.04,
+    "largest_listed_amount": 677000.0,
+    "listed_vendor": "Samu First Response",
+    "title": "DHS Reception Center Intake and Respite",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAMU Foundation (dba SAMU First Response",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "B25-0458",
+       "introduced": "2023-09-18",
+       "category": "Bill"
+      },
+      {
+       "number": "PR25-0378",
+       "introduced": "2023-09-18",
+       "category": "Resolution"
+      }
+     ]
+    },
+    "ratio_to_listed": 8.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78664",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 4061188.96,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "Friendship Place",
+    "title": "Short Term Family Housing - Friendship Place Site 7",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1694",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 31,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0755",
+       "introduced": "2026-06-29",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0718",
+       "introduced": "2026-06-29",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0988",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.8,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78664",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 4047315.24,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "Friendship Place",
+    "title": "Short Term Family Housing - Friendship Place Site 7",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1694",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 31,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0755",
+       "introduced": "2026-06-29",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0718",
+       "introduced": "2026-06-29",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0988",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.8,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78664",
+    "fiscal_year": "2022",
+    "orders": 4,
+    "orders_total": 3577342.8,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "Friendship Place",
+    "title": "Short Term Family Housing - Friendship Place Site 7",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1694",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 31,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0755",
+       "introduced": "2026-06-29",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0718",
+       "introduced": "2026-06-29",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0988",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.2,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78594",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 3565353.09,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "CORE DC",
+    "title": "Short Term Family Housing-Core DC Site 6",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0659",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0734",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.2,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW78594",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 3550932.3,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "CORE DC",
+    "title": "Short Term Family Housing-Core DC Site 6",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0659",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0734",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.2,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW87983",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 3288205.0,
+    "largest_listed_amount": 984020.87,
+    "listed_vendor": "Creative Information Technology Inc.",
+    "title": "Case Management System - OSSE",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 3962",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 1,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA24-0046",
+       "introduced": "2021-02-26",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.3,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW103314",
+    "fiscal_year": "2024",
+    "orders": 9,
+    "orders_total": 3205420.12,
+    "largest_listed_amount": 999999.0,
+    "listed_vendor": "HENRY'S SOUL CAFE, INC.",
+    "title": "EMERGENCY- Meals for Migrants - Henry's Soul Cafe (2)",
+    "standing_agreement": false,
+    "order_suppliers": 2,
+    "top_order_supplier": "HENRY'S SOUL CAFE INC",
+    "top_supplier_share": 0.78,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "B25-0707",
+       "introduced": "2024-02-28",
+       "category": "Bill"
+      },
+      {
+       "number": "PR25-0668",
+       "introduced": "2024-02-28",
+       "category": "Resolution"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 3.2,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW78594",
+    "fiscal_year": "2022",
+    "orders": 4,
+    "orders_total": 3200778.12,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "CORE DC",
+    "title": "Short Term Family Housing-Core DC Site 6",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0659",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0734",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.8,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW92444",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 2833230.0,
+    "largest_listed_amount": 755610.0,
+    "listed_vendor": "POWERSCHOOL GROUP LLC",
+    "title": "Special Education System (SaaS)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "POWERSCHOOL GROUP LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0170",
+       "introduced": "2017-06-13",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0357",
+       "introduced": "2021-12-21",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.7,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW102232",
+    "fiscal_year": "2023",
+    "orders": 8,
+    "orders_total": 2567665.0,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "hagerty consulting inc",
+    "title": "EMERGENCY - Migrant Shelter Staffing Augmentation - Hagerty Consulting",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "HAGERTY CONSULTING INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.7,
+    "council": "none found"
+   },
+   {
+    "contract": "CW68847",
+    "fiscal_year": "2023",
+    "orders": 1,
+    "orders_total": 2543907.0,
+    "largest_listed_amount": 887509.65,
+    "listed_vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "title": "TANF - Education and Occupational Training (EOT) - CSW",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CONSTITUENT SERVICES WORLDWIDE",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR23-0477",
+       "introduced": "2019-10-02",
+       "category": "Resolution"
+      },
+      {
+       "number": "B23-0462",
+       "introduced": "2019-10-02",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.9,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW68847",
+    "fiscal_year": "2024",
+    "orders": 1,
+    "orders_total": 2543907.0,
+    "largest_listed_amount": 887509.65,
+    "listed_vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "title": "TANF - Education and Occupational Training (EOT) - CSW",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CONSTITUENT SERVICES WORLDWIDE",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR23-0477",
+       "introduced": "2019-10-02",
+       "category": "Resolution"
+      },
+      {
+       "number": "B23-0462",
+       "introduced": "2019-10-02",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.9,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW137380",
+    "fiscal_year": "2026",
+    "orders": 1,
+    "orders_total": 2531500.0,
+    "largest_listed_amount": 348529.25,
+    "listed_vendor": "Election Systems & Software, LLC",
+    "title": "BOE 450) ExpressVote3 Ballot Marking Devices",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "ELECTION SYSTEMS & SOFTWARELLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0942",
+       "introduced": "2026-08-27",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 7.3,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW103327",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 2424200.0,
+    "largest_listed_amount": 900000.0,
+    "listed_vendor": "Payee that may be an individual 90002",
+    "title": "Public Health Emergency- Cleaning for Migrant Rooms - II Kings (11-1-22)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "II KINGS CARPET CLEANING LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "B25-0706",
+       "introduced": "2024-02-28",
+       "category": "Bill"
+      },
+      {
+       "number": "PR25-0667",
+       "introduced": "2024-02-28",
+       "category": "Resolution"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.7,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW68847",
+    "fiscal_year": "2022",
+    "orders": 1,
+    "orders_total": 2236444.89,
+    "largest_listed_amount": 887509.65,
+    "listed_vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "title": "TANF - Education and Occupational Training (EOT) - CSW",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CONSTITUENT SERVICES WORLDWIDE",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR23-0477",
+       "introduced": "2019-10-02",
+       "category": "Resolution"
+      },
+      {
+       "number": "B23-0462",
+       "introduced": "2019-10-02",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.5,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW103730",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 2100000.0,
+    "largest_listed_amount": 990000.0,
+    "listed_vendor": "Boundtree Medical LLC",
+    "title": "FY23-FEMS-Medical Supplies & Pharmaceuticals-Bound Tree",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BOUNDTREE MEDICAL LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "B26-0290",
+       "introduced": "2025-06-24",
+       "category": "Bill"
+      },
+      {
+       "number": "PR26-0241",
+       "introduced": "2025-06-24",
+       "category": "Resolution"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.1,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW106369",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1999407.04,
+    "largest_listed_amount": 999703.52,
+    "listed_vendor": "EASTBANC TECHNOLOGIES",
+    "title": "DOB- Data Architecture Implementation",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "EASTBANC TECHNOLOGIES LL",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.0,
+    "council": "none found"
+   },
+   {
+    "contract": "CW82347",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1950346.5,
+    "largest_listed_amount": 57365.3,
+    "listed_vendor": "BIOHABITATS, INC.",
+    "title": "FY20 Park Drive Gully Restoration",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0054",
+       "introduced": "2017-03-28",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0235",
+       "introduced": "2021-07-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 34.0,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW131736",
+    "fiscal_year": "2026",
+    "orders": 1,
+    "orders_total": 1911275.37,
+    "largest_listed_amount": 386378.77,
+    "listed_vendor": "Ernst & Young LLP",
+    "title": "JUSTIS Modernization Project",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Ernst & Young LLP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 4.9,
+    "council": "none found"
+   },
+   {
+    "contract": "CW112550",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1882334.61,
+    "largest_listed_amount": 967933.0,
+    "listed_vendor": "IEM International, Inc.",
+    "title": "Emergency Staff Augmentation - Migrant",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "IEM International Inc.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.9,
+    "council": "none found"
+   },
+   {
+    "contract": "CW113404",
+    "fiscal_year": "2024",
+    "orders": 4,
+    "orders_total": 1814470.5,
+    "largest_listed_amount": 986100.0,
+    "listed_vendor": "Whitsons Culinary Group",
+    "title": "FY24 - DPR CACFP CHILD NUTRITION FOOD PROGRAM",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Whitsons Food Service (Bronx) LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.8,
+    "council": "none found"
+   },
+   {
+    "contract": "CW105979",
+    "fiscal_year": "2024",
+    "orders": 3,
+    "orders_total": 1761660.0,
+    "largest_listed_amount": 933130.0,
+    "listed_vendor": "School Readiness Consulting",
+    "title": "FY23 -OSSE -DEL -Infant and Toddler -Classroom Observation",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SCHOOL READINESS CONSULTING",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.9,
+    "council": "none found"
+   },
+   {
+    "contract": "CW92444",
+    "fiscal_year": "2023",
+    "orders": 4,
+    "orders_total": 1594256.36,
+    "largest_listed_amount": 755610.0,
+    "listed_vendor": "POWERSCHOOL GROUP LLC",
+    "title": "Special Education System (SaaS)",
+    "standing_agreement": false,
+    "order_suppliers": 2,
+    "top_order_supplier": "PowerSchool Group LLC",
+    "top_supplier_share": 0.94,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0170",
+       "introduced": "2017-06-13",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0357",
+       "introduced": "2021-12-21",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 2.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW128161",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1586595.4,
+    "largest_listed_amount": 953458.01,
+    "listed_vendor": "Oceanpro Industries Ltd T/A Profish Ltd",
+    "title": "FY25-Groceries and Associated Food Products",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "OCEANPRO INDUSTRIES LTD",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0915",
+       "introduced": "2026-06-29",
+       "category": "Contract"
+      },
+      {
+       "number": "PR26-0776",
+       "introduced": "2026-07-08",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0748",
+       "introduced": "2026-07-08",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.7,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW120245",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1569474.68,
+    "largest_listed_amount": 959737.34,
+    "listed_vendor": "Carahsoft Technology Corporation",
+    "title": "OD - FY24-25 Informatica Contract",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 19,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0990",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1063",
+       "introduced": "2026-11-12",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1098",
+       "introduced": "2026-12-02",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW59981",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1566337.71,
+    "largest_listed_amount": 987000.0,
+    "listed_vendor": "NCS PEARSON, INC",
+    "title": "PARCC Assessment Administration Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "NCS PEARSON INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 14,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0009",
+       "introduced": "2025-01-10",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0575",
+       "introduced": "2026-01-21",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1046",
+       "introduced": "2026-10-26",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW124474",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1545990.51,
+    "largest_listed_amount": 784167.03,
+    "listed_vendor": "Carahsoft Technology Corporation",
+    "title": "Salesforce Service Cloud License Renewal, Salesforce Lightening Platform Renewal",
+    "standing_agreement": false,
+    "order_suppliers": 2,
+    "top_order_supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "top_supplier_share": 0.51,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 19,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0990",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1063",
+       "introduced": "2026-11-12",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1098",
+       "introduced": "2026-12-02",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 2.0,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW114593",
+    "fiscal_year": "2025",
+    "orders": 3,
+    "orders_total": 1527875.0,
+    "largest_listed_amount": 990730.0,
+    "listed_vendor": "LimnoTech",
+    "title": "DOEE-TMDL Implementation Plan-FY24",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 605",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 1,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA20-0207",
+       "introduced": "2013-10-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW102600",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 1517258.0,
+    "largest_listed_amount": 758629.0,
+    "listed_vendor": "Bamboo Health, Inc",
+    "title": "DOH - DC PDMP",
+    "standing_agreement": false,
+    "order_suppliers": 2,
+    "top_order_supplier": "APPRISS INC.",
+    "top_supplier_share": 0.5,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.0,
+    "council": "none found"
+   },
+   {
+    "contract": "CW110755",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1512324.0,
+    "largest_listed_amount": 927492.0,
+    "listed_vendor": "Carahsoft Technology Corporation",
+    "title": "DOB - Accela Civic Application site license",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 19,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0990",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1063",
+       "introduced": "2026-11-12",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1098",
+       "introduced": "2026-12-02",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW93586",
+    "fiscal_year": "2022",
+    "orders": 8,
+    "orders_total": 1482378.95,
+    "largest_listed_amount": 885000.0,
+    "listed_vendor": "Sage Business Services, LLC",
+    "title": "FY'22 - DBH - Psychiatry Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAGE BUSINESS SERVICES LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0658",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0733",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR24-0658",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0733",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.7,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW107806",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1437041.0,
+    "largest_listed_amount": 547200.0,
+    "listed_vendor": "MMP Enterprises Inc",
+    "title": "FY23 LSHH Incompatible Filters",
+    "standing_agreement": false,
+    "order_suppliers": 2,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 0.76,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.6,
+    "council": "none found"
+   },
+   {
+    "contract": "CW100972",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1431660.69,
+    "largest_listed_amount": 995000.0,
+    "listed_vendor": "Mark43 Inc.",
+    "title": "MPD Mark43 SaaS RMS licenses, maintenance and support services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MARK43 INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0319",
+       "introduced": "2025-07-02",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0742",
+       "introduced": "2026-05-13",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW97773",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1428600.0,
+    "largest_listed_amount": 999600.0,
+    "listed_vendor": "McKinsey & Company, Inc. Washington D.C.",
+    "title": "FY-OBPM Federal Fund Support",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MCKINSEY AND COMPANY INC. DC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.4,
+    "council": "none found"
+   },
+   {
+    "contract": "CW77676",
+    "fiscal_year": "2022",
+    "orders": 3,
+    "orders_total": 1416698.64,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "HFM ENTERPRISES, INC.",
+    "title": "FY2020 - DBH CRF SR HCA - HFM Enterprises Inc.",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "HFM ENTERPRISES, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "none found"
+   },
+   {
+    "contract": "CW117785",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1413875.0,
+    "largest_listed_amount": 896250.0,
+    "listed_vendor": "NoMa Hospitality LLC",
+    "title": "Hampton Inn Emergency accommodation for Migrants - June 2024",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "NOMA HOSPITALITY LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.6,
+    "council": "none found"
+   },
+   {
+    "contract": "CW111056",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1395484.89,
+    "largest_listed_amount": 454481.66,
+    "listed_vendor": "Immediate Mailing Services, Inc",
+    "title": "DCAS Printing and Mailing Services",
+    "standing_agreement": false,
+    "order_suppliers": 2,
+    "top_order_supplier": "U.S. Postal Service",
+    "top_supplier_share": 0.7,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 9,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0365",
+       "introduced": "2025-08-27",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0935",
+       "introduced": "2026-08-18",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0961",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW92308",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1367647.92,
+    "largest_listed_amount": 880161.0,
+    "listed_vendor": "Universal Healthcare Management, Inc.",
+    "title": "Universal Healthcare Management Services-Group Homes-2021",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1520",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR25-1093",
+       "introduced": "2024-12-05",
+       "category": "Resolution"
+      },
+      {
+       "number": "B25-1068",
+       "introduced": "2024-12-05",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0263",
+       "introduced": "2025-06-13",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW103312",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1347125.5,
+    "largest_listed_amount": 999999.0,
+    "listed_vendor": "McWard Real Estate, LLC",
+    "title": "EMERGENCY-Hotel Linen- Migrant - The Family Laundromat",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MCWARD REAL ESTATE LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR25-0665",
+       "introduced": "2024-02-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B25-0704",
+       "introduced": "2024-02-28",
+       "category": "Bill"
+      },
+      {
+       "number": "PR25-0697",
+       "introduced": "2024-03-26",
+       "category": "Resolution"
+      },
+      {
+       "number": "B25-0755",
+       "introduced": "2024-03-26",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.3,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW100972",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1325391.56,
+    "largest_listed_amount": 995000.0,
+    "listed_vendor": "Mark43 Inc.",
+    "title": "MPD Mark43 SaaS RMS licenses, maintenance and support services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MARK43 INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0319",
+       "introduced": "2025-07-02",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0742",
+       "introduced": "2026-05-13",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.3,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW117715",
+    "fiscal_year": "2025",
+    "orders": 3,
+    "orders_total": 1325000.0,
+    "largest_listed_amount": 896250.0,
+    "listed_vendor": "OCTANE, LLC",
+    "title": "HAHSTA-Social Marketing",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "OCTANE LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "none found"
+   },
+   {
+    "contract": "CW117715",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1317453.56,
+    "largest_listed_amount": 896250.0,
+    "listed_vendor": "OCTANE, LLC",
+    "title": "HAHSTA-Social Marketing",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "OCTANE LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "none found"
+   },
+   {
+    "contract": "CW92308",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1305882.69,
+    "largest_listed_amount": 880161.0,
+    "listed_vendor": "Universal Healthcare Management, Inc.",
+    "title": "Universal Healthcare Management Services-Group Homes-2021",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1520",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR25-1093",
+       "introduced": "2024-12-05",
+       "category": "Resolution"
+      },
+      {
+       "number": "B25-1068",
+       "introduced": "2024-12-05",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0263",
+       "introduced": "2025-06-13",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW92965",
+    "fiscal_year": "2024",
+    "orders": 3,
+    "orders_total": 1288216.89,
+    "largest_listed_amount": 835061.4,
+    "listed_vendor": "CORE DC",
+    "title": "DHS-FY21- Rapid Re-Housing for Individual- CORE DC LLC",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW98989",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1287558.81,
+    "largest_listed_amount": 896347.0,
+    "listed_vendor": "BIOHABITATS, INC.",
+    "title": "FY22 RiverSmart Schools",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0054",
+       "introduced": "2017-03-28",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0235",
+       "introduced": "2021-07-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW96958",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1273565.0,
+    "largest_listed_amount": 998565.0,
+    "listed_vendor": "Proven Optics LLC",
+    "title": "IT Service Management (ITSM) and Strategic Program Governance Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "PROVEN OPTICS LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.3,
+    "council": "none found"
+   },
+   {
+    "contract": "CW100972",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1262276.89,
+    "largest_listed_amount": 995000.0,
+    "listed_vendor": "Mark43 Inc.",
+    "title": "MPD Mark43 SaaS RMS licenses, maintenance and support services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MARK43 INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0319",
+       "introduced": "2025-07-02",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0742",
+       "introduced": "2026-05-13",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.3,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW113549",
+    "fiscal_year": "2025",
+    "orders": 3,
+    "orders_total": 1225868.7,
+    "largest_listed_amount": 995000.0,
+    "listed_vendor": "Stryker Sales Corporation",
+    "title": "FEMS FY24 Logistics Cardiac Medical Supplies",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "STRYKER SALES CORP (MED. DIV.)",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "B23-0955",
+       "introduced": "2020-09-29",
+       "category": "Bill"
+      },
+      {
+       "number": "PR23-0979",
+       "introduced": "2020-09-29",
+       "category": "Resolution"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.2,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW98753",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 1201508.82,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "MIDTOWN PERSONNEL INC",
+    "title": "ESA - Temporary Staffing Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MIDTOWN PERSONNEL, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 23,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0569",
+       "introduced": "2026-01-08",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1011",
+       "introduced": "2026-09-21",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1051",
+       "introduced": "2026-10-29",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW101660",
+    "fiscal_year": "2024",
+    "orders": 11,
+    "orders_total": 1186591.0,
+    "largest_listed_amount": 991500.0,
+    "listed_vendor": "Mentor ABI, LLC",
+    "title": "Acute Rehabilitation Medical Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MENTOR ABI LLC. DBA NEURO",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR25-0889",
+       "introduced": "2024-06-27",
+       "category": "Resolution"
+      },
+      {
+       "number": "B25-0877",
+       "introduced": "2024-06-27",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.2,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW132280",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1150035.0,
+    "largest_listed_amount": 700035.0,
+    "listed_vendor": "THE TRIAGE GROUP, LLC",
+    "title": "DOB - Near-Me Enterprise Marketplace License Subscription Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "THE TRIAGE GROUP LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 18,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0432",
+       "introduced": "2025-09-30",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0693",
+       "introduced": "2026-04-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0998",
+       "introduced": "2026-09-15",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW95945",
+    "fiscal_year": "2022",
+    "orders": 1,
+    "orders_total": 1142445.47,
+    "largest_listed_amount": 686667.7,
+    "listed_vendor": "Promesa Consulting Group",
+    "title": "FY21 UITS IV&V -UI TAX",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "PROMESA CONSULTING GROUP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.7,
+    "council": "none found"
+   },
+   {
+    "contract": "CW83797",
+    "fiscal_year": "2024",
+    "orders": 3,
+    "orders_total": 1133400.71,
+    "largest_listed_amount": 998271.0,
+    "listed_vendor": "GEOGRAPHIC SOLUTIONS INC",
+    "title": "CF0-FY20 - VOS MAINTENANCE & SUPPORT",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "GEOGRAPHIC SOLUTIONS INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 12,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0182",
+       "introduced": "2025-05-15",
+       "category": "Contract"
+      },
+      {
+       "number": "PR26-0591",
+       "introduced": "2026-03-20",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0638",
+       "introduced": "2026-03-20",
+       "category": "Bill"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW113404",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1131691.0,
+    "largest_listed_amount": 986100.0,
+    "listed_vendor": "Whitsons Culinary Group",
+    "title": "FY24 - DPR CACFP CHILD NUTRITION FOOD PROGRAM",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Whitsons Food Service (Bronx) LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.1,
+    "council": "none found"
+   },
+   {
+    "contract": "CW98194",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 1121770.0,
+    "largest_listed_amount": 748000.0,
+    "listed_vendor": "All Pro All Services",
+    "title": "FY22 DFHV - Driver Management Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "ALL PRO ALL SERVICES",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 11,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0749",
+       "introduced": "2026-06-24",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0709",
+       "introduced": "2026-06-24",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0883",
+       "introduced": "2026-06-25",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW112590",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1091394.61,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "MIDTOWN PERSONNEL INC",
+    "title": "Temporary Staffing Midtown",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MIDTOWN PERSONNEL, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 2,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 23,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0569",
+       "introduced": "2026-01-08",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1011",
+       "introduced": "2026-09-21",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1051",
+       "introduced": "2026-10-29",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW103865",
+    "fiscal_year": "2024",
+    "orders": 4,
+    "orders_total": 1087894.01,
+    "largest_listed_amount": 990000.0,
+    "listed_vendor": "Sage Business Services, LLC",
+    "title": "HCA - Nurse Staffing Services (Sage Business Services LLC)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAGE BUSINESS SERVICES LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 2,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR24-0658",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0733",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW110609",
+    "fiscal_year": "2026",
+    "orders": 1,
+    "orders_total": 1083051.0,
+    "largest_listed_amount": 804570.7,
+    "listed_vendor": "BIOHABITATS, INC.",
+    "title": "FY23 DPR Parkland Stormwater Retrofits IV",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0054",
+       "introduced": "2017-03-28",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0235",
+       "introduced": "2021-07-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.3,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW77854",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1068322.7,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "Maphantom, Inc.",
+    "title": "FY2020 - DBH CRF SR HCA - Maphantom, Inc.",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MAPHANTOM, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 3,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA25-0496",
+       "introduced": "2023-11-08",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0306",
+       "introduced": "2025-06-30",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0647",
+       "introduced": "2026-03-18",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   }
+  ],
+  "flags": [
+   {
+    "contract": "CW102232",
+    "fiscal_year": "2023",
+    "orders": 8,
+    "orders_total": 2567665.0,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "hagerty consulting inc",
+    "title": "EMERGENCY - Migrant Shelter Staffing Augmentation - Hagerty Consulting",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "HAGERTY CONSULTING INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.7,
+    "council": "none found"
+   },
+   {
+    "contract": "CW106369",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1999407.04,
+    "largest_listed_amount": 999703.52,
+    "listed_vendor": "EASTBANC TECHNOLOGIES",
+    "title": "DOB- Data Architecture Implementation",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "EASTBANC TECHNOLOGIES LL",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.0,
+    "council": "none found"
+   },
+   {
+    "contract": "CW131736",
+    "fiscal_year": "2026",
+    "orders": 1,
+    "orders_total": 1911275.37,
+    "largest_listed_amount": 386378.77,
+    "listed_vendor": "Ernst & Young LLP",
+    "title": "JUSTIS Modernization Project",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Ernst & Young LLP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 4.9,
+    "council": "none found"
+   },
+   {
+    "contract": "CW112550",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1882334.61,
+    "largest_listed_amount": 967933.0,
+    "listed_vendor": "IEM International, Inc.",
+    "title": "Emergency Staff Augmentation - Migrant",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "IEM International Inc.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.9,
+    "council": "none found"
+   },
+   {
+    "contract": "CW113404",
+    "fiscal_year": "2024",
+    "orders": 4,
+    "orders_total": 1814470.5,
+    "largest_listed_amount": 986100.0,
+    "listed_vendor": "Whitsons Culinary Group",
+    "title": "FY24 - DPR CACFP CHILD NUTRITION FOOD PROGRAM",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Whitsons Food Service (Bronx) LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.8,
+    "council": "none found"
+   },
+   {
+    "contract": "CW105979",
+    "fiscal_year": "2024",
+    "orders": 3,
+    "orders_total": 1761660.0,
+    "largest_listed_amount": 933130.0,
+    "listed_vendor": "School Readiness Consulting",
+    "title": "FY23 -OSSE -DEL -Infant and Toddler -Classroom Observation",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SCHOOL READINESS CONSULTING",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.9,
+    "council": "none found"
+   },
+   {
+    "contract": "CW97773",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1428600.0,
+    "largest_listed_amount": 999600.0,
+    "listed_vendor": "McKinsey & Company, Inc. Washington D.C.",
+    "title": "FY-OBPM Federal Fund Support",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MCKINSEY AND COMPANY INC. DC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.4,
+    "council": "none found"
+   },
+   {
+    "contract": "CW77676",
+    "fiscal_year": "2022",
+    "orders": 3,
+    "orders_total": 1416698.64,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "HFM ENTERPRISES, INC.",
+    "title": "FY2020 - DBH CRF SR HCA - HFM Enterprises Inc.",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "HFM ENTERPRISES, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "none found"
+   },
+   {
+    "contract": "CW117785",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1413875.0,
+    "largest_listed_amount": 896250.0,
+    "listed_vendor": "NoMa Hospitality LLC",
+    "title": "Hampton Inn Emergency accommodation for Migrants - June 2024",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "NOMA HOSPITALITY LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.6,
+    "council": "none found"
+   },
+   {
+    "contract": "CW117715",
+    "fiscal_year": "2025",
+    "orders": 3,
+    "orders_total": 1325000.0,
+    "largest_listed_amount": 896250.0,
+    "listed_vendor": "OCTANE, LLC",
+    "title": "HAHSTA-Social Marketing",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "OCTANE LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "none found"
+   },
+   {
+    "contract": "CW117715",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1317453.56,
+    "largest_listed_amount": 896250.0,
+    "listed_vendor": "OCTANE, LLC",
+    "title": "HAHSTA-Social Marketing",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "OCTANE LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.5,
+    "council": "none found"
+   },
+   {
+    "contract": "CW96958",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1273565.0,
+    "largest_listed_amount": 998565.0,
+    "listed_vendor": "Proven Optics LLC",
+    "title": "IT Service Management (ITSM) and Strategic Program Governance Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "PROVEN OPTICS LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.3,
+    "council": "none found"
+   },
+   {
+    "contract": "CW95945",
+    "fiscal_year": "2022",
+    "orders": 1,
+    "orders_total": 1142445.47,
+    "largest_listed_amount": 686667.7,
+    "listed_vendor": "Promesa Consulting Group",
+    "title": "FY21 UITS IV&V -UI TAX",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "PROMESA CONSULTING GROUP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.7,
+    "council": "none found"
+   },
+   {
+    "contract": "CW113404",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1131691.0,
+    "largest_listed_amount": 986100.0,
+    "listed_vendor": "Whitsons Culinary Group",
+    "title": "FY24 - DPR CACFP CHILD NUTRITION FOOD PROGRAM",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Whitsons Food Service (Bronx) LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.1,
+    "council": "none found"
+   },
+   {
+    "contract": "CW119312",
+    "fiscal_year": "2025",
+    "orders": 11,
+    "orders_total": 5661740.04,
+    "largest_listed_amount": 677000.0,
+    "listed_vendor": "Samu First Response",
+    "title": "DHS Reception Center Intake and Respite",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAMU Foundation (dba SAMU First Response",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "B25-0458",
+       "introduced": "2023-09-18",
+       "category": "Bill"
+      },
+      {
+       "number": "PR25-0378",
+       "introduced": "2023-09-18",
+       "category": "Resolution"
+      }
+     ]
+    },
+    "ratio_to_listed": 8.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78664",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 4061188.96,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "Friendship Place",
+    "title": "Short Term Family Housing - Friendship Place Site 7",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1694",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 31,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0755",
+       "introduced": "2026-06-29",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0718",
+       "introduced": "2026-06-29",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0988",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.8,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78664",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 4047315.24,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "Friendship Place",
+    "title": "Short Term Family Housing - Friendship Place Site 7",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1694",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 31,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0755",
+       "introduced": "2026-06-29",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0718",
+       "introduced": "2026-06-29",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0988",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.8,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW78664",
+    "fiscal_year": "2022",
+    "orders": 4,
+    "orders_total": 3577342.8,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "Friendship Place",
+    "title": "Short Term Family Housing - Friendship Place Site 7",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1694",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 31,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0755",
+       "introduced": "2026-06-29",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0718",
+       "introduced": "2026-06-29",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0988",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.2,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW87983",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 3288205.0,
+    "largest_listed_amount": 984020.87,
+    "listed_vendor": "Creative Information Technology Inc.",
+    "title": "Case Management System - OSSE",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 3962",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 1,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA24-0046",
+       "introduced": "2021-02-26",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.3,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW92444",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 2833230.0,
+    "largest_listed_amount": 755610.0,
+    "listed_vendor": "POWERSCHOOL GROUP LLC",
+    "title": "Special Education System (SaaS)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "POWERSCHOOL GROUP LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0170",
+       "introduced": "2017-06-13",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0357",
+       "introduced": "2021-12-21",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.7,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW82347",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1950346.5,
+    "largest_listed_amount": 57365.3,
+    "listed_vendor": "BIOHABITATS, INC.",
+    "title": "FY20 Park Drive Gully Restoration",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0054",
+       "introduced": "2017-03-28",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0235",
+       "introduced": "2021-07-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 34.0,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW120245",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1569474.68,
+    "largest_listed_amount": 959737.34,
+    "listed_vendor": "Carahsoft Technology Corporation",
+    "title": "OD - FY24-25 Informatica Contract",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 19,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0990",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1063",
+       "introduced": "2026-11-12",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1098",
+       "introduced": "2026-12-02",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW59981",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1566337.71,
+    "largest_listed_amount": 987000.0,
+    "listed_vendor": "NCS PEARSON, INC",
+    "title": "PARCC Assessment Administration Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "NCS PEARSON INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 14,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0009",
+       "introduced": "2025-01-10",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0575",
+       "introduced": "2026-01-21",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1046",
+       "introduced": "2026-10-26",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW114593",
+    "fiscal_year": "2025",
+    "orders": 3,
+    "orders_total": 1527875.0,
+    "largest_listed_amount": 990730.0,
+    "listed_vendor": "LimnoTech",
+    "title": "DOEE-TMDL Implementation Plan-FY24",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 605",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 1,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA20-0207",
+       "introduced": "2013-10-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW110755",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1512324.0,
+    "largest_listed_amount": 927492.0,
+    "listed_vendor": "Carahsoft Technology Corporation",
+    "title": "DOB - Accela Civic Application site license",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CARAHSOFT TECHNOLOGY CORP",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 19,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0990",
+       "introduced": "2026-09-14",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1063",
+       "introduced": "2026-11-12",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1098",
+       "introduced": "2026-12-02",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW92965",
+    "fiscal_year": "2024",
+    "orders": 3,
+    "orders_total": 1288216.89,
+    "largest_listed_amount": 835061.4,
+    "listed_vendor": "CORE DC",
+    "title": "DHS-FY21- Rapid Re-Housing for Individual- CORE DC LLC",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW98989",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1287558.81,
+    "largest_listed_amount": 896347.0,
+    "listed_vendor": "BIOHABITATS, INC.",
+    "title": "FY22 RiverSmart Schools",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0054",
+       "introduced": "2017-03-28",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0235",
+       "introduced": "2021-07-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW113549",
+    "fiscal_year": "2025",
+    "orders": 3,
+    "orders_total": 1225868.7,
+    "largest_listed_amount": 995000.0,
+    "listed_vendor": "Stryker Sales Corporation",
+    "title": "FEMS FY24 Logistics Cardiac Medical Supplies",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "STRYKER SALES CORP (MED. DIV.)",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "B23-0955",
+       "introduced": "2020-09-29",
+       "category": "Bill"
+      },
+      {
+       "number": "PR23-0979",
+       "introduced": "2020-09-29",
+       "category": "Resolution"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.2,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW98753",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 1201508.82,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "MIDTOWN PERSONNEL INC",
+    "title": "ESA - Temporary Staffing Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MIDTOWN PERSONNEL, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 23,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0569",
+       "introduced": "2026-01-08",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1011",
+       "introduced": "2026-09-21",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1051",
+       "introduced": "2026-10-29",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW132280",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1150035.0,
+    "largest_listed_amount": 700035.0,
+    "listed_vendor": "THE TRIAGE GROUP, LLC",
+    "title": "DOB - Near-Me Enterprise Marketplace License Subscription Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "THE TRIAGE GROUP LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 18,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0432",
+       "introduced": "2025-09-30",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0693",
+       "introduced": "2026-04-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0998",
+       "introduced": "2026-09-15",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.6,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW83797",
+    "fiscal_year": "2024",
+    "orders": 3,
+    "orders_total": 1133400.71,
+    "largest_listed_amount": 998271.0,
+    "listed_vendor": "GEOGRAPHIC SOLUTIONS INC",
+    "title": "CF0-FY20 - VOS MAINTENANCE & SUPPORT",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "GEOGRAPHIC SOLUTIONS INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 12,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0182",
+       "introduced": "2025-05-15",
+       "category": "Contract"
+      },
+      {
+       "number": "PR26-0591",
+       "introduced": "2026-03-20",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0638",
+       "introduced": "2026-03-20",
+       "category": "Bill"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW98194",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 1121770.0,
+    "largest_listed_amount": 748000.0,
+    "listed_vendor": "All Pro All Services",
+    "title": "FY22 DFHV - Driver Management Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "ALL PRO ALL SERVICES",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 11,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR26-0749",
+       "introduced": "2026-06-24",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0709",
+       "introduced": "2026-06-24",
+       "category": "Bill"
+      },
+      {
+       "number": "CA26-0883",
+       "introduced": "2026-06-25",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.5,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW112590",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1091394.61,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "MIDTOWN PERSONNEL INC",
+    "title": "Temporary Staffing Midtown",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MIDTOWN PERSONNEL, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 2,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 23,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0569",
+       "introduced": "2026-01-08",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1011",
+       "introduced": "2026-09-21",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-1051",
+       "introduced": "2026-10-29",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW103865",
+    "fiscal_year": "2024",
+    "orders": 4,
+    "orders_total": 1087894.01,
+    "largest_listed_amount": 990000.0,
+    "listed_vendor": "Sage Business Services, LLC",
+    "title": "HCA - Nurse Staffing Services (Sage Business Services LLC)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAGE BUSINESS SERVICES LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 2,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR24-0658",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0733",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW110609",
+    "fiscal_year": "2026",
+    "orders": 1,
+    "orders_total": 1083051.0,
+    "largest_listed_amount": 804570.7,
+    "listed_vendor": "BIOHABITATS, INC.",
+    "title": "FY23 DPR Parkland Stormwater Retrofits IV",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BIOHABITATS INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0054",
+       "introduced": "2017-03-28",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0235",
+       "introduced": "2021-07-28",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.3,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW77854",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1068322.7,
+    "largest_listed_amount": 950000.0,
+    "listed_vendor": "Maphantom, Inc.",
+    "title": "FY2020 - DBH CRF SR HCA - Maphantom, Inc.",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MAPHANTOM, INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 3,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA25-0496",
+       "introduced": "2023-11-08",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0306",
+       "introduced": "2025-06-30",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0647",
+       "introduced": "2026-03-18",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.1,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW92444",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1029152.33,
+    "largest_listed_amount": 755610.0,
+    "listed_vendor": "POWERSCHOOL GROUP LLC",
+    "title": "Special Education System (SaaS)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "PowerSchool Group LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA22-0170",
+       "introduced": "2017-06-13",
+       "category": "Contract"
+      },
+      {
+       "number": "CA24-0357",
+       "introduced": "2021-12-21",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the vendor only"
+   },
+   {
+    "contract": "CW127797",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1064895.67,
+    "largest_listed_amount": 350654.05,
+    "listed_vendor": "CINTAS CORPORATION #2",
+    "title": "DCKT-FY25-Cintas",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CINTAS CORPORATION 2",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 3.0,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW90469",
+    "fiscal_year": "2022",
+    "orders": 2,
+    "orders_total": 1064500.73,
+    "largest_listed_amount": 877524.8,
+    "listed_vendor": "L.S. CALDWELL & ASSOCIATES",
+    "title": "DCRA Customer Services and Professional Licensing Operations",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "L. S. CALDWELL & ASSOCIATES",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.2,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW90469",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 1053192.6,
+    "largest_listed_amount": 877524.8,
+    "listed_vendor": "L.S. CALDWELL & ASSOCIATES",
+    "title": "DCRA Customer Services and Professional Licensing Operations",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "L. S. CALDWELL & ASSOCIATES",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.2,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW113828",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1051872.52,
+    "largest_listed_amount": 996078.0,
+    "listed_vendor": "Sagitec Solutions",
+    "title": "Operations and maintenance of the Paid Family Leave Tax System (PFLTS)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAGITEC SOLUTIONS LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.1,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW104101",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1049300.0,
+    "largest_listed_amount": 997904.0,
+    "listed_vendor": "Shalom General Transportation Inc.",
+    "title": "Alternative Student Transporation Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SHALOM GENERAL TRANSPORTATION",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.1,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW103867",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1048893.69,
+    "largest_listed_amount": 990000.0,
+    "listed_vendor": "School Health Partners LLC",
+    "title": "HCA - Nurse Staffing Services (School Health Partners LLC)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SCHOOL HEALTH PARTNERS LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.1,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW123493",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1043804.0,
+    "largest_listed_amount": 897573.0,
+    "listed_vendor": "UNIVERSITY OF MASSACHUSETTS",
+    "title": "Medicare Eligibility Enhancement Initiative",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "UNIVERSITY OF MASSACHUSETTS",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.2,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW107722",
+    "fiscal_year": "2024",
+    "orders": 4,
+    "orders_total": 1022040.52,
+    "largest_listed_amount": 927274.38,
+    "listed_vendor": "FLEETPRO INC.",
+    "title": "Onsite Fleet Maintenance, Inspection and Reporting Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "FLEETPRO INC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 2,
+    "council_filings": null,
+    "ratio_to_listed": 1.1,
+    "council": "not searched"
+   },
+   {
+    "contract": "DCKA-2021-C-0002",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 1020000.0,
+    "largest_listed_amount": 999989.5,
+    "listed_vendor": "Precision Safe Sidewalk, LLC",
+    "title": "Horizontal Sidewalk Cutting.",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "Payee that may be an individual 1804",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.0,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW113828",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 1016845.95,
+    "largest_listed_amount": 996078.0,
+    "listed_vendor": "Sagitec Solutions",
+    "title": "Operations and maintenance of the Paid Family Leave Tax System (PFLTS)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAGITEC SOLUTIONS LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.0,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW127803",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1000954.54,
+    "largest_listed_amount": 998271.0,
+    "listed_vendor": "GEOGRAPHIC SOLUTIONS INC",
+    "title": "UI-Geographic Solutions Web Services and Maintenance & Support",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "GEOGRAPHIC SOLUTIONS INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": null,
+    "ratio_to_listed": 1.0,
+    "council": "not searched"
+   },
+   {
+    "contract": "CW78594",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 3565353.09,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "CORE DC",
+    "title": "Short Term Family Housing-Core DC Site 6",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0659",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0734",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.2,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW78594",
+    "fiscal_year": "2023",
+    "orders": 2,
+    "orders_total": 3550932.3,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "CORE DC",
+    "title": "Short Term Family Housing-Core DC Site 6",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0659",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0734",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 4.2,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW78594",
+    "fiscal_year": "2022",
+    "orders": 4,
+    "orders_total": 3200778.12,
+    "largest_listed_amount": 850000.0,
+    "listed_vendor": "CORE DC",
+    "title": "Short Term Family Housing-Core DC Site 6",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CORE DC, LLC.",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0659",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0734",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 35,
+     "by_vendor_name_examples": [
+      {
+       "number": "CA26-0756",
+       "introduced": "2026-05-20",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0959",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0967",
+       "introduced": "2026-09-11",
+       "category": "Contract"
+      }
+     ]
+    },
+    "ratio_to_listed": 3.8,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW68847",
+    "fiscal_year": "2023",
+    "orders": 1,
+    "orders_total": 2543907.0,
+    "largest_listed_amount": 887509.65,
+    "listed_vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "title": "TANF - Education and Occupational Training (EOT) - CSW",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CONSTITUENT SERVICES WORLDWIDE",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR23-0477",
+       "introduced": "2019-10-02",
+       "category": "Resolution"
+      },
+      {
+       "number": "B23-0462",
+       "introduced": "2019-10-02",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.9,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW68847",
+    "fiscal_year": "2024",
+    "orders": 1,
+    "orders_total": 2543907.0,
+    "largest_listed_amount": 887509.65,
+    "listed_vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "title": "TANF - Education and Occupational Training (EOT) - CSW",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CONSTITUENT SERVICES WORLDWIDE",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR23-0477",
+       "introduced": "2019-10-02",
+       "category": "Resolution"
+      },
+      {
+       "number": "B23-0462",
+       "introduced": "2019-10-02",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.9,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW137380",
+    "fiscal_year": "2026",
+    "orders": 1,
+    "orders_total": 2531500.0,
+    "largest_listed_amount": 348529.25,
+    "listed_vendor": "Election Systems & Software, LLC",
+    "title": "BOE 450) ExpressVote3 Ballot Marking Devices",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "ELECTION SYSTEMS & SOFTWARELLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0942",
+       "introduced": "2026-08-27",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 7.3,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW103327",
+    "fiscal_year": "2024",
+    "orders": 2,
+    "orders_total": 2424200.0,
+    "largest_listed_amount": 900000.0,
+    "listed_vendor": "Payee that may be an individual 90002",
+    "title": "Public Health Emergency- Cleaning for Migrant Rooms - II Kings (11-1-22)",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "II KINGS CARPET CLEANING LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "B25-0706",
+       "introduced": "2024-02-28",
+       "category": "Bill"
+      },
+      {
+       "number": "PR25-0667",
+       "introduced": "2024-02-28",
+       "category": "Resolution"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.7,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW68847",
+    "fiscal_year": "2022",
+    "orders": 1,
+    "orders_total": 2236444.89,
+    "largest_listed_amount": 887509.65,
+    "listed_vendor": "Constituent Services Worldwide Public Benefit Corporation",
+    "title": "TANF - Education and Occupational Training (EOT) - CSW",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "CONSTITUENT SERVICES WORLDWIDE",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR23-0477",
+       "introduced": "2019-10-02",
+       "category": "Resolution"
+      },
+      {
+       "number": "B23-0462",
+       "introduced": "2019-10-02",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.5,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW103730",
+    "fiscal_year": "2025",
+    "orders": 2,
+    "orders_total": 2100000.0,
+    "largest_listed_amount": 990000.0,
+    "listed_vendor": "Boundtree Medical LLC",
+    "title": "FY23-FEMS-Medical Supplies & Pharmaceuticals-Bound Tree",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "BOUNDTREE MEDICAL LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "B26-0290",
+       "introduced": "2025-06-24",
+       "category": "Bill"
+      },
+      {
+       "number": "PR26-0241",
+       "introduced": "2025-06-24",
+       "category": "Resolution"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 2.1,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW128161",
+    "fiscal_year": "2026",
+    "orders": 3,
+    "orders_total": 1586595.4,
+    "largest_listed_amount": 953458.01,
+    "listed_vendor": "Oceanpro Industries Ltd T/A Profish Ltd",
+    "title": "FY25-Groceries and Associated Food Products",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "OCEANPRO INDUSTRIES LTD",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0915",
+       "introduced": "2026-06-29",
+       "category": "Contract"
+      },
+      {
+       "number": "PR26-0776",
+       "introduced": "2026-07-08",
+       "category": "Resolution"
+      },
+      {
+       "number": "B26-0748",
+       "introduced": "2026-07-08",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.7,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW93586",
+    "fiscal_year": "2022",
+    "orders": 8,
+    "orders_total": 1482378.95,
+    "largest_listed_amount": 885000.0,
+    "listed_vendor": "Sage Business Services, LLC",
+    "title": "FY'22 - DBH - Psychiatry Services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "SAGE BUSINESS SERVICES LLC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "PR24-0658",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0733",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ],
+     "by_vendor_name": 2,
+     "by_vendor_name_examples": [
+      {
+       "number": "PR24-0658",
+       "introduced": "2022-03-28",
+       "category": "Resolution"
+      },
+      {
+       "number": "B24-0733",
+       "introduced": "2022-03-28",
+       "category": "Bill"
+      }
+     ]
+    },
+    "ratio_to_listed": 1.7,
+    "council": "names the contract"
+   },
+   {
+    "contract": "CW100972",
+    "fiscal_year": "2026",
+    "orders": 2,
+    "orders_total": 1431660.69,
+    "largest_listed_amount": 995000.0,
+    "listed_vendor": "Mark43 Inc.",
+    "title": "MPD Mark43 SaaS RMS licenses, maintenance and support services",
+    "standing_agreement": false,
+    "order_suppliers": 1,
+    "top_order_supplier": "MARK43 INC",
+    "top_supplier_share": 1.0,
+    "agencies_ordering": 1,
+    "council_filings": {
+     "by_number": [
+      {
+       "number": "CA26-0319",
+       "introduced": "2025-07-02",
+       "category": "Contract"
+      },
+      {
+       "number": "CA26-0742",
+       "introduced": "2026-05-13",
+       "category": "Contract"
+      }
+     ],
+     "by_vendor_name": 0,
+     "by_vendor_name_examples": []
+    },
+    "ratio_to_listed": 1.4,
+    "council": "names the contract"
+   }
+  ],
+  "flag_count": 69,
+  "rule": "The Council must approve a contract involving more than $1 million in a 12-month period before it is awarded (D.C. Code 1-204.51(b)(1)). A ceiling under the line is lawful. The questions are whether spending stayed under it and whether work was divided to stay under it, which D.C. Code 2-352.02 forbids.",
+  "sources": [
+   {
+    "label": "D.C. Code 1-204.51",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
+   },
+   {
+    "label": "D.C. Code 2-352.02",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-352.02"
+   },
+   {
+    "label": "City contract list",
+    "url": "https://contracts.ocp.dc.gov/contracts/search"
+   },
+   {
+    "label": "Council legislation search",
+    "url": "https://lims.dccouncil.gov"
+   }
+  ],
+  "limits": [
+   "The order\u2019s contract field is typed by hand. Orders that cite a number by mistake are counted against it; orders with several suppliers under one number are a sign of that.",
+   "A listed amount can be one agency\u2019s ceiling while several agencies order against the same number.",
+   "An order total is the amount ordered, not paid, and a revised order shows only its latest total.",
+   "Council filings were searched by contract number, then by vendor name where no filing names the number. A filing that names the vendor can be for a different contract. A filing under another spelling is missed, so no filing found is not proof that none exists."
+  ]
+ }
+}
