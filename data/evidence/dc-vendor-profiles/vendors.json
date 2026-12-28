@@ -1,0 +1,18 @@
+{
+ "note": "One entry per vendor. order_supplier_like: SQL LIKE patterns matched against the purchase-order layer's SUPPLIER field (case-insensitive). contract_supplier_regex: patterns matched against the supplier names in the city contract list.",
+ "vendors": [
+  {"key": "abc-technical", "name": "ABC Technical Solutions", "order_supplier_like": ["ABC TECHNICAL SOLUTION%"], "contract_supplier_regex": ["^ABC TECHNICAL SOLUTIONS"], "pages": [["dc-card-limits.html", "card charges just under $5,000"], ["dc-vendors.html", "four-vendor comparison"]]},
+  {"key": "bayne", "name": "Bayne LLC", "order_supplier_like": ["BAYNE%"], "contract_supplier_regex": ["^Bayne LLC"], "pages": [["dc-vendors.html", "four-vendor comparison"]]},
+  {"key": "mdm-office", "name": "MDM Office Systems (Standard Office Supply)", "order_supplier_like": ["MDM OFFICE%", "STANDARD OFFICE SUPPLY%"], "contract_supplier_regex": ["^MDM Office Systems"], "pages": [["dc-vendors.html", "four-vendor comparison"]]},
+  {"key": "samu", "name": "SAMU First Response (SAMU Foundation)", "order_supplier_like": ["SAMU %"], "contract_supplier_regex": ["^Samu First Response"], "pages": [["dc-million-line.html", "orders just under $1 million"]]},
+  {"key": "formost", "name": "Formost Advanced Creations", "order_supplier_like": ["FORMOST%"], "contract_supplier_regex": ["^Formost Advanced"], "pages": [["dc.html", "small orders under one requisition"]]},
+  {"key": "cityschools", "name": "CitySchools Collaborative", "order_supplier_like": ["CITYSCHOOLS%", "CITY SCHOOLS COLLAB%"], "contract_supplier_regex": ["^City ?Schools Collab"], "pages": [["dc-100k-line.html", "orders at or just under $100,000"]]},
+  {"key": "apco", "name": "APCO International", "order_supplier_like": ["APCO %", "ASSOCIATION OF PUBLIC%SAFETY%"], "contract_supplier_regex": ["^APCO ", "Association of Public.Safety Comm"], "pages": [["dc-100k-line.html", "orders at or just under $100,000"]]},
+  {"key": "humane-rescue", "name": "Humane Rescue Alliance", "order_supplier_like": ["HUMANE RESCUE%", "%WASHINGTON HUMANE SOCIETY%"], "contract_supplier_regex": ["Humane Rescue", "Washington Humane Society"], "pages": [["dc-million-line.html", "orders just under $1 million"]]},
+  {"key": "edconnective", "name": "EdConnective", "order_supplier_like": ["EDCONNECTIVE%", "ED CONNECTIVE%"], "contract_supplier_regex": ["^EdConnective"], "pages": [["dc-detectors.html", "identical card charges"]]},
+  {"key": "boundtree", "name": "Bound Tree Medical", "order_supplier_like": ["BOUND%TREE%"], "contract_supplier_regex": ["^Bound ?tree"], "pages": [["dc-card-limits.html", "Fire and EMS same-day card charges"]]},
+  {"key": "fort-myer", "name": "Fort Myer Construction", "order_supplier_like": ["FORT MYER CONSTRUCTION%"], "contract_supplier_regex": ["^Fort Myer Construction"], "pages": [["dc-detectors.html", "heavily revised orders"]]},
+  {"key": "blue-skye", "name": "Blue Skye Construction", "order_supplier_like": ["BLUE SKYE%"], "contract_supplier_regex": ["^Blue Skye"], "pages": [["dc-million-line.html", "orders just under $1 million"]]},
+  {"key": "winmar", "name": "Winmar Construction", "order_supplier_like": ["WINMAR%"], "contract_supplier_regex": ["^Winmar"], "pages": [["dc-million-line.html", "orders just under $1 million"]]}
+ ]
+}

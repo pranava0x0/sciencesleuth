@@ -1,0 +1,21 @@
+{
+  "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+  "request": {
+    "PONumber": "PO743070"
+  },
+  "retrieved_utc": "2026-12-21T19:56:32.861679+00:00",
+  "source_sha256": "c3c8954ffc83498bb847f16ebd08610e5304da77de22766d6b4805f519cdff94",
+  "rows": [
+    {
+      "AgencyName": "FEMS",
+      "PONumber": "PO743070",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$100,000.00",
+      "PaymentDate": "10/7/2026",
+      "VoucherNumber": "VOQ06420",
+      "ContractNumber": "BPA-PS-26-0029"
+    }
+  ],
+  "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+}

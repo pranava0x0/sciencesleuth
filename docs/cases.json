@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-17",
+  "cases": [
+    {
+      "id": "amarna",
+      "title": "Reassemble a dispersed excavation",
+      "domain": "Archaeology",
+      "score": [
+        5,
+        5,
+        4,
+        4
+      ],
+      "question": "Which Amarna objects still share a precise excavation context in the public catalogue?",
+      "angle": "Build a small reunion dossier for objects from one recorded locality, then compare the excavation report plates. The novel opportunity is report-to-object reconciliation; this pilot establishes the cohort.",
+      "status": "Pilot executed",
+      "model": "Deterministic Python + assistant interpretation; Astra 6.3-specific run pending",
+      "captured": "2026-12-17",
+      "evidence": [
+        {
+          "label": "544710 · Nose and lips of Akhenaten",
+          "text": "Locality: Great Temple of the Aten. Excavation: Petrie/Carter excavations, 1891–92. Credit: Purchase, Edward S. Harkness Gift, 1926",
+          "url": "https://www.metmuseum.org/art/collection/search/544710"
+        },
+        {
+          "label": "549625 · Head of Akhenaten in the blue crown, sign traces at nape of neck",
+          "text": "Locality: Great Temple of the Aten. Excavation: Petrie/Carter excavations, 1891–92. Credit: Gift of Edward S. Harkness, 1921",
+          "url": "https://www.metmuseum.org/art/collection/search/549625"
+        },
+        {
+          "label": "834275 · Wig (a) and nemes tail (b)",
+          "text": "Locality: Great Temple of the Aten. Excavation: Petrie/Carter Excavations, 1891-2. Credit: Purchase, Friends of Egyptian Art Gifts, 2019",
+          "url": "https://www.metmuseum.org/art/collection/search/834275"
+        },
+        {
+          "label": "Curatorial context: the fragment once called a beard",
+          "text": "The Met identifies part of object 834275 as probably a nemes-headdress tail, revising its former description as a beard. The museum explicitly says it does not join other fragments in its collection. Its account traces these fragments through the Altounian family. This is existing curatorial knowledge recovered from the object page, not a new identification.",
+          "url": "https://www.metmuseum.org/art/collection/search/834275"
+        },
+        {
+          "label": "A useful control: a join already established",
+          "text": "Object 549625 already combines three fragments into part of a head. The museum describes a larger corpus of roughly four hundred fragments and decades of curatorial joins. A new matching system must recover known joins as controls and avoid presenting them as discoveries.",
+          "url": "https://www.metmuseum.org/art/collection/search/549625"
+        }
+      ],
+      "result": "3 objects share “Great Temple of the Aten” in a 24-record sample. 15 records have no locality field.",
+      "metric": "3",
+      "metricLabel": "objects in one context",
+      "scope": "First 24 object IDs returned by the Amarna / Egyptian Art query (944 total search hits). Search relevance is not archaeological attribution.",
+      "method": "Group exact, nonempty locale values. Do not normalize similar excavation labels into an asserted match.",
+      "limits": "Shared catalogue locality is not proof of physical adjacency, a fragment join, common ownership history, or a new discovery. Empty metadata is not evidence of wrongdoing. Search order is not random.",
+      "next": "Start with object 834275: locate its former “beard” description in dated catalogues and reconcile it with the Met’s probable nemes-tail identification. Build a page-cited label history, using 549625’s established three-fragment join as a control. This bounded identity-history task is more defensible than proposing a new physical join from thumbnails.",
+      "sources": [
+        [
+          "Met API documentation",
+          "https://metmuseum.github.io/"
+        ]
+      ],
+      "rows": [
+        {
+          "Object": 544710,
+          "Title": "Nose and lips of Akhenaten",
+          "Date": "ca. 1347–1330 BCE",
+          "Excavation": "Petrie/Carter excavations, 1891–92",
+          "url": "https://www.metmuseum.org/art/collection/search/544710"
+        },
+        {
+          "Object": 549625,
+          "Title": "Head of Akhenaten in the blue crown, sign traces at nape of neck",
+          "Date": "ca. 1347–1330 BCE",
+          "Excavation": "Petrie/Carter excavations, 1891–92",
+          "url": "https://www.metmuseum.org/art/collection/search/549625"
+        },
+        {
+          "Object": 834275,
+          "Title": "Wig (a) and nemes tail (b)",
+          "Date": "ca. 1347–1330 BCE",
+          "Excavation": "Petrie/Carter Excavations, 1891-2",
+          "url": "https://www.metmuseum.org/art/collection/search/834275"
+        }
+      ],
+      "rank": 1,
+      "total": 18
+    },
+    {
+      "id": "kepler",
+      "title": "Give old planet candidates a second look",
+      "domain": "Space",
+      "score": [
+        5,
+        4,
+        5,
+        3
+      ],
+      "question": "Which small, long-period Kepler candidates deserve a carefully bounded re-vetting pass?",
+      "angle": "Start with a frozen, explicit shortlist and test robustness to detrending choices before doing any new planet hunting.",
+      "status": "Pilot executed",
+      "model": "Deterministic Python + assistant interpretation; Astra 6.3-specific run pending",
+      "captured": "2026-12-17",
+      "evidence": [],
+      "result": "23 of 9,564 catalogue rows meet the filter. The first is K02770.01, with a 205.39-day period.",
+      "metric": "23",
+      "metricLabel": "candidates to re-vet",
+      "scope": "9,564 rows in the downloaded NASA cumulative KOI table.",
+      "method": "CANDIDATE disposition; period >100 days; radius >0 and <2.5 Earth radii; disposition score ≥0.90. Sort score descending, then KOI identifier. Missing required values excluded.",
+      "limits": "A disposition score is not a posterior probability that a planet exists. No light curves were fitted. These are known candidates, not newly discovered planets. The heterogeneous cumulative table cannot support occurrence-rate claims.",
+      "next": "Start with K02770.01 (KIC 10917043). Retrieve its MAST light curves and vetting reports, compare two detrenders, odd/even depths, centroid motion and ephemeris matches. Stop if the signal is not robust; check recent literature before making novelty claims.",
+      "sources": [
+        [
+          "NASA KOI table notes",
+          "https://exoplanetarchive.ipac.caltech.edu/docs/PurposeOfKOITable.html"
+        ],
+        [
+          "Exact NASA query",
+          "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_pdisposition%2Ckoi_score%2Ckoi_period%2Ckoi_prad%2Ckoi_insol%2Ckoi_model_snr+from+cumulative&format=json"
+        ]
+      ],
+      "rows": [
+        {
+          "KOI": "K02770.01",
+          "Period (days)": 205.386,
+          "Radius (Earth)": 2.11,
+          "Score": 1.0,
+          "SNR": 24.3,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K02770.01"
+        },
+        {
+          "KOI": "K04242.01",
+          "Period (days)": 145.787,
+          "Radius (Earth)": 1.82,
+          "Score": 0.996,
+          "SNR": 13.9,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04242.01"
+        },
+        {
+          "KOI": "K05553.01",
+          "Period (days)": 120.939,
+          "Radius (Earth)": 2.32,
+          "Score": 0.994,
+          "SNR": 15.0,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K05553.01"
+        },
+        {
+          "KOI": "K02373.01",
+          "Period (days)": 147.281,
+          "Radius (Earth)": 2.28,
+          "Score": 0.99,
+          "SNR": 17.3,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K02373.01"
+        },
+        {
+          "KOI": "K02719.02",
+          "Period (days)": 106.26,
+          "Radius (Earth)": 1.5,
+          "Score": 0.99,
+          "SNR": 7.7,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K02719.02"
+        },
+        {
+          "KOI": "K05426.01",
+          "Period (days)": 124.887,
+          "Radius (Earth)": 1.78,
+          "Score": 0.99,
+          "SNR": 13.3,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K05426.01"
+        },
+        {
+          "KOI": "K07711.01",
+          "Period (days)": 302.78,
+          "Radius (Earth)": 1.31,
+          "Score": 0.987,
+          "SNR": 12.3,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K07711.01"
+        },
+        {
+          "KOI": "K04466.01",
+          "Period (days)": 154.674,
+          "Radius (Earth)": 2.29,
+          "Score": 0.985,
+          "SNR": 13.5,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04466.01"
+        },
+        {
+          "KOI": "K03508.01",
+          "Period (days)": 190.801,
+          "Radius (Earth)": 1.67,
+          "Score": 0.975,
+          "SNR": 13.0,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K03508.01"
+        },
+        {
+          "KOI": "K08000.01",
+          "Period (days)": 225.488,
+          "Radius (Earth)": 1.7,
+          "Score": 0.975,
+          "SNR": 11.6,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K08000.01"
+        },
+        {
+          "KOI": "K04460.01",
+          "Period (days)": 284.727,
+          "Radius (Earth)": 2.02,
+          "Score": 0.972,
+          "SNR": 12.7,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04460.01"
+        },
+        {
+          "KOI": "K04427.01",
+          "Period (days)": 147.662,
+          "Radius (Earth)": 1.59,
+          "Score": 0.969,
+          "SNR": 13.2,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04427.01"
+        },
+        {
+          "KOI": "K04120.01",
+          "Period (days)": 110.462,
+          "Radius (Earth)": 1.93,
+          "Score": 0.965,
+          "SNR": 15.8,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04120.01"
+        },
+        {
+          "KOI": "K05663.01",
+          "Period (days)": 140.885,
+          "Radius (Earth)": 1.52,
+          "Score": 0.965,
+          "SNR": 16.4,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K05663.01"
+        },
+        {
+          "KOI": "K05817.01",
+          "Period (days)": 113.084,
+          "Radius (Earth)": 1.59,
+          "Score": 0.95,
+          "SNR": 13.0,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K05817.01"
+        },
+        {
+          "KOI": "K04358.01",
+          "Period (days)": 106.957,
+          "Radius (Earth)": 2.4,
+          "Score": 0.948,
+          "SNR": 11.7,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04358.01"
+        },
+        {
+          "KOI": "K07223.01",
+          "Period (days)": 317.062,
+          "Radius (Earth)": 1.59,
+          "Score": 0.947,
+          "SNR": 9.8,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K07223.01"
+        },
+        {
+          "KOI": "K05098.01",
+          "Period (days)": 100.346,
+          "Radius (Earth)": 1.57,
+          "Score": 0.923,
+          "SNR": 15.2,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K05098.01"
+        },
+        {
+          "KOI": "K07833.01",
+          "Period (days)": 172.82,
+          "Radius (Earth)": 2.22,
+          "Score": 0.923,
+          "SNR": 10.6,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K07833.01"
+        },
+        {
+          "KOI": "K04771.01",
+          "Period (days)": 142.704,
+          "Radius (Earth)": 1.95,
+          "Score": 0.919,
+          "SNR": 11.0,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04771.01"
+        },
+        {
+          "KOI": "K05552.01",
+          "Period (days)": 295.959,
+          "Radius (Earth)": 2.1,
+          "Score": 0.907,
+          "SNR": 17.5,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K05552.01"
+        },
+        {
+          "KOI": "K07345.01",
+          "Period (days)": 377.501,
+          "Radius (Earth)": 2.16,
+          "Score": 0.902,
+          "SNR": 13.9,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K07345.01"
+        },
+        {
+          "KOI": "K04060.01",
+          "Period (days)": 225.262,
+          "Radius (Earth)": 2.36,
+          "Score": 0.901,
+          "SNR": 24.6,
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K04060.01"
+        }
+      ],
+      "rank": 2,
+      "total": 17
+    },
+    {
+      "id": "integrity",
+      "title": "Measure the long tail of correction",
+      "domain": "Research integrity",
+      "score": [
+        5,
+        4,
+        5,
+        3
+      ],
+      "question": "How long did papers later retracted with image-duplication reasons remain in the literature?",
+      "angle": "Use documented retractions as positive controls for an evidence-linked figure audit. Start with a small known cohort before looking for genuinely unreported duplication.",
+      "status": "Pilot executed",
+      "model": "Deterministic Python + assistant interpretation; Astra 6.3-specific run pending",
+      "captured": "2026-12-17",
+      "evidence": [],
+      "result": "5,661 retraction records carry the image-duplication reason. Median publication-to-retraction interval: 4.7 years across 5,661 usable intervals.",
+      "metric": "4.7",
+      "metricLabel": "years · median interval",
+      "scope": "74,800 Retraction Watch records, filtered to Retraction and exact reason “Duplication of/in Image”. 0 unusable date intervals excluded. Counts are records, not deduplicated papers.",
+      "method": "Parse original publication and retraction dates; subtract in days; discard missing, invalid or negative intervals. Report the median, not time to detection.",
+      "limits": "Retraction and image duplication do not by themselves establish intentional fraud. Publication-to-retraction lag is not detection latency. No new image comparison or misconduct finding was made. The cohort is selected and cannot estimate prevalence.",
+      "next": "Choose three open-access records with explicit retraction notices. Extract the named figure panels, run a reproducible image-similarity baseline, then ask Astra to explain matched transformations with panel-level citations. Keep any new allegations private pending independent review.",
+      "sources": [
+        [
+          "Crossref / Retraction Watch",
+          "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/"
+        ],
+        [
+          "Dataset",
+          "https://gitlab.com/crossref/retraction-watch-data"
+        ]
+      ],
+      "rows": [
+        {
+          "Record": "17475",
+          "Paper": "A mos Oncogene-Containing Retrovirus, Myeloproliferative Sarcoma Virus, Transforms Rat Thyroid Epithelial Cells and Irreversibly Blocks Their Differentiation Pattern",
+          "Years": 32.4,
+          "Publication": "10/1/1985",
+          "Retraction": "2/26/2018",
+          "url": "https://doi.org/10.1128/JVI.02169-17"
+        },
+        {
+          "Record": "53336",
+          "Paper": "Direct imaging of Si incorporation in GaAs masklessly grown on patterned Si substrates",
+          "Years": 32.1,
+          "Publication": "5/13/1991",
+          "Retraction": "6/22/2023",
+          "url": "https://doi.org/10.1063/5.0146966"
+        },
+        {
+          "Record": "17519",
+          "Paper": "One- and Two-Step Transformations of Rat Thyroid Epithelial Cells by Retroviral Oncogenes",
+          "Years": 30.5,
+          "Publication": "9/1/1987",
+          "Retraction": "3/1/2018",
+          "url": "https://doi.org/10.1128/MCB.00663-17"
+        },
+        {
+          "Record": "63697",
+          "Paper": "In vitro inhibition of human glioblastoma cell line invasiveness by antisense uPA receptor",
+          "Years": 27.3,
+          "Publication": "12/18/1997",
+          "Retraction": "4/8/2025",
+          "url": "https://doi.org/10.1038/s41388-025-03393-1"
+        },
+        {
+          "Record": "61565",
+          "Paper": "Peroxynitrite-mediated DNA Strand Breakage Activates Poly (ADP-ribose) Synthetase and Causes Cellular Energy Depletion in Carrageenan-induced Pleurisy",
+          "Years": 26.9,
+          "Publication": "1/1/1998",
+          "Retraction": "12/5/2024",
+          "url": "https://doi.org/10.1111/imm.13877"
+        },
+        {
+          "Record": "68156",
+          "Paper": "Sodium butyrate induces retinoblastoma protein dephosphorylation, p16 expression and growth arrest of colon cancer cells",
+          "Years": 26.8,
+          "Publication": "11/1/1998",
+          "Retraction": "9/2/2025",
+          "url": "https://doi.org/10.1007/s11010-025-05384-y"
+        },
+        {
+          "Record": "61563",
+          "Paper": "Protective Effect of Melatonin in a Non-Septic Shock Model Induced by Zymosan in the Rat",
+          "Years": 26.3,
+          "Publication": "8/1/1998",
+          "Retraction": "11/29/2024",
+          "url": "https://doi.org/10.1111/jpi.70013"
+        },
+        {
+          "Record": "57254",
+          "Paper": "Lysophosphatidic acid stimulates the G-protein-coupled receptor EDG-1 as a low affinity agonist",
+          "Years": 25.9,
+          "Publication": "8/21/1998",
+          "Retraction": "8/2/2024",
+          "url": "https://doi.org/10.1016/j.jbc.2024.107597"
+        }
+      ],
+      "rank": 3,
+      "total": 17
+    },
+    {
+      "id": "dracula",
+      "title": "Follow Dracula’s missing cargo",
+      "domain": "Old documents",
+      "score": [
+        5,
+        3,
+        5,
+        4
+      ],
+      "question": "Can the original novel’s letters, invoices and eyewitness reports reconcile all 50 boxes?",
+      "angle": "Make a fictional cold-case ledger: every movement has a source span, an evidence type and a before/after balance. It is a compact test of long-document reasoning with an exact numerical answer.",
+      "status": "Pilot executed",
+      "model": "Deterministic Python + assistant interpretation; Astra 6.3-specific run pending",
+      "captured": "2026-12-17",
+      "evidence": [
+        {
+          "label": "Shipment",
+          "text": "_29 September, in train to London._--When I received Mr. Billington’s courteous message that he would give me any information in his power I thought it best to go down to Whitby and make, on the spot, such inquiries as I wanted. It was now my object to trace that horrid cargo of the Count’s to its place in London. Later, we may be able to deal with it. Billington junior, a nice lad, met me at the station, and brought me to his father’s house, where they had decided that I must stay the night. They are hospitable, with true Yorkshire hospitality: give a guest everything, and leave him free to do as he likes. They all knew that I was busy, and that my stay was short, and Mr. Billington had ready in his office all the papers concerning the consignment of boxes. It gave me almost a turn to see again one of the letters which I had seen on the Count’s table before I knew of his diabolical plans. Everything had been carefully thought out, and done systematically and with precision. He seemed to have been prepared for every obstacle which might be placed by accident in the way of his intentions being carried out. To use an Americanism, he had “taken no chances,” and the absolute accuracy with which his instructions were fulfilled, was simply the logical result of his care. I saw the invoice, and took note of it: “Fifty cases of common earth, to be used for experimental purposes.” Also the copy of letter to Carter Paterson, and their reply; of both of these I got copies. This was all the information Mr. Billington could give me, so I went down to the port and saw the coastguards, the Customs officers and the harbour-master. They had all something to say of the strange entry of the ship, which is already taking its place in local tradition; but no one could add to the simple description “Fifty cases of common earth.” I then saw the station-master, who kindly put me in communication with the men who had actually received the boxes. Their tally was exact with the list, and they had nothing to add except that the boxes were “main and mortal heavy,” and that shifting them was dry work. One of them added that it was hard lines that there wasn’t any gentleman “such-like as yourself, squire,” to show some sort of appreciation of their efforts in a liquid form; another put in a rider that the thirst then generated was such that even the time which had elapsed had not completely allayed it. Needless to add, I took care before leaving to lift, for ever and adequately, this source of reproach.",
+          "url": "https://www.gutenberg.org/ebooks/345"
+        },
+        {
+          "label": "Carfax inventory",
+          "text": "There were only twenty-nine left out of the fifty! Once I got a fright, for, seeing Lord Godalming suddenly turn and look out of the vaulted door into the dark passage beyond, I looked too, and for an instant my heart stood still. Somewhere, looking out from the shadow, I seemed to see the high lights of the Count’s evil face, the ridge of the nose, the red eyes, the red lips, the awful pallor. It was only for a moment, for, as Lord Godalming said, “I thought I saw a face, but it was only the shadows,” and resumed his inquiry, I turned my lamp in the direction, and stepped into the passage. There was no sign of any one; and as there were no corners, no doors, no aperture of any kind, but only the solid walls of the passage, there could be no hiding-place even for _him_. I took it that fear had helped imagination, and said nothing.",
+          "url": "https://www.gutenberg.org/ebooks/345"
+        },
+        {
+          "label": "Piccadilly delivery",
+          "text": "“Yus; there was five in the first load an’ four in the second. It was main dry work, an’ I don’t so well remember ’ow I got ’ome.” I interrupted him:--",
+          "url": "https://www.gutenberg.org/ebooks/345"
+        },
+        {
+          "label": "Two other depots",
+          "text": "“It is all right. We found both places; six boxes in each and we destroyed them all!”",
+          "url": "https://www.gutenberg.org/ebooks/345"
+        },
+        {
+          "label": "Missing box",
+          "text": "“The place smells so vilely,” said the latter as we came in. It did indeed smell vilely--like the old chapel at Carfax--and with our previous experience it was plain to us that the Count had been using the place pretty freely. We moved to explore the house, all keeping together in case of attack; for we knew we had a strong and wily enemy to deal with, and as yet we did not know whether the Count might not be in the house. In the dining-room, which lay at the back of the hall, we found eight boxes of earth. Eight boxes only out of the nine, which we sought! Our work was not over, and would never be until we should have found the missing box. First we opened the shutters of the window which looked out across a narrow stone-flagged yard at the blank face of a stable, pointed to look like the front of a miniature house. There were no windows in it, so we were not afraid of being over-looked. We did not lose any time in examining the chests. With the tools which we had brought with us we opened them, one by one, and treated them as we had treated those others in the old chapel. It was evident to us that the Count was not at present in the house, and we proceeded to search for any of his effects.",
+          "url": "https://www.gutenberg.org/ebooks/345"
+        }
+      ],
+      "result": "The ledger balances: 29 at Carfax + 9 sent to Piccadilly + 6 at each of two other depots = 50. Only 8 of the 9 Piccadilly boxes are found in that search, leaving one to pursue.",
+      "metric": "1",
+      "metricLabel": "box unaccounted for at this point",
+      "scope": "Project Gutenberg text of Dracula. This is a reconstruction of fictional events at the Piccadilly search, not historical shipping evidence.",
+      "method": "Locate explicit quantities, read their surrounding paragraphs, distinguish delivery totals from later inventory, then check 29+9+6+6=50 and 9−8=1.",
+      "limits": "The 50-box plot is already in the novel; this is not a newly discovered literary fact. The ledger is a human-selected interpretation backed by extracted passages. It does not cover the subsequent pursuit.",
+      "next": "Give Astra the whole novel without the answer. Require a chronological event ledger with verbatim evidence and no invented dates. Score it against these five anchors, then expand to an actual historical manifest with comparable source structure.",
+      "sources": [
+        [
+          "Bram Stoker, Dracula — full text",
+          "https://www.gutenberg.org/ebooks/345"
+        ]
+      ],
+      "rows": [
+        {
+          "Location": "Carfax",
+          "Delivered / remaining": 29
+        },
+        {
+          "Location": "Piccadilly delivery",
+          "Delivered / remaining": 9
+        },
+        {
+          "Location": "Other depot A",
+          "Delivered / remaining": 6
+        },
+        {
+          "Location": "Other depot B",
+          "Delivered / remaining": 6
+        }
+      ],
+      "rank": 4,
+      "total": 17
+    },
+    {
+      "id": "holmes",
+      "title": "Audit a famous line before chasing its origin",
+      "domain": "Pop culture",
+      "score": [
+        4,
+        3,
+        5,
+        4
+      ],
+      "question": "Does “Elementary, my dear Watson” occur in The Adventures of Sherlock Holmes?",
+      "angle": "An absence-aware quote explorer that distinguishes exact wording, nearby ingredients and earliest attestation. The famous phrase is a positive test of the tool, not a claim of originality.",
+      "status": "Pilot executed",
+      "model": "Deterministic Python + assistant interpretation; Astra 6.3-specific run pending",
+      "captured": "2026-12-17",
+      "evidence": [
+        {
+          "label": "A near ingredient, not the full quotation",
+          "text": "“I noted, in passing, that she had written a note before leaving home but after being fully dressed. You observed that her right glove was torn at the forefinger, but you did not apparently see that both glove and finger were stained with violet ink. She had written in a hurry and dipped her pen too deep. It must have been this morning, or the mark would not remain clear upon the finger. All this is amusing, though rather elementary, but I must go back to business, Watson. Would you mind reading me the advertised description of Mr. Hosmer Angel?”",
+          "url": "https://www.gutenberg.org/ebooks/1661"
+        }
+      ],
+      "result": "0 normalized exact matches for the famous phrase. “Elementary” occurs 1 time(s); the source passage is available below.",
+      "metric": "0",
+      "metricLabel": "exact phrase matches",
+      "scope": "Only The Adventures of Sherlock Holmes (Gutenberg 1661), with Gutenberg wrapper removed. Not the complete Holmes canon or adaptations.",
+      "method": "Lowercase, replace punctuation and whitespace runs with spaces, then search word-bounded exact normalized phrase. Separately extract the paragraph containing “elementary”.",
+      "limits": "Absence in one collection cannot establish absence from the canon, authorship of the phrase, or its earliest use. This well-known quotation question is a benchmark; the wider provenance workflow is the opportunity.",
+      "next": "Extend to all canonical texts, dated stage scripts, newspaper quotations and film transcripts. Ask Astra to separate exact wording from paraphrase, and date only attestations whose source scans have been checked.",
+      "sources": [
+        [
+          "Arthur Conan Doyle, The Adventures of Sherlock Holmes",
+          "https://www.gutenberg.org/ebooks/1661"
+        ]
+      ],
+      "rows": [
+        {
+          "Search": "elementary my dear watson",
+          "Matches": 0
+        },
+        {
+          "Search": "elementary (word)",
+          "Matches": 1
+        }
+      ],
+      "rank": 5,
+      "total": 16
+    }
+  ],
+  "deferred": [
+    {
+      "title": "Sanborn map → building reconstruction",
+      "score": [
+        5,
+        4,
+        3,
+        2
+      ],
+      "reason": "Strong next project, but a map/floor-plan pair and geometric validation are needed before a faithful reconstruction."
+    },
+    {
+      "title": "Herculaneum ink detection",
+      "score": [
+        5,
+        3,
+        3,
+        2
+      ],
+      "reason": "Open data and existing challenge ecosystem; a useful pilot needs image labels, baseline models and compute. No new decipherment claimed."
+    },
+    {
+      "title": "Lost television catalogue reconciliation",
+      "score": [
+        4,
+        4,
+        3,
+        2
+      ],
+      "reason": "First distinguish unavailable from lost; requires a bounded title list and holdings evidence."
+    },
+    {
+      "title": "Historical grain-price anomalies",
+      "score": [
+        4,
+        3,
+        4,
+        2
+      ],
+      "reason": "Promising old-data seam; units, currency and missing observations must be harmonized before anomaly detection."
+    }
+  ]
+}

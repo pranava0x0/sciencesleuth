@@ -1,0 +1,36 @@
+main.holdout{max-width:940px}
+.holdout .exhibit{--tone:#823718;--base:#f6efe1;background:var(--base);border-top:3px solid var(--tone);padding:clamp(14px,3vw,30px);font-variant-numeric:tabular-nums}
+.holdout .ice{--tone:#12586b;--base:#eaf3f4}
+.exhibit h3{margin:0 0 8px;color:var(--tone)}
+.exhibit p{line-height:1.5;margin:0 0 16px;max-width:68ch}
+.holdout figcaption,.holdout .key{font-size:14px;line-height:1.45;color:#3d4d49;margin:16px 0 0}
+.exhibit ul{padding:0;list-style:none;margin:0}
+.exhibit li{display:grid;align-items:center;grid-template-columns:175px 1fr 34px;gap:12px;font-size:15px;padding:6px 0}
+.sheets a{color:#603019;text-decoration-thickness:1px;text-underline-offset:3px}
+.sheets li>span:last-child{text-align:right}
+.cut{display:grid;grid-template-columns:repeat(12,1fr);gap:5px}
+.cut i{position:relative;background:#e7d5b8;color:#50361e;text-align:center;font:13px/32px ui-monospace,monospace}
+.cut i.gap{background:none;outline:1px dashed #986f46;outline-offset:-1px;color:#644320}
+.cut i.joined,.cut i.joined+i{background:var(--tone);color:white}
+.cut .joined::after{content:"";position:absolute;right:-5px;width:5px;top:8px;bottom:8px;background:var(--tone)}
+.spoken{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+.omissions li{grid-template-columns:105px 1fr 42px;padding:9px 0}
+.omissions b{font-size:18px;color:var(--tone);text-align:right}
+.rail{position:relative;background:#d0e3e5}
+.rail i{display:block;height:18px;background:var(--tone)}
+.rail::after{content:"";position:absolute;left:16.6667%;top:-5px;bottom:-5px;width:2px;background:#813312;box-shadow:0 0 0 1px white}
+.holdout caption{text-align:left;font-size:16px;font-weight:600;padding:10px 0}
+.holdout th,.holdout td{font-size:15px;text-align:right;vertical-align:middle}
+.holdout th:first-child{text-align:left;font-weight:500}
+.holdout summary{font-size:16px;min-height:44px}
+.holdout .sources{padding-left:20px}
+.holdout .sources li{padding:4px 0}
+@media(max-width:650px){
+  .sheets li{grid-template-columns:1fr 36px;gap:4px 0;padding:5px 0}
+  .sheets .cut{grid-row:2;grid-column:1/-1;gap:3px}
+  .cut i{font-size:11px;line-height:24px}
+  .cut .joined::after{right:-3px;width:3px;top:6px;bottom:6px}
+  .omissions li{grid-template-columns:84px 1fr 30px;font-size:14px;gap:6px}
+  .omissions b{font-size:15px}
+  .holdout th,.holdout td{padding:8px 3px;font-size:13px}
+}
