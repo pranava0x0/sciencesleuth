@@ -1,0 +1,365 @@
+{
+  "accessed": "2026-12-27",
+  "credit": "Antarctic Meteorological Research and Data Center, 2021 and 2023. AMRDC Data Repository, CC BY 4.0.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "plan_sha256": "0e103c0c9fd2e2fc45f48cd3f627d76a7da0260919af9eef7e7b551bf41ebb14",
+  "format": "Derived metadata. Coordinates in degrees [latitude, east longitude]. GeoJSON reordered in geo. Position from January file header. SHA-256 covers bytes 0-159 inclusive. Null if unavailable.",
+  "samples": {
+    "2021": {
+      "wtl": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/whitlock-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/33y3-h922",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/b5527c52-a3b1-4000-a9b7-4258f1310f51/resource/66f300ed-514e-4f70-8fd0-845648b1413b/download/10min-wtl202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Whitlock",
+        "position": [
+          -76.15,
+          168.4
+        ],
+        "sha256": "861a9d9b12e75469de5727b6e4dc65e1ec9a2da3ea24cb9ee3b3513d399501e6"
+      },
+      "wti": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/white-island-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/1p6d-0t79",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/fd670145-b7c2-4ba9-a937-2a4e2e678bc5/resource/dc12b065-91bf-4fbf-9f47-36575aabf03b/download/10min-wti202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "White Island",
+        "position": [
+          -78.08,
+          167.46
+        ],
+        "sha256": "c23b55daf5e42a43f53e8b6c3059f6a4bc8a086a97a9bfb5bc8ea510586fcfde"
+      },
+      "wfd": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/willie-field-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/4ep4-3x35",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/682bb4cd-1ad2-4e0b-a7b5-8821ffccf4f1/resource/6fda22ea-b90f-43a1-a36a-15e15eefdacb/download/10min-wfd202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Willie Field",
+        "position": [
+          -77.87,
+          166.93
+        ],
+        "sha256": "e909437379966d22f6e2f1544479ad2d81da802ea2fd8388781475272fc0ef1a"
+      },
+      "wdb": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/windless-bight-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/6a6j-2565",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/aab231a9-c8e1-49e2-a007-9cf8c4c3e837/resource/8f2519c4-ac73-4b64-9b8b-798769eba23b/download/10min-wdb202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Windless Bight",
+        "position": [
+          -77.73,
+          167.68
+        ],
+        "sha256": "68a7c670d821b1d6892f399cc17962f5aebeaea5e64bf7cb520af3980e3d6cc4"
+      },
+      "vto": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/vito-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/073e-sj68",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/5b6c9dfc-c56c-4e10-a218-b416cbd58bf5/resource/fbcd783d-4240-4b34-9b4f-493a93873e88/download/10min-vto202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Vito",
+        "position": [
+          -78.42,
+          177.84
+        ],
+        "sha256": "06a80d7c8b6a186c161b8ca4254c869d15e03364c4877b65014c178b400d232d"
+      },
+      "mla": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/manuela-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/hn0g-4q75",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/e4f15a0e-fd7e-4fd7-bcdc-47cb52874754/resource/68c03125-78b9-4671-862a-b0837c262762/download/10min-mla202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -74.946,
+          163.687
+        ],
+        "label": "Manuela",
+        "position": [
+          -74.95,
+          163.69
+        ],
+        "sha256": "a3b691c5842bb23835c984bf721999798055349b8c7fdf1ad8176b818325b0e3"
+      },
+      "pos": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/possession-island-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/jr6j-3n32",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/bb616444-2f22-4933-b25b-e40574292516/resource/894b0a06-76ce-40d8-b548-41c63c33281d/download/10min-pos202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -71.891,
+          171.21
+        ],
+        "label": "Possession Island",
+        "position": [
+          -71.89,
+          171.22
+        ],
+        "sha256": "a8a5fa9a399cae05b262a055333bc7135f1cabf147cf776726f9fd2cb6fadbc4"
+      },
+      "fer": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/ferrell-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/1rd2-9e17",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/c5599da4-357c-483e-aacc-ad9b684de348/resource/ee00d8ae-01be-4f75-9e68-a33a7c9a3939/download/10min-fer202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -77.746,
+          170.81
+        ],
+        "label": "Ferrell",
+        "position": [
+          -77.78,
+          170.83
+        ],
+        "sha256": "27d6696b62776c94207b8e3188a8660bcc50b22213a2323dbdbddb28092c7d3d"
+      },
+      "lda": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/linda-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/zgsc-ry15",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/adae2f9c-c39c-4e25-ab0b-ff63518728df/resource/db083fdc-cd98-49d3-bff4-e3829a390ee4/download/10min-lda202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -78.362,
+          168.474
+        ],
+        "label": "Linda",
+        "position": [
+          -78.39,
+          168.46
+        ],
+        "sha256": "2f8227fd6ebc5c62fb3cad92591796ffcd200ff8003dbca91fc3bc651c500710"
+      },
+      "gil": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/gill-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/r1va-ne41",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/e5d71265-d4c3-44f5-a312-840e29563a33/resource/24596afb-7fed-4e53-802b-caf8df71a24d/download/10min-gil202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -79.774,
+          -178.508
+        ],
+        "label": "Gill",
+        "position": [
+          -79.83,
+          -178.54
+        ],
+        "sha256": "0cbf5a93fd318a4ec2f5439f2e8aec2b2f497f53ba4937481df1494d22128e7f"
+      },
+      "ema": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/emma-automatic-weather-station-2021-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/34tq-0g02",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/430b15f3-c3bf-4715-8bb9-4e4d1d54950b/resource/ff34e387-8e0a-4a94-9444-29a4538b2f7c/download/10min-ema202101q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -83.984,
+          -175.21
+        ],
+        "label": "Emma",
+        "position": [
+          -84,
+          -175.05
+        ],
+        "sha256": "deaccead120a8ac3f213afe49b5ed449acec4bac143a6e5b1c0b32b86f57ba6b"
+      }
+    },
+    "2023": {
+      "wtl": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/whitlock-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/s6bt-fv45",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/3a6fc160-1c3e-4843-99eb-5e6e0545fc63/resource/c1864374-c47a-4016-9873-e54f722d299a/download/10min-wtl202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Whitlock",
+        "position": [
+          -76.15,
+          168.4
+        ],
+        "sha256": "5944cdfb89bbc3f89944b391965a1ab801f83fd788b23d293069d3bbae379ed8"
+      },
+      "wti": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/white-island-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/zpsz-0p30",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/5612b840-92dc-4bf9-b97f-f843ef3ff170/resource/7040ed5c-8080-49eb-b7b3-1cce8c3a9830/download/10min-wti202301q10.txt",
+        "bytes": 276910,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "White Island",
+        "position": [
+          -78.08,
+          167.46
+        ],
+        "sha256": "c688d2123ae0f4ca50bf3aebb846a552df63eba99de8b24f751de811c666bbc7"
+      },
+      "wfd": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/willie-field-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/kkak-1t68",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/8ed1227f-5122-4ebe-9be5-867fc19ebc5a/resource/c65b11f0-b0c0-4ac1-819a-57bc965fb51f/download/10min-wfd202301q10.txt",
+        "bytes": 281346,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Willie Field",
+        "position": [
+          -77.87,
+          166.95
+        ],
+        "sha256": "6b9ed3711e4e9b2a24cadf06958f9713a4d53715b006281c9dbbb28fb4da1f31"
+      },
+      "wdb": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/windless-bight-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/pbkg-g422",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/e413c837-6473-4b86-a888-ae7339b174d6/resource/342820ae-9ceb-460a-8e1c-1a49099703e6/download/10min-wdb202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Windless Bight",
+        "position": [
+          -77.72,
+          167.7
+        ],
+        "sha256": "edc865088d8a30506e9159e97bef5e1701d7dad87f96143fbb45224b5b02854c"
+      },
+      "vto": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/vito-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/t83s-p803",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/8209dd59-766f-4cbb-88e9-a3999ab0bd91/resource/ac8e9be2-99ed-4300-89c0-92790be49279/download/10min-vto202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -84.429,
+          -171.477
+        ],
+        "label": "Vito",
+        "position": [
+          -78.35,
+          177.88
+        ],
+        "sha256": "77910b7990298c89ebe5e6248a6b9cd671c855a6dc7e29c6f69c4384d0ba9ba1"
+      },
+      "mla": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/manuela-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/592m-h149",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/dd9d89cb-71cb-4bb6-8d69-245ac8edde64/resource/c0299831-434d-4628-a0b9-3e583f011573/download/10min-mla202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -74.946,
+          163.687
+        ],
+        "label": "Manuela",
+        "position": [
+          -74.95,
+          163.69
+        ],
+        "sha256": "f099f782de70adca346be68970979b8ba087ad24ccb309a92446d8de3ccc68d5"
+      },
+      "pos": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/possession-island-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/dr49-h071",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/a6bbfb37-84cb-41ff-a131-84cf7fdf148a/resource/f6b4b254-6603-4250-9b4a-2cb0494cf8e3/download/10min-pos202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -71.891,
+          171.21
+        ],
+        "label": "Possession Island",
+        "position": [
+          -71.89,
+          171.22
+        ],
+        "sha256": "eb90bd5179198d9a5529337056e83b60c295fa45ae974a41364b1e82a5375db6"
+      },
+      "fer": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/ferrell-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/tydy-n524",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/3acf13eb-1cf2-44db-83f2-caee9ef58591/resource/bf3824e0-6857-4370-8ffc-d361251df86c/download/10min-fer202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -77.746,
+          170.81
+        ],
+        "label": "Ferrell",
+        "position": [
+          -77.79,
+          170.82
+        ],
+        "sha256": "336796403ee78227eb5007ddb8401aa45ac108f62ae7c1da3ec0ee52714a9b7e"
+      },
+      "lda": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/linda-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/jabs-9944",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/47ced0c1-b06f-4c67-a710-377facc38509/resource/1e208c20-e6f5-4aee-88df-afe84ac2774b/download/10min-lda202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -78.362,
+          168.474
+        ],
+        "label": "Linda",
+        "position": [
+          -78.43,
+          168.43
+        ],
+        "sha256": "486b682737950c8b733e09c58593e787d413b02b52d29643981c829f092a4e3e"
+      },
+      "gil": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/gill-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/btjt-4k89",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/476c7b4a-3bc5-4327-9de2-a98322d9bac3/resource/c303a40c-2fda-463f-b6ac-8abc345d2fc0/download/10min-gil202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -79.774,
+          -178.508
+        ],
+        "label": "Gill",
+        "position": [
+          -79.83,
+          -178.54
+        ],
+        "sha256": "f7cd3a0482780e46f82e738b0b966eed1e74dc3813f7b85395ba6ac072eae021"
+      },
+      "ema": {
+        "package": "https://amrdcdata.ssec.wisc.edu/dataset/emma-automatic-weather-station-2023-quality-controlled-observational-data",
+        "doi": "https://doi.org/10.48567/j179-na69",
+        "url": "https://amrdcdata.ssec.wisc.edu/dataset/18dc1861-0017-461e-99df-50af7db5dd66/resource/2c14507d-cdf7-4455-8a09-1f8f0713d21b/download/10min-ema202301q10.txt",
+        "bytes": 276880,
+        "geo": [
+          -83.984,
+          -175.21
+        ],
+        "label": "Emma",
+        "position": [
+          -84,
+          -175.05
+        ],
+        "sha256": "0699010f78e45b420511dbc09c40abf7730f2b43e3af3872f1162f50abb3cf1d"
+      }
+    }
+  }
+}

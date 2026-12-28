@@ -1,0 +1,12 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "abc_dcps_category_2500",
+ "rows": [
+  {"category": "COMPUTER MAIN.-REPAIR-SERVICES NOT ELSEWHERE CLASS", "over_2500": false, "count": 310, "total": 362747.53},
+  {"category": "COMPUTER MAIN.-REPAIR-SERVICES NOT ELSEWHERE CLASS", "over_2500": true, "count": 308, "total": 1336472.12},
+  {"category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED", "over_2500": false, "count": 6, "total": 10584.03},
+  {"category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED", "over_2500": true, "count": 5, "total": 19629.42}
+ ]
+}

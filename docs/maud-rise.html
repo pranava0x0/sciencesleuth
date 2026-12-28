@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did the opening in Antarctica’s Weddell Sea shrink in a month? — Science Sleuth</title>
+<meta name="description" content="The low-ice patch at Maud Rise looked smaller on November 1 than on October 1, 2017. Moving both dates three days earlier or later reversed the comparison.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="maud-rise.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case maud">
+<p class="category">Environment · Antarctic sea ice</p>
+<h2>Did the opening in Antarctica’s Weddell Sea shrink in a month?</h2>
+<p>On October 1, 2017, a patch of low ice cover near an underwater mountain called Maud Rise spanned 116 satellite grid cells at a 50% ice cutoff. On November 1 it spanned 92. <strong>Move both dates three days earlier or later and the patch grew instead.</strong> We tested how much two snapshots can tell us about this well-known opening in the sea ice.</p>
+
+<section id="compare" hidden>
+<h3 data-short-title="Compare maps">Move the two dates together</h3>
+<p>Start with cells where ice covered at most half the surface. The highlighted patch joins neighboring cells that share a side.</p>
+<fieldset><legend>Two snapshots, 31 days apart</legend>
+<div class="switches">
+<label><input type="radio" name="offset" value="0">3 days earlier</label>
+<label><input type="radio" name="offset" value="1" checked>Original dates</label>
+<label><input type="radio" name="offset" value="2">3 days later</label>
+</div></fieldset>
+<div class="options"><label for="cut">Ice cover cutoff</label>
+<select id="cut"><option>30%</option><option>40%</option><option selected>50%</option><option>60%</option><option>70%</option><option>Just before connection</option><option>First connection</option></select></div>
+<figure>
+<div class="panes">
+<div><h4 id="day0"></h4><canvas width="400" height="512" role="img" id="sea0"></canvas><p id="count0"></p></div>
+<div><h4 id="day1"></h4><canvas width="400" height="512" role="img" id="sea1"></canvas><p id="count1"></p></div>
+</div>
+<div id="change" role="status" aria-atomic="true"></div>
+<ul class="key">
+<li>Selected patch</li><li>Connected to outer ocean</li><li>Other isolated cells</li><li>Above cutoff</li><li>Land or coast</li>
+</ul>
+<figcaption>Each map shows the same part of the Weddell Sea in 2017. The ring marks the grid cell nearest the summit reference point. The scale bar spans 250 km on the projected grid. We counted across the full map, including any cells outside this view. Derived from the National Snow and Ice Data Center’s <a href="https://doi.org/10.7265/a98x-0f50">Sea Ice Index, version 4</a>.</figcaption>
+</figure>
+<p>Try “First connection.” We raise each map’s cutoff until the patch touches the outer ocean through a chain of qualifying cells. The patch then takes the ocean’s color. The two cutoffs can differ.</p>
+</section>
+
+<h3 data-short-title="The failed prediction">The monthly comparison failed a second test</h3>
+<p>An opening in sea ice is called a polynya. <a href="https://science.nasa.gov/earth/earth-observatory/deciphering-the-maud-rise-polynya-145069/">Researchers documented the large 2017 opening</a> near Maud Rise. Our question was how separate it looked from the ocean beyond the ice pack. In four snapshots, the largest patch was also the easiest to connect to that ocean. The smallest was the hardest.</p>
+<p>Those two extremes fell on October 1 and November 1. Before opening four more maps we predicted the later patch would still be smaller and harder to connect when we moved both dates three days in either direction.</p>
+<table><caption>Change from the first date to the second in 2017</caption>
+<thead><tr><th scope="col">Dates</th><th scope="col">Cells at 50% or less</th><th scope="col">Cutoff for connection</th></tr></thead>
+<tbody><tr><th scope="row">Sep 28 to Oct 29</th><td>99 → 108</td><td>78.8% → 87.2%</td></tr>
+<tr><th scope="row">Oct 1 to Nov 1</th><td>116 → 92</td><td>76.0% → 84.8%</td></tr>
+<tr><th scope="row">Oct 4 to Nov 4</th><td>114 → 148</td><td>78.0% → 77.6%</td></tr></tbody></table>
+<p><strong>Neither new pair met both predictions.</strong> The result even depends on how much ice we allow inside the patch. For the earlier pair, raising the cutoff from 50% to 60% turns a gain of nine cells into a loss of four.</p>
+
+<p>Could we have picked a different patch each day? We checked afterward. All six patches shared <strong>45 grid cells</strong> at the 50% cutoff. Starting from the same cell nearest the summit gave the same counts on all six dates. This checks our choice of starting point. It does not track individual pieces of ice.</p>
+<h3 data-short-title="What held up">How isolated was the opening?</h3>
+<p>On each of the original four dates, we found a square of nine cells near Maud Rise with ice cover in the lowest band, 15% or less. Even on October 1, the easiest day to connect, we had to allow cells with as much as 76% ice cover to reach the outer ocean.</p>
+<p>None of 32 comparisons met our rule for a strongly enclosed patch. Requiring low ice cover in the square alone gave the same split. The connection test describes the surrounding ice but did not help identify more cases.</p>
+<p>These are estimates from a satellite grid. They say nothing about ice thickness or safe passage. A count of cells measures the size of one connected region under a chosen rule. It cannot stand in for the total area of open water, and these snapshots cannot establish a seasonal trend.</p>
+
+<details><summary>Methods and all four original dates</summary>
+<p>We centered the search at <a href="https://journals.ametsoc.org/view/journals/clim/31/23/jcli-d-18-0392.1.xml">65° south, 2.5° east</a> because the seamount lies there. Within 200 projected km we picked the three-by-three square with the lowest maximum ice cover. Ties went to the nearest center, then row and column. The selected center can move between dates.</p>
+<table><caption>Maud Rise in 2017, original sample</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Cells at 50% or less</th><th scope="col">First connection</th></tr></thead>
+<tbody><tr><th scope="row">Sep 15</th><td>101</td><td>79.2%</td></tr><tr><th scope="row">Oct 1</th><td>116</td><td>76.0%</td></tr><tr><th scope="row">Oct 15</th><td>106</td><td>79.2%</td></tr><tr><th scope="row">Nov 1</th><td>92</td><td>84.8%</td></tr></tbody></table>
+<p>We treated readings of 15% or less as one band. A connection had to reach a cell in that band on the outer edge of the full Southern Hemisphere grid. We blocked land and coast. We called a patch strongly enclosed if its square qualified by 50% and connecting it required at least 30 percentage points more. These are our test criteria.</p>
+<p>We repeated the search 15 degrees east and west at the same latitude, and at all three locations on the same four dates in 2016 and 2018. The 2017 Maud Rise patch had the widest gap between the two cutoffs on all four dates. Allowing diagonal contact, requiring a three-cell-wide connection or starting at the lowest single cell preserved all four wins. Dates share weather and ice conditions. The comparisons do not match seafloor shape.</p>
+</details>
+<details><summary>Sources, plans and replay</summary>
+<p>Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K. &amp; Stafford, T. (2025). <a href="https://doi.org/10.7265/a98x-0f50">Sea Ice Index (G02135, Version 4)</a>. National Snow and Ice Data Center, Boulder, Colorado. Sixteen Southern Hemisphere daily concentration maps from 2016–2018, accessed December 27, 2026. We classified the cells and drew the maps. See the <a href="https://nsidc.org/sites/default/files/documents/user-guide/g02135-v004-userguide.pdf#page=34">data guide, table 5</a>.</p>
+<p><a href="https://doi.org/10.1029/2018GL081482">Earlier research on the opening</a> describes the event and its development. Our check uses selected dates and a different measure. We saved the original plan before retrieving the study maps and the follow-up plan before retrieving four nearby dates. Neither plan has an independent timestamp.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/maud-rise.md">Report and frozen plans</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/maud-rise.json">Original comparisons</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/maud-rise-neighbors.json">Nearby dates</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/maud_rise.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script><script src="maud-rise.js"></script>
+</body></html>

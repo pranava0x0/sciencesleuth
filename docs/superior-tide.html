@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Lake Superior keep lunar time for five years? — Science Sleuth</title>
+<meta name="description" content="A lunar rhythm fitted in 2018 reduced error in the 2023 water-level difference across Lake Superior. Resetting its clock made the prediction worse.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="superior-tide.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case superior">
+<p class="category">Environment · Great Lakes</p>
+<h2>Can Lake Superior keep lunar time for five years?</h2>
+<p><strong>Yes. A wave fitted to 2018 readings cut squared error by 11.08% in 2023.</strong> We tested the hourly water-level difference between Duluth and Point Iroquois after removing each day’s average. When we restarted the same wave on January 1 instead of keeping time across five years, error rose by 23.66%. Both scores compare with predicting no departure from the daily average.</p>
+<section id="experiment" hidden>
+<h3 data-short-title="Shift the wave">What if the clock is wrong?</h3>
+<p>The Moon’s main twice-daily tide repeats about every 12 hours and 25 minutes. We grouped a year of observations by where they fall in that cycle. Try resetting the 2018 clock, then move the line to see what happens.</p>
+<label for="pair">West gauge minus east gauge</label>
+<select id="pair"><option value="ends">Duluth − Point Iroquois</option><option value="inner">Grand Marais − Marquette</option></select>
+<figure>
+<div class="legend"><span>2023 averages</span><span>2018 model</span></div>
+<svg id="cycle" role="img" aria-labelledby="wave-title wave-desc" width="800" height="300"></svg>
+<figcaption id="sample"></figcaption>
+</figure>
+<div id="controls">
+<div class="presets" role="group" aria-label="Timing presets"><button type="button" id="carry">Keep time</button><button type="button" id="restart">Restart in 2023</button><button type="button" id="flip">Half a cycle off</button></div>
+<div class="read"><label for="delay">Delay the model</label><output id="clock" for="delay"></output></div>
+<input id="delay" type="range" min="0" max="360" step="0.01" value="0">
+<div class="feedback" role="status" aria-atomic="true"><strong id="result"></strong><span id="meaning"></span></div>
+</div>
+<details><summary>Measurements behind the graph</summary>
+<p>We divided each cycle into 24 equal intervals, starting at midnight on January 1, 2023 in Coordinated Universal Time (UTC). A positive value means the western gauge was higher relative to its own daily average than the eastern gauge was relative to its average. The score uses individual hours before grouping.</p>
+<table><caption>Average difference in millimeters by interval</caption>
+<thead><tr><th scope="col">Interval</th><th scope="col">Hours sampled</th><th scope="col">Observed</th><th scope="col">Model</th></tr></thead><tbody id="values"></tbody></table>
+</details>
+</section>
+
+<h3 data-short-title="The five-year test">A small tide in a noisy lake</h3>
+<p><a href="https://oceanservice.noaa.gov/facts/gltides.html">The U.S. National Oceanic and Atmospheric Administration (NOAA)</a> describes the Great Lakes as effectively non-tidal. Wind and air pressure can overwhelm their small tides. Researchers <a href="https://ntrs.nasa.gov/api/citations/19850019192/downloads/19850019192.pdf#page=117">modeled Lake Superior’s lunar tide decades ago</a>. We asked how much of its timing would survive a five-year gap in a simple prediction.</p>
+<p>We chose two gauges near opposite ends because their tides could reinforce each other when we subtract their readings. In 2023 their fitted lunar peaks were <strong>171° apart</strong>, close to the 180° that would put one high when the other was low. The fitted amplitude of the difference was 33.95 mm. At Duluth alone it was 19.50 mm and at Point Iroquois 14.55 mm.</p>
+<table><caption>Change in 2023 squared error relative to the daily average</caption>
+<thead><tr><th scope="col">Clock fitted in 2018</th><th scope="col">Duluth to Point Iroquois</th><th scope="col">Grand Marais to Marquette</th></tr></thead>
+<tbody>
+<tr><th scope="row">Lunar, kept running</th><td>11.08% lower</td><td>8.50% lower</td></tr>
+<tr><th scope="row">12-hour solar</th><td>2.10% lower</td><td>1.99% lower</td></tr>
+<tr><th scope="row">Lunar, restarted</th><td>23.66% higher</td><td>18.36% higher</td></tr>
+</tbody></table>
+<p>The lunar model beat all 22 alternatives on annual error for each pair. It improved on the daily average in all 12 months at both pairs. For the ends of the lake, omitting one month at a time left a reduction between 10.43% and 12.78%. Most of the hourly variation remained unexplained.</p>
+<p>Five calendar years contain 43,824 hours, including the 2020 leap day. Starting the old wave again delays its peak by about four hours and seven minutes. We knew the lunar period in advance. This historical test uses each day’s measured average, so it cannot forecast tomorrow’s lake level.</p>
+
+<h3 data-short-title="Four other years">Can we see a slower change in the Moon’s pull?</h3>
+<p>The orientation of the Moon’s orbit shifts over roughly 18.6 years. <a href="https://doi.org/10.1029/2026JC024284">Astronomical calculations</a> put the main twice-daily lunar tide near a stronger phase in 1997 and 2015 and a weaker one in 2006 and 2025. After the five-year test, we wrote down those two comparisons before opening any of the four years.</p>
+<table><caption>Fitted lunar amplitude of Duluth minus Point Iroquois</caption>
+<thead><tr><th scope="col">Expected stronger</th><th scope="col">Expected weaker</th><th scope="col">Difference</th></tr></thead>
+<tbody><tr><td>1997 · 34.79 mm</td><td>2006 · 33.38 mm</td><td>+1.41 mm</td></tr>
+<tr><td>2015 · 35.14 mm</td><td>2025 · 33.39 mm</td><td>+1.76 mm</td></tr></tbody></table>
+<p>Both differences went in the predicted direction, even after omitting each calendar month in turn. They amounted to <strong>4.2% and 5.3%</strong> above the weaker years, smaller than the roughly 7.8% contrast between the nominal astronomical extremes. The 12-hour solar comparison changed direction between pairs.</p>
+<p><strong>Four selected years cannot establish an 18.6-year cycle.</strong> Weather, ice, other tides and changes in the gauge records could also affect these small differences. A stronger test would use consecutive years spanning several cycles.</p>
+
+<details><summary>Methods, controls and coverage</summary>
+<p>We saved a local plan before reading levels and saved the 2018 coefficients before retrieving 2023. A second plan preceded the four other years. Neither plan has an independent timestamp. We used verified hourly heights on the International Great Lakes Datum. We required all 24 hours at both gauges each UTC day and dropped gaps, duplicates, empty values and flagged hours.</p>
+<p>For Duluth and Point Iroquois we retained 348 of 365 days in 2018 and 355 in 2023. The other pair retained 359 days each year. We subtracted the daily average from both the measurements and the model. We fitted a sine and cosine for the principal lunar component, called M2, at <a href="https://tidesandcurrents.noaa.gov/publications/Tidal_Analysis_and_Predictions.pdf#page=50">28.9841042 degrees per hour</a>. We carried both coefficients forward without changing them.</p>
+<p>We also tested a January restart, a 12-hour wave and 20 nearby frequencies. The solar wave was the strongest alternative. Fitting the lunar wave again to 2023 for comparison gave peak timings within 1.71° and 1.89° of the respective predictions. That agreement describes annual fits. Individual high water times vary. The graph’s timing slider is an exploration after scoring.</p>
+<p>In the four-year check, the average amplitude difference was +1.58 mm for the lunar wave and −0.31 mm for the solar wave. Keeping only calendar dates available in both years of each pair left lunar differences of +1.19 and +1.35 mm (3.57% and 3.99%). With that restriction the first contrast was closer to zero than to 7.8%. The direction held up better than the size.</p>
+</details>
+<details><summary>Sources, data and reproduction</summary>
+<p>NOAA Center for Operational Oceanographic Products and Services, verified hourly water levels. Station pages for <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9099064">Duluth</a>, <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9099004">Point Iroquois</a>, <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9099090">Grand Marais, Minnesota</a> and <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9099018">Marquette</a>. We used NOAA’s <a href="https://api.tidesandcurrents.noaa.gov/api/prod/">observations service</a> under its <a href="https://tidesandcurrents.noaa.gov/disclaimers.html">public domain notice</a>. We calculated differences, fitted waves and drew the graph.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/superior-tide.md">Report, plans and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/superior-tide-fit.json">2018 fit</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/superior-tide-holdout.json">2023 test</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/superior-nodes.json">Four other years</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/superior_tide.py">Code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script type="application/json" id="fold">{"shift":119.38246079999954,"speed":28.9841042,"pairs":{"ends":{"wave":[-16.603320286034524,-30.843922266063537],"stats":{"cc":4255.4909787,"cs":-0.6929413,"ss":4253.9764135,"cy":-72214.5957011,"sy":-125059.9574388,"yy":44143677.375},"days":355,"bins":[{"n":354,"y":-13.992113936,"c":-0.597539412,"s":0.79608288},{"n":356,"y":-1.354634831,"c":-0.782869698,"s":0.61511154},{"n":354,"y":1.862641243,"c":-0.915191734,"s":0.391210006},{"n":355,"y":10.567253521,"c":-0.985000336,"s":0.141425365},{"n":355,"y":19.478286385,"c":-0.988448942,"s":-0.118882881},{"n":356,"y":24.186914794,"c":-0.924015663,"s":-0.369969442},{"n":358,"y":31.772346369,"c":-0.796041061,"s":-0.598221842},{"n":353,"y":35.727691218,"c":-0.614329987,"s":-0.783508006},{"n":357,"y":32.577497666,"c":-0.38969465,"s":-0.916063088},{"n":354,"y":34.002000942,"c":-0.13994062,"s":-0.986050455},{"n":355,"y":24.16971831,"c":0.120917481,"s":-0.988794709},{"n":358,"y":24.82646648,"c":0.37281092,"s":-0.92360982},{"n":350,"y":7.394285714,"c":0.599713739,"s":-0.795882982},{"n":358,"y":8.700069832,"c":0.783948558,"s":-0.614450755},{"n":352,"y":-5.250355114,"c":0.917038863,"s":-0.389643831},{"n":354,"y":-10.895951036,"c":0.986720466,"s":-0.141883401},{"n":354,"y":-22.006355932,"c":0.98920604,"s":0.118697374},{"n":356,"y":-23.974016854,"c":0.925335752,"s":0.369891981},{"n":356,"y":-34.098782772,"c":0.79680696,"s":0.597633232},{"n":353,"y":-30.761213409,"c":0.615637563,"s":0.783188586},{"n":355,"y":-38.403873239,"c":0.391741449,"s":0.91585728},{"n":354,"y":-28.235640301,"c":0.142206805,"s":0.985697781},{"n":356,"y":-27.447916667,"c":-0.119340139,"s":0.988381802},{"n":357,"y":-19.317110177,"c":-0.370629151,"s":0.924363571}]},"inner":{"wave":[-6.850349042873836,-13.569439660421319],"stats":{"cc":4303.2344699,"cs":-0.2949017,"ss":4302.114245,"cy":-30234.1157611,"sy":-55276.8415633,"yy":10832616.1666667},"days":359,"bins":[{"n":359,"y":-7.75998143,"c":-0.598103556,"s":0.796066233},{"n":361,"y":-2.121537396,"c":-0.783643463,"s":0.614338271},{"n":357,"y":1.879901961,"c":-0.915901391,"s":0.390284219},{"n":360,"y":3.838888889,"c":-0.985603009,"s":0.140830186},{"n":359,"y":10.916550604,"c":-0.988542113,"s":-0.120216497},{"n":359,"y":9.917014856,"c":-0.924132556,"s":-0.370870223},{"n":361,"y":12.180286242,"c":-0.795618726,"s":-0.599141729},{"n":357,"y":15.346405229,"c":-0.614186533,"s":-0.784224263},{"n":360,"y":14.258333333,"c":-0.390215078,"s":-0.91611842},{"n":357,"y":16.381769374,"c":-0.140296096,"s":-0.986358461},{"n":360,"y":9.255439815,"c":0.11982525,"s":-0.989011477},{"n":359,"y":10.181174559,"c":0.372078666,"s":-0.92398037},{"n":359,"y":3.408890436,"c":0.599028106,"s":-0.796337246},{"n":359,"y":3.171657382,"c":0.783705521,"s":-0.614536436},{"n":357,"y":-0.529295051,"c":0.916266813,"s":-0.39094189},{"n":359,"y":-3.667014856,"c":0.986201376,"s":-0.141371075},{"n":358,"y":-7.28014432,"c":0.989008349,"s":0.118902662},{"n":359,"y":-13.799326834,"c":0.924677086,"s":0.370151415},{"n":361,"y":-13.654432133,"c":0.796916502,"s":0.59745903},{"n":358,"y":-13.748021415,"c":0.614913221,"s":0.783041785},{"n":359,"y":-15.530756732,"c":0.391542735,"s":0.915856853},{"n":359,"y":-11.142061281,"c":0.141620235,"s":0.985491848},{"n":359,"y":-12.825673166,"c":-0.11946696,"s":0.98832433},{"n":360,"y":-8.584606481,"c":-0.370917585,"s":0.923933727}]}}}</script>
+<script src="superior-tide.js"></script>
+</body></html>

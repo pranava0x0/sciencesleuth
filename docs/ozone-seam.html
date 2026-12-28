@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can the edges of eight Antarctic ozone maps put them back in order? — Science Sleuth</title>
+<meta name="description" content="We hid the dates on two sets of Nimbus-7 ozone maps. A narrow strip at 180° recovered both sequences. We tested 287 other cuts in each set.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="ozone-seam.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case ozone" id="main">
+<p class="category">Environment · Antarctic ozone</p>
+<h2>Can the edges of eight Antarctic ozone maps put them back in order?</h2>
+<p><strong>Yes, in both sets we tested.</strong> We hid the dates on eight daily satellite maps from 1984 and eight from 1990. We recovered both sequences exactly using just 40 gridded ozone values per map. The clue was where NASA’s daily maps start and end. None of the other 287 places we cut each set recovered the full order.</p>
+
+<figure id="bench" hidden>
+<div class="rail">
+<div role="group" aria-label="October map set"><button aria-pressed="true">1984</button><button aria-pressed="false">1990</button></div>
+<label><input type="checkbox" id="dates"> Show dates</label>
+</div>
+<p class="instruction">Select two strips to swap them. Match the right edge of each strip to the left edge of the next.</p>
+<div id="strips" role="group" aria-label="Eight map strips in reading order"></div>
+<div class="key"><span>150</span><i></i><span>450 Dobson units</span></div>
+<div class="rail bottom">
+<div class="sum">Total mismatch <strong id="total"></strong></div>
+<div class="actions"><button id="solve">Find best order</button><button id="reset">Reset</button></div>
+</div>
+<p id="feedback" role="status" aria-atomic="true"></p>
+<figcaption>The left column represents the proposed early edge and the right the late edge. Both run from 60.5° S at the top to 79.5° S below. The number under a strip is its average difference from the previous strip at the join. Lower is better. Colors show the amount of ozone overhead, clipped to the scale shown. The calculation uses the original values.</figcaption>
+</figure>
+
+<h3 data-short-title="Why the edges match">How can two neighboring columns be a day apart?</h3>
+<p>The Nimbus-7 satellite measured sunlight scattered back from Earth. NASA groups each day’s measurements by Coordinated Universal Time (UTC). Near the 180° meridian, one edge of a daily map can come from near the start of the UTC day and the other from near its end. <a href="https://ozonewatch.gsfc.nasa.gov/data/file_format_description.txt">NASA describes this effect</a> in the file guide.</p>
+<p>That makes a testable prediction. The last edge of Monday’s observations might look more like the first edge of Tuesday’s than the first edge of Monday’s. At each cut we took the absolute difference in total ozone at each of 20 matching latitudes and averaged the differences. A Dobson unit (DU) measures how much ozone sits in a column of air.</p>
+
+<h3 data-short-title="Finding the cut">Could we find the right cut from the numbers?</h3>
+<p>We started with two other October windows, in 1987 and 1992. We tried dividing each map between every pair of neighboring longitude columns. Only the cut at 180° gave a smaller average mismatch when we joined the late edge to the following day. It ranked first out of 288 both times.</p>
+<table><caption>Mean mismatch at 180° in Dobson units</caption>
+<thead><tr><th scope="col">October</th><th scope="col">Same day</th><th scope="col">Next day</th><th scope="col">Reverse</th></tr></thead>
+<tbody><tr><th scope="row">1987</th><td>27.78</td><td>6.41</td><td>41.11</td></tr>
+<tr><th scope="row">1992</th><td>24.50</td><td>7.02</td><td>36.67</td></tr></tbody></table>
+<p>The next-day join beat both alternatives in all seven transitions in each window. We knew where NASA said the boundary should be. We then wrote down a harder test for two new years before reading those maps.</p>
+
+<h3 data-short-title="A misleading match">Why did the closest match lead to the wrong day?</h3>
+<p>Take October 15, 1984. The closest match to its late edge was <strong>October 11</strong>, with a mismatch of 12.25 DU. October 16 scored 16.30 DU. Picking the closest neighbor would have sent us backward.</p>
+<p>Instead we tried all 40,320 possible orders. Each map could appear only once. We added the seven mismatches between consecutive strips, with no link back to the start. The true sequence had the smallest total in each year. The solver received the strips without dates or file names.</p>
+<table><caption>Sum of seven edge mismatches in Dobson units</caption>
+<thead><tr><th scope="col">October</th><th scope="col">Best order</th><th scope="col">Second best</th><th scope="col">Correct joins</th></tr></thead>
+<tbody><tr><th scope="row">1984</th><td>50.70</td><td>66.10</td><td>7 / 7</td></tr>
+<tr><th scope="row">1990</th><td>32.45</td><td>65.40</td><td>7 / 7</td></tr></tbody></table>
+<p>We simulated lost labels on consecutive maps with known orientation. The edges give a relative order. They cannot tell us the calendar year or date of an isolated map. The daily grids also lack the individual measurement times needed to say how many minutes separated a particular pair.</p>
+
+<details><summary>Methods and coverage for the boundary search</summary>
+<p>We chose October 10–17 during Antarctic spring in years five years apart. From each Nimbus-7 Total Ozone Mapping Spectrometer grid we used all 288 columns and the 20 latitude rows between 60° and 80° S. We left out the innermost polar cap. All 92,160 cells in this first comparison had measurements.</p>
+<p>For each date pair we compared the same-day gaps averaged over both days, the gap from the eastern side of the cut to the western side the next day, and the opposite time direction. At the wrap these two sides are 179.375° W and 179.375° E respectively. The proposed join runs from 179.375° W on one date to 179.375° E on the next.</p>
+<p>We ranked cuts by same-day minus next-day mismatch. At least 12 common latitude rows per transition and five transitions per cut were required. All cuts had all 20 rows and seven transitions. Removing any one transition left a positive average improvement at 180° in both years. No dates or rows were filled in.</p>
+</details>
+<details><summary>Controls and limits of the ordering test</summary>
+<p>We used October 10–17 again in 1984 and 1990. The letters A through H represent October 15, 11, 17, 13, 10, 16, 12 and 14 respectively. For each cut we scored all 56 directed links between different maps. Each link needed 12 shared rows and all had 20. We required a unique correct order at 180° and fewer than 5% correct among at least 260 other cuts. Both years passed with 0 of 287 other cuts correct.</p>
+<p>The cuts share maps and neighboring air masses. Their success rates are descriptive. The two test years use the same instrument and processing method. Atmospheric changes, satellite sampling and gridding can all affect the scores. Reversing which edge comes first reverses the result by construction.</p>
+</details>
+<details><summary>NASA sources and reproduction</summary>
+<p>We used the public <a href="https://ozonewatch.gsfc.nasa.gov/data/nimbus7/">NASA Goddard Ozone Watch</a> Level 3 grids for <a href="https://ozonewatch.gsfc.nasa.gov/data/nimbus7/Y1984/">1984</a>, <a href="https://ozonewatch.gsfc.nasa.gov/data/nimbus7/Y1987/">1987</a>, <a href="https://ozonewatch.gsfc.nasa.gov/data/nimbus7/Y1990/">1990</a> and <a href="https://ozonewatch.gsfc.nasa.gov/data/nimbus7/Y1992/">1992</a>. These are daily gridded retrievals. We drew the strips from numerical values. NASA provides these files for convenience and directs archival users to the <a href="https://www.earthdata.nasa.gov/eosdis/daacs/gesdisc">Goddard archive</a>.</p>
+<p>The <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ozone-seam-plan.md">boundary plan</a> and <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ozone-order-plan.md">ordering plan</a> were recorded locally before fetching their respective observations. Neither has an independent timestamp.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ozone-seam.md">Measurements and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/ozone_seam.mjs">Calculation code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script src="ozone-seam.js"></script>
+</body></html>

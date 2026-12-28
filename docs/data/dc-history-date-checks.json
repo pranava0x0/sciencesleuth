@@ -1,0 +1,37 @@
+{
+  "updated_at": "2026-12-18T19:17:48.503289-05:00",
+  "timezone": "America/New_York",
+  "scope": "Individually observed catalog/cover-date differences; not an exhaustive date audit.",
+  "records": [
+    {
+      "official_url": "https://dcauditor.org/report/implementation-of-district-of-columbia-auditor-recommendations-2/",
+      "title": "Implementation of District of Columbia Auditor Recommendations",
+      "catalog_date": "2019-06-10",
+      "verified_cover_date": "2017-01-13",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf#page=1",
+      "raw_file": "data/raw/new/history/report-eb5baa11068c8330.pdf",
+      "sha256": "b82f117326d013a27a561fb72ed6801d47f7986d57e3c4716a56bcd600ec5806",
+      "verification": "Cover text read from PDF; catalog date retained without substitution."
+    },
+    {
+      "official_url": "https://dcauditor.org/report/implementation-of-district-of-columbia-auditor-recommendations/",
+      "title": "Implementation of District of Columbia Auditor Recommendations",
+      "catalog_date": "2017-01-13",
+      "verified_cover_date": "2018-02-09",
+      "source_url": "https://dcauditor.org/wp-content/uploads/2018/09/ODCA.2018.Compliance.Report.2.9.18.pdf#page=1",
+      "raw_file": "data/raw/new/history/report-75837a77af0d225b.pdf",
+      "sha256": "164515f57af4ce360e4203b30caca8f38dc1c26e6e08274a6a62917cdecd952d",
+      "verification": "Cover text read from PDF; catalog date retained without substitution."
+    }
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "confirms": "Both cover dates match the published PDFs: 'Implementation of District of Columbia Auditor Recommendations' dated January 13, 2017 and February 9, 2018.",
+      "source_urls": [
+        "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf#page=1",
+        "https://dcauditor.org/wp-content/uploads/2018/09/ODCA.2018.Compliance.Report.2.9.18.pdf#page=1"
+      ]
+    }
+  ]
+}

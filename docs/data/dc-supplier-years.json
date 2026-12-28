@@ -1,0 +1,614 @@
+{
+  "source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "source_retrieved": "2026-12-20",
+  "source_where": "FISCALYEAR IN ('2022','2023','2024','2025','2026')",
+  "source_file": "data/evidence/dc-contract-list/order-amounts.json",
+  "params": {
+    "min_share": "0.25",
+    "min_annual_usd": "1000000",
+    "min_orders": 3,
+    "min_years": 2
+  },
+  "coverage": {
+    "input_orders": 83842,
+    "orders_by_fiscal_year": {
+      "2022": 19627,
+      "2023": 19246,
+      "2024": 16480,
+      "2025": 14664,
+      "2026": 13825
+    },
+    "agency_years": 398,
+    "missing_agency_orders": 184,
+    "named_pairs_meeting_screen": 13
+  },
+  "interpretation": "Share of recorded latest purchase-order amounts, not paid expenditure or market share. A multiyear service contract, essential service or central purchasing arrangement can explain the pattern.",
+  "limits": [
+    "Fiscal years are represented, not certified complete.",
+    "Exact supplier spellings are kept separate; aliases can understate a supplier's share.",
+    "The compact source has no order identifiers, bidder counts or procedure fields; candidate-specific live orders and award documents are needed.",
+    "Latest revised totals and fiscal-year labels are not a history of original awards. Masked payees remain in denominators but are not named candidates."
+  ],
+  "pairs": [
+    {
+      "agency": "DOC",
+      "supplier": "UNITY HEALTH CARE INC.",
+      "qualifying_years": 5,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 5,
+          "order_total_usd": "33266124.00",
+          "agency_order_total_usd": "58791157.19",
+          "share_percent": "56.58",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 4,
+          "order_total_usd": "35347411.35",
+          "agency_order_total_usd": "66642405.58",
+          "share_percent": "53.04",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 3,
+          "order_total_usd": "36443638.34",
+          "agency_order_total_usd": "68437113.04",
+          "share_percent": "53.25",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 3,
+          "order_total_usd": "48005440.37",
+          "agency_order_total_usd": "81088556.81",
+          "share_percent": "59.20",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 3,
+          "order_total_usd": "52953994.31",
+          "agency_order_total_usd": "87455588.82",
+          "share_percent": "60.55",
+          "meets_screen": true
+        }
+      ]
+    },
+    {
+      "agency": "HBX",
+      "supplier": "IDEACREW,INC",
+      "qualifying_years": 5,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 6,
+          "order_total_usd": "8258281.65",
+          "agency_order_total_usd": "20887455.58",
+          "share_percent": "39.54",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 7,
+          "order_total_usd": "8086520.03",
+          "agency_order_total_usd": "24208825.02",
+          "share_percent": "33.40",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 6,
+          "order_total_usd": "8499999.97",
+          "agency_order_total_usd": "19650778.51",
+          "share_percent": "43.26",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 8,
+          "order_total_usd": "10773661.84",
+          "agency_order_total_usd": "23036012.15",
+          "share_percent": "46.77",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 6,
+          "order_total_usd": "11094268.25",
+          "agency_order_total_usd": "24914373.20",
+          "share_percent": "44.53",
+          "meets_screen": true
+        }
+      ]
+    },
+    {
+      "agency": "OCFO",
+      "supplier": "OST, INC.",
+      "qualifying_years": 3,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 17,
+          "order_total_usd": "843585.44",
+          "agency_order_total_usd": "94677712.70",
+          "share_percent": "0.89",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 40,
+          "order_total_usd": "1614899.87",
+          "agency_order_total_usd": "85445753.17",
+          "share_percent": "1.89",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 267,
+          "order_total_usd": "37129027.39",
+          "agency_order_total_usd": "108332805.89",
+          "share_percent": "34.27",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 193,
+          "order_total_usd": "32065171.82",
+          "agency_order_total_usd": "109490284.58",
+          "share_percent": "29.29",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 146,
+          "order_total_usd": "25668173.04",
+          "agency_order_total_usd": "71041385.68",
+          "share_percent": "36.13",
+          "meets_screen": true
+        }
+      ]
+    },
+    {
+      "agency": "OUC",
+      "supplier": "MOTOROLA SOLUTIONS INC.",
+      "qualifying_years": 3,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 10,
+          "order_total_usd": "29772620.22",
+          "agency_order_total_usd": "42610348.32",
+          "share_percent": "69.87",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 9,
+          "order_total_usd": "14396764.12",
+          "agency_order_total_usd": "38105479.79",
+          "share_percent": "37.78",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 7,
+          "order_total_usd": "3506391.20",
+          "agency_order_total_usd": "32187919.30",
+          "share_percent": "10.89",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 12,
+          "order_total_usd": "15498744.90",
+          "agency_order_total_usd": "38614492.71",
+          "share_percent": "40.14",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 8,
+          "order_total_usd": "4384419.88",
+          "agency_order_total_usd": "21521964.13",
+          "share_percent": "20.37",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "CFSA",
+      "supplier": "MICROSOFT CORPORATION",
+      "qualifying_years": 3,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 7,
+          "order_total_usd": "16249165.18",
+          "agency_order_total_usd": "48228728.26",
+          "share_percent": "33.69",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 6,
+          "order_total_usd": "6493708.10",
+          "agency_order_total_usd": "35526868.36",
+          "share_percent": "18.28",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 6,
+          "order_total_usd": "15215471.50",
+          "agency_order_total_usd": "37217101.86",
+          "share_percent": "40.88",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 6,
+          "order_total_usd": "21037665.00",
+          "agency_order_total_usd": "45698308.91",
+          "share_percent": "46.04",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 2,
+          "order_total_usd": "7309191.25",
+          "agency_order_total_usd": "27919082.93",
+          "share_percent": "26.18",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "OLG",
+      "supplier": "TAOTI ENTERPRISES, INC",
+      "qualifying_years": 3,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 2,
+          "order_total_usd": "8839345.00",
+          "agency_order_total_usd": "52436304.86",
+          "share_percent": "16.86",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 4,
+          "order_total_usd": "10875400.00",
+          "agency_order_total_usd": "33532423.75",
+          "share_percent": "32.43",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 4,
+          "order_total_usd": "10382745.00",
+          "agency_order_total_usd": "33863289.65",
+          "share_percent": "30.66",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 5,
+          "order_total_usd": "8347674.67",
+          "agency_order_total_usd": "25867699.95",
+          "share_percent": "32.27",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 2,
+          "order_total_usd": "7670000.00",
+          "agency_order_total_usd": "13560146.02",
+          "share_percent": "56.56",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "DDOT",
+      "supplier": "FORT MYER CONSTRUCTION CORP",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 22,
+          "order_total_usd": "228055847.68",
+          "agency_order_total_usd": "720875514.23",
+          "share_percent": "31.64",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 22,
+          "order_total_usd": "134431453.54",
+          "agency_order_total_usd": "476803852.21",
+          "share_percent": "28.19",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 16,
+          "order_total_usd": "65189899.08",
+          "agency_order_total_usd": "469844190.20",
+          "share_percent": "13.87",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 29,
+          "order_total_usd": "120107423.57",
+          "agency_order_total_usd": "590875958.97",
+          "share_percent": "20.33",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 28,
+          "order_total_usd": "121900022.45",
+          "agency_order_total_usd": "547233855.16",
+          "share_percent": "22.28",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "DHS",
+      "supplier": "The Community Partnership For The Prevention of Homelessness",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 11,
+          "order_total_usd": "131554308.92",
+          "agency_order_total_usd": "395553561.05",
+          "share_percent": "33.26",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 9,
+          "order_total_usd": "108328464.97",
+          "agency_order_total_usd": "469637850.48",
+          "share_percent": "23.07",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 6,
+          "order_total_usd": "110429059.44",
+          "agency_order_total_usd": "303572467.46",
+          "share_percent": "36.38",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 1,
+          "order_total_usd": "7129186.75",
+          "agency_order_total_usd": "141196015.67",
+          "share_percent": "5.05",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 2,
+          "order_total_usd": "71117472.53",
+          "agency_order_total_usd": "174567939.93",
+          "share_percent": "40.74",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "DMPED",
+      "supplier": "U.S. Bank Trust Company Nation",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 1,
+          "order_total_usd": "10000000.00",
+          "agency_order_total_usd": "156239956.61",
+          "share_percent": "6.40",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 4,
+          "order_total_usd": "79851136.00",
+          "agency_order_total_usd": "142272101.89",
+          "share_percent": "56.13",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 1,
+          "order_total_usd": "8000000.00",
+          "agency_order_total_usd": "44658415.26",
+          "share_percent": "17.91",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 4,
+          "order_total_usd": "50048634.34",
+          "agency_order_total_usd": "100419752.17",
+          "share_percent": "49.84",
+          "meets_screen": true
+        }
+      ]
+    },
+    {
+      "agency": "DFHV",
+      "supplier": "TRANSCO, INC.",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 8,
+          "order_total_usd": "5097352.00",
+          "agency_order_total_usd": "13529656.52",
+          "share_percent": "37.68",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 11,
+          "order_total_usd": "4271015.27",
+          "agency_order_total_usd": "12583676.63",
+          "share_percent": "33.94",
+          "meets_screen": true
+        }
+      ]
+    },
+    {
+      "agency": "DACL",
+      "supplier": "GREAT AMERICAN CORP",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 1,
+          "order_total_usd": "950000.00",
+          "agency_order_total_usd": "42237756.83",
+          "share_percent": "2.25",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 3,
+          "order_total_usd": "2486491.69",
+          "agency_order_total_usd": "47278714.59",
+          "share_percent": "5.26",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 3,
+          "order_total_usd": "3609081.56",
+          "agency_order_total_usd": "10720928.26",
+          "share_percent": "33.66",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 5,
+          "order_total_usd": "3835202.27",
+          "agency_order_total_usd": "9663747.14",
+          "share_percent": "39.69",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 3,
+          "order_total_usd": "2156645.79",
+          "agency_order_total_usd": "8951871.58",
+          "share_percent": "24.09",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "DACL",
+      "supplier": "PURFOODS LLC DBA MOM'S MEALS",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 2,
+          "order_total_usd": "4915072.95",
+          "agency_order_total_usd": "42237756.83",
+          "share_percent": "11.64",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 6,
+          "order_total_usd": "4748950.56",
+          "agency_order_total_usd": "47278714.59",
+          "share_percent": "10.04",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 5,
+          "order_total_usd": "3845566.08",
+          "agency_order_total_usd": "10720928.26",
+          "share_percent": "35.87",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 4,
+          "order_total_usd": "3191227.33",
+          "agency_order_total_usd": "9663747.14",
+          "share_percent": "33.02",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 2,
+          "order_total_usd": "3138476.38",
+          "agency_order_total_usd": "8951871.58",
+          "share_percent": "35.06",
+          "meets_screen": false
+        }
+      ]
+    },
+    {
+      "agency": "BOE",
+      "supplier": "ELECTION SYSTEMS & SOFTWARELLC",
+      "qualifying_years": 2,
+      "years": [
+        {
+          "fiscal_year": "2022",
+          "orders": 5,
+          "order_total_usd": "232400.00",
+          "agency_order_total_usd": "4875144.96",
+          "share_percent": "4.77",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2023",
+          "orders": 7,
+          "order_total_usd": "302478.27",
+          "agency_order_total_usd": "2106677.20",
+          "share_percent": "14.36",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2024",
+          "orders": 6,
+          "order_total_usd": "517347.46",
+          "agency_order_total_usd": "5823293.86",
+          "share_percent": "8.88",
+          "meets_screen": false
+        },
+        {
+          "fiscal_year": "2025",
+          "orders": 6,
+          "order_total_usd": "1281117.84",
+          "agency_order_total_usd": "4864755.94",
+          "share_percent": "26.33",
+          "meets_screen": true
+        },
+        {
+          "fiscal_year": "2026",
+          "orders": 6,
+          "order_total_usd": "2934088.12",
+          "agency_order_total_usd": "6840256.33",
+          "share_percent": "42.89",
+          "meets_screen": true
+        }
+      ]
+    }
+  ],
+  "source_sha256": "05c2447876e3d559218525c2c2c8968d6b6ca15ed13fca5a7f1802c8d3ffbf1a"
+}
