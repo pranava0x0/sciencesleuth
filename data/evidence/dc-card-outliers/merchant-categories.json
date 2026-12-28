@@ -1,0 +1,113 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side query responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host.",
+ "query": "2022-2025 positive charges whose merchant category matches personal-goods keywords (liquor, bars, jewelry, money transfer, betting, casino, cigar, gift, pawn, massage, tobacco, beauty, golf, timeshare, cruise, stored value, quasi cash), grouped by MCC_DESCRIPTION",
+ "by_category": [
+  {
+   "mcc": "GIFT CARD NOVELTY AND SOUVENIR SHOPS",
+   "count": 177,
+   "total": 181069.26
+  },
+  {
+   "mcc": "CLUBS-CNTRY MBRSHIP(ATHLET REC SPRTS PRIVATE GOLF",
+   "count": 103,
+   "total": 106195.9
+  },
+  {
+   "mcc": "BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS",
+   "count": 26,
+   "total": 35196.52
+  },
+  {
+   "mcc": "BARBER AND BEAUTY SHOPS",
+   "count": 9,
+   "total": 13040.33
+  },
+  {
+   "mcc": "HEALTH AND BEAUTY SPAS",
+   "count": 5,
+   "total": 8800.0
+  },
+  {
+   "mcc": "CLOCK JEWELRY WATCH AND SILVERWARE STORE",
+   "count": 1,
+   "total": 4926.0
+  },
+  {
+   "mcc": "CRUISE LINES",
+   "count": 1,
+   "total": 4772.43
+  },
+  {
+   "mcc": "TIMESHARES",
+   "count": 1,
+   "total": 3061.6
+  },
+  {
+   "mcc": "PACKAGE STORES BEER WINE LIQUOR",
+   "count": 2,
+   "total": 1492.32
+  }
+ ],
+ "casino_hotels": {
+  "note": "Hotel-casino brand codes (Bellagio, Venetian, Harrah's, Caesars and others) are lodging codes, mostly conference travel; 208 charges, $106,562.10 together.",
+  "count": 208,
+  "total": 106562.1
+ },
+ "bar_category_examples": [
+  {
+   "agency": "Commission on Arts & Humanities",
+   "vendor": "TST* BLUEJACKET",
+   "count": 2,
+   "total": 6480.0
+  },
+  {
+   "agency": "Office of the Mayor",
+   "vendor": "TST* PENN SOCIAL",
+   "count": 2,
+   "total": 6192.0
+  },
+  {
+   "agency": "Department of Parks & Recreation",
+   "vendor": "IVY CITY TAVERN",
+   "count": 1,
+   "total": 4889.78
+  },
+  {
+   "agency": "Department of Youth Rehabilitation Services",
+   "vendor": "SQ *GREENSPUR INC",
+   "count": 1,
+   "total": 4800.0
+  },
+  {
+   "agency": "Department of Parks & Recreation",
+   "vendor": "TST* UNION STAGE PRESE",
+   "count": 2,
+   "total": 4110.0
+  },
+  {
+   "agency": "Office of Administrative Hearings",
+   "vendor": "TAFFERS TAVERN- PENN C",
+   "count": 2,
+   "total": 2911.0
+  }
+ ],
+ "other_examples": [
+  {
+   "mcc": "CRUISE LINES",
+   "agency": "Metropolitan Police Department",
+   "vendor": "DCL RESERVATIONS",
+   "count": 1,
+   "total": 4772.43
+  },
+  {
+   "mcc": "TIMESHARES",
+   "agency": "District of Columbia Public Schools",
+   "vendor": "MASSANUTTEN ONLINE",
+   "count": 1,
+   "total": 3061.6
+  }
+ ],
+ "note": "Vendor names that look like individuals are left out of the published page."
+}

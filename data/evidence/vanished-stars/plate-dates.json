@@ -1,0 +1,766 @@
+{
+ "retrieved": "2026-12-22",
+ "method": "Header time read as decimal UT hours (08:90 = 8.90 h) at exposure start; plate centre precessed to the date; longitude -116.8650. Residual = sidereal time minus (RA + HA), seconds.",
+ "targets": {
+  "1950 field": {
+   "plate": "E70",
+   "date_obs": "1950-04-12T08:90:00",
+   "hour_angle_h": -0.133333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 744,
+    "header_date|HA reversed": -216,
+    "next_date|HA as_given": 980,
+    "next_date|HA reversed": 20
+   }
+  },
+  "1952 field": {
+   "plate": "E533",
+   "date_obs": "1952-07-19T08:52:00",
+   "hour_angle_h": 0.416667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -3193,
+    "header_date|HA reversed": -193,
+    "next_date|HA as_given": -2956,
+    "next_date|HA reversed": 44
+   }
+  },
+  "2020-07 field": {
+   "plate": "E136",
+   "date_obs": "1950-06-09T06:73:00",
+   "hour_angle_h": -0.466667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 3132,
+    "header_date|HA reversed": -228,
+    "next_date|HA as_given": 3369,
+    "next_date|HA reversed": 9
+   }
+  },
+  "2020-08 field": {
+   "plate": "E896",
+   "date_obs": "1953-11-13T05:88:00",
+   "hour_angle_h": 0.266667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1898,
+    "header_date|HA reversed": 22,
+    "next_date|HA as_given": -1661,
+    "next_date|HA reversed": 259
+   }
+  }
+ },
+ "control_plates": [
+  {
+   "plate": "E1495",
+   "date_obs": "1955-11-23T11:40:00",
+   "hour_angle_h": -0.1,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 505,
+    "header_date|HA reversed": -215,
+    "next_date|HA as_given": 742,
+    "next_date|HA reversed": 22
+   }
+  },
+  {
+   "plate": "E1071",
+   "date_obs": "1954-05-27T06:58:00",
+   "hour_angle_h": 0.55,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -4208,
+    "header_date|HA reversed": -248,
+    "next_date|HA as_given": -3972,
+    "next_date|HA reversed": -12
+   }
+  },
+  {
+   "plate": "E41",
+   "date_obs": "1950-02-16T09:68:00",
+   "hour_angle_h": 1.21667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -8941,
+    "header_date|HA reversed": -181,
+    "next_date|HA as_given": -8705,
+    "next_date|HA reversed": 55
+   }
+  },
+  {
+   "plate": "E1229",
+   "date_obs": "1954-09-27T08:25:00",
+   "hour_angle_h": 0.5,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -3802,
+    "header_date|HA reversed": -202,
+    "next_date|HA as_given": -3565,
+    "next_date|HA reversed": 35
+   }
+  },
+  {
+   "plate": "E930",
+   "date_obs": "1953-12-31T02:17:00",
+   "hour_angle_h": -0.1,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 753,
+    "header_date|HA reversed": 33,
+    "next_date|HA as_given": 990,
+    "next_date|HA reversed": 270
+   }
+  },
+  {
+   "plate": "E1207",
+   "date_obs": "1954-09-07T10:13:00",
+   "hour_angle_h": 0.216667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1778,
+    "header_date|HA reversed": -218,
+    "next_date|HA as_given": -1541,
+    "next_date|HA reversed": 19
+   }
+  },
+  {
+   "plate": "E1331",
+   "date_obs": "1955-01-28T10:20:00",
+   "hour_angle_h": -0.683333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 4715,
+    "header_date|HA reversed": -205,
+    "next_date|HA as_given": 4952,
+    "next_date|HA reversed": 32
+   }
+  },
+  {
+   "plate": "E1453",
+   "date_obs": "1955-10-22T08:05:00",
+   "hour_angle_h": 0.566667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -4290,
+    "header_date|HA reversed": -210,
+    "next_date|HA as_given": -4053,
+    "next_date|HA reversed": 27
+   }
+  },
+  {
+   "plate": "E1575",
+   "date_obs": "1956-03-14T12:05:00",
+   "hour_angle_h": -1.03333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 7233,
+    "header_date|HA reversed": -207,
+    "next_date|HA as_given": 7470,
+    "next_date|HA reversed": 30
+   }
+  },
+  {
+   "plate": "E1019",
+   "date_obs": "1954-03-31T09:07:00",
+   "hour_angle_h": -0.2,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 1244,
+    "header_date|HA reversed": -196,
+    "next_date|HA as_given": 1480,
+    "next_date|HA reversed": 40
+   }
+  },
+  {
+   "plate": "E1228",
+   "date_obs": "1954-09-27T06:23:00",
+   "hour_angle_h": 0.433333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -3296,
+    "header_date|HA reversed": -176,
+    "next_date|HA as_given": -3060,
+    "next_date|HA reversed": 60
+   }
+  },
+  {
+   "plate": "E315",
+   "date_obs": "1951-08-09T06:53:00",
+   "hour_angle_h": 0.55,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -4158,
+    "header_date|HA reversed": -198,
+    "next_date|HA as_given": -3922,
+    "next_date|HA reversed": 38
+   }
+  },
+  {
+   "plate": "E917",
+   "date_obs": "1953-12-07T05:75:00",
+   "hour_angle_h": 0.283333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -2011,
+    "header_date|HA reversed": 29,
+    "next_date|HA as_given": -1774,
+    "next_date|HA reversed": 266
+   }
+  },
+  {
+   "plate": "E971",
+   "date_obs": "1954-01-27T05:83:00",
+   "hour_angle_h": 0.6,
+   "exposure_min": 40.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -4521,
+    "header_date|HA reversed": -201,
+    "next_date|HA as_given": -4285,
+    "next_date|HA reversed": 35
+   }
+  },
+  {
+   "plate": "E1454",
+   "date_obs": "1955-10-22T10:03:00",
+   "hour_angle_h": 0.133333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1183,
+    "header_date|HA reversed": -223,
+    "next_date|HA as_given": -946,
+    "next_date|HA reversed": 14
+   }
+  },
+  {
+   "plate": "E1422",
+   "date_obs": "1955-05-15T06:95:00",
+   "hour_angle_h": 0.566667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -4315,
+    "header_date|HA reversed": -235,
+    "next_date|HA as_given": -4078,
+    "next_date|HA reversed": 2
+   }
+  },
+  {
+   "plate": "E1061",
+   "date_obs": "1954-05-22T04:60:00",
+   "hour_angle_h": 0.466667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -3574,
+    "header_date|HA reversed": -214,
+    "next_date|HA as_given": -3337,
+    "next_date|HA reversed": 23
+   }
+  },
+  {
+   "plate": "E1259",
+   "date_obs": "1954-10-30T06:48:00",
+   "hour_angle_h": 0.116667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -611,
+    "header_date|HA reversed": 229,
+    "next_date|HA as_given": -374,
+    "next_date|HA reversed": 466
+   }
+  },
+  {
+   "plate": "E55",
+   "date_obs": "1950-03-16T11:33:00",
+   "hour_angle_h": 1.3,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -9603,
+    "header_date|HA reversed": -243,
+    "next_date|HA as_given": -9367,
+    "next_date|HA reversed": -7
+   }
+  },
+  {
+   "plate": "E1336",
+   "date_obs": "1955-02-12T06:63:00",
+   "hour_angle_h": -0.766667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 5284,
+    "header_date|HA reversed": -236,
+    "next_date|HA as_given": 5520,
+    "next_date|HA reversed": 0
+   }
+  },
+  {
+   "plate": "E722",
+   "date_obs": "1953-04-15T05:43:00",
+   "hour_angle_h": -0.283333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 2070,
+    "header_date|HA reversed": 30,
+    "next_date|HA as_given": 2307,
+    "next_date|HA reversed": 267
+   }
+  },
+  {
+   "plate": "E340",
+   "date_obs": "1951-09-02T04:02:00",
+   "hour_angle_h": 0.0666667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -672,
+    "header_date|HA reversed": -192,
+    "next_date|HA as_given": -436,
+    "next_date|HA reversed": 44
+   }
+  },
+  {
+   "plate": "E1459",
+   "date_obs": "1955-10-23T11:77:00",
+   "hour_angle_h": -0.466667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 2809,
+    "header_date|HA reversed": -551,
+    "next_date|HA as_given": 3045,
+    "next_date|HA reversed": -315
+   }
+  },
+  {
+   "plate": "E169",
+   "date_obs": "1950-07-11T06:45:00",
+   "hour_angle_h": -0.683333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 4709,
+    "header_date|HA reversed": -211,
+    "next_date|HA as_given": 4945,
+    "next_date|HA reversed": 25
+   }
+  },
+  {
+   "plate": "E1152",
+   "date_obs": "1954-07-28T10:52:00",
+   "hour_angle_h": 0.133333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1172,
+    "header_date|HA reversed": -212,
+    "next_date|HA as_given": -935,
+    "next_date|HA reversed": 25
+   }
+  },
+  {
+   "plate": "E672",
+   "date_obs": "1953-02-14T08:17:00",
+   "hour_angle_h": -0.233333,
+   "exposure_min": 40.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 1715,
+    "header_date|HA reversed": 35,
+    "next_date|HA as_given": 1951,
+    "next_date|HA reversed": 271
+   }
+  },
+  {
+   "plate": "E441",
+   "date_obs": "1951-11-29T06:65:00",
+   "hour_angle_h": 0.166667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1360,
+    "header_date|HA reversed": -160,
+    "next_date|HA as_given": -1123,
+    "next_date|HA reversed": 77
+   }
+  },
+  {
+   "plate": "E627",
+   "date_obs": "1952-10-21T05:38:00",
+   "hour_angle_h": 1.46667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -10772,
+    "header_date|HA reversed": -212,
+    "next_date|HA as_given": -10536,
+    "next_date|HA reversed": 24
+   }
+  },
+  {
+   "plate": "E282",
+   "date_obs": "1951-07-10T07:12:00",
+   "hour_angle_h": -0.283333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 1854,
+    "header_date|HA reversed": -186,
+    "next_date|HA as_given": 2090,
+    "next_date|HA reversed": 50
+   }
+  },
+  {
+   "plate": "E836",
+   "date_obs": "1953-10-02T04:02:00",
+   "hour_angle_h": -0.0333333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 311,
+    "header_date|HA reversed": 71,
+    "next_date|HA as_given": 548,
+    "next_date|HA reversed": 308
+   }
+  },
+  {
+   "plate": "E1069",
+   "date_obs": "1954-05-26T07:87:00",
+   "hour_angle_h": 0.5,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -3790,
+    "header_date|HA reversed": -190,
+    "next_date|HA as_given": -3554,
+    "next_date|HA reversed": 46
+   }
+  },
+  {
+   "plate": "E68",
+   "date_obs": "1950-04-11T08:43:00",
+   "hour_angle_h": -0.0333333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 18,
+    "header_date|HA reversed": -222,
+    "next_date|HA as_given": 255,
+    "next_date|HA reversed": 15
+   }
+  },
+  {
+   "plate": "E777",
+   "date_obs": "1953-08-11T06:63:00",
+   "hour_angle_h": -0.2,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 1454,
+    "header_date|HA reversed": 14,
+    "next_date|HA as_given": 1690,
+    "next_date|HA reversed": 250
+   }
+  },
+  {
+   "plate": "E719",
+   "date_obs": "1953-04-14T06:40:00",
+   "hour_angle_h": -0.483333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 3538,
+    "header_date|HA reversed": 58,
+    "next_date|HA as_given": 3775,
+    "next_date|HA reversed": 295
+   }
+  },
+  {
+   "plate": "E824",
+   "date_obs": "1953-09-16T09:75:00",
+   "hour_angle_h": -0.0333333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 260,
+    "header_date|HA reversed": 20,
+    "next_date|HA as_given": 496,
+    "next_date|HA reversed": 256
+   }
+  },
+  {
+   "plate": "E752",
+   "date_obs": "1953-06-14T06:52:00",
+   "hour_angle_h": -0.35,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 2569,
+    "header_date|HA reversed": 49,
+    "next_date|HA as_given": 2806,
+    "next_date|HA reversed": 286
+   }
+  },
+  {
+   "plate": "E171",
+   "date_obs": "1950-07-11T09:05:00",
+   "hour_angle_h": -0.883333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 6166,
+    "header_date|HA reversed": -194,
+    "next_date|HA as_given": 6402,
+    "next_date|HA reversed": 42
+   }
+  },
+  {
+   "plate": "E721",
+   "date_obs": "1953-04-15T04:22:00",
+   "hour_angle_h": -0.85,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 6160,
+    "header_date|HA reversed": 40,
+    "next_date|HA as_given": 6397,
+    "next_date|HA reversed": 277
+   }
+  },
+  {
+   "plate": "E903",
+   "date_obs": "1953-11-29T03:52:00",
+   "hour_angle_h": 0.25,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1768,
+    "header_date|HA reversed": 32,
+    "next_date|HA as_given": -1532,
+    "next_date|HA reversed": 268
+   }
+  },
+  {
+   "plate": "E912",
+   "date_obs": "1953-12-06T06:48:00",
+   "hour_angle_h": 0.4,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -2892,
+    "header_date|HA reversed": -12,
+    "next_date|HA as_given": -2656,
+    "next_date|HA reversed": 224
+   }
+  },
+  {
+   "plate": "E863",
+   "date_obs": "1953-10-14T07:27:00",
+   "hour_angle_h": 0.266667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -1838,
+    "header_date|HA reversed": 82,
+    "next_date|HA as_given": -1601,
+    "next_date|HA reversed": 319
+   }
+  },
+  {
+   "plate": "E703",
+   "date_obs": "1953-03-14T06:05:00",
+   "hour_angle_h": -0.0333333,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 300,
+    "header_date|HA reversed": 60,
+    "next_date|HA as_given": 536,
+    "next_date|HA reversed": 296
+   }
+  },
+  {
+   "plate": "E1202",
+   "date_obs": "1954-09-05T10:55:00",
+   "hour_angle_h": 0.333333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -2611,
+    "header_date|HA reversed": -211,
+    "next_date|HA as_given": -2375,
+    "next_date|HA reversed": 25
+   }
+  },
+  {
+   "plate": "E704",
+   "date_obs": "1953-03-14T09:92:00",
+   "hour_angle_h": -0.316667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 2320,
+    "header_date|HA reversed": 40,
+    "next_date|HA as_given": 2557,
+    "next_date|HA reversed": 277
+   }
+  },
+  {
+   "plate": "E545",
+   "date_obs": "1952-08-12T05:83:00",
+   "hour_angle_h": 0.35,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -2723,
+    "header_date|HA reversed": -203,
+    "next_date|HA as_given": -2487,
+    "next_date|HA reversed": 33
+   }
+  },
+  {
+   "plate": "E1470",
+   "date_obs": "1955-11-10T10:88:00",
+   "hour_angle_h": 0.0833333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -848,
+    "header_date|HA reversed": -248,
+    "next_date|HA as_given": -611,
+    "next_date|HA reversed": -11
+   }
+  },
+  {
+   "plate": "E960",
+   "date_obs": "1954-01-05T08:62:00",
+   "hour_angle_h": 0.433333,
+   "exposure_min": 40.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -3056,
+    "header_date|HA reversed": 64,
+    "next_date|HA as_given": -2820,
+    "next_date|HA reversed": 300
+   }
+  },
+  {
+   "plate": "E811",
+   "date_obs": "1953-09-06T07:03:00",
+   "hour_angle_h": 0.65,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -4632,
+    "header_date|HA reversed": 48,
+    "next_date|HA as_given": -4396,
+    "next_date|HA reversed": 284
+   }
+  },
+  {
+   "plate": "E232",
+   "date_obs": "1951-01-03T04:07:00",
+   "hour_angle_h": 0.95,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -7037,
+    "header_date|HA reversed": -197,
+    "next_date|HA as_given": -6801,
+    "next_date|HA reversed": 39
+   }
+  },
+  {
+   "plate": "E416",
+   "date_obs": "1951-11-07T09:60:00",
+   "hour_angle_h": 0.816667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -6046,
+    "header_date|HA reversed": -166,
+    "next_date|HA as_given": -5810,
+    "next_date|HA reversed": 70
+   }
+  },
+  {
+   "plate": "E96",
+   "date_obs": "1950-04-21T08:03:00",
+   "hour_angle_h": -0.15,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 845,
+    "header_date|HA reversed": -235,
+    "next_date|HA as_given": 1081,
+    "next_date|HA reversed": 1
+   }
+  },
+  {
+   "plate": "E1195",
+   "date_obs": "1954-09-03T08:10:00",
+   "hour_angle_h": 0.933333,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -6883,
+    "header_date|HA reversed": -163,
+    "next_date|HA as_given": -6646,
+    "next_date|HA reversed": 74
+   }
+  },
+  {
+   "plate": "E924",
+   "date_obs": "1953-12-10T11:00:00",
+   "hour_angle_h": 0.316667,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -2216,
+    "header_date|HA reversed": 64,
+    "next_date|HA as_given": -1980,
+    "next_date|HA reversed": 300
+   }
+  },
+  {
+   "plate": "E876",
+   "date_obs": "1953-10-31T04:67:00",
+   "hour_angle_h": -0.4,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 2958,
+    "header_date|HA reversed": 78,
+    "next_date|HA as_given": 3194,
+    "next_date|HA reversed": 314
+   }
+  },
+  {
+   "plate": "E1599",
+   "date_obs": "1956-05-07T04:00:00",
+   "hour_angle_h": 0.95,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -7053,
+    "header_date|HA reversed": -213,
+    "next_date|HA as_given": -6816,
+    "next_date|HA reversed": 24
+   }
+  },
+  {
+   "plate": "E1038",
+   "date_obs": "1954-04-07T10:85:00",
+   "hour_angle_h": -0.05,
+   "exposure_min": 45.0,
+   "residual_seconds": {
+    "header_date|HA as_given": 107,
+    "header_date|HA reversed": -253,
+    "next_date|HA as_given": 343,
+    "next_date|HA reversed": -17
+   }
+  },
+  {
+   "plate": "E589",
+   "date_obs": "1952-09-14T04:03:00",
+   "hour_angle_h": 1.75,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -12816,
+    "header_date|HA reversed": -216,
+    "next_date|HA as_given": -12579,
+    "next_date|HA reversed": 21
+   }
+  },
+  {
+   "plate": "E598",
+   "date_obs": "1952-09-16T03:68:00",
+   "hour_angle_h": 1.31667,
+   "exposure_min": 50.0,
+   "residual_seconds": {
+    "header_date|HA as_given": -9745,
+    "header_date|HA reversed": -265,
+    "next_date|HA as_given": -9509,
+    "next_date|HA reversed": -29
+   }
+  }
+ ],
+ "control_summary": {
+  "plates": 58,
+  "fit_next_date": 37,
+  "fit_header_date": 19,
+  "fit_neither": [
+   "E1259",
+   "E1459"
+  ],
+  "header_date_fit_range": [
+   "1953-02-14",
+   "1954-01-05"
+  ],
+  "fit_next_date_inside_that_range": []
+ }
+}

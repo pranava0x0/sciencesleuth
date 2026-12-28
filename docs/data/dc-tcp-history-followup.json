@@ -1,0 +1,258 @@
+{
+  "updated_at": "2026-12-18T19:17:48.502119-05:00",
+  "timezone": "America/New_York",
+  "title": "Homeless-services contract: recovered duplicates and later oversight changes",
+  "summary": "The 2016 audit identified duplicate rents and weak contract oversight, but also reported that TCP recovered five LRSP duplicate payments. Later follow-ups document payment responsibilities moving to DCHA and continued disagreement over competitive bidding of self-managed services.",
+  "review_scope": "Relevant findings, the full agency-response section and selected later status pages individually read; not a claim of full-corpus manual review.",
+  "entities": [
+    {
+      "name": "The Community Partnership for the Prevention of Homelessness",
+      "role": "DHS Continuum of Care management contractor during audited FY 2014"
+    },
+    {
+      "name": "Department of Human Services",
+      "role": "District contracting and program oversight agency"
+    },
+    {
+      "name": "District of Columbia Housing Authority",
+      "role": "Later recipient of specified rental-payment responsibilities"
+    }
+  ],
+  "duplicate_payments": {
+    "pshp_categories": [
+      {
+        "category": "Families rents",
+        "reported_duplicate_usd": 11133
+      },
+      {
+        "category": "Families one-time costs",
+        "reported_duplicate_usd": 7140
+      },
+      {
+        "category": "Singles one-time costs",
+        "reported_duplicate_usd": 3783
+      },
+      {
+        "category": "Singles rents",
+        "reported_duplicate_usd": 2686
+      }
+    ],
+    "source_id": "audit",
+    "pdf_page": 35,
+    "scope": "Reported categories in sampled Permanent Supportive Housing Program spending; not a verified net unrecovered balance. The audit identifies delayed DHS lease notifications and notes recoveries in other cases.",
+    "lrsp_recovery": {
+      "duplicate_payments_reported_recovered": 5,
+      "amount_usd": null,
+      "source_id": "audit",
+      "pdf_page": 44,
+      "status": "Audit expressly reports TCP caught the five LRSP duplicates and recovered the money; no dollar figure stated."
+    }
+  },
+  "self_managed_services": {
+    "auditor_finding": "DHS allowed TCP to manage itself for 10 services without written agreements; TCP collected approximately $1,763,058 in an administrative management fee for managing itself in those services.",
+    "source_id": "audit",
+    "pdf_page": 45,
+    "agency_response": "DHS said seven services were essentially payment administration, outsourcing would be impractical, and no other bidder had accepted D.C. General management after an earlier provider failed.",
+    "response_pdf_page": 61,
+    "later_recommendation": 35,
+    "later_status": "Will not be implemented; management accepts risk",
+    "later_status_as_of": "2019-01-18",
+    "later_source_id": "followup-2019",
+    "later_pdf_page": 10,
+    "auditor_finding_note": "Reworded on 2026-12-19 to the Auditor's terms. The audit's separate re-bidding finding concerns TCP's 58 subcontracts."
+  },
+  "later_role_changes": [
+    {
+      "fact": "The 2018 follow-up lists the PSHP-process recommendation as no longer applicable because TCP no longer had a PSHP role; DCHA had assumed payment responsibilities.",
+      "source_id": "followup-2018",
+      "pdf_page": 17
+    },
+    {
+      "fact": "The same page records a September 2016 DHS/DCHA MOU transferring RRH responsibilities, making specified transaction/data recommendations no longer applicable.",
+      "source_id": "followup-2018",
+      "pdf_page": 17
+    }
+  ],
+  "other_status_as_of_2019": {
+    "source_id": "followup-2019",
+    "pdf_page": 10,
+    "as_of": "2019-01-18",
+    "in_progress_recommendations": [
+      2,
+      8,
+      12
+    ],
+    "not_implemented_risk_accepted_recommendations": [
+      9,
+      24,
+      35
+    ],
+    "interpretation": "Implementation classifications describe governance actions, not receipt of repayment."
+  },
+  "agency_response_and_limits": [
+    "DHS acknowledged inadequate contract-administration staffing and reported dedicated hires; it disputed that every contract mismatch disadvantaged the District (audit pp59\u201360).",
+    "DHS said higher indirect rates were approved to retain essential providers and aligned with federal rates; the audit\u2019s indirect-cost criticism should be read with that response (p61).",
+    "ODCA revised parts of its draft after the response, including removing training criticism and clarifying policy language (pp64\u201365).",
+    "Do not sum unsupported documentation amounts, duplicate categories, administrative fees or total contract spending into a public-loss total.",
+    "Follow-up catalog dates conflict with cover dates for the 2017 and 2018 documents; chronology uses the verified PDF covers.",
+    "No personal official-vendor tie, fraud intent, criminal conviction or present misconduct is asserted."
+  ],
+  "sources": [
+    {
+      "id": "audit",
+      "title": "The District\u2019s Management Contract with The Community Partnership for the Prevention of Homelessness was not Properly Managed in Fiscal Year 2014 to Ensure Performance Consistent with Contract Terms",
+      "catalog_date": "2016-03-09",
+      "verified_cover_date": "2016-03-09",
+      "cover_pdf_page": 1,
+      "official_url": "https://dcauditor.org/report/the-districts-management-contract-with-the-community-partnership-for-the-prevention-of-homelessness-was-not-properly-managed-in-fiscal-year-2014-to-ensure-performance-consistent-with-contract/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf",
+      "raw_file": "data/raw/new/history/report-67684c052dd52265.pdf",
+      "text_file": "data/raw/new/history/report-67684c052dd52265.pages.json",
+      "sha256": "de64e14d0999c4f1e5e612367d7847318649fde4ec78061a2f2d8a12242b9cdd",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 30,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=30"
+        },
+        {
+          "pdf_page": 35,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=35"
+        },
+        {
+          "pdf_page": 44,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=44"
+        },
+        {
+          "pdf_page": 45,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=45"
+        },
+        {
+          "pdf_page": 58,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=58"
+        },
+        {
+          "pdf_page": 59,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=59"
+        },
+        {
+          "pdf_page": 60,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=60"
+        },
+        {
+          "pdf_page": 61,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=61"
+        },
+        {
+          "pdf_page": 62,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=62"
+        },
+        {
+          "pdf_page": 63,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=63"
+        },
+        {
+          "pdf_page": 64,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=64"
+        },
+        {
+          "pdf_page": 65,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf#page=65"
+        }
+      ]
+    },
+    {
+      "id": "followup-2017",
+      "title": "Implementation of District of Columbia Auditor Recommendations",
+      "catalog_date": "2019-06-10",
+      "verified_cover_date": "2017-01-13",
+      "cover_pdf_page": 1,
+      "official_url": "https://dcauditor.org/report/implementation-of-district-of-columbia-auditor-recommendations-2/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf",
+      "raw_file": "data/raw/new/history/report-eb5baa11068c8330.pdf",
+      "text_file": "data/raw/new/history/report-eb5baa11068c8330.pages.json",
+      "sha256": "b82f117326d013a27a561fb72ed6801d47f7986d57e3c4716a56bcd600ec5806",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf#page=1"
+        },
+        {
+          "pdf_page": 23,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf#page=23"
+        },
+        {
+          "pdf_page": 24,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/Compliance.Report.1.13.17.FINAL_.pdf#page=24"
+        }
+      ]
+    },
+    {
+      "id": "followup-2018",
+      "title": "Implementation of District of Columbia Auditor Recommendations",
+      "catalog_date": "2017-01-13",
+      "verified_cover_date": "2018-02-09",
+      "cover_pdf_page": 1,
+      "official_url": "https://dcauditor.org/report/implementation-of-district-of-columbia-auditor-recommendations/",
+      "url": "https://dcauditor.org/wp-content/uploads/2018/09/ODCA.2018.Compliance.Report.2.9.18.pdf",
+      "raw_file": "data/raw/new/history/report-75837a77af0d225b.pdf",
+      "text_file": "data/raw/new/history/report-75837a77af0d225b.pages.json",
+      "sha256": "164515f57af4ce360e4203b30caca8f38dc1c26e6e08274a6a62917cdecd952d",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcauditor.org/wp-content/uploads/2018/09/ODCA.2018.Compliance.Report.2.9.18.pdf#page=1"
+        },
+        {
+          "pdf_page": 17,
+          "url": "https://dcauditor.org/wp-content/uploads/2018/09/ODCA.2018.Compliance.Report.2.9.18.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "followup-2019",
+      "title": "Seventy-Seven Percent of District of Columbia Auditor Recommendations Implemented or In Progress",
+      "catalog_date": "2019-02-25",
+      "verified_cover_date": "2019-02-25",
+      "cover_pdf_page": 1,
+      "official_url": "https://dcauditor.org/report/seventy-seven-percent-of-district-of-columbia-auditor-recommendations-implemented-or-in-progress/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/ODCA.Recommendation.Compliance.2.25.19.pdf",
+      "raw_file": "data/raw/new/history/report-ada6a5501efde6ca.pdf",
+      "text_file": "data/raw/new/history/report-ada6a5501efde6ca.pages.json",
+      "sha256": "5fd3d13680e17868c1347f63d3a331e493e773004ef7f040b36a54229edae29c",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/ODCA.Recommendation.Compliance.2.25.19.pdf#page=1"
+        },
+        {
+          "pdf_page": 10,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/ODCA.Recommendation.Compliance.2.25.19.pdf#page=10"
+        }
+      ]
+    }
+  ],
+  "reproduce": "python3 scripts/dc_history_tcp_curate.py",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: ODCA 2016 homeless-services contract audit.",
+    "our_new_check": "We reconciled duplicate-payment categories, explicitly reported recoveries, agency objections, responsibility transfers and later recommendation status; corrected cover/catalog chronology.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "ODCA": "Office of the District of Columbia Auditor, the District\u2019s independent auditing office.",
+    "DHS": "Department of Human Services.",
+    "TCP": "The Community Partnership for the Prevention of Homelessness, a nonprofit services contractor.",
+    "DCHA": "District of Columbia Housing Authority."
+  },
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "ODCA 2016 homeless-services audit, text of the published PDF",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/Homelessness-Report1.pdf",
+      "confirms": "The four Permanent Supportive Housing duplicate-payment categories and amounts match (printed page 33, where the Auditor also says that in other cases TCP recovered the duplicate rent). The LRSP section says TCP caught those duplicate payments and the money was recovered (printed page 42).",
+      "wording_note": "On the self-managed services the Auditor's words are that DHS allowed TCP to manage itself for 10 services without written agreements, collecting approximately $1,763,058 in an administrative management fee (printed page 29). The separate finding that TCP did not consistently re-bid subcontracts (printed page 18) concerns its 58 subcontracts. The auditor_finding line above now uses the Auditor's terms.",
+      "page_note": "Printed page numbers come from a text extraction; the pdf_page values above are PDF page indexes and are not changed here."
+    }
+  ]
+}

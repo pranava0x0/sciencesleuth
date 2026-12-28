@@ -1,0 +1,251 @@
+{
+ "flagged_values_removed": {
+  "USC00180700": 263,
+  "USW00013734": 0,
+  "USW00013743": 0,
+  "USW00093721": 2,
+  "USW00093738": 1
+ },
+ "manifest": {
+  "USC00180700_1960-1979_standard.csv": {
+   "bytes": 502055,
+   "retrieved": "2026-12-22",
+   "sha256": "8f29e497235b33e95993e9983a25c1e4727bf63a14578150a3f0a90a9413505a",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00180700&dataTypes=TMAX%2CTMIN&startDate=1960-01-01&endDate=1979-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Beltsville, MD, 1960-1979, units=standard"
+  },
+  "USC00180700_1980-1999_standard.csv": {
+   "bytes": 462988,
+   "retrieved": "2026-12-22",
+   "sha256": "fad44fad70b699e6dd1f75d43251b0c5bca8f37ed3f16210dfb8f29d6113f884",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00180700&dataTypes=TMAX%2CTMIN&startDate=1980-01-01&endDate=1999-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Beltsville, MD, 1980-1999, units=standard"
+  },
+  "USC00180700_2000-2019_standard.csv": {
+   "bytes": 503060,
+   "retrieved": "2026-12-22",
+   "sha256": "68554ae3d2dba7ac176217d2d4c2686b4e2030293db6a39e6c265e441af7efbd",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00180700&dataTypes=TMAX%2CTMIN&startDate=2000-01-01&endDate=2019-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Beltsville, MD, 2000-2019, units=standard"
+  },
+  "USC00180700_2020-2025_metric.csv": {
+   "bytes": 158987,
+   "retrieved": "2026-12-22",
+   "sha256": "37813bb353e97ff52f250fe8ac7a71f4149bb0a4c7439116b69b863d55a953df",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00180700&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=metric&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Beltsville, MD, 2020-2025, units=metric (unit check)"
+  },
+  "USC00180700_2020-2025_standard.csv": {
+   "bytes": 151290,
+   "retrieved": "2026-12-22",
+   "sha256": "6fb52560b0db8628e77d3bca8bae5825366ec69cce1a318b62a87946f185897e",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00180700&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Beltsville, MD, 2020-2025, units=standard"
+  },
+  "USW00013734_1960-1979_standard.csv": {
+   "bytes": 796152,
+   "retrieved": "2026-12-22",
+   "sha256": "fdff0e30b76542f317b27a4d873864443634bbcfe524f4ddb09e2f5216fac275",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013734&dataTypes=TMAX%2CTMIN&startDate=1960-01-01&endDate=1979-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Martinsburg Eastern West Virginia Regional Airport, WV, 1960-1979, units=standard"
+  },
+  "USW00013734_1980-1999_standard.csv": {
+   "bytes": 796251,
+   "retrieved": "2026-12-22",
+   "sha256": "c01b2c7fc95ef71a4f68a3011e36599cb97fd070c51a27e6c5a2c56490033267",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013734&dataTypes=TMAX%2CTMIN&startDate=1980-01-01&endDate=1999-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Martinsburg Eastern West Virginia Regional Airport, WV, 1980-1999, units=standard"
+  },
+  "USW00013734_2000-2019_standard.csv": {
+   "bytes": 796235,
+   "retrieved": "2026-12-22",
+   "sha256": "2327cbb1e4b4b5d56e2e22fc8ff00c74d4d4f1dc6aa24346599ad2a479ce8cde",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013734&dataTypes=TMAX%2CTMIN&startDate=2000-01-01&endDate=2019-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Martinsburg Eastern West Virginia Regional Airport, WV, 2000-2019, units=standard"
+  },
+  "USW00013734_2020-2025_metric.csv": {
+   "bytes": 246391,
+   "retrieved": "2026-12-22",
+   "sha256": "0b9dc3f0e9081adb9bad0e8d1c7f8fc79c96871e7c9c604d8dbc84d19c808b4c",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013734&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=metric&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Martinsburg Eastern West Virginia Regional Airport, WV, 2020-2025, units=metric (unit check)"
+  },
+  "USW00013734_2020-2025_standard.csv": {
+   "bytes": 238789,
+   "retrieved": "2026-12-22",
+   "sha256": "bead8a1417b4f2ec1b029f6e5a3e0225fb56f1cd4a97dfd2dbca05dc51fea72a",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013734&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Martinsburg Eastern West Virginia Regional Airport, WV, 2020-2025, units=standard"
+  },
+  "USW00013743_1960-1979_standard.csv": {
+   "bytes": 679408,
+   "retrieved": "2026-12-22",
+   "sha256": "4cb0958296e794f2ee05c3f04c4fe89c213faa23e9975faa487a2d0b7dabc955",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&dataTypes=TMAX%2CTMIN&startDate=1960-01-01&endDate=1979-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Reagan National Airport, VA, 1960-1979, units=standard"
+  },
+  "USW00013743_1980-1999_standard.csv": {
+   "bytes": 679449,
+   "retrieved": "2026-12-22",
+   "sha256": "f85939b79fefec17508230af5d02f034fb53037acababaaef8aabcc826417e07",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&dataTypes=TMAX%2CTMIN&startDate=1980-01-01&endDate=1999-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Reagan National Airport, VA, 1980-1999, units=standard"
+  },
+  "USW00013743_2000-2019_standard.csv": {
+   "bytes": 679458,
+   "retrieved": "2026-12-22",
+   "sha256": "fb604df3b3a878109ab324d9f3b6eee5fa270563030f6ca0d5449eb26386703a",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&dataTypes=TMAX%2CTMIN&startDate=2000-01-01&endDate=2019-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Reagan National Airport, VA, 2000-2019, units=standard"
+  },
+  "USW00013743_2020-2025_metric.csv": {
+   "bytes": 211595,
+   "retrieved": "2026-12-22",
+   "sha256": "bc240bb2c9042e140773fa507855db0f73dbe116ac831b365ddbb133cc2df2dc",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=metric&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Reagan National Airport, VA, 2020-2025, units=metric (unit check)"
+  },
+  "USW00013743_2020-2025_standard.csv": {
+   "bytes": 203935,
+   "retrieved": "2026-12-22",
+   "sha256": "d976c6ed25e47a8a699a71951201a35b0ec7829e58cc4093558b06b23b449803",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013743&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Reagan National Airport, VA, 2020-2025, units=standard"
+  },
+  "USW00093721_1960-1979_standard.csv": {
+   "bytes": 737597,
+   "retrieved": "2026-12-22",
+   "sha256": "7dbb1f5be94f5caf43b9dea953e90c0bb383cfab49a812ce317b0ff5d58598b1",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093721&dataTypes=TMAX%2CTMIN&startDate=1960-01-01&endDate=1979-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Baltimore-Washington International Airport, MD, 1960-1979, units=standard"
+  },
+  "USW00093721_1980-1999_standard.csv": {
+   "bytes": 737829,
+   "retrieved": "2026-12-22",
+   "sha256": "d636059102677bf84a863aa7c5667db0b91673e1cebeb688671093127913a312",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093721&dataTypes=TMAX%2CTMIN&startDate=1980-01-01&endDate=1999-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Baltimore-Washington International Airport, MD, 1980-1999, units=standard"
+  },
+  "USW00093721_2000-2019_standard.csv": {
+   "bytes": 737853,
+   "retrieved": "2026-12-22",
+   "sha256": "5ef27278fee31be11e6e8872382a22c119e81585c44df8113cec0e88260709ea",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093721&dataTypes=TMAX%2CTMIN&startDate=2000-01-01&endDate=2019-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Baltimore-Washington International Airport, MD, 2000-2019, units=standard"
+  },
+  "USW00093721_2020-2025_metric.csv": {
+   "bytes": 229156,
+   "retrieved": "2026-12-22",
+   "sha256": "702dd042379c554679ab38a1aa2f1d69e89c9e52a7c7067709b9f344b1615b13",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093721&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=metric&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Baltimore-Washington International Airport, MD, 2020-2025, units=metric (unit check)"
+  },
+  "USW00093721_2020-2025_standard.csv": {
+   "bytes": 221475,
+   "retrieved": "2026-12-22",
+   "sha256": "e592f0b3f9632ecb28de076ca8cfa3d6c515c1062930dc197476b59d49707ec4",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093721&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Baltimore-Washington International Airport, MD, 2020-2025, units=standard"
+  },
+  "USW00093738_1960-1979_standard.csv": {
+   "bytes": 653781,
+   "retrieved": "2026-12-22",
+   "sha256": "8d0c3ec8c362ea7e94d5b26d0802e21d3413909ed5dab8fad601255a8c63f9c6",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093738&dataTypes=TMAX%2CTMIN&startDate=1960-01-01&endDate=1979-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Dulles International Airport, VA, 1960-1979, units=standard"
+  },
+  "USW00093738_1980-1999_standard.csv": {
+   "bytes": 715885,
+   "retrieved": "2026-12-22",
+   "sha256": "5cb6a488ee93f4dbe5ead232114e6d67fc3487cb74893617b76cd090577c8514",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093738&dataTypes=TMAX%2CTMIN&startDate=1980-01-01&endDate=1999-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Dulles International Airport, VA, 1980-1999, units=standard"
+  },
+  "USW00093738_2000-2019_standard.csv": {
+   "bytes": 715900,
+   "retrieved": "2026-12-22",
+   "sha256": "64ecd3b98fca9bad0622b60921e044576a49fe113eb633d8d1f18840b2de1157",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093738&dataTypes=TMAX%2CTMIN&startDate=2000-01-01&endDate=2019-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Dulles International Airport, VA, 2000-2019, units=standard"
+  },
+  "USW00093738_2020-2025_metric.csv": {
+   "bytes": 222605,
+   "retrieved": "2026-12-22",
+   "sha256": "5f5f8b5c94a8f0ecc33574ec6cf7989be77411eadf613a84d23e4166a1a754a6",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093738&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=metric&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Dulles International Airport, VA, 2020-2025, units=metric (unit check)"
+  },
+  "USW00093738_2020-2025_standard.csv": {
+   "bytes": 214887,
+   "retrieved": "2026-12-22",
+   "sha256": "8868540850eea8b11508d8ec3ca06ce1dc3560979f674cc633634fa9d87f7b88",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093738&dataTypes=TMAX%2CTMIN&startDate=2020-01-01&endDate=2025-12-31&format=csv&units=standard&includeAttributes=true&includeStationName=true",
+   "what": "NCEI daily summaries, Washington Dulles International Airport, VA, 2020-2025, units=standard"
+  },
+  "homr_USC00180700.json": {
+   "bytes": 42725,
+   "retrieved": "2026-12-22",
+   "sha256": "fee3d5b311e6e00eef7fe4d7b994251d78013175c1ece4d45ce4ee21f06ce596",
+   "url": "https://www.ncei.noaa.gov/access/homr/services/station/20009538?date=all&definitions=false&phrData=true",
+   "what": "NOAA HOMR station history, Beltsville, MD, all dates"
+  },
+  "homr_USW00013734.json": {
+   "bytes": 37070,
+   "retrieved": "2026-12-22",
+   "sha256": "4c79326841770fd25e2b3c7cd8b73de50b893517666039c24203e45741c45b95",
+   "url": "https://www.ncei.noaa.gov/access/homr/services/station/10013117?date=all&definitions=false&phrData=true",
+   "what": "NOAA HOMR station history, Martinsburg Eastern West Virginia Regional Airport, WV, all dates"
+  },
+  "homr_USW00013743.json": {
+   "bytes": 39587,
+   "retrieved": "2026-12-22",
+   "sha256": "ae42739060c155c4f319ccb94d5e8c45dc1ef47b53c1c8789208d7229e218afd",
+   "url": "https://www.ncei.noaa.gov/access/homr/services/station/20027254?date=all&definitions=false&phrData=true",
+   "what": "NOAA HOMR station history, Washington Reagan National Airport, VA, all dates"
+  },
+  "homr_USW00093721.json": {
+   "bytes": 39897,
+   "retrieved": "2026-12-22",
+   "sha256": "63873df824d6b8612bf8e6b104a1d4601a808e46587c1fa244cd4a8484d82a3b",
+   "url": "https://www.ncei.noaa.gov/access/homr/services/station/20009551?date=all&definitions=false&phrData=true",
+   "what": "NOAA HOMR station history, Baltimore-Washington International Airport, MD, all dates"
+  },
+  "homr_USW00093738.json": {
+   "bytes": 38672,
+   "retrieved": "2026-12-22",
+   "sha256": "5cbe56db6780e22436f6b7cbea54179be3a579257060a81d2b38ea5ca5ce1930",
+   "url": "https://www.ncei.noaa.gov/access/homr/services/station/20027277?date=all&definitions=false&phrData=true",
+   "what": "NOAA HOMR station history, Washington Dulles International Airport, VA, all dates"
+  },
+  "ncei_access_data_service_documentation.html": {
+   "bytes": 41250,
+   "retrieved": "2026-12-22",
+   "sha256": "d2478787e03ccd9193c23d7ee0f2def02bae0b905bbfc30f359502e1e8947059",
+   "url": "https://www.ncei.noaa.gov/support/access-data-service-api-user-documentation",
+   "what": "NCEI Access Data Service API documentation (units parameter)"
+  }
+ },
+ "retrieved": "2026-12-22",
+ "units_check": {
+  "USC00180700": {
+   "max_abs_diff_F": 0.08,
+   "values_compared": 4381
+  },
+  "USW00013734": {
+   "max_abs_diff_F": 0.26,
+   "values_compared": 4372
+  },
+  "USW00013743": {
+   "max_abs_diff_F": 0.26,
+   "values_compared": 4384
+  },
+  "USW00093721": {
+   "max_abs_diff_F": 0.26,
+   "values_compared": 4384
+  },
+  "USW00093738": {
+   "max_abs_diff_F": 0.26,
+   "values_compared": 4384
+  }
+ }
+}

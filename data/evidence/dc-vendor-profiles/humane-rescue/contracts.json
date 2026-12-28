@@ -1,0 +1,65 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "THE WASHINGTON HUMANE SOCIETY"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "THE WASHINGTON HUMANE SOCIETY",
+   "results": 2
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW102565",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW104822",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "CW102565",
+  "CW104822"
+ ],
+ "rows": [
+  {
+   "contract": "CW57576",
+   "title": "Comprehensive Animal and Disease Prevention Services",
+   "vendor": "THE WASHINGTON HUMANE SOCIETY",
+   "agencies": [
+    "Health (DOH)"
+   ],
+   "period": "Option 4",
+   "start": "2021-11-18",
+   "end": "2021-11-18",
+   "award": "2017-11-18",
+   "amount": 4564441.0,
+   "contract_type": "Labor Hour",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW104540",
+   "title": "Animal Shelter and Animal Control Services",
+   "vendor": "THE WASHINGTON HUMANE SOCIETY",
+   "agencies": [
+    "Health (DOH)"
+   ],
+   "period": "Base Period",
+   "start": "2023-03-25",
+   "end": "2023-09-30",
+   "award": "2023-03-25",
+   "amount": 3112724.0,
+   "contract_type": "Labor Hour",
+   "market_type": "Open",
+   "documents": [],
+   "found_by": "supplier name"
+  }
+ ]
+}
