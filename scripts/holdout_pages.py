@@ -169,7 +169,7 @@ def build():
 <h2>{title}</h2>
 {render()}
 <p>{plan} · {notes}</p>
-<section class="related"><h3>Related investigation</h3>{link(previous[0]+'.html',previous[1])}</section></main>
+<section class="related"><h3>Related investigation</h3>{link(previous[0]+'.html',previous[1])}</section><section class="related"><h3>Method tests</h3><a href="method-tests.html">See all method tests</a></section></main>
 <footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
 <script src="navigation.js?v=1"></script></body></html>
 '''

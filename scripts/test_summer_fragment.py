@@ -148,8 +148,9 @@ class Ledger(unittest.TestCase):
             self.assertEqual(path.read_text(),content)
             self.assertIn('navigation.js',content)
             self.assertIn('href="#main"',content)
-            self.assertIn(path.name,(pages.DOCS/'index.html').read_text())
-            self.assertIn(path.name,(pages.DOCS/'contributions.html').read_text())
+            listings = ('method-tests.html',) if 'method-tests.html' in content else ('index.html','contributions.html')
+            for name in listings:
+                self.assertIn(path.name,(pages.DOCS/name).read_text())
             self.assertNotIn('<img',content)
             self.assertNotIn('mailto:',content)
         self.assertIn('4 of 14',(pages.DOCS/'dc-voucher-pairs.html').read_text())

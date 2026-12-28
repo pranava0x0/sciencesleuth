@@ -31,10 +31,21 @@ class Directory(unittest.TestCase):
         linked = set(re.findall(r'href="([^"#?]+\.html)"', si.block()))
         self.assertEqual(linked, {p.name for p in si.pages()})
 
+    def test_method_tests_share_one_page_and_keep_their_addresses(self):
+        import method_tests_page as mt
+        page = (si.DOCS / 'method-tests.html').read_text()
+        self.assertEqual(mt.build(), page)
+        listed = re.findall(r'<h4><a href="([^"]+)">', page)
+        self.assertEqual(sorted(listed), sorted(si.METHOD_TESTS))
+        for name in listed:
+            self.assertIn('href="method-tests.html"', (si.DOCS / name).read_text())
+            self.assertNotIn(f'href="{name}"', si.block())
+        self.assertIn('href="method-tests.html"', si.block())
+
     def test_contributions_page_covers_every_page_once(self):
         text = (si.DOCS / 'contributions.html').read_text()
         listed = re.findall(r'<h3><a href="([^"]+)">', text)
-        self.assertEqual(sorted(listed), sorted(p.name for p in si.DOCS.glob('*.html') if p.name not in ('index.html', 'contributions.html')))
+        self.assertEqual(sorted(listed), sorted(p.name for p in si.DOCS.glob('*.html') if p.name not in {'index.html', 'contributions.html'} | si.METHOD_TESTS))
         self.assertIn(f'>{len(listed)} investigations<', text)
 
     def test_planet_search_summary_matches_recorded_coverage_and_outcome(self):

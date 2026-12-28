@@ -198,7 +198,7 @@ class TestArcs(unittest.TestCase):
                        'creativecommons.org/licenses/by/4.0','tidesandcurrents.noaa.gov/disclaimers'):
             for text in (report,page):
                 self.assertIn(source,text)
-        for name in ('tonga-arcs.html','contributions.html','data/contributions.json'):
+        for name in ('tonga-arcs.html','method-tests.html','data/contributions.json'):
             self.assertIn('All three timing rules ranked January 15 first',
                           (study.ROOT/'docs'/name).read_text())
 
