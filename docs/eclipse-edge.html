@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Could weather stations see the dimmer edge of the Sun? — Science Sleuth</title>
+<meta name="description" content="During the October 2023 eclipse, a dimmer solar edge reduced the average error at four weather stations by 24%. That advantage depended on how we estimated ordinary daylight.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="eclipse-edge.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case eclipse">
+<p class="category">Space · Solar eclipses</p>
+<h2>Could weather stations see the dimmer edge of the Sun?</h2>
+<p>During the October 14, 2023 eclipse, the Moon covered the Sun’s bright center and left a thin rim visible from parts of the American Southwest. Giving that rim less brightness <strong>cut the average error by 24%</strong> across four weather stations. The result depended on how we estimated ordinary daylight.</p>
+
+<figure id="instrument" hidden>
+<div class="controls">
+<label>Weather station<select id="station">
+<option value="UT_Torrey_7_E">Torrey, Utah</option><option value="CO_Cortez_8_SE">Cortez, Colorado</option><option value="NM_Socorro_20_N">Socorro, New Mexico</option><option value="NM_Las_Cruces_20_N">Las Cruces, New Mexico</option><option value="AZ_Yuma_27_ENE">Yuma, Arizona</option>
+</select></label>
+<label>Daylight estimate<select id="baseline"><option value="primary">Before and after</option><option value="first">Before only</option><option value="last">After only</option></select></label>
+<button type="button" id="peak">Most coverage</button>
+</div>
+<div class="screen">
+<div class="disk">
+<svg viewBox="-120 -120 240 240" role="img" aria-label="Illustration of the Moon crossing the Sun">
+<defs><radialGradient id="solar"><stop stop-color="#fff5c0"/><stop offset=".65" stop-color="#ffda78"/><stop offset=".92" stop-color="#ffb546"/><stop offset="1" stop-color="#e1842c"/></radialGradient>
+<clipPath id="sun"><circle r="98"/></clipPath></defs>
+<circle r="98" fill="url(#solar)"/><g clip-path="url(#sun)"><circle id="moon" fill="#10242a"/></g>
+</svg>
+<div id="values"></div>
+</div>
+<div id="curve"></div>
+</div>
+<div class="scrub"><label for="minute">Five minutes ending <output id="clock" for="minute"></output></label>
+<input id="minute" type="range" min="0" max="47" step="1" value="17"></div>
+<p id="reading" role="status" aria-atomic="true"></p>
+<figcaption>Light is a percentage of estimated daylight without the eclipse. The disk shows the midpoint of each five-minute reading. The colors are illustrative. The vertical line marks your selection. Eclipse Predictions by Fred Espenak, NASA's GSFC.</figcaption>
+</figure>
+
+<h3 data-short-title="The rim">Why does the edge matter?</h3>
+<p>The edge of the Sun looks dimmer because we see cooler layers there. Astronomers call this <a href="https://acp.copernicus.org/articles/19/4703/2019/">limb darkening</a>. When the Moon first covers that edge, less light disappears than the covered area suggests. When it covers the bright center, more light disappears.</p>
+<p>Take Torrey, Utah, in the five minutes ending at 16:30 Universal Time. The visible area averaged <strong>11.2%</strong> of the Sun. Accounting for the dimmer rim predicted <strong>7.8%</strong> of normal light. The weather station measured about <strong>5.5%</strong> of our daylight estimate. Even the closer model was too bright.</p>
+
+<h3 data-short-title="Four stations">Where did the models miss?</h3>
+<p>We compared errors during the parts of the eclipse when the Moon covered at least 10% of the Sun. These are average misses in percentage points of estimated daylight. Smaller is better.</p>
+<div class="misses">
+<div><span>Station</span><span>Uniform Sun</span><span>Dimmer rim</span></div>
+<div><span>Torrey</span><span>3.87</span><strong>2.09</strong></div>
+<div><span>Socorro</span><span>7.07</span><strong>6.22</strong></div>
+<div><span>Las Cruces</span><span>5.80</span><strong>4.61</strong></div>
+<div><span>Yuma</span><span>3.00</span><strong>2.01</strong></div>
+<div><span>Cortez</span><span>Missing</span><span>Missing</span></div>
+</div>
+<p>The dimmer rim won at all four stations with readings. Three also showed both expected effects. At Las Cruces, the shallow and deep obscuration groups both averaged less light than the uniform model predicted. Cortez lacked usable sunlight readings.</p>
+
+<h3 data-short-title="Daylight">What if our estimate of daylight was wrong?</h3>
+<p>Our main estimate used readings before and after the eclipse. It gave equal weight to each station. The average miss fell from 4.93 to 3.73 percentage points. Using only the earlier readings to estimate daylight cut the improvement to <strong>6%</strong>, and the uniform model won at Yuma.</p>
+<p>Using only later readings gave a 26% improvement, but just one station showed both expected effects. Neither alternative met all the rules. Even on the neighboring days without an eclipse, ordinary daylight estimates missed by 1.46 to 27.36 percentage points on average, depending on the station and day. That is larger than the main test’s 1.20-point gain. The instruments measured direct and scattered sunlight together. Clouds and changes in the atmosphere could easily affect a difference this small.</p>
+
+<details><summary>Methods and limits of the test</summary>
+<p>We chose five Southwestern stations before reading their measurements. Three were near the predicted ring-shaped eclipse and two were farther away. We used the U.S. Climate Reference Network’s five-minute averages on October 13–15, 2023. The eclipse day supplied 111 usable test intervals across four stations. The same stations and hours on the neighboring days favored no eclipse in all eight comparisons. We used the same clock-time solar height template on all three days.</p>
+<p>We used the published positions and sizes of the Sun and Moon to calculate their overlap every 30 seconds. The first model gave equal brightness to every part of the Sun. The second gave the outer edge 40% of the center’s brightness. Both started with the same total light. We estimated ordinary daylight from the Sun’s height and scaled it to station readings on either side of the eclipse.</p>
+<p>Our locally recorded plan required at least four usable stations, four wins, at least a 20% reduction in average error and both expected effects at three stations. The main comparison met those requirements. Leaving out Torrey reduced the gain to 19%. Every omission left too few stations for a verdict. These are correlated measurements of one known event. The check cannot determine the Sun’s exact brightness profile.</p>
+</details>
+<details><summary>Sources and replay files</summary>
+<p><a href="https://eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2023Oct14Abeselm.html">NASA eclipse calculations</a> and <a href="https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2023Oct14Apath.html">path table</a>. Eclipse Predictions by Fred Espenak, NASA's GSFC.</p>
+<p>Palecki and colleagues (2013), <a href="https://doi.org/10.7289/V5H13007">U.S. Climate Reference Network Products</a>, NOAA National Centers for Environmental Information. Five-minute solar radiation, October 13–15, 2023, accessed December 27, 2026. See <a href="https://doi.org/10.1175/BAMS-D-12-00170.1">Diamond and colleagues</a> for the network design and <a href="https://acp.copernicus.org/articles/19/4703/2019/">Bernhard and Petkov</a> for measurements during an earlier eclipse.</p>
+<p><a href="data/eclipse-edge.json">Derived light curves and scores</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/eclipse-edge-plan.md">Local plan</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/eclipse-edge.md">Calculations and sources</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/eclipse_edge.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script><script src="eclipse-edge.js"></script>
+</body></html>

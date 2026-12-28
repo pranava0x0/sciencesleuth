@@ -1,0 +1,1232 @@
+{
+  "pins": {
+    "etching-island-plan-2026-12-26.md": "a0aa1895ef22ae0d7f798cb7f9083ed4dc838b8df9a91cd982ba128782bea25e",
+    "robert-reference-masks.json": "2d6c4565aa1d84e52dca3c099a471951b2c9bd8f76c2a934de701b855bcdd5f6",
+    "robert-summer.json": "83370e9371e6d9230e028663d80f94386fca60b01e28e4b08011ff2af8b099c2",
+    "robert-classes.json": "96baf283b035735b1df060526ee449d76485eb28ac803ee3b0f839f547d1717f"
+  },
+  "credit": "Contains modified Copernicus Sentinel data (2025\u20132026). Reference groups derived from Gray et al. (2025), doi:10.7488/ds/7945, CC BY 4.0.",
+  "source": {
+    "year": 2026,
+    "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-59.8,-62.5,-59.3,-62.2&datetime=2026-01-01T00:00:00Z/2026-02-28T23:59:59Z&limit=100",
+    "matched": 67,
+    "sha256": "6a3e591c11e7e36441cf775a8a891e16de0fe8f2429dfeb72c28ad710968aa94",
+    "bytes": 1398913,
+    "continuation": {
+      "url": "https://earth-search.aws.element84.com/v1/search?datetime=2026-01-01T00%3A00%3A00Z%2F2026-02-28T23%3A59%3A59Z&collections=sentinel-2-l2a&bbox=-59.8%2C-62.5%2C-59.3%2C-62.2&limit=100&next=2026-01-04T13%3A09%3A47.277000Z%2CS2B_21EUM_20260104_0_L2A%2Csentinel-2-l2a",
+      "sha256": "38253cbcf3919fdd9f8530995d87b854fa2f1c4b26dd46da55142f41a0ba4355",
+      "bytes": 276,
+      "returned": 0
+    },
+    "scenes": [
+      {
+        "id": "S2B_21EUL_20260104_0_L2A",
+        "time": "2026-01-04T13:10:00.415000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260104_0_L2A/SCL.tif",
+          "header_sha256": "29bdf9dd9f078bcd22bb34d0bc0612d7b89a8dc5dde3218a1a588b235bb860f8",
+          "offset": 124218,
+          "bytes": 1994,
+          "block_sha256": "c4f59e3ed8c880dde2ed11dc9088fb4aab16be70b4b9145deb0428d30ef192e1"
+        },
+        "cells": 17,
+        "mask_sha256": "7182d67e3df74e0f6eb16c0d31206dd13e0764ed268653158fffdadad5377270",
+        "packed": "eNrt0sEJACAMA8D6cgXHcDRHdhSHECzFu38gkEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUM8o3n9d5nduvnkgAAD8o2cXmDYAAIB3Dvw3AoE=",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260107_0_L2A",
+        "time": "2026-01-07T13:19:56.835000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260107_0_L2A/SCL.tif",
+          "header_sha256": "7ca270a706bcf9cb175a7c9af5ea9c7dbc10f5c13082d6ab38eec94ff25329f3",
+          "offset": 855378,
+          "bytes": 9361,
+          "block_sha256": "63232b922834c73024f17e5a3f265188d93d4bbbbcc66218fbcfe5dadb76419e"
+        },
+        "cells": 1,
+        "mask_sha256": "41e04669609aa4076880ddf230900b62fd312bcf0a0183cce6df434734476777",
+        "packed": "eNrt0IEAAAAAAqDR9qca5EIoAQAAAAAAAAAAAAAAAO5VAQAAAAAAAAAAAAAAAAAAAAAAAAxm3QBB",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          77,
+          2658,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260110_0_L2A",
+        "time": "2026-01-10T13:29:53.765000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260110_0_L2A/SCL.tif",
+          "header_sha256": "3244cb7e7f59ec682460bfe1ef627c98c15927b0e7db7f02595905a6e1e72586",
+          "offset": 414796,
+          "bytes": 6842,
+          "block_sha256": "a8c3ff3613d12bd25858501a8e82b10b2aab406c0c686ce80d6037eb50b55098"
+        },
+        "cells": 62,
+        "mask_sha256": "de4adb485dd32b41a3ed51fb4cc805ffb4a5d650842c96fc5a5879943e0870d9",
+        "packed": "eNrt0sEJhEAQRcFBRC/LevUguiEYwWJIhmDoBvHBRqi6P6a7mdYAAAAAAAAAAAAAAAAAAAAAAAAAAADgHX5xf0b9Me7ZAFO4wFB6/i7s+7D/hP1c3C9h/w/7tbjf0v6qff9b/P/7BgAAAAAAAAAAPOIG9y8DCA==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260114_0_L2A",
+        "time": "2026-01-14T13:09:59.115000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260114_0_L2A/SCL.tif",
+          "header_sha256": "7ef38d32129595a70b647a9cf9c70ed49828553acc56f3342e071e6c19c3ff25",
+          "offset": 85714,
+          "bytes": 6625,
+          "block_sha256": "59d200931edf78b8f58d2218675e8db305eb9751e063589fe146ee5ecd7c7d47"
+        },
+        "cells": 2,
+        "mask_sha256": "1c97725075330c48bbd0f1a29b996cacde271803616a9c5b5388cd6029d631b9",
+        "packed": "eNrt0DEBAAAMAiAj2T+dMbYDIpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8EMVAAAAHBoMTQAx",
+        "classes": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2730,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260117_0_L2A",
+        "time": "2026-01-17T13:19:56.285000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260117_0_L2A/SCL.tif",
+          "header_sha256": "047fa9ff5ee4816207e49cd498300053856d612ae47aba7a05c69c36d9f543fb",
+          "offset": 361878,
+          "bytes": 12187,
+          "block_sha256": "05599dd748f2ed2b6bfe21af04299b5f35e23425010bc112b88db2ace4ceed5a"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          803,
+          1821,
+          111,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260120_0_L2A",
+        "time": "2026-01-20T13:29:53.069000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260120_0_L2A/SCL.tif",
+          "header_sha256": "86448821b29a52253986e976e142817dcaa83e40c6a28b4ec34d7cb3f74a77ae",
+          "offset": 462132,
+          "bytes": 1225,
+          "block_sha256": "2dd24382005c16d9b9fef28f094256a16a86a6c8d7b874dcca9f0c03636b737e"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260124_0_L2A",
+        "time": "2026-01-24T13:09:57.793000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260124_0_L2A/SCL.tif",
+          "header_sha256": "5bd07f513dc58a80ad7734952dfc2271b20a62b11b0f0f88b0bd1e1cc178e487",
+          "offset": 184647,
+          "bytes": 12722,
+          "block_sha256": "7c2c5312dee00f3b468241bdefb63eb013c1f9467424953e136697435d3c7058"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          196,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          191,
+          57,
+          2291,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260127_0_L2A",
+        "time": "2026-01-27T13:19:54.544000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260127_0_L2A/SCL.tif",
+          "header_sha256": "32e89474715dd0fe5355c6f763d475345850421ea85181bb69f45d43e46827f3",
+          "offset": 161949,
+          "bytes": 1179,
+          "block_sha256": "441590a25d054340fd68cec7aa98c4a3a9e785cca6e8602ba0294a7646ee338d"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260130_0_L2A",
+        "time": "2026-01-30T13:29:51.362000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/1/S2B_21EUL_20260130_0_L2A/SCL.tif",
+          "header_sha256": "26b1ea72bafd676f9898afccf8afc7918ceec65a54586624864ad7b5c504106a",
+          "offset": 530527,
+          "bytes": 17381,
+          "block_sha256": "673249498d7e936ceb14baf0e2e169d1202f414d136e6770758a65eb83713903"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          392,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2341,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260203_0_L2A",
+        "time": "2026-02-03T13:09:56.794000Z",
+        "baseline": "05.11",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260203_0_L2A/SCL.tif",
+          "header_sha256": "eb6debf400c05df26ee12b76aced80bc8e21d643f8d932239aec119ef892e44c",
+          "offset": 133013,
+          "bytes": 2783,
+          "block_sha256": "4c1364de25ab0f099f53b49f4c227d5d7be229f4a325c759ad7e7f26ee0ef4ea"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          424,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2310,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260206_0_L2A",
+        "time": "2026-02-06T13:19:53.893000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260206_0_L2A/SCL.tif",
+          "header_sha256": "e5ad7f5c51f1a09f34b0659e427d101d6cc173fba5229e4882337066779c0419",
+          "offset": 646015,
+          "bytes": 1662,
+          "block_sha256": "e956d7c93ba7efa8f1a22cd4096f95c6b50438b1db08e9a5023f3e4add9c1b98"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260209_0_L2A",
+        "time": "2026-02-09T13:29:50.597000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260209_0_L2A/SCL.tif",
+          "header_sha256": "763ebf00453a54f235d89e33733b7facea1d9baa632771d635d9e8641ad39012",
+          "offset": 76802,
+          "bytes": 1179,
+          "block_sha256": "1f9813db4c880e6424446795f1ef9a2804ec9e9a1bd43360d62685d2c7bcd618"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260213_0_L2A",
+        "time": "2026-02-13T13:09:56.332000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260213_0_L2A/SCL.tif",
+          "header_sha256": "931127ebd3b092a80fcf1a32b242782450d3750914dece4113b253925c3e1897",
+          "offset": 222444,
+          "bytes": 6270,
+          "block_sha256": "9e742355a2f8ee4feccebc042f4edfbd9322ef6b9ad64e3a75cb6538f6dd14cf"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          263,
+          2472,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260216_0_L2A",
+        "time": "2026-02-16T13:19:54.875000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260216_0_L2A/SCL.tif",
+          "header_sha256": "e783327f8541ee8475802ceedf4f16f84f6eddcdec6746e334b7dda2e59c6a09",
+          "offset": 673444,
+          "bytes": 7708,
+          "block_sha256": "dbdde41f685654e98879c92ac61901a05f7d82806ead7e519157277178888786"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          658,
+          2044,
+          33,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260219_0_L2A",
+        "time": "2026-02-19T13:29:53.066000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260219_0_L2A/SCL.tif",
+          "header_sha256": "ce34a92ed6d70bd514487f22896fa49a211aab406ac0aff235a3c0b7fddf9c23",
+          "offset": 427109,
+          "bytes": 5020,
+          "block_sha256": "74d5d3cd038f64babd91fadcffeacb62dfab67837237318f4287d13c9e8cbf09"
+        },
+        "cells": 10,
+        "mask_sha256": "6ef9e84a2832a449793ea098d229baed0c82a6ad832de9378ffb51329077fd81",
+        "packed": "eNrt0LEJADAIAEHBwrUyuqM5hKQQ7vpvPgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgBOeBZyWveurPQQAAADgswGTsAHL",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260223_0_L2A",
+        "time": "2026-02-23T13:09:59.465000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260223_0_L2A/SCL.tif",
+          "header_sha256": "ee115c0c08ab5b26da9dad0d2ce3513a02e35df2113bd50661a3b914446bba66",
+          "offset": 413001,
+          "bytes": 4634,
+          "block_sha256": "f0aa836d06bb44849c6d8d99d3589fb85bd3c38c5899f3d64b3c36553f2d1210"
+        },
+        "cells": 119,
+        "mask_sha256": "e4d2065e1e7e601dc66bcaa4390fed832b173dbcb7576015652584c46503084a",
+        "packed": "eNrt3EEKglAUhtGXBk0iHDYQaSFBLaUVtAVdWktxKe7Bn9JH58w/kcvlPXBgKcBeTEbwz45GAI5PHJ+/1xmB45O1GiMAAAAAAAAAAAAAAADYgUvl/RD2fdjfN+6vle/flOWHsG/D/lR53370iWYO9z/tw/cvT1cgAADwda+wf4f9GPaPsO8r79Mvb35vtalb/ISzBQAAAAAAAAAAAABiC2zaDms=",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "S2B_21EUL_20260226_0_L2A",
+        "time": "2026-02-26T13:19:57.349000Z",
+        "baseline": "05.12",
+        "block": {
+          "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/21/E/UL/2026/2/S2B_21EUL_20260226_0_L2A/SCL.tif",
+          "header_sha256": "56174930f0813004204626968520a105de99c92309585f59f44d9fdbd9798cdc",
+          "offset": 353133,
+          "bytes": 1179,
+          "block_sha256": "1f9813db4c880e6424446795f1ef9a2804ec9e9a1bd43360d62685d2c7bcd618"
+        },
+        "cells": 0,
+        "mask_sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ==",
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2735,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "results": {
+    "placements": [
+      {
+        "shift": [
+          0,
+          0
+        ],
+        "cells": 2735,
+        "dates": [
+          18,
+          17
+        ],
+        "repeated": [
+          713,
+          0
+        ],
+        "both": 0,
+        "three": 0,
+        "without": {
+          "2025-01-02": 0,
+          "2025-01-05": 0,
+          "2025-01-09": 0,
+          "2025-01-12": 0,
+          "2025-01-15": 0,
+          "2025-01-19": 0,
+          "2025-01-22": 0,
+          "2025-01-25": 0,
+          "2025-01-29": 0,
+          "2025-02-01": 0,
+          "2025-02-04": 0,
+          "2025-02-08": 0,
+          "2025-02-11": 0,
+          "2025-02-14": 0,
+          "2025-02-18": 0,
+          "2025-02-21": 0,
+          "2025-02-24": 0,
+          "2025-02-28": 0,
+          "2026-01-04": 0,
+          "2026-01-07": 0,
+          "2026-01-10": 0,
+          "2026-01-14": 0,
+          "2026-01-17": 0,
+          "2026-01-20": 0,
+          "2026-01-24": 0,
+          "2026-01-27": 0,
+          "2026-01-30": 0,
+          "2026-02-03": 0,
+          "2026-02-06": 0,
+          "2026-02-09": 0,
+          "2026-02-13": 0,
+          "2026-02-16": 0,
+          "2026-02-19": 0,
+          "2026-02-23": 0,
+          "2026-02-26": 0
+        },
+        "worst": 0,
+        "passed": false
+      },
+      {
+        "shift": [
+          20,
+          0
+        ],
+        "cells": 2793,
+        "dates": [
+          18,
+          17
+        ],
+        "repeated": [
+          704,
+          0
+        ],
+        "both": 0,
+        "three": 0,
+        "without": {
+          "2025-01-02": 0,
+          "2025-01-05": 0,
+          "2025-01-09": 0,
+          "2025-01-12": 0,
+          "2025-01-15": 0,
+          "2025-01-19": 0,
+          "2025-01-22": 0,
+          "2025-01-25": 0,
+          "2025-01-29": 0,
+          "2025-02-01": 0,
+          "2025-02-04": 0,
+          "2025-02-08": 0,
+          "2025-02-11": 0,
+          "2025-02-14": 0,
+          "2025-02-18": 0,
+          "2025-02-21": 0,
+          "2025-02-24": 0,
+          "2025-02-28": 0,
+          "2026-01-04": 0,
+          "2026-01-07": 0,
+          "2026-01-10": 0,
+          "2026-01-14": 0,
+          "2026-01-17": 0,
+          "2026-01-20": 0,
+          "2026-01-24": 0,
+          "2026-01-27": 0,
+          "2026-01-30": 0,
+          "2026-02-03": 0,
+          "2026-02-06": 0,
+          "2026-02-09": 0,
+          "2026-02-13": 0,
+          "2026-02-16": 0,
+          "2026-02-19": 0,
+          "2026-02-23": 0,
+          "2026-02-26": 0
+        },
+        "worst": 0,
+        "passed": false
+      },
+      {
+        "shift": [
+          -20,
+          0
+        ],
+        "cells": 2677,
+        "dates": [
+          18,
+          17
+        ],
+        "repeated": [
+          708,
+          0
+        ],
+        "both": 0,
+        "three": 0,
+        "without": {
+          "2025-01-02": 0,
+          "2025-01-05": 0,
+          "2025-01-09": 0,
+          "2025-01-12": 0,
+          "2025-01-15": 0,
+          "2025-01-19": 0,
+          "2025-01-22": 0,
+          "2025-01-25": 0,
+          "2025-01-29": 0,
+          "2025-02-01": 0,
+          "2025-02-04": 0,
+          "2025-02-08": 0,
+          "2025-02-11": 0,
+          "2025-02-14": 0,
+          "2025-02-18": 0,
+          "2025-02-21": 0,
+          "2025-02-24": 0,
+          "2025-02-28": 0,
+          "2026-01-04": 0,
+          "2026-01-07": 0,
+          "2026-01-10": 0,
+          "2026-01-14": 0,
+          "2026-01-17": 0,
+          "2026-01-20": 0,
+          "2026-01-24": 0,
+          "2026-01-27": 0,
+          "2026-01-30": 0,
+          "2026-02-03": 0,
+          "2026-02-06": 0,
+          "2026-02-09": 0,
+          "2026-02-13": 0,
+          "2026-02-16": 0,
+          "2026-02-19": 0,
+          "2026-02-23": 0,
+          "2026-02-26": 0
+        },
+        "worst": 0,
+        "passed": false
+      },
+      {
+        "shift": [
+          0,
+          20
+        ],
+        "cells": 2780,
+        "dates": [
+          18,
+          17
+        ],
+        "repeated": [
+          703,
+          0
+        ],
+        "both": 0,
+        "three": 0,
+        "without": {
+          "2025-01-02": 0,
+          "2025-01-05": 0,
+          "2025-01-09": 0,
+          "2025-01-12": 0,
+          "2025-01-15": 0,
+          "2025-01-19": 0,
+          "2025-01-22": 0,
+          "2025-01-25": 0,
+          "2025-01-29": 0,
+          "2025-02-01": 0,
+          "2025-02-04": 0,
+          "2025-02-08": 0,
+          "2025-02-11": 0,
+          "2025-02-14": 0,
+          "2025-02-18": 0,
+          "2025-02-21": 0,
+          "2025-02-24": 0,
+          "2025-02-28": 0,
+          "2026-01-04": 0,
+          "2026-01-07": 0,
+          "2026-01-10": 0,
+          "2026-01-14": 0,
+          "2026-01-17": 0,
+          "2026-01-20": 0,
+          "2026-01-24": 0,
+          "2026-01-27": 0,
+          "2026-01-30": 0,
+          "2026-02-03": 0,
+          "2026-02-06": 0,
+          "2026-02-09": 0,
+          "2026-02-13": 0,
+          "2026-02-16": 0,
+          "2026-02-19": 0,
+          "2026-02-23": 0,
+          "2026-02-26": 0
+        },
+        "worst": 0,
+        "passed": false
+      },
+      {
+        "shift": [
+          0,
+          -20
+        ],
+        "cells": 2691,
+        "dates": [
+          18,
+          17
+        ],
+        "repeated": [
+          713,
+          0
+        ],
+        "both": 0,
+        "three": 0,
+        "without": {
+          "2025-01-02": 0,
+          "2025-01-05": 0,
+          "2025-01-09": 0,
+          "2025-01-12": 0,
+          "2025-01-15": 0,
+          "2025-01-19": 0,
+          "2025-01-22": 0,
+          "2025-01-25": 0,
+          "2025-01-29": 0,
+          "2025-02-01": 0,
+          "2025-02-04": 0,
+          "2025-02-08": 0,
+          "2025-02-11": 0,
+          "2025-02-14": 0,
+          "2025-02-18": 0,
+          "2025-02-21": 0,
+          "2025-02-24": 0,
+          "2025-02-28": 0,
+          "2026-01-04": 0,
+          "2026-01-07": 0,
+          "2026-01-10": 0,
+          "2026-01-14": 0,
+          "2026-01-17": 0,
+          "2026-01-20": 0,
+          "2026-01-24": 0,
+          "2026-01-27": 0,
+          "2026-01-30": 0,
+          "2026-02-03": 0,
+          "2026-02-06": 0,
+          "2026-02-09": 0,
+          "2026-02-13": 0,
+          "2026-02-16": 0,
+          "2026-02-19": 0,
+          "2026-02-23": 0,
+          "2026-02-26": 0
+        },
+        "worst": 0,
+        "passed": false
+      }
+    ],
+    "neighborhood": {
+      "cells": 2735,
+      "dates": [
+        18,
+        17
+      ],
+      "repeated": [
+        266,
+        0
+      ],
+      "both": 0,
+      "three": 0,
+      "without": {
+        "2025-01-02": 0,
+        "2025-01-05": 0,
+        "2025-01-09": 0,
+        "2025-01-12": 0,
+        "2025-01-15": 0,
+        "2025-01-19": 0,
+        "2025-01-22": 0,
+        "2025-01-25": 0,
+        "2025-01-29": 0,
+        "2025-02-01": 0,
+        "2025-02-04": 0,
+        "2025-02-08": 0,
+        "2025-02-11": 0,
+        "2025-02-14": 0,
+        "2025-02-18": 0,
+        "2025-02-21": 0,
+        "2025-02-24": 0,
+        "2025-02-28": 0,
+        "2026-01-04": 0,
+        "2026-01-07": 0,
+        "2026-01-10": 0,
+        "2026-01-14": 0,
+        "2026-01-17": 0,
+        "2026-01-20": 0,
+        "2026-01-24": 0,
+        "2026-01-27": 0,
+        "2026-01-30": 0,
+        "2026-02-03": 0,
+        "2026-02-06": 0,
+        "2026-02-09": 0,
+        "2026-02-13": 0,
+        "2026-02-16": 0,
+        "2026-02-19": 0,
+        "2026-02-23": 0,
+        "2026-02-26": 0
+      },
+      "worst": 0,
+      "passed": false
+    },
+    "daily": {
+      "2025-01-02": 0,
+      "2025-01-05": 0,
+      "2025-01-09": 0,
+      "2025-01-12": 0,
+      "2025-01-15": 0,
+      "2025-01-19": 0,
+      "2025-01-22": 0,
+      "2025-01-25": 1529,
+      "2025-01-29": 56,
+      "2025-02-01": 0,
+      "2025-02-04": 854,
+      "2025-02-08": 0,
+      "2025-02-11": 0,
+      "2025-02-14": 0,
+      "2025-02-18": 0,
+      "2025-02-21": 0,
+      "2025-02-24": 0,
+      "2025-02-28": 0,
+      "2026-01-04": 0,
+      "2026-01-07": 0,
+      "2026-01-10": 0,
+      "2026-01-14": 0,
+      "2026-01-17": 0,
+      "2026-01-20": 0,
+      "2026-01-24": 0,
+      "2026-01-27": 0,
+      "2026-01-30": 0,
+      "2026-02-03": 0,
+      "2026-02-06": 0,
+      "2026-02-09": 0,
+      "2026-02-13": 0,
+      "2026-02-16": 0,
+      "2026-02-19": 0,
+      "2026-02-23": 0,
+      "2026-02-26": 0
+    },
+    "matched": {
+      "total": [
+        2107,
+        0,
+        628,
+        0
+      ],
+      "included": [
+        2050,
+        0,
+        607,
+        0
+      ],
+      "excluded": [
+        57,
+        0,
+        21,
+        0
+      ],
+      "blocks": 52,
+      "samples": [
+        [
+          7,
+          0,
+          6,
+          0
+        ],
+        [
+          3,
+          0,
+          4,
+          0
+        ],
+        [
+          4,
+          0,
+          13,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          12,
+          0,
+          7,
+          0
+        ],
+        [
+          5,
+          0,
+          10,
+          0
+        ],
+        [
+          51,
+          0,
+          16,
+          0
+        ],
+        [
+          9,
+          0,
+          6,
+          0
+        ],
+        [
+          74,
+          0,
+          7,
+          0
+        ],
+        [
+          12,
+          0,
+          16,
+          0
+        ],
+        [
+          32,
+          0,
+          19,
+          0
+        ],
+        [
+          13,
+          0,
+          5,
+          0
+        ],
+        [
+          6,
+          0,
+          4,
+          0
+        ],
+        [
+          19,
+          0,
+          2,
+          0
+        ],
+        [
+          82,
+          0,
+          14,
+          0
+        ],
+        [
+          8,
+          0,
+          8,
+          0
+        ],
+        [
+          28,
+          0,
+          11,
+          0
+        ],
+        [
+          89,
+          0,
+          9,
+          0
+        ],
+        [
+          60,
+          0,
+          14,
+          0
+        ],
+        [
+          30,
+          0,
+          14,
+          0
+        ],
+        [
+          17,
+          0,
+          9,
+          0
+        ],
+        [
+          7,
+          0,
+          3,
+          0
+        ],
+        [
+          55,
+          0,
+          13,
+          0
+        ],
+        [
+          39,
+          0,
+          18,
+          0
+        ],
+        [
+          23,
+          0,
+          17,
+          0
+        ],
+        [
+          47,
+          0,
+          17,
+          0
+        ],
+        [
+          45,
+          0,
+          22,
+          0
+        ],
+        [
+          66,
+          0,
+          11,
+          0
+        ],
+        [
+          45,
+          0,
+          15,
+          0
+        ],
+        [
+          13,
+          0,
+          4,
+          0
+        ],
+        [
+          47,
+          0,
+          17,
+          0
+        ],
+        [
+          15,
+          0,
+          17,
+          0
+        ],
+        [
+          88,
+          0,
+          10,
+          0
+        ],
+        [
+          74,
+          0,
+          7,
+          0
+        ],
+        [
+          51,
+          0,
+          17,
+          0
+        ],
+        [
+          33,
+          0,
+          21,
+          0
+        ],
+        [
+          55,
+          0,
+          9,
+          0
+        ],
+        [
+          49,
+          0,
+          14,
+          0
+        ],
+        [
+          47,
+          0,
+          25,
+          0
+        ],
+        [
+          24,
+          0,
+          27,
+          0
+        ],
+        [
+          35,
+          0,
+          20,
+          0
+        ],
+        [
+          51,
+          0,
+          28,
+          0
+        ],
+        [
+          83,
+          0,
+          10,
+          0
+        ],
+        [
+          25,
+          0,
+          3,
+          0
+        ],
+        [
+          40,
+          0,
+          17,
+          0
+        ],
+        [
+          72,
+          0,
+          10,
+          0
+        ],
+        [
+          75,
+          0,
+          14,
+          0
+        ],
+        [
+          76,
+          0,
+          7,
+          0
+        ],
+        [
+          93,
+          0,
+          6,
+          0
+        ],
+        [
+          79,
+          0,
+          6,
+          0
+        ],
+        [
+          12,
+          0,
+          3,
+          0
+        ],
+        [
+          17,
+          0,
+          3,
+          0
+        ]
+      ],
+      "directional": false,
+      "crude_pp": 0.0,
+      "equal_block_pp": 0.0,
+      "drop_range_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

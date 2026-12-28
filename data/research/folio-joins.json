@@ -1,0 +1,1160 @@
+{
+  "source": "The Bodleian First Folio: digital facsimile of the First Folio of Shakespeare’s plays, Bodleian Arch. G c.7.",
+  "url": "https://firstfolio.bodleian.ox.ac.uk/",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "accessed": "2026-12-27",
+  "plan_sha256": "8e7d46ee5efda98e58999ef3c98d866033844f618c3450a3932332bdeeecd477",
+  "adaptation": "Selected opening and catchword text, original readings, standardized spacing. Image IDs from page breaks. Page labels from the XML n attribute, not verified print readings.",
+  "plays": {
+    "tem": {
+      "title": "The Tempest",
+      "url": "https://firstfolio.bodleian.ox.ac.uk/download/xml/F-tem.xml",
+      "bytes": 339394,
+      "sha256": "c2e22ecdba28b60f256a9d8132e0dc2c54f6fcd91f25f021ffe43e544a2d5981",
+      "pages": [
+        {
+          "image": 20,
+          "xml_number": null,
+          "clues": [],
+          "start": ""
+        },
+        {
+          "image": 21,
+          "xml_number": "1",
+          "clues": [],
+          "start": "THE TEMPEST Actus primus, Scena prima. A tempestuous noise of Thunder and"
+        },
+        {
+          "image": 22,
+          "xml_number": "2",
+          "clues": [
+            "Good"
+          ],
+          "start": "(Who had no doubt some noble creature in her) Dash'd all to"
+        },
+        {
+          "image": 23,
+          "xml_number": "3",
+          "clues": [],
+          "start": "Good wombes haue borne bad sonnes. Pro. Now the Condition. s King"
+        },
+        {
+          "image": 24,
+          "xml_number": "4",
+          "clues": [
+            "Pro. Thou"
+          ],
+          "start": "(Which I dispers'd) they all haue met againe, And are vpon the"
+        },
+        {
+          "image": 25,
+          "xml_number": "5",
+          "clues": [
+            "Pro."
+          ],
+          "start": "Pro. Thou most lying slaue, Whom stripes may moue, not kindnes: I"
+        },
+        {
+          "image": 26,
+          "xml_number": "8",
+          "clues": [
+            "Gon."
+          ],
+          "start": "Pros. Speake not you for him: hee's a Traitor: come, Ile manacle"
+        },
+        {
+          "image": 27,
+          "xml_number": "7",
+          "clues": [
+            "Ant."
+          ],
+          "start": "Gon. Me thinkes our garments are now as fresh as when we"
+        },
+        {
+          "image": 28,
+          "xml_number": "8",
+          "clues": [
+            "If"
+          ],
+          "start": "Ant. We two my Lord, will guard your person, While you take"
+        },
+        {
+          "image": 29,
+          "xml_number": "9",
+          "clues": [
+            ""
+          ],
+          "start": "If of Life you keepe a care, Shake off slumber and beware."
+        },
+        {
+          "image": 30,
+          "xml_number": "10",
+          "clues": [
+            "He's"
+          ],
+          "start": "But hee is dround; and these are diuels; O de­ fend me."
+        },
+        {
+          "image": 31,
+          "xml_number": "11",
+          "clues": [
+            "Cal."
+          ],
+          "start": "He's safe for these three houres. Fer. O most deere Mistris The"
+        },
+        {
+          "image": 32,
+          "xml_number": "12",
+          "clues": [
+            "Scena"
+          ],
+          "start": "Trin. Lord, quoth he? that a Monster should be such a Naturall?"
+        },
+        {
+          "image": 33,
+          "xml_number": "13",
+          "clues": [
+            "Ant."
+          ],
+          "start": "Scena Tertia. Enter Alonso, Sebastian, Anthonio, Gonzallo, Adrian, Francisco, &c. Gon. By'r"
+        },
+        {
+          "image": 34,
+          "xml_number": "14",
+          "clues": [
+            "Iuno"
+          ],
+          "start": "Ant. Ile be thy Second. Exeunt. Gon. All three of them are"
+        },
+        {
+          "image": 35,
+          "xml_number": "15",
+          "clues": [
+            "Ste. Put"
+          ],
+          "start": "Iuno sings her blessings on you Earths increase, foyzon plentie, Barnes, and"
+        },
+        {
+          "image": 36,
+          "xml_number": "16",
+          "clues": [
+            "Didst"
+          ],
+          "start": "Ste. Put off that gowne (Trinculo) by this hand Ile haue that"
+        },
+        {
+          "image": 37,
+          "xml_number": "17",
+          "clues": [
+            "That"
+          ],
+          "start": "Did thou Alonso, vse me, and my daughter: Thy brother was a"
+        },
+        {
+          "image": 38,
+          "xml_number": "18",
+          "clues": [
+            "And"
+          ],
+          "start": "That has such people in't. Pro. 'Tis new to thee. Alo. What"
+        },
+        {
+          "image": 39,
+          "xml_number": "19",
+          "clues": [],
+          "start": "And seeke for grace: what a thrice double Asse Was I to"
+        }
+      ]
+    },
+    "mnd": {
+      "title": "A Midsummer Night’s Dream",
+      "url": "https://firstfolio.bodleian.ox.ac.uk/download/xml/F-mnd.xml",
+      "bytes": 327662,
+      "sha256": "5b6448be2a05c355a56d2db0a0219f386d17a5ee269c1b65a5d2377d1cf28e4d",
+      "pages": [
+        {
+          "image": 165,
+          "xml_number": "145",
+          "clues": [
+            "Her."
+          ],
+          "start": "A MIDSOMMER Nights Dreame. Actus primus. Enter Theseus, Hippolita, with others. Theseus."
+        },
+        {
+          "image": 166,
+          "xml_number": "146",
+          "clues": [
+            "O"
+          ],
+          "start": "Her. So will I grow, so liue, so die my Lord, Ere"
+        },
+        {
+          "image": 167,
+          "xml_number": "147",
+          "clues": [
+            "mus"
+          ],
+          "start": "O then, what graces in my Loue do dwell, That he hath"
+        },
+        {
+          "image": 168,
+          "xml_number": "148",
+          "clues": [
+            "The"
+          ],
+          "start": "mus is a sweet‑fac'd man, a proper man as one shall see"
+        },
+        {
+          "image": 169,
+          "xml_number": "149",
+          "clues": [
+            "For"
+          ],
+          "start": "The nine mens Morris is fild vp with mud, And the queint"
+        },
+        {
+          "image": 170,
+          "xml_number": "150",
+          "clues": [
+            "On"
+          ],
+          "start": "For you in my respect are nll the world. Then how can"
+        },
+        {
+          "image": 171,
+          "xml_number": "151",
+          "clues": [
+            "request"
+          ],
+          "start": "On the danke and durty ground. Pretty soule, she durst not lye"
+        },
+        {
+          "image": 172,
+          "xml_number": "152",
+          "clues": [
+            "Tita. Be"
+          ],
+          "start": "request you, or I would entreat you, not to feare, not to"
+        },
+        {
+          "image": 173,
+          "xml_number": "153",
+          "clues": [
+            "If"
+          ],
+          "start": "Tita. Be kinde and curteous to this Gentleman, Hop in his walkes,"
+        },
+        {
+          "image": 174,
+          "xml_number": "154",
+          "clues": [
+            "Two"
+          ],
+          "start": "If for his tender here I make some stay. Lie downe. Ob."
+        },
+        {
+          "image": 175,
+          "xml_number": "155",
+          "clues": [
+            "Let"
+          ],
+          "start": "Two louely berries molded on one stem, So with two seeming bodies,"
+        },
+        {
+          "image": 176,
+          "xml_number": "156",
+          "clues": [
+            "And"
+          ],
+          "start": "Let her alone, speake not of Helena, Take not her part. For"
+        },
+        {
+          "image": 177,
+          "xml_number": "157",
+          "clues": [
+            "With"
+          ],
+          "start": "And the Country Prouerb knowne, That euery man should take his owne,"
+        },
+        {
+          "image": 178,
+          "xml_number": "158",
+          "clues": [
+            "This. If"
+          ],
+          "start": "With these mortals on the ground. Exeunt. Winde Hornes. Enter Theseus, Egeus,"
+        },
+        {
+          "image": 179,
+          "xml_number": "159",
+          "clues": [],
+          "start": "This. If he come not, then the play is mar'd. It goes"
+        },
+        {
+          "image": 180,
+          "xml_number": "160",
+          "clues": [
+            "Pir. O"
+          ],
+          "start": "Phi. No my noble Lord, it is not for you. I haue"
+        },
+        {
+          "image": 181,
+          "xml_number": "163",
+          "clues": [
+            "And"
+          ],
+          "start": "Pir. O kisse me through the hole of this vile wall. This."
+        },
+        {
+          "image": 182,
+          "xml_number": "162",
+          "clues": [],
+          "start": "And farwell friends, thus Thisbie ends; Adieu, adieu, adieu. Duk. Moone‑shine &"
+        }
+      ]
+    },
+    "r2": {
+      "title": "Richard II",
+      "url": "https://firstfolio.bodleian.ox.ac.uk/download/xml/F-r2.xml",
+      "bytes": 395913,
+      "sha256": "38b96b9038a3ac57475500002867c02027e3613a49945c8bb51ce83ab07ee876",
+      "pages": [
+        {
+          "image": 347,
+          "xml_number": "23",
+          "clues": [
+            "In"
+          ],
+          "start": "The life and death of King Richard the Second. Actus Primus, Scæna"
+        },
+        {
+          "image": 348,
+          "xml_number": "24",
+          "clues": [
+            "But"
+          ],
+          "start": "In name of lendings for your Highnesse Soldiers, The which he hath"
+        },
+        {
+          "image": 349,
+          "xml_number": "25",
+          "clues": [
+            "Then"
+          ],
+          "start": "But since correction lyeth in those hands Which made the fault that"
+        },
+        {
+          "image": 350,
+          "xml_number": "26",
+          "clues": [
+            "Nor"
+          ],
+          "start": "Then let vs take a ceremonious leaue And louing farwell of our"
+        },
+        {
+          "image": 351,
+          "xml_number": "27",
+          "clues": [
+            "A"
+          ],
+          "start": "Nor euer write, regreete, or reconcile This lowring tempest of your home‑bred"
+        },
+        {
+          "image": 352,
+          "xml_number": "28",
+          "clues": [
+            "I"
+          ],
+          "start": "A brace of Dray‑men bid God speed him well, And had the"
+        },
+        {
+          "image": 353,
+          "xml_number": "29",
+          "clues": [
+            "What"
+          ],
+          "start": "I mocke my name (great King) to flatter thee. Ric. Should dying"
+        },
+        {
+          "image": 354,
+          "xml_number": "30",
+          "clues": [
+            "Queene."
+          ],
+          "start": "What will ensue heereof, there's none can tell. But by bad cou"
+        },
+        {
+          "image": 355,
+          "xml_number": "31",
+          "clues": [
+            "Mak in"
+          ],
+          "start": "Qu. 'Tis nothing lesse: conceit is still deriu'd From some fore‑father greefe,"
+        },
+        {
+          "image": 356,
+          "xml_number": "32",
+          "clues": [
+            "What"
+          ],
+          "start": "Making the hard way sweet and delectable: But I bethinke me, what"
+        },
+        {
+          "image": 357,
+          "xml_number": "33",
+          "clues": [
+            "Scœna"
+          ],
+          "start": "What would you haue me doe? I am a Subiect, And challenge"
+        },
+        {
+          "image": 358,
+          "xml_number": "34",
+          "clues": [
+            "That"
+          ],
+          "start": "Scena Secunda. Drums: Flourish, and Colours. Enter Richard, Aumerle, Carlile, and Souldiers."
+        },
+        {
+          "image": 359,
+          "xml_number": "35",
+          "clues": [
+            "Bull. Roy­"
+          ],
+          "start": "That they haue let the dangerous Enemie Measure our Confines with such"
+        },
+        {
+          "image": 360,
+          "xml_number": "36",
+          "clues": [
+            "My"
+          ],
+          "start": "Bull. Royally? Why, it containes no King? Per. Yes (my good Lord)"
+        },
+        {
+          "image": 361,
+          "xml_number": "37",
+          "clues": [
+            "Ser. What."
+          ],
+          "start": "My Subiects, for a payre of carued Saints, And my large Kingdome,"
+        },
+        {
+          "image": 362,
+          "xml_number": "38",
+          "clues": [
+            "Fitz."
+          ],
+          "start": "Ser. What are they dead? Gard. They are, And Bullingbrooke hath seiz'd"
+        },
+        {
+          "image": 363,
+          "xml_number": "39",
+          "clues": [
+            "Rich. I,"
+          ],
+          "start": "Fitzw. How fondly do'st thou spurre a forward Horse? If I dare"
+        },
+        {
+          "image": 364,
+          "xml_number": "40",
+          "clues": [
+            "What"
+          ],
+          "start": "Rich. I, no; no, I: for I must nothing bee: Therefore no,"
+        },
+        {
+          "image": 365,
+          "xml_number": "41",
+          "clues": [
+            "Yorke. Then"
+          ],
+          "start": "What euer I shall happen to deuise. I see your Browes are"
+        },
+        {
+          "image": 366,
+          "xml_number": "42",
+          "clues": [
+            "For"
+          ],
+          "start": "Yorke. Then, as I said, the Duke, great Bullingbrooke, Mounted vpon a"
+        },
+        {
+          "image": 367,
+          "xml_number": "43",
+          "clues": [
+            "Bul."
+          ],
+          "start": "For there (they say) he dayly doth frequent, With vnrestrained loose Companions,"
+        },
+        {
+          "image": 368,
+          "xml_number": "44",
+          "clues": [
+            "And"
+          ],
+          "start": "Bul. I pardon him, as heauen shall pardon mee. Dut. O happy"
+        },
+        {
+          "image": 369,
+          "xml_number": "45",
+          "clues": [],
+          "start": "And yet I beare a burthen like an Asse, Spur‑gall'd, and tyrd"
+        }
+      ]
+    },
+    "h5": {
+      "title": "Henry V",
+      "url": "https://firstfolio.bodleian.ox.ac.uk/download/xml/F-h5.xml",
+      "bytes": 491516,
+      "sha256": "57d64d7e4633c9fcc8e12986f6a177bd56bce3abdc7e725152a74accaf78ba33",
+      "pages": [
+        {
+          "image": 425,
+          "xml_number": "69",
+          "clues": [
+            "Turn"
+          ],
+          "start": "The Life of Henry the Fift. Enter Prologue. O For a Muse"
+        },
+        {
+          "image": 426,
+          "xml_number": "70",
+          "clues": [
+            "Of"
+          ],
+          "start": "Turne him to any Cause of Pollicy, The Gordian Knot of it"
+        },
+        {
+          "image": 427,
+          "xml_number": "71",
+          "clues": [
+            "The"
+          ],
+          "start": "Of Charles the Duke of Loraine, sole Heire male Of the true"
+        },
+        {
+          "image": 428,
+          "xml_number": "72",
+          "clues": [
+            "What"
+          ],
+          "start": "The sad-ey'd Iustice with his surly humme, Deliuering ore to Executors pale"
+        },
+        {
+          "image": 429,
+          "xml_number": "73",
+          "clues": [
+            "Nym."
+          ],
+          "start": "What mightst thou do, that honour would thee do, Were all thy"
+        },
+        {
+          "image": 430,
+          "xml_number": "74",
+          "clues": [
+            "And"
+          ],
+          "start": "Nym. I shall haue my Noble? Pist. In cash, most iustly payd."
+        },
+        {
+          "image": 431,
+          "xml_number": "75",
+          "clues": [
+            "leeches"
+          ],
+          "start": "And other diuels that suggest by treasons Do botch and bungle vp"
+        },
+        {
+          "image": 432,
+          "xml_number": "76",
+          "clues": [
+            "King. For"
+          ],
+          "start": "leeches my Boyes, to sucke, to sucke, the very blood to sucke."
+        },
+        {
+          "image": 433,
+          "xml_number": "77",
+          "clues": [
+            "Pist. And"
+          ],
+          "start": "King. For vs, we will consider of this further: To morrow shall"
+        },
+        {
+          "image": 434,
+          "xml_number": "78",
+          "clues": [
+            "There-"
+          ],
+          "start": "Pist. And I: If wishes would preuayle with me, my purpose should"
+        },
+        {
+          "image": 435,
+          "xml_number": "79",
+          "clues": [
+            "To"
+          ],
+          "start": "Therefore to our best mercy giue your selues, Or like to men"
+        },
+        {
+          "image": 436,
+          "xml_number": "80",
+          "clues": [
+            "vp"
+          ],
+          "start": "To buy a slobbry and a durtie Farme In that nooke-shotten Ile"
+        },
+        {
+          "image": 437,
+          "xml_number": "81",
+          "clues": [
+            "Const. In-"
+          ],
+          "start": "vp with new-tuned Oathes: and what a Beard of the Ge- neralls"
+        },
+        {
+          "image": 438,
+          "xml_number": "82",
+          "clues": [
+            "Orleance. I,"
+          ],
+          "start": "Const. Indeed my Lord, it is a most absolute and ex- cellent"
+        },
+        {
+          "image": 439,
+          "xml_number": "83",
+          "clues": [
+            "Pist. Art"
+          ],
+          "start": "Orleance. I, but these English are shrowdly out of Beefe. Const. Then"
+        },
+        {
+          "image": 440,
+          "xml_number": "84",
+          "clues": [
+            "Will. 'Tis"
+          ],
+          "start": "Pist. Art thou his friend? King. And his Kinsman too. Pist. The"
+        },
+        {
+          "image": 441,
+          "xml_number": "85",
+          "clues": [
+            "Enter"
+          ],
+          "start": "Will. 'Tis certaine, euery man that dyes ill, the ill vpon his"
+        },
+        {
+          "image": 442,
+          "xml_number": "86",
+          "clues": [
+            "Harry"
+          ],
+          "start": "Enter the Dolphin, Orleance, Ramburs, and Beaumont. Orleance. The Sunne doth gild"
+        },
+        {
+          "image": 443,
+          "xml_number": "87",
+          "clues": [
+            "Boy. He"
+          ],
+          "start": "Harry the King, Bedford and Exeter, Warwick and Talbot, Salisbury and Gloucester,"
+        },
+        {
+          "image": 444,
+          "xml_number": "88",
+          "clues": [
+            "porne."
+          ],
+          "start": "Boy. He prayes you to saue his life, he is a Gentleman"
+        },
+        {
+          "image": 445,
+          "xml_number": "89",
+          "clues": [
+            "Wil."
+          ],
+          "start": "porne: I tell you Captaine, if you looke in the Maps of"
+        },
+        {
+          "image": 446,
+          "xml_number": "90",
+          "clues": [
+            "And"
+          ],
+          "start": "Will. Vnder Captaine Gower, my Liege. Flu. Gower is a good Captaine,"
+        },
+        {
+          "image": 447,
+          "xml_number": "91",
+          "clues": [
+            "you"
+          ],
+          "start": "And Gentlemen of bloud and qualitie. The Names of those their Nobles"
+        },
+        {
+          "image": 448,
+          "xml_number": "92",
+          "clues": [
+            "France. I"
+          ],
+          "start": "you to day a squire of low degree. I pray you fall"
+        },
+        {
+          "image": 449,
+          "xml_number": "93",
+          "clues": [
+            "that"
+          ],
+          "start": "France. I haue but with a curselarie eye O're-glanc't the Articles: Pleaseth"
+        },
+        {
+          "image": 450,
+          "xml_number": "94",
+          "clues": [
+            "Exet. Onely"
+          ],
+          "start": "that shall goe to Constantinople, and take the Turke by the Beard."
+        },
+        {
+          "image": 451,
+          "xml_number": "95",
+          "clues": [
+            "The"
+          ],
+          "start": "Exet. Onely he hath not yet subscribed this: Where your Maiestie demands,"
+        }
+      ]
+    },
+    "mac": {
+      "title": "Macbeth",
+      "url": "https://firstfolio.bodleian.ox.ac.uk/download/xml/F-mac.xml",
+      "bytes": 374069,
+      "sha256": "f1aedf65229025871c012c22a5155316fa4ba693473ff908e54eb93983d3be9b",
+      "pages": [
+        {
+          "image": 741,
+          "xml_number": "131",
+          "clues": [
+            "King."
+          ],
+          "start": "THE TRAGEDIE OF MACBETH. Actus Primus. Scœna Prima. Thunder and Lightning. Enter"
+        },
+        {
+          "image": 742,
+          "xml_number": "132",
+          "clues": [
+            "In"
+          ],
+          "start": "King. No more that Thane of Cawdor shall deceiue Our Bosome interest:"
+        },
+        {
+          "image": 743,
+          "xml_number": "133",
+          "clues": [
+            "For"
+          ],
+          "start": "In which addition, haile most worthy Thane, For it is thine. Banq."
+        },
+        {
+          "image": 744,
+          "xml_number": "134",
+          "clues": [
+            "King. Where's"
+          ],
+          "start": "For in my way it lyes. Starres hide your fires, Let not"
+        },
+        {
+          "image": 745,
+          "xml_number": "135",
+          "clues": [
+            "A"
+          ],
+          "start": "King. Where's the Thane of Cawdor? We courst him at the heeles,"
+        },
+        {
+          "image": 746,
+          "xml_number": "136",
+          "clues": [
+            "And"
+          ],
+          "start": "A heauie Summons lyes like Lead vpon me, And yet I would"
+        },
+        {
+          "image": 747,
+          "xml_number": "137",
+          "clues": [
+            "See,"
+          ],
+          "start": "And wash this filthie Witnesse from your Hand. Why did you bring"
+        },
+        {
+          "image": 748,
+          "xml_number": "138",
+          "clues": [
+            "To"
+          ],
+          "start": "See, and then speake your selues: awake, awake, Exeunt Macbeth and Lenox."
+        },
+        {
+          "image": 749,
+          "xml_number": "139",
+          "clues": [
+            "Know,"
+          ],
+          "start": "To th'amazement of mine eyes that look'd vpon't. Enter Macduffe. Heere comes"
+        },
+        {
+          "image": 750,
+          "xml_number": "140",
+          "clues": [
+            "Lady. But"
+          ],
+          "start": "Know, that it was he, in the times past, Which held you"
+        },
+        {
+          "image": 751,
+          "xml_number": "141",
+          "clues": [
+            "Mcab."
+          ],
+          "start": "Lady. But in them, Natures Coppie's not eterne. Macb. There's comfort yet,"
+        },
+        {
+          "image": 752,
+          "xml_number": "142",
+          "clues": [
+            "And"
+          ],
+          "start": "Macb. The Table's full. Lenox. Heere is a place reseru'd Sir. Macb."
+        },
+        {
+          "image": 753,
+          "xml_number": "143",
+          "clues": [
+            "Nose"
+          ],
+          "start": "And I the Mistris of your Charmes, The close contriuer of all"
+        },
+        {
+          "image": 754,
+          "xml_number": "144",
+          "clues": [
+            "Macb."
+          ],
+          "start": "Nose of Turke, and Tartars lips: Finger of Birth‑strangled Babe, Ditch‑deliuer'd by"
+        },
+        {
+          "image": 755,
+          "xml_number": "145",
+          "clues": [
+            "Scena"
+          ],
+          "start": "Macb. Saw you the Weyard Sisters? Lenox. No my Lord. Macb. Came"
+        },
+        {
+          "image": 756,
+          "xml_number": "146",
+          "clues": [
+            "These"
+          ],
+          "start": "Sc na Tertia. Enter Malcolme and Macduffe. Mal. Let vs seeke out"
+        },
+        {
+          "image": 757,
+          "xml_number": "147",
+          "clues": [
+            "But"
+          ],
+          "start": "These Euils thou repeat'st vpon thy selfe, Hath banish'd me from Scotland."
+        },
+        {
+          "image": 758,
+          "xml_number": "148",
+          "clues": [
+            "He"
+          ],
+          "start": "But I must also feele it as a man; I cannot but"
+        },
+        {
+          "image": 759,
+          "xml_number": "149",
+          "clues": [
+            "Industrious"
+          ],
+          "start": "He cannot buckle his distemper'd cause Within the belt of Rule. Ang."
+        },
+        {
+          "image": 760,
+          "xml_number": "150",
+          "clues": [
+            "Seemes"
+          ],
+          "start": "Industrious Souldiership. Sey. The time approaches, That will with due decision make"
+        },
+        {
+          "image": 761,
+          "xml_number": "151",
+          "clues": [],
+          "start": "Seemes bruited. Let me finde him Fortune, And more I begge not."
+        }
+      ]
+    },
+    "ham": {
+      "title": "Hamlet",
+      "url": "https://firstfolio.bodleian.ox.ac.uk/download/xml/F-ham.xml",
+      "bytes": 581232,
+      "sha256": "5492ededf2dc1de795f066944d813713ba0a49965a2f12ebe17e88ce5543f54a",
+      "pages": [
+        {
+          "image": 762,
+          "xml_number": "152",
+          "clues": [
+            "At"
+          ],
+          "start": "THE TRAGEDIE OF HAMLET, Prince of Denmarke. Actus Primus. Scœna Prima. Enter"
+        },
+        {
+          "image": 763,
+          "xml_number": "153",
+          "clues": [
+            "You"
+          ],
+          "start": "At least the whisper goes so: Our last King, Whose Image euen"
+        },
+        {
+          "image": 764,
+          "xml_number": "154",
+          "clues": [
+            "Mar­"
+          ],
+          "start": "You told vs of some suite. What is't Laertes? You cannot speake"
+        },
+        {
+          "image": 765,
+          "xml_number": "155",
+          "clues": [
+            "His"
+          ],
+          "start": "Marcellus. Mar. My good Lord. Ham. I am very glad to see"
+        },
+        {
+          "image": 766,
+          "xml_number": "156",
+          "clues": [
+            "What"
+          ],
+          "start": "His greatnesse weigh'd, his will is not his owne; For hee himselfe"
+        },
+        {
+          "image": 767,
+          "xml_number": "257",
+          "clues": [
+            "But"
+          ],
+          "start": "What does this meane my Lord? Ham. The King doth Wake to"
+        },
+        {
+          "image": 768,
+          "xml_number": "258",
+          "clues": [
+            "That"
+          ],
+          "start": "But soft, me thinkes I sent the Mornings Ayre; Briefe let me"
+        },
+        {
+          "image": 769,
+          "xml_number": "259",
+          "clues": [
+            "And"
+          ],
+          "start": "That you know ought of me; this not to doe: So grace"
+        },
+        {
+          "image": 770,
+          "xml_number": "260",
+          "clues": [
+            "Mad"
+          ],
+          "start": "And leads the will to desperate Vndertakings, As oft as any passion"
+        },
+        {
+          "image": 771,
+          "xml_number": "261",
+          "clues": [
+            "Ham"
+          ],
+          "start": "Mad let vs grant him then: and now remaines That we finde"
+        },
+        {
+          "image": 772,
+          "xml_number": "262",
+          "clues": [
+            "fashi­"
+          ],
+          "start": "Ham. You cannot Sir take from me any thing, that I will"
+        },
+        {
+          "image": 773,
+          "xml_number": "263",
+          "clues": [
+            "So"
+          ],
+          "start": "fashion, and so be‑ratled the common Stages (so they call them) that"
+        },
+        {
+          "image": 774,
+          "xml_number": "264",
+          "clues": [
+            "With"
+          ],
+          "start": "So as a painted Tyrant Pyrrhus stood, And like a Newtrall to"
+        },
+        {
+          "image": 775,
+          "xml_number": "265",
+          "clues": [
+            "Fel­"
+          ],
+          "start": "With turbulent and dangerous Lunacy. Rosin. He does confesse he feeles himselfe"
+        },
+        {
+          "image": 776,
+          "xml_number": "266",
+          "clues": [
+            "To"
+          ],
+          "start": "Fellows as I do crawling between heaven and Earth. We are arrant"
+        },
+        {
+          "image": 777,
+          "xml_number": "267",
+          "clues": [
+            "In"
+          ],
+          "start": "To feed & cloath thee. Why shold the poor be flatter'd? No,"
+        },
+        {
+          "image": 778,
+          "xml_number": "268",
+          "clues": [
+            "Ham."
+          ],
+          "start": "In neither ought, or in extremity: Now what my loue is, proofe"
+        },
+        {
+          "image": 779,
+          "xml_number": "269",
+          "clues": [
+            "Which"
+          ],
+          "start": "Ham. Sir a whole History. Guild. The King, sir. Ham. I sir,"
+        },
+        {
+          "image": 780,
+          "xml_number": "270",
+          "clues": [
+            "As"
+          ],
+          "start": "Which now goes too free‑footed. Both. We will haste vs. Exeunt Gent."
+        },
+        {
+          "image": 781,
+          "xml_number": "271",
+          "clues": [
+            "Or"
+          ],
+          "start": "As from the body of Contraction pluckes The very soule, and sweete"
+        },
+        {
+          "image": 782,
+          "xml_number": "272",
+          "clues": [
+            "Ham."
+          ],
+          "start": "Or padling in your necke with his damn'd Fingers, Make you to"
+        },
+        {
+          "image": 783,
+          "xml_number": "273",
+          "clues": [
+            "Without"
+          ],
+          "start": "Ham. Nothing but to shew you how a King may go a"
+        },
+        {
+          "image": 784,
+          "xml_number": "274",
+          "clues": [
+            "Make"
+          ],
+          "start": "Without the which we are Pictures, or meere Beasts. Last, and as"
+        },
+        {
+          "image": 785,
+          "xml_number": "275",
+          "clues": [
+            "Had"
+          ],
+          "start": "Make choice of whom your wisest Friends you will, And they shall"
+        },
+        {
+          "image": 786,
+          "xml_number": "276",
+          "clues": [
+            "Other."
+          ],
+          "start": "Had witchcraft in't; he grew into his Seat, And to such wondrous"
+        },
+        {
+          "image": 787,
+          "xml_number": "277",
+          "clues": [
+            "Ham."
+          ],
+          "start": "Other. Will you ha the truth on't: if this had not beene"
+        },
+        {
+          "image": 788,
+          "xml_number": "278",
+          "clues": [
+            "Ile"
+          ],
+          "start": "Ham. Why? Clo. 'Twill not beseene in him, there the men are"
+        },
+        {
+          "image": 789,
+          "xml_number": "259",
+          "clues": [
+            "Osricke."
+          ],
+          "start": "Ile doo't. Dost thou come heere to whine; To outface me with"
+        },
+        {
+          "image": 790,
+          "xml_number": "280",
+          "clues": [
+            "Giue"
+          ],
+          "start": "Osr. Exceedingly, my Lord, it is very soutry, as 'twere I cannot"
+        },
+        {
+          "image": 791,
+          "xml_number": "281",
+          "clues": [
+            "That"
+          ],
+          "start": "Giue me the Cups, And let the Kettle to the Trumpets speake,"
+        },
+        {
+          "image": 792,
+          "xml_number": "280",
+          "clues": [],
+          "start": "That Rosincrance and Guildensterne are dead: Where should we haue our thankes?"
+        }
+      ]
+    }
+  }
+}

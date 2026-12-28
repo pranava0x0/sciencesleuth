@@ -1,0 +1,842 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side grouped response (one row per PO number and contract field, max POTOTAL, earliest ORDEREDDATE) read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "abc_pass_dcps",
+ "rows": [
+  {
+   "po": "PO662672",
+   "contract": "C16077",
+   "amount": 4973.62,
+   "ordered_ms": 1649950640000
+  },
+  {
+   "po": "PO663346",
+   "contract": "C16077",
+   "amount": 4472.42,
+   "ordered_ms": 1651498228000
+  },
+  {
+   "po": "PO663530",
+   "contract": "C16077",
+   "amount": 6986.68,
+   "ordered_ms": 1651752089000
+  },
+  {
+   "po": "PO663531",
+   "contract": "C16077",
+   "amount": 4945.14,
+   "ordered_ms": 1651752091000
+  },
+  {
+   "po": "PO665480",
+   "contract": "C16077",
+   "amount": 2322.0,
+   "ordered_ms": 1654776058000
+  },
+  {
+   "po": "PO666467",
+   "contract": "C16077",
+   "amount": 1257.2,
+   "ordered_ms": 1656105276000
+  },
+  {
+   "po": "PO666610",
+   "contract": "C16077",
+   "amount": 4997.41,
+   "ordered_ms": 1656502305000
+  },
+  {
+   "po": "PO667854",
+   "contract": "C16077",
+   "amount": 500.0,
+   "ordered_ms": 1658942301000
+  },
+  {
+   "po": "PO668113",
+   "contract": "C16077",
+   "amount": 8883.88,
+   "ordered_ms": 1659361963000
+  },
+  {
+   "po": "PO668539",
+   "contract": "C16077",
+   "amount": 6485.88,
+   "ordered_ms": 1659699992000
+  },
+  {
+   "po": "PO669059",
+   "contract": "C16077",
+   "amount": 7265.6,
+   "ordered_ms": 1660585635000
+  },
+  {
+   "po": "PO669235",
+   "contract": "C16077",
+   "amount": 9916.5,
+   "ordered_ms": 1660763365000
+  },
+  {
+   "po": "PO669236",
+   "contract": "C16077",
+   "amount": 7428.4,
+   "ordered_ms": 1660764261000
+  },
+  {
+   "po": "PO669238",
+   "contract": "C16077",
+   "amount": 2871.96,
+   "ordered_ms": 1660764528000
+  },
+  {
+   "po": "PO669281",
+   "contract": "C16077",
+   "amount": 2741.6,
+   "ordered_ms": 1660765554000
+  },
+  {
+   "po": "PO669282",
+   "contract": "C16077",
+   "amount": 17342.52,
+   "ordered_ms": 1660765575000
+  },
+  {
+   "po": "PO669941",
+   "contract": "C16077",
+   "amount": 4827.0,
+   "ordered_ms": 1661561727000
+  },
+  {
+   "po": "PO669913",
+   "contract": "C15346-V6",
+   "amount": 6103.5,
+   "ordered_ms": 1661561952000
+  },
+  {
+   "po": "PO670214",
+   "contract": "C16077",
+   "amount": 12761.8,
+   "ordered_ms": 1661813872000
+  },
+  {
+   "po": "PO670321",
+   "contract": "C16077",
+   "amount": 5398.6,
+   "ordered_ms": 1661898499000
+  },
+  {
+   "po": "PO670546",
+   "contract": "C16077",
+   "amount": 18438.16,
+   "ordered_ms": 1662072475000
+  },
+  {
+   "po": "PO671121",
+   "contract": "C16077",
+   "amount": 6103.5,
+   "ordered_ms": 1662983504000
+  },
+  {
+   "po": "PO671143",
+   "contract": "n/a",
+   "amount": 14223.84,
+   "ordered_ms": 1662999749000
+  },
+  {
+   "po": "PO671461",
+   "contract": "C16077",
+   "amount": 1840.9,
+   "ordered_ms": 1663199110000
+  },
+  {
+   "po": "PO671537",
+   "contract": "C16077",
+   "amount": 2853.64,
+   "ordered_ms": 1663279173000
+  },
+  {
+   "po": "PO671685",
+   "contract": "C16077",
+   "amount": 4100.0,
+   "ordered_ms": 1663351384000
+  },
+  {
+   "po": "PO671990",
+   "contract": "C16077",
+   "amount": 9119.08,
+   "ordered_ms": 1663801058000
+  },
+  {
+   "po": "PO674927",
+   "contract": "C16077",
+   "amount": 1896.08,
+   "ordered_ms": 1666200055000
+  },
+  {
+   "po": "PO675166",
+   "contract": "C16077",
+   "amount": 3582.52,
+   "ordered_ms": 1666378468000
+  },
+  {
+   "po": "PO675605",
+   "contract": "C16077",
+   "amount": 1994.46,
+   "ordered_ms": 1666879559000
+  },
+  {
+   "po": "PO675620",
+   "contract": "C16077",
+   "amount": 4981.8,
+   "ordered_ms": 1666880799000
+  },
+  {
+   "po": "PO675974",
+   "contract": "C16077",
+   "amount": 1319.14,
+   "ordered_ms": 1667347118000
+  },
+  {
+   "po": "PO676209",
+   "contract": "C16077",
+   "amount": 1903.02,
+   "ordered_ms": 1667495528000
+  },
+  {
+   "po": "PO677183",
+   "contract": "C16077",
+   "amount": 1769.62,
+   "ordered_ms": 1668633437000
+  },
+  {
+   "po": "PO677829",
+   "contract": "C16077",
+   "amount": 1340.88,
+   "ordered_ms": 1669656307000
+  },
+  {
+   "po": "PO678842",
+   "contract": "C16077",
+   "amount": 9861.8,
+   "ordered_ms": 1670639267000
+  },
+  {
+   "po": "PO679814",
+   "contract": "C16077",
+   "amount": 2083.34,
+   "ordered_ms": 1671844057000
+  },
+  {
+   "po": "PO681708",
+   "contract": "C16077",
+   "amount": 5055.0,
+   "ordered_ms": 1674094667000
+  },
+  {
+   "po": "PO683113",
+   "contract": "C16077",
+   "amount": 1210.16,
+   "ordered_ms": 1675958954000
+  },
+  {
+   "po": "PO683384",
+   "contract": "C16077",
+   "amount": 1102.02,
+   "ordered_ms": 1676333970000
+  },
+  {
+   "po": "PO685357",
+   "contract": "C16077",
+   "amount": 24963.5,
+   "ordered_ms": 1680032903000
+  },
+  {
+   "po": "PO686686",
+   "contract": "C16077",
+   "amount": 3459.3,
+   "ordered_ms": 1682440281000
+  },
+  {
+   "po": "PO688713",
+   "contract": "N/A",
+   "amount": 20284.02,
+   "ordered_ms": 1685996191000
+  },
+  {
+   "po": "PO689421",
+   "contract": "C16077",
+   "amount": 6001.8,
+   "ordered_ms": 1687451366000
+  },
+  {
+   "po": "PO689737",
+   "contract": "C16077",
+   "amount": 9387.74,
+   "ordered_ms": 1687966594000
+  },
+  {
+   "po": "PO689967",
+   "contract": "C16077",
+   "amount": 5000.1,
+   "ordered_ms": 1688408685000
+  },
+  {
+   "po": "PO693259",
+   "contract": "C16077",
+   "amount": 7376.32,
+   "ordered_ms": 1693230250000
+  },
+  {
+   "po": "PO693515",
+   "contract": "N/A",
+   "amount": 6999.0,
+   "ordered_ms": 1693418438000
+  },
+  {
+   "po": "PO698014",
+   "contract": "C16077",
+   "amount": 2076.18,
+   "ordered_ms": 1697754176000
+  },
+  {
+   "po": "PO698523",
+   "contract": "C16077",
+   "amount": 4383.1,
+   "ordered_ms": 1698423050000
+  },
+  {
+   "po": "PO701017",
+   "contract": "C16077",
+   "amount": 4190.38,
+   "ordered_ms": 1702300695000
+  },
+  {
+   "po": "PO701115",
+   "contract": "C16077",
+   "amount": 1140.56,
+   "ordered_ms": 1702395559000
+  },
+  {
+   "po": "PO701717",
+   "contract": "C16077",
+   "amount": 2343.84,
+   "ordered_ms": 1703166678000
+  },
+  {
+   "po": "PO703339",
+   "contract": "C16077",
+   "amount": 9915.0,
+   "ordered_ms": 1706194127000
+  },
+  {
+   "po": "PO704210",
+   "contract": "C16077",
+   "amount": 9900.0,
+   "ordered_ms": 1707918738000
+  },
+  {
+   "po": "PO704780",
+   "contract": "C16077",
+   "amount": 4848.0,
+   "ordered_ms": 1709212037000
+  },
+  {
+   "po": "PO704934",
+   "contract": "C16077",
+   "amount": 2052.68,
+   "ordered_ms": 1709566788000
+  },
+  {
+   "po": "PO704940",
+   "contract": "C16077",
+   "amount": 3609.58,
+   "ordered_ms": 1709568648000
+  },
+  {
+   "po": "PO705067",
+   "contract": "C16077",
+   "amount": 3373.7,
+   "ordered_ms": 1709665093000
+  },
+  {
+   "po": "PO705135",
+   "contract": "C16077",
+   "amount": 1998.32,
+   "ordered_ms": 1709753940000
+  },
+  {
+   "po": "PO705339",
+   "contract": "C16077",
+   "amount": 2857.9,
+   "ordered_ms": 1710248543000
+  },
+  {
+   "po": "PO705684",
+   "contract": "C16077",
+   "amount": 9998.1,
+   "ordered_ms": 1710952601000
+  },
+  {
+   "po": "PO705838",
+   "contract": "C16077",
+   "amount": 369.11,
+   "ordered_ms": 1711382146000
+  },
+  {
+   "po": "PO706374",
+   "contract": "N/A",
+   "amount": 4950.0,
+   "ordered_ms": 1712591619000
+  },
+  {
+   "po": "PO706421",
+   "contract": "N/A",
+   "amount": 3462.5,
+   "ordered_ms": 1712669651000
+  },
+  {
+   "po": "PO707126",
+   "contract": "C16077",
+   "amount": 1365.82,
+   "ordered_ms": 1714393821000
+  },
+  {
+   "po": "PO707332",
+   "contract": "C16077",
+   "amount": 1498.4,
+   "ordered_ms": 1714663807000
+  },
+  {
+   "po": "PO707554",
+   "contract": "C16077",
+   "amount": 2869.6,
+   "ordered_ms": 1715257136000
+  },
+  {
+   "po": "PO707555",
+   "contract": "C16077",
+   "amount": 9990.0,
+   "ordered_ms": 1715258502000
+  },
+  {
+   "po": "PO707899",
+   "contract": "C16077",
+   "amount": 1398.25,
+   "ordered_ms": 1715966663000
+  },
+  {
+   "po": "PO707936",
+   "contract": "N/A",
+   "amount": 7503.12,
+   "ordered_ms": 1716174864000
+  },
+  {
+   "po": "PO708085",
+   "contract": "C16077",
+   "amount": 9961.0,
+   "ordered_ms": 1716393158000
+  },
+  {
+   "po": "PO708610",
+   "contract": "C16077",
+   "amount": 9914.23,
+   "ordered_ms": 1717515736000
+  },
+  {
+   "po": "PO708835",
+   "contract": "C16077",
+   "amount": 7000.0,
+   "ordered_ms": 1718126183000
+  },
+  {
+   "po": "PO708876",
+   "contract": "C16077",
+   "amount": 1400.12,
+   "ordered_ms": 1718126234000
+  },
+  {
+   "po": "PO708878",
+   "contract": "C16077",
+   "amount": 9950.0,
+   "ordered_ms": 1718126252000
+  },
+  {
+   "po": "PO708992",
+   "contract": "C16077",
+   "amount": 9954.89,
+   "ordered_ms": 1718205534000
+  },
+  {
+   "po": "PO709250",
+   "contract": "C16077",
+   "amount": 511.6,
+   "ordered_ms": 1718645281000
+  },
+  {
+   "po": "PO709264",
+   "contract": "C16077",
+   "amount": 9990.0,
+   "ordered_ms": 1718648919000
+  },
+  {
+   "po": "PO709345",
+   "contract": "C16077",
+   "amount": 9869.7,
+   "ordered_ms": 1718733007000
+  },
+  {
+   "po": "PO709462",
+   "contract": "N/A",
+   "amount": 9956.0,
+   "ordered_ms": 1718975622000
+  },
+  {
+   "po": "PO709460",
+   "contract": "N/A",
+   "amount": 9720.63,
+   "ordered_ms": 1718976513000
+  },
+  {
+   "po": "PO709467",
+   "contract": "C16077",
+   "amount": 2519.18,
+   "ordered_ms": 1718977388000
+  },
+  {
+   "po": "PO709583",
+   "contract": "C16077",
+   "amount": 9927.64,
+   "ordered_ms": 1719326719000
+  },
+  {
+   "po": "PO709616",
+   "contract": "C16077",
+   "amount": 9286.62,
+   "ordered_ms": 1719406792000
+  },
+  {
+   "po": "PO709710",
+   "contract": "C16077",
+   "amount": 9990.68,
+   "ordered_ms": 1719503423000
+  },
+  {
+   "po": "PO709883",
+   "contract": "C16077",
+   "amount": 6493.42,
+   "ordered_ms": 1719947929000
+  },
+  {
+   "po": "PO709907",
+   "contract": "C16077",
+   "amount": 3134.88,
+   "ordered_ms": 1720013708000
+  },
+  {
+   "po": "PO710226",
+   "contract": "C16077",
+   "amount": 9966.15,
+   "ordered_ms": 1720632190000
+  },
+  {
+   "po": "PO710240",
+   "contract": "C16077",
+   "amount": 4358.46,
+   "ordered_ms": 1720636183000
+  },
+  {
+   "po": "PO710252",
+   "contract": "C16077",
+   "amount": 4995.0,
+   "ordered_ms": 1720636333000
+  },
+  {
+   "po": "PO710242",
+   "contract": "C16077",
+   "amount": 1379.4,
+   "ordered_ms": 1720636357000
+  },
+  {
+   "po": "PO710298",
+   "contract": "N/A",
+   "amount": 5836.4,
+   "ordered_ms": 1720715656000
+  },
+  {
+   "po": "PO710563",
+   "contract": "n/a",
+   "amount": 2171.9,
+   "ordered_ms": 1721235317000
+  },
+  {
+   "po": "PO710578",
+   "contract": "N/A",
+   "amount": 778.44,
+   "ordered_ms": 1721238772000
+  },
+  {
+   "po": "PO710611",
+   "contract": "N/A",
+   "amount": 1650.0,
+   "ordered_ms": 1721311628000
+  },
+  {
+   "po": "PO710649",
+   "contract": "C16077",
+   "amount": 945.25,
+   "ordered_ms": 1721322057000
+  },
+  {
+   "po": "PO710797",
+   "contract": "C16077",
+   "amount": 4995.0,
+   "ordered_ms": 1721663506000
+  },
+  {
+   "po": "PO710857",
+   "contract": "C16077",
+   "amount": 9953.56,
+   "ordered_ms": 1721738465000
+  },
+  {
+   "po": "PO710855",
+   "contract": "N/A",
+   "amount": 1600.0,
+   "ordered_ms": 1721739244000
+  },
+  {
+   "po": "PO710875",
+   "contract": "N/A",
+   "amount": 2586.68,
+   "ordered_ms": 1721744451000
+  },
+  {
+   "po": "PO711327",
+   "contract": "C16077",
+   "amount": 7992.22,
+   "ordered_ms": 1722439844000
+  },
+  {
+   "po": "PO711659",
+   "contract": "C16077",
+   "amount": 3215.0,
+   "ordered_ms": 1723048886000
+  },
+  {
+   "po": "PO711729",
+   "contract": "N/A",
+   "amount": 5977.4,
+   "ordered_ms": 1723129338000
+  },
+  {
+   "po": "PO712217",
+   "contract": "N/A",
+   "amount": 1621.0,
+   "ordered_ms": 1724074004000
+  },
+  {
+   "po": "PO718045",
+   "contract": "C16077",
+   "amount": 3421.0,
+   "ordered_ms": 1731524753000
+  },
+  {
+   "po": "PO718679",
+   "contract": "N/A",
+   "amount": 1837.44,
+   "ordered_ms": 1732561541000
+  },
+  {
+   "po": "PO719080",
+   "contract": "N/A",
+   "amount": 6550.0,
+   "ordered_ms": 1733403705000
+  },
+  {
+   "po": "PO719786",
+   "contract": "N/A",
+   "amount": 6894.4,
+   "ordered_ms": 1734440741000
+  },
+  {
+   "po": "PO719826",
+   "contract": "N/A",
+   "amount": 4866.56,
+   "ordered_ms": 1734460099000
+  },
+  {
+   "po": "PO720771",
+   "contract": "N/A",
+   "amount": 1910.26,
+   "ordered_ms": 1736423123000
+  },
+  {
+   "po": "PO722048",
+   "contract": "N/A",
+   "amount": 9828.06,
+   "ordered_ms": 1738843540000
+  },
+  {
+   "po": "PO723086",
+   "contract": "N/A",
+   "amount": 5938.34,
+   "ordered_ms": 1741175943000
+  },
+  {
+   "po": "PO723636",
+   "contract": "C16077",
+   "amount": 9993.28,
+   "ordered_ms": 1742386991000
+  },
+  {
+   "po": "PO724421",
+   "contract": "C16077",
+   "amount": 6674.46,
+   "ordered_ms": 1744023906000
+  },
+  {
+   "po": "PO724598",
+   "contract": "C1650-V4",
+   "amount": 2748.06,
+   "ordered_ms": 1744285216000
+  },
+  {
+   "po": "PO725010",
+   "contract": "C16077",
+   "amount": 9958.08,
+   "ordered_ms": 1745860494000
+  },
+  {
+   "po": "PO725012",
+   "contract": "C16077",
+   "amount": 2783.2,
+   "ordered_ms": 1745860573000
+  },
+  {
+   "po": "PO725139",
+   "contract": "C16077",
+   "amount": 3950.0,
+   "ordered_ms": 1746193580000
+  },
+  {
+   "po": "PO725249",
+   "contract": "C16077",
+   "amount": 2083.35,
+   "ordered_ms": 1746624892000
+  },
+  {
+   "po": "PO725256",
+   "contract": "C16077",
+   "amount": 9960.0,
+   "ordered_ms": 1746625930000
+  },
+  {
+   "po": "PO725248",
+   "contract": "C16077",
+   "amount": 1878.0,
+   "ordered_ms": 1746626195000
+  },
+  {
+   "po": "PO725676",
+   "contract": "C16077",
+   "amount": 9884.4,
+   "ordered_ms": 1747742302000
+  },
+  {
+   "po": "PO725773",
+   "contract": "C16077",
+   "amount": 9879.7,
+   "ordered_ms": 1747919665000
+  },
+  {
+   "po": "PO725929",
+   "contract": "C15346-V6",
+   "amount": 9995.88,
+   "ordered_ms": 1748439389000
+  },
+  {
+   "po": "PO726311",
+   "contract": "C15346-V6",
+   "amount": 2163.31,
+   "ordered_ms": 1749222540000
+  },
+  {
+   "po": "PO726340",
+   "contract": "C16077",
+   "amount": 25752.4,
+   "ordered_ms": 1749471362000
+  },
+  {
+   "po": "PO726422",
+   "contract": "C16077",
+   "amount": 4982.2,
+   "ordered_ms": 1749642890000
+  },
+  {
+   "po": "PO726660",
+   "contract": "C16077",
+   "amount": 3990.66,
+   "ordered_ms": 1750175676000
+  },
+  {
+   "po": "PO727369",
+   "contract": "C16077",
+   "amount": 1876.0,
+   "ordered_ms": 1752149299000
+  },
+  {
+   "po": "PO727380",
+   "contract": "N/A",
+   "amount": 9948.89,
+   "ordered_ms": 1752156696000
+  },
+  {
+   "po": "PO727593",
+   "contract": "N/A",
+   "amount": 55120.0,
+   "ordered_ms": 1752667784000
+  },
+  {
+   "po": "PO727777",
+   "contract": "N/A",
+   "amount": 3580.5,
+   "ordered_ms": 1753097940000
+  },
+  {
+   "po": "PO727865",
+   "contract": "C16077",
+   "amount": 8401.58,
+   "ordered_ms": 1753195090000
+  },
+  {
+   "po": "PO728051",
+   "contract": "C16077",
+   "amount": 1500.45,
+   "ordered_ms": 1753702586000
+  },
+  {
+   "po": "PO732584",
+   "contract": "N/A",
+   "amount": 9734.48,
+   "ordered_ms": 1761582198000
+  },
+  {
+   "po": "PO732864",
+   "contract": "C16077",
+   "amount": 9958.5,
+   "ordered_ms": 1761741973000
+  },
+  {
+   "po": "PO735016",
+   "contract": "C16077",
+   "amount": 2060.52,
+   "ordered_ms": 1765290980000
+  },
+  {
+   "po": "PO735019",
+   "contract": "C16077",
+   "amount": 9599.12,
+   "ordered_ms": 1765291391000
+  }
+ ]
+}

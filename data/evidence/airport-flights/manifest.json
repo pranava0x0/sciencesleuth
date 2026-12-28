@@ -1,0 +1,13 @@
+{
+ "min_readings_per_mean": 20,
+ "retrieved": "2026-12-22",
+ "sha256": "6cf9ba60816ea6c7e13782905a165cb18705f4bd168d9d150a888df05e4bb0d0",
+ "source": "https://noaa-isd-pds.s3.amazonaws.com/index.html",
+ "station_year_files": 5566,
+ "stations": 552,
+ "what": "Monthly mean air temperature at each local hour, in hundredths of a degree Celsius, from NOAA Integrated Surface Database \"ISD-Lite\" hourly files.",
+ "years": [
+  2015,
+  2024
+ ]
+}

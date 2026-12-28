@@ -1,0 +1,611 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "MDM Office Systems DBA Standard Office Supply"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "MDM Office Systems DBA Standard Office Supply",
+   "results": 12
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-21-FX0-0023",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-21-FXO-0023",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-23-0023",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-26-0002",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-PS23-0001",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C1059",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C12210",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C12805",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15594",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C15919",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C16350-V3",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C16350-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C16350-V5",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17053",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17750",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C1776",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C19755",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C19808",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C562",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CFOPD-24-BPA-001",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW106790",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW121066",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW127399",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW73314",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW76827",
+   "results": 3
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW76830",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW98203",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-23-NC-SP-0010",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-24-CS-DCSS-0004",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCAM-25-CS-DCSS-0001",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCGO-FY24",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCPL-2025-A-0007",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCRL-2022-Q-0125",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCRL-2023-C-0015",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DCRL-2024-Q-0032",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Order #62025-0",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "PO Issue",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "PO Issued",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK218265",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "cw106790",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "BPA-21-FX0-0023",
+  "BPA-21-FXO-0023",
+  "BPA-23-0023",
+  "BPA-26-0002",
+  "BPA-PS23-0001",
+  "C1059",
+  "C12210",
+  "C12805",
+  "C15594",
+  "C15919",
+  "C16350-V3",
+  "C16350-V4",
+  "C16350-V5",
+  "C17053",
+  "C17750",
+  "C1776",
+  "C19755",
+  "C19808",
+  "C562",
+  "CFOPD-24-BPA-001",
+  "CW106790",
+  "CW121066",
+  "CW127399",
+  "CW73314",
+  "CW76830",
+  "CW98203",
+  "DCAM-23-NC-SP-0010",
+  "DCAM-24-CS-DCSS-0004",
+  "DCAM-25-CS-DCSS-0001",
+  "DCGO-FY24",
+  "DCPL-2025-A-0007",
+  "DCRL-2022-Q-0125",
+  "DCRL-2023-C-0015",
+  "DCRL-2024-Q-0032",
+  "Order #62025-0",
+  "PO Issue",
+  "PO Issued",
+  "RK218265",
+  "cw106790"
+ ],
+ "rows": [
+  {
+   "contract": "CW76827",
+   "title": "Office Supplies (Bluebay Office Inc.)",
+   "vendor": "bluebay office inc",
+   "agencies": [
+    "Health (DOH)"
+   ],
+   "period": "Option 2",
+   "start": "2021-10-01",
+   "end": "2022-09-30",
+   "award": "2019-11-06",
+   "amount": 100000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "number cited on an order"
+  },
+  {
+   "contract": "CW67451",
+   "title": "DCSS - Office Supplies General (615) - MDM Office Systems, Inc.",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    null
+   ],
+   "period": "Option 3",
+   "start": "2022-04-03",
+   "end": "2023-04-02",
+   "award": "2019-01-10",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW76827",
+   "title": "Office Supplies (Bluebay Office Inc.)",
+   "vendor": "bluebay office inc",
+   "agencies": [
+    "Health (DOH)"
+   ],
+   "period": "Option 3",
+   "start": "2022-10-01",
+   "end": "2023-09-30",
+   "award": "2019-11-06",
+   "amount": 100000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "number cited on an order"
+  },
+  {
+   "contract": "CW67451",
+   "title": "DCSS - Office Supplies General (615) - MDM Office Systems, Inc.",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    null
+   ],
+   "period": "Option 4",
+   "start": "2023-04-03",
+   "end": "2024-04-02",
+   "award": "2019-01-10",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW76827",
+   "title": "Office Supplies (Bluebay Office Inc.)",
+   "vendor": "bluebay office inc",
+   "agencies": [
+    "Health (DOH)"
+   ],
+   "period": "Option 4",
+   "start": "2023-10-01",
+   "end": "2024-09-30",
+   "award": "2019-11-06",
+   "amount": 100000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "number cited on an order"
+  },
+  {
+   "contract": "CW114908",
+   "title": "FY24-DMV-IEXMARK - Toner",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Motor Vehicles (DMV)"
+   ],
+   "period": "Base Period",
+   "start": "2024-02-19",
+   "end": "2024-03-18",
+   "award": "2024-02-11",
+   "amount": 132000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW114908-Base Period-D&Fs-signed-DF Reason MDM Standard - Toner Contract FY24.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQ5MDjCpkJhc2UgUGVyaW9kwqZ7NzYyMEM4NUItMUQ5Qi00QzlDLThDNzAtRjRCNjg1REE2QUMzfQ%3D%3D"
+    },
+    {
+     "name": "CW114908-Base Period-D&Fs-signed DF Respon MDM STANDARD - Toner.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQ5MDjCpkJhc2UgUGVyaW9kwqZ7NkYxNzE2OEYtRDVGMi00MDUyLUE5OUEtNjJDNjc2RkJENzMxfQ%3D%3D"
+    },
+    {
+     "name": "CW114908-Base Period-Contract Award-Fully Executed CW114908-DMV-Toner Contract MDM Standard .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTQ5MDjCpkJhc2UgUGVyaW9kwqZ7MkRFNENBRTktRTdCMi00RjVGLUI4NzktNEU1QkQ1MEZDNDEwfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW118858",
+   "title": "DCSS-FFM2026-Furniture and Furniture Management Services-MDM Office Systems, Inc",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    null
+   ],
+   "period": "Base Period",
+   "start": "2024-07-11",
+   "end": "2025-07-10",
+   "award": "2024-07-11",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW118858-Base Period-Contract Award-Signed Award-CW118858.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpkJhc2UgUGVyaW9kwqZ7QUJBNkI2NUItNjI3QS00MzFFLTgyMzItQzI1Nzg3M0ZDNzU2fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW118033",
+   "title": "FY24 - DCSS OFFICE SUPPLIES",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Base Period",
+   "start": "2024-08-06",
+   "end": "2025-08-05",
+   "award": "2024-08-06",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW118033-Base Period-D&Fs-D&F - New DF MDM Office Systems CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpkJhc2UgUGVyaW9kwqZ7OEQ5MzY2MkItMUIxMS00OTE3LUEwQ0YtMTE3NDUwQjMwQkEyfQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Base Period-Contract Award-Awarded Contract MDM Office Systems CW118033 8.6.24.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpkJhc2UgUGVyaW9kwqZ7Nzg0NTUwRkYtQjc4Ni00RDg3LTk4OTMtRkJBRTJGNzRENzBDfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120816",
+   "title": "DCSS - Moving and Logistics Services - MDM Office Systems",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Base Period",
+   "start": "2025-01-10",
+   "end": "2026-01-09",
+   "award": "2025-01-10",
+   "amount": 500000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW120816-Base Period-Contract Award-Awarded Contract - Copy.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4MTbCpkJhc2UgUGVyaW9kwqZ7MzhCNkM1RDUtNDAxNy00QzhFLUJCMjgtMEQ1MEUyOUVGOUExfQ%3D%3D"
+    },
+    {
+     "name": "CW120816-Base Period-D&Fs-D F MDM Office Systems, Inc.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjA4MTbCpkJhc2UgUGVyaW9kwqZ7MUI5REQ0MjgtRTZCMy00OUJELTg3RjUtNkU2MTAzNkQwQ0Q3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW123336",
+   "title": "Uniforms for Saint Elizabeth Hospital (SEH)",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Behavioral Health (DBH)"
+   ],
+   "period": "Base Period",
+   "start": "2025-01-14",
+   "end": "2025-01-14",
+   "award": "2025-01-10",
+   "amount": 20155.52,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW118858",
+   "title": "DCSS-FFM2026-Furniture and Furniture Management Services-MDM Office Systems, Inc",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    null
+   ],
+   "period": "Option 1",
+   "start": "2025-07-11",
+   "end": "2026-07-10",
+   "award": "2024-07-11",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW118033",
+   "title": "FY24 - DCSS OFFICE SUPPLIES",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 1",
+   "start": "2025-08-06",
+   "end": "2026-08-05",
+   "award": "2024-08-06",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW120816",
+   "title": "DCSS - Moving and Logistics Services - MDM Office Systems",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 1",
+   "start": "2026-01-10",
+   "end": "2027-01-09",
+   "award": "2025-01-10",
+   "amount": 500000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW118858",
+   "title": "DCSS-FFM2026-Furniture and Furniture Management Services-MDM Office Systems, Inc",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    null
+   ],
+   "period": "Option 2",
+   "start": "2026-07-11",
+   "end": "2027-07-10",
+   "award": "2024-07-11",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW118858-Option 2-Modifications-M0004 Changing CO-CW118858.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7QTI4OUE3QjgtOEFFRi00MjAyLTg0QzgtODJERjIyM0Y5NkREfQ%3D%3D"
+    },
+    {
+     "name": "CW118858-Option 2-Modifications-M0001-CO Change.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7NkIxQTI0QzgtRkY4NS00Qzk4LUFBMjctMDRBMDdBQjFFQUMwfQ%3D%3D"
+    },
+    {
+     "name": "CW118858-Option 2-Modifications-M0006 - Exercise Option Year 2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7QkI5MURDNTMtMzMxOC00RkFELTgxQTYtRkZDODdENkE2NjU4fQ%3D%3D"
+    },
+    {
+     "name": "CW118858-Option 2-Contract Award-Signed Award-CW118858.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7RDRENTlBQzUtQzJBNC00MjMxLUIxRTgtNjA2OTE4MzIzQ0YwfQ%3D%3D"
+    },
+    {
+     "name": "CW118858-Option 2-Modifications-M0003-OY1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7QzI2RjhGQTktRTNCRC00QTBELUFBNjEtNUQ0MUJGNERGMTlFfQ%3D%3D"
+    },
+    {
+     "name": "CW118858-Option 2-Modifications-M0002-LW.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7RkI3QjdBRjgtQTA5Mi00Njk4LUI2OTQtNjM4NjkyOEFGRjMyfQ%3D%3D"
+    },
+    {
+     "name": "CW118858-Option 2-Modifications-M0005 - 2025  Way to Work.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTg4NTjCpk9wdGlvbiAywqZ7RDRFQTQzMkEtRTcyMi00OTI4LTk2ODUtQTg3MzhGQzE4NjE4fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW118033",
+   "title": "FY24 - DCSS OFFICE SUPPLIES",
+   "vendor": "MDM Office Systems DBA Standard Office Supply",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 2",
+   "start": "2026-08-06",
+   "end": "2027-08-05",
+   "award": "2024-08-06",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW118033-Option 2-Modifications-M0001 Changing CO MDM Office CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7ODAzN0MzNkQtNEIxNC00NzE1LUEyNEItQzE2Nzk5QzY0NEQ5fQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-Modifications-M0003 Exercise Option Year One MDM Office CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7NTk4NDIxRkYtRUVBRC00M0JCLTk3NUEtODczNEUyRUE2OTUwfQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-Modifications-M0006 Exercise Option Two MDM Office Supplies CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7RTJFMDJDM0EtOUE4Qi00NTM5LTg3QTAtRDE4NjAzODhGOTg4fQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-Modifications-M0004 Changing CO MDM Office Supplies CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7MzIzNkVGNTYtMzczQS00RUYxLUJCOUEtRjM2RjEwRTNBMDZGfQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-Modifications-M0002 2025 Way to Work MDM Office Supplies CW118033 Option 1.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7MzA3Nzg0NkUtQzZGNC00RDdFLUFDMjAtRDJDMDM1QkZERTJDfQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-Modifications-M0005 - 2026  Way to Work MDM Office Supplies CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7NTc5RTBDODAtMkMzMS00RDVDLUJBNEEtMDkxRDU3QzVFQTM4fQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-D&Fs-D&F - New DF MDM Office Systems CW118033.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7MDdFNzY2NjctQUM0MS00OTBFLTk1QjktQzFDNUZGMjY0RjQ2fQ%3D%3D"
+    },
+    {
+     "name": "CW118033-Option 2-Contract Award-Awarded Contract MDM Office Systems CW118033 8.6.24.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTgwMzPCpk9wdGlvbiAywqZ7QzAwQ0VEMEUtRTA4OS00RkRELUFDNzQtRDQ1RTU0RjA5RjUxfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed to this compact form; the sandbox shell could not reach the host. `python3 scripts/dc_card_limits.py --fetch` rebuilds this file from live responses.",
+ "query_id": "bins",
+ "rows": [
+  {
+   "floor_hundreds": 20,
+   "count": 1385,
+   "total": 2819172.97
+  },
+  {
+   "floor_hundreds": 21,
+   "count": 969,
+   "total": 2081424.85
+  },
+  {
+   "floor_hundreds": 22,
+   "count": 978,
+   "total": 2198968.88
+  },
+  {
+   "floor_hundreds": 23,
+   "count": 859,
+   "total": 2016251.83
+  },
+  {
+   "floor_hundreds": 24,
+   "count": 1553,
+   "total": 3812301.5
+  },
+  {
+   "floor_hundreds": 25,
+   "count": 1680,
+   "total": 4228316.64
+  },
+  {
+   "floor_hundreds": 26,
+   "count": 878,
+   "total": 2323944.47
+  },
+  {
+   "floor_hundreds": 27,
+   "count": 522,
+   "total": 1433883.48
+  },
+  {
+   "floor_hundreds": 28,
+   "count": 462,
+   "total": 1315815.51
+  },
+  {
+   "floor_hundreds": 29,
+   "count": 572,
+   "total": 1691001.35
+  },
+  {
+   "floor_hundreds": 30,
+   "count": 519,
+   "total": 1575714.22
+  },
+  {
+   "floor_hundreds": 31,
+   "count": 381,
+   "total": 1200435.81
+  },
+  {
+   "floor_hundreds": 32,
+   "count": 442,
+   "total": 1432321.27
+  },
+  {
+   "floor_hundreds": 33,
+   "count": 362,
+   "total": 1211315.3
+  },
+  {
+   "floor_hundreds": 34,
+   "count": 365,
+   "total": 1258963.82
+  },
+  {
+   "floor_hundreds": 35,
+   "count": 491,
+   "total": 1738030.38
+  },
+  {
+   "floor_hundreds": 36,
+   "count": 309,
+   "total": 1125047.59
+  },
+  {
+   "floor_hundreds": 37,
+   "count": 329,
+   "total": 1232430.77
+  },
+  {
+   "floor_hundreds": 38,
+   "count": 286,
+   "total": 1101283.98
+  },
+  {
+   "floor_hundreds": 39,
+   "count": 373,
+   "total": 1474766.05
+  },
+  {
+   "floor_hundreds": 40,
+   "count": 345,
+   "total": 1393983.12
+  },
+  {
+   "floor_hundreds": 41,
+   "count": 303,
+   "total": 1257189.23
+  },
+  {
+   "floor_hundreds": 42,
+   "count": 321,
+   "total": 1363419.53
+  },
+  {
+   "floor_hundreds": 43,
+   "count": 259,
+   "total": 1125362.0
+  },
+  {
+   "floor_hundreds": 44,
+   "count": 345,
+   "total": 1536071.11
+  },
+  {
+   "floor_hundreds": 45,
+   "count": 338,
+   "total": 1534682.86
+  },
+  {
+   "floor_hundreds": 46,
+   "count": 292,
+   "total": 1357331.78
+  },
+  {
+   "floor_hundreds": 47,
+   "count": 312,
+   "total": 1483626.95
+  },
+  {
+   "floor_hundreds": 48,
+   "count": 456,
+   "total": 2211373.59
+  },
+  {
+   "floor_hundreds": 49,
+   "count": 1564,
+   "total": 7776633.53
+  },
+  {
+   "floor_hundreds": 50,
+   "count": 463,
+   "total": 2315554.47
+  },
+  {
+   "floor_hundreds": 51,
+   "count": 22,
+   "total": 113218.79
+  },
+  {
+   "floor_hundreds": 52,
+   "count": 12,
+   "total": 63043.35
+  },
+  {
+   "floor_hundreds": 53,
+   "count": 13,
+   "total": 69516.65
+  },
+  {
+   "floor_hundreds": 54,
+   "count": 8,
+   "total": 43622.94
+  }
+ ]
+}

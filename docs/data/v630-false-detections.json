@@ -1,0 +1,932 @@
+{
+ "title": "How often the archive reports a source at the place of a faint star near V630 Cas",
+ "retrieved": "2026-12-22",
+ "selection": "150 APASS stars of B 15.8 to 17.5 within 25 arcminutes of V630 Cas, evenly thinned from the catalogue list; Damons North Blue (dnb) plates only; every row with a calibrated magnitude counts as a detection, whatever its flags",
+ "stars": 150,
+ "plate_rows": 35013,
+ "detections": 150,
+ "stars_detected_on": {
+  "dnb03343": 1,
+  "dnb03344": 4,
+  "dnb03373": 0
+ },
+ "stars_detected_on_two_or_more_december_plates": 0,
+ "v630_cas_detected_on": [
+  "dnb03343",
+  "dnb03373"
+ ],
+ "rows": [
+  {
+   "B": 17.43,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.64,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.87,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.5,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.73,
+   "dnb_plates": 235,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.5,
+   "dnb_plates": 233,
+   "detections": 4,
+   "december": {}
+  },
+  {
+   "B": 16.45,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.13,
+   "dnb_plates": 233,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.48,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {
+    "dnb03343": 14.61
+   }
+  },
+  {
+   "B": 17.07,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.8,
+   "dnb_plates": 234,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 16.8,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.52,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.12,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.02,
+   "dnb_plates": 235,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.96,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.1,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.49,
+   "dnb_plates": 235,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.21,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.01,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.06,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.73,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.91,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.03,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.01,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.39,
+   "dnb_plates": 235,
+   "detections": 2,
+   "december": {
+    "dnb03344": 16.04
+   }
+  },
+  {
+   "B": 17.2,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.35,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.8,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.22,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.9,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.48,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.73,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.29,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.43,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.25,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.16,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.31,
+   "dnb_plates": 235,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.15,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {
+    "dnb03344": 15.13
+   }
+  },
+  {
+   "B": 17.41,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.77,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.45,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.2,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.56,
+   "dnb_plates": 235,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.07,
+   "dnb_plates": 232,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.15,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 15.94,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.62,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.14,
+   "dnb_plates": 233,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.91,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.31,
+   "dnb_plates": 234,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 17.41,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.3,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.84,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.18,
+   "dnb_plates": 236,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.15,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 15.95,
+   "dnb_plates": 236,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 17.04,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.2,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.71,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.47,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.42,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.56,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.75,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.14,
+   "dnb_plates": 237,
+   "detections": 5,
+   "december": {}
+  },
+  {
+   "B": 16.95,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.49,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.58,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 15.85,
+   "dnb_plates": 236,
+   "detections": 2,
+   "december": {
+    "dnb03344": 16.19
+   }
+  },
+  {
+   "B": 16.64,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.32,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.5,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.51,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 15.9,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.71,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.42,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.16,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 15.99,
+   "dnb_plates": 233,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 15.95,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.33,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.88,
+   "dnb_plates": 235,
+   "detections": 4,
+   "december": {}
+  },
+  {
+   "B": 17.21,
+   "dnb_plates": 234,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 16.17,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.31,
+   "dnb_plates": 235,
+   "detections": 7,
+   "december": {}
+  },
+  {
+   "B": 15.98,
+   "dnb_plates": 235,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 17.25,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.43,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.28,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.03,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.06,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.46,
+   "dnb_plates": 237,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.48,
+   "dnb_plates": 234,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 17.18,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.38,
+   "dnb_plates": 236,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.92,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.38,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.3,
+   "dnb_plates": 237,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.77,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.51,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.62,
+   "dnb_plates": 235,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.34,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 15.97,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.46,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.54,
+   "dnb_plates": 236,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.31,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.57,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.2,
+   "dnb_plates": 235,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.36,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.45,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.09,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.11,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.71,
+   "dnb_plates": 235,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 17.44,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.31,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.04,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.38,
+   "dnb_plates": 232,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 15.89,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.13,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.78,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.36,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.88,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.18,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.18,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.29,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.12,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.09,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.08,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.09,
+   "dnb_plates": 234,
+   "detections": 3,
+   "december": {}
+  },
+  {
+   "B": 16.32,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.6,
+   "dnb_plates": 235,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.86,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.87,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.17,
+   "dnb_plates": 236,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.36,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.36,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.3,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 17.05,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.39,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {
+    "dnb03344": 11.77
+   }
+  },
+  {
+   "B": 17.33,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.72,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.16,
+   "dnb_plates": 233,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.21,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 16.66,
+   "dnb_plates": 234,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.47,
+   "dnb_plates": 234,
+   "detections": 2,
+   "december": {}
+  },
+  {
+   "B": 17.02,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 17.49,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.34,
+   "dnb_plates": 234,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.49,
+   "dnb_plates": 233,
+   "detections": 1,
+   "december": {}
+  },
+  {
+   "B": 16.41,
+   "dnb_plates": 235,
+   "detections": 0,
+   "december": {}
+  },
+  {
+   "B": 16.93,
+   "dnb_plates": 232,
+   "detections": 0,
+   "december": {}
+  }
+ ],
+ "code": "scripts/validation/recheck_network.py, check v630_deep",
+ "detection_rate": 0.00428
+}
