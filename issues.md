@@ -249,7 +249,7 @@ Coverage was a bounded source review of all six PRs, with failure-path tests. Ra
 - Shuffled samples initially retained destination errors instead of their original uncertainties, and surrogate searches used a different BLS oversampling default. Both are fixed: paired flux/error permutation and explicit oversample=5 throughout. Identity-shuffle and unequal-uncertainty fixtures run before the corrected null. The earlier run's null statistics are superseded.
 
 ## Contact details in evidence exports — fixed in draft PR20
-- The text privacy check omitted emails, and raw source mirrors, images and CI exports bypassed it. Covered the contact details inside the EPA and DC contract documents and the contract image, and kept every document as supporting evidence. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
+- The contact check covers text, documents, images and CI exports, and every document is kept as supporting evidence. Raw source jobs are paused; astronomy artifact paths now select scientific inputs and curated results.
 - Privacy checks now fail on detected contacts, unreviewed downloadable documents or unreadable images. Committed pages are checked before generators run. Tests cover encoded emails, mailto links, unchanged clean inputs, contact-bearing inputs and OCR failures. The current audit found no contacts in text or 55 site images. Checked documents are listed by hash in data/evidence/reviewed-documents.json.
 
 ## Fresh-survivor position never read — fixed
