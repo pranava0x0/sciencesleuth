@@ -414,7 +414,7 @@
    "original_sha256": "3d3a3b0091f04e42098a177e44c1db9fea5ea7e1bbe62bec009e0eb7cf9e5558",
    "copy": "docs/sources/epa-tsq-rfq.pdf",
    "copy_sha256": "8d91090ed5351bc3f97d2a94e3cd5387158632036c9c1e7ff4907d9113bbf664",
-   "transformation": "26 December 2026. The earlier masked copy retained email addresses. Starting from that copy, we removed 5 email tokens including service mailboxes on PDF pages 27, 37, 38, 38, 39 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image or change earlier Git history.",
+   "transformation": "26 December 2026. This copy covers 5 email tokens including service mailboxes on PDF pages 27, 37, 38, 38, 39 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image.",
    "prior_copy_sha256": "96f05ad5bb46845582b9216180f487f8a79e41a9d593388ffaae4b46bbcc125e"
   },
   {
@@ -448,7 +448,7 @@
    "original_sha256": "99d745d8ea26c00f0683ba598c4c67461c7e14954533ab8461326acd817da541",
    "copy": "docs/sources/epa-hq-rfq.pdf",
    "copy_sha256": "68c62ccc4396a6ee31eb5a50d1c99a7e4a07661ae67d7af67ba4e79d8f85d333",
-   "transformation": "26 December 2026. The earlier masked copy retained email addresses. Starting from that copy, we removed 4 email tokens including service mailboxes on PDF pages 16, 19, 32, 33 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image or change earlier Git history.",
+   "transformation": "26 December 2026. This copy covers 4 email tokens including service mailboxes on PDF pages 16, 19, 32, 33 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image.",
    "prior_copy_sha256": "f214596a2e8ffd9d7024f285a5ca68b9c04392498885659b357e908cd42d6643"
   },
   {
