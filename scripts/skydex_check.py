@@ -135,8 +135,13 @@ def finder(phrase):
     return re.compile(r'(?<![a-z0-9])' + re.escape(phrase.lower()) + r'(?![a-z0-9])')
 
 
-def squash(text):
-    return re.sub(r'[^a-z0-9]', '', text.lower())
+def name_finder(name):
+    """Match an object name whatever its spacing or hyphens, but only as a whole identifier:
+    'NGC 12' matches 'NGC12' and 'NGC-12', not 'NGC 1234'."""
+    parts = re.findall(r'[a-z]+|[0-9]+', name.lower())
+    if not parts:
+        return None
+    return re.compile(r'(?<![a-z0-9])' + r'[\s\-_.]*'.join(map(re.escape, parts)) + r'(?![a-z0-9])')
 
 
 def keep(row, args):
@@ -179,13 +184,13 @@ def search(args):
 
 def obj(args):
     data = load()
-    keys = [squash(name) for name in args.names]
+    keys = [name_finder(name) for name in args.names]
     found = []
     for row in data['entries']:
         if not keep(row, args):
             continue
-        flat = squash(row['text'])
-        matched = [name for name, key in zip(args.names, keys) if key and key in flat]
+        low = row['text'].lower()
+        matched = [name for name, key in zip(args.names, keys) if key and key.search(low)]
         if matched:
             found.append((row, ', '.join(matched)))
     found.sort(key=lambda item: item[0]['date'])

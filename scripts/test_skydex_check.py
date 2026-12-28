@@ -47,8 +47,14 @@ class SkydexCheckTest(unittest.TestCase):
         self.assertTrue(sc.finder('nova wise').search('the nova wise source'))
 
     def test_object_names_ignore_spacing_and_case(self):
-        self.assertIn(sc.squash('V6345Sgr'), sc.squash(ENTRY))
-        self.assertIn(sc.squash('v6345 sgr'), sc.squash(ENTRY))
+        low = ENTRY.lower()
+        self.assertTrue(sc.name_finder('V6345Sgr').search(low))
+        self.assertTrue(sc.name_finder('v6345 sgr').search(low))
+
+    def test_object_names_do_not_match_longer_identifiers(self):
+        self.assertTrue(sc.name_finder('NGC 12').search('seen in ngc-12 and ngc12'))
+        self.assertFalse(sc.name_finder('NGC 12').search('only ngc 1234 here'))
+        self.assertFalse(sc.name_finder('V63').search('the nova v6345 sgr'))
 
 
 if __name__ == '__main__':
