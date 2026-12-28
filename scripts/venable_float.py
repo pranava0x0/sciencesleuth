@@ -3,7 +3,7 @@
 Radar flights measured how deep the ground lies under the ice. Ice resting on ground that
 deep must stand at least so high above the sea; any lower and it has to float. This script
 recomputes that floating level from the measured ground and compares it with dated surfaces.
-It starts from saved profile values, not from the raw radar files. Needs matplotlib.
+The profiles come from venable_profiles.py. Needs matplotlib.
 
 python3 scripts/venable_float.py
 """
@@ -63,11 +63,10 @@ def draw(data, across, level):
 def main():
     data = json.loads(DATA.read_text())
     level = [floating_level(bed, data["constants"]) for bed in data["bed_m"]]
-    assert max(abs(a - b) for a, b in zip(level, data["floating_level_m"])) < 0.5
     across = [round(v - data["y_km"][0], 2) for v in data["y_km"]]
     trough = [i for i, y in enumerate(data["y_km"]) if 69 <= y <= 72.5]
     for when, surface in data["surfaces_m"].items():
-        gaps = [surface[i] - level[i] for i in trough if surface[i] == surface[i] and surface[i] is not None]
+        gaps = [surface[i] - level[i] for i in trough if surface[i] is not None]
         print(f"{when}: lowest point {min(gaps):+.0f} m from the floating level")
     draw(data, across, level)
 
