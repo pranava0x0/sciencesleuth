@@ -1,0 +1,51 @@
+.ozone {--sea:#163a46;--ice:#eaf2f3;--accent:#903d12}
+.ozone #bench {margin-top:18px; background:var(--ice); border-top:3px solid var(--sea); color:var(--sea); font-variant-numeric:tabular-nums}
+.ozone .rail {display:flex; padding:16px 22px 0; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:8px}
+.ozone .rail>div {display:flex; align-items:center}
+.ozone button {cursor:pointer; color:var(--sea); background:#fff; font:600 16px/1.3 system-ui,sans-serif; min-height:44px; border:1px solid var(--sea); transition:none}
+.ozone .rail button {padding:7px 16px}
+.ozone .rail [aria-pressed=true],.ozone #solve {color:#fff; background:var(--sea)}
+.ozone .rail label {display:flex; align-items:center; gap:8px; cursor:pointer; font-weight:600; min-height:44px}
+.ozone input {width:18px; height:18px; accent-color:var(--sea); margin:0}
+.ozone button:hover {text-decoration:underline; text-underline-offset:3px}
+.ozone :is(button,input):focus-visible {outline:3px solid var(--accent); outline-offset:3px; z-index:2}
+.ozone .instruction {margin:10px 22px 14px; line-height:1.4}
+.ozone #strips {display:grid; grid-template-columns:repeat(8,1fr); gap:10px; padding:0 22px}
+.ozone #strips button {display:grid; padding:5px; row-gap:6px; font-size:15px; border:1px solid #9db7bd; min-width:0}
+.ozone #strips button[aria-pressed=true] {background:#ffedbe; box-shadow:inset 0 0 0 3px var(--accent)}
+.ozone #strips small {font-size:14px}
+.ozone .sample {display:flex; gap:1px; height:clamp(128px,17vw,193px)}
+.ozone .sample span {flex:1}
+.ozone .key {display:flex; align-items:center; justify-content:center; margin:14px 10px 0; gap:8px; font-size:14px}
+.ozone .key i {height:10px; flex:1; max-width:220px; background:linear-gradient(to right,#3d1c65,#33559e,#14939e,#73cc91,#ffe774)}
+.ozone .bottom {border-top:1px solid #bdd1d4; margin-top:14px}
+.ozone .sum {gap:12px; flex-wrap:wrap; font-size:15px}
+.ozone .sum strong {font:400 30px/1.2 Georgia,serif}
+.ozone #feedback {margin:10px 22px 0; padding-bottom:14px; font-size:15px}
+.ozone figcaption {background:var(--paper); color:#445451; font-size:14px; margin:0; padding-top:10px}
+.ozone table {max-width:720px; font-size:16px; line-height:1.4; font-variant-numeric:tabular-nums}
+.ozone caption {text-align:left; font-weight:600; padding:10px 0; border-bottom:2px solid var(--sea)}
+.ozone th {color:var(--sea)}
+.ozone :is(td,th):not(:first-child) {text-align:right}
+.ozone details p {max-width:780px}
+@media(max-width:850px) {
+  .ozone #strips {grid-template-columns:repeat(4,1fr); gap:8px; padding:0 12px}
+  .ozone .sample {height:106px}
+  .ozone .rail {padding:10px 12px 0}
+  .ozone .instruction,.ozone #feedback {margin:9px 12px; font-size:14px}
+  .ozone .actions {flex:1; min-width:230px}
+  .ozone .actions button {flex:auto}
+  .ozone #strips button {padding:4px; gap:4px}
+  .ozone .sum strong {font-size:24px}
+  .ozone table {font-size:14px}
+  .ozone :is(td,th) {padding:8px 3px}
+}
+@media(max-width:480px) {
+  .ozone .rail button {padding:5px 9px; font-size:15px}
+  .ozone .rail label {font-size:14px}
+  .ozone #strips {gap:6px; padding:0 9px}
+  .ozone #strips button,.ozone #strips small {font-size:13px}
+  .ozone .sample {height:84px}
+  .ozone .key {font-size:13px}
+  .ozone table {font-size:13px}
+}

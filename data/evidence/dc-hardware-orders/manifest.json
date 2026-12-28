@@ -1,0 +1,349 @@
+[
+  {
+    "name": "annies-history-0",
+    "source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27%25ANNIE%25HARDWARE%25%27%29+AND+OBJECT_ID+%3E+0&outFields=OBJECT_ID%2CPONUMBER%2CSTATUS%2CCONTRACTNUMBER%2CSUPPLIER%2CPOTOTAL%2CFISCALYEAR%2CAGENCY_ACRONYM%2CORDEREDDATE%2CPOTITLE%2CREQUISTIONNUMBER&orderByFields=OBJECT_ID&resultRecordCount=2000&f=json",
+    "retrieved_utc": "2026-12-21T19:56:28.897392+00:00",
+    "ocr": false,
+    "request_payload": null,
+    "final_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=%28UPPER%28SUPPLIER%29+LIKE+%27%25ANNIE%25HARDWARE%25%27%29+AND+OBJECT_ID+%3E+0&outFields=OBJECT_ID%2CPONUMBER%2CSTATUS%2CCONTRACTNUMBER%2CSUPPLIER%2CPOTOTAL%2CFISCALYEAR%2CAGENCY_ACRONYM%2CORDEREDDATE%2CPOTITLE%2CREQUISTIONNUMBER&orderByFields=OBJECT_ID&resultRecordCount=2000&f=json",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "original": "original/annies-history-0.json",
+    "original_sha256": "128bcc25c823e51c08a677036597486dd8ee155e6443f930c80c61a6ecfb20d0",
+    "bytes": 58335
+  },
+  {
+    "name": "search-BPA-PS-26-0029",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "retrieved_utc": "2026-12-21T19:56:36.357370+00:00",
+    "ocr": false,
+    "request_payload": {
+      "FilterBy": [
+        {
+          "name": "ContractNumber",
+          "value": "BPA-PS-26-0029"
+        }
+      ],
+      "OrderBy": []
+    },
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/search-BPA-PS-26-0029.json",
+    "original_sha256": "b4e738bd5457b69ac7fc7393e0b9ff21a921489c9dcd1e26c43f8dcae7545f91",
+    "bytes": 154,
+    "result_count": 0
+  },
+  {
+    "name": "search-C14711-V2",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "retrieved_utc": "2026-12-21T19:56:36.702268+00:00",
+    "ocr": false,
+    "request_payload": {
+      "FilterBy": [
+        {
+          "name": "ContractNumber",
+          "value": "C14711-V2"
+        }
+      ],
+      "OrderBy": []
+    },
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/search-C14711-V2.json",
+    "original_sha256": "b9df356bd8faa91bbba34b0d8d3cfe6978197d0fa0681d0a0d091682fd5ad3c1",
+    "bytes": 149,
+    "result_count": 0
+  },
+  {
+    "name": "search-C14711",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "retrieved_utc": "2026-12-21T19:56:37.048818+00:00",
+    "ocr": false,
+    "request_payload": {
+      "FilterBy": [
+        {
+          "name": "ContractNumber",
+          "value": "C14711"
+        }
+      ],
+      "OrderBy": []
+    },
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/search-C14711.json",
+    "original_sha256": "cb6140b352b10e1a7c3cae68023f05d0d342b6b90bb097164a9e766a7d91f218",
+    "bytes": 146,
+    "result_count": 0
+  },
+  {
+    "name": "search-CW110259",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "retrieved_utc": "2026-12-21T19:56:37.385073+00:00",
+    "ocr": false,
+    "request_payload": {
+      "FilterBy": [
+        {
+          "name": "ContractNumber",
+          "value": "CW110259"
+        }
+      ],
+      "OrderBy": []
+    },
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/search-CW110259.json",
+    "original_sha256": "bdd8c00896e63da552f997f001f37e93f0362f383af8509b8155025ee7e449c4",
+    "bytes": 928,
+    "result_count": 2
+  },
+  {
+    "name": "CW110259-detail-1",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMTAyNTnCpkJhc2UgUGVyaW9k",
+    "retrieved_utc": "2026-12-21T19:56:37.578364+00:00",
+    "ocr": false,
+    "request_payload": null,
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMTAyNTnCpkJhc2UgUGVyaW9k",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/CW110259-detail-1.json",
+    "original_sha256": "992abd61270224dd922666d8f3dd1a76d3cdff15b0f05db5be82a8a42048f1ce",
+    "bytes": 1312
+  },
+  {
+    "name": "CW110259-document-1-0",
+    "source_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7RjRBNzkyQTQtNEVENy00RTEzLTg3REEtNDYzRjNCRjYyRDA0fQ%3D%3D",
+    "retrieved_utc": "2026-12-21T19:56:38.006666+00:00",
+    "ocr": false,
+    "request_payload": null,
+    "final_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7RjRBNzkyQTQtNEVENy00RTEzLTg3REEtNDYzRjNCRjYyRDA0fQ%3D%3D",
+    "status": 200,
+    "content_type": "application/pdf",
+    "original": "original/CW110259-document-1-0.pdf",
+    "original_sha256": "67dc2efc33d03e01a8dde39ad9ee047f724e79b17127973beb50b3b8d1f00dfb",
+    "bytes": 218056,
+    "extraction_command": "pdftotext -layout",
+    "extraction_exit": 0,
+    "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "extracted": "extracted/CW110259-document-1-0.txt",
+    "extracted_sha256": "ffc2c9c657e8c9ac36ce2877d12857c89823f608840048c62a0d8102da5a502b",
+    "native_text": "extracted/CW110259-document-1-0.txt",
+    "native_text_sha256": "ffc2c9c657e8c9ac36ce2877d12857c89823f608840048c62a0d8102da5a502b",
+    "page_breaks": 3,
+    "extraction_status": "text layer extracted; not OCR"
+  },
+  {
+    "name": "CW110259-document-1-1",
+    "source_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7NDlFOUM1OTQtNzc0OS00QzM0LUFCREMtQUJBRjdENTREQjM4fQ%3D%3D",
+    "retrieved_utc": "2026-12-21T19:56:38.608056+00:00",
+    "ocr": false,
+    "request_payload": null,
+    "final_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7NDlFOUM1OTQtNzc0OS00QzM0LUFCREMtQUJBRjdENTREQjM4fQ%3D%3D",
+    "status": 200,
+    "content_type": "application/pdf",
+    "original": "original/CW110259-document-1-1.pdf",
+    "original_sha256": "683a8e117130e526b1a5dcfffc71251c212fd34d055c56c3ae99d1de4e56d4d9",
+    "bytes": 259394,
+    "extraction_command": "pdftotext -layout",
+    "extraction_exit": 0,
+    "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "extracted": "extracted/CW110259-document-1-1.txt",
+    "extracted_sha256": "c59465fd42c776b89816b5db4f498674ae1f2c2e0d0b68aff49286e82b880dee",
+    "native_text": "extracted/CW110259-document-1-1.txt",
+    "native_text_sha256": "c59465fd42c776b89816b5db4f498674ae1f2c2e0d0b68aff49286e82b880dee",
+    "page_breaks": 3,
+    "extraction_status": "text layer extracted; not OCR"
+  },
+  {
+    "name": "CW110259-document-1-2",
+    "source_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7NzQzOENBRkUtNTE1Ni00RTkwLTlDNjEtMjBENkU3RUEyRDczfQ%3D%3D",
+    "retrieved_utc": "2026-12-21T19:56:39.026223+00:00",
+    "ocr": true,
+    "request_payload": null,
+    "final_url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTAyNTnCpkJhc2UgUGVyaW9kwqZ7NzQzOENBRkUtNTE1Ni00RTkwLTlDNjEtMjBENkU3RUEyRDczfQ%3D%3D",
+    "status": 200,
+    "content_type": "application/pdf",
+    "original": "original/CW110259-document-1-2.pdf",
+    "original_sha256": "69ca80810dd7ea9e990d45ec0405afe7d3610ef41a8e4d54af9c4b72bdb43f74",
+    "bytes": 527270,
+    "extraction_command": "pdftotext -layout",
+    "extraction_exit": 0,
+    "engine_version": "pdftotext version 26.01.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "extracted": "ocr/CW110259-document-1-2/combined.txt",
+    "extracted_sha256": "6d7d29b752ebc544fe57c67d38c1e60f7437203781d1bb2dee727d9f96827270",
+    "native_text": "extracted/CW110259-document-1-2.txt",
+    "native_text_sha256": "fa28634f6cfa7bb03ba8be2fad3148b91b2a4e8e0904129a7a03e48c9f99ed37",
+    "page_breaks": 19,
+    "extraction_status": "OCR extracted; needs page-image verification",
+    "ocr_dpi": 150,
+    "ocr_language": "eng",
+    "ocr_engine": "tesseract 5.5.0",
+    "ocr_pages": [
+      {
+        "image": "ocr/CW110259-document-1-2/page-01.png",
+        "image_sha256": "5abdd483a23a1d6aa85bdd6d86877e4011f81496de400fdbca7e04d21dc4a29b",
+        "text": "ocr/CW110259-document-1-2/page-01.txt",
+        "text_sha256": "ae588ce909185ca4a39a7b08d1bef945af1e0c464a551f55676909503c78a6f8"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-02.png",
+        "image_sha256": "9806b4c5df7724937a91e77f160dbc7725b4f0001b32386e5f0990310d44a9d8",
+        "text": "ocr/CW110259-document-1-2/page-02.txt",
+        "text_sha256": "5bb258f473e489f9b7f9bdd7031ecfe6af826e1063f5ad50821b94101fe0ae36"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-03.png",
+        "image_sha256": "bc7dc2a63acee40583a9dc31afbff42582cf2820ccc56a64781d46375bc3ae45",
+        "text": "ocr/CW110259-document-1-2/page-03.txt",
+        "text_sha256": "d6064f2b9857f8ba058bc18fd04fa5bf6e9e96514512e6e835c1456eb7f30c2a"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-04.png",
+        "image_sha256": "87ee0fccb010608596b63acc5d519175c83ecc9bd9034ee997d45373a76dfa89",
+        "text": "ocr/CW110259-document-1-2/page-04.txt",
+        "text_sha256": "ac3442e312ba06be65c049dc80b89d619564d88ec3e785ecf124f2cb328a33ba"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-05.png",
+        "image_sha256": "4615fadb17aa0c1f661ac8698c667bb993a06de0eed8f4cc44f86be348164389",
+        "text": "ocr/CW110259-document-1-2/page-05.txt",
+        "text_sha256": "bc2ced9b8097e88b9dc098d883e26d387c06f8e25dcd903e11857746ea94c641"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-06.png",
+        "image_sha256": "7b3e0705a32a25836a89613c68f91a4f8cc6fbdee0eb9b1cfccb120efe9eefea",
+        "text": "ocr/CW110259-document-1-2/page-06.txt",
+        "text_sha256": "6cd7b8c75e74e0e952db03f3692c103973552e7b3896b78121b7622ab2586138"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-07.png",
+        "image_sha256": "48be95ada9bd632b116b9d55d0754321086a4c516d5858530bef54c12b9ad2dc",
+        "text": "ocr/CW110259-document-1-2/page-07.txt",
+        "text_sha256": "6f85095408885f0441862c3189ad1a09400b957ff71139b80117658401499387"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-08.png",
+        "image_sha256": "76acd8b84f28a21631dd1393364c470d80876f9105838fb5b773c72f0eaaf115",
+        "text": "ocr/CW110259-document-1-2/page-08.txt",
+        "text_sha256": "99fca5eb886bae3e104a40e83bc23f4397db070c683735d5e51ffeacaf127b0a"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-09.png",
+        "image_sha256": "0e4b2f96f73a64e77ed0bc82e87347b2ddf124b7104bfb68b5640d9382827287",
+        "text": "ocr/CW110259-document-1-2/page-09.txt",
+        "text_sha256": "60509f54315e4926287128f6ec0e6ebf6c53c89b55c2ca4b6887981ab844637a"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-10.png",
+        "image_sha256": "dcd247f503b388bb027a9e1ad28eacc7e9650a70a077b7b0d2cb82410aae9ccc",
+        "text": "ocr/CW110259-document-1-2/page-10.txt",
+        "text_sha256": "027a2c9ddc7c159903666b361f7b1f1654c92a05319b2cfe9f0fb42d7b12ffc9"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-11.png",
+        "image_sha256": "0e4edb867ea4850f9c345c5ea7ded78d0f086f676b9ba55dbc904ed62136b644",
+        "text": "ocr/CW110259-document-1-2/page-11.txt",
+        "text_sha256": "31efae49435e8033d5a578b3af40d376cd10298c04e73731ad2d4c284212ccbe"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-12.png",
+        "image_sha256": "c98972e438c2f24624451019556d8098e8434bd24b041c8d69d6667970251a03",
+        "text": "ocr/CW110259-document-1-2/page-12.txt",
+        "text_sha256": "b1b5c59c452a2f37c34b0e17e2ddf06c959289098ac0495981e5dd1eda65091a"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-13.png",
+        "image_sha256": "070d12b81641ababa643b1765832e73611b2ce332f129b637587887e1320648a",
+        "text": "ocr/CW110259-document-1-2/page-13.txt",
+        "text_sha256": "350624e4368da82f18ea8f523acb7cb50e6529cd8cb498384e693451a45658d0"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-14.png",
+        "image_sha256": "8e04b16f5d814f9d3fba755904f8329270e3989f51024d636474a029b4cc9eb6",
+        "text": "ocr/CW110259-document-1-2/page-14.txt",
+        "text_sha256": "d920d632c0d60a412229f3d4c4f5a95a9ae610ac4557faae07cb316b02104a0c"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-15.png",
+        "image_sha256": "54052f5b637a318bdef703c3e9865c8dfce9980d9c433822a067cb8685a6a995",
+        "text": "ocr/CW110259-document-1-2/page-15.txt",
+        "text_sha256": "7a9a3b0f672eb293fe06ebf2c11209e8972776fcb6e545092fb9ed5143c48380"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-16.png",
+        "image_sha256": "5da4353658c6c279fb23f6194a573808ea0d68b2732a647468772a49373c8734",
+        "text": "ocr/CW110259-document-1-2/page-16.txt",
+        "text_sha256": "b17dd55af9053589d3d76197b92eabd97fc9f4fe99ad3ae7144a59c0c205df90"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-17.png",
+        "image_sha256": "0d19960253c64b63da2f1fd0e5ba0f0f4e2c3fe8b28aa4663150b9deef8a53c2",
+        "text": "ocr/CW110259-document-1-2/page-17.txt",
+        "text_sha256": "217127e5756d2aa53d0aaf7f138b89c514bf3cb6578ff9046e804cf08e50f344"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-18.png",
+        "image_sha256": "39dbc3a1145fe6b991c6a8ce49859502b5d90cbd50323239f2627e9e0b9e15be",
+        "text": "ocr/CW110259-document-1-2/page-18.txt",
+        "text_sha256": "230d7fe1524823c4f2b7bb37864db9bbdb74256cf37ff2ae490f654d357decea"
+      },
+      {
+        "image": "ocr/CW110259-document-1-2/page-19.png",
+        "image_sha256": "a41414a4396c81fe67356c6445ceda3b931f977653a827d7efe5c9d605c81d14",
+        "text": "ocr/CW110259-document-1-2/page-19.txt",
+        "text_sha256": "1e13edf2027abd59fdcb3a3b7da6a259409ceef919512c80abc5c4210f3f4728"
+      }
+    ]
+  },
+  {
+    "name": "search-CW106236",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "retrieved_utc": "2026-12-21T19:57:07.417169+00:00",
+    "ocr": false,
+    "request_payload": {
+      "FilterBy": [
+        {
+          "name": "ContractNumber",
+          "value": "CW106236"
+        }
+      ],
+      "OrderBy": []
+    },
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/search",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/search-CW106236.json",
+    "original_sha256": "bbabe6c31ac9839eb736c224cba8a00a0edb315b2bddeda23322551bc42309b3",
+    "bytes": 1586,
+    "result_count": 4
+  },
+  {
+    "name": "CW106236-detail-0",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMDYyMzbCpk9wdGlvbiAz",
+    "retrieved_utc": "2026-12-21T19:57:07.602088+00:00",
+    "ocr": false,
+    "request_payload": null,
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMDYyMzbCpk9wdGlvbiAz",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/CW106236-detail-0.json",
+    "original_sha256": "55cefdf730059779eafc15349f7429dd0e3e0288bbf2d86f6de5a27cf64cef0a",
+    "bytes": 754
+  },
+  {
+    "name": "CW106236-detail-3",
+    "source_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMDYyMzbCpkJhc2UgUGVyaW9k",
+    "retrieved_utc": "2026-12-21T19:57:08.020574+00:00",
+    "ocr": false,
+    "request_payload": null,
+    "final_url": "https://contracts.ocp.dc.gov/api/contracts/details?id=Q1cxMDYyMzbCpkJhc2UgUGVyaW9k",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "original": "original/CW106236-detail-3.json",
+    "original_sha256": "41174ce9063ef78a4d96de0a1aa5b743818a6f14746aff5cb8d79ee4298e6b1c",
+    "bytes": 757
+  }
+]

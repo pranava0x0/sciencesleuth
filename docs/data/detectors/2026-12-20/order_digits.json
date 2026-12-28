@@ -1,0 +1,1136 @@
+{
+ "name": "order_digits",
+ "category": "Leading digits of purchase order totals",
+ "question": "Which leading digits appear more often in order totals than Benford\u2019s law predicts, and at which agencies?",
+ "run_date": "2026-12-20",
+ "params": {
+  "min_amount": 10,
+  "agency_min": 1000,
+  "list_pairs": 8,
+  "fdr": 0.05,
+  "bands": {
+   "close": 0.0012,
+   "acceptable": 0.0018,
+   "marginal": 0.0022
+  }
+ },
+ "inputs": {
+  "orders": {
+   "retrieved": "2026-12-20",
+   "capture": "Fetched by scripts/dc_order_amounts_fetch.py.",
+   "query": null
+  }
+ },
+ "queries": {},
+ "result": {
+  "summary": "Across 83,595 orders the first-two-digit mean absolute deviation is 0.0028 (does not conform on Nigrini\u2019s bands). Totals beginning 99 appear 1,992 times against 365 expected; the next are 50, 70, 90. 9 of 23 agencies with 1,000 or more orders use totals beginning 99 more than the other agencies do, after false-discovery control.",
+  "orders": 83595,
+  "mad": 0.00285,
+  "band": "does not conform",
+  "lead_pair": 99,
+  "pairs": [
+   {
+    "digits": 99,
+    "orders": 1992,
+    "expected": 365,
+    "z": 85.4,
+    "by_size": [
+     [
+      "$1,000 to under $10,000",
+      1302
+     ],
+     [
+      "$10,000 to under $100,000",
+      369
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      256
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCPS",
+      534
+     ],
+     [
+      "DDOT",
+      150
+     ],
+     [
+      "DGS",
+      139
+     ]
+    ]
+   },
+   {
+    "digits": 50,
+    "orders": 2179,
+    "expected": 719,
+    "z": 54.7,
+    "by_size": [
+     [
+      "$1,000 to under $10,000",
+      1013
+     ],
+     [
+      "$10,000 to under $100,000",
+      864
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      200
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCPS",
+      290
+     ],
+     [
+      "CAH",
+      174
+     ],
+     [
+      "DGS",
+      165
+     ]
+    ]
+   },
+   {
+    "digits": 70,
+    "orders": 1111,
+    "expected": 515,
+    "z": 26.3,
+    "by_size": [
+     [
+      "$1,000 to under $10,000",
+      623
+     ],
+     [
+      "$10,000 to under $100,000",
+      341
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      104
+     ]
+    ],
+    "top_agencies": [
+     [
+      "CAH",
+      334
+     ],
+     [
+      "DCPS",
+      130
+     ],
+     [
+      "DGS",
+      47
+     ]
+    ]
+   },
+   {
+    "digits": 90,
+    "orders": 886,
+    "expected": 401,
+    "z": 24.3,
+    "by_size": [
+     [
+      "$1,000 to under $10,000",
+      453
+     ],
+     [
+      "$10,000 to under $100,000",
+      289
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      81
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCPS",
+      122
+     ],
+     [
+      "CAH",
+      102
+     ],
+     [
+      "DGS",
+      61
+     ]
+    ]
+   },
+   {
+    "digits": 75,
+    "orders": 976,
+    "expected": 481,
+    "z": 22.6,
+    "by_size": [
+     [
+      "$10,000 to under $100,000",
+      418
+     ],
+     [
+      "$1,000 to under $10,000",
+      312
+     ],
+     [
+      "$100 to under $1,000",
+      156
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCNG",
+      128
+     ],
+     [
+      "DCPS",
+      126
+     ],
+     [
+      "DGS",
+      102
+     ]
+    ]
+   },
+   {
+    "digits": 10,
+    "orders": 4644,
+    "expected": 3460,
+    "z": 20.6,
+    "by_size": [
+     [
+      "$10,000 to under $100,000",
+      2248
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      1647
+     ],
+     [
+      "$1,000 to under $10,000",
+      455
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCPS",
+      606
+     ],
+     [
+      "DGS",
+      475
+     ],
+     [
+      "DBH",
+      300
+     ]
+    ]
+   },
+   {
+    "digits": 80,
+    "orders": 851,
+    "expected": 451,
+    "z": 18.9,
+    "by_size": [
+     [
+      "$1,000 to under $10,000",
+      413
+     ],
+     [
+      "$10,000 to under $100,000",
+      293
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      65
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCPS",
+      141
+     ],
+     [
+      "CAH",
+      63
+     ],
+     [
+      "DBH",
+      48
+     ]
+    ]
+   },
+   {
+    "digits": 60,
+    "orders": 1052,
+    "expected": 600,
+    "z": 18.5,
+    "by_size": [
+     [
+      "$10,000 to under $100,000",
+      454
+     ],
+     [
+      "$1,000 to under $10,000",
+      431
+     ],
+     [
+      "$100,000 to under $1,000,000",
+      101
+     ]
+    ],
+    "top_agencies": [
+     [
+      "DCPS",
+      165
+     ],
+     [
+      "DGS",
+      95
+     ],
+     [
+      "DBH",
+      62
+     ]
+    ]
+   }
+  ],
+  "agencies": [
+   {
+    "agency": "DCPS",
+    "orders": 14812,
+    "mad": 0.0028,
+    "band": "does not conform",
+    "lead_pair_orders": 534,
+    "lead_pair_share": 0.0361,
+    "other_agencies_share": 0.0212,
+    "p": 1.9e-30,
+    "most_common": [
+     [
+      10,
+      606
+     ],
+     [
+      99,
+      534
+     ],
+     [
+      15,
+      461
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DDOT",
+    "orders": 3026,
+    "mad": 0.0036,
+    "band": "does not conform",
+    "lead_pair_orders": 150,
+    "lead_pair_share": 0.0496,
+    "other_agencies_share": 0.0229,
+    "p": 9.5e-18,
+    "most_common": [
+     [
+      99,
+      150
+     ],
+     [
+      10,
+      144
+     ],
+     [
+      15,
+      87
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DPR",
+    "orders": 1083,
+    "mad": 0.0045,
+    "band": "does not conform",
+    "lead_pair_orders": 52,
+    "lead_pair_share": 0.048,
+    "other_agencies_share": 0.0235,
+    "p": 1.9e-06,
+    "most_common": [
+     [
+      10,
+      53
+     ],
+     [
+      99,
+      52
+     ],
+     [
+      25,
+      34
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DOC",
+    "orders": 1072,
+    "mad": 0.0058,
+    "band": "does not conform",
+    "lead_pair_orders": 49,
+    "lead_pair_share": 0.0457,
+    "other_agencies_share": 0.0235,
+    "p": 1.4e-05,
+    "most_common": [
+     [
+      10,
+      82
+     ],
+     [
+      90,
+      54
+     ],
+     [
+      99,
+      49
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DPW",
+    "orders": 1527,
+    "mad": 0.0057,
+    "band": "does not conform",
+    "lead_pair_orders": 61,
+    "lead_pair_share": 0.0399,
+    "other_agencies_share": 0.0235,
+    "p": 7e-05,
+    "most_common": [
+     [
+      10,
+      153
+     ],
+     [
+      50,
+      67
+     ],
+     [
+      99,
+      61
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "OSSE",
+    "orders": 2233,
+    "mad": 0.0045,
+    "band": "does not conform",
+    "lead_pair_orders": 82,
+    "lead_pair_share": 0.0367,
+    "other_agencies_share": 0.0235,
+    "p": 7.7e-05,
+    "most_common": [
+     [
+      17,
+      95
+     ],
+     [
+      10,
+      90
+     ],
+     [
+      99,
+      82
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DBH",
+    "orders": 3325,
+    "mad": 0.0045,
+    "band": "does not conform",
+    "lead_pair_orders": 103,
+    "lead_pair_share": 0.031,
+    "other_agencies_share": 0.0235,
+    "p": 0.0038,
+    "most_common": [
+     [
+      10,
+      300
+     ],
+     [
+      50,
+      130
+     ],
+     [
+      20,
+      125
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DOEE",
+    "orders": 1245,
+    "mad": 0.0041,
+    "band": "does not conform",
+    "lead_pair_orders": 44,
+    "lead_pair_share": 0.0353,
+    "other_agencies_share": 0.0237,
+    "p": 0.0066,
+    "most_common": [
+     [
+      10,
+      67
+     ],
+     [
+      99,
+      44
+     ],
+     [
+      12,
+      40
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "FEMS",
+    "orders": 1019,
+    "mad": 0.0063,
+    "band": "does not conform",
+    "lead_pair_orders": 36,
+    "lead_pair_share": 0.0353,
+    "other_agencies_share": 0.0237,
+    "p": 0.013,
+    "most_common": [
+     [
+      10,
+      162
+     ],
+     [
+      50,
+      43
+     ],
+     [
+      99,
+      36
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DCPL",
+    "orders": 2210,
+    "mad": 0.0034,
+    "band": "does not conform",
+    "lead_pair_orders": 63,
+    "lead_pair_share": 0.0285,
+    "other_agencies_share": 0.0237,
+    "p": 0.081,
+    "most_common": [
+     [
+      10,
+      128
+     ],
+     [
+      15,
+      71
+     ],
+     [
+      11,
+      66
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DOES",
+    "orders": 2193,
+    "mad": 0.0052,
+    "band": "does not conform",
+    "lead_pair_orders": 55,
+    "lead_pair_share": 0.0251,
+    "other_agencies_share": 0.0238,
+    "p": 0.37,
+    "most_common": [
+     [
+      50,
+      128
+     ],
+     [
+      47,
+      93
+     ],
+     [
+      15,
+      81
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DOH",
+    "orders": 2448,
+    "mad": 0.0031,
+    "band": "does not conform",
+    "lead_pair_orders": 53,
+    "lead_pair_share": 0.0217,
+    "other_agencies_share": 0.0239,
+    "p": 0.78,
+    "most_common": [
+     [
+      10,
+      161
+     ],
+     [
+      12,
+      93
+     ],
+     [
+      15,
+      83
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "OCFO",
+    "orders": 2309,
+    "mad": 0.0028,
+    "band": "does not conform",
+    "lead_pair_orders": 42,
+    "lead_pair_share": 0.0182,
+    "other_agencies_share": 0.024,
+    "p": 0.97,
+    "most_common": [
+     [
+      11,
+      91
+     ],
+     [
+      10,
+      84
+     ],
+     [
+      15,
+      77
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "CAH",
+    "orders": 2841,
+    "mad": 0.0092,
+    "band": "does not conform",
+    "lead_pair_orders": 17,
+    "lead_pair_share": 0.006,
+    "other_agencies_share": 0.0245,
+    "p": 1.0,
+    "most_common": [
+     [
+      70,
+      334
+     ],
+     [
+      15,
+      198
+     ],
+     [
+      10,
+      180
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DCNG",
+    "orders": 1661,
+    "mad": 0.005,
+    "band": "does not conform",
+    "lead_pair_orders": 5,
+    "lead_pair_share": 0.003,
+    "other_agencies_share": 0.0243,
+    "p": 1.0,
+    "most_common": [
+     [
+      15,
+      142
+     ],
+     [
+      75,
+      128
+     ],
+     [
+      10,
+      85
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DDS",
+    "orders": 1974,
+    "mad": 0.0037,
+    "band": "does not conform",
+    "lead_pair_orders": 13,
+    "lead_pair_share": 0.0066,
+    "other_agencies_share": 0.0242,
+    "p": 1.0,
+    "most_common": [
+     [
+      25,
+      161
+     ],
+     [
+      10,
+      83
+     ],
+     [
+      50,
+      70
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DFS",
+    "orders": 1245,
+    "mad": 0.0031,
+    "band": "does not conform",
+    "lead_pair_orders": 14,
+    "lead_pair_share": 0.0112,
+    "other_agencies_share": 0.024,
+    "p": 1.0,
+    "most_common": [
+     [
+      10,
+      48
+     ],
+     [
+      11,
+      37
+     ],
+     [
+      13,
+      36
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DGS",
+    "orders": 7467,
+    "mad": 0.0026,
+    "band": "does not conform",
+    "lead_pair_orders": 139,
+    "lead_pair_share": 0.0186,
+    "other_agencies_share": 0.0243,
+    "p": 1.0,
+    "most_common": [
+     [
+      10,
+      475
+     ],
+     [
+      12,
+      231
+     ],
+     [
+      15,
+      224
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DHCF",
+    "orders": 2614,
+    "mad": 0.0029,
+    "band": "does not conform",
+    "lead_pair_orders": 21,
+    "lead_pair_share": 0.008,
+    "other_agencies_share": 0.0243,
+    "p": 1.0,
+    "most_common": [
+     [
+      11,
+      108
+     ],
+     [
+      18,
+      96
+     ],
+     [
+      10,
+      92
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "DHS",
+    "orders": 1767,
+    "mad": 0.0029,
+    "band": "does not conform",
+    "lead_pair_orders": 22,
+    "lead_pair_share": 0.0125,
+    "other_agencies_share": 0.0241,
+    "p": 1.0,
+    "most_common": [
+     [
+      14,
+      73
+     ],
+     [
+      10,
+      55
+     ],
+     [
+      12,
+      52
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "MPD",
+    "orders": 1335,
+    "mad": 0.0033,
+    "band": "does not conform",
+    "lead_pair_orders": 11,
+    "lead_pair_share": 0.0082,
+    "other_agencies_share": 0.0241,
+    "p": 1.0,
+    "most_common": [
+     [
+      10,
+      74
+     ],
+     [
+      12,
+      45
+     ],
+     [
+      13,
+      45
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "OAG",
+    "orders": 3067,
+    "mad": 0.002,
+    "band": "marginal",
+    "lead_pair_orders": 18,
+    "lead_pair_share": 0.0059,
+    "other_agencies_share": 0.0245,
+    "p": 1.0,
+    "most_common": [
+     [
+      10,
+      159
+     ],
+     [
+      11,
+      119
+     ],
+     [
+      12,
+      118
+     ]
+    ],
+    "passes_fdr": false
+   },
+   {
+    "agency": "OCTO",
+    "orders": 4950,
+    "mad": 0.0022,
+    "band": "marginal",
+    "lead_pair_orders": 33,
+    "lead_pair_share": 0.0067,
+    "other_agencies_share": 0.0249,
+    "p": 1.0,
+    "most_common": [
+     [
+      11,
+      199
+     ],
+     [
+      10,
+      174
+     ],
+     [
+      14,
+      169
+     ]
+    ],
+    "passes_fdr": false
+   }
+  ],
+  "whole_dollar_share": 0.575,
+  "ends_00_share_over_1000": 0.296,
+  "flags": [
+   {
+    "agency": "DCPS",
+    "orders": 14812,
+    "mad": 0.0028,
+    "band": "does not conform",
+    "lead_pair_orders": 534,
+    "lead_pair_share": 0.0361,
+    "other_agencies_share": 0.0212,
+    "p": 1.9e-30,
+    "most_common": [
+     [
+      10,
+      606
+     ],
+     [
+      99,
+      534
+     ],
+     [
+      15,
+      461
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DDOT",
+    "orders": 3026,
+    "mad": 0.0036,
+    "band": "does not conform",
+    "lead_pair_orders": 150,
+    "lead_pair_share": 0.0496,
+    "other_agencies_share": 0.0229,
+    "p": 9.5e-18,
+    "most_common": [
+     [
+      99,
+      150
+     ],
+     [
+      10,
+      144
+     ],
+     [
+      15,
+      87
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DPR",
+    "orders": 1083,
+    "mad": 0.0045,
+    "band": "does not conform",
+    "lead_pair_orders": 52,
+    "lead_pair_share": 0.048,
+    "other_agencies_share": 0.0235,
+    "p": 1.9e-06,
+    "most_common": [
+     [
+      10,
+      53
+     ],
+     [
+      99,
+      52
+     ],
+     [
+      25,
+      34
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DOC",
+    "orders": 1072,
+    "mad": 0.0058,
+    "band": "does not conform",
+    "lead_pair_orders": 49,
+    "lead_pair_share": 0.0457,
+    "other_agencies_share": 0.0235,
+    "p": 1.4e-05,
+    "most_common": [
+     [
+      10,
+      82
+     ],
+     [
+      90,
+      54
+     ],
+     [
+      99,
+      49
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DPW",
+    "orders": 1527,
+    "mad": 0.0057,
+    "band": "does not conform",
+    "lead_pair_orders": 61,
+    "lead_pair_share": 0.0399,
+    "other_agencies_share": 0.0235,
+    "p": 7e-05,
+    "most_common": [
+     [
+      10,
+      153
+     ],
+     [
+      50,
+      67
+     ],
+     [
+      99,
+      61
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "OSSE",
+    "orders": 2233,
+    "mad": 0.0045,
+    "band": "does not conform",
+    "lead_pair_orders": 82,
+    "lead_pair_share": 0.0367,
+    "other_agencies_share": 0.0235,
+    "p": 7.7e-05,
+    "most_common": [
+     [
+      17,
+      95
+     ],
+     [
+      10,
+      90
+     ],
+     [
+      99,
+      82
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DBH",
+    "orders": 3325,
+    "mad": 0.0045,
+    "band": "does not conform",
+    "lead_pair_orders": 103,
+    "lead_pair_share": 0.031,
+    "other_agencies_share": 0.0235,
+    "p": 0.0038,
+    "most_common": [
+     [
+      10,
+      300
+     ],
+     [
+      50,
+      130
+     ],
+     [
+      20,
+      125
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "DOEE",
+    "orders": 1245,
+    "mad": 0.0041,
+    "band": "does not conform",
+    "lead_pair_orders": 44,
+    "lead_pair_share": 0.0353,
+    "other_agencies_share": 0.0237,
+    "p": 0.0066,
+    "most_common": [
+     [
+      10,
+      67
+     ],
+     [
+      99,
+      44
+     ],
+     [
+      12,
+      40
+     ]
+    ],
+    "passes_fdr": true
+   },
+   {
+    "agency": "FEMS",
+    "orders": 1019,
+    "mad": 0.0063,
+    "band": "does not conform",
+    "lead_pair_orders": 36,
+    "lead_pair_share": 0.0353,
+    "other_agencies_share": 0.0237,
+    "p": 0.013,
+    "most_common": [
+     [
+      10,
+      162
+     ],
+     [
+      50,
+      43
+     ],
+     [
+      99,
+      36
+     ]
+    ],
+    "passes_fdr": true
+   }
+  ],
+  "sources": [
+   {
+    "label": "DC purchase orders, Open Data DC",
+    "url": "https://opendata.dc.gov/datasets/purchase-orders"
+   },
+   {
+    "label": "Nigrini\u2019s tests, summarised from Forensic Analytics chapter 11",
+    "url": "https://ideascripting.com/node/6"
+   },
+   {
+    "label": "Cerqueti and Lupi on the conformity bands",
+    "url": "https://ar5iv.labs.arxiv.org/html/2202.05237"
+   },
+   {
+    "label": "Journal of Accountancy, Benford\u2019s law and journal entries",
+    "url": "https://www.journalofaccountancy.com/issues/2022/sep/using-benfords-law-reveal-journal-entry-irregularities/"
+   }
+  ],
+  "limits": [
+   "Benford\u2019s law fits amounts that arise from many multiplied quantities. Order totals include ceilings, grants of fixed size, rents and catalogue prices, which break it with nothing wrong.",
+   "The bands are rules of thumb. Cerqueti and Lupi show the statistic depends on sample size, so a band is not a test result.",
+   "Totals beginning 99 include $99,000 to $99,999 (under the $100,000 small purchase limit) and $990,000 to $999,999 (under the $1 million Council line). Those thresholds have their own checks.",
+   "A revised order shows only its latest total."
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "source": "https://opendata.maryland.gov/d/7syw-q4cy",
+ "dataset_name": "State of Maryland Payments Data: FY2008 to FY2024",
+ "rows_updated_epoch": 1796651100,
+ "retrieved": "2026-12-20",
+ "by_fiscal_year": [
+  {
+   "fiscal_year": 2019,
+   "records": 20067,
+   "total": "30320726617.77"
+  },
+  {
+   "fiscal_year": 2020,
+   "records": 21520,
+   "total": "32926283982.95"
+  },
+  {
+   "fiscal_year": 2021,
+   "records": 23806,
+   "total": "34670078096.04"
+  },
+  {
+   "fiscal_year": 2022,
+   "records": 23979,
+   "total": "36656748837.50"
+  },
+  {
+   "fiscal_year": 2023,
+   "records": 22320,
+   "total": "39277722859.48"
+  },
+  {
+   "fiscal_year": 2024,
+   "records": 22614,
+   "total": "40390013646.72"
+  },
+  {
+   "fiscal_year": 2025,
+   "records": 23221,
+   "total": "43703480470.19"
+  },
+  {
+   "fiscal_year": 2026,
+   "records": 23166,
+   "total": "45536152938.14"
+  }
+ ],
+ "partial_fiscal_year_2027": {
+  "records": 16062,
+  "total": "22685717885.36"
+ }
+}

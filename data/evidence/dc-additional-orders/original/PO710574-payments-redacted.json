@@ -1,0 +1,21 @@
+{
+  "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+  "request": {
+    "PONumber": "PO710574"
+  },
+  "retrieved_utc": "2026-12-22T15:34:01.809321+00:00",
+  "source_sha256": "e19dea9020415615ec42885142d89852f920c9bd768499a008f2b2b8486ad7f6",
+  "rows": [
+    {
+      "AgencyName": "DCPS",
+      "PONumber": "PO710574",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$9,994.30",
+      "PaymentDate": "10/22/2024",
+      "VoucherNumber": "VOO02766",
+      "ContractNumber": "C12770-V3"
+    }
+  ],
+  "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+}
