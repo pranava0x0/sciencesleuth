@@ -1,0 +1,468 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed to this compact form; the sandbox shell could not reach the host. `python3 scripts/dc_card_limits.py --fetch` rebuilds this file from live responses.",
+ "query_id": "abc_by_agency_year",
+ "rows": [
+  {
+   "agency": "Homeland Security/Emergency Management",
+   "year": 2025,
+   "near_limit": false,
+   "count": 1,
+   "total": 3267.47
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2024,
+   "near_limit": false,
+   "count": 4,
+   "total": 13969.15
+  },
+  {
+   "agency": "Department of Youth Rehabilitation Services",
+   "year": 2024,
+   "near_limit": false,
+   "count": 1,
+   "total": 2982.72
+  },
+  {
+   "agency": "Department of Consumer & Regulatory Affairs",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 1555.5
+  },
+  {
+   "agency": "Department on Disability Services",
+   "year": 2025,
+   "near_limit": false,
+   "count": 4,
+   "total": 3106.46
+  },
+  {
+   "agency": "Department of Insurance, Securities & Banking",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 3721.8
+  },
+  {
+   "agency": "Department of Employment Services",
+   "year": 2025,
+   "near_limit": false,
+   "count": 7,
+   "total": 11295.03
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2024,
+   "near_limit": false,
+   "count": 186,
+   "total": 373523.07
+  },
+  {
+   "agency": "Office of the State Superintendent of Education",
+   "year": 2024,
+   "near_limit": false,
+   "count": 9,
+   "total": 7036.28
+  },
+  {
+   "agency": "Board of Elections & Ethics",
+   "year": 2024,
+   "near_limit": true,
+   "count": 1,
+   "total": 4998.42
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2022,
+   "near_limit": false,
+   "count": 9,
+   "total": 20232.85
+  },
+  {
+   "agency": "Office of the Secretary",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 1913.11
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2024,
+   "near_limit": true,
+   "count": 4,
+   "total": 19896.57
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2022,
+   "near_limit": true,
+   "count": 3,
+   "total": 14953.14
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "year": 2023,
+   "near_limit": false,
+   "count": 6,
+   "total": 4208.5
+  },
+  {
+   "agency": "Department of Employment Services",
+   "year": 2024,
+   "near_limit": false,
+   "count": 4,
+   "total": 5116.43
+  },
+  {
+   "agency": "Department of Mental Health",
+   "year": 2024,
+   "near_limit": true,
+   "count": 1,
+   "total": 4926.41
+  },
+  {
+   "agency": "Unknown New Agency",
+   "year": 2025,
+   "near_limit": false,
+   "count": 5,
+   "total": 14256.45
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2025,
+   "near_limit": true,
+   "count": 1,
+   "total": 4962.5
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2024,
+   "near_limit": true,
+   "count": 54,
+   "total": 268902.6
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "year": 2024,
+   "near_limit": false,
+   "count": 18,
+   "total": 10358.06
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 1979.7
+  },
+  {
+   "agency": "Board of Elections & Ethics",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 1880.63
+  },
+  {
+   "agency": "Fire & Emergency Medical Services",
+   "year": 2024,
+   "near_limit": true,
+   "count": 2,
+   "total": 9997.84
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2023,
+   "near_limit": true,
+   "count": 1,
+   "total": 4963.78
+  },
+  {
+   "agency": "District Department of Transportation",
+   "year": 2025,
+   "near_limit": false,
+   "count": 4,
+   "total": 16157.52
+  },
+  {
+   "agency": "Public Service Commission",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 3511.76
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "year": 2024,
+   "near_limit": true,
+   "count": 1,
+   "total": 4931.0
+  },
+  {
+   "agency": "Office of the State Superintendent of Education",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 1555.32
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2025,
+   "near_limit": true,
+   "count": 82,
+   "total": 407555.6
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2025,
+   "near_limit": false,
+   "count": 232,
+   "total": 449351.18
+  },
+  {
+   "agency": "Office of the State Superintendent of Education",
+   "year": 2024,
+   "near_limit": true,
+   "count": 2,
+   "total": 9923.25
+  },
+  {
+   "agency": "Office of the State Superintendent of Education",
+   "year": 2025,
+   "near_limit": false,
+   "count": 4,
+   "total": 8359.84
+  },
+  {
+   "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+   "year": 2024,
+   "near_limit": false,
+   "count": 2,
+   "total": 7988.17
+  },
+  {
+   "agency": "Office of the Attorney General",
+   "year": 2024,
+   "near_limit": false,
+   "count": 2,
+   "total": 3412.18
+  },
+  {
+   "agency": "Office of the Secretary",
+   "year": 2025,
+   "near_limit": false,
+   "count": 2,
+   "total": 11786.69
+  },
+  {
+   "agency": "Department of Mental Health",
+   "year": 2025,
+   "near_limit": false,
+   "count": 4,
+   "total": 4117.7
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "year": 2022,
+   "near_limit": false,
+   "count": 2,
+   "total": 2101.91
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2022,
+   "near_limit": true,
+   "count": 2,
+   "total": 9980.6
+  },
+  {
+   "agency": "Unknown New Agency",
+   "year": 2024,
+   "near_limit": false,
+   "count": 4,
+   "total": 9555.33
+  },
+  {
+   "agency": "Office of the Attorney General",
+   "year": 2025,
+   "near_limit": false,
+   "count": 1,
+   "total": 4899.07
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 3997.67
+  },
+  {
+   "agency": "Department of Public Works",
+   "year": 2025,
+   "near_limit": false,
+   "count": 1,
+   "total": 1794.0
+  },
+  {
+   "agency": "Office of the Secretary",
+   "year": 2025,
+   "near_limit": true,
+   "count": 1,
+   "total": 4997.31
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "year": 2025,
+   "near_limit": false,
+   "count": 6,
+   "total": 1786.67
+  },
+  {
+   "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 3258.8
+  },
+  {
+   "agency": "Board of Elections & Ethics",
+   "year": 2025,
+   "near_limit": false,
+   "count": 2,
+   "total": 12671.02
+  },
+  {
+   "agency": "Department of Public Works",
+   "year": 2024,
+   "near_limit": false,
+   "count": 1,
+   "total": 1648.46
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2023,
+   "near_limit": true,
+   "count": 11,
+   "total": 54701.14
+  },
+  {
+   "agency": "Board of Elections & Ethics",
+   "year": 2024,
+   "near_limit": false,
+   "count": 3,
+   "total": 9712.45
+  },
+  {
+   "agency": "Department of Consumer & Regulatory Affairs",
+   "year": 2025,
+   "near_limit": false,
+   "count": 2,
+   "total": 937.67
+  },
+  {
+   "agency": "Department of Mental Health",
+   "year": 2023,
+   "near_limit": false,
+   "count": 1,
+   "total": 2457.5
+  },
+  {
+   "agency": "DC Department of Human Resources",
+   "year": 2024,
+   "near_limit": false,
+   "count": 1,
+   "total": 3093.72
+  },
+  {
+   "agency": "District Department of the Environment",
+   "year": 2024,
+   "near_limit": false,
+   "count": 1,
+   "total": 2039.9
+  },
+  {
+   "agency": "City Administrator/Deputy Mayor",
+   "year": 2025,
+   "near_limit": false,
+   "count": 1,
+   "total": 2271.12
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "year": 2024,
+   "near_limit": true,
+   "count": 2,
+   "total": 9942.07
+  },
+  {
+   "agency": "Office of the Secretary",
+   "year": 2024,
+   "near_limit": false,
+   "count": 4,
+   "total": 10686.5
+  },
+  {
+   "agency": "Department of Insurance, Securities & Banking",
+   "year": 2024,
+   "near_limit": false,
+   "count": 2,
+   "total": 3704.86
+  },
+  {
+   "agency": "Department of Motor Vehicles",
+   "year": 2024,
+   "near_limit": false,
+   "count": 1,
+   "total": 3228.14
+  },
+  {
+   "agency": "Department of Insurance, Securities & Banking",
+   "year": 2025,
+   "near_limit": false,
+   "count": 1,
+   "total": 4581.2
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "year": 2023,
+   "near_limit": false,
+   "count": 63,
+   "total": 124670.74
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "year": 2024,
+   "near_limit": false,
+   "count": 4,
+   "total": 12324.99
+  },
+  {
+   "agency": "Department of Mental Health",
+   "year": 2024,
+   "near_limit": false,
+   "count": 12,
+   "total": 20469.8
+  },
+  {
+   "agency": "Department of Human Services",
+   "year": 2024,
+   "near_limit": false,
+   "count": 1,
+   "total": 169.95
+  },
+  {
+   "agency": "Fire & Emergency Medical Services",
+   "year": 2025,
+   "near_limit": false,
+   "count": 1,
+   "total": 3976.0
+  }
+ ],
+ "query_where": "VENDOR_NAME LIKE 'ABC TECHNICAL%' OR VENDOR_NAME LIKE '%BAYNE%' OR VENDOR_NAME LIKE 'MDM%'",
+ "names_with_no_rows": [
+  "%BAYNE%",
+  "MDM%"
+ ]
+}

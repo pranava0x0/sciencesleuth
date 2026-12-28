@@ -1,0 +1,98 @@
+{
+ "key": "apco",
+ "name": "Association of Public-Safety Communications Officials (APCO)",
+ "retrieved": "2026-12-20",
+ "summary": "APCO International is a non-profit professional association for people who run 911 and other public-safety communications systems. It is based in Daytona Beach, Florida, sells training courses for 911 call-takers and dispatchers, and certifies agencies' training programmes against its own standards. The DC 911 office buys APCO courses and holds an APCO training accreditation.",
+ "facts": [
+  {
+   "topic": "identity",
+   "statement": "APCO says it was founded in 1935 and has more than 45,000 members who manage, operate and support public-safety communications systems.",
+   "source_title": "APCO International, 'About APCO'",
+   "source_url": "https://www.apcointl.org/about-apco/",
+   "source_date": "",
+   "quote": "Founded in 1935, APCO International is the world's oldest and largest organization of public safety communications professionals",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "identity",
+   "statement": "It is based in Daytona Beach, Florida, with executive offices in Alexandria, Virginia.",
+   "source_title": "APCO International, 'About APCO'",
+   "source_url": "https://www.apcointl.org/about-apco/",
+   "source_date": "",
+   "quote": "The association is based in Daytona Beach, Florida, with executive offices in Alexandria, VA",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "The Internal Revenue Service lists the association (EIN 63-0461885) in Daytona Beach, Florida as a 501(c)(3) organisation.",
+   "source_title": "ProPublica Nonprofit Explorer API, Association of Public-Safety Communications Officials-International",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/630461885",
+   "source_date": "",
+   "quote": "\"city\":\"Daytona Beach\",\"state\":\"FL\"",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "Its tax return for the year ending June 2025 reported revenue of $17,621,801 and expenses of $15,528,205.",
+   "source_title": "ProPublica Nonprofit Explorer API (Form 990 extracts)",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/630461885",
+   "source_date": "2025",
+   "quote": "\"totrevenue\":17621801",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "federal",
+   "statement": "USAspending lists 19 federal contracts to the association since fiscal year 2008 with a combined value of about $4.6 million, about $4.1 million of it from the Department of Homeland Security for radio-equipment compliance testing (the 'P25' programme).",
+   "source_title": "USAspending.gov API, spending_by_award contract search for recipient 'ASSOCIATION OF PUBLIC-SAFETY-COMMUNICATIONS OFFICIALS' (POST query)",
+   "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+   "source_date": "2022-04-01",
+   "quote": "\"Award Amount\":2451505.42,\"Awarding Agency\":\"Department of Homeland Security\",\"Start Date\":\"2022-04-01\",\"Description\":\"SERVICES WITH APCO FOR THE P25 CAP PROGRAM.\"",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "federal",
+   "statement": "The same search lists Department of Homeland Security grant records from 2014 for a radio-standards and frequency database project, the largest $1,549,591.",
+   "source_title": "USAspending.gov API, spending_by_award grant search for the same recipient (POST query)",
+   "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+   "source_date": "2014-09-08",
+   "quote": "\"Award Amount\":1549591.0,\"Awarding Agency\":\"Department of Homeland Security\",\"Start Date\":\"2014-09-08\"",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "APCO runs a certification for agencies' training programmes, which it describes as a way to show that training meets APCO's published national standards.",
+   "source_title": "APCO International, 'Agencies Receive APCO Agency Training Program Certification'",
+   "source_url": "https://www.apcointl.org/psc/agencies-receive-apco-agency-training-program-certification-3/",
+   "source_date": "",
+   "quote": "Public safety agencies use the APCO International Agency Training Program Certification as a formal mechanism to ensure their training programs meet APCO American National Standards (ANS)",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "performance",
+   "statement": "The DC Office of Unified Communications said in July 2025 that it had earned its first APCO training programme accreditation, and that APCO gave the office a technology award at its annual conference. These are recognitions given by the vendor to its customer, not an evaluation of the vendor.",
+   "source_title": "DC Office of Unified Communications, 'Office of Unified Communications Receives Industry Technology Award and Program Accreditation at APCO'",
+   "source_url": "https://ouc.dc.gov/node/1793341",
+   "source_date": "2025-07-31",
+   "quote": "OUC was recognized for achieving its first Agency Training Program Accreditation , a Project 33® Initiative, through APCO",
+   "confidence": "read-source"
+  }
+ ],
+ "not_found": [
+  "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"APCO\" or \"Public-Safety Communications\" (https://ocp.dc.gov/page/excluded-parties-list)",
+  "DC Inspector General site search for \"APCO\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=APCO). This searches page titles and summaries, not the full text of every report.",
+  "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names APCO.",
+  "No audit finding, contract dispute, lawsuit or US Department of Justice release naming APCO International as a contractor was found by web search on 2026-12-20 (query: DC Office of Unified Communications APCO training audit). Audits of the DC 911 office exist but none was found that names APCO.",
+  "No public evaluation of the APCO courses DC bought was found."
+ ],
+ "could_not_check": [
+  "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+  "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+  "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+  "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+  "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+  "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+  "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+  "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+  "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run"
+ ]
+}

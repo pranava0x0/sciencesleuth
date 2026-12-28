@@ -1,0 +1,49 @@
+.barometers {--inkblue:#153949; --ocean:#095e64; --rust:#913811}
+.barometers #atlas {max-width:880px; background:#e8f2f3; color:var(--inkblue); border-top:3px solid var(--inkblue); font-variant-numeric:tabular-nums}
+.barometers #atlas:not([hidden]) {display:grid; grid-template-columns:46% 54%; align-items:center}
+.barometers .picker {min-width:0; padding:22px clamp(18px,3vw,42px)}
+.barometers .years {display:flex; margin-bottom:18px}
+.barometers button,.barometers select {background:#fff; font:600 16px/1.25 system-ui,sans-serif; color:var(--inkblue); border:1px solid var(--inkblue); min-height:44px; cursor:pointer; transition:none}
+.barometers button {flex:1; padding:5px 8px}
+.barometers button:hover {text-decoration:underline; text-underline-offset:3px}
+.barometers button[aria-pressed=true] {background:var(--inkblue); color:white}
+.barometers :is(select,button):focus-visible {outline:3px solid var(--rust); outline-offset:3px}
+.barometers label {display:block; margin-bottom:5px; font-weight:600}
+.barometers select {width:100%; padding:6px 10px; border-radius:0}
+.barometers .reading {margin-top:22px; line-height:1.5}
+.barometers .reading p {margin:0}
+.barometers #offset {font:400 clamp(36px,4vw,55px)/1.15 Georgia,serif; letter-spacing:-.025em; color:var(--inkblue)}
+.barometers dl {margin:18px 0 0; font-size:16px}
+.barometers dt {color:var(--ocean); font-weight:650}
+.barometers dt:nth-of-type(2) {color:var(--rust); margin-top:10px}
+.barometers dd {margin:0}
+.barometers svg {width:100%; display:block; background:#d8e9eb}
+.barometers svg text {fill:var(--inkblue); font:600 15px system-ui,sans-serif; stroke:#d8e9eb; stroke-width:4px; paint-order:stroke}
+.barometers .geo text {font-size:13px; fill:#395e6c}
+.barometers .other {stroke:#638590; stroke-width:1.4; stroke-dasharray:4 4}
+.barometers .highlight {stroke:var(--rust); stroke-width:3}
+.barometers .leader {stroke:var(--inkblue); stroke-width:1.25}
+.barometers .site {fill:var(--ocean); stroke:white; stroke-width:1}
+.barometers .ring {fill:none; stroke:var(--rust); stroke-width:2.5}
+.barometers figcaption {background:var(--paper); color:#44524b; font-size:14px; padding-top:10px; margin:0; grid-column:1/-1}
+.barometers table {font-size:16px; max-width:730px; line-height:1.45; font-variant-numeric:tabular-nums}
+.barometers caption {padding:10px 0; text-align:left; font-weight:600; border-bottom:2px solid var(--inkblue)}
+.barometers th {color:var(--inkblue)}
+.barometers :is(td,th):last-child {text-align:right; padding-right:0}
+.barometers details p {max-width:780px}
+@media(max-width:720px) {
+  .barometers #atlas:not([hidden]) {display:block}
+  .barometers .picker {padding:14px}
+  .barometers .years,.barometers .reading {margin:0}
+  .barometers label {margin-top:9px; font-size:14px}
+  .barometers .reading {margin-top:12px; font-size:15px}
+  .barometers dl {font-size:14px; margin-top:10px}
+  .barometers svg {max-width:420px; margin:auto}
+  .barometers table {font-size:14px}
+  .barometers :is(td,th) {padding:9px 3px}
+}
+@media(max-width:405px) {
+  .barometers table {font-size:13px; line-height:1.35}
+  .barometers :is(td,th) {padding:8px 2px; overflow-wrap:anywhere}
+  .barometers th:first-child {padding-left:0}
+}
