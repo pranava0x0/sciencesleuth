@@ -20,6 +20,9 @@ CATEGORIES = ['Documents · Print reconstruction','Environment · Antarctica',
               'Documents · Egyptian papyri','DC spending · Payment records']
 
 
+METHOD_TESTS = '<section class="related"><h3>Method tests</h3><a href="method-tests.html">See all method tests</a></section>'
+
+
 def load(name):
     return json.loads((DATA/(name+'.json')).read_text())
 
@@ -245,6 +248,7 @@ def build():
         related = ''.join(link(k+'.html',v) for k,v in TITLES.items() if name!=k)
         code = link(REPO+'scripts/'+script+'.py','Analysis code')
         report = link(REPO+'data/research/summer-fragment-results-2026-12-26.md','Research notes and protocols')
+        group = METHOD_TESTS if name in ('print-recovery','robert-island') else ''
         yield DOCS/(name+'.html'),f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} — Science Sleuth</title>
@@ -255,7 +259,7 @@ def build():
 <h2>{title}</h2>
 {render()}
 <p class="links">{report} · {code}</p>
-<section class="related"><h3>Other investigations</h3>{related}</section></main>
+<section class="related"><h3>Other investigations</h3>{related}</section>{group}</main>
 <footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
 <script src="navigation.js?v=1"></script></body></html>
 '''
