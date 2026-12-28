@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do five Antarctic weather station files agree with their shared catalog point? — Science Sleuth</title>
+<meta name="description" content="Five January 2022 file headers give coordinates 683 to 982 km from one shared Antarctic catalog point. Pressure changes failed to distinguish the predicted regions.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="ice-barometers.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case barometers" id="main">
+<p class="category">Environment · Antarctic weather records</p>
+<h2>Do five Antarctic weather station files agree with their shared catalog point?</h2>
+<p><strong>No. The January 2022 file headers give five different coordinates, 683 to 982 km from the shared point.</strong> The Antarctic Meteorological Research and Data Center catalog lists the same point for all five records. Which coordinates you use changes which records count as neighbors. These differences describe the records. They cannot tell us where the instruments stood or whether they moved.</p>
+
+<figure id="atlas" hidden>
+<div class="picker">
+<div class="years" role="group" aria-label="January file year"><button>2021</button><button>2022</button><button>2023</button></div>
+<label for="station">Choose a station</label>
+<select id="station">
+<option value="wtl">Whitlock</option>
+<option value="wdb">Windless Bight</option>
+<option value="wfd">Willie Field</option>
+<option value="wti">White Island</option>
+<option value="vto">Vito</option>
+</select>
+<div class="reading" aria-live="polite" aria-atomic="true">
+<p id="selection"></p>
+<strong id="offset"></strong>
+<p>between header and catalog</p>
+<dl>
+<dt>● January file header</dt><dd id="coords"></dd>
+<dt>◆ Shared catalog point</dt><dd>84.429° S, 171.477° W</dd>
+</dl>
+</div>
+</div>
+<svg id="plot" viewBox="0 0 390 470" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">January file headers and catalog coordinates in the Ross Sea region</title>
+<desc id="plot-desc">The five January file header coordinates lie north of the shared catalog point.</desc>
+<g transform="translate(200 643)" fill="none" stroke="#abcacb" stroke-width="1">
+<circle r="602"/><circle r="516"/><circle r="430"/><circle r="344"/><circle r="258"/><circle r="172"/>
+<path d="M0 0V-800" transform="rotate(-34)"/><path d="M0 0V-800" transform="rotate(-24)"/><path d="M0 0V-800" transform="rotate(-14)"/><path d="M0 0V-800" transform="rotate(-4)"/><path d="M0 0V-800" transform="rotate(6)" stroke="#78989f" stroke-dasharray="3 3"/><path d="M0 0V-800" transform="rotate(16)"/><path d="M0 0V-800" transform="rotate(26)"/>
+</g>
+<g class="geo"><text x="277" y="23">180°</text><text x="11" y="253">80° S</text><text x="11" y="352">82° S</text></g>
+<path d="M17 422v9h77.34v-9" stroke="#173948" stroke-width="2" fill="none"/>
+<text x="14" y="453">200 km</text>
+<g id="lines"></g>
+<g id="marks"></g>
+<path id="pin" d="M260 401l10 10-10 10-10-10Z" fill="#923f1b"/>
+<text x="260" y="448" text-anchor="middle">Catalog point</text>
+</svg>
+<figcaption>Dots mark January file header coordinates. The diamond marks the shared catalog point. The highlighted line shows the gap between the two records for the selected station. It does not represent travel. We plotted the coordinates on a south polar grid. The scale is approximate.</figcaption>
+</figure>
+
+<h3 data-short-title="The five files">What does each file say?</h3>
+<p>We noticed the repeated point while looking for Antarctic barometers. We compared the catalog coordinates with those in the first two lines of each available January 2022 file. Of 48 files, only these five had header coordinates more than 50 km from their catalog points. The next largest gap was 44.3 km.</p>
+<table><caption>January 2022 file headers and distance from the shared catalog point</caption>
+<thead><tr><th scope="col">Station</th><th scope="col">Latitude</th><th scope="col">Longitude</th><th scope="col">Gap</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://doi.org/10.48567/b2nh-xv08">Whitlock</a></th><td>76.14° S</td><td>168.40° E</td><td>982.4 km</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.48567/a3rn-9917">Windless Bight</a></th><td>77.72° S</td><td>167.70° E</td><td>816.3 km</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.48567/z379-vh96">Willie Field</a></th><td>77.87° S</td><td>166.95° E</td><td>805.1 km</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.48567/gcd0-ab75">White Island</a></th><td>78.08° S</td><td>167.46° E</td><td>779.4 km</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.48567/6my7-ax86">Vito</a></th><td>78.47° S</td><td>177.79° E</td><td>683.1 km</td></tr>
+</tbody></table>
+<p>Which pairs would a study keep if it selected records within 50 km of each other? The catalog coordinates qualify all ten pairs. The January 2022 header coordinates qualify <strong>only three of ten</strong>. The Whitlock and Vito header coordinates are about 345 km apart. This is an example of a search filter. We have no evidence that a published analysis used the shared point.</p>
+
+<h3 data-short-title="The pressure test">Could pressure changes distinguish the predicted regions?</h3>
+<p><strong>Our test failed.</strong> We expected stations in the same region to record similar rises and falls in air pressure. We chose six reference stations in three areas and predicted an area for each target before opening its file. We compared six-hour changes over two separate stretches of January 2022.</p>
+<table><caption>Area with the strongest pressure correlation</caption>
+<thead><tr><th scope="col">Station</th><th scope="col">Prediction</th><th scope="col">Jan 1–14</th><th scope="col">Jan 18–31</th></tr></thead><tbody>
+<tr><th scope="row">Whitlock</th><td>North</td><td>McMurdo</td><td>McMurdo</td></tr>
+<tr><th scope="row">Windless Bight</th><td>McMurdo</td><td>McMurdo</td><td>Too few</td></tr>
+<tr><th scope="row">Willie Field</th><td>McMurdo</td><td>Too few</td><td>McMurdo</td></tr>
+<tr><th scope="row">White Island</th><td>McMurdo</td><td>Too few</td><td>Too few</td></tr>
+<tr><th scope="row">Vito</th><td>Shelf</td><td>McMurdo</td><td>McMurdo</td></tr>
+</tbody></table>
+<p>Only one of five predictions matched in each window. We required at least four. All six comparisons with enough data picked McMurdo. The common catalog point would have predicted the southern shelf every time. The pressure test cannot resolve the coordinate discrepancy.</p>
+<p>Weather shared across the region could obscure local differences. Subtracting the six references’ average change made Whitlock favor the north in both periods. That check also left fewer usable comparisons. We kept the original test as the result.</p>
+
+<h3 data-short-title="Other years">Do the January headers agree across years?</h3>
+<p>All 15 catalog entries for 2021–2023 gave the same point when we checked them. Those years date the observations, so we cannot tell when the catalog acquired that value. For each station, the January 2022 header coordinates were within <strong>13.5 km</strong> of that station’s January 2021 and January 2023 header coordinates. In each of the ten comparisons, the closest of the five headers in the other year carried the same station code.</p>
+<p>A <a href="https://amrdc.ssec.wisc.edu/web_products/meetings/wamc2022/wamc22-extendabs-awsfield2021-22.pdf#page=1">University of Wisconsin field report</a> lists Windless Bight, White Island and Willie Field among the McMurdo area sites. A separate <a href="https://noaa-isd-pds.s3.amazonaws.com/isd-history.csv">U.S. National Oceanic and Atmospheric Administration station history</a> entry for Whitlock gives coordinates 0.9 km from the January 2022 header coordinates and 983 km from the catalog point. That earlier record ends in November 2021 and may draw on the same sources.</p>
+<p>For a location search, keep the station code, date and January file header coordinates alongside the catalog point. Check the site history before assigning a precise location. This comparison cannot tell us how the shared value arose, whether it was intended to represent a broader area, or the exact instrument position on any given day.</p>
+
+<details><summary>Pressure methods, missing data and controls</summary>
+<p>The north references were Manuela and Possession Island. McMurdo used Ferrell and Linda. The southern shelf used Gill and Emma. We required 40 of 55 possible simultaneous changes for a correlation and at least one qualifying reference in every area. A missing reading removes both adjacent changes within a window. We used no replacements.</p>
+<p>We averaged qualifying correlations by area. As a time control we also moved the references one day later. Just three targets in the first window and two in the second qualified for both versions. We required four. The time control was inconclusive. No target had a complete matching trace with another target or reference.</p>
+<p>We kept one prediction even when it disagreed with the header geography. Using the January 2022 header coordinates, Ferrell in the McMurdo group ranks closer to Vito than Gill by only 83 meters. Substituting a latitude 0.004° farther south for Vito in an exploratory calculation switches their order. Both latitudes round to the same hundredth of a degree. The prediction stayed with the shelf group.</p>
+</details>
+<details><summary>Selection and coverage in the surrounding years</summary>
+<p>We used the <a href="https://amrdcdata.ssec.wisc.edu/">Antarctic Meteorological Research and Data Center</a> catalog’s quality-controlled 2022 station records. Dismal Island had no matching January ten-minute file, leaving 48 of 49. We had seen the shared coordinates and a <a href="https://amrdc.ssec.wisc.edu/wp-content/uploads/2025/12/2024-2025_AWS_Sites_UW_light_300dpi.pdf#page=1">later station map</a> before choosing the test. The five were selected for this discrepancy.</p>
+<p>The other years were a follow-up. We checked only the five targets and six references. For all six references, the January header coordinates in both other years were within 50 km of the corresponding January 2022 header coordinates. None of those twelve reference records showed a catalog gap over 50 km. The same archive can carry positions forward, so repeated headers alone cannot independently verify an instrument’s position.</p>
+</details>
+<details><summary>Sources, rights and reproduction</summary>
+<p>Source data from the Antarctic Meteorological Research and Data Center, quality-controlled automatic weather station observations, 2021–2023. AMRDC Data Repository, accessed December 27, 2026, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Science Sleuth extracted coordinates and sampled pressure, calculated distances and correlations, and drew the diagram. We checked 70 January headers. The hashes cover 11 complete files and only the first 160 bytes of 59 others. We sampled 1,364 pressure slots from the complete files. The data below link each record and source file.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ice-barometers.md">Results and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ice-barometers.json">January 2022 inputs</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ice-barometers-years.json">Surrounding years</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/ice_barometers.mjs">Code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const data = {"2021":{"wtl":{"position":[-76.15,168.4],"km":"981.4"},"wti":{"position":[-78.08,167.46],"km":"779.4"},"wfd":{"position":[-77.87,166.93],"km":"805.2"},"wdb":{"position":[-77.73,167.68],"km":"815.3"},"vto":{"position":[-78.42,177.84],"km":"688.4"}},"2022":{"wtl":{"position":[-76.14,168.4],"km":"982.4"},"wti":{"position":[-78.08,167.46],"km":"779.4"},"wfd":{"position":[-77.87,166.95],"km":"805.1"},"wdb":{"position":[-77.72,167.7],"km":"816.3"},"vto":{"position":[-78.47,177.79],"km":"683.1"}},"2023":{"wtl":{"position":[-76.15,168.4],"km":"981.4"},"wti":{"position":[-78.08,167.46],"km":"779.4"},"wfd":{"position":[-77.87,166.95],"km":"805.1"},"wdb":{"position":[-77.72,167.7],"km":"816.3"},"vto":{"position":[-78.35,177.88],"km":"695.9"}}};
+  const get = id => document.getElementById(id);
+  const buttons = [...document.querySelectorAll('.years button')];
+  const select = get('station');
+  const tags = {wtl:[176,45,'start'],wdb:[118,95,'end'],wfd:[112,131,'end'],wti:[118,166,'end'],vto:[258,155,'start']};
+  let year='2022';
+  function add(parent,tag,attrs,label='') {
+    const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [name,v] of Object.entries(attrs)) node.setAttribute(name,v);
+    node.textContent=label;
+    get(parent).append(node);
+  }
+  function draw() {
+    const selected=select.value;
+    buttons.forEach(b=>b.setAttribute('aria-pressed',b.textContent===year));
+    get('lines').replaceChildren();
+    get('marks').replaceChildren();
+    for(const {value:key,text} of select.options) {
+      const info=data[year][key], [lat,lon]=info.position;
+      const t=(lon-174)*Math.PI/180, r=(90+lat)*43;
+      const x=200+r*Math.sin(t), y=643-r*Math.cos(t);
+      const isActive=key===selected;
+      const [tx,ty,anchor]=tags[key];
+      add('lines','line',{x1:x,y1:y,x2:260.07,y2:411.1,class:isActive?'highlight':'other'});
+      add('marks','line',{x1:x,y1:y,x2:tx+(anchor==='end'?4:-4),y2:ty-5,class:'leader'});
+      add('marks','text',{x:tx,y:ty,'text-anchor':anchor},text);
+      add('marks','circle',{cx:x,cy:y,r:4,class:'site'});
+      if(!isActive) continue;
+      add('marks','circle',{cx:x,cy:y,r:8,class:'ring'});
+      get('selection').textContent=text+' · January '+year;
+      get('offset').textContent=info.km+' km';
+      get('coords').textContent=Math.abs(lat).toFixed(2)+'° S, '+lon.toFixed(2)+'° E';
+      get('plot-desc').textContent=text+' · January '+year+' file header coordinates are '+info.km+' km from the shared catalog point.';
+    }
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>{year=b.textContent;draw();}));
+  select.addEventListener('change',draw);
+  draw();
+  get('atlas').hidden=false;
+})();
+</script>
+</body></html>

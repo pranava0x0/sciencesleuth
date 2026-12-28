@@ -1,0 +1,385 @@
+{
+  "updated_at": "2026-12-18T20:05:17.234879-05:00",
+  "timezone": "America/New_York",
+  "title": "Bayne classroom supplies: three same-day orders, approval basis unresolved",
+  "case_provenance": {
+    "previous_official_investigation": false,
+    "origin": "Our repeat-order screen of public purchase-order records.",
+    "our_new_check": "Compared three exact purchase orders with distinct reported vouchers, archived school oversight tables, budget context and a separately identified schedule contract.",
+    "new_independent_finding_of_misconduct": false
+  },
+  "agency_and_acronym_guide": {
+    "DCPS": "District of Columbia Public Schools",
+    "OCP": "Office of Contracting and Procurement",
+    "DCSS": "District of Columbia Supply Schedule",
+    "MOBIS": "Mission Oriented Business Integrated Services",
+    "PASS": "Procurement Automated Support System",
+    "PO": "Purchase order"
+  },
+  "status": "Unresolved procurement-authority check; no splitting violation or supplier misconduct established.",
+  "vendor": "BAYNE LLC",
+  "school": "Kramer Middle School",
+  "order_date": "2025-02-18",
+  "orders": [
+    {
+      "po": "PO722484",
+      "po_total_usd": 10000.0,
+      "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+      "requisition": "RK296831",
+      "contract": "N/A",
+      "status": "Received",
+      "reported_vouchers": [
+        {
+          "poNumber": "PO722484",
+          "voucherNumber": "VOO93708",
+          "paymentDate": "9/15/2025",
+          "voucherAmount": "$3,630.00",
+          "paymentNumber": "XXX9233"
+        },
+        {
+          "poNumber": "PO722484",
+          "voucherNumber": "VOO95843",
+          "paymentDate": "9/15/2025",
+          "voucherAmount": "$2,200.00",
+          "paymentNumber": "XXX9233"
+        },
+        {
+          "poNumber": "PO722484",
+          "voucherNumber": "VOO87179",
+          "paymentDate": "8/25/2025",
+          "voucherAmount": "$1,440.00",
+          "paymentNumber": "XXX6800"
+        },
+        {
+          "poNumber": "PO722484",
+          "voucherNumber": "VOO65351",
+          "paymentDate": "6/6/2025",
+          "voucherAmount": "$680.00",
+          "paymentNumber": "XXX6889"
+        },
+        {
+          "poNumber": "PO722484",
+          "voucherNumber": "VOO54641",
+          "paymentDate": "4/29/2025",
+          "voucherAmount": "$2,050.00",
+          "paymentNumber": "XXX2121"
+        }
+      ]
+    },
+    {
+      "po": "PO722492",
+      "po_total_usd": 8200.0,
+      "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+      "requisition": "RK298654",
+      "contract": "N/A",
+      "status": "Received",
+      "reported_vouchers": [
+        {
+          "poNumber": "PO722492",
+          "voucherNumber": "VOO93706",
+          "paymentDate": "9/15/2025",
+          "voucherAmount": "$8,200.00",
+          "paymentNumber": "XXX9233"
+        }
+      ]
+    },
+    {
+      "po": "PO722485",
+      "po_total_usd": 6800.0,
+      "title": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+      "requisition": "RK298652",
+      "contract": "N/A",
+      "status": "Received",
+      "reported_vouchers": [
+        {
+          "poNumber": "PO722485",
+          "voucherNumber": "VOO93710",
+          "paymentDate": "9/15/2025",
+          "voucherAmount": "$6,800.00",
+          "paymentNumber": "XXX9233"
+        }
+      ]
+    }
+  ],
+  "purchase_order_total_usd": 25000,
+  "distinct_reported_vouchers": 7,
+  "reported_voucher_amount_total_usd": 25000,
+  "payment_scope": "Exact full PO and vendor match. Seven distinct voucher numbers, no ambiguous response IDs in this group. Voucher amounts are reported portal values, not independently verified bank clearing. Whole-check paymentAmount is not summed.",
+  "new_source_checks": [
+    {
+      "check": "The 2025 oversight purchases table repeats earlier Bayne/Kramer orders but ends January 24, 2025, before these February orders.",
+      "source_ids": [
+        "dcps-2025-oversight",
+        "dcps-2025-oversight-attachments"
+      ],
+      "pdf_pages": [
+        13,
+        242,
+        246,
+        248,
+        249,
+        257,
+        258
+      ]
+    },
+    {
+      "check": "Kramer SY2024\u201325 Schools First budget lists educational supplies $25,000 and professional services $70,000. This is allocation context, not proof these purchases used that allocation or shared one requirement.",
+      "source_ids": [
+        "dcps-2025-oversight",
+        "dcps-2025-oversight-attachments"
+      ],
+      "pdf_pages": [
+        25,
+        333
+      ]
+    },
+    {
+      "check": "The 2026 response describes a $10,000 reporting floor and unavailable procurement-level fields. The linked PDF contains Q36 material on pp348\u2013350 but no Bayne match was found in its native text.",
+      "source_ids": [
+        "dcps-2026-oversight",
+        "dcps-2026-oversight-attachments"
+      ],
+      "pdf_pages": [
+        34,
+        35,
+        348,
+        349,
+        350
+      ]
+    }
+  ],
+  "contract_context": {
+    "contract": "CW96185",
+    "join_to_february_orders_verified": false,
+    "base_period": "2022-01-14/2023-01-13",
+    "portal_option_3_period": "2025-01-14/2026-01-13",
+    "option_3_attachment_status": "No attachments returned in cached portal details.",
+    "scope": "Base MOBIS award permits services and related support products, with orders separately authorized; support products accompany services.",
+    "source_id": "bayne-mobis-base",
+    "pdf_pages": [
+      2,
+      6,
+      24,
+      28
+    ],
+    "competition_counterevidence": "The incorporated February2010 terms require three oral quotes above $5,000 through $25,000 and three written quotes above $25,000 through $100,000, including independently procuring agencies. If applicable, each of these three orders exceeds that quoted $5,000 threshold. A $10,000 cutoff alone does not establish avoidance under this schedule.",
+    "terms_source_id": "dcss-terms-2010",
+    "terms_pdf_pages": [
+      5,
+      6
+    ],
+    "orders_cite": "N/A on all three orders in the purchase-order layer",
+    "role": "Background only. The February orders do not cite CW96185; this records which schedule terms might have applied if the schedule was used."
+  },
+  "order_distinctions": [
+    "Different requisition IDs are retained. A shared title and day do not establish one indivisible requirement.",
+    "PO722484 was reported through five vouchers across April\u2013September2025; the other two orders each have one September15voucher. A common invoice or delivery is not established.",
+    "Separate March11,2025 PO723314 for $70,000 professional services lists GAGA-2023-P-0115; it is not assigned to the February supplies orders.",
+    "Earlier Bayne school instruction, out-of-school programming, supplies, support and program-development orders remain separate scope context.",
+    "The 2026 training-services schedule postdates these orders and is not treated as their authority."
+  ],
+  "remaining_gaps": [
+    "Original requisitions, itemized quotes/invoices, delivery/task orders, approval chain and procurement-method determination for each February purchase.",
+    "Any applicable 2025 schedule amendments, waiver or separate DCPS contract.",
+    "Independent confirmation whether the three purchases constituted a single planned requirement."
+  ],
+  "sources": [
+    {
+      "id": "dcps-2025-oversight",
+      "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Responses-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf",
+      "raw_file": "data/raw/new/history/small-order-terms/dcps-2025-oversight.pdf",
+      "physical_pages": 66,
+      "sha256": "052b3d06a8c8872ce4e7a327546b092f9c4b1395e999a84930093bae997c04b8",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 13,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Responses-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=13"
+        },
+        {
+          "pdf_page": 25,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Responses-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "id": "dcps-2025-oversight-attachments",
+      "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf",
+      "raw_file": "data/raw/new/history/small-order-terms/dcps-2025-oversight-attachments.pdf",
+      "physical_pages": 478,
+      "sha256": "4c03529b1fcb2500b0f0521509d0f21a21a2fa9ceae0df6e719ad9484cf08a2b",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 242,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=242"
+        },
+        {
+          "pdf_page": 246,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=246"
+        },
+        {
+          "pdf_page": 248,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=248"
+        },
+        {
+          "pdf_page": 249,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=249"
+        },
+        {
+          "pdf_page": 257,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=257"
+        },
+        {
+          "pdf_page": 258,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=258"
+        },
+        {
+          "pdf_page": 333,
+          "url": "https://dccouncil.gov/wp-content/uploads/2025/03/25.02.21-DCPS-Attachments-to-2024-2025-Performance-Oversight-Pre-Hearing-Questions.pdf#page=333"
+        }
+      ]
+    },
+    {
+      "id": "dcps-2026-oversight",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1-1.pdf",
+      "raw_file": "data/raw/new/history/small-order-terms/dcps-2026-oversight.pdf",
+      "physical_pages": 131,
+      "sha256": "600bbe88a1484b48fb9bef8f8b2ceedb70f0f23a505d6fc92ff7f4b05f300aaa",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 34,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1-1.pdf#page=34"
+        },
+        {
+          "pdf_page": 35,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1-1.pdf#page=35"
+        },
+        {
+          "pdf_page": 36,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1-1.pdf#page=36"
+        },
+        {
+          "pdf_page": 37,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1-1.pdf#page=37"
+        }
+      ]
+    },
+    {
+      "id": "dcps-2026-oversight-attachments",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/03/Attachments-1.pdf",
+      "raw_file": "data/raw/new/history/small-order-terms/dcps-2026-oversight-attachments.pdf",
+      "physical_pages": 471,
+      "sha256": "310df34e683ec056bf28561870a490ee4ea229b911e9b4dbbcb4ffa6b8ef4f63",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 348,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/Attachments-1.pdf#page=348"
+        },
+        {
+          "pdf_page": 349,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/Attachments-1.pdf#page=349"
+        },
+        {
+          "pdf_page": 350,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/03/Attachments-1.pdf#page=350"
+        }
+      ]
+    },
+    {
+      "id": "dcps-fy27-contracts-grants",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf",
+      "raw_file": "data/raw/new/history/small-order-terms/dcps-fy27-contracts-grants.pdf",
+      "physical_pages": 7,
+      "sha256": "2c32a4809acc95f55a608fdef52f67fb1e2e7bf14546949239a3a59c3848cc9b",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=2"
+        },
+        {
+          "pdf_page": 3,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=3"
+        },
+        {
+          "pdf_page": 4,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=4"
+        },
+        {
+          "pdf_page": 5,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=5"
+        },
+        {
+          "pdf_page": 6,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=6"
+        },
+        {
+          "pdf_page": 7,
+          "url": "https://dccouncil.gov/wp-content/uploads/2026/04/GA0_FY27_Attachment-I-Contracts-Grants.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "bayne-mobis-base",
+      "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9",
+      "raw_file": "data/raw/new/history/small-order-terms/Bayne-LLC-39-1.pdf",
+      "sha256": "6462d186623471d639809602ed8d05ea61e9224f56dab8a7b9ead696c9fb8c3f",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9#page=2"
+        },
+        {
+          "pdf_page": 6,
+          "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9#page=6"
+        },
+        {
+          "pdf_page": 24,
+          "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9#page=24"
+        },
+        {
+          "pdf_page": 28,
+          "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c5NjE4NcKmQmFzZSBQZXJpb2TCpns5QTNENDQ0My02QkFELTQ0OEEtODhFRC1CNzNDQjU0QjIzMkJ9#page=28"
+        }
+      ]
+    },
+    {
+      "id": "dcss-terms-2010",
+      "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/DCSS%20Terms%20and%20Conditions%20February%202010.pdf",
+      "raw_file": "data/raw/new/history/small-order-terms/dcss-terms-2010.pdf",
+      "sha256": "7675fe88391b0aec47e61eabc349bb20da166613933dd5ebb20f5c514d40e83a",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 5,
+          "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/DCSS%20Terms%20and%20Conditions%20February%202010.pdf#page=5"
+        },
+        {
+          "pdf_page": 6,
+          "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/DCSS%20Terms%20and%20Conditions%20February%202010.pdf#page=6"
+        }
+      ]
+    }
+  ],
+  "raw_payment_group": "data/raw/new/history/related-purpose-payment-clusters.json#hist-2925b0117587",
+  "reproduce": [
+    "python3 scripts/dc_history_dcps_oversight_sources.py",
+    "python3 scripts/dc_history_bayne_crosscheck.py"
+  ],
+  "independent_checks": [
+    {
+      "checked_on": "2026-12-19",
+      "source": "DC purchase orders layer (PASS), DCGIS Government_Operations MapServer layer 16, queried for SUPPLIER LIKE '%BAYNE%' with ORDEREDDATE from 2025-01-01 to 2025-06-30",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=SUPPLIER+LIKE+%27%25BAYNE%25%27+AND+ORDEREDDATE+%3E%3D+DATE+%272025-01-01%27+AND+ORDEREDDATE+%3C+DATE+%272025-07-01%27&outFields=PONUMBER,POTITLE,POTOTAL,ORDEREDDATE,AGENCYCODE,CONTRACTNUMBER,SUPPLIER&orderByFields=ORDEREDDATE&returnGeometry=false&f=pjson",
+      "confirms": "PO722484 ($10,000), PO722485 ($6,800) and PO722492 ($8,200) all carry the same title, budget code GA0 and order date 18 February 2025. The three order timestamps fall within 24 minutes of each other (17:53, 17:54 and 18:17 UTC).",
+      "adjusts": "All three orders list the contract number as N/A in the purchase-order layer. The CW96185 schedule context above is therefore not the contract these orders cite; it stays background on what terms might have applied if the schedule was used.",
+      "adds": "The same layer shows two other Kramer orders to Bayne in the first half of 2025: PO721131 ($77,750, instructional support, 17 January 2025, contract n/a) and PO723314 ($70,000, professional services, 11 March 2025, GAGA-2023-P-0115). Bayne also had 2025 orders at other agencies (DOES, OSSE, DPR, DCPL, OSSE grants), which are separate work.",
+      "does_not_establish": "Order timestamps show when the purchase orders were entered, not who requested the goods or whether one requirement was divided."
+    }
+  ]
+}

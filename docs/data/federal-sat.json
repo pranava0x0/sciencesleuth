@@ -1,0 +1,1362 @@
+{
+ "title": "Did the pile of federal contract awards just under $250,000 move to $350,000?",
+ "retrieved": "2026-12-22",
+ "rule": {
+  "citation": "90 FR 41872",
+  "document_number": "2025-16412",
+  "effective_on": "2025-10-01",
+  "publication_date": "2025-08-27",
+  "quotes": {
+   "case": "FAC 2025-06, FAR Case 2024-001",
+   "change": "The simplified acquisition threshold (SAT) is increased from $250,000 to $350,000.",
+   "commercial": "is increased from $7.5 million to $9 million",
+   "definition": "Simplified acquisition threshold means $350,000, except for",
+   "effective": "DATES: Effective: October 1, 2025.",
+   "fpds": "another 5,150 (2 percent) contract actions",
+   "micro": "Micro-purchase threshold means $15,000",
+   "statute": "Section 1908 requires an adjustment every five years"
+  },
+  "title": "Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds",
+  "url": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds"
+ },
+ "design": {
+  "bins": "$2,500 ranges from $150,000 to $450,000, upper edge included",
+  "just_under": "(T − 2,500, T]",
+  "baseline": "mean of the eight ranges from T − 25,000 to T − 5,000",
+  "before": [
+   "2023-10-01",
+   "2025-09-30"
+  ],
+  "after": [
+   "2025-10-01",
+   "2026-08-31"
+  ],
+  "lapse_months": [
+   "2025-10",
+   "2025-11"
+  ],
+  "draws": 1000,
+  "seed": 20261221,
+  "placebo": [
+   180000,
+   440000,
+   10000
+  ]
+ },
+ "months": {
+  "before": [
+   "2023-10",
+   "2023-11",
+   "2023-12",
+   "2024-01",
+   "2024-02",
+   "2024-03",
+   "2024-04",
+   "2024-05",
+   "2024-06",
+   "2024-07",
+   "2024-08",
+   "2024-09",
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09"
+  ],
+  "after": [
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08"
+  ]
+ },
+ "awards": {
+  "before": 144308,
+  "after": 59139
+ },
+ "per_month": {
+  "before": 6012.8,
+  "after": 5376.3
+ },
+ "clusters": {
+  "before": 2707,
+  "after": 1111
+ },
+ "bins": {
+  "before": [
+   2854,
+   2691,
+   2794,
+   2769,
+   2511,
+   2577,
+   2396,
+   2620,
+   2299,
+   2521,
+   2364,
+   2661,
+   2052,
+   2117,
+   2055,
+   2159,
+   1999,
+   2063,
+   2041,
+   3201,
+   1867,
+   1977,
+   1697,
+   1943,
+   1670,
+   1687,
+   1769,
+   1941,
+   1719,
+   1820,
+   1552,
+   1708,
+   1584,
+   1655,
+   1699,
+   1963,
+   1492,
+   1709,
+   1811,
+   4494,
+   1076,
+   1058,
+   1028,
+   1094,
+   975,
+   972,
+   945,
+   1081,
+   947,
+   1039,
+   895,
+   1020,
+   863,
+   918,
+   854,
+   989,
+   893,
+   894,
+   834,
+   1606,
+   788,
+   835,
+   827,
+   898,
+   797,
+   791,
+   746,
+   830,
+   745,
+   801,
+   728,
+   783,
+   730,
+   666,
+   670,
+   705,
+   674,
+   648,
+   652,
+   1007,
+   645,
+   616,
+   646,
+   686,
+   591,
+   617,
+   580,
+   596,
+   569,
+   699,
+   577,
+   615,
+   552,
+   593,
+   543,
+   579,
+   549,
+   551,
+   590,
+   1061,
+   525,
+   533,
+   475,
+   514,
+   508,
+   527,
+   490,
+   567,
+   447,
+   509,
+   466,
+   515,
+   467,
+   465,
+   475,
+   566,
+   460,
+   459,
+   420,
+   662
+  ],
+  "after": [
+   1370,
+   1077,
+   1102,
+   1152,
+   996,
+   1063,
+   1038,
+   959,
+   895,
+   981,
+   868,
+   1005,
+   920,
+   862,
+   847,
+   832,
+   754,
+   874,
+   787,
+   1217,
+   705,
+   688,
+   720,
+   776,
+   685,
+   667,
+   671,
+   677,
+   631,
+   687,
+   627,
+   626,
+   597,
+   627,
+   605,
+   627,
+   598,
+   614,
+   575,
+   1284,
+   510,
+   539,
+   460,
+   573,
+   486,
+   431,
+   486,
+   526,
+   440,
+   486,
+   430,
+   502,
+   413,
+   438,
+   366,
+   464,
+   439,
+   386,
+   393,
+   703,
+   354,
+   379,
+   352,
+   405,
+   369,
+   414,
+   399,
+   359,
+   320,
+   432,
+   322,
+   334,
+   353,
+   314,
+   330,
+   369,
+   334,
+   404,
+   339,
+   776,
+   234,
+   242,
+   201,
+   270,
+   257,
+   238,
+   248,
+   271,
+   192,
+   281,
+   200,
+   222,
+   208,
+   236,
+   212,
+   229,
+   202,
+   218,
+   217,
+   401,
+   189,
+   181,
+   171,
+   207,
+   240,
+   205,
+   215,
+   201,
+   190,
+   211,
+   176,
+   207,
+   181,
+   183,
+   177,
+   202,
+   184,
+   180,
+   164,
+   281
+  ]
+ },
+ "thresholds": [
+  {
+   "amount": 250000,
+   "before": {
+    "under": 4494,
+    "over": 1076,
+    "base_mean": 1670.25,
+    "ratio": 2.691,
+    "over_ratio": 0.644,
+    "exact": 885,
+    "ratio_not_exact": 2.161
+   },
+   "after": {
+    "under": 1284,
+    "over": 510,
+    "base_mean": 615.12,
+    "ratio": 2.087,
+    "over_ratio": 0.829,
+    "exact": 379,
+    "ratio_not_exact": 1.471
+   },
+   "change": -0.604,
+   "ci": {
+    "before": [
+     2.484,
+     2.941
+    ],
+    "after": [
+     1.819,
+     2.436
+    ],
+    "change": [
+     -0.965,
+     -0.198
+    ]
+   }
+  },
+  {
+   "amount": 350000,
+   "before": {
+    "under": 1007,
+    "over": 645,
+    "base_mean": 700.5,
+    "ratio": 1.438,
+    "over_ratio": 0.921,
+    "exact": 197,
+    "ratio_not_exact": 1.156
+   },
+   "after": {
+    "under": 776,
+    "over": 234,
+    "base_mean": 345.0,
+    "ratio": 2.249,
+    "over_ratio": 0.678,
+    "exact": 163,
+    "ratio_not_exact": 1.777
+   },
+   "change": 0.811,
+   "ci": {
+    "before": [
+     1.326,
+     1.569
+    ],
+    "after": [
+     1.978,
+     2.557
+    ],
+    "change": [
+     0.514,
+     1.134
+    ]
+   }
+  },
+  {
+   "amount": 200000,
+   "before": {
+    "under": 3201,
+    "over": 1867,
+    "base_mean": 2183.75,
+    "ratio": 1.466,
+    "over_ratio": 0.855,
+    "exact": 855,
+    "ratio_not_exact": 1.074
+   },
+   "after": {
+    "under": 1217,
+    "over": 705,
+    "base_mean": 870.25,
+    "ratio": 1.398,
+    "over_ratio": 0.81,
+    "exact": 331,
+    "ratio_not_exact": 1.018
+   },
+   "change": -0.068,
+   "ci": {
+    "before": [
+     1.369,
+     1.59
+    ],
+    "after": [
+     1.244,
+     1.597
+    ],
+    "change": [
+     -0.266,
+     0.158
+    ]
+   }
+  },
+  {
+   "amount": 300000,
+   "before": {
+    "under": 1606,
+    "over": 788,
+    "base_mean": 915.75,
+    "ratio": 1.754,
+    "over_ratio": 0.86,
+    "exact": 476,
+    "ratio_not_exact": 1.234
+   },
+   "after": {
+    "under": 703,
+    "over": 354,
+    "base_mean": 429.75,
+    "ratio": 1.636,
+    "over_ratio": 0.824,
+    "exact": 264,
+    "ratio_not_exact": 1.022
+   },
+   "change": -0.118,
+   "ci": {
+    "before": [
+     1.616,
+     1.917
+    ],
+    "after": [
+     1.421,
+     1.905
+    ],
+    "change": [
+     -0.41,
+     0.189
+    ]
+   }
+  },
+  {
+   "amount": 400000,
+   "before": {
+    "under": 1061,
+    "over": 525,
+    "base_mean": 569.88,
+    "ratio": 1.862,
+    "over_ratio": 0.921,
+    "exact": 321,
+    "ratio_not_exact": 1.299
+   },
+   "after": {
+    "under": 401,
+    "over": 189,
+    "base_mean": 215.88,
+    "ratio": 1.858,
+    "over_ratio": 0.876,
+    "exact": 129,
+    "ratio_not_exact": 1.26
+   },
+   "change": -0.004,
+   "ci": {
+    "before": [
+     1.704,
+     2.041
+    ],
+    "after": [
+     1.633,
+     2.147
+    ],
+    "change": [
+     -0.315,
+     0.323
+    ]
+   }
+  }
+ ],
+ "moved": {
+  "rise_at_new": true,
+  "fall_at_old": true,
+  "above_controls": true,
+  "all": true
+ },
+ "control_change_max": -0.004,
+ "lapse_sensitivity": {
+  "250000": {
+   "under": 1162,
+   "over": 449,
+   "base_mean": 549.38,
+   "ratio": 2.115,
+   "over_ratio": 0.817,
+   "ci_after": [
+    1.808,
+    2.512
+   ]
+  },
+  "350000": {
+   "under": 702,
+   "over": 207,
+   "base_mean": 304.5,
+   "ratio": 2.305,
+   "over_ratio": 0.68,
+   "ci_after": [
+    2.047,
+    2.634
+   ]
+  },
+  "200000": {
+   "under": 1092,
+   "over": 626,
+   "base_mean": 777.25,
+   "ratio": 1.405,
+   "over_ratio": 0.805
+  },
+  "300000": {
+   "under": 639,
+   "over": 307,
+   "base_mean": 383.12,
+   "ratio": 1.668,
+   "over_ratio": 0.801
+  },
+  "400000": {
+   "under": 368,
+   "over": 163,
+   "base_mean": 191.25,
+   "ratio": 1.924,
+   "over_ratio": 0.852
+  }
+ },
+ "placebo": {
+  "before": [
+   {
+    "amount": 180000,
+    "under": 2661,
+    "over": 2052,
+    "base_mean": 2560.88,
+    "ratio": 1.039,
+    "over_ratio": 0.801
+   },
+   {
+    "amount": 190000,
+    "under": 2159,
+    "over": 1999,
+    "base_mean": 2378.75,
+    "ratio": 0.908,
+    "over_ratio": 0.84
+   },
+   {
+    "amount": 200000,
+    "under": 3201,
+    "over": 1867,
+    "base_mean": 2183.75,
+    "ratio": 1.466,
+    "over_ratio": 0.855
+   },
+   {
+    "amount": 210000,
+    "under": 1943,
+    "over": 1670,
+    "base_mean": 2170.25,
+    "ratio": 0.895,
+    "over_ratio": 0.769
+   },
+   {
+    "amount": 220000,
+    "under": 1941,
+    "over": 1719,
+    "base_mean": 2010.38,
+    "ratio": 0.965,
+    "over_ratio": 0.855
+   },
+   {
+    "amount": 230000,
+    "under": 1708,
+    "over": 1584,
+    "base_mean": 1780.75,
+    "ratio": 0.959,
+    "over_ratio": 0.89
+   },
+   {
+    "amount": 240000,
+    "under": 1963,
+    "over": 1492,
+    "base_mean": 1718.5,
+    "ratio": 1.142,
+    "over_ratio": 0.868
+   },
+   {
+    "amount": 250000,
+    "under": 4494,
+    "over": 1076,
+    "base_mean": 1670.25,
+    "ratio": 2.691,
+    "over_ratio": 0.644
+   },
+   {
+    "amount": 260000,
+    "under": 1094,
+    "over": 975,
+    "base_mean": 1912.75,
+    "ratio": 0.572,
+    "over_ratio": 0.51
+   },
+   {
+    "amount": 270000,
+    "under": 1081,
+    "over": 947,
+    "base_mean": 1563.5,
+    "ratio": 0.691,
+    "over_ratio": 0.606
+   },
+   {
+    "amount": 280000,
+    "under": 1020,
+    "over": 863,
+    "base_mean": 1010.12,
+    "ratio": 1.01,
+    "over_ratio": 0.854
+   },
+   {
+    "amount": 290000,
+    "under": 989,
+    "over": 893,
+    "base_mean": 963.5,
+    "ratio": 1.026,
+    "over_ratio": 0.927
+   },
+   {
+    "amount": 300000,
+    "under": 1606,
+    "over": 788,
+    "base_mean": 915.75,
+    "ratio": 1.754,
+    "over_ratio": 0.86
+   },
+   {
+    "amount": 310000,
+    "under": 898,
+    "over": 797,
+    "base_mean": 961.62,
+    "ratio": 0.934,
+    "over_ratio": 0.829
+   },
+   {
+    "amount": 320000,
+    "under": 830,
+    "over": 745,
+    "base_mean": 922.0,
+    "ratio": 0.9,
+    "over_ratio": 0.808
+   },
+   {
+    "amount": 330000,
+    "under": 783,
+    "over": 730,
+    "base_mean": 804.38,
+    "ratio": 0.973,
+    "over_ratio": 0.908
+   },
+   {
+    "amount": 340000,
+    "under": 705,
+    "over": 674,
+    "base_mean": 753.62,
+    "ratio": 0.935,
+    "over_ratio": 0.894
+   },
+   {
+    "amount": 350000,
+    "under": 1007,
+    "over": 645,
+    "base_mean": 700.5,
+    "ratio": 1.438,
+    "over_ratio": 0.921
+   },
+   {
+    "amount": 360000,
+    "under": 686,
+    "over": 591,
+    "base_mean": 702.12,
+    "ratio": 0.977,
+    "over_ratio": 0.842
+   },
+   {
+    "amount": 370000,
+    "under": 596,
+    "over": 569,
+    "base_mean": 682.5,
+    "ratio": 0.873,
+    "over_ratio": 0.834
+   },
+   {
+    "amount": 380000,
+    "under": 615,
+    "over": 552,
+    "base_mean": 623.0,
+    "ratio": 0.987,
+    "over_ratio": 0.886
+   },
+   {
+    "amount": 390000,
+    "under": 579,
+    "over": 549,
+    "base_mean": 597.62,
+    "ratio": 0.969,
+    "over_ratio": 0.919
+   },
+   {
+    "amount": 400000,
+    "under": 1061,
+    "over": 525,
+    "base_mean": 569.88,
+    "ratio": 1.862,
+    "over_ratio": 0.921
+   },
+   {
+    "amount": 410000,
+    "under": 514,
+    "over": 508,
+    "base_mean": 616.38,
+    "ratio": 0.834,
+    "over_ratio": 0.824
+   },
+   {
+    "amount": 420000,
+    "under": 567,
+    "over": 447,
+    "base_mean": 591.62,
+    "ratio": 0.958,
+    "over_ratio": 0.756
+   },
+   {
+    "amount": 430000,
+    "under": 515,
+    "over": 467,
+    "base_mean": 504.62,
+    "ratio": 1.021,
+    "over_ratio": 0.925
+   },
+   {
+    "amount": 440000,
+    "under": 566,
+    "over": 460,
+    "base_mean": 490.75,
+    "ratio": 1.153,
+    "over_ratio": 0.937
+   }
+  ],
+  "after": [
+   {
+    "amount": 180000,
+    "under": 1005,
+    "over": 920,
+    "base_mean": 1023.25,
+    "ratio": 0.982,
+    "over_ratio": 0.899
+   },
+   {
+    "amount": 190000,
+    "under": 832,
+    "over": 754,
+    "base_mean": 941.0,
+    "ratio": 0.884,
+    "over_ratio": 0.801
+   },
+   {
+    "amount": 200000,
+    "under": 1217,
+    "over": 705,
+    "base_mean": 870.25,
+    "ratio": 1.398,
+    "over_ratio": 0.81
+   },
+   {
+    "amount": 210000,
+    "under": 776,
+    "over": 685,
+    "base_mean": 838.0,
+    "ratio": 0.926,
+    "over_ratio": 0.817
+   },
+   {
+    "amount": 220000,
+    "under": 677,
+    "over": 631,
+    "base_mean": 780.62,
+    "ratio": 0.867,
+    "over_ratio": 0.808
+   },
+   {
+    "amount": 230000,
+    "under": 626,
+    "over": 597,
+    "base_mean": 689.25,
+    "ratio": 0.908,
+    "over_ratio": 0.866
+   },
+   {
+    "amount": 240000,
+    "under": 627,
+    "over": 598,
+    "base_mean": 642.88,
+    "ratio": 0.975,
+    "over_ratio": 0.93
+   },
+   {
+    "amount": 250000,
+    "under": 1284,
+    "over": 510,
+    "base_mean": 615.12,
+    "ratio": 2.087,
+    "over_ratio": 0.829
+   },
+   {
+    "amount": 260000,
+    "under": 573,
+    "over": 486,
+    "base_mean": 669.0,
+    "ratio": 0.857,
+    "over_ratio": 0.726
+   },
+   {
+    "amount": 270000,
+    "under": 526,
+    "over": 440,
+    "base_mean": 607.25,
+    "ratio": 0.866,
+    "over_ratio": 0.725
+   },
+   {
+    "amount": 280000,
+    "under": 502,
+    "over": 413,
+    "base_mean": 486.0,
+    "ratio": 1.033,
+    "over_ratio": 0.85
+   },
+   {
+    "amount": 290000,
+    "under": 464,
+    "over": 439,
+    "base_mean": 465.12,
+    "ratio": 0.998,
+    "over_ratio": 0.944
+   },
+   {
+    "amount": 300000,
+    "under": 703,
+    "over": 354,
+    "base_mean": 429.75,
+    "ratio": 1.636,
+    "over_ratio": 0.824
+   },
+   {
+    "amount": 310000,
+    "under": 405,
+    "over": 369,
+    "base_mean": 435.5,
+    "ratio": 0.93,
+    "over_ratio": 0.847
+   },
+   {
+    "amount": 320000,
+    "under": 359,
+    "over": 320,
+    "base_mean": 421.12,
+    "ratio": 0.852,
+    "over_ratio": 0.76
+   },
+   {
+    "amount": 330000,
+    "under": 334,
+    "over": 353,
+    "base_mean": 381.25,
+    "ratio": 0.876,
+    "over_ratio": 0.926
+   },
+   {
+    "amount": 340000,
+    "under": 369,
+    "over": 334,
+    "base_mean": 354.12,
+    "ratio": 1.042,
+    "over_ratio": 0.943
+   },
+   {
+    "amount": 350000,
+    "under": 776,
+    "over": 234,
+    "base_mean": 345.0,
+    "ratio": 2.249,
+    "over_ratio": 0.678
+   },
+   {
+    "amount": 360000,
+    "under": 270,
+    "over": 257,
+    "base_mean": 378.5,
+    "ratio": 0.713,
+    "over_ratio": 0.679
+   },
+   {
+    "amount": 370000,
+    "under": 271,
+    "over": 192,
+    "base_mean": 319.62,
+    "ratio": 0.848,
+    "over_ratio": 0.601
+   },
+   {
+    "amount": 380000,
+    "under": 222,
+    "over": 208,
+    "base_mean": 244.75,
+    "ratio": 0.907,
+    "over_ratio": 0.85
+   },
+   {
+    "amount": 390000,
+    "under": 229,
+    "over": 202,
+    "base_mean": 232.25,
+    "ratio": 0.986,
+    "over_ratio": 0.87
+   },
+   {
+    "amount": 400000,
+    "under": 401,
+    "over": 189,
+    "base_mean": 215.88,
+    "ratio": 1.858,
+    "over_ratio": 0.876
+   },
+   {
+    "amount": 410000,
+    "under": 207,
+    "over": 240,
+    "base_mean": 231.12,
+    "ratio": 0.896,
+    "over_ratio": 1.038
+   },
+   {
+    "amount": 420000,
+    "under": 201,
+    "over": 190,
+    "base_mean": 226.38,
+    "ratio": 0.888,
+    "over_ratio": 0.839
+   },
+   {
+    "amount": 430000,
+    "under": 207,
+    "over": 181,
+    "base_mean": 205.0,
+    "ratio": 1.01,
+    "over_ratio": 0.883
+   },
+   {
+    "amount": 440000,
+    "under": 202,
+    "over": 184,
+    "base_mean": 195.5,
+    "ratio": 1.033,
+    "over_ratio": 0.941
+   }
+  ]
+ },
+ "placebo_summary": {
+  "before": {
+   "n": 25,
+   "median": 0.969,
+   "max": 1.862,
+   "min": 0.572
+  },
+  "after": {
+   "n": 25,
+   "median": 0.926,
+   "max": 1.858,
+   "min": 0.713
+  }
+ },
+ "types": [
+  {
+   "type": "A",
+   "label": "BPA calls",
+   "before": {
+    "250000": {
+     "under": 437,
+     "over": 93,
+     "base_mean": 129.88,
+     "ratio": 3.365,
+     "over_ratio": 0.716
+    },
+    "350000": {
+     "under": 76,
+     "over": 47,
+     "base_mean": 44.62,
+     "ratio": 1.703,
+     "over_ratio": 1.053
+    },
+    "awards": 10542
+   },
+   "after": {
+    "250000": {
+     "under": 188,
+     "over": 35,
+     "base_mean": 43.12,
+     "ratio": 4.359,
+     "over_ratio": 0.812
+    },
+    "350000": {
+     "under": 52,
+     "over": 8,
+     "base_mean": 19.12,
+     "ratio": 2.719,
+     "over_ratio": 0.418
+    },
+    "awards": 4034
+   }
+  },
+  {
+   "type": "B",
+   "label": "Purchase orders",
+   "before": {
+    "250000": {
+     "under": 1429,
+     "over": 120,
+     "base_mean": 417.88,
+     "ratio": 3.42,
+     "over_ratio": 0.287
+    },
+    "350000": {
+     "under": 109,
+     "over": 89,
+     "base_mean": 92.12,
+     "ratio": 1.183,
+     "over_ratio": 0.966
+    },
+    "awards": 29743
+   },
+   "after": {
+    "250000": {
+     "under": 328,
+     "over": 119,
+     "base_mean": 154.62,
+     "ratio": 2.121,
+     "over_ratio": 0.77
+    },
+    "350000": {
+     "under": 238,
+     "over": 26,
+     "base_mean": 81.75,
+     "ratio": 2.911,
+     "over_ratio": 0.318
+    },
+    "awards": 13421
+   }
+  },
+  {
+   "type": "C",
+   "label": "Delivery orders",
+   "before": {
+    "250000": {
+     "under": 2073,
+     "over": 802,
+     "base_mean": 1046.5,
+     "ratio": 1.981,
+     "over_ratio": 0.766
+    },
+    "350000": {
+     "under": 725,
+     "over": 464,
+     "base_mean": 509.12,
+     "ratio": 1.424,
+     "over_ratio": 0.911
+    },
+    "awards": 95259
+   },
+   "after": {
+    "250000": {
+     "under": 648,
+     "over": 335,
+     "base_mean": 396.5,
+     "ratio": 1.634,
+     "over_ratio": 0.845
+    },
+    "350000": {
+     "under": 432,
+     "over": 190,
+     "base_mean": 227.62,
+     "ratio": 1.898,
+     "over_ratio": 0.835
+    },
+    "awards": 39380
+   }
+  },
+  {
+   "type": "D",
+   "label": "Definitive contracts",
+   "before": {
+    "250000": {
+     "under": 555,
+     "over": 61,
+     "base_mean": 76.0,
+     "ratio": 7.303,
+     "over_ratio": 0.803
+    },
+    "350000": {
+     "under": 97,
+     "over": 45,
+     "base_mean": 54.62,
+     "ratio": 1.776,
+     "over_ratio": 0.824
+    },
+    "awards": 8764
+   },
+   "after": {
+    "250000": {
+     "under": 120,
+     "over": 21,
+     "base_mean": 20.88,
+     "ratio": 5.749,
+     "over_ratio": 1.006
+    },
+    "350000": {
+     "under": 54,
+     "over": 10,
+     "base_mean": 16.5,
+     "ratio": 3.273,
+     "over_ratio": 0.606
+    },
+    "awards": 2304
+   }
+  }
+ ],
+ "options": {
+  "after": {
+   "250000": {
+    "under": 1262,
+    "over": 504,
+    "base_mean": 636.5,
+    "ratio": 1.983,
+    "over_ratio": 0.792
+   },
+   "350000": {
+    "under": 795,
+    "over": 240,
+    "base_mean": 357.12,
+    "ratio": 2.226,
+    "over_ratio": 0.672
+   },
+   "200000": {
+    "under": 1139,
+    "over": 688,
+    "base_mean": 856.0,
+    "ratio": 1.331,
+    "over_ratio": 0.804
+   },
+   "300000": {
+    "under": 692,
+    "over": 370,
+    "base_mean": 440.25,
+    "ratio": 1.572,
+    "over_ratio": 0.84
+   },
+   "400000": {
+    "under": 370,
+    "over": 205,
+    "base_mean": 221.62,
+    "ratio": 1.669,
+    "over_ratio": 0.925
+   }
+  },
+  "before": {
+   "250000": {
+    "under": 4631,
+    "over": 1089,
+    "base_mean": 1823.88,
+    "ratio": 2.539,
+    "over_ratio": 0.597
+   },
+   "350000": {
+    "under": 966,
+    "over": 649,
+    "base_mean": 712.62,
+    "ratio": 1.356,
+    "over_ratio": 0.911
+   },
+   "200000": {
+    "under": 3096,
+    "over": 1879,
+    "base_mean": 2233.5,
+    "ratio": 1.386,
+    "over_ratio": 0.841
+   },
+   "300000": {
+    "under": 1507,
+    "over": 795,
+    "base_mean": 922.38,
+    "ratio": 1.634,
+    "over_ratio": 0.862
+   },
+   "400000": {
+    "under": 991,
+    "over": 527,
+    "base_mean": 594.25,
+    "ratio": 1.668,
+    "over_ratio": 0.887
+   }
+  }
+ },
+ "exact": {
+  "after": {
+   "250000": 379,
+   "350000": 163,
+   "200000": 331,
+   "300000": 264,
+   "400000": 129
+  },
+  "before": {
+   "250000": 885,
+   "350000": 197,
+   "200000": 855,
+   "300000": 476,
+   "400000": 321
+  }
+ },
+ "solicitation": {
+  "after": {
+   "150000-250000": {
+    "awards": 33286,
+    "sp1": 10239,
+    "share": 0.3076,
+    "commercial_simplified": 1378
+   },
+   "250000-350000": {
+    "awards": 17129,
+    "sp1": 5164,
+    "share": 0.3015,
+    "commercial_simplified": 572
+   },
+   "350000-450000": {
+    "awards": 8724,
+    "sp1": 1762,
+    "share": 0.202,
+    "commercial_simplified": 633
+   }
+  },
+  "before": {
+   "150000-250000": {
+    "awards": 86501,
+    "sp1": 27065,
+    "share": 0.3129,
+    "commercial_simplified": 3585
+   },
+   "250000-350000": {
+    "awards": 35302,
+    "sp1": 7229,
+    "share": 0.2048,
+    "commercial_simplified": 3108
+   },
+   "350000-450000": {
+    "awards": 22505,
+    "sp1": 4318,
+    "share": 0.1919,
+    "commercial_simplified": 1692
+   }
+  }
+ },
+ "filter_check": {
+  "2024-03": {
+   "all": 5462,
+   "kept": 5329,
+   "share": 0.9756,
+   "under_old": [
+    150,
+    141
+   ],
+   "under_new": [
+    39,
+    38
+   ]
+  },
+  "2026-03": {
+   "all": 6040,
+   "kept": 5925,
+   "share": 0.981,
+   "under_old": [
+    158,
+    157
+   ],
+   "under_new": [
+    82,
+    80
+   ]
+  }
+ },
+ "population": {
+  "rows": {
+   "base": 823381,
+   "in_range": 203447,
+   "transactions": 2335357
+  },
+  "requests": {
+   "by_status": {
+    "200": 637
+   },
+   "total": 637
+  },
+  "files": 39
+ },
+ "reproduce": "python3 scripts/federal_sat.py"
+}
