@@ -1,0 +1,55 @@
+"""Tests for the SkyDex prior-work checker (standard library only, no network)."""
+import unittest
+
+import skydex_check as sc
+
+ENTRY = """---
+id: sample-entry
+name: "Sample"
+claim: 'A nova seen early in STEREO images.'
+discoverer: "A Person (@someone)"
+discovered_date: '2026-12-24'
+identifiers:
+  - V6345 Sgr
+  - "Nova WISE"
+coords:
+  ra_deg: 274.6417
+  dec_deg: -28.8221
+known_check:
+  result: "No match"
+---
+
+## Results
+
+A stereoscopic view was not used.
+"""
+
+
+class SkydexCheckTest(unittest.TestCase):
+    def test_front_matter_reads_scalars_lists_and_nested_values(self):
+        fields, body = sc.front_matter(ENTRY)
+        self.assertEqual(fields['discovered_date'], '2026-12-24')
+        self.assertEqual(fields['identifiers'], ['V6345 Sgr', 'Nova WISE'])
+        self.assertEqual(fields['coords.ra_deg'], '274.6417')
+        self.assertIn('Results', body)
+
+    def test_record_builds_links_for_entries_and_follow_ups(self):
+        row = sc.record('findings/sample-entry.md', ENTRY)
+        self.assertEqual(row['url'], 'https://skydex.org/sample-entry')
+        self.assertAlmostEqual(row['dec'], -28.8221)
+        follow = sc.record('findings/followups/parent-id/later-note.md', ENTRY.replace('id: sample-entry\n', ''))
+        self.assertEqual(follow['followup_of'], 'parent-id')
+        self.assertEqual(follow['url'], 'https://skydex.org/parent-id#followup-later-note')
+
+    def test_phrases_match_whole_words_only(self):
+        self.assertTrue(sc.finder('STEREO').search('seen in stereo images'))
+        self.assertFalse(sc.finder('STEREO').search('a stereoscopic view'))
+        self.assertTrue(sc.finder('nova wise').search('the nova wise source'))
+
+    def test_object_names_ignore_spacing_and_case(self):
+        self.assertIn(sc.squash('V6345Sgr'), sc.squash(ENTRY))
+        self.assertIn(sc.squash('v6345 sgr'), sc.squash(ENTRY))
+
+
+if __name__ == '__main__':
+    unittest.main()
