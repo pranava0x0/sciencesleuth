@@ -1,0 +1,881 @@
+{
+  "parent_sha256": "998ecd8674d50a02a32facd63578f9aca1aaa35eb313a60c656a3c5bbf7b6a18",
+  "catalog": {
+    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-59.8,-62.5,-59.3,-62.2&datetime=2026-01-01T00:00:00Z/2026-02-28T23:59:59Z&limit=100",
+    "sha256": "a02bc81eb2679ec1787651c1e006272f1d379f8ef95ddfd5c9b7dfb14630832b",
+    "bytes": 549579,
+    "ids": [
+      "LC08_L2SR_217104_20260110_02_T2",
+      "LC08_L2SR_217104_20260126_02_T2",
+      "LC08_L2SR_217104_20260211_02_T2",
+      "LC08_L2SR_217104_20260227_02_T2",
+      "LC08_L2SR_218103_20260101_02_T2",
+      "LC08_L2SR_218103_20260117_02_T2",
+      "LC08_L2SR_218103_20260202_02_T2",
+      "LC08_L2SR_218103_20260218_02_T2",
+      "LC08_L2SR_218104_20260101_02_T2",
+      "LC08_L2SR_218104_20260117_02_T2",
+      "LC08_L2SR_218104_20260202_02_T2",
+      "LC08_L2SR_218104_20260218_02_T2",
+      "LC08_L2SR_219104_20260108_02_T2",
+      "LC08_L2SR_219104_20260124_02_T2",
+      "LC08_L2SR_219104_20260209_02_T2",
+      "LC08_L2SR_219104_20260225_02_T2",
+      "LC09_L2SR_217104_20260102_02_T2",
+      "LC09_L2SR_217104_20260118_02_T2",
+      "LC09_L2SR_217104_20260203_02_T2",
+      "LC09_L2SR_217104_20260219_02_T2",
+      "LC09_L2SR_218103_20260109_02_T2",
+      "LC09_L2SR_218103_20260125_02_T2",
+      "LC09_L2SR_218103_20260210_02_T2",
+      "LC09_L2SR_218103_20260226_02_T2",
+      "LC09_L2SR_218104_20260109_02_T2",
+      "LC09_L2SR_218104_20260125_02_T2",
+      "LC09_L2SR_218104_20260210_02_T2",
+      "LC09_L2SR_218104_20260226_02_T2",
+      "LC09_L2SR_219104_20260116_02_T2",
+      "LC09_L2SR_219104_20260201_02_T2",
+      "LC09_L2SR_219104_20260217_02_T2"
+    ]
+  },
+  "records": [
+    {
+      "id": "LC09_L2SR_218104_20260226_02_T2",
+      "day": "2026-02-26",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC09_L2SR_218104_20260226_20260227_02_T2/LC09_L2SR_218104_20260226_20260227_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        500385.0,
+        0.0,
+        -30.0,
+        -6845385.0
+      ],
+      "shape": [
+        8461,
+        8521
+      ],
+      "header_sha256": "ce7332338c2e33b06a13489df6a176a418006a31cf714fa2bfae5021ac16aa25",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 492036,
+          "size": 152,
+          "sha256": "30ae2f78be1d7c3231d03f680e7a6c2fce56c2ed9af29fbb626eeacd28ddf3ff"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_219104_20260225_02_T2",
+      "day": "2026-02-25",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC08_L2SR_219104_20260225_20260306_02_T2/LC08_L2SR_219104_20260225_20260306_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        423885.0,
+        0.0,
+        -30.0,
+        -6844485.0
+      ],
+      "shape": [
+        8381,
+        8421
+      ],
+      "header_sha256": "1bbfe6b2347dd0a57272a375176be1c4d6c41b4d9f18f37e3bae0feab8429d92",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 1028848,
+          "size": 893,
+          "sha256": "9ae02e0b33028e6020511e124224c719fda7727061bcef70c5de2c1e795906a4"
+        },
+        {
+          "index": 362,
+          "start": 1092420,
+          "size": 707,
+          "sha256": "9317264e273938e8b69e95fc8da067da44a886055f1545d70750898981c2e443"
+        }
+      ],
+      "footprint": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_218104_20260218_02_T2",
+      "day": "2026-02-18",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC08_L2SR_218104_20260218_20260226_02_T2/LC08_L2SR_218104_20260218_20260226_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        501285.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8511
+      ],
+      "header_sha256": "bb72705f14edf7c44f5bdc3ada19ede6722d2cbbaf0e2f36c929a46fd8e00457",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 1044739,
+          "size": 1795,
+          "sha256": "4dd1ca56c19ec307c70daf13242fe7c719213b76a7470881b02f072b1ad91491"
+        },
+        {
+          "index": 362,
+          "start": 1100147,
+          "size": 1012,
+          "sha256": "22d8cc42ed0f5fbb3c17360563f5ca7cfe71b15e8ca80bf4461e646bcddf8226"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC09_L2SR_219104_20260217_02_T2",
+      "day": "2026-02-17",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC09_L2SR_219104_20260217_20260218_02_T2/LC09_L2SR_219104_20260217_20260218_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        423585.0,
+        0.0,
+        -30.0,
+        -6844485.0
+      ],
+      "shape": [
+        8371,
+        8421
+      ],
+      "header_sha256": "9643e32eea618e2dcc568d98958dff07c1c92909cd1a9cd788bc3373b10c1165",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 955118,
+          "size": 2747,
+          "sha256": "841dab96cb88c949f271f40ce8f4a58d67483b049eb7dd1254c2345c6b09ea24"
+        },
+        {
+          "index": 362,
+          "start": 980268,
+          "size": 1007,
+          "sha256": "2b8ebca32f5991d8a1d213b8e9b832b57c4252af58b9f662ea9e31972d817ac1"
+        }
+      ],
+      "footprint": {
+        "sha256": "32823651cd3e68b85e10df4603789a30cd7a12c0f98f071b81a09e77efa98549",
+        "packed": "eNrt0SEBAAAIxMCPTjSi4QkA5s5PLQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAe/3clwUAAAAAAMAykt8CAQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC09_L2SR_218104_20260210_02_T2",
+      "day": "2026-02-10",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC09_L2SR_218104_20260210_20260211_02_T2/LC09_L2SR_218104_20260210_20260211_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        500085.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8521
+      ],
+      "header_sha256": "e7b7da5a119c9ff010829f158ae3e100a4ff7c46404d96dfe1398128001fe2b7",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 269178,
+          "size": 152,
+          "sha256": "30ae2f78be1d7c3231d03f680e7a6c2fce56c2ed9af29fbb626eeacd28ddf3ff"
+        },
+        {
+          "index": 362,
+          "start": 276963,
+          "size": 152,
+          "sha256": "30ae2f78be1d7c3231d03f680e7a6c2fce56c2ed9af29fbb626eeacd28ddf3ff"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_219104_20260209_02_T2",
+      "day": "2026-02-09",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC08_L2SR_219104_20260209_20260218_02_T2/LC08_L2SR_219104_20260209_20260218_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        424485.0,
+        0.0,
+        -30.0,
+        -6844485.0
+      ],
+      "shape": [
+        8381,
+        8421
+      ],
+      "header_sha256": "b1a575c218dda409c1161f3c2d7e044b31e42c9d923fa3e99a44ad0013c04749",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 261217,
+          "size": 874,
+          "sha256": "55c22a07c58aa3c284ce34063c4ff0a1695017a2d034577c45cd3f38e704a735"
+        },
+        {
+          "index": 362,
+          "start": 268105,
+          "size": 730,
+          "sha256": "a2cb742b86477920e14c2577c699897ef1e7d0f7e22113eb7f042f4c75357b88"
+        }
+      ],
+      "footprint": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_218104_20260202_02_T2",
+      "day": "2026-02-02",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC08_L2SR_218104_20260202_20260217_02_T2/LC08_L2SR_218104_20260202_20260217_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        501585.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8511
+      ],
+      "header_sha256": "2575a3f8d5fb87f5ad9d3f0cff0d83f5b484371083d041374b41917724a78bad",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 1979696,
+          "size": 3276,
+          "sha256": "e6d6426c54801a05a361cbb7da9c7622d83916920d2aabcebd79dc8eb93c53a7"
+        },
+        {
+          "index": 362,
+          "start": 2088708,
+          "size": 5189,
+          "sha256": "0219e08c4c687455ce45f6d579ee85db89ca9927ee5cd3cacdc5c65fc0cdc711"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "aec7a34681135fc9d9359637c250d15f9453a9df9eaba6e75b215a3bf0e593b1",
+        "packed": "eNrt17FOFFEUgOGzs9GJYhhKEghDYmKLHSQbc3kDS0s3oaC0MlAgM4bGwqhvoG+yY7ag5BEYQiJ2OwiGS3aY492EwvpcojH+X7XNv3P2zsydWREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP688h+ffzGyX4jsk//9BADAHViO3D4X/8Lxf9Pfjex9XN8z9q68mz6z9OWq5Ld93hr6OnQS0funUmxG/P52U5aGt583DL2KrMSc9NAPyrh+LrJ/EDn/k6i+lO1iGHX8fNRE9evaRM3vtI3o6zB/XO+i5q9Cf/nF3jfibq7aqF5j+7PO3B/Oeu2kiusPTo1fkM7OX7s33jbexBMvub5vx2rsP/6Q3Gejg6mxf3W6uubXpuWWsddpdV+eT+uXxvU/13o+rECTm/sykVQra7+7I1F9M9t9+1paHyK19N5l9Y6937zXufpFOW+dX/Iur/Lkkbl3mjUu2TD3RZfWq4m3H79Nr4aJdQttxflw+fWs/bRMvdPZHDYX5X4Wnj9LtfX6L7uw/4uz7n++ylUve2rtf34P/ad0ZO2/Lc41eeWs259UbdKs1/v2Ppw7F3rr8+drsfnQDd+Y++sweSYX5gdgW1Qfes2JuffaE3nWmPuTYlv6A29+AThptiTJ/J61P6tfl/O5N//1S+tJkx1NzX/90vNJnem1ue/rjT/U68bea3es9jfIVFWPC3vfhf5zcWTdvmRwocfLuXn7ETfuipGab39ZfzxbAXu/MhiHBbT3C+6t6iSi137U/FIc6uz92eoX1eQnSQ=="
+      },
+      "neighbors": {
+        "sha256": "42896b1e41c5a7716ef6468014c6a6d46a75ddb88e668f348234107005bf790b",
+        "packed": "eNrt1zFP3DAYgOEvBOGBE2ZAcFIRQZ26wczQwj9hY+3YAXJGDPysc/f+hsoVA2skKvWkhjN2ytCV7xtY3mc43fJeEiexfSIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALzN6n36Q0sfRDpLn/7r57pr/nL++n1X0Y/n8uHSMOZZ5EhsfRvet2+M579l6oO4xaXp+H6ZTP1BTqbz77Lhxc1RuqWlT+X4g+34+behH6R7/qO/gKfSZ0Pf1v7R2Oe1RGP/oPyBtt6/H9dyFdS9T7NRGmXva++X6v4kySfxf9X9aX33Sq91elwHIQen7KdXx9BPU9dGL9r+39TTy6ap3zf1TvbU45/EjW2YG3q/sixgg71PLorl/KNfvT4HyvHvRks/k27Q94PMXF3/tENYhs45w/oZpYkuyFLbh/nUL9R9uXcuHmV1/61ugOZrdd/XvlH3Qz/NQr2xv1af/9f6eazub6c+HWr77/XBdWlX27fmvom23sU2D0nf35j6JtUdYND3uex+/Z1+Bi2bp01/r+63n9qfpVevAD5Kv+Xu1L37KOsdl9X9zpmsF4ZePpcRdKN+Av5V+s7QX5Te8AfoBdxBtDM="
+      },
+      "unique_clear_pixels": 1129
+    },
+    {
+      "id": "LC09_L2SR_219104_20260201_02_T2",
+      "day": "2026-02-01",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC09_L2SR_219104_20260201_20260202_02_T2/LC09_L2SR_219104_20260201_20260202_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        422985.0,
+        0.0,
+        -30.0,
+        -6844485.0
+      ],
+      "shape": [
+        8371,
+        8421
+      ],
+      "header_sha256": "28f425104b997d497eb3a2b055f9c544abb58c8cdfb248bddff467c1251d9b27",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 2564749,
+          "size": 3540,
+          "sha256": "26570c9e569bb1a4786b42e5ddd802297a0b96e9bd515a5e137baa475b6a45eb"
+        },
+        {
+          "index": 362,
+          "start": 2735094,
+          "size": 1724,
+          "sha256": "abd2974ba851c9d348dc5c3d96b7b8814cb404d846fbd16dc214999f5a70dbc0"
+        }
+      ],
+      "footprint": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC09_L2SR_218104_20260125_02_T2",
+      "day": "2026-01-25",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC09_L2SR_218104_20260125_20260126_02_T2/LC09_L2SR_218104_20260125_20260126_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        499785.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8511
+      ],
+      "header_sha256": "17cac01185175026d7af494a8b507f14455bba0a9ab29938cf455d69533ea31c",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 2639325,
+          "size": 3627,
+          "sha256": "06e8bf1bc1abc058cb48babb4f840aca72eaddbd84d4d1ee960c999e8777c9ba"
+        },
+        {
+          "index": 362,
+          "start": 2777615,
+          "size": 9725,
+          "sha256": "055cafb23b1ee47a99a0cfa9daa4cd84052f02262341e971ea32f75869c5143a"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_219104_20260124_02_T2",
+      "day": "2026-01-24",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC08_L2SR_219104_20260124_20260130_02_T2/LC08_L2SR_219104_20260124_20260130_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        424185.0,
+        0.0,
+        -30.0,
+        -6844485.0
+      ],
+      "shape": [
+        8381,
+        8421
+      ],
+      "header_sha256": "cc1ea6297f4cce72aa63448ce1e8987476972c5e9b02d16d37cf100f2cbae2af",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 231955,
+          "size": 1015,
+          "sha256": "762e7f10de0dc0a761ae0f748d4baf6265d777ac216ed9f717da9833852e32d3"
+        },
+        {
+          "index": 362,
+          "start": 239002,
+          "size": 716,
+          "sha256": "6f658477b0fc96cb1e3cf096b13b0e0e6bb8281b2de82f091256526d0ae6ab65"
+        }
+      ],
+      "footprint": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_218104_20260117_02_T2",
+      "day": "2026-01-17",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC08_L2SR_218104_20260117_20260122_02_T2/LC08_L2SR_218104_20260117_20260122_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        501285.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8501
+      ],
+      "header_sha256": "40bf73e8037f6e088aa4509f677cf3aaed3a5176f574664b92d71e24b015880c",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 791949,
+          "size": 217,
+          "sha256": "b44e6550add26c2f116d7c318d1bade926856258897726a487489943a7bc57b5"
+        },
+        {
+          "index": 362,
+          "start": 804384,
+          "size": 434,
+          "sha256": "6516d845bc8744e00ad7d3a6c1ae468a9a208c99f76272e8ba9f2dc9f9683573"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC09_L2SR_219104_20260116_02_T2",
+      "day": "2026-01-16",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC09_L2SR_219104_20260116_20260117_02_T2/LC09_L2SR_219104_20260116_20260117_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        422085.0,
+        0.0,
+        -30.0,
+        -6844485.0
+      ],
+      "shape": [
+        8371,
+        8431
+      ],
+      "header_sha256": "a399544473aea2ff304f80d726a1f4a7885e5e19fc6133bb44e3bf187d42db46",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 1074983,
+          "size": 988,
+          "sha256": "2ad88d40090ebb58be8f8949093fe5b4c726a338f992e07ff0227ef9018c294d"
+        },
+        {
+          "index": 362,
+          "start": 1117878,
+          "size": 898,
+          "sha256": "af02752ed5acb4e706ea108546bff987a8f520d4a5eee46e035d2e5e0fd51ce9"
+        }
+      ],
+      "footprint": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC09_L2SR_218104_20260109_02_T2",
+      "day": "2026-01-09",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC09_L2SR_218104_20260109_20260110_02_T2/LC09_L2SR_218104_20260109_20260110_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        500085.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8511
+      ],
+      "header_sha256": "4df335f79c57b148a857bddfa3d66656b1ebb958ee8d839b88625e494d410c05",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 1644839,
+          "size": 5944,
+          "sha256": "86fc38d6bc2ff4734e088b51ea154418b2206274dd21d2820f19bd76eb6b3e1d"
+        },
+        {
+          "index": 362,
+          "start": 1751363,
+          "size": 6270,
+          "sha256": "058916de0fe32ee06865e974f41703dca630e8eb8dcccc4b0bd3813662b82793"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "7b24303d84ea3c7bc29be7011a1342527914cdb3045b051d1c97b23edef40dbb",
+        "packed": "eNrt1cEJgDAQRcEED7kFS7DElJDSLMESLMECPFjEBwWZub+wLAspBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgn6YVAMD7H2jY1zPs73D+sF+urG972G9Z3z8+v/UIHxhZ/gB8Zgea"
+      },
+      "neighbors": {
+        "sha256": "9167095afba4c18988c6183c0a4e1610d1553108f54aee108af0f6d45b16632b",
+        "packed": "eNrt0UENACAQA8ED5UhDBjKQgIg+LiEz/00frQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4xA77E/Y3y0f19rP7v9U7/wDGAwMN"
+      },
+      "unique_clear_pixels": 27
+    },
+    {
+      "id": "LC08_L2SR_219104_20260108_02_T2",
+      "day": "2026-01-08",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/219/104/LC08_L2SR_219104_20260108_20260114_02_T2/LC08_L2SR_219104_20260108_20260114_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        424785.0,
+        0.0,
+        -30.0,
+        -6844185.0
+      ],
+      "shape": [
+        8391,
+        8421
+      ],
+      "header_sha256": "f1e45d44f8ba5a5c9862c5ed2c863ef1ac823e72ae5df6faf2412c24885eec8c",
+      "blocks": [
+        {
+          "index": 329,
+          "start": 1688184,
+          "size": 5155,
+          "sha256": "5e004dd48ff98ea10e7ba55215d9ce9edbd9e693a9abf75002c60efdc0bd0d85"
+        },
+        {
+          "index": 362,
+          "start": 1759759,
+          "size": 998,
+          "sha256": "3ca3da062c479eba25531a475320ddf301e6fe611879a8431e718c8395da3c4a"
+        }
+      ],
+      "footprint": {
+        "sha256": "b108a14696040aa25e0952d5741ec30492e1d5753622514ea31bb57df84d4d1d",
+        "packed": "eNrt0jERADAIADEkMFZupSGtIriDDsn+20cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwLxa7m+zP80+LQAAAAAAAN95TxsCKQ=="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    },
+    {
+      "id": "LC08_L2SR_218104_20260101_02_T2",
+      "day": "2026-01-01",
+      "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/218/104/LC08_L2SR_218104_20260101_20260106_02_T2/LC08_L2SR_218104_20260101_20260106_02_T2_QA_PIXEL.TIF",
+      "transform": [
+        30.0,
+        0.0,
+        500685.0,
+        0.0,
+        -30.0,
+        -6845085.0
+      ],
+      "shape": [
+        8471,
+        8511
+      ],
+      "header_sha256": "ae2741f4edfd9fafdb4bdfd066916e6ea8c495eff9d2ab67fe4565d27af57e66",
+      "blocks": [
+        {
+          "index": 328,
+          "start": 545309,
+          "size": 152,
+          "sha256": "30ae2f78be1d7c3231d03f680e7a6c2fce56c2ed9af29fbb626eeacd28ddf3ff"
+        },
+        {
+          "index": 362,
+          "start": 571652,
+          "size": 152,
+          "sha256": "30ae2f78be1d7c3231d03f680e7a6c2fce56c2ed9af29fbb626eeacd28ddf3ff"
+        }
+      ],
+      "footprint": {
+        "sha256": "311a665a474bc74f0100d645b9c784ab28d09628273669aeb6291c45c94b1fe8",
+        "packed": "eNrt179rE2Ecx/EnOe1FEa7gErF4BcHVbhWCfTK4+ye0Ipixm1aaeo8WrIPQbqKILfiH5EIdnOzYMYeC6dS7EOtdyN19fYIR9+9XDIXPa+ry7nN58vy4KAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPD/hTPujbCvC/t5YV8V9q5wAirmHy6G6jlfzFeEfW0WD938++fa+Z7+6oz38sz7mmzyLs/N8Cy7oNTVULb3Lgnnb0Fyf9gPf0c4flt4lG8I+2w2vZ7OocPtp8vG4/RmUfnT8f2S0Ue2U4I+W1LB9ATWnOfPm+r6mmD+SKkbf3YQs2/8nr9qW9a7keL1023vGGZ/S7LoyVRageDetOP7ncRI+mVKJM+vNBWCPrLPny9Kei16/tD2Pw7YN58dWxdpWZf0lOZK1PdLWU9lLeT3ge2PvzH/gT/5/vJ2v8VcwnGmfHqd94nZ7/60/XrnI7eP+0u3i/XxdsDsiUK3vD/OVpnzn1Li5T6x+yFFfrNFXzWzf5oabVw64fajjr0/Hfr0jNlH17qvvPGTLru/d7HU+bHh9knNp/1sdZu7g5OKpt1Ev+C+OyXVgNxIO+zebj83ffySe4Tmtvdp4HF7Mm6p6cDl9mloj59irxdx178hotQQ9/wbhZN+h92fndj+jdfh9t/rDaIvmnt8qbD4QOlpye4/09xKkJfEvX+6waNN2thi9yPaM0ExZl+AeRCdPhjwL9CMni/U76bsfhC03rmbxH4BGAwfKjfg92m+ZTwi9k+3nSxOvCN+757FiS8Y36EiOyL+G6BjX15I0Ls27gn6yeD7RNzjS42H1HtP7ONH0WFpD1D29lfLN2OS9CuNQ1E/r98SxYLe3l6S8VVgVx/x379/ATbKYAM="
+      },
+      "center": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "neighbors": {
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479",
+        "packed": "eNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYgAAAAQ=="
+      },
+      "unique_clear_pixels": 0
+    }
+  ],
+  "results": {
+    "footprint": {
+      "once": 2735,
+      "twice": 2735,
+      "worst": 2735,
+      "without": {
+        "2026-01-01": 2735,
+        "2026-01-02": 2735,
+        "2026-01-08": 2735,
+        "2026-01-09": 2735,
+        "2026-01-10": 2735,
+        "2026-01-16": 2735,
+        "2026-01-17": 2735,
+        "2026-01-18": 2735,
+        "2026-01-24": 2735,
+        "2026-01-25": 2735,
+        "2026-01-26": 2735,
+        "2026-02-01": 2735,
+        "2026-02-02": 2735,
+        "2026-02-03": 2735,
+        "2026-02-09": 2735,
+        "2026-02-10": 2735,
+        "2026-02-11": 2735,
+        "2026-02-17": 2735,
+        "2026-02-18": 2735,
+        "2026-02-19": 2735,
+        "2026-02-25": 2735,
+        "2026-02-26": 2735,
+        "2026-02-27": 2735
+      },
+      "dates": {
+        "2026-01-01": 2735,
+        "2026-01-02": 2735,
+        "2026-01-08": 8,
+        "2026-01-09": 2735,
+        "2026-01-10": 2735,
+        "2026-01-16": 0,
+        "2026-01-17": 2735,
+        "2026-01-18": 2735,
+        "2026-01-24": 0,
+        "2026-01-25": 2735,
+        "2026-01-26": 2735,
+        "2026-02-01": 0,
+        "2026-02-02": 2735,
+        "2026-02-03": 2735,
+        "2026-02-09": 0,
+        "2026-02-10": 2735,
+        "2026-02-11": 2735,
+        "2026-02-17": 5,
+        "2026-02-18": 2735,
+        "2026-02-19": 2735,
+        "2026-02-25": 0,
+        "2026-02-26": 2735,
+        "2026-02-27": 2735
+      }
+    },
+    "center": {
+      "once": 2443,
+      "twice": 1491,
+      "worst": 310,
+      "without": {
+        "2026-01-01": 1491,
+        "2026-01-02": 1491,
+        "2026-01-08": 1491,
+        "2026-01-09": 1482,
+        "2026-01-10": 1491,
+        "2026-01-16": 1491,
+        "2026-01-17": 1491,
+        "2026-01-18": 538,
+        "2026-01-24": 1491,
+        "2026-01-25": 1491,
+        "2026-01-26": 1491,
+        "2026-02-01": 1491,
+        "2026-02-02": 310,
+        "2026-02-03": 1491,
+        "2026-02-09": 1491,
+        "2026-02-10": 1491,
+        "2026-02-11": 1480,
+        "2026-02-17": 1491,
+        "2026-02-18": 1491,
+        "2026-02-19": 1491,
+        "2026-02-25": 1491,
+        "2026-02-26": 1491,
+        "2026-02-27": 1247
+      },
+      "dates": {
+        "2026-01-01": 0,
+        "2026-01-02": 0,
+        "2026-01-08": 0,
+        "2026-01-09": 45,
+        "2026-01-10": 0,
+        "2026-01-16": 0,
+        "2026-01-17": 0,
+        "2026-01-18": 1316,
+        "2026-01-24": 0,
+        "2026-01-25": 0,
+        "2026-01-26": 0,
+        "2026-02-01": 0,
+        "2026-02-02": 2273,
+        "2026-02-03": 0,
+        "2026-02-09": 0,
+        "2026-02-10": 0,
+        "2026-02-11": 25,
+        "2026-02-17": 0,
+        "2026-02-18": 0,
+        "2026-02-19": 0,
+        "2026-02-25": 0,
+        "2026-02-26": 0,
+        "2026-02-27": 567
+      }
+    },
+    "neighbors": {
+      "once": 1594,
+      "twice": 510,
+      "worst": 61,
+      "without": {
+        "2026-01-01": 510,
+        "2026-01-02": 510,
+        "2026-01-08": 510,
+        "2026-01-09": 497,
+        "2026-01-10": 510,
+        "2026-01-16": 510,
+        "2026-01-17": 510,
+        "2026-01-18": 218,
+        "2026-01-24": 510,
+        "2026-01-25": 510,
+        "2026-01-26": 510,
+        "2026-02-01": 510,
+        "2026-02-02": 61,
+        "2026-02-03": 510,
+        "2026-02-09": 510,
+        "2026-02-10": 510,
+        "2026-02-11": 510,
+        "2026-02-17": 510,
+        "2026-02-18": 510,
+        "2026-02-19": 510,
+        "2026-02-25": 510,
+        "2026-02-26": 510,
+        "2026-02-27": 344
+      },
+      "dates": {
+        "2026-01-01": 0,
+        "2026-01-02": 0,
+        "2026-01-08": 0,
+        "2026-01-09": 14,
+        "2026-01-10": 0,
+        "2026-01-16": 0,
+        "2026-01-17": 0,
+        "2026-01-18": 389,
+        "2026-01-24": 0,
+        "2026-01-25": 0,
+        "2026-01-26": 0,
+        "2026-02-01": 0,
+        "2026-02-02": 1333,
+        "2026-02-03": 0,
+        "2026-02-09": 0,
+        "2026-02-10": 0,
+        "2026-02-11": 0,
+        "2026-02-17": 0,
+        "2026-02-18": 0,
+        "2026-02-19": 0,
+        "2026-02-25": 0,
+        "2026-02-26": 0,
+        "2026-02-27": 418
+      }
+    },
+    "passed": false
+  },
+  "credit": "USGS Landsat Collection 2. Reference derived from Gray et al. (2025), doi:10.7488/ds/7945, CC BY 4.0. Contains modified Copernicus Sentinel data (2026)."
+}

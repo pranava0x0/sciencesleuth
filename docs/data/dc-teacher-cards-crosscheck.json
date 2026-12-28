@@ -1,0 +1,358 @@
+{
+  "updated_at": "2026-12-18T20:13:00.834030-05:00",
+  "timezone": "America/New_York",
+  "title": "Teacher supply cards: one-bid award and a quantity-consistent payment increase",
+  "contract_number": "GAGA-2025-C-0133",
+  "solicitation_number": "GAGA-2025-I-0133",
+  "vendor": "MVS, Inc.",
+  "case_provenance": {
+    "previous_official_investigation": false,
+    "origin": "Our reconciliation of a current procurement record and subsequent agency oversight submission.",
+    "our_new_check": "Read solicitation amendments, Council formation summary and approval, executed pricing/ordering/unused-funds clauses, then compared exact PO and unique vouchers.",
+    "new_independent_finding_of_misconduct": false
+  },
+  "agency_and_acronym_guide": {
+    "DCPS": "District of Columbia Public Schools",
+    "IFB": "Invitation for bids",
+    "PASS": "Procurement Automated Support System",
+    "PO": "Purchase order",
+    "WTU": "Washington Teachers Union",
+    "CSO": "Council of School Officers union",
+    "CO": "Contracting officer",
+    "OAG": "Office of the Attorney General"
+  },
+  "result": "The reported spending increase is exactly consistent with 233 additional cards at the contracted unit price. Original ordering, invoice and distribution records have not been recovered, so the quantity explanation remains an arithmetic inference. No loss or improper payment is established.",
+  "procurement_process": {
+    "method": "Sealed bid, certified small-business set-aside",
+    "initial_web_issue_date": "2025-03-24",
+    "initial_deadline": "2025-03-31",
+    "amendment_1_date": "2025-03-27",
+    "extended_deadline": "2025-04-03",
+    "web_issue_to_extended_deadline_elapsed_days": 10,
+    "council_reported_newspaper_ad_date": "2025-03-23",
+    "newspaper_ad_to_extended_deadline_elapsed_days": 11,
+    "bid_count_reported_to_council": 1,
+    "bid_count_source_id": "CA26-0184-00",
+    "bid_count_pdf_page": 2,
+    "notice_interpretation": "Elapsed calendar differences only. A contract-specific shortened-notice finding was not located in the reviewed formation packet, solicitation or amendments; those sources are not the complete procurement file. No conclusion of notice illegality or deliberate restriction is made."
+  },
+  "vendor_questions_and_agency_answers": {
+    "source_id": "amendment-2",
+    "pdf_pages": [
+      1,
+      2
+    ],
+    "summary": "A bidder asked about Visa/Mastercard alternatives and whether Amazon-only cards could meet tracking/recoupment requirements. DCPS required Amazon cards and its existing QuickBase application, citing security and reconciliation controls.",
+    "interpretation": "Questions and agency specifications are documented; they do not establish that only MVS could qualify or explain why only one bid was received."
+  },
+  "approval_and_execution": {
+    "council_number": "CA26-0184",
+    "filed_date": "2025-05-15",
+    "deemed_approval_date": "2025-05-26",
+    "approval_confirmation_letter_stamp": "2025-06-04",
+    "contractor_signature_date": "2025-04-17",
+    "dcps_contracting_officer_signature_date": "2025-06-02",
+    "base_period_end": "2025-09-30",
+    "source_ids": [
+      "CA26-0184-01",
+      "CA26-0184-02",
+      "executed-contract"
+    ],
+    "contract_pdf_page": 1,
+    "counterevidence": "Council summary reported no pre-submission expenditure or pending protests; OAG certified legal sufficiency May12,2025. These are official statements, not an independent audit of performance.",
+    "counterevidence_source_id": "CA26-0184-00",
+    "counterevidence_pdf_pages": [
+      3,
+      8
+    ]
+  },
+  "pricing_and_quantity_sequence": {
+    "solicitation_estimated_cards": 6280,
+    "solicitation_source_id": "solicitation",
+    "solicitation_pdf_page": 2,
+    "executed_estimated_cards": 5573,
+    "contract_unit_price_usd": "262.90",
+    "teacher_card_spending_power_usd": "250.00",
+    "original_estimated_total_usd": "1465141.70",
+    "executed_source_id": "executed-contract",
+    "executed_pdf_page": 2,
+    "contract_quantity_limit": "Section B.3 says estimates do not limit quantities ordered; section G.4 requires CO-issued delivery/task orders.",
+    "ordering_pdf_pages": [
+      2,
+      10
+    ],
+    "reported_po_and_voucher_total_usd": "1526397.40",
+    "difference_usd": "61255.70",
+    "difference_at_contract_unit_price_cards": 233,
+    "total_at_contract_unit_price_cards": 5806,
+    "inference_not_distribution_verification": true,
+    "unit_price_vs_card_value": "The $12.90 difference between the contract unit price and $250 card value is arithmetic. The scope also includes administration, integration, security and reporting; it is not treated as profit or loss."
+  },
+  "live_pass_record": {
+    "PONUMBER": "PO726359-V2",
+    "POTOTAL": 1526397.4,
+    "REQUISTIONNUMBER": "RK304804-V2",
+    "CONTRACTNUMBER": "GAGA-2025-C-0133",
+    "SUPPLIER": "MVS INC",
+    "POTITLE": "OES_FY25_Local_Operations & Strategy_Teacher Supply Cards_Value Our People",
+    "OBJECT_ID": 210932,
+    "STATUS": "Received",
+    "ordered_at_america_new_york": "2025-08-18T14:14:57-04:00"
+  },
+  "portal_vouchers": [
+    {
+      "id": "UE83MjYzNTnCpjAyNUkwMzA4",
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726359",
+      "voucherNumber": "VOO97411",
+      "paymentDate": "9/16/2025",
+      "voucherAmount": "$61,255.70",
+      "paymentNumber": "XXX9747"
+    },
+    {
+      "id": "UE83MjYzNTnCpjAyNUkwMzAx",
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726359",
+      "voucherNumber": "VOO93950",
+      "paymentDate": "9/15/2025",
+      "voucherAmount": "$1,465,141.70",
+      "paymentNumber": "XXX9206"
+    }
+  ],
+  "payment_join_methods": {
+    "match": "PASS explicitly identifies the contract on PO726359-V2; payment portal identifies MVS INC and base PO726359. The version suffix difference is retained.",
+    "full_snapshot_response_id_occurrences": {
+      "UE83MjYzNTnCpjAyNUkwMzA4": 1,
+      "UE83MjYzNTnCpjAyNUkwMzAx": 1
+    },
+    "full_snapshot_vendor_voucher_occurrences": {
+      "VOO97411": 1,
+      "VOO93950": 1
+    },
+    "exact_live_payment_query_rows": 2,
+    "version_suffix_query_rows": 0,
+    "not_summed": "paymentAmount is a check/batch amount. Only the two distinct voucherAmount values are summed.",
+    "limits": "Portal values do not independently establish bank clearing, correct delivery, beneficiary eligibility or unused-card balances."
+  },
+  "unused_funds_and_controls": {
+    "source_id": "executed-contract",
+    "pdf_pages": [
+      6,
+      10,
+      12,
+      13
+    ],
+    "summary": "Contract requires disabling unused/unclaimed cards and treating unspent balances as DCPS property for redistribution or later use. CO authorizes orders/changes; contract administrator reviews invoices and keeps modification/voucher records.",
+    "actual_unused_balance_or_recovery_usd": null,
+    "status": "No card-level distribution, usage, rollover or refund ledger was located in these public sources. Funding the program is not proof every card was used."
+  },
+  "remaining_gaps": [
+    "CO-issued orders and itemized invoices supporting the later $61,255.70, including any applicable modification or funding certification. Requirements quantities can vary; a separate contract modification is not assumed to be the necessary mechanism.",
+    "Actual count of cards funded, distributed, redeemed, disabled and rolled over; reconciliation of unspent balances.",
+    "Original bid, price-reasonableness/responsibility findings and any contract-specific shortened-notice determination. Council packet lists the first two findings but does not reproduce them."
+  ],
+  "sources": [
+    {
+      "id": "solicitation",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0133-%20Teacher%20Supply%20Cards_Final.pdf",
+      "raw_file": "data/raw/new/history/dcps-solicitations/409999055a78b63c.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/solicitation.pages.json",
+      "sha256": "9e25bfeb190d6083fcba2bb990bfcb60dbf23c405a2222b95a49f79a0f832156",
+      "physical_pages": 42,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0133-%20Teacher%20Supply%20Cards_Final.pdf#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0133-%20Teacher%20Supply%20Cards_Final.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "amendment-1",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/Amendment_Modification%20%20No.01.pdf",
+      "raw_file": "data/raw/new/history/dcps-solicitations/7020226f2d1f6792.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/amendment-1.pages.json",
+      "sha256": "32c25dd3f1b2fac6bb701813ec79853ab5f133f98045314ddc71a669580d1ff7",
+      "physical_pages": 1,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/Amendment_Modification%20%20No.01.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "amendment-2",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0133_Amendment%20No.2TWJ.pdf",
+      "raw_file": "data/raw/new/history/dcps-solicitations/abbbe1e4777e0fe3.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/amendment-2.pages.json",
+      "sha256": "dabea13b128a01af44bd95d97a3d5695969b9a15455f1fb53d948f51098f618e",
+      "physical_pages": 2,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0133_Amendment%20No.2TWJ.pdf#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0133_Amendment%20No.2TWJ.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "CA26-0184-00",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Introduction/CA26-0184-Introduction.pdf?Id=211694",
+      "raw_file": "data/raw/new/history/teacher-cards/CA26-0184-00.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/CA26-0184-00.pages.json",
+      "sha256": "38208a073e68f25554c8097a246189e14ff77754b4e85796d0216e853b6e13a1",
+      "physical_pages": 46,
+      "title": "Introduction",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 2,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Introduction/CA26-0184-Introduction.pdf?Id=211694#page=2"
+        },
+        {
+          "pdf_page": 3,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Introduction/CA26-0184-Introduction.pdf?Id=211694#page=3"
+        },
+        {
+          "pdf_page": 5,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Introduction/CA26-0184-Introduction.pdf?Id=211694#page=5"
+        },
+        {
+          "pdf_page": 7,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Introduction/CA26-0184-Introduction.pdf?Id=211694#page=7"
+        },
+        {
+          "pdf_page": 8,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Introduction/CA26-0184-Introduction.pdf?Id=211694#page=8"
+        }
+      ]
+    },
+    {
+      "id": "CA26-0184-01",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Memo/CA26-0184_Memorandum.pdf?Id=211695",
+      "raw_file": "data/raw/new/history/teacher-cards/CA26-0184-01.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/CA26-0184-01.pages.json",
+      "sha256": "e061c29ff8affc7365b5fe9d57ab59ac7be89657c94b53c849bbeea6d8d603ef",
+      "physical_pages": 1,
+      "title": "CA26-0184_Memorandum",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Memo/CA26-0184_Memorandum.pdf?Id=211695#page=1"
+        }
+      ]
+    },
+    {
+      "id": "CA26-0184-02",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Other/CA26-0184-Signed_Contr_Ltr_26-184.pdf?Id=213434",
+      "raw_file": "data/raw/new/history/teacher-cards/CA26-0184-02.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/CA26-0184-02.pages.json",
+      "sha256": "f311d5a888f5cdf24ec137035d52af02ec1887d193718654e8762f6f69117790",
+      "physical_pages": 1,
+      "title": "Signed Contr Ltr 26-184",
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57743/Other/CA26-0184-Signed_Contr_Ltr_26-184.pdf?Id=213434#page=1"
+        }
+      ]
+    },
+    {
+      "id": "executed-contract",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf",
+      "raw_file": "data/raw/new/history/teacher-cards/executed-contract.pdf",
+      "text_file": "data/raw/new/history/teacher-cards/executed-contract.pages.json",
+      "sha256": "37267944d681bed23e919dc3685419b31e12014995924dabd2c1bd98d84beff5",
+      "physical_pages": 35,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=1"
+        },
+        {
+          "pdf_page": 2,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=2"
+        },
+        {
+          "pdf_page": 4,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=4"
+        },
+        {
+          "pdf_page": 5,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=5"
+        },
+        {
+          "pdf_page": 6,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=6"
+        },
+        {
+          "pdf_page": 7,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=7"
+        },
+        {
+          "pdf_page": 10,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=10"
+        },
+        {
+          "pdf_page": 12,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=12"
+        },
+        {
+          "pdf_page": 13,
+          "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0133%20-%20Contract%20-%20%20MVS_Teacher%20Supply%20Card-%20%28signed%29.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "pass-live",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO726359%27%2C%27PO726359-V2%27%29&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC",
+      "raw_file": "data/raw/new/history/teacher-cards/pass-po-live.json",
+      "sha256": "cb1a0b0a63499771492b3ca9717aa9a203ca89b7a476ad4bc0d127c9aac298d6"
+    },
+    {
+      "id": "payments-live",
+      "url": "https://contracts.ocp.dc.gov/api/payments/search",
+      "payload": {
+        "FilterBy": [
+          {
+            "name": "PONumber",
+            "value": "PO726359"
+          }
+        ],
+        "OrderBy": []
+      },
+      "raw_file": "data/raw/new/history/teacher-cards/payments-PO726359.json",
+      "sha256": "70c92a0819fb0f253b5ed15e560e0114321b4e4e97388e1d7c274971a03721d4"
+    },
+    {
+      "id": "dcps-oversight-2026",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/03/Attachments-1.pdf#page=350",
+      "raw_file": "data/raw/new/history/small-order-terms/dcps-2026-oversight-attachments.pdf",
+      "pdf_page": 350,
+      "note": "Agency table original and actual totals match contract and two vouchers; its ongoing status and June1 beginning do not replace signed June2 base contract."
+    }
+  ],
+  "review_scope": "Council formation narrative pp1–11 and relevant executed pricing/scope/ordering/control clauses read. Executed signature/pricing pages, Council bid-count page and approval letter visually checked. Not an audit or review of every performance record.",
+  "reproduce": [
+    "python3 scripts/dc_history_teacher_cards_sources.py",
+    "python3 scripts/dc_history_teacher_cards_records.py",
+    "python3 scripts/dc_history_teacher_cards_curate.py"
+  ],
+  "independent_checks": [
+    {
+      "date": "2026-12-19",
+      "source_id": "CA26-0184-00",
+      "pdf_page": 2,
+      "checked": "Council contract summary: invitation for bids advertised in the Washington Post on 23 March 2025 and posted on the DCPS website with two amendments; closed 3 April 2025; DCPS received one bid; MVS's $1,465,141.70 offer deemed acceptable; no protests pending (page 3). Matches procurement_process.",
+      "method": "Read in a browser from the LIMS PDF."
+    }
+  ]
+}
