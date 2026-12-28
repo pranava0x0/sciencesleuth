@@ -17,11 +17,13 @@ GROUPS = [
     ('Local, state and federal spending', 'spending', lambda stem, cat: 'spending' in cat.lower()),
     ('Space', 'science', lambda stem, cat: cat.startswith('Space')),
     ('Environment', 'science', lambda stem, cat: cat.startswith('Environment')),
+    ('Method tests', 'science', lambda stem, cat: stem == 'method-tests'),
     ('Medicine', 'science', lambda stem, cat: cat.startswith('Medicine')),
     ('Documents', 'documents', lambda stem, cat: cat.startswith('Documents')),
     ('About this site', 'all', lambda stem, cat: True),
 ]
 BACKLOG_PAGES = {"ppp.html"}
+METHOD_TESTS = {t['page'] for t in json.loads((DOCS / 'data/method-tests.json').read_text())['tests']}  # listed on method-tests.html
 FIRST = {'dc-review': 0, 'dc-archive': 1}
 
 
@@ -35,7 +37,7 @@ def describe(path):
 
 
 def pages():
-    return sorted(p for p in DOCS.glob('*.html') if p.name != 'index.html' and p.name not in BACKLOG_PAGES)
+    return sorted(p for p in DOCS.glob('*.html') if p.name != 'index.html' and p.name not in BACKLOG_PAGES | METHOD_TESTS)
 
 
 def block():

@@ -1,0 +1,6 @@
+#contributions section{display:block}
+#contributions section>h3{margin:40px 0 12px}
+.contribution{display:block}
+.contribution h4{font:400 23px/1.25 Georgia,serif;margin:6px 0 12px}
+.contribution p{margin:0 0 12px}
+@media(max-width:600px){.contribution h4{font-size:21px}}
