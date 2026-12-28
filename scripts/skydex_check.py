@@ -164,7 +164,8 @@ def keep(row, args):
 
 
 def show(rows, args, extra=None):
-    rows = rows[:args.limit]
+    total = len(rows)  # the exit code reports every match, whatever the display limit
+    rows = rows[:max(args.limit, 0)]
     if args.json:
         print(json.dumps([{k: v for k, v in row.items() if k != 'text'} | ({'note': extra[i]} if extra else {})
                           for i, row in enumerate(rows)], indent=1))
@@ -173,8 +174,8 @@ def show(rows, args, extra=None):
             note = f'  [{extra[i]}]' if extra else ''
             print(f"{row['date'] or '????-??-??'}  {row['who'][:28]:28}  {row['url']}{note}")
             print(f"    {(row['claim'] or row['name'])[:300]}")
-        print(f'{len(rows)} shown.' if rows else 'No match in SkyDex. That is not proof nobody has done it.')
-    return 3 if rows else 0
+        print(f'{len(rows)} of {total} shown.' if total else 'No match in SkyDex. That is not proof nobody has done it.')
+    return 3 if total else 0
 
 
 def search(args):
