@@ -1,0 +1,18 @@
+[
+ {
+  "url": "https://zenodo.org/api/records/25378424",
+  "doi": "10.5281/zenodo.25378424",
+  "title": "First NASA Roman Space Telescope High-Resolution Near-Infrared Imaging Survey of 1,265 Confirmed Kepler Exoplanet Hosts: 62 Benchmark Hosts and Six Multi-Exposure Uncataloged Stellar Companions",
+  "authors": [
+   "Fung, Wilson Ching Wai"
+  ],
+  "publication_date": "2026-12-14",
+  "record_created": "2026-12-18T10:24:05.200513+00:00",
+  "record_modified": "2026-12-18T10:24:05.722612+00:00",
+  "resource_type": "Preprint",
+  "license": "cc-by-4.0",
+  "description": "A blind near-infrared high-resolution imaging survey of 1,265 confirmed NASA Kepler exoplanet host stars using NASA Roman Space Telescope Wide Field Instrument (WFI) commissioning Program 1087 (CAR-916.4 Kepler Mega Tile; F146 0.93–2.00 μm, 0.11″/px native Level-2 scale across 44,328 skycells in 29 projection cells). Screening 4,379 Level-4 visit catalogs and clustering multi-visit detections within 0.35″ yields 150 unique close sources around 141 hosts (0.18″–2.50″), blindly recovering 65 known adaptive-optics/speckle companions around 62 hosts (57 deduplicated Furlan et al. 2017 pairs across 56 hosts: 53 PA-matched with Δρ = +0.064″, MAD = 0.12″, ΔPA = −0.8°, plus 4 known 180° speckle PA-ambiguity flips). Calibrating r = 2.5 px encircled energy directly on 188 genuinely unsaturated (dq & 3 == 0), isolated field point sources (field PSF FWHM = 1.38 ± 0.07 px; EE = 0.730) and measuring aperture-integrated 5σ contrast curves anchored to unsaturated 2MASS host fluxes (ΔF146 = 6.06–7.32 mag at 1.10″–2.45″), strict multi-exposure (>=2 raw Level-2 frames) and point-source (FWHM < 2.0 px) vetting rejects single-exposure artifact Kepler-1013 (3.31 px) and extended background galaxy Kepler-375 (2.84 px, r50 = 0.41″) and confirms six uncataloged stellar companions around Kepler-827 (1.225″, ΔF146 = +3.14, M0.5V), Kepler-1906 (1.726″, +5.13, M4V, zero prior AO), Kepler-1752 (2.191″, +5.56, M6V, 2 visits 24 d apart), Kepler-1134 (2.250″, +6.75, M8.5V, 3 L2 exposures), Kepler-1254 (2.280″, +4.42, M5V, 3-planet super-Earth host with corroborating PS1 y-band excess), and Kepler-620 (2.382″, +5.77, M4.5V, 2 visits 24 d apart), collectively hosting eight confirmed exoplanets.",
+  "notes": "Originally submitted to RNAAS on 2026-12-14 (AAS85123); administratively withdrawn on 2026-12-17 under RNAAS one-submission-at-a-time policy. Live Skydex entry: https://skydex.org/roman-1087-kepler-companions",
+  "retrieved": "2026-12-22"
+ }
+]

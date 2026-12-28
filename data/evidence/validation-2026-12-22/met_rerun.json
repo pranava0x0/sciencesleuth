@@ -1,0 +1,412 @@
+{
+ "run_date": "2026-12-22",
+ "environment": "Python 3.12.15, NumPy 2.3.5, SciPy 1.18.1, Pillow 13.0.0, Matplotlib 3.11.2",
+ "steps_run": 31,
+ "steps_failed": 0,
+ "labels_compared": {
+  "meketre": [
+   "C1",
+   "C4",
+   "C5",
+   "C7",
+   "C8"
+  ],
+  "lisht": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ]
+ },
+ "note": "C2, C3 and C6 have no entry in the published result files. Every published number matches exactly. Hash differences come from museum JPEG files whose bytes differ but whose decoded pixels are identical, and from timestamps and records that include those hashes.",
+ "comparison": {
+  "meketre-join-tests": {
+   "numbers": 4077,
+   "numbers_equal": 4077,
+   "max_abs_diff": 0,
+   "sha": 309,
+   "sha_equal": 244,
+   "number_diffs": [],
+   "sha_diffs": [
+    "/assessment_sha256",
+    "/protocol/pilot_assessment_sha256",
+    "/protocol/records/0/transforms/0/native_sha256",
+    "/protocol/records/0/transforms/1/native_sha256",
+    "/protocol/records/1/transforms/0/native_sha256",
+    "/protocol/records/1/transforms/1/native_sha256",
+    "/protocol/records/2/transforms/0/native_sha256",
+    "/protocol/records/2/transforms/1/native_sha256",
+    "/protocol/records/3/transforms/0/native_sha256",
+    "/protocol/records/3/transforms/1/native_sha256",
+    "/protocol/records/4/transforms/0/native_sha256",
+    "/protocol/records/4/transforms/1/native_sha256",
+    "/protocol/records/5/transforms/0/native_sha256",
+    "/protocol/records/5/transforms/1/native_sha256",
+    "/protocol/records/6/transforms/0/native_sha256",
+    "/protocol/records/6/transforms/1/native_sha256",
+    "/protocol/records/7/transforms/0/native_sha256",
+    "/protocol/records/7/transforms/1/native_sha256",
+    "/protocol/records/8/transforms/0/native_sha256",
+    "/protocol/records/8/transforms/1/native_sha256",
+    "/protocol/records/9/transforms/0/native_sha256",
+    "/protocol/records/9/transforms/1/native_sha256",
+    "/protocol/records/10/transforms/0/native_sha256",
+    "/protocol/records/10/transforms/1/native_sha256",
+    "/protocol/records/11/transforms/0/native_sha256",
+    "/protocol/records/11/transforms/1/native_sha256",
+    "/protocol/records/12/transforms/0/native_sha256",
+    "/protocol/records/12/transforms/1/native_sha256",
+    "/protocol/records/13/transforms/0/native_sha256",
+    "/protocol/records/13/transforms/1/native_sha256",
+    "/protocol/records/14/transforms/0/native_sha256",
+    "/protocol/records/14/transforms/1/native_sha256",
+    "/protocol/records/15/transforms/0/native_sha256",
+    "/protocol/records/15/transforms/1/native_sha256",
+    "/protocol/records/16/transforms/0/native_sha256",
+    "/protocol/records/16/transforms/1/native_sha256",
+    "/protocol/records/17/transforms/0/native_sha256",
+    "/protocol/records/17/transforms/1/native_sha256",
+    "/protocol/records/18/transforms/0/native_sha256",
+    "/protocol/records/18/transforms/1/native_sha256",
+    "/protocol/records/19/transforms/0/native_sha256",
+    "/protocol/records/19/transforms/1/native_sha256",
+    "/protocol/records/20/transforms/0/native_sha256",
+    "/protocol/records/20/transforms/1/native_sha256",
+    "/protocol/records/21/transforms/0/native_sha256",
+    "/protocol/records/21/transforms/1/native_sha256",
+    "/protocol/records/22/transforms/0/native_sha256",
+    "/protocol/records/22/transforms/1/native_sha256",
+    "/protocol/records/23/transforms/0/native_sha256",
+    "/protocol/records/23/transforms/1/native_sha256",
+    "/protocol/records/24/transforms/0/native_sha256",
+    "/protocol/records/24/transforms/1/native_sha256",
+    "/protocol/records/25/transforms/0/native_sha256",
+    "/protocol/records/25/transforms/1/native_sha256",
+    "/protocol/records/26/transforms/0/native_sha256",
+    "/protocol/records/26/transforms/1/native_sha256",
+    "/protocol/records/27/transforms/0/native_sha256",
+    "/protocol/records/27/transforms/1/native_sha256",
+    "/protocol/records/28/transforms/0/native_sha256",
+    "/protocol/records/28/transforms/1/native_sha256",
+    "/protocol/records/29/transforms/0/native_sha256",
+    "/protocol/records/29/transforms/1/native_sha256",
+    "/upsampled_control/assessment_sha256",
+    "/upsampled_control/protocol/native_assessment_sha256",
+    "/upsampled_control/protocol/native_freeze_sha256"
+   ],
+   "other_diffs": [
+    [
+     "/created_utc",
+     "2026-12-19T01:08:52.193084+00:00",
+     "2026-12-22T14:46:03.642544+00:00"
+    ],
+    [
+     "/protocol/created_utc",
+     "2026-12-19T00:41:08.111584+00:00",
+     "2026-12-22T14:45:59.146648+00:00"
+    ],
+    [
+     "/upsampled_control/protocol/created_utc",
+     "2026-12-19T00:53:56.489868+00:00",
+     "2026-12-22T14:46:01.789803+00:00"
+    ]
+   ]
+  },
+  "lisht-join-tests": {
+   "numbers": 1899,
+   "numbers_equal": 1899,
+   "max_abs_diff": 0,
+   "sha": 47,
+   "sha_equal": 31,
+   "number_diffs": [],
+   "sha_diffs": [
+    "/all_geometry_proposals_sha256",
+    "/assessment_sha256",
+    "/digital_measurement_controls/freeze_sha256",
+    "/protocol/external_inputs/0/source_sha256",
+    "/protocol/external_inputs/1/source_sha256",
+    "/protocol/external_inputs/2/source_sha256",
+    "/protocol/external_inputs/3/source_sha256",
+    "/protocol/external_inputs/4/source_sha256",
+    "/protocol/external_inputs/5/source_sha256",
+    "/protocol/external_inputs/6/source_sha256",
+    "/protocol/external_inputs/7/source_sha256",
+    "/protocol/external_inputs/8/source_sha256",
+    "/protocol/external_inputs/9/source_sha256",
+    "/protocol/external_inputs/10/source_sha256",
+    "/protocol/preparation_sha256",
+    "/source_patch_provenance/0/sha256"
+   ],
+   "other_diffs": [
+    [
+     "/digital_measurement_controls/created_utc",
+     "2026-12-19T00:52:14.004796+00:00",
+     "2026-12-22T14:46:34.104328+00:00"
+    ],
+    [
+     "/protocol/created_utc",
+     "2026-12-19T00:46:55.577975+00:00",
+     "2026-12-22T14:46:11.717457+00:00"
+    ]
+   ]
+  },
+  "lisht-control-tests": {
+   "numbers": 2690,
+   "numbers_equal": 2690,
+   "max_abs_diff": 0,
+   "sha": 102,
+   "sha_equal": 69,
+   "number_diffs": [],
+   "sha_diffs": [
+    "/additional_assessment_sha256",
+    "/original_target_assessment_sha256",
+    "/protocol/external_inputs/0/source_sha256",
+    "/protocol/external_inputs/1/source_sha256",
+    "/protocol/external_inputs/2/source_sha256",
+    "/protocol/external_inputs/3/source_sha256",
+    "/protocol/external_inputs/4/source_sha256",
+    "/protocol/external_inputs/5/source_sha256",
+    "/protocol/external_inputs/6/source_sha256",
+    "/protocol/external_inputs/7/source_sha256",
+    "/protocol/external_inputs/8/source_sha256",
+    "/protocol/external_inputs/9/source_sha256",
+    "/protocol/external_inputs/10/source_sha256",
+    "/protocol/external_inputs/11/source_sha256",
+    "/protocol/external_inputs/12/source_sha256",
+    "/protocol/original_geometry_sha256",
+    "/protocol/original_target_assessment_sha256",
+    "/protocol/prepared_sha256",
+    "/source_preparation/original_preparation_sha256",
+    "/source_preparation/original_unused_freeze_sha256",
+    "/source_preparation/records/0/source_sha256",
+    "/source_preparation/records/1/source_sha256",
+    "/source_preparation/records/2/source_sha256",
+    "/source_preparation/records/3/source_sha256",
+    "/source_preparation/records/4/source_sha256",
+    "/source_preparation/records/5/source_sha256",
+    "/source_preparation/records/6/source_sha256",
+    "/source_preparation/records/7/source_sha256",
+    "/source_preparation/records/8/source_sha256",
+    "/source_preparation/records/9/source_sha256",
+    "/source_preparation/records/10/source_sha256",
+    "/source_preparation/records/11/source_sha256",
+    "/source_preparation/records/12/source_sha256"
+   ],
+   "other_diffs": [
+    [
+     "/created_utc",
+     "2026-12-19T01:15:24.959024+00:00",
+     "2026-12-22T14:50:02.538336+00:00"
+    ],
+    [
+     "/protocol/created_utc",
+     "2026-12-19T01:07:03.873754+00:00",
+     "2026-12-22T14:48:39.178272+00:00"
+    ],
+    [
+     "/source_preparation/created_utc",
+     "2026-12-19T01:06:43.649656+00:00",
+     "2026-12-22T14:48:36.325002+00:00"
+    ]
+   ]
+  }
+ },
+ "source_photos": [
+  {
+   "file": "475004-964891.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 214642,
+   "size_new": 214642
+  },
+  {
+   "file": "475004-964892.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 212608,
+   "size_new": 212608
+  },
+  {
+   "file": "546511-1213723.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 182441,
+   "size_new": 182441
+  },
+  {
+   "file": "546511-1213724.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 50797,
+   "size_new": 50797
+  },
+  {
+   "file": "546512-1213725.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 64201,
+   "size_new": 64201
+  },
+  {
+   "file": "546512-1213726.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 224615,
+   "size_new": 224615
+  },
+  {
+   "file": "565440-1217094.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 210786,
+   "size_new": 210786
+  },
+  {
+   "file": "565440-1221560.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 67657,
+   "size_new": 67657
+  },
+  {
+   "file": "lisht-two/negative-controls/479249-segmentation.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 137666,
+   "size_new": 137666
+  },
+  {
+   "file": "lisht-two/negative-controls/479290-segmentation.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 119408,
+   "size_new": 119408
+  },
+  {
+   "file": "lisht-two/negative-controls/479343-segmentation.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 106098,
+   "size_new": 106098
+  },
+  {
+   "file": "lisht-two/negative-sources/479249-original.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 1347510,
+   "size_new": 1372385
+  },
+  {
+   "file": "lisht-two/negative-sources/479290-original.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 1394828,
+   "size_new": 1425862
+  },
+  {
+   "file": "lisht-two/negative-sources/479343-original.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 1360990,
+   "size_new": 1383054
+  },
+  {
+   "file": "lisht-two/segmentation-0.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 152925,
+   "size_new": 152925
+  },
+  {
+   "file": "lisht-two/segmentation-1.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 51289,
+   "size_new": 51289
+  },
+  {
+   "file": "lisht-two/segmentation-2.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 156882,
+   "size_new": 156882
+  },
+  {
+   "file": "lisht-two/segmentation-3.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 150488,
+   "size_new": 150488
+  },
+  {
+   "file": "native/546510-original-0.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 2285851,
+   "size_new": 2322346
+  },
+  {
+   "file": "native/546510-original-1.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 1617142,
+   "size_new": 1617142
+  },
+  {
+   "file": "native/546510-original-2.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 3079569,
+   "size_new": 3079569
+  },
+  {
+   "file": "native/546510-original-3.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 3019512,
+   "size_new": 3019512
+  },
+  {
+   "file": "native/546511-original-0.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 2252531,
+   "size_new": 2301624
+  },
+  {
+   "file": "native/546511-original-1.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 1080037,
+   "size_new": 1209530
+  },
+  {
+   "file": "native/546512-original-0.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 2149970,
+   "size_new": 2198478
+  },
+  {
+   "file": "native/546512-original-1.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 1279386,
+   "size_new": 1279386
+  },
+  {
+   "file": "native/565440-original-0.jpg",
+   "bytes_equal": false,
+   "pixels_equal": true,
+   "size_saved": 968634,
+   "size_new": 992280
+  },
+  {
+   "file": "native/565440-original-1.jpg",
+   "bytes_equal": true,
+   "pixels_equal": true,
+   "size_saved": 1739717,
+   "size_new": 1739717
+  }
+ ]
+}

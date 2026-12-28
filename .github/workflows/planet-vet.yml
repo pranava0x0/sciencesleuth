@@ -1,0 +1,34 @@
+name: Planet signal follow-up
+on:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths: [scripts/planet_vet.py, .github/workflows/planet-vet.yml]
+permissions:
+  contents: read
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out exact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install astronomy packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-numpy python3-scipy python3-astropy
+      - name: Check fixed signal
+        run: /usr/bin/python3 scripts/planet_vet.py
+      - name: Preserve original observations and results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: planet-signal-follow-up
+          path: data/raw/new/novel-search
+          retention-days: 90

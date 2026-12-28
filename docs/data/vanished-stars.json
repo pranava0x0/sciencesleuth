@@ -1,0 +1,2100 @@
+{
+ "candidates": [
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 1,
+    "cal_n": 1,
+    "chance": 0.054,
+    "date": "1950-04-12T08:53:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O70",
+    "minutes_after_red": null,
+    "offset": 5.2,
+    "region": "XO325",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 1.84
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 17.477,
+    "max_limit_date": "1950-05-08",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 1,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 15299,
+    "usable": 256,
+    "window_all": 1456,
+    "window_calibrated": 273
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    }
+   },
+   "dec": 26.8802675,
+   "gaia": {
+    "chance_moved": 0.01,
+    "moved": [],
+    "n_60": 4,
+    "static": []
+   },
+   "group": "1950",
+   "id": "1950-T2",
+   "label": "1950 transient 2",
+   "mag": null,
+   "mag_note": "no published magnitude",
+   "mag_used": 17.36,
+   "plate": "XE325 (red), XO325 (blue)",
+   "poss_date": "1950-04-12",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "140252129936286707",
+      "n_det": 1,
+      "r": 18.574,
+      "sep": 1.83
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "140252129917336466",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.48
+     }
+    ]
+   },
+   "ra": 212.9930959,
+   "red": {
+    "available": true,
+    "cal_k": 1,
+    "cal_n": 1,
+    "chance": 0.133,
+    "date": "1950-04-12T08:90:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E70",
+    "offset": 1.1,
+    "region": "XE325",
+    "scale": 1.6993,
+    "survey": "POSSI-E",
+    "z": 8.96
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.096,
+    "date": "1950-04-12T08:53:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O70",
+    "minutes_after_red": null,
+    "offset": 5.6,
+    "region": "XO325",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 1.46
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 17.477,
+    "max_limit_date": "1950-05-08",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 15300,
+    "usable": 256,
+    "window_all": 1456,
+    "window_calibrated": 273
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    }
+   },
+   "dec": 26.8806478,
+   "gaia": {
+    "chance_moved": 0.01,
+    "moved": [],
+    "n_60": 4,
+    "static": []
+   },
+   "group": "1950",
+   "id": "1950-T3",
+   "label": "1950 transient 3",
+   "mag": 18.8,
+   "mag_note": "POSS-I red magnitude, Villarroel et al. 2021 Table 1",
+   "mag_used": 18.8,
+   "plate": "XE325 (red), XO325 (blue)",
+   "poss_date": "1950-04-12",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": 21.423,
+      "i": null,
+      "id": "140252129909337897",
+      "n_det": 1,
+      "r": null,
+      "sep": 2.77
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "140252129892387561",
+      "n_det": 1,
+      "r": null,
+      "sep": 3.33
+     }
+    ]
+   },
+   "ra": 212.9902746,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.222,
+    "date": "1950-04-12T08:90:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E70",
+    "offset": 0.8,
+    "region": "XE325",
+    "scale": 1.6993,
+    "survey": "POSSI-E",
+    "z": 20.21
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1950-04-12T08:53:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O70",
+    "minutes_after_red": null,
+    "offset": 3.1,
+    "region": "XO325",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 2.94
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 17.477,
+    "max_limit_date": "1950-05-08",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 1,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 15340,
+    "usable": 255,
+    "window_all": 1458,
+    "window_calibrated": 273
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 26.8318653,
+   "gaia": {
+    "chance_moved": 0.003,
+    "moved": [],
+    "n_60": 1,
+    "static": []
+   },
+   "group": "1950",
+   "id": "1950-T4",
+   "label": "1950 transient 4",
+   "mag": 17.36,
+   "mag_note": "POSS-I red magnitude, Villarroel et al. 2021 Table 1",
+   "mag_used": 17.36,
+   "plate": "XE325 (red), XO325 (blue)",
+   "poss_date": "1950-04-12",
+   "ps1": {
+    "credible": [],
+    "n_5": 1,
+    "near": [
+     {
+      "g": 21.608,
+      "i": null,
+      "id": "140192129282367553",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.59
+     }
+    ]
+   },
+   "ra": 212.9290858,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.119,
+    "date": "1950-04-12T08:90:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E70",
+    "offset": 1.5,
+    "region": "XE325",
+    "scale": 1.6993,
+    "survey": "POSSI-E",
+    "z": 48.08
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.006,
+    "date": "1950-04-12T08:53:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O70",
+    "minutes_after_red": null,
+    "offset": 2.0,
+    "region": "XO325",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 1.07
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 17.477,
+    "max_limit_date": "1950-05-08",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 15343,
+    "usable": 255,
+    "window_all": 1457,
+    "window_calibrated": 273
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 26.8392628,
+   "gaia": {
+    "chance_moved": 0.005,
+    "moved": [],
+    "n_60": 2,
+    "static": []
+   },
+   "group": "1950",
+   "id": "1950-T5",
+   "label": "1950 transient 5",
+   "mag": 19.18,
+   "mag_note": "POSS-I red magnitude, Villarroel et al. 2021 Table 1",
+   "mag_used": 19.18,
+   "plate": "XE325 (red), XO325 (blue)",
+   "poss_date": "1950-04-12",
+   "ps1": {
+    "credible": [],
+    "n_5": 1,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "140202129238968725",
+      "n_det": 0,
+      "r": null,
+      "sep": 3.95
+     }
+    ]
+   },
+   "ra": 212.9247558,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.071,
+    "date": "1950-04-12T08:90:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E70",
+    "offset": 0.9,
+    "region": "XE325",
+    "scale": 1.6993,
+    "survey": "POSSI-E",
+    "z": 14.9
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.198,
+    "date": "1950-04-12T08:53:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O70",
+    "minutes_after_red": null,
+    "offset": 4.2,
+    "region": "XO325",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 2.27
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 17.477,
+    "max_limit_date": "1950-05-08",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 15352,
+    "usable": 255,
+    "window_all": 1460,
+    "window_calibrated": 273
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 26.8570081,
+   "gaia": {
+    "chance_moved": 0.005,
+    "moved": [],
+    "n_60": 2,
+    "static": []
+   },
+   "group": "1950",
+   "id": "1950-T6",
+   "label": "1950 transient 6",
+   "mag": 17.99,
+   "mag_note": "POSS-I red magnitude, Villarroel et al. 2021 Table 1",
+   "mag_used": 17.99,
+   "plate": "XE325 (red), XO325 (blue)",
+   "poss_date": "1950-04-12",
+   "ps1": {
+    "credible": [],
+    "n_5": 0,
+    "near": []
+   },
+   "ra": 212.9157404,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.15,
+    "date": "1950-04-12T08:90:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E70",
+    "offset": 0.6,
+    "region": "XE325",
+    "scale": 1.6993,
+    "survey": "POSSI-E",
+    "z": 33.6
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.006,
+    "date": "1950-04-12T08:53:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O70",
+    "minutes_after_red": null,
+    "offset": 5.5,
+    "region": "XO325",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 2.16
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 17.477,
+    "max_limit_date": "1950-05-08",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 15335,
+    "usable": 255,
+    "window_all": 1464,
+    "window_calibrated": 273
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    }
+   },
+   "dec": 26.7673756,
+   "gaia": {
+    "chance_moved": 0.013,
+    "moved": [],
+    "n_60": 5,
+    "static": []
+   },
+   "group": "1950",
+   "id": "1950-T9",
+   "label": "1950 transient 9",
+   "mag": 18.29,
+   "mag_note": "POSS-I red magnitude, Villarroel et al. 2021 Table 1",
+   "mag_used": 18.29,
+   "plate": "XE325 (red), XO325 (blue)",
+   "poss_date": "1950-04-12",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "140122129265601041",
+      "n_det": 1,
+      "r": 21.6,
+      "sep": 2.91
+     },
+     {
+      "g": 21.615,
+      "i": null,
+      "id": "140122129285902218",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.53
+     }
+    ]
+   },
+   "ra": 212.9274021,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.04,
+    "date": "1950-04-12T08:90:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E70",
+    "offset": 0.5,
+    "region": "XE325",
+    "scale": 1.6992,
+    "survey": "POSSI-E",
+    "z": 27.83
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 2,
+    "cal_n": 2,
+    "chance": 0.216,
+    "date": "1952-07-19T09:48:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 10.0,
+    "found": false,
+    "label": "O533",
+    "minutes_after_red": 56,
+    "offset": 5.9,
+    "region": "XO186",
+    "same_night": true,
+    "scale": 1.0083,
+    "survey": "POSSI-O",
+    "z": 1.19
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 15.744,
+    "max_limit_date": "1950-06-19",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 20644,
+    "usable": 358,
+    "window_all": 2080,
+    "window_calibrated": 374
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 4,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 16,
+     "static": []
+    }
+   },
+   "dec": 50.3796806,
+   "gaia": {
+    "chance_moved": 0.22,
+    "moved": [],
+    "n_60": 88,
+    "static": []
+   },
+   "group": "1952",
+   "id": "1952-C1",
+   "label": "1952 source 1",
+   "mag": 16.0,
+   "mag_note": "SuperCOSMOS-calibrated red magnitude, Solano et al. Table (SExtractor column)",
+   "mag_used": 16.0,
+   "plate": "E533 (red), O533 (blue)",
+   "poss_date": "1952-07-19",
+   "ps1": {
+    "credible": [],
+    "n_5": 1,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "168453195455555990",
+      "n_det": 0,
+      "r": null,
+      "sep": 2.57
+     }
+    ]
+   },
+   "ra": 319.5445,
+   "red": {
+    "available": true,
+    "cal_k": 2,
+    "cal_n": 2,
+    "chance": 0.341,
+    "date": "1952-07-19T08:52:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": true,
+    "label": "E533",
+    "offset": 3.9,
+    "region": "XE186",
+    "scale": 1.6997,
+    "survey": "POSSI-E",
+    "z": 42.54
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 1,
+    "cal_n": 1,
+    "chance": 0.232,
+    "date": "1952-07-19T09:48:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 10.0,
+    "found": false,
+    "label": "O533",
+    "minutes_after_red": 56,
+    "offset": 5.3,
+    "region": "XO186",
+    "same_night": true,
+    "scale": 1.0083,
+    "survey": "POSSI-O",
+    "z": 0.72
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 15.744,
+    "max_limit_date": "1950-06-19",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 20645,
+    "usable": 358,
+    "window_all": 2080,
+    "window_calibrated": 374
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 4,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 15,
+     "static": []
+    }
+   },
+   "dec": 50.3788056,
+   "gaia": {
+    "chance_moved": 0.23,
+    "moved": [],
+    "n_60": 92,
+    "static": []
+   },
+   "group": "1952",
+   "id": "1952-C2",
+   "label": "1952 source 2",
+   "mag": 16.4,
+   "mag_note": "SuperCOSMOS-calibrated red magnitude, Solano et al. Table (SExtractor column)",
+   "mag_used": 16.4,
+   "plate": "E533 (red), O533 (blue)",
+   "poss_date": "1952-07-19",
+   "ps1": {
+    "credible": [],
+    "n_5": 0,
+    "near": []
+   },
+   "ra": 319.543125,
+   "red": {
+    "available": true,
+    "cal_k": 1,
+    "cal_n": 1,
+    "chance": 0.347,
+    "date": "1952-07-19T08:52:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": true,
+    "label": "E533",
+    "offset": 0.9,
+    "region": "XE186",
+    "scale": 1.6997,
+    "survey": "POSSI-E",
+    "z": 43.73
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 1,
+    "cal_n": 1,
+    "chance": 0.297,
+    "date": "1952-07-19T09:48:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 10.0,
+    "found": false,
+    "label": "O533",
+    "minutes_after_red": 56,
+    "offset": 5.8,
+    "region": "XO186",
+    "same_night": true,
+    "scale": 1.0083,
+    "survey": "POSSI-O",
+    "z": 2.54
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 3,
+    "max_limit": 15.744,
+    "max_limit_date": "1950-06-19",
+    "n_found": 0,
+    "plates": [
+     {
+      "cal_k": 0,
+      "cal_n": 1,
+      "chance": 0.0,
+      "date": "1950-06-19",
+      "edge": 5.1,
+      "exptime": 78.0,
+      "found": false,
+      "limit": 15.744,
+      "offset": 5.2,
+      "plate": "rh15360",
+      "scale": 1.44,
+      "z": 3.81
+     },
+     {
+      "cal_k": 0,
+      "cal_n": 1,
+      "chance": 0.0,
+      "date": "1951-07-04",
+      "edge": 5.4,
+      "exptime": 88.0,
+      "found": false,
+      "limit": 15.47,
+      "offset": 5.2,
+      "plate": "rh15676",
+      "scale": 1.44,
+      "z": 2.19
+     },
+     {
+      "cal_k": 0,
+      "cal_n": 1,
+      "chance": 0.015,
+      "date": "1951-10-21",
+      "edge": 4.3,
+      "exptime": 86.0,
+      "found": false,
+      "limit": 15.463,
+      "offset": 0.0,
+      "plate": "rh15774",
+      "scale": 1.44,
+      "z": 1.44
+     }
+    ],
+    "reach_candidate": 10,
+    "same_night_plates": [],
+    "status": "not_seen",
+    "total_exposures": 20646,
+    "usable": 358,
+    "window_all": 2079,
+    "window_calibrated": 374
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 3,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 15,
+     "static": []
+    }
+   },
+   "dec": 50.3770694,
+   "gaia": {
+    "chance_moved": 0.23,
+    "moved": [],
+    "n_60": 92,
+    "static": []
+   },
+   "group": "1952",
+   "id": "1952-C3",
+   "label": "1952 source 3",
+   "mag": 14.9,
+   "mag_note": "SuperCOSMOS-calibrated red magnitude, Solano et al. Table (SExtractor column)",
+   "mag_used": 14.9,
+   "plate": "E533 (red), O533 (blue)",
+   "poss_date": "1952-07-19",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "168453195442163087",
+      "n_det": 0,
+      "r": null,
+      "sep": 0.77
+     },
+     {
+      "g": null,
+      "i": 20.949,
+      "id": "168453195460272094",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.71
+     }
+    ]
+   },
+   "ra": 319.5445417,
+   "red": {
+    "available": true,
+    "cal_k": 1,
+    "cal_n": 1,
+    "chance": 0.403,
+    "date": "1952-07-19T08:52:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": true,
+    "label": "E533",
+    "offset": 0.3,
+    "region": "XE186",
+    "scale": 1.6997,
+    "survey": "POSSI-E",
+    "z": 38.41
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.074,
+    "date": "1956-03-15T06:83:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 8.0,
+    "found": false,
+    "label": "O1576",
+    "minutes_after_red": null,
+    "offset": 4.2,
+    "region": "XO435",
+    "same_night": true,
+    "scale": 1.0084,
+    "survey": "POSSI-O",
+    "z": 2.83
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 2,
+    "max_limit": 17.344,
+    "max_limit_date": "1953-03-22",
+    "n_found": 0,
+    "plates": [
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.059,
+      "date": "1953-03-22",
+      "edge": 4.2,
+      "exptime": 15.0,
+      "found": false,
+      "limit": 17.344,
+      "offset": 5.2,
+      "plate": "j04250",
+      "scale": 1.44,
+      "z": 1.74
+     },
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.004,
+      "date": "1954-04-06",
+      "edge": 1.2,
+      "exptime": 15.0,
+      "found": false,
+      "limit": 15.992,
+      "offset": 5.2,
+      "plate": "mc37938",
+      "scale": 1.44,
+      "z": 1.07
+     }
+    ],
+    "reach_candidate": 5,
+    "same_night_plates": [],
+    "status": "not_seen",
+    "total_exposures": 13034,
+    "usable": 105,
+    "window_all": 724,
+    "window_calibrated": 105
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    }
+   },
+   "dec": 16.148619,
+   "gaia": {
+    "chance_moved": 0.013,
+    "moved": [],
+    "n_60": 5,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-01",
+   "label": "2020 list, no. 1",
+   "mag": 13.57,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 13.57,
+   "plate": "XE435 E1576 (red)",
+   "poss_date": "1956-03-15",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "127371905470389784",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.18
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "127371905457557379",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.59
+     }
+    ]
+   },
+   "ra": 190.546083,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.111,
+    "date": "1956-03-15T07:05:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E1576",
+    "offset": 1.5,
+    "region": "XE435",
+    "scale": 1.6999,
+    "survey": "POSSI-E",
+    "z": 38.9
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1955-03-22T05:75:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O1356",
+    "minutes_after_red": null,
+    "offset": 3.1,
+    "region": "XO429",
+    "same_night": true,
+    "scale": 1.0082,
+    "survey": "POSSI-O",
+    "z": 1.54
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 14.379,
+    "max_limit_date": "1952-03-22",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 12776,
+    "usable": 89,
+    "window_all": 643,
+    "window_calibrated": 90
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 14.7521,
+   "gaia": {
+    "chance_moved": 0.013,
+    "moved": [],
+    "n_60": 5,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-02",
+   "label": "2020 list, no. 2",
+   "mag": 14.45,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 14.45,
+   "plate": "XE429 E1356 (red)",
+   "poss_date": "1955-03-22",
+   "ps1": {
+    "credible": [],
+    "n_5": 0,
+    "near": []
+   },
+   "ra": 152.481917,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.16,
+    "date": "1955-03-22T06:03:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": true,
+    "label": "E1356",
+    "offset": 5.3,
+    "region": "XE429",
+    "scale": 1.6999,
+    "survey": "POSSI-E",
+    "z": 6.6
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1954-03-31T08:50:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 13.0,
+    "found": false,
+    "label": "O1079",
+    "minutes_after_red": null,
+    "offset": 5.3,
+    "region": "XO498",
+    "same_night": true,
+    "scale": 1.0082,
+    "survey": "POSSI-O",
+    "z": 1.52
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 2,
+    "max_limit": 15.46,
+    "max_limit_date": "1951-05-09",
+    "n_found": 0,
+    "plates": [
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.0,
+      "date": "1951-05-09",
+      "edge": 4.6,
+      "exptime": 100.0,
+      "found": false,
+      "limit": 15.46,
+      "offset": 5.9,
+      "plate": "ac41991",
+      "scale": 1.44,
+      "z": 0.76
+     },
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.0,
+      "date": "1951-04-01",
+      "edge": 6.3,
+      "exptime": 73.0,
+      "found": false,
+      "limit": 15.335,
+      "offset": 5.9,
+      "plate": "rh15602",
+      "scale": 1.44,
+      "z": -0.2
+     }
+    ],
+    "reach_candidate": 7,
+    "same_night_plates": [],
+    "status": "not_seen",
+    "total_exposures": 12554,
+    "usable": 159,
+    "window_all": 803,
+    "window_calibrated": 162
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 12.172031,
+   "gaia": {
+    "chance_moved": 0.003,
+    "moved": [],
+    "n_60": 1,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-03",
+   "label": "2020 list, no. 3",
+   "mag": 14.64,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 14.64,
+   "plate": "XE498 E1079 (red)",
+   "poss_date": "1954-03-31",
+   "ps1": {
+    "credible": [],
+    "n_5": 0,
+    "near": []
+   },
+   "ra": 203.007292,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1954-03-31T08:80:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E1079",
+    "offset": 3.2,
+    "region": "XE498",
+    "scale": 1.6998,
+    "survey": "POSSI-E",
+    "z": 43.93
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 2,
+    "cal_n": 2,
+    "chance": 0.291,
+    "date": "1955-01-28T07:00:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O1328",
+    "minutes_after_red": 45,
+    "offset": 5.7,
+    "region": "XO004",
+    "same_night": true,
+    "scale": 1.0086,
+    "survey": "POSSI-O",
+    "z": 1.99
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 15.018,
+    "max_limit_date": "1952-10-22",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 27348,
+    "usable": 29,
+    "window_all": 147,
+    "window_calibrated": 29
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 2,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 3,
+     "static": []
+    }
+   },
+   "dec": 82.851228,
+   "gaia": {
+    "chance_moved": 0.013,
+    "moved": [],
+    "n_60": 5,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-04",
+   "label": "2020 list, no. 4",
+   "mag": 15.12,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 15.12,
+   "plate": "XE004 E1328 (red)",
+   "poss_date": "1955-01-28",
+   "ps1": {
+    "credible": [],
+    "n_5": 0,
+    "near": []
+   },
+   "ra": 99.70525,
+   "red": {
+    "available": true,
+    "cal_k": 2,
+    "cal_n": 2,
+    "chance": 0.345,
+    "date": "1955-01-28T06:15:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E1328",
+    "offset": 2.4,
+    "region": "XE004",
+    "scale": 1.7004,
+    "survey": "POSSI-E",
+    "z": 42.29
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.11,
+    "date": "1954-07-02T05:37:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 13.0,
+    "found": false,
+    "label": "O1119",
+    "minutes_after_red": 52,
+    "offset": 5.8,
+    "region": "XO384",
+    "same_night": true,
+    "scale": 1.0082,
+    "survey": "POSSI-O",
+    "z": 1.9
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 5,
+    "max_limit": 16.962,
+    "max_limit_date": "1953-05-11",
+    "n_found": 0,
+    "plates": [
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.0,
+      "date": "1953-05-11",
+      "edge": 5.3,
+      "exptime": 90.0,
+      "found": false,
+      "limit": 16.962,
+      "offset": 5.9,
+      "plate": "mc37573",
+      "scale": 1.44,
+      "z": 0.55
+     },
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.0,
+      "date": "1953-06-09",
+      "edge": 5.2,
+      "exptime": 90.0,
+      "found": false,
+      "limit": 16.934,
+      "offset": 1.4,
+      "plate": "mc37588",
+      "scale": 1.44,
+      "z": 0.92
+     },
+     {
+      "cal_k": 0,
+      "cal_n": 0,
+      "chance": 0.0,
+      "date": "1953-05-10",
+      "edge": 5.4,
+      "exptime": 90.0,
+      "found": false,
+      "limit": 16.925,
+      "offset": 4.6,
+      "plate": "mc37569",
+      "scale": 1.44,
+      "z": 1.52
+     }
+    ],
+    "reach_candidate": 5,
+    "same_night_plates": [],
+    "status": "not_seen",
+    "total_exposures": 13675,
+    "usable": 121,
+    "window_all": 751,
+    "window_calibrated": 121
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 22.971719,
+   "gaia": {
+    "chance_moved": 0.008,
+    "moved": [],
+    "n_60": 3,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-05",
+   "label": "2020 list, no. 5",
+   "mag": 16.18,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 16.18,
+   "plate": "XE384 E1119 (red)",
+   "poss_date": "1954-07-02",
+   "ps1": {
+    "credible": [],
+    "n_5": 3,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "135562324229625841",
+      "n_det": 1,
+      "r": null,
+      "sep": 2.6
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "135562324239276109",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.57
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "135562324221688138",
+      "n_det": 1,
+      "r": 22.968,
+      "sep": 4.75
+     }
+    ]
+   },
+   "ra": 232.422625,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.053,
+    "date": "1954-07-02T04:45:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": false,
+    "label": "E1119",
+    "offset": 4.5,
+    "region": "XE384",
+    "scale": 1.6997,
+    "survey": "POSSI-E",
+    "z": 3.12
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1954-11-23T06:13:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O1282",
+    "minutes_after_red": 43,
+    "offset": 5.4,
+    "region": "XO529",
+    "same_night": true,
+    "scale": 1.0085,
+    "survey": "POSSI-O",
+    "z": 0.88
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 14.889,
+    "max_limit_date": "1951-12-23",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 12256,
+    "usable": 84,
+    "window_all": 528,
+    "window_calibrated": 86
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 6.862581,
+   "gaia": {
+    "chance_moved": 0.003,
+    "moved": [],
+    "n_60": 1,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-06",
+   "label": "2020 list, no. 6",
+   "mag": 16.24,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 16.24,
+   "plate": "XE529 E1282 (red)",
+   "poss_date": "1954-11-23",
+   "ps1": {
+    "credible": [],
+    "n_5": 1,
+    "near": [
+     {
+      "g": null,
+      "i": 22.326,
+      "id": "116230332269294253",
+      "n_det": 1,
+      "r": null,
+      "sep": 4.98
+     }
+    ]
+   },
+   "ra": 33.227792,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1954-11-23T05:30:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E1282",
+    "offset": 1.4,
+    "region": "XE529",
+    "scale": 1.7002,
+    "survey": "POSSI-E",
+    "z": 29.27
+   }
+  },
+  {
+   "blue": {
+    "available": false,
+    "found": null,
+    "minutes_after_red": null,
+    "same_night": false
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 15.88,
+    "max_limit_date": "1950-06-19",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [
+     "ke00156"
+    ],
+    "status": "untestable",
+    "total_exposures": 12500,
+    "usable": 339,
+    "window_all": 1637,
+    "window_calibrated": 348
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 9.015139,
+   "gaia": {
+    "chance_moved": 0.005,
+    "moved": [],
+    "n_60": 2,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-07",
+   "label": "2020 list, no. 7",
+   "mag": 16.49,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 16.49,
+   "plate": "XE503 E136 (red)",
+   "poss_date": "1950-06-09",
+   "ps1": {
+    "credible": [],
+    "n_5": 0,
+    "near": []
+   },
+   "ra": 235.269917,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.0,
+    "date": "1950-06-09T06:73:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E136",
+    "offset": 4.8,
+    "region": "XE503",
+    "scale": 1.6999,
+    "survey": "POSSI-E",
+    "z": 70.86
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.029,
+    "date": "1953-11-13T06:72:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O896",
+    "minutes_after_red": null,
+    "offset": 3.1,
+    "region": "XO352",
+    "same_night": true,
+    "scale": 1.0084,
+    "survey": "POSSI-O",
+    "z": 1.74
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 15.827,
+    "max_limit_date": "1950-12-06",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [
+     "fa13335",
+     "fa13337"
+    ],
+    "status": "untestable",
+    "total_exposures": 15499,
+    "usable": 200,
+    "window_all": 1021,
+    "window_calibrated": 202
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 22.869119,
+   "gaia": {
+    "chance_moved": 0.008,
+    "moved": [],
+    "n_60": 3,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-08",
+   "label": "2020 list, no. 8",
+   "mag": 16.91,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 16.91,
+   "plate": "XE352 E896 (red)",
+   "poss_date": "1953-11-13",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "135440291510452500",
+      "n_det": 1,
+      "r": 19.522,
+      "sep": 3.54
+     },
+     {
+      "g": null,
+      "i": 20.853,
+      "id": "135440291514724102",
+      "n_det": 2,
+      "r": null,
+      "sep": 4.02
+     }
+    ]
+   },
+   "ra": 29.150458,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.035,
+    "date": "1953-11-13T05:88:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 45.0,
+    "found": true,
+    "label": "E896",
+    "offset": 2.6,
+    "region": "XE352",
+    "scale": 1.7001,
+    "survey": "POSSI-E",
+    "z": 21.18
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.132,
+    "date": "1955-05-21T05:15:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O1435",
+    "minutes_after_red": 52,
+    "offset": 5.5,
+    "region": "XO377",
+    "same_night": true,
+    "scale": 1.008,
+    "survey": "POSSI-O",
+    "z": 2.68
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 14.821,
+    "max_limit_date": "1956-04-06",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 12619,
+    "usable": 115,
+    "window_all": 770,
+    "window_calibrated": 115
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 0,
+     "static": []
+    }
+   },
+   "dec": 20.716931,
+   "gaia": {
+    "chance_moved": 0.008,
+    "moved": [],
+    "n_60": 3,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-09",
+   "label": "2020 list, no. 9",
+   "mag": 16.95,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 16.95,
+   "plate": "XE377 E1435 (red)",
+   "poss_date": "1955-05-21",
+   "ps1": {
+    "credible": [],
+    "n_5": 3,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "132861876205150867",
+      "n_det": 1,
+      "r": null,
+      "sep": 1.81
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "132861876197491548",
+      "n_det": 1,
+      "r": 21.435,
+      "sep": 2.27
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "132861876192161793",
+      "n_det": 1,
+      "r": 21.428,
+      "sep": 3.88
+     }
+    ]
+   },
+   "ra": 187.62,
+   "red": {
+    "available": true,
+    "cal_k": 0,
+    "cal_n": 0,
+    "chance": 0.121,
+    "date": "1955-05-21T04:23:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": true,
+    "label": "E1435",
+    "offset": 3.5,
+    "region": "XE377",
+    "scale": 1.6993,
+    "survey": "POSSI-E",
+    "z": 29.05
+   }
+  },
+  {
+   "blue": {
+    "available": true,
+    "cal_k": 2,
+    "cal_n": 2,
+    "chance": 0.116,
+    "date": "1955-04-23T04:18:00",
+    "days_from_red": 0,
+    "emulsion": "103aO",
+    "exposure": 12.0,
+    "found": false,
+    "label": "O1406",
+    "minutes_after_red": -29,
+    "offset": 1.7,
+    "region": "XO433",
+    "same_night": true,
+    "scale": 1.0084,
+    "survey": "POSSI-O",
+    "z": 3.56
+   },
+   "catalog_status": "absent",
+   "dasch": {
+    "deep_enough": 0,
+    "max_limit": 13.555,
+    "max_limit_date": "1954-05-17",
+    "n_found": 0,
+    "plates": [],
+    "reach_candidate": 0,
+    "same_night_plates": [],
+    "status": "untestable",
+    "total_exposures": 12259,
+    "usable": 98,
+    "window_all": 717,
+    "window_calibrated": 98
+   },
+   "dasch_catalog": {
+    "apass": {
+     "moved": [],
+     "n_30": 1,
+     "static": []
+    },
+    "atlas": {
+     "moved": [],
+     "n_30": 2,
+     "static": []
+    }
+   },
+   "dec": 16.121481,
+   "gaia": {
+    "chance_moved": 0.008,
+    "moved": [],
+    "n_60": 3,
+    "static": []
+   },
+   "group": "2020",
+   "id": "2020-10",
+   "label": "2020 list, no. 10",
+   "mag": 17.05,
+   "mag_note": "USNO-B red magnitude listed by Villarroel et al. 2020",
+   "mag_used": 17.05,
+   "plate": "XE433 E1406 (red)",
+   "poss_date": "1955-04-23",
+   "ps1": {
+    "credible": [],
+    "n_5": 2,
+    "near": [
+     {
+      "g": null,
+      "i": null,
+      "id": "127341773817986612",
+      "n_det": 0,
+      "r": null,
+      "sep": 1.38
+     },
+     {
+      "g": null,
+      "i": null,
+      "id": "127341773817007490",
+      "n_det": 1,
+      "r": 21.95,
+      "sep": 3.8
+     }
+    ]
+   },
+   "ra": 177.382083,
+   "red": {
+    "available": true,
+    "cal_k": 2,
+    "cal_n": 2,
+    "chance": 0.204,
+    "date": "1955-04-23T04:47:00",
+    "days_from_red": 0,
+    "emulsion": "103aE",
+    "exposure": 50.0,
+    "found": true,
+    "label": "E1406",
+    "offset": 2.7,
+    "region": "XE433",
+    "scale": 1.7002,
+    "survey": "POSSI-E",
+    "z": 24.95
+   }
+  }
+ ],
+ "input_sha256": {
+  "candidates.json": "128e8c6447435ea2f870e0be30ae0687dd232c3d62bef412b13d26384e86c2cd",
+  "dasch-catalog.json": "1581ae9be4826fc6bf0f0812fa98d31ba4c0d7a8299b7f3d9adf24a41c86b945",
+  "dasch-exposures.json": "5a4e29027a55ed10e973b93257fe3f1f8973cec9a1ce97a113559ae3841be23a",
+  "gaia.json": "20b0157e65e76207362e94beeff1b835c29391d3e4a106b1c3a7147a805b828c",
+  "list-2020.json": "b0fc6e134a2ec039447d8233e2627721d97704a90818f9a308bf2ae170c3c1ce",
+  "ps1.json": "4d7e2b8734f4f2d1cba764eaffd04d31dc1605f2ca78eb48751807fe1dc01868",
+  "sources.json": "e26901f1dde6aaefaec50ca676783728682249fdc6bde9ec554032c7c0508e11",
+  "stamps-dasch.json": "539edec2ec2118d3d450c74981eafc32230874226bc8c57f2a2322cfe55c606d",
+  "stamps-dss.json": "8566857e507b71b9cfc40bad72aee9f002c46a9bbede7b1197b2fc70a4f67841"
+ },
+ "list2020_rows": 99,
+ "literature": [
+  {
+   "cite": "Villarroel et al. 2020, Astronomical Journal 159, 8",
+   "key": "V2020",
+   "url": "https://arxiv.org/abs/1911.05068",
+   "use": "about 100 single-plate candidates (Table of coordinates)"
+  },
+  {
+   "cite": "Villarroel et al. 2021, Scientific Reports 11, 12794",
+   "key": "V2021",
+   "url": "https://arxiv.org/abs/2106.11780",
+   "use": "nine simultaneous transients on a 12 April 1950 red plate (coordinates of six in Table 1)"
+  },
+  {
+   "cite": "Solano, Marcy, Villarroel et al., \"A bright triple transient that vanished within 50 minutes\" (arXiv 2023)",
+   "key": "S2024",
+   "url": "https://arxiv.org/abs/2310.09035",
+   "use": "three sources on a 19 July 1952 red plate (Table of positions)"
+  },
+  {
+   "cite": "Hambly and Blair 2024, RAS Techniques and Instruments 3, 73",
+   "key": "H2024",
+   "url": "https://arxiv.org/abs/2402.00497",
+   "use": "counter-argument: the apparent transients are likely artefacts of the emulsion or its copying"
+  },
+  {
+   "cite": "Solano, Villarroel and Rodrigo 2022, MNRAS 515, 1380",
+   "key": "S2022",
+   "url": "https://arxiv.org/abs/2206.00907",
+   "use": "5,399-source list of vanishing objects in POSS-I red images (checked: none of the nine are in it)"
+  }
+ ],
+ "retrieved": "2026-12-20",
+ "settings": {
+  "calibration_half_range_mag": 1.5,
+  "control_exclude_arcsec": 15.0,
+  "dasch_catalog_radius_arcsec": 30.0,
+  "deep_margin_mag": 0.5,
+  "find_radius_arcsec": 6.0,
+  "gaia_fetch_radius_arcsec": 60.0,
+  "harvard_window_years": 3.0,
+  "match_radius_arcsec": 5.0,
+  "max_plates": 3,
+  "min_edge_cm": 1.0,
+  "proper_motion_match_arcsec": 3.0,
+  "ps1_radius_arcsec": 10.0,
+  "stamp_half_arcsec": 35.0,
+  "z_found": 5.0
+ },
+ "summary": {
+  "best_margin": [
+   3.774,
+   "2020-01"
+  ],
+  "blue_available": 18,
+  "blue_found": 0,
+  "blue_max_z": 3.56,
+  "blue_missing": [
+   "2020-07"
+  ],
+  "blue_same_date": 18,
+  "cal_blue": [
+   9,
+   9
+  ],
+  "cal_harvard": [
+   0,
+   3
+  ],
+  "cal_red": [
+   9,
+   9
+  ],
+  "dasch_cat_hits": 0,
+  "deepest_gap": null,
+  "gaia_absent": 19,
+  "gaia_moved": 0,
+  "gaia_static": 0,
+  "harvard_plates_found": 0,
+  "harvard_plates_measured": 10,
+  "harvard_seen": [],
+  "harvard_tested": [
+   "1952-C3",
+   "2020-01",
+   "2020-03",
+   "2020-05"
+  ],
+  "harvard_untestable": 15,
+  "n": 19,
+  "n_1950": 6,
+  "n_1952": 3,
+  "n_2020": 10,
+  "ps1_any": 13,
+  "ps1_credible": 0,
+  "reach_only": [
+   "1950-T2",
+   "1950-T4"
+  ],
+  "red_found": 18,
+  "red_not_found": [
+   "2020-05"
+  ],
+  "window_exposures": 4116,
+  "worst_margin": [
+   -3.495,
+   "2020-10"
+  ]
+ },
+ "title": "Do the vanished stars on 1950s Palomar plates show up on other plates?"
+}
