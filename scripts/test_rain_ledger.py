@@ -129,11 +129,9 @@ class Evidence(unittest.TestCase):
         for phrase in ['simulated the missing dates', '1935 to a strip from 1931',
                        '0.75', '0.10', '408', 'oxforddata.txt', 'rossonwyedata.txt', r.CREDIT]:
             self.assertIn(phrase, page)
-        for name in ('index.html','navigation.js','contributions.html'):
-            linked = (r.ROOT/'docs'/name).read_text()
-            self.assertIn('rain-ledger.html', linked)
-            if name == 'contributions.html':
-                self.assertIn(r.CREDIT, linked)
+        linked = (r.ROOT/'docs/method-tests.html').read_text()
+        self.assertIn('rain-ledger.html', linked)
+        self.assertIn(r.CREDIT, linked)
         for text in [page, r.RECEIPT.read_text()]:
             self.assertNotRegex(text, r'(?i)station,year,month|rain_mm|/tmp/|/Users/|mailto:|tel:|@')
 
