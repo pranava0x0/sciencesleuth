@@ -1,0 +1,172 @@
+{
+  "initial_shortlist": 12,
+  "checked": [
+    {
+      "tic": "158621282",
+      "wide": {
+        "period_days": 1.3888438056474182,
+        "duration_hours": 10,
+        "formal_snr": 19.860157634315804,
+        "harmonic_delta_log_likelihood": 152.51983485031406
+      },
+      "inverted_snr": 25.993377445937455,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "wide fit duty cycle exceeds 10 percent",
+        "period changes over 3 percent with wider duration grid",
+        "smooth harmonic preferred in wider fit",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "17632938",
+      "wide": {
+        "period_days": 0.7274175324900272,
+        "duration_hours": 1,
+        "formal_snr": 12.891200720161429,
+        "harmonic_delta_log_likelihood": -60.07100496139458
+      },
+      "inverted_snr": 7.076198177168341,
+      "reasons": []
+    },
+    {
+      "tic": "123269198",
+      "wide": {
+        "period_days": 8.986313658359943,
+        "duration_hours": 2,
+        "formal_snr": 11.77397621563026,
+        "harmonic_delta_log_likelihood": -65.67653370429605
+      },
+      "inverted_snr": 8.575063664197247,
+      "reasons": []
+    },
+    {
+      "tic": "182451100",
+      "wide": {
+        "period_days": 1.0170055260042603,
+        "duration_hours": 10,
+        "formal_snr": 12.591985548968076,
+        "harmonic_delta_log_likelihood": -8.406440534602098
+      },
+      "inverted_snr": 14.069842127183739,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "wide fit duty cycle exceeds 10 percent",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "124993588",
+      "wide": {
+        "period_days": 3.326242647081222,
+        "duration_hours": 8,
+        "formal_snr": 12.51217073365365,
+        "harmonic_delta_log_likelihood": -29.987050933940054
+      },
+      "inverted_snr": 11.661569522291408,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "wide fit duty cycle exceeds 10 percent",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "160658714",
+      "wide": {
+        "period_days": 0.7362863664408849,
+        "duration_hours": 3,
+        "formal_snr": 10.279127598771668,
+        "harmonic_delta_log_likelihood": -21.810732657605968
+      },
+      "inverted_snr": 11.949147950806465,
+      "reasons": [
+        "wide fit duty cycle exceeds 10 percent",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "152252448",
+      "wide": {
+        "period_days": 6.243404425638973,
+        "duration_hours": 6,
+        "formal_snr": 10.821185271032137,
+        "harmonic_delta_log_likelihood": -57.84299819240687
+      },
+      "inverted_snr": 14.145926828740194,
+      "reasons": [
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "118532470",
+      "wide": {
+        "period_days": 1.6170344788775777,
+        "duration_hours": 10,
+        "formal_snr": 11.511599000743852,
+        "harmonic_delta_log_likelihood": -5.153691136893258
+      },
+      "inverted_snr": 10.04848976701754,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "wide fit duty cycle exceeds 10 percent",
+        "period changes over 3 percent with wider duration grid",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "143798554",
+      "wide": {
+        "period_days": 5.672873404371385,
+        "duration_hours": 6,
+        "formal_snr": 10.636681586104036,
+        "harmonic_delta_log_likelihood": -47.21945494042984
+      },
+      "inverted_snr": 9.084124043650311,
+      "reasons": [
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "160991022",
+      "wide": {
+        "period_days": 1.5520123830208203,
+        "duration_hours": 2,
+        "formal_snr": 8.689506749291892,
+        "harmonic_delta_log_likelihood": -36.3392723039658
+      },
+      "inverted_snr": 5.9160629187098275,
+      "reasons": []
+    },
+    {
+      "tic": "123318834",
+      "wide": {
+        "period_days": 5.188769085284432,
+        "duration_hours": 6,
+        "formal_snr": 9.511875325273195,
+        "harmonic_delta_log_likelihood": -42.75481022896349
+      },
+      "inverted_snr": 12.313380433318011,
+      "reasons": [
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    },
+    {
+      "tic": "101180944",
+      "wide": {
+        "period_days": 2.6273011855120654,
+        "duration_hours": 8,
+        "formal_snr": 8.655610115736888,
+        "harmonic_delta_log_likelihood": -20.511318579863882
+      },
+      "inverted_snr": 12.400559832534519,
+      "reasons": [
+        "wide fit reaches 8–10 hours",
+        "wide fit duty cycle exceeds 10 percent",
+        "period changes over 3 percent with wider duration grid",
+        "upward-pulse search at least 80 percent as strong"
+      ]
+    }
+  ],
+  "uninspected_initial_hits": 0,
+  "caveat": "Conservative budget gate; real planets can be rejected. Not a calibrated false-alarm probability."
+}

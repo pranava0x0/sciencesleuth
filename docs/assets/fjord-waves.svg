@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" role="img" font-family="system-ui,sans-serif" font-size="13">
+<rect width="760" height="404" fill="#fff"/>
+<text x="12" y="20" font-weight="600" fill="#1c1c1c">Wave height: predicted range and measured height</text>
+<rect x="12" y="32" width="22" height="9" fill="#b9cfc4"/><text x="40" y="41" fill="#555">predicted range</text><circle cx="170" cy="37" r="4.5" fill="#a3472a"/><text x="180" y="41" fill="#555">measured</text>
+<line x1="243.0" x2="243.0" y1="54" y2="374" stroke="#dcdcdc"/><text x="243.0" y="392" text-anchor="middle" fill="#555">1 m</text>
+<line x1="419.1" x2="419.1" y1="54" y2="374" stroke="#dcdcdc"/><text x="419.1" y="392" text-anchor="middle" fill="#555">10 m</text>
+<line x1="595.2" x2="595.2" y1="54" y2="374" stroke="#dcdcdc"/><text x="595.2" y="392" text-anchor="middle" fill="#555">100 m</text>
+<text x="182" y="74" text-anchor="end" fill="#333">Tracy Arm 2025</text><rect x="495.1" y="65" width="186.9" height="10" fill="#b9cfc4"/><circle cx="715.3" cy="70" r="4.5" fill="#a3472a"/>
+<text x="182" y="100" text-anchor="end" fill="#333">Loen 1936</text><rect x="389.3" y="91" width="186.9" height="10" fill="#b9cfc4"/><circle cx="572.2" cy="96" r="4.5" fill="#a3472a"/>
+<text x="182" y="126" text-anchor="end" fill="#333">Port Valdez 1964</text><rect x="499.3" y="117" width="186.9" height="10" fill="#b9cfc4"/><circle cx="545.2" cy="122" r="4.5" fill="#a3472a"/>
+<text x="182" y="152" text-anchor="end" fill="#333">Loen 1905</text><rect x="362.5" y="143" width="186.9" height="10" fill="#b9cfc4"/><circle cx="526.1" cy="148" r="4.5" fill="#a3472a"/>
+<text x="182" y="178" text-anchor="end" fill="#333">Chehalis Lake 2007</text><rect x="399.6" y="169" width="186.9" height="10" fill="#b9cfc4"/><circle cx="520.8" cy="174" r="4.5" fill="#a3472a"/>
+<text x="182" y="204" text-anchor="end" fill="#333">Laguna 513 2010</text><rect x="357.0" y="195" width="187.0" height="10" fill="#b9cfc4"/><circle cx="486.0" cy="200" r="4.5" fill="#a3472a"/>
+<text x="182" y="230" text-anchor="end" fill="#333">South Lhonak Lake 2023</text><rect x="457.8" y="221" width="186.9" height="10" fill="#b9cfc4"/><circle cx="472.1" cy="226" r="4.5" fill="#a3472a"/>
+<text x="182" y="256" text-anchor="end" fill="#333">Pedersen Lagoon 2024</text><rect x="428.2" y="247" width="186.9" height="10" fill="#b9cfc4"/><circle cx="459.7" cy="252" r="4.5" fill="#a3472a"/>
+<text x="182" y="282" text-anchor="end" fill="#333">Loen 1950</text><rect x="389.3" y="273" width="186.9" height="10" fill="#b9cfc4"/><circle cx="450.1" cy="278" r="4.5" fill="#a3472a"/>
+<text x="182" y="308" text-anchor="end" fill="#333">Vaigat 1952</text><rect x="427.6" y="299" width="186.9" height="10" fill="#b9cfc4"/><circle cx="378.6" cy="304" r="4.5" fill="#a3472a"/>
+<text x="182" y="334" text-anchor="end" fill="#333">Charles Sound 2003</text><rect x="344.5" y="325" width="187.0" height="10" fill="#b9cfc4"/><circle cx="357.5" cy="330" r="4.5" fill="#a3472a"/>
+<text x="182" y="360" text-anchor="end" fill="#333">Todos los Santos 2022</text><rect x="273.0" y="351" width="187.0" height="10" fill="#b9cfc4"/><circle cx="225.9" cy="356" r="4.5" fill="#a3472a"/>
+</svg>

@@ -1,0 +1,539 @@
+{
+ "name": "card_awards",
+ "category": "Awards and recognition items",
+ "question": "Where does award and trophy money go, and do any charges pass the card limit or sit just under it?",
+ "run_date": "2026-12-20",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "words": [
+   "MINT",
+   "TROPHY",
+   "TROPHIES",
+   "AWARD",
+   "PLAQUE",
+   "MEDAL",
+   "ENGRAV"
+  ],
+  "not_words": [
+   "MINTON",
+   "ASTROPHYSICS",
+   "TELLY",
+   "HERMES",
+   "USNEWS"
+  ],
+  "large": 4000,
+  "card_limit": 5000,
+  "near_band": [
+   4500,
+   5000
+  ],
+  "flag_charge": 10000
+ },
+ "inputs": {
+  "by_agency": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Charges at award sellers dated 2022-2025, by agency.",
+   "query": "card_awards/by_agency"
+  },
+  "large": {
+   "retrieved": "2026-12-20",
+   "capture": "Read in a browser on 2026-12-20 and transcribed. Single charges of $4,000 or more at award sellers dated 2022-2025.",
+   "query": "card_awards/large"
+  },
+  "caps": {
+   "retrieved": "2026-12-20",
+   "capture": null,
+   "query": null
+  }
+ },
+ "queries": {
+  "by_agency": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+%28VENDOR_NAME+LIKE+%27%25MINT%25%27+OR+VENDOR_NAME+LIKE+%27%25TROPHY%25%27+OR+VENDOR_NAME+LIKE+%27%25TROPHIES%25%27+OR+VENDOR_NAME+LIKE+%27%25AWARD%25%27+OR+VENDOR_NAME+LIKE+%27%25PLAQUE%25%27+OR+VENDOR_NAME+LIKE+%27%25MEDAL%25%27+OR+VENDOR_NAME+LIKE+%27%25ENGRAV%25%27%29+AND+VENDOR_NAME+NOT+LIKE+%27%25MINTON%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25ASTROPHYSICS%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25TELLY%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25HERMES%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25USNEWS%25%27&returnGeometry=false&groupByFieldsForStatistics=AGENCY&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22max%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22mx%22%7D%5D",
+  "large": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272026-01-01+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E%3D+4000+AND+%28VENDOR_NAME+LIKE+%27%25MINT%25%27+OR+VENDOR_NAME+LIKE+%27%25TROPHY%25%27+OR+VENDOR_NAME+LIKE+%27%25TROPHIES%25%27+OR+VENDOR_NAME+LIKE+%27%25AWARD%25%27+OR+VENDOR_NAME+LIKE+%27%25PLAQUE%25%27+OR+VENDOR_NAME+LIKE+%27%25MEDAL%25%27+OR+VENDOR_NAME+LIKE+%27%25ENGRAV%25%27%29+AND+VENDOR_NAME+NOT+LIKE+%27%25MINTON%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25ASTROPHYSICS%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25TELLY%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25HERMES%25%27+AND+VENDOR_NAME+NOT+LIKE+%27%25USNEWS%25%27&returnGeometry=false&outFields=OBJECTID%2CAGENCY%2CVENDOR_NAME%2CTRANSACTION_DATE%2CTRANSACTION_AMOUNT&orderByFields=TRANSACTION_AMOUNT+DESC&resultRecordCount=200"
+ },
+ "result": {
+  "summary": "531 charges at award sellers total $676,586.43; 12 pass the $5,000 card limit ($256,919.89) and 15 sit between $4,500 and $4,999.99.",
+  "charges": 531,
+  "total": 676586.43,
+  "by_agency": [
+   [
+    "Metropolitan Police Department",
+    51,
+    264505.27,
+    24960.0
+   ],
+   [
+    "Department of Parks & Recreation",
+    44,
+    91685.17,
+    4962.5
+   ],
+   [
+    "District of Columbia Public Schools",
+    141,
+    86926.04,
+    4998.0
+   ],
+   [
+    "Department of Employment Services",
+    28,
+    49803.44,
+    4998.2
+   ],
+   [
+    "DC National Guard",
+    17,
+    18405.59,
+    2542.36
+   ],
+   [
+    "Office of Contracting & Procurement",
+    5,
+    16519.63,
+    9063.17
+   ],
+   [
+    "Fire & Emergency Medical Services",
+    17,
+    15335.1,
+    3340.5
+   ],
+   [
+    "Homeland Security/Emergency Management",
+    6,
+    14255.5,
+    4408.0
+   ],
+   [
+    "Office of the Mayor",
+    12,
+    10552.25,
+    2022.0
+   ],
+   [
+    "Department of Motor Vehicles",
+    17,
+    10327.99,
+    1389.6
+   ],
+   [
+    "Office of the Secretary",
+    25,
+    8396.5,
+    1750.0
+   ],
+   [
+    "District Department of Transportation",
+    7,
+    8361.28,
+    4075.0
+   ],
+   [
+    "Department of Insurance, Securities & Banking",
+    4,
+    6476.28,
+    2550.35
+   ],
+   [
+    "Board of Elections & Ethics",
+    11,
+    6168.73,
+    3847.1
+   ],
+   [
+    "Department of Public Works",
+    13,
+    5731.73,
+    2983.01
+   ],
+   [
+    "Department on Disability Services",
+    6,
+    5585.75,
+    1644.0
+   ],
+   [
+    "Office of Unified Communications",
+    8,
+    5265.02,
+    1907.09
+   ],
+   [
+    "Office of the State Superintendent of Education",
+    3,
+    5149.74,
+    4455.28
+   ],
+   [
+    "DC Department of Human Resources",
+    1,
+    4550.0,
+    4550.0
+   ],
+   [
+    "Department of Mental Health",
+    6,
+    4421.65,
+    1445.96
+   ],
+   [
+    "Public Service Commission",
+    20,
+    3805.03,
+    375.5
+   ],
+   [
+    "Office of the Inspector General",
+    8,
+    3430.48,
+    1439.01
+   ],
+   [
+    "Unknown New Agency",
+    3,
+    3224.6,
+    1924.85
+   ],
+   [
+    "OFFICE OF PEOPLE'S COUNSEL",
+    14,
+    2941.96,
+    1172.95
+   ],
+   [
+    "City Administrator/Deputy Mayor",
+    1,
+    2896.5,
+    2896.5
+   ],
+   [
+    "Office of the Chief Financial Officer",
+    3,
+    2866.62,
+    1308.0
+   ],
+   [
+    "Department of Consumer & Regulatory Affairs",
+    4,
+    2745.9,
+    839.95
+   ],
+   [
+    "Deputy Mayor for Economic Development",
+    6,
+    2611.48,
+    864.75
+   ],
+   [
+    "Judicial Nomination Commission",
+    2,
+    2311.99,
+    1795.0
+   ],
+   [
+    "Office of the Attorney General",
+    2,
+    2270.58,
+    1216.76
+   ],
+   [
+    "Child & Family Services Administration",
+    6,
+    1781.15,
+    635.0
+   ],
+   [
+    "Department of Education",
+    4,
+    1040.78,
+    850.1
+   ],
+   [
+    "Commission on Arts & Humanities",
+    3,
+    838.85,
+    501.85
+   ],
+   [
+    "Department of Human Services",
+    2,
+    762.46,
+    388.11
+   ],
+   [
+    "Office on Aging",
+    6,
+    697.81,
+    282.27
+   ],
+   [
+    "DC BD OF ETHICS AND GOVT ACCOUNTABILITY",
+    1,
+    625.19,
+    625.19
+   ],
+   [
+    "DC Public Library",
+    5,
+    604.35,
+    142.0
+   ],
+   [
+    "Department of Health",
+    3,
+    538.73,
+    233.51
+   ],
+   [
+    "DEPARTMENT OF FORENSICS SCIENCES",
+    2,
+    486.95,
+    380.0
+   ],
+   [
+    "Office of Disability Rights",
+    4,
+    475.8,
+    145.0
+   ],
+   [
+    "Office of Latino Affairs",
+    1,
+    300.0,
+    300.0
+   ],
+   [
+    "Department of Housing & Community Development",
+    2,
+    207.5,
+    127.5
+   ],
+   [
+    "Office of the Chief Technology Officer",
+    2,
+    207.0,
+    117.0
+   ],
+   [
+    "Criminal Justice Coordinating Council",
+    1,
+    130.0,
+    130.0
+   ],
+   [
+    "Office of the Chief Medical Examiner",
+    1,
+    128.47,
+    128.47
+   ],
+   [
+    "Office of Police Complaints",
+    2,
+    122.35,
+    63.86
+   ],
+   [
+    "Office of Zoning",
+    1,
+    111.24,
+    111.24
+   ]
+  ],
+  "over_card_limit": [
+   [
+    492561,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-12-01",
+    24960.0
+   ],
+   [
+    508013,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-11-28",
+    24960.0
+   ],
+   [
+    498305,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-12-01",
+    24960.0
+   ],
+   [
+    497913,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-12-01",
+    24960.0
+   ],
+   [
+    497911,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-12-01",
+    24960.0
+   ],
+   [
+    497899,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-11-30",
+    24960.0
+   ],
+   [
+    497072,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-11-30",
+    24960.0
+   ],
+   [
+    496269,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-11-30",
+    24960.0
+   ],
+   [
+    493403,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2022-12-01",
+    24960.0
+   ],
+   [
+    537641,
+    "Metropolitan Police Department",
+    "US MINT COIN SALES-HQ",
+    "2023-05-05",
+    16000.0
+   ],
+   [
+    510949,
+    "Office of Contracting & Procurement",
+    "CROWN AWARDS INC",
+    "2023-01-09",
+    9063.17
+   ],
+   [
+    510948,
+    "Office of Contracting & Procurement",
+    "CROWN AWARDS INC",
+    "2023-01-09",
+    7216.72
+   ]
+  ],
+  "near_limit": {
+   "charges": 15,
+   "by_agency": [
+    [
+     "Department of Parks & Recreation",
+     6
+    ],
+    [
+     "Department of Employment Services",
+     5
+    ],
+    [
+     "District of Columbia Public Schools",
+     3
+    ],
+    [
+     "DC Department of Human Resources",
+     1
+    ]
+   ]
+  },
+  "flags": [
+   {
+    "charge": 492561,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-12-01",
+    "amount": 24960.0
+   },
+   {
+    "charge": 508013,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-11-28",
+    "amount": 24960.0
+   },
+   {
+    "charge": 498305,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-12-01",
+    "amount": 24960.0
+   },
+   {
+    "charge": 497913,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-12-01",
+    "amount": 24960.0
+   },
+   {
+    "charge": 497911,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-12-01",
+    "amount": 24960.0
+   },
+   {
+    "charge": 497899,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-11-30",
+    "amount": 24960.0
+   },
+   {
+    "charge": 497072,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-11-30",
+    "amount": 24960.0
+   },
+   {
+    "charge": 496269,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-11-30",
+    "amount": 24960.0
+   },
+   {
+    "charge": 493403,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2022-12-01",
+    "amount": 24960.0
+   },
+   {
+    "charge": 537641,
+    "agency": "Metropolitan Police Department",
+    "vendor": "US MINT COIN SALES-HQ",
+    "date": "2023-05-05",
+    "amount": 16000.0
+   }
+  ],
+  "rule": {
+   "cap": "A tangible award to an employee: no more than $50 in total value (6B DCMR 1905.2)",
+   "why": "Awards are a management tool, and the cap keeps gifts to employees paid from public money small and comparable across agencies.",
+   "lawful_exceedance": "Monetary awards approved under the same chapter; trophies and plaques given to residents or teams rather than employees; honorary awards to residents can be combined with an item worth up to $50.",
+   "who_approves": "The agency head under chapter 19 of the personnel rules",
+   "public_record": "The card data shows the seller, not how many items or who received them, so the $50 cap cannot be tested from public data. A charge just under the card limit at an award seller is a question about order size, not proof of anything."
+  },
+  "audits": [
+   {
+    "source": {
+     "name": "DC personnel rules, chapter 19 (incentive awards), 6B DCMR 1905.2",
+     "date": "current",
+     "url": "https://edpm.dc.gov/chapter/19/"
+    },
+    "finding": "\u201cAn employee may be granted a tangible item or items with a total monetary value of no more than fifty dollars ($50).\u201d"
+   }
+  ]
+ }
+}

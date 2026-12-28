@@ -1,0 +1,127 @@
+{
+  "method": "Post hoc only. Adjusted curves using available quarter hours separately at each lag. No replacement of ineligible primary windows.",
+  "sources": {
+    "pulses": "1e6e93d4cfcbb7003d2e7ef22cdef6eb4ad67aece4e51106b5193f22017b279e",
+    "spring": "619742bf4598910ac3eb93d9cfc5471505bb55b4fe62fb6711aa6e65ad8f7319"
+  },
+  "windows": {
+    "2019-01": {
+      "AB": {
+        "min_n": 1910,
+        "max_n": 1910,
+        "peak": {
+          "status": "unique",
+          "lag": 18.25,
+          "r": 0.8601614751,
+          "near": [
+            18.0,
+            18.5
+          ],
+          "nonpositive": 0.2108328906,
+          "shift": {
+            "-24": 0.0884307901,
+            "24": 0.0767103901
+          },
+          "passed": true
+        }
+      },
+      "AC": {
+        "min_n": 1920,
+        "max_n": 1920,
+        "peak": {
+          "status": "unique",
+          "lag": 42.75,
+          "r": 0.6640337949,
+          "near": [
+            42.5,
+            43.25
+          ],
+          "nonpositive": 0.186132308,
+          "shift": {
+            "-24": 0.0957406649,
+            "24": 0.1723376959
+          },
+          "passed": true
+        }
+      },
+      "BC": {
+        "min_n": 1910,
+        "max_n": 1910,
+        "peak": {
+          "status": "unique",
+          "lag": 24.5,
+          "r": 0.8952125937,
+          "near": [
+            24.25,
+            24.75
+          ],
+          "nonpositive": 0.192340638,
+          "shift": {
+            "-24": 0.1999717063,
+            "24": 0.2495150213
+          },
+          "passed": true
+        }
+      }
+    },
+    "2023-04": {
+      "AB": {
+        "min_n": 1908,
+        "max_n": 1908,
+        "peak": {
+          "status": "unique",
+          "lag": 16.0,
+          "r": 0.8183951391,
+          "near": [
+            15.5,
+            16.5
+          ],
+          "nonpositive": 0.0499342988,
+          "shift": {
+            "-24": -0.0303024526,
+            "24": -0.0557741489
+          },
+          "passed": true
+        }
+      },
+      "AC": {
+        "min_n": 1918,
+        "max_n": 1920,
+        "peak": {
+          "status": "unique",
+          "lag": 36.0,
+          "r": 0.6791526164,
+          "near": [
+            35.25,
+            36.5
+          ],
+          "nonpositive": 0.0526481649,
+          "shift": {
+            "-24": -0.0314919202,
+            "24": -0.0983079678
+          },
+          "passed": true
+        }
+      },
+      "BC": {
+        "min_n": 1906,
+        "max_n": 1908,
+        "peak": {
+          "status": "unique",
+          "lag": 19.75,
+          "r": 0.9163537094,
+          "near": [
+            19.5,
+            20.0
+          ],
+          "nonpositive": 0.0380866685,
+          "shift": {
+            "-24": -0.0122873663,
+            "24": -0.0871946505
+          },
+          "passed": true
+        }
+      }
+    }
+  }
+}

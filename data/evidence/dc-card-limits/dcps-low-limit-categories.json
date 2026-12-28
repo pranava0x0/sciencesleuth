@@ -1,0 +1,17 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch. Only category-band pairs with at least 40 charges are returned.",
+ "query_id": "dcps_low_limit_categories",
+ "rows": [
+  {"category": "SCHOOLS + EDUCATIONAL SVC-NOT ELSEWHERE CLASSIFIED", "band": "near2500", "count": 106},
+  {"category": "PROFESSIONAL SERVICES-NOT ELSEWHERE CLASSIFIED", "band": "near2500", "count": 106},
+  {"category": "ORGANIZATIONS CHARITABLE AND SOCIAL SERVICES", "band": "near2500", "count": 69},
+  {"category": "STATIONERY-OFFICE SUPPLIES-PRINTING + WRITING PAP.", "band": "near2500", "count": 65},
+  {"category": "COMMERCIAL EQUIPMENT NOT ELSEWHERE CLASSIFIED", "band": "near2000", "count": 64},
+  {"category": "COMMERCIAL EQUIPMENT NOT ELSEWHERE CLASSIFIED", "band": "near2500", "count": 61},
+  {"category": "CONSULTING MANAGEMENT AND PUBLIC RELATIONS SVCS", "band": "near2500", "count": 60},
+  {"category": "TRANSPORTATION SERVICES NOT ELSEWHERE CLASSIFIED", "band": "near2000", "count": 57},
+  {"category": "STATIONERY-OFFICE SUPPLIES-PRINTING + WRITING PAP.", "band": "near2000", "count": 52}
+ ]
+}
