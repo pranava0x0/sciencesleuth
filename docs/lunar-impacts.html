@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which Apollo rocket hit the Moon on December 10, 1972? — Science Sleuth</title>
+<meta name="description" content="Four station directions lead to Apollo 17. Reading the scanned handbook resolves a 338 km discrepancy in indexed text.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="lunar-impacts.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case lunar" id="main">
+<p class="category">Space · Lunar seismology</p>
+<h2>Which Apollo rocket hit the Moon on December 10, 1972?</h2>
+<p><strong>Apollo 17’s Saturn upper stage.</strong> A text search pointed to Apollo 16. We followed the distances and directions listed for four seismic stations. Their average endpoint fell <strong>2.31 km</strong> from the known Apollo 17 crater. The <a href="https://ntrs.nasa.gov/api/citations/19760007062/downloads/19760007062.pdf#page=103">scanned handbook, page 4-22</a>, also says Apollo 17.</p>
+<figure class="locator">
+<div class="controls">
+<fieldset hidden><legend>Which stations should count?</legend>
+<div class="stations">
+<label><input type="checkbox" value="12" checked> 12</label>
+<label><input type="checkbox" value="14" checked> 14</label>
+<label><input type="checkbox" value="15" checked> 15</label>
+<label><input type="checkbox" value="16" checked> 16</label>
+</div></fieldset>
+<div aria-live="polite" aria-atomic="true" class="estimate">
+<p id="selection">All four stations</p>
+<p id="offset">2.31 km</p>
+<p id="closest">from the Apollo 17 rocket crater</p>
+<p id="second">Next closest is Apollo 15’s rocket crater, 89.44 km away.</p>
+</div>
+</div>
+<div class="map">
+<svg viewBox="0 0 380 318" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">Where the station directions end near the Apollo 17 crater</title>
+<desc id="map-desc">The four endpoints span 7.62 km. The mean is 2.31 km southeast of the camera position. Station 15 ends farthest away.</desc>
+<defs><pattern id="grid" x="0" y="38" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" fill="none" stroke="#c9d6d4" stroke-width="1.4"/></pattern></defs>
+<rect width="380" height="318" fill="url(#grid)"/>
+<path d="M0 78H380M80 0V318" stroke="#819f9c" stroke-dasharray="2 4"/>
+<path d="M343 63V29m-6 10 6-10 6 10M22 279v8h80v-8" class="ink"/>
+<text x="343" y="21" text-anchor="middle">N</text><text x="62" y="306" text-anchor="middle">2 km</text>
+<g id="average">
+<line id="link" x1="80" y1="78" x2="159.99" y2="124.25" stroke="#984315" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle id="ring" cx="159.99" cy="124.25" r="10" stroke="#993d0d" stroke-width="3.5" fill="none"/>
+</g>
+<g id="origin"><path d="M80 70l8 8-8 8-8-8Z" fill="#162e3c"/><path d="M74 84 43 127v18" class="ink"/><text x="10" y="165">Crater</text></g>
+<g data-point="12"><path d="M110 45 137 24h14"/><circle cx="109.97" cy="45.16" r="5.5"/><text x="157" y="29">12</text></g>
+<g data-point="14"><path d="M96 87 158 65h26"/><circle cx="96.37" cy="87.23" r="5.5"/><text x="190" y="70">14</text></g>
+<g data-point="16"><path d="M111 102 108 160h16"/><circle cx="110.59" cy="101.63" r="5.5"/><text x="130" y="166">16</text></g>
+<g data-point="15"><path d="M323 263 297 286h-10"/><circle cx="323.05" cy="262.97" r="5.5"/><text x="259" y="291">15</text></g>
+</svg>
+<p class="legend"><span>● Endpoint</span> <span>◆ Camera site</span> <span>○ Mean</span></p>
+</div>
+<figcaption>Dots mark the ends of the paths. The stations themselves lie outside the diagram. Each grid square is 1 km across. The diamond marks the crater measured in orbital images. The ring marks the estimate, with no uncertainty implied by its size.</figcaption>
+</figure>
+
+<h3>Where did the 338 km discrepancy come from?</h3>
+<p>We chose this table because the distances and directions let us check the coordinates even if the names are garbled. On the second-to-last row of Table 4-III, day 345 of 1972, the printed time is 20:32:42.3. The label reads <strong>Apollo 17 SIVB</strong>, the Saturn rocket’s spent third stage. NASA’s <a href="https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_impact.html">impact catalog</a> dates Apollo 16’s rocket impact to April 19.</p>
+<table class="sources"><caption>Three readings for December 10</caption>
+<thead><tr><th scope="col">Source</th><th scope="col">Position</th><th scope="col">Distance to camera site</th></tr></thead>
+<tbody>
+<tr><th scope="row">Indexed text<br>Apollo 16</th><td>2.29° S<br>23.33° W</td><td>337.82 km</td></tr>
+<tr><th scope="row">Printed table<br>Apollo 17</th><td>4.21° S<br>12.31° W</td><td>1.42 km</td></tr>
+<tr><th scope="row"><a href="https://lroc.im-ldi.com/data/support/downloads/2016_LROC_Coordinates_of_Human_Features.pdf#page=2">Camera team</a><br>Apollo 17</th><td>4.1681° S<br>12.3307° W</td><td>Reference</td></tr>
+</tbody></table>
+<p>Other text extractions of the same book give still different coordinates. We could verify the printed row, but we cannot tell which processing step changed the text. The large discrepancy gives us no evidence of a NASA printing error or a wayward rocket.</p>
+
+<h3>How closely do the four paths agree?</h3>
+<p>Imagine starting at each station and walking the listed distance in the listed direction along a great circle. The endpoints are at most <strong>7.62 km apart</strong>. Their spherical mean is 4.206° S, 12.265° W. The next closest of nine catalog sites is 89.44 km from that mean.</p>
+<table><caption>Day 345 · Bearings clockwise from north</caption>
+<thead><tr><th scope="col">Station</th><th scope="col">Range</th><th scope="col">Bearing</th><th scope="col">Endpoint to crater</th></tr></thead>
+<tbody>
+<tr><th scope="row">12</th><td>338 km</td><td>96°</td><td>1.11 km</td></tr>
+<tr><th scope="row">14</th><td>157 km</td><td>96°</td><td>0.47 km</td></tr>
+<tr><th scope="row">15</th><td>1,032 km</td><td>209°</td><td>7.64 km</td></tr>
+<tr><th scope="row">16</th><td>850 km</td><td>278°</td><td>0.97 km</td></tr>
+</tbody></table>
+<p>Stations 15 and 16 alone put the mean 4.30 km from the crater. Stations 12 and 14 give 0.65 km. These paths use distances and bearings already in the handbook. They could share an underlying position calculation. We did not estimate a location from seismic wave arrival times.</p>
+
+<h3>What happened across all nine impacts?</h3>
+<p><strong>Six flags in the indexed text fell to zero in the scan.</strong> All 18 available distance and bearing pairs survived the comparison unchanged. Four flags came from the December 10 row. Two came from the Apollo 14 lunar module, where the index gave 3.14° S and the scan reads 3.42° S.</p>
+<p>In a separate exploratory comparison, we ranked all nine catalog sites by distance from each event’s mean, then checked the dates. The nearest site matched the date on <strong>8 of 8 usable dates</strong>. Three had just one station. The Apollo 16 rocket had none, so it stayed in the candidate list but supplied no estimate.</p>
+<p>Moving each date label forward one place gave <strong>0 of 8</strong>. Once every original date agrees, that shift must break every match. It tells us little about chance. The camera positions also supply the catalog’s five rocket sites. This exercise links records of known events. It supplies no independent prediction or evidence for a new crater.</p>
+
+<details><summary>All nine results and missing measurements</summary>
+<p>Of 36 table cells, 15 predate station deployment. Of the 21 combinations with a station already deployed, 18 contain both a range and a bearing; three remain blank. No values were imputed. The median distance to the nearest site was 2.56 km. The distances below use the mean of all available paths.</p>
+<table class="events"><caption>Nearest of nine sites, with the date used only to check the result</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Catalog object</th><th scope="col">Paths</th><th scope="col">Distance</th></tr></thead>
+<tbody>
+<tr><th scope="row">20 Nov 1969</th><td>Apollo 12 module</td><td>1</td><td>0.52 km</td></tr>
+<tr><th scope="row">15 Apr 1970</th><td>Apollo 13 rocket</td><td>1</td><td>5.06 km</td></tr>
+<tr><th scope="row">04 Feb 1971</th><td>Apollo 14 rocket</td><td>1</td><td>2.81 km</td></tr>
+<tr><th scope="row">07 Feb 1971</th><td>Apollo 14 module</td><td>2</td><td>0.24 km</td></tr>
+<tr><th scope="row">29 Jul 1971</th><td>Apollo 15 rocket</td><td>2</td><td>6.73 km</td></tr>
+<tr><th scope="row">03 Aug 1971</th><td>Apollo 15 module</td><td>3</td><td>1.35 km</td></tr>
+<tr><th scope="row">19 Apr 1972</th><td>Apollo 16 rocket</td><td>0</td><td>No estimate</td></tr>
+<tr><th scope="row">10 Dec 1972</th><td>Apollo 17 rocket</td><td>4</td><td>2.31 km</td></tr>
+<tr><th scope="row">15 Dec 1972</th><td>Apollo 17 module</td><td>4</td><td>3.07 km</td></tr>
+</tbody></table>
+<p>There were 72 event-to-site comparisons. The ranking always picked a nearest site, with no cutoff. NASA reports a loss of tracking for Apollo 16. Station 16 was deployed two days after that event; why the other three station fields are blank remains unresolved.</p>
+</details>
+<details><summary>Original test, control and sensitivity methods</summary>
+<p>A search preview exposed several early rows. The original plan chose stations 15 and 16 for the main check and kept 12 and 14 for comparison. It was recorded locally without independent registration. We retained the original search index readings and later repeated the calculation with the scanned coordinates.</p>
+<p>We flagged endpoints farther from the listed position than 5 km plus the listed distance multiplied by π/180. This is an allowance for the check, with no statistical confidence attached. The index flagged 2 of 5 main paths and 4 of 13 comparison paths. The scan flagged 0 of 5 and 0 of 13. Cycling the listed positions within each station flagged all 18 paths in both runs.</p>
+<p>We used a spherical Moon of radius 1,737.4 km. At 1,735 and 1,738 km the flag counts stayed the same. We averaged unit vectors, weighting every available path equally. The date comparison came after we had seen a location estimate for the Apollo 17 impact. The interactive station choices are illustrations.</p>
+</details>
+<details><summary>Scan verification, sources and reproduction</summary>
+<p>We read <a href="https://ntrs.nasa.gov/api/citations/19760007062/downloads/19760007062.pdf#page=100">station coordinates on printed page 4-19</a> and <a href="https://ntrs.nasa.gov/api/citations/19760007062/downloads/19760007062.pdf#page=103">impacts on printed page 4-22</a> from the August 1974 <a href="https://ntrs.nasa.gov/citations/19760007062">Apollo Scientific Experiments Data Handbook</a>. The tables are sideways. We retrieved selected portions of the public US government PDF. The station table warns that tracking coordinates may differ from surface features by several kilometers.</p>
+<p>NASA’s catalog gives Earth-received times. The <a href="https://lroc.im-ldi.com/data/support/downloads/2016_LROC_Coordinates_of_Human_Features.pdf#page=2">Lunar Reconnaissance Orbiter Camera team at Arizona State University</a> published the rocket impact coordinates on July 28, 2016. We drew the diagram from coordinates. We used no camera images.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/lunar-impacts.json">Inputs and source hashes</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/lunar-impacts.md">Results and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/lunar_impacts.py">Calculation code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const figure = document.querySelector('.locator');
+  const el = id => document.getElementById(id);
+  const fields = figure.querySelector('fieldset');
+  const checks = [...fields.querySelectorAll('input')];
+  // Selected paths are local east/north kilometres on a crater-centered map.
+  const states = {"12":{"x":109.97,"y":45.16,"km":"1.11","second":"87.68"},"14":{"x":96.37,"y":87.23,"km":"0.47","second":"88.78"},"15":{"x":323.05,"y":262.97,"km":"7.64","second":"92.37"},"16":{"x":110.59,"y":101.63,"km":"0.97","second":"89.07"},"12-14":{"x":103.17,"y":66.19,"km":"0.65","second":"88.23"},"12-15":{"x":216.51,"y":154.06,"km":"3.91","second":"89.98"},"12-16":{"x":110.28,"y":73.4,"km":"0.77","second":"88.38"},"14-15":{"x":209.71,"y":175.1,"km":"4.05","second":"90.52"},"14-16":{"x":103.48,"y":94.43,"km":"0.72","second":"88.92"},"15-16":{"x":216.82,"y":182.3,"km":"4.30","second":"90.67"},"12-14-15":{"x":176.46,"y":131.79,"km":"2.76","second":"89.56"},"12-14-16":{"x":105.64,"y":78.01,"km":"0.64","second":"88.51"},"12-15-16":{"x":181.2,"y":136.59,"km":"2.92","second":"89.67"},"14-15-16":{"x":176.67,"y":150.61,"km":"3.02","second":"90.03"},"12-14-15-16":{"x":159.99,"y":124.25,"km":"2.31","second":"89.44"}};
+  function show() {
+    const key = checks.filter(c => c.checked).map(c => c.value).join('-');
+    for (const c of checks) figure.querySelector('[data-point="'+c.value+'"]').classList.toggle('off',!c.checked);
+    const view = states[key];
+    el('average').style.display = view ? '' : 'none';
+    el('selection').textContent = key === '12-14-15-16' ? 'All four stations' :
+      key ? 'Using ' + key.replaceAll('-', ', ') : 'No stations selected';
+    el('offset').textContent = view ? view.km + ' km' : 'No estimate';
+    el('closest').textContent = view ? 'from the Apollo 17 rocket crater' : 'Select a station to locate the impact.';
+    el('second').textContent = view ? 'Next closest is Apollo 15’s rocket crater, '+view.second+' km away.' : '';
+    el('map-desc').textContent = el('selection').textContent + '. ' + el('offset').textContent + ' ' + el('closest').textContent;
+    if (!view) return;
+    el('ring').setAttribute('cx',view.x);
+    el('ring').setAttribute('cy',view.y);
+    el('link').setAttribute('x2',view.x);
+    el('link').setAttribute('y2',view.y);
+  }
+  fields.hidden = false;
+  fields.addEventListener('change',show);
+  show();
+})();
+</script>
+</body></html>

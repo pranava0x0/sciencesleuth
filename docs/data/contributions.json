@@ -1,0 +1,687 @@
+{
+  "scope": "Each investigation page; own analysis is not proof of worldwide novelty.",
+  "reviewed": "2026-12-21",
+  "records": [
+    {
+      "id": "cherry-bloom",
+      "page": "cherry-bloom.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Cherry bloom and warmer winters were already studied.",
+      "work": "We froze temperature models on earlier years and measured their errors on later bloom dates.",
+      "limit": "A useful forecasting comparison; no newly discovered climate effect.",
+      "title": "Can late-winter temperature alone predict when Washington's cherry blossoms peak?"
+    },
+    {
+      "id": "dc-100k-line",
+      "page": "dc-100k-line.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The small-purchase rule and round-amount patterns were public.",
+      "work": "We linked consecutive training orders and checked their payments.",
+      "limit": "Related scopes remain unresolved; the amount pattern alone does not establish splitting.",
+      "title": "Were two $99,900 training orders one purchase?"
+    },
+    {
+      "id": "dc-archive",
+      "page": "dc-archive.html",
+      "category": "spending",
+      "kind": "tool",
+      "known": "The reports and transaction records were already public.",
+      "work": "We assembled a searchable catalog and documented coverage gaps.",
+      "limit": "A research tool, not a new case.",
+      "title": "DC records"
+    },
+    {
+      "id": "dc-caps",
+      "page": "dc-caps.html",
+      "category": "spending",
+      "kind": "synthesis",
+      "known": "The purchasing rules and audit concerns predate this site.",
+      "work": "We compared the applicable limits with several transaction checks.",
+      "limit": "A guide to the checks; not a separate discovery.",
+      "title": "Why do DC's spending caps exist, and does passing them matter?"
+    },
+    {
+      "id": "dc-card-charges",
+      "page": "dc-card-charges.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "The agency had published an explanation for the divided electrical payment.",
+      "work": "We matched that explanation to card records and separated a different later job.",
+      "limit": "The match weakens the original concern. The signed approval and invoice remain missing.",
+      "title": "Why one electrical job produced four card charges"
+    },
+    {
+      "id": "dc-card-limits",
+      "page": "dc-card-limits.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "Purchase splitting is an established audit concern.",
+      "work": "We counted same-day seller groups and examined how amounts changed around the reported limit change.",
+      "limit": "School, cardholder and item-level records are missing.",
+      "title": "Did schools split purchases across card charges?"
+    },
+    {
+      "id": "dc-card-outliers",
+      "page": "dc-card-outliers.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "Large and repeated charges are standard audit screens.",
+      "work": "We identified specific merchant/date groups and checked related order records.",
+      "limit": "No duplicate payment or unauthorized purchase has been established.",
+      "title": "Which DC card charges stand out for reasons other than the limit?"
+    },
+    {
+      "id": "dc-case-studies",
+      "page": "dc-case-studies.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "The transactions and oversight answers were public.",
+      "work": "We connected suspicious-looking groups to common titles, agency explanations and purchasing records.",
+      "limit": "Several patterns have ordinary explanations; other groups still need invoices.",
+      "title": "What do public records say about the patterns the checks flag?"
+    },
+    {
+      "id": "dc-contracts",
+      "page": "dc-contracts.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "OAG had already identified missing contract reviews.",
+      "work": "We matched payment timing to the later approval request and compared introduced and enrolled legislation.",
+      "limit": "The approval failure was already reported; the payment chronology and document comparison are our follow-up.",
+      "title": "$2.84m was paid before officials sought retroactive approval"
+    },
+    {
+      "id": "dc-detectors",
+      "page": "dc-detectors.html",
+      "category": "spending",
+      "kind": "tool",
+      "known": "The screening methods come from audit practice and research.",
+      "work": "We implemented them against DC records and retained inspectable flags.",
+      "limit": "Flags locate work to investigate; they are not established cases.",
+      "title": "Card purchases and orders worth checking"
+    },
+    {
+      "id": "dc-employee-vendor",
+      "page": "dc-employee-vendor.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "BEGA established the employee's conflict of interest.",
+      "work": "We reconciled payments and the later order reduction.",
+      "limit": "The conflict was not discovered here; payment reconciliation adds context.",
+      "title": "A parks employee approved his own company’s work"
+    },
+    {
+      "id": "dc-fraud-methods",
+      "page": "dc-fraud-methods.html",
+      "category": "spending",
+      "kind": "tool",
+      "known": "The methods and historical cases were previously published.",
+      "work": "We tested which methods the available DC files can support.",
+      "limit": "A working method reference, not a new misconduct finding.",
+      "title": "How do auditors look for fraud in spending records?"
+    },
+    {
+      "id": "dc-library",
+      "page": "dc-library.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The suspension, approval and later termination were separately public.",
+      "work": "We joined their dates and reconciled the later expenditure report with vouchers.",
+      "limit": "The renewal timing is worth checking; a signed option and any written exception remain missing.",
+      "title": "A suspended vendor’s library contract was renewed"
+    },
+    {
+      "id": "dc-oah",
+      "page": "dc-oah.html",
+      "category": "spending",
+      "kind": "known-case",
+      "known": "BEGA and the courts had already examined the relationship and removal.",
+      "work": "We compared the settlements with the later court decision.",
+      "limit": "Primarily an explanation of an established case; no new conflict was found.",
+      "title": "Officials had undisclosed ties to a moving contractor"
+    },
+    {
+      "id": "dc-overlapping-jobs",
+      "page": "dc-overlapping-jobs.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "BEGA had already imposed the ethics penalty.",
+      "work": "We located a later collection proceeding and reconciled vendor expenditures.",
+      "limit": "The current collection outcome remains unverified.",
+      "title": "Was the $165,000 ethics fine collected?"
+    },
+    {
+      "id": "dc-school-contracts",
+      "page": "dc-school-contracts.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "The earlier insurance-cost concern came from an audit.",
+      "work": "We read later signed school contracts and compared their insurance clauses and a cost proposal.",
+      "limit": "The wording changed; actual insurance approvals and paid costs remain unverified.",
+      "title": "Did later school contracts fix the insurance problem?"
+    },
+    {
+      "id": "dc-school-laptops",
+      "page": "dc-school-laptops.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The Council packet already recorded one bidder and the procurement timeline.",
+      "work": "We reconstructed item prices and quantities, checked payments, and searched for delivery evidence.",
+      "limit": "Matching totals do not establish delivery; invoices and receiving reports are still missing.",
+      "title": "One bidder for $13.5m of school laptops"
+    },
+    {
+      "id": "dc-snow",
+      "page": "dc-snow.html",
+      "category": "spending",
+      "kind": "known-case",
+      "known": "The Auditor and OIG had already documented the procurement failures.",
+      "work": "We compared the findings, agency response and later recommendation status.",
+      "limit": "A previously investigated case; no new improper award was established.",
+      "title": "The city skipped competing quotes after an earlier warning"
+    },
+    {
+      "id": "dc-stay",
+      "page": "dc-stay.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "The audit had already identified mistaken rental-assistance payments.",
+      "work": "We traced the finding through later audit schedules and separated accounting correction from repayment.",
+      "limit": "No refund reconciliation was located in the reviewed reports.",
+      "title": "Were $315,572 in mistaken rent payments refunded?"
+    },
+    {
+      "id": "dc-streetcar",
+      "page": "dc-streetcar.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "OIG had already identified the questioned payments.",
+      "work": "We traced individual repayment recommendations through later status tables.",
+      "limit": "Closing a recommendation did not establish that money had been recovered.",
+      "title": "Did DC recover the streetcar payments the Inspector General challenged?"
+    },
+    {
+      "id": "dc-veic",
+      "page": "dc-veic.html",
+      "category": "spending",
+      "kind": "follow-up",
+      "known": "The utility's statutory role and contract were public.",
+      "work": "We connected supplier concentration to that role and separated annual ceilings from payments.",
+      "limit": "The concentration has an institutional explanation; it is not a new suspicious award.",
+      "title": "Why does one company hold most of Energy and Environment's purchase orders?"
+    },
+    {
+      "id": "dc-vendor-profiles",
+      "page": "dc-vendor-profiles.html",
+      "category": "spending",
+      "kind": "tool",
+      "known": "Company, order and contract records were public.",
+      "work": "We joined vendor histories to the orders and contract references used elsewhere on the site.",
+      "limit": "A research index; the profiles alone establish no improper conduct.",
+      "title": "What did DC buy from these vendors, and who are they?"
+    },
+    {
+      "id": "dc-vendors",
+      "page": "dc-vendors.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "The different spending datasets were already public.",
+      "work": "We compared their vendor totals while keeping commitments, card charges and cleared payments separate.",
+      "limit": "A cross-dataset accounting comparison, not a new misconduct case.",
+      "title": "How much did DC spend with four vendors from these checks?"
+    },
+    {
+      "id": "dc-year-end",
+      "page": "dc-year-end.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "Year-end purchasing risks had already been discussed by OIG.",
+      "work": "We separated first orders from revisions and compared their timing and payments.",
+      "limit": "Much of the apparent dollar surge reflects revisions; no new waste was established.",
+      "title": "Which DC agencies place the most purchase orders in the last two weeks of the fiscal year?"
+    },
+    {
+      "id": "dc",
+      "page": "dc.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The underlying orders and vouchers were public.",
+      "work": "We linked school orders through a common request and resolved an apparent overpayment into two vouchers.",
+      "limit": "The apparent overpayment was explained; the shared-request group still needs purchase scopes.",
+      "title": "Why were ten school orders each just under $10,000?"
+    },
+    {
+      "id": "federal",
+      "page": "federal.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The award records and manufacturer service restrictions were public.",
+      "work": "We measured repeat awards and compared actual procurement notices and service requirements.",
+      "limit": "Different equipment prevents a direct price comparison; no favoritism finding.",
+      "title": "55 lab-service orders went to one supplier without competition"
+    },
+    {
+      "id": "gaia-dr4",
+      "page": "gaia-dr4.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The candidate stars and Gaia products were already known.",
+      "work": "We queried the new release for companions and brightness changes relevant to the existing investigations.",
+      "limit": "Four brightness summaries matched. The companion search remains incomplete, and one position search disagreed with the original record.",
+      "title": "Does Gaia DR4 show a hidden companion to three Kepler candidates, or an outburst of V630 Cas?"
+    },
+    {
+      "id": "ideas",
+      "page": "ideas.html",
+      "category": "all",
+      "kind": "tool",
+      "known": "These are proposed or paused investigations.",
+      "work": "We record the unresolved questions and evidence requirements.",
+      "limit": "Backlog, not a result.",
+      "title": "Research backlog"
+    },
+    {
+      "id": "kepler-two-more",
+      "page": "kepler-two-more.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Both objects were already NASA planet candidates.",
+      "work": "We remeasured their light curves and transit-source positions, then tested single-event dependence.",
+      "limit": "Repeated dimming is measurable; neither object was discovered or confirmed here.",
+      "title": "Does the dimming of K02770.01 and K03508.01 come from the star Kepler was watching?"
+    },
+    {
+      "id": "kepler",
+      "page": "kepler.html",
+      "category": "science",
+      "kind": "unresolved",
+      "known": "K07833.01 was already a NASA candidate.",
+      "work": "We compared aperture and image-model extractions and tested source position and secondary features.",
+      "limit": "No new planet or decisive explanation has been established.",
+      "title": "K07833.01"
+    },
+    {
+      "id": "md-board-line",
+      "page": "md-board-line.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "The approval threshold and annual vendor-payment file were public.",
+      "work": "We tested the distribution and identified its mismatch with the project-level question.",
+      "limit": "Annual payment totals cannot establish or rule out divided purchases.",
+      "title": "Can Maryland payment records reveal purchases split to avoid review?"
+    },
+    {
+      "id": "ppp",
+      "page": "ppp.html",
+      "category": "spending",
+      "kind": "paused",
+      "known": "Duplicate PPP loans have been widely investigated.",
+      "work": "We matched names and addresses in the public loan release.",
+      "limit": "Borrower identity remains unresolved; this weak example is paused.",
+      "title": "Did some businesses get the same pandemic loan twice?"
+    },
+    {
+      "id": "river-oxygen",
+      "page": "river-oxygen.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Daily oxygen cycles at this river had already been studied.",
+      "work": "We measured how often a noon window missed qualified low days and grouped those days into calendar runs.",
+      "limit": "A site-specific monitoring result; the sensor's representativeness remains uncertain.",
+      "title": "Noon checks missed low river oxygen"
+    },
+    {
+      "id": "river-tunnels",
+      "page": "river-tunnels.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The tunnels and their overflow-reduction aims were public.",
+      "work": "We compared oxygen measurements before and after opening dates, with weather and river controls.",
+      "limit": "The design does not isolate the tunnels' causal effect.",
+      "title": "Did low-oxygen days in the Anacostia River fall after DC Water’s sewer tunnels opened?"
+    },
+    {
+      "id": "roman-kepler",
+      "page": "roman-kepler.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The Kepler candidate and Roman commissioning images were already available.",
+      "work": "We measured companion-detection limits by inserting artificial stars into those images.",
+      "limit": "A new constraint for this investigation, not a new planet or companion.",
+      "title": "Does a Roman telescope image show a second star next to K07833.01?"
+    },
+    {
+      "id": "shredded",
+      "page": "shredded.html",
+      "category": "documents",
+      "kind": "unresolved",
+      "known": "The museum fragments and reconstruction benchmarks were already public.",
+      "work": "We tested proposed joins against texture, ink and unrelated-fragment controls, and evaluated selective matching.",
+      "limit": "No ancient join or text recovery was confirmed.",
+      "title": "Rejoining ancient papyrus fragments"
+    },
+    {
+      "id": "stellar",
+      "page": "stellar.html",
+      "category": "science",
+      "kind": "unresolved",
+      "known": "V630's previously recorded eruptions were known.",
+      "work": "We found a possible additional brightening in archival plates and tested whether it belongs to V630.",
+      "limit": "The source-location accuracy test failed; an additional eruption remains unconfirmed.",
+      "title": "Did V630 Cassiopeiae erupt in 1982?"
+    },
+    {
+      "id": "va-purchase-limits",
+      "page": "va-purchase-limits.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The quote thresholds and procurement data were public.",
+      "work": "We separated orders with contract references and tested amount patterns against other round values.",
+      "limit": "A screening result; the project scopes and purchasing routes remain unresolved.",
+      "title": "Were Virginia purchases split to stay below $10,000?"
+    },
+    {
+      "id": "vanished-stars",
+      "page": "vanished-stars.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Other researchers supplied the transient candidate lists.",
+      "work": "We remeasured their images and checked other archives, including whether comparison plates were deep enough.",
+      "limit": "No newly vanished star was discovered; comparison sensitivity limits the result.",
+      "title": "Do the vanished stars on 1950s Palomar plates show up on other plates?"
+    },
+    {
+      "id": "wa-sole-source",
+      "page": "wa-sole-source.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "Direct-buy limits and contract reports were public.",
+      "work": "We measured threshold concentrations against round-number comparisons and grouped related awards.",
+      "limit": "No divided project or improper award was established from these records.",
+      "title": "Were Washington contracts divided to avoid competition?"
+    },
+    {
+      "id": "dc-tide-floods",
+      "page": "dc-tide-floods.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "NOAA already reported rising high-tide flooding and sea level.",
+      "work": "We recomputed the counts and tested missing data, high river flow and a fixed sea-level reference.",
+      "limit": "Original sensitivity measurements of an established trend.",
+      "title": "Have high-tide flood days in Washington, DC multiplied?"
+    },
+    {
+      "id": "dc-review",
+      "page": "dc-review.html",
+      "category": "spending",
+      "kind": "tool",
+      "known": "The underlying audits and ethics decisions were public.",
+      "work": "We organized findings, counterevidence, follow-ups and searchable transaction checks.",
+      "limit": "An investigation interface; its contents require case-level interpretation.",
+      "title": "DC spending, 2022–2025"
+    },
+    {
+      "id": "dc-million-line",
+      "page": "dc-million-line.html",
+      "category": "spending",
+      "kind": "lead",
+      "known": "The monthly contract records and Council approval rule were public.",
+      "work": "We grouped recurring migrant-service contracts and compared their periods, amounts and Council records.",
+      "limit": "The division into monthly agreements remains unexplained; the public record does not establish avoided review.",
+      "title": "Did separate monthly migrant contracts avoid Council review?"
+    },
+    {
+      "id": "dc-hardware-orders",
+      "page": "dc-hardware-orders.html",
+      "category": "spending",
+      "kind": "lead",
+      "title": "Five hardware orders, five $100,000 vouchers",
+      "known": "The underlying order and payment records were public.",
+      "work": "We identified a new group of identically titled orders, matched their vouchers and checked the agreements and an earlier competitive award.",
+      "limit": "No prior account of this specific group surfaced in the recorded search. Invoices and the agreements authorizing these orders remain missing."
+    },
+    {
+      "id": "fjord-waves",
+      "page": "fjord-waves.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "A 2023 wave in Greenland shook earthquake sensors worldwide, other researchers have presented a live detector for one fjord, and US government scientists mapped 239 moving slopes in Alaska.",
+      "work": "We counted hits and false alarms after 16 landslides, tested size and timing formulas on cases set aside, and checked five years of satellite photos of the mapped slopes.",
+      "limit": "A replay flagged 5 of 6 landslide waves by 30 minutes. False alarms from 5 of 48 strong earthquakes (10.42%) exceeded the 10% limit. The replay used later data and cannot establish warning time.",
+      "title": "Can anyone be warned before a landslide makes a giant wave?"
+    },
+    {
+      "id": "fireballs-in-flight",
+      "page": "fireballs-in-flight.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "NASA already listed all three fireballs, and other researchers had shown that a weather satellite’s color pictures can catch a meteor and reveal motion.",
+      "work": "We found the pictures of these three fireballs and estimated their speeds across the satellite’s view.",
+      "limit": "We found no earlier report of these pictures; the search was limited, and no meteor scientist has reviewed the result.",
+      "title": "Did weather satellites photograph fireballs in flight?"
+    },
+    {
+      "id": "print-recovery",
+      "page": "print-recovery.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "The Met publishes scans of historical woodblock prints.",
+      "work": "We cut two groups of ten prints into strips and tested edge rejection and vertical alignment.",
+      "limit": "The search recovered 36 of 70 shifted joins without an accepted error. These are simulated cuts.",
+      "title": "Can a missing strip fool a paper reconstruction?"
+    },
+    {
+      "id": "robert-island",
+      "page": "robert-island.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "A WorldView-2 map and Sentinel-2 classifications cover part of Robert Island.",
+      "work": "We checked repeat coverage across three summers on a common grid.",
+      "limit": "None of 2,735 reference cells qualified. This cannot measure a vegetation trend.",
+      "title": "Did satellites repeatedly see the same ground on Robert Island?"
+    },
+    {
+      "id": "papyrus-photos",
+      "page": "papyrus-photos.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "Two Met papyrus photo filenames carry conflicting accession numbers.",
+      "work": "We compared photographs using separate regions for alignment and scoring.",
+      "limit": "The match favors Letter II. A failed control leaves paper identification unresolved.",
+      "title": "Which Heqanakht letter does this photograph show?"
+    },
+    {
+      "id": "dc-voucher-pairs",
+      "page": "dc-voucher-pairs.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "DC publishes voucher and purchase order records.",
+      "work": "We compared pairs of equal voucher amounts and checked response IDs and order dates.",
+      "limit": "Four of 14 full-value pairs passing both checks reused a voucher. Payment clearance remains unknown.",
+      "title": "Why do two DC payment rows show the full order amount?"
+    },
+    {
+      "id": "piranesi",
+      "page": "piranesi.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "The Met publishes intact etchings from Piranesi’s Imaginary Prisons.",
+      "work": "We compared 12,640 possible edge pairs after removing strips from eight prints.",
+      "limit": "On uneven strips the rule kept four of 56 true joins and no false joins.",
+      "title": "Can a computer rejoin strips from Piranesi’s prison prints?"
+    },
+    {
+      "id": "island-dates",
+      "page": "island-dates.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "A published map identifies ground with a high vegetation index on Robert Island.",
+      "work": "We tested repeat satellite coverage at 2,735 locations and removed each date in turn.",
+      "limit": "Omitting February 2 left 61 of 510 repeat locations in the expanded Landsat test. Plant cover remains unknown.",
+      "title": "How much of Robert Island’s repeat coverage depends on one day?"
+    },
+    {
+      "id": "surfside",
+      "page": "surfside.html",
+      "category": "spending",
+      "kind": "measurement",
+      "known": "Surfside publishes overlapping August registers and a summary of voided checks.",
+      "work": "We matched eight reversals to earlier checks and compared monthly and cross-month results.",
+      "limit": "Two of 27 groups fell to one check each. The records cannot establish duplicate obligations or bank clearance.",
+      "title": "How many apparent repeat payments in Surfside disappear after reversals?"
+    },
+    {
+      "id": "cape-bird",
+      "page": "cape-bird.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The 1956 US gazetteer puts Mount Bird about seven nautical miles south of Cape Bird.",
+      "work": "We measured 17 nautical miles between its printed coordinates and compared both editions with a later map.",
+      "limit": "The Franklin Island prediction and Cape Bird control both failed. The cause of the coordinate discrepancy remains unknown.",
+      "title": "How far was Cape Bird from Mount Bird in the 1956 gazetteer?"
+    },
+    {
+      "id": "rain-ledger",
+      "page": "rain-ledger.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The Met Office publishes dated monthly rain observations for Oxford and Ross-on-Wye.",
+      "work": "In a simulation, five of seven full years earned a correct date and the other two earned no date.",
+      "limit": "Six months failed the test. No lost manuscript was recovered.",
+      "title": "Can rain in another town date an Oxford weather ledger?",
+      "credit": "Met Office · Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "id": "solar-regions",
+      "page": "solar-regions.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The US Air Force and NOAA publish daily group numbers and solar coordinates.",
+      "work": "We recovered 69 of 70 hidden links and found one five-degree discrepancy among 151 eligible rows.",
+      "limit": "The links reuse 24 region numbers. The weekly table repeats the disputed row and leaves the cause open.",
+      "title": "Why does one sunspot group put the Sun’s central meridian five degrees away?"
+    },
+    {
+      "id": "lunar-impacts",
+      "page": "lunar-impacts.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "NASA lists nine deliberate Apollo impacts.",
+      "work": "Four station paths point to the Apollo 17 crater. The printed handbook resolves a 338 km discrepancy in indexed text.",
+      "limit": "The paths may share a calculation. They link known records without independently locating a new crater.",
+      "title": "Which Apollo rocket hit the Moon on December 10, 1972?"
+    },
+    {
+      "id": "iceberg-b16",
+      "page": "iceberg-b16.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Brigham Young University lists Antarctic tracks with and without a leading zero.",
+      "work": "We compared six pairs. Only B016 and B16 stayed over 100 km apart in both months.",
+      "limit": "Both files repeat fixed positions. We cannot tell which iceberg each track represents.",
+      "title": "Do B016 and B16 track the same Antarctic iceberg?"
+    },
+    {
+      "id": "antarctic-clock",
+      "page": "antarctic-clock.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The Sun changes height throughout an Antarctic summer day.",
+      "work": "Daily temperature timing placed all eleven stations within 30° of their recorded longitude in two summers.",
+      "limit": "The allowance spans two hours either side of the target. Winter performance varied and nearby stations can be confused.",
+      "title": "Can a thermometer give away its longitude under the midnight sun?"
+    },
+    {
+      "id": "ozone-seam",
+      "page": "ozone-seam.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "NASA documents a time difference across the edges of daily ozone maps.",
+      "work": "We found the boundary among 288 cuts and used its edges to put two other sets of eight maps in order.",
+      "limit": "We simulated lost dates on consecutive maps. The edges alone cannot give an absolute date.",
+      "title": "Can the edges of eight Antarctic ozone maps put them back in order?"
+    },
+    {
+      "id": "ice-barometers",
+      "page": "ice-barometers.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Five Antarctic weather station records share a catalog point.",
+      "work": "Each station’s January 2022 file header gives coordinates within 13.5 km of its January 2021 and 2023 header coordinates, yet 683 to 982 km from the catalog point.",
+      "limit": "The gaps compare records and cannot establish instrument movement. Pressure changes failed to distinguish the predicted regions. The cause of the shared value remains open.",
+      "title": "Do five Antarctic weather station files agree with their shared catalog point?"
+    },
+    {
+      "id": "tonga-arcs",
+      "page": "tonga-arcs.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Researchers had already tracked the Hunga pressure wave across Antarctica and at coastal stations.",
+      "work": "All three timing rules ranked January 15 first among 24 eligible dates. Only travel-time alignment cleared the 0.30 hPa threshold. We checked 15 Antarctic and three U.S. coastal records.",
+      "limit": "The long route lacked coverage. Replaying one known eruption cannot establish a false alarm rate.",
+      "title": "Can Antarctic barometers pick out the day Hunga erupted?"
+    },
+    {
+      "id": "folio-joins",
+      "page": "folio-joins.html",
+      "category": "documents",
+      "kind": "measurement",
+      "known": "Printers used catchwords to preview the next page.",
+      "work": "Across six First Folio plays, we recovered 56 of 134 joins with no errors. Hiding each true successor in turn produced two false joins.",
+      "limit": "We simulated missing pages in a transcription. The rule failed our recovery and accuracy requirements.",
+      "title": "Can a missing page join Hamlet to The Tempest?"
+    },
+    {
+      "id": "superior-tide",
+      "page": "superior-tide.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Lake Superior has a small lunar tide that weather can hide.",
+      "work": "A 2018 model reduced squared error in the hourly difference between the lake ends by 11.08% in 2023. Restarting the clock raised it by 23.66%.",
+      "limit": "Both comparisons use measured daily averages. Four other years agreed with the predicted direction of a slower change but cannot establish a cycle.",
+      "title": "Can Lake Superior keep lunar time for five years?"
+    },
+    {
+      "id": "jupiter-strips",
+      "page": "jupiter-strips.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Galileo recorded points of light on either side of Jupiter.",
+      "work": "With gaps preserved, the east and west counts recovered both starting dates among 91 possibilities each.",
+      "limit": "We simulated lost dates. Counting a fourth point that Galileo doubted turned February’s win into a tie.",
+      "title": "Can Jupiter’s moons date a torn page of Galileo’s log?"
+    },
+    {
+      "id": "maud-rise",
+      "page": "maud-rise.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "An opening formed in the Weddell Sea ice near Maud Rise in 2017.",
+      "work": "At a 50% ice cover cutoff, the patch shrank from 116 to 92 grid cells between October 1 and November 1.",
+      "limit": "Moving both dates three days earlier or later reversed the comparison. These snapshots cannot establish a seasonal trend.",
+      "title": "Did the opening in Antarctica’s Weddell Sea shrink in a month?"
+    },
+    {
+      "id": "canyon-pulses",
+      "page": "canyon-pulses.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Changes in flow travel downstream from Glen Canyon Dam.",
+      "work": "Assuming one pulse speed put the gauge at river mile 87 near mile 95 or 96 in four eligible windows.",
+      "limit": "Two more windows lacked enough comparable readings, leaving both planned tests inconclusive.",
+      "title": "Can a river pulse locate a gauge in the Grand Canyon?"
+    },
+    {
+      "id": "fault-width",
+      "page": "fault-width.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "Parts of the San Andreas Fault creep at the surface while others stay locked.",
+      "work": "On withheld ground speeds, a narrow curve cut error by 56% in the creeping section and a broad curve cut it by 71% at Carrizo, each compared with the other curve.",
+      "limit": "Two selected sections cannot establish locking depth or predict earthquakes.",
+      "title": "How sharply does ground motion change across the San Andreas Fault?"
+    }
+  ]
+}

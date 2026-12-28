@@ -1,0 +1,281 @@
+{
+  "updated_utc": "2026-12-19T01:10:03.134003+00:00",
+  "case_status": "New check of later purchases; unresolved competition lead, not a new official finding or fraud determination.",
+  "selection_reason": "Earlier Inspector General findings named 2022 laptop contracts missing Council approval as of June 2024. We tested later contracts for recurrence and reconciled quantities, prices, competition and payment records.",
+  "prior_investigation": "The 2022 contract-approval problem was previously investigated by the DC Office of the Inspector General. It does not establish that this separate 2025 contract had the same problem.",
+  "vendor": {
+    "name": "MVS, Inc.",
+    "role": "Technology supplier selling laptops, warranties and configuration services to DC Public Schools. MVS is the vendor name in the source contracts; no unsupported expansion of its name is supplied."
+  },
+  "contract": {
+    "number": "GAGA-2025-C-0142",
+    "po": "PO726151",
+    "amount_usd": "13478554.40",
+    "laptops": 14576,
+    "model": "Lenovo 13W Gen 3, Core 3 / 8GB / 256GB, part83MAS00H00",
+    "hardware_unit_usd": "720.00",
+    "four_year_warranty_unit_usd": "120.00",
+    "post_warranty_break_fix_unit_usd": "24.90",
+    "factory_deployment_unit_usd": "59.50",
+    "bundle_unit_usd": "924.40",
+    "asset_tags_total_usd": "4500.00",
+    "source_pdf_pages": [
+      1,
+      3,
+      5
+    ]
+  },
+  "notice": {
+    "newspaper_advertisement_date": "2025-03-16",
+    "newspaper_date_source": "Council introduction PDF p2; newspaper issue itself not independently acquired.",
+    "website_issue_date": "2025-03-17",
+    "deadline": "2025-03-24",
+    "elapsed_days_from_reported_newspaper_advertisement": 8,
+    "elapsed_days_from_issue": 7,
+    "amendment_date": "2025-03-20",
+    "amendment_extended_deadline": false,
+    "amendment_verification": "Original page1 checkbox visually checked: is not extended. Pages1\u20134 change specifications, price table and delivery terms.",
+    "bids_received": 1,
+    "bid_count_source": "Council introduction PDF pp2\u20133",
+    "rule_url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.02",
+    "rule_scope": "Section(e)(1) sets14days public notice for invitations for bids, with a written determination allowing reduction to no less than3days. A short window alone is not a violation.",
+    "shortened_notice_authorization_located": false,
+    "search_scope": "Executed36-pagecontract,44-pageinvitation,4-pageamendment,80-pageCouncilintroduction,officialsolicitationandawardpages,andtargetedwebsearch. Two additional Councilattachments returnedHTTP406 and were not reviewed.",
+    "next_record": "Written shortened-notice determination for GAGA-2025-I-0142 and any evidence of an earlier public notice."
+  },
+  "approval": {
+    "council_deemed_approved": "2025-05-29",
+    "government_signed": "2025-06-02",
+    "purchase_order_date": "2025-06-03",
+    "conclusion": "The acquired record does not reproduce the earlier missing-Council-approval finding. All eleven matched vouchers have later payment dates.",
+    "council_record": "https://lims.dccouncil.gov/Legislation/CA26-0186"
+  },
+  "payments": [
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO86571",
+      "amount_usd": "642458.00",
+      "payment_date": "2025-08-19",
+      "laptop_bundle_equivalent_units": 695
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO85713",
+      "amount_usd": "734898.00",
+      "payment_date": "2025-08-22",
+      "laptop_bundle_equivalent_units": 795
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO86243",
+      "amount_usd": "656324.00",
+      "payment_date": "2025-08-22",
+      "laptop_bundle_equivalent_units": 710
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO87174",
+      "amount_usd": "4500.00",
+      "payment_date": "2025-08-22",
+      "laptop_bundle_equivalent_units": null
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO87184",
+      "amount_usd": "651702.00",
+      "payment_date": "2025-08-22",
+      "laptop_bundle_equivalent_units": 705
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO88853",
+      "amount_usd": "3424902.00",
+      "payment_date": "2025-09-03",
+      "laptop_bundle_equivalent_units": 3705
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO88848",
+      "amount_usd": "2153852.00",
+      "payment_date": "2025-09-09",
+      "laptop_bundle_equivalent_units": 2330
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO93376",
+      "amount_usd": "5197901.20",
+      "payment_date": "2025-09-22",
+      "laptop_bundle_equivalent_units": 5623
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO94780",
+      "amount_usd": "1848.80",
+      "payment_date": "2025-09-22",
+      "laptop_bundle_equivalent_units": 2
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOO94783",
+      "amount_usd": "1848.80",
+      "payment_date": "2025-09-22",
+      "laptop_bundle_equivalent_units": 2
+    },
+    {
+      "agencyName": "District of Columbia Public Schools (DCPS)",
+      "contractNumber": "GAGA-2025-C-0142",
+      "vendorName": "MVS INC",
+      "poNumber": "PO726151",
+      "voucherNumber": "VOP06366",
+      "amount_usd": "8319.60",
+      "payment_date": "2025-10-23",
+      "laptop_bundle_equivalent_units": 9
+    }
+  ],
+  "payment_total_usd": "13478554.40",
+  "payment_limits": "Amounts reconcile arithmetically to the signed quantities and prices. Payment headers do not prove physical receipt, invoice quantities, deployment completion, warranty activation or asset-tag installation. Equal1848.80vouchers are not alleged duplicates.",
+  "comparison": {
+    "contract": "GAGA-2025-T-0233",
+    "school": "Dunbar High School",
+    "same_model_bundle_unit_usd": "864.90",
+    "bulk_hardware_plus_same_warranty_and_breakfix_usd": "864.90",
+    "dunbar_installation_unit_usd": "57.50",
+    "bulk_factory_deployment_unit_usd": "59.50",
+    "conclusion": "The apparent hardware price difference disappears when warranty and repair coverage are included. Deployment wording differs, so no identical-service-price claim is made.",
+    "source_pdf_pages": [
+      8,
+      9,
+      11
+    ]
+  },
+  "historical_notice_comparison": {
+    "solicitation": "GAGA-2023-Q-0250",
+    "signed_shortened_notice_date": "2023-06-06",
+    "purpose": "Start delivery in time for school opening and allow Council approval beforeJuly15.",
+    "source": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/DF%20Shortened%20Notice._signed.pdf",
+    "scope": "A distinct earlier task-order solicitation has an explicit written notice exception. It cannot authorize the2025invitation."
+  },
+  "emergency_2024": {
+    "contract": "GAGA-2024-E-0478",
+    "amount_usd": "844425.00",
+    "quantity": 450,
+    "goods": "Dell staff laptops plus installation",
+    "signed": "2024-09-09",
+    "published": "2024-09-12",
+    "end_date": "2024-09-30",
+    "purchase_order": "PO713215",
+    "reported_reason": "Funding-system task/subtask issue resolved three weeks before fiscal year end; manufacturer needed two weeks. Agency chose the vendor it said won the earlier competition.",
+    "earlier_solicitation_located": "GAGA-2024-Q-0203,issuedApril30,dueMay6;requestforquotesunderDCSupplySchedule.",
+    "limits": "The original earlier signed task order, bid comparison and receipt dates have not been verified. October29payment is not proof of delivery after the contract end. Emergency duration/publication alone do not show a violation."
+  },
+  "purchase_order_rows": [
+    {
+      "PONUMBER": "PO726151",
+      "CONTRACTNUMBER": "GAGA-2025-C-0142",
+      "ORDEREDDATE": "1748976636000",
+      "POTOTAL": "13478554.4",
+      "POTITLE": "ODT_FY25_Local_Devices_ConnectedToSchools",
+      "SUPPLIER": "MVS INC",
+      "REQUISTIONNUMBER": "RK299723"
+    }
+  ],
+  "sources": [
+    {
+      "file": "data/raw/new/history/school-laptops/2025-invitation.pdf",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0142_Staff%20and%20Student%20Devices%20.pdf",
+      "sha256": "33c4cdc235b88110fdb971e0a7a1339f0082119b135cc03dd063f8d86dbbab87"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/2025-amendment.pdf",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-I-0142_%20Amendment%20No.01_0.pdf",
+      "sha256": "37a7ffb0d2bd309319a52b84c9b606aa7adb671fd8d3a03efc062898e1ed3e59"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/2025-student-staff.pdf",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0142%20MVS.pdf",
+      "sha256": "32f533bf9cd7eeade98994ba5532b1352ca175e22fed25d0bfbcc1380028bbad"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/2025-dunbar.pdf",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-T-0233_Task%20Order_Dunbar%20HS_MVS_Fully%20Executed.pdf",
+      "sha256": "0daf9bc9669dd31e01c63cd0af2592ae07074b9d7858eacb85a8e162bc3a9956"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/2024-emergency-justification.pdf",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/DF_Emergency%20contract_0.pdf",
+      "sha256": "4fbe79e013938e2267c7ad8f2e9b15887c9c512e18e7051b2e2c3bd4985c39ef"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/2024-emergency.pdf",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2024-E-0478_MVS_Contract.pdf",
+      "sha256": "95aefb33bccb5bab529de2cb6ea16c4b603b1e1de4e413939203447ef5fb8e16"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/CA26-0186.json",
+      "url": "https://lims.dccouncil.gov/api/Search/GetLegislationDetails/CA26-0186",
+      "sha256": "ac8ad755f9935349899c81a035726fdd643a960c18d41ac0c3e304164098e1d9"
+    },
+    {
+      "file": "data/raw/new/history/school-laptops/CA26-0186-introduction.pdf",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/57746/Introduction/CA26-0186-Introduction.pdf",
+      "sha256": "239a564432cca2fec7251f82b94847ec7418c454bb37b3e1a94ae70b12d95d28"
+    },
+    {
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/DF%20Shortened%20Notice._signed.pdf",
+      "file": "data/raw/new/history/dcps-solicitations/f8193acc53fc0fed.pdf",
+      "bytes": 329203,
+      "sha256": "62785a753918bfd6a16244bfaf83bca0cbbc863613320a8f7a7af68bb54d5e66",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2024-Q-0203_RFTOP.pdf",
+      "file": "data/raw/new/history/dcps-solicitations/a2581caf587f5b00.pdf",
+      "bytes": 214770,
+      "sha256": "507b2e87c0e0fe15abe74da7aa5cd2c30f1bde0bcec8f1868f379582c7763567",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/DF_%20for%20Cancellation%20%20of%20Solicitation_%206-5-23.pdf",
+      "file": "data/raw/new/history/dcps-solicitations/afc648c290b5e384.pdf",
+      "bytes": 298730,
+      "sha256": "31d2903755f2f9fa26b07690e88392ecdd5d6a262117890c18bd61948c215283",
+      "status": "downloaded"
+    }
+  ],
+  "data_sources": [
+    "https://contracts.ocp.dc.gov/api/payments/search",
+    "https://opendata.dc.gov/datasets/purchase-orders"
+  ],
+  "payment_snapshot_sha256": "95a44c17bfe3f119cedc98a583af992fde9fbbce5fe7f0f360db1303c4a62090",
+  "reproduce": "python3 scripts/dc_school_laptop_followup.py"
+}

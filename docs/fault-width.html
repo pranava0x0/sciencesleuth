@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How sharply does ground motion change across the San Andreas Fault? — Science Sleuth</title>
+<meta name="description" content="A narrow bend best predicted ground speeds across the creeping section. A broader bend won at Carrizo. Explore the withheld GPS measurements.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="fault-width.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case fault">
+<p class="category">Environment · California geology</p>
+<h2>How sharply does ground motion change across the San Andreas Fault?</h2>
+<p>On one stretch, the two sides slowly slide past each other at the surface. Near the Carrizo Plain, the fault is largely locked. Could satellite positioning measurements tell them apart? <strong>A sharp bend in ground speed predicted the creeping section better. A gradual bend won at Carrizo.</strong></p>
+
+<figure id="profiles" hidden>
+<div class="controls">
+<label for="stretch">Hide a stretch, then predict its speed</label>
+<select id="stretch">
+<option value="0">1 · Northwest end</option>
+<option value="1">2 · Northwest middle</option>
+<option value="2">3 · Southeast middle</option>
+<option value="3">4 · Southeast end</option>
+<option value="4">Central strip · exploratory</option>
+</select>
+<button type="button" id="reveal" aria-controls="creeping carrizo" data-show="true">Hide test points</button>
+</div>
+<div class="key"><span class="sharp">Narrow</span><span class="wide">Broad</span><span class="train">Fit points</span><span class="test">Test points</span></div>
+<div class="plots">
+<section id="creeping"><h3>Creeping section</h3><div class="drawing"></div><p></p></section>
+<section id="carrizo"><h3>Carrizo Plain</h3><div class="drawing"></div><p></p></section>
+</div>
+<figcaption id="explain"></figcaption>
+<div class="audible" role="status" aria-atomic="true"></div>
+</figure>
+
+<h3 data-short-title="Scores">Which curve missed by less?</h3>
+<p>Imagine walking across the fault from southwest to northeast. The ground moves northwest more slowly as you cross. Our two curves put the middle half of that speed change within either <strong>2 km</strong> or <strong>30 km</strong>. We chose those shapes before looking at the speeds.</p>
+<div class="scores">
+<div><strong>Creeping section</strong><b>56% less error</b>With the narrow curve, the average miss fell from 5.60 to 2.46 millimeters per year across 29 grid cells.</div>
+<div><strong>Carrizo Plain</strong><b>71% less error</b>With the broad curve, the average miss fell from 2.92 to 0.85 millimeters per year across 47 grid cells.</div>
+</div>
+<p>Each winner also beat a straight line in all four stretches. The <a href="https://www.usgs.gov/publications/detection-a-locked-zone-depth-parkfield-california-segment-san-andreas-fault">contrast between the sections</a> was known. Our test asks how well two simple shapes predict measurements we left out. It cannot tell us how deep the fault locks or when it might slip.</p>
+
+<h3 data-short-title="Missing strip">What if the closest measurements disappear?</h3>
+<p>After seeing the result, we hid every point within 10 km of each reference line. That left just 15 cells to fit the creeping section and 22 at Carrizo. Both curves had to bridge a 20 km gap.</p>
+<p>The same shapes won again. On the 14 hidden cells in the creeping section, the narrow curve missed by 3.41 millimeters per year against 8.93 for the broad one. At Carrizo the broad curve missed by 1.27 against 5.18 on 25 cells. A straight line came close there at 1.42. This second question reuses the same data.</p>
+
+<details><summary>Methods and limits of the comparison</summary>
+<p>We used the U.S. Geological Survey’s western U.S. Global Positioning System (GPS) velocities in a North American reference frame. We drew a straight line between two historic instruments that measured slip on each section. The lines are approximations. We included points up to 40 km either side, between the endpoints. We took medians within 4 km squares, giving each occupied square equal weight.</p>
+<p>For each section we held out one quarter of its length in turn. The remaining cells set the height and scale of each curve by least squares. The two bends follow an arctangent with a fixed scale of 1 or 15 km. We averaged absolute errors across cells, counting each once. Both expected winners had to beat the alternative by at least 20%, beat a straight line and slope downward in every fit. Straight-line errors averaged 7.55 and 1.52 millimeters per year respectively.</p>
+<p>Moving each bend 10 km either way increased the winning model’s error. When we measured motion perpendicular to each section, the broad curve won both times, by just 0.07 and 0.01 millimeters per year. Giving each original reading a vote or using 8 km squares kept the original winners.</p>
+<p>Nearby cells share ground motion. Other faults, a curved trace and uneven sampling could affect the scores. Neither fitted width measures the physical width of a fault. The experiment compares two selected sections with known behavior.</p>
+</details>
+<details><summary>Sources and replay files</summary>
+<p>Y. Zeng (2022), <a href="https://doi.org/10.5066/P9MXY6RC">2023 NSHM western United States GPS velocities</a>, U.S. Geological Survey data release. The 2023 label refers to a hazard model. The file combines survey and continuous measurements. The charts use our projections of the anonymous table.</p>
+<p><a href="https://pubs.usgs.gov/of/1989/0650/report.pdf#page=11">U.S. Geological Survey, Table 1</a> gives the creepmeter positions used for the two lines. We used the indexed table. The <a href="https://pubs.usgs.gov/of/2024/1011/ofr20241011.pdf#page=61">later instrument report</a> documents surface slip near the northern end and <a href="https://pubs.usgs.gov/of/2024/1011/ofr20241011.pdf#page=95">at Carrizo</a>.</p>
+<p><a href="data/fault-width.json">Chart data and scores</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/fault-width-plan.md">Local plan</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/fault-width.md">Controls and provenance</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fault_width.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script><script src="fault-width.js"></script>
+</body></html>

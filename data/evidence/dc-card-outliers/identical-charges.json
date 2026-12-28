@@ -1,0 +1,44 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side query responses read in a browser on 2026-12-19 and transcribed; the sandbox shell could not reach the host.",
+ "query": "2022-2025, TRANSACTION_AMOUNT >= 2000, grouped by AGENCY, VENDOR_NAME, TRANSACTION_DATE, TRANSACTION_AMOUNT, HAVING COUNT >= 3",
+ "largest": [
+  {
+   "agency": "Department of Public Works",
+   "vendor": "MASTERS",
+   "date": "2023-04-26",
+   "amount": 88300.0,
+   "count": 10
+  },
+  {
+   "agency": "Office of the Tenant Advocate",
+   "vendor": "HOTEL ARBORETUM",
+   "date": "2024-09-23",
+   "amount": 2646.0,
+   "count": 25
+  },
+  {
+   "agency": "Office of the Tenant Advocate",
+   "vendor": "HOTEL ARBORETUM",
+   "date": "2024-04-22",
+   "amount": 2646.0,
+   "count": 17
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-01",
+   "amount": 24960.0,
+   "count": 5
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "vendor": "IN *EDCONNECTIVE",
+   "date": "2023-08-14",
+   "amount": 2500.0,
+   "count": 8
+  }
+ ],
+ "pattern": "Most groups are hotel nights on the Office of the Tenant Advocate's cards (emergency housing), conference or training registrations at one fee per person, and card-dispute rebills. Two groups are far larger than the rest: ten $88,300 charges at Public Works and five $24,960 charges at the police department."
+}

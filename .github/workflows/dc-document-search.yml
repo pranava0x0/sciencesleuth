@@ -1,0 +1,32 @@
+name: Document-first DC search
+on:
+  push:
+    branches: [codex/one-menu-linked-purchases]
+    paths: [scripts/dc_document_search.py, .github/workflows/dc-document-search.yml]
+permissions:
+  contents: read
+jobs:
+  capture:
+    # Paused: the runner would discard the documents it reads. Run locally with
+    # private storage until a covered export exists.
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_THREAD_LIMIT: '1'
+    steps:
+      - name: Check out exact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          git init .
+          git remote add origin "https://github.com/${REPOSITORY}.git"
+          git fetch --depth=1 origin "$EVENT_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install native PDF reader
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr
+      - name: Inspect documents
+        run: python3 scripts/dc_document_search.py

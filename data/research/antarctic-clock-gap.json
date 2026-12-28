@@ -1,0 +1,365 @@
+{
+  "plan_sha256": "19c6a8f445b32ccb72db6316612acf0587987ea0efe07716df4a0375e9ca06fc",
+  "accessed_utc": "2026-12-27",
+  "format": "NOAA Global Hourly. Inclusive byte ranges, zero based. First and last complete parsed timestamps in tail. Counts in order Dec 15, 16, 17 at 00 UTC. Triples are exact rows, exact rows with nonmissing TMP, all rows within plus or minus 30 minutes. Null if not bracketed.",
+  "sites": {
+    "89002": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89002099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 1118650,
+        "sha256": "f996b2ea1d5f34ca5583e90a0732152ad3d2bdcfefc76fd7a806f8e24594ca69"
+      },
+      "tail": {
+        "first": 958650,
+        "last": 1118649,
+        "size": 1118650,
+        "sha256": "f9e339f28f0eff581dc32f7fe7f65df8de7b62c46a3643615d206842176927bf"
+      },
+      "first": "2022-11-11T15:00:00",
+      "last": "2022-12-31T21:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89022": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89022099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 2390553,
+        "sha256": "bdbd53ff77b7666da75beb48f57caf852b97bfb93a0a17081a07b598b232c917"
+      },
+      "tail": {
+        "first": 2230553,
+        "last": 2390552,
+        "size": 2390553,
+        "sha256": "481589fbc5b4dee7599281f39a1d51223215921fef70548bc7b1f110e2ef011e"
+      },
+      "first": "2022-12-06T09:00:00",
+      "last": "2022-12-31T23:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89034": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89034099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 1211631,
+        "sha256": "c8ffffa67a313e6c11615c8c46425dcdc05b6a0bc6541940bb56922bbb7404d9"
+      },
+      "tail": {
+        "first": 1051631,
+        "last": 1211630,
+        "size": 1211631,
+        "sha256": "54b1efc4a8332cf505560b5d82dc91b97fc279097d8de3be2e1a86d1dc4e4145"
+      },
+      "first": "2022-11-16T03:00:00",
+      "last": "2022-12-31T21:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89062": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89062099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 2794410,
+        "sha256": "a13c22249d2257b97247e88a3121263a56cd67e6bf44810f249c280a3857a63a"
+      },
+      "tail": {
+        "first": 2634410,
+        "last": 2794409,
+        "size": 2794410,
+        "sha256": "936d5beccf179fe65f0c47ec0dd64bca6b8d9cefd908dee05b67ba85e98d824b"
+      },
+      "first": "2022-12-11T13:00:00",
+      "last": "2022-12-31T23:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89512": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89512099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 635288,
+        "sha256": "d54db65d41f55477346717230a95cf21c97dc882387ee830889cb52643c6672c"
+      },
+      "tail": {
+        "first": 475288,
+        "last": 635287,
+        "size": 635288,
+        "sha256": "689b65ba2187b7a45e1b6abbddc30ddbfe8af58db4db30900aac5d66b7c91449"
+      },
+      "first": "2022-09-30T12:00:00",
+      "last": "2022-12-31T18:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89532": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89532099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 1177757,
+        "sha256": "7d2a3972834f995d65f152ac5fbd058d21eedd7005cbad8e6b99bfff613d5a10"
+      },
+      "tail": {
+        "first": 1017757,
+        "last": 1177756,
+        "size": 1177757,
+        "sha256": "32c8d2c1a33d96b6652b4b4a4ff2c37d6d7da07de4a27c01405c73677e109d6a"
+      },
+      "first": "2022-11-13T00:00:00",
+      "last": "2022-12-31T21:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89542": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89542099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 295042,
+        "sha256": "ed4b1deec7369c12da0e048e5a89169fd4adead70c67fe8be1a831ccb5d6f621"
+      },
+      "tail": {
+        "first": 135042,
+        "last": 295041,
+        "size": 295042,
+        "sha256": "05e7f7b25cd6f6f61da229000d08e3456559b2aedf7ba2ef9ffa165f995c9b4c"
+      },
+      "first": "2022-07-29T18:00:00",
+      "last": "2022-12-31T18:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89564": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89564099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 1024920,
+        "sha256": "4f9ce3ed7ee37ca760749b98ff93fefd20b971e3d2528a8e0862d6f356b20b96"
+      },
+      "tail": {
+        "first": 864920,
+        "last": 1024919,
+        "size": 1024920,
+        "sha256": "880d39c397b9a010d1f563bfedf27ecabbfe2bef5740c60804c2b6296db8c2d6"
+      },
+      "first": "2022-11-05T18:00:00",
+      "last": "2022-12-31T21:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89571": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89571099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 1152385,
+        "sha256": "99e92177c9d297fe67fa4e3023ee3d58cc4261a7aa27140536575d400defca50"
+      },
+      "tail": {
+        "first": 992385,
+        "last": 1152384,
+        "size": 1152385,
+        "sha256": "e196a741db341307f7035680c985d1670d3e2d256433ac30e2271d6bbf2f2e4d"
+      },
+      "first": "2022-11-12T06:00:00",
+      "last": "2022-12-31T21:00:00",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89606": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89606099999.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 596967,
+        "sha256": "0a26d3ea30dd53b13b6e60cdf7aec2b622da9d72ddc16dab2b68f0be693298dc"
+      },
+      "tail": {
+        "first": 436967,
+        "last": 596966,
+        "size": 596967,
+        "sha256": "2447f97217456222cf5b1d0204692f2801e1413659e4eebdc0c3a14cfafd9b8d"
+      },
+      "first": "2022-09-21T12:00:00",
+      "last": "2022-12-31T18:00:00",
+      "counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "89664": {
+      "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2022/89664087601.csv",
+      "header": {
+        "first": 0,
+        "last": 1200,
+        "size": 6344785,
+        "sha256": "0210c0381b765d7390a40f25518b98f9586838981a55a38142d5c0e7cc9023e0"
+      },
+      "tail": {
+        "first": 6184785,
+        "last": 6344784,
+        "size": 6344785,
+        "sha256": "39ad87a359aca845a3a83805df18ffe88c7d746f93d4d4c1f496f2c416bf38f8"
+      },
+      "first": "2022-12-22T21:00:00",
+      "last": "2022-12-31T23:55:00",
+      "counts": null
+    }
+  }
+}
