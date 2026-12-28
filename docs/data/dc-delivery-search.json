@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-21",
+  "purchase_order": "PO726151",
+  "vouchers": [
+    "VOO94780",
+    "VOO94783"
+  ],
+  "conclusion": "Both vouchers reference the same purchase order. Separate invoices or shipments are not established.",
+  "delivery_verified": false,
+  "invoices_obtained": false,
+  "receiving_records_obtained": false,
+  "archive_url": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50869458189/artifacts/17467995936",
+  "sources": [
+    {
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/GAGA-2025-C-0142%20MVS.pdf",
+      "sha256": "32f533bf9cd7eeade98994ba5532b1352ca175e22fed25d0bfbcc1380028bbad",
+      "pages": [
+        8,
+        11,
+        14
+      ],
+      "result": "Contract requires shipment reports, inspection and a contract administration file; it is not a receipt."
+    },
+    {
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/03/26.02.13-DCPS-Reponses-to-Preliminary-POH-Questions-1.pdf",
+      "sha256": "600bbe88a1484b48fb9bef8f8b2ceedb70f0f23a505d6fc92ff7f4b05f300aaa",
+      "pages": [
+        17,
+        108
+      ],
+      "result": "Agency describes a recurring device inventory. Exact PO, voucher and contract identifiers were not found in the extracted response."
+    },
+    {
+      "url": "https://dcps.dc.gov/page/gaga-2025-c-0142-mvs-inc-student-and-staff-devices",
+      "result": "Only the executed contract PDF was linked as an attachment in the captured page."
+    },
+    {
+      "url": "https://vendorportal.dc.gov/",
+      "result": "Public landing page contained no invoice/receiving attachment links. No authenticated supplier access attempted."
+    }
+  ],
+  "search_queries": [
+    "\"PO726151\" invoice receipt",
+    "\"VOO94780\" OR \"VOO94783\"",
+    "\"GAGA-2025-C-0142\" delivery laptops"
+  ],
+  "limitations": "Exact identifier searches can miss scans, differently named files and attachments not indexed by search. No statement that these records do not exist."
+}

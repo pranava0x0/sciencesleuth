@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "capture": "Queries sent by script (urllib) to the live layer on 2026-12-20; the layer's newest edit was dated 2026-12-02.",
+ "matched": [
+  "over-limit summary (87 charges, $2,438,729.91; 512 charges, $3,773,097.78)",
+  "six agency and seller pairs over $50,000",
+  "Masters and US Mint rows: record numbers, dates, amounts",
+  "identical-charge groups in the table (125 groups of three or more in all)",
+  "nine merchant categories ($358,554.36)",
+  "hotel-casino categories (208 charges, $106,562.10)",
+  "bar-category, cruise and timeshare examples"
+ ],
+ "added": {
+  "us_mint_credit": {
+   "agency": "Metropolitan Police Department",
+   "vendor": "US MINT COIN SALES-HQ",
+   "date": "2022-12-05",
+   "amount": -640.0,
+   "query": "VENDOR_NAME LIKE 'US MINT%', grouped by AGENCY, TRANSACTION_DATE, TRANSACTION_AMOUNT"
+  },
+  "over_10000_by_period": {
+   "before_2025-10-29": {
+    "count": 84,
+    "total": 2377591.41
+   },
+   "from_2025-10-29": {
+    "count": 3,
+    "total": 61138.5
+   }
+  },
+  "refunds_under_minus_10000_2022_2025": 0
+ },
+ "note": "Names in the layer carry doubled spaces in places (for example 'Department of  Youth Rehabilitation Services'); the frozen inputs use single spaces."
+}

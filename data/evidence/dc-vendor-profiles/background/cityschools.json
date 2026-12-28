@@ -1,0 +1,100 @@
+{
+ "key": "cityschools",
+ "name": "CitySchools Collaborative",
+ "retrieved": "2026-12-20",
+ "summary": "CitySchools Collaborative is a Washington, DC non-profit that supports tutoring and school staffing programmes in public schools. Its website says it was previously called CityTutor DC and grew out of CityBridge Education. Under the CityTutor DC name it has held a grant and a contract from the Office of the State Superintendent of Education to support the city's high-impact tutoring programme.",
+ "facts": [
+  {
+   "topic": "identity",
+   "statement": "The organisation describes itself as a partner to public schools in DC, Maryland and Virginia that promotes high-impact tutoring and staffing models.",
+   "source_title": "CitySchools Collaborative website, home page",
+   "source_url": "https://cityschoolscollab.org/",
+   "source_date": "",
+   "quote": "CitySchools Collaborative catalyzes high-impact tutoring and strategic talent models to serve thousands of students",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "identity",
+   "statement": "Its website says CityBridge Education launched in 2016, started CityTutor DC as a tutoring programme, later became CityTutor DC as an independent organisation, and then took the name CitySchools Collaborative.",
+   "source_title": "CitySchools Collaborative website, 'Highlights From Our History'",
+   "source_url": "https://cityschoolscollab.org/",
+   "source_date": "",
+   "quote": "CityTutor DC rebrands as CitySchools Collaborative to reflect an expanding programmatic and geographic portfolio of school-based strategies for student success",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "The Internal Revenue Service lists Cityschools Collaborative (EIN 81-3516887) in Washington, DC as a 501(c)(3) organisation with a ruling date of November 2016.",
+   "source_title": "ProPublica Nonprofit Explorer API, Cityschools Collaborative",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/813516887",
+   "source_date": "2016",
+   "quote": "\"ruling_date\":\"2016-11-01\"",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "nonprofit_filing",
+   "statement": "Its tax return for the year ending June 2024 reported revenue of $8,041,061 and expenses of $6,096,177; the IRS master file shows revenue of $4,306,599 for the year ending June 2025.",
+   "source_title": "ProPublica Nonprofit Explorer API, Cityschools Collaborative (Form 990 extracts)",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/813516887",
+   "source_date": "2024",
+   "quote": "\"totrevenue\":8041061",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "In May 2022 the mayor announced that CityTutor DC would receive the 'Strategic Program Supports' grant in the city's $20 million high-impact tutoring programme.",
+   "source_title": "Deputy Mayor for Education, 'Mayor Bowser Announces $20 Million Investment in High-Impact Tutoring'",
+   "source_url": "https://dme.dc.gov/node/1595901",
+   "source_date": "2022-05-06",
+   "quote": "An additional award will go to CityTutor DC to provide intensive hands-on supports for local education agencies (LEAs) to launch tutoring at their schools",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "In December 2024 the Office of the State Superintendent of Education said the city had awarded CityTutor DC a contract for professional development and consultations for tutoring grantees and contractors. The announcement does not give the amount, so it is not confirmed that this is what the two September 2024 orders paid for.",
+   "source_title": "Office of the State Superintendent of Education, 'Mayor Bowser and OSSE Announce $7 Million Investment in High-Impact Tutoring'",
+   "source_url": "https://osse.dc.gov/node/1758421",
+   "source_date": "2024-12-20",
+   "quote": "award a contract to CityTutor DC to support and improve the quality of HIT programs by providing professional development and customized consultations for grantees and contractors",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "business",
+   "statement": "The state education office says it wrote its tutoring guide for school leaders with CitySchools Collaborative, updated in September 2025.",
+   "source_title": "Office of the State Superintendent of Education, High-Impact Tutoring (HIT) Initiative page",
+   "source_url": "https://osse.dc.gov/page/high-impact-tutoring-hit-initiative",
+   "source_date": "2025-09",
+   "quote": "In partnership with CitySchools Collaborative , OSSE developed this guide, updated in Sept. 2025",
+   "confidence": "read-source"
+  },
+  {
+   "topic": "federal",
+   "statement": "The US Department of Education website hosts application documents for a fiscal year 2025 Education Innovation and Research grant numbered S411A250017 in the name of CitySchools Collaborative; the documents could not be opened to confirm an award or amount.",
+   "source_title": "US Department of Education, S411A250017 CitySchools Collaborative project narrative",
+   "source_url": "https://www.ed.gov/media/document/s411a250017-cityschools-collaborative-narrative-113082.pdf",
+   "source_date": "2025",
+   "quote": "s411a250017 cityschools collaborative narrative",
+   "confidence": "search-snippet-only"
+  }
+ ],
+ "not_found": [
+  "Not on the DC excluded parties list (list marked \"Updated October 6, 2026\") as retrieved 2026-12-20: no match for \"CitySchools\" or \"CityTutor\" (https://ocp.dc.gov/page/excluded-parties-list)",
+  "DC Inspector General site search for \"CitySchools\" returned \"Your search yielded no results\" on 2026-12-20 (https://oig.dc.gov/search?search_api_fulltext=CitySchools). This searches page titles and summaries, not the full text of every report.",
+  "No title in the repository catalog of DC oversight reports (docs/data/dc-history-library.json) names CitySchools Collaborative.",
+  "USAspending award search returned no federal prime contracts or grants for 'CITYSCHOOLS COLLABORATIVE', 'CITYTUTOR' or 'CITYBRIDGE EDUCATION', 2007-10-01 to 2026-12-20 (https://api.usaspending.gov/api/v2/search/spending_by_award/).",
+  "No audit, evaluation, dispute or lawsuit naming CitySchools Collaborative or CityTutor DC as a contractor was found by web search on 2026-12-20. The state education office publishes annual high-impact tutoring reports (fiscal years 2022-2024) that were not read for this profile.",
+  "No public document was found that states what the two $99,900 orders of September 2024 bought."
+ ],
+ "could_not_check": [
+  "DC Certified Business Enterprise search: connection to the host failed (https://cbe.dslbd.dc.gov/public/certification/search.aspx)",
+  "Federal exclusions on SAM.gov: not checked, the search needs an account or API key (https://sam.gov/search/?index=ex)",
+  "Board of Ethics and Government Accountability site search returned 'Access denied' (https://bega.dc.gov/search)",
+  "Contract Appeals Board site search returned no usable result page, so decisions were not searched (https://cab.dc.gov/search/site/)",
+  "DC Council legislation system needs JavaScript and was not searched directly; Council documents were found through dccouncil.gov files instead (https://lims.dccouncil.gov/)",
+  "DC business registration needs a login (https://corponline.dlcp.dc.gov/); OpenCorporates blocked automated searches (https://opencorporates.com/)",
+  "DC Supply Schedule holder lists: the Office of Contracting and Procurement page opened but no holder list could be searched from it (https://ocp.dc.gov/page/dc-supply-schedule)",
+  "DC Auditor site search returned 'No results' for every term tried, including general ones, so it was not treated as a real check (https://dcauditor.org/?s=)",
+  "Court dockets (DC Superior Court, federal PACER) were not searched; only news searches were run",
+  "US Department of Education grant documents returned a block page (https://www.ed.gov/media/document/s411a250017-cityschools-collaborative-abstract-113083.pdf)"
+ ]
+}

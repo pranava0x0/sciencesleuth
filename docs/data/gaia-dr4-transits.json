@@ -1,0 +1,50 @@
+{
+ "title": "Do the Gaia DR4 transit candidates in the Kepler field show up in Kepler data?",
+ "retrieved": "2026-12-22",
+ "capture": "Queries run in a browser on the owner's computer (the archives are unreachable from the cloud workspace); results transcribed unchanged.",
+ "box": {
+  "rows": 214,
+  "transit_rows": 106,
+  "with_known_system": 100,
+  "without": 6,
+  "kepler_targets": 2,
+  "not_kepler_targets": [
+   "Gaia-TROI-00956",
+   "Gaia-TROI-00950",
+   "Gaia-TROI-00954",
+   "Gaia-TROI-00962"
+  ]
+ },
+ "troi_00951": {
+  "kepid": 3850464,
+  "period": 2.2241,
+  "depth_mmag": 7.54,
+  "depth_ppm": 6918,
+  "duration_h": 2.6,
+  "gaia_points_in_transit": 14,
+  "koi": null,
+  "tces": 0,
+  "quarters": 18,
+  "kepler_points": 58730,
+  "scatter_ppm": 143,
+  "deepest_box_ppm": 17,
+  "injected_recovered_ppm": 6759
+ },
+ "troi_00967": {
+  "kepid": 7886329,
+  "period": 1.41872,
+  "depth_mmag": 7.8,
+  "koi": "K06930.01",
+  "koi_disposition": "FALSE POSITIVE",
+  "koi_period": 0.567493852,
+  "koi_depth_ppm": 7984,
+  "not_transit_like_flag": 1,
+  "dr25_period": 1.13498,
+  "dr25_depths": [
+   7357,
+   7517
+  ],
+  "period_ratio": 1.25
+ },
+ "reproduce": "python3 scripts/gaia_dr4_transits.py"
+}
