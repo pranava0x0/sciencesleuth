@@ -137,11 +137,26 @@ def finder(phrase):
 
 def name_finder(name):
     """Match an object name whatever its spacing or hyphens, but only as a whole identifier:
-    'NGC 12' matches 'NGC12' and 'NGC-12', not 'NGC 1234'."""
-    parts = re.findall(r'[a-z]+|[0-9]+', name.lower())
-    if not parts:
+    'NGC 12' matches 'NGC12' and 'NGC-12', not 'NGC 1234'. A plus or minus between two numbers
+    is a coordinate sign and must match: 'J1234+5678' never matches 'J1234-5678'."""
+    parts = re.findall(r'[a-z]+|[0-9]+|[+\-\u2212]', name.lower().strip())
+    pattern, previous, sign = '', '', ''
+    for part in parts:
+        if part in '+-\u2212':
+            sign = '+' if part == '+' else '-'
+            continue
+        if pattern:
+            if sign and previous.isdigit() and part.isdigit():
+                pattern += r'\+' if sign == '+' else r'[\-\u2212]'
+            elif previous.isdigit() and part.isdigit():
+                pattern += r'[\s_.]*'
+            else:
+                pattern += r'[\s\-_.]*'
+        pattern += re.escape(part)
+        previous, sign = part, ''
+    if not pattern:
         return None
-    return re.compile(r'(?<![a-z0-9])' + r'[\s\-_.]*'.join(map(re.escape, parts)) + r'(?![a-z0-9])')
+    return re.compile(r'(?<![a-z0-9])' + pattern + r'(?![a-z0-9])')
 
 
 def keep(row, args):

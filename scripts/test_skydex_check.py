@@ -56,6 +56,15 @@ class SkydexCheckTest(unittest.TestCase):
         self.assertFalse(sc.name_finder('NGC 12').search('only ngc 1234 here'))
         self.assertFalse(sc.name_finder('V63').search('the nova v6345 sgr'))
 
+    def test_coordinate_signs_must_match(self):
+        plus = sc.name_finder('2MASS J12345678+1234567')
+        self.assertTrue(plus.search('source 2mass j12345678+1234567 was'))
+        self.assertFalse(plus.search('source 2mass j12345678-1234567 was'))
+        minus = sc.name_finder('WISE J181834.00-284919.6')
+        self.assertTrue(minus.search('nova wise j181834.00-284919.6'))
+        self.assertTrue(minus.search('nova wise j181834.00\u2212284919.6'))
+        self.assertFalse(minus.search('nova wise j181834.00+284919.6'))
+
 
 if __name__ == '__main__':
     unittest.main()
