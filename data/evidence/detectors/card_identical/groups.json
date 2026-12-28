@@ -1,0 +1,259 @@
+{
+"query": "card layer 50: 2022-01-01..2025-12-31, amount>=2000, vendor not DISPUTE%, group by agency,vendor,date,amount having count>=5",
+"retrieved": "2026-12-19",
+"capture": "browser snapshot transcription",
+"fields": [
+"AGENCY",
+"VENDOR_NAME",
+"TRANSACTION_DATE",
+"TRANSACTION_AMOUNT",
+"N"
+],
+"rows": [
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1709078400000,
+2646.0,
+5
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1727049600000,
+2646.0,
+25
+],
+[
+"Office of the Tenant Advocate",
+"RESIDENCE INN CAPITOL",
+1727395200000,
+3473.16,
+6
+],
+[
+"Office of the Tenant Advocate",
+"PAR *HOTEL ARBORETUM",
+1760486400000,
+3206.0,
+5
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1737763200000,
+2646.0,
+8
+],
+[
+"Office of the Tenant Advocate",
+"PAR *HOTEL ARBORETUM",
+1751587200000,
+3206.0,
+5
+],
+[
+"Metropolitan Police Department",
+"RESIDENCE INN WASHINGT",
+1647302400000,
+2632.0,
+7
+],
+[
+"Office of the Tenant Advocate",
+"WYNDHAM GARDEN HOTEL W",
+1668384000000,
+2452.1,
+5
+],
+[
+"Office of the Tenant Advocate",
+"FAIRFIELD INN & SUITES",
+1695600000000,
+2646.0,
+10
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1722988800000,
+2646.0,
+6
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1738886400000,
+2646.0,
+6
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1727481600000,
+3024.0,
+13
+],
+[
+"District of Columbia Public Schools",
+"IN *EDCONNECTIVE",
+1691971200000,
+2500.0,
+8
+],
+[
+"Fire & Emergency Medical Services",
+"SQ *NORTHERN VIRGINIA",
+1695945600000,
+2200.0,
+5
+],
+[
+"Office of the Tenant Advocate",
+"PAR *HOTEL ARBORETUM",
+1759276800000,
+2646.0,
+10
+],
+[
+"Metropolitan Police Department",
+"2500 PENN",
+1658102400000,
+2450.0,
+5
+],
+[
+"Department of Public Works",
+"MASTERS",
+1682467200000,
+88300.0,
+10
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1705017600000,
+2646.0,
+7
+],
+[
+"Office of the Tenant Advocate",
+"FAIRFIELD INN & SUITES",
+1695686400000,
+2646.0,
+6
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1713744000000,
+2646.0,
+17
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1708992000000,
+2646.0,
+8
+],
+[
+"Office of the Tenant Advocate",
+"PAR *HOTEL ARBORETUM",
+1753228800000,
+2646.0,
+6
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1705363200000,
+2646.0,
+7
+],
+[
+"Office of the Tenant Advocate",
+"PAR *HOTEL ARBORETUM",
+1756684800000,
+2061.0,
+7
+],
+[
+"Office of the Tenant Advocate",
+"FAIRFIELD INN & SUITES",
+1692835200000,
+2646.0,
+11
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1695686400000,
+2646.0,
+7
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1729036800000,
+3780.0,
+7
+],
+[
+"Office of the Tenant Advocate",
+"LA QUINTA MOTOR INNS",
+1760400000000,
+2192.15,
+7
+],
+[
+"Office of the Tenant Advocate",
+"PAR *HOTEL ARBORETUM",
+1754524800000,
+2646.0,
+9
+],
+[
+"Metropolitan Police Department",
+"US MINT COIN SALES-HQ",
+1669852800000,
+24960.0,
+5
+],
+[
+"District of Columbia Public Schools",
+"UD PCS",
+1673568000000,
+2205.75,
+5
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1717545600000,
+2646.0,
+5
+],
+[
+"District of Columbia Public Schools",
+"IN *EDCONNECTIVE",
+1694563200000,
+2500.0,
+6
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1732320000000,
+2646.0,
+6
+],
+[
+"Office of the Tenant Advocate",
+"HOTEL ARBORETUM",
+1726876800000,
+2646.0,
+7
+]
+]
+}

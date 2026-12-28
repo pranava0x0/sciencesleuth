@@ -1,0 +1,975 @@
+{
+  "evidence_type": "dated_source_reproduction",
+  "captured_date": "2026-12-25",
+  "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "historical_publication_commit": "34e8098",
+  "later_publication_commit": "1efb216",
+  "historical_annual_files_verified_by_hash": true,
+  "historical_api_pages_verified": 80,
+  "later_original_capture_recovered": false,
+  "current_capture_matches_later_original_hashes": false,
+  "comparison": "Every published value except the four input SHA-256 values reproduces from the current official captures after the existing privacy transform. The only pre-transform difference in the generated data is one title handled by that transform.",
+  "published_values_changed": false,
+  "identity_mapping_created": false,
+  "years": [
+    {
+      "year": 2022,
+      "historical_rows": 22111,
+      "historical_sha256": "15897760904c8a6054e73365f5c0b07bee4d47a6591dd92650c5ee08cfd22a3f",
+      "previous_published_rows": 22111,
+      "previous_published_sha256": "e3aebc59f395f19b3d21ad6e0d4e837dfadb51147ae40f1fdc984e495418aa95",
+      "current_rows": 22111,
+      "current_sha256": "6596e5bc9bf0690e64ccef2bba148ae7ea139ec1708fb864b5747f84e4ceae0e"
+    },
+    {
+      "year": 2023,
+      "historical_rows": 21623,
+      "historical_sha256": "b923794bfc4b7da6eb12010e052fdbe88a9b0f0348520ebb39a0ac3321883c4a",
+      "previous_published_rows": 21622,
+      "previous_published_sha256": "6e4293f7993fcd29ce7c82f14532145dcf4e2c3dd990f35747947b38332d2f2d",
+      "current_rows": 21622,
+      "current_sha256": "dea2e47c7e47361c148a5a5cf9e071edcd23be6563a7081c328a62d1dbc3f6fc"
+    },
+    {
+      "year": 2024,
+      "historical_rows": 18463,
+      "historical_sha256": "248b93626e99d414a6e3b9f757c0d05fdfd848077706b5cb233982fab10fb86b",
+      "previous_published_rows": 18463,
+      "previous_published_sha256": "0afeb0e27992d0fcb3504d5e9f2dd111f8b8aaee9f944204d179d3b9e2c79241",
+      "current_rows": 18463,
+      "current_sha256": "330d1c79c3351ca9e423da7305a26db6c7311ed0ef9232046df57aec1648ac1a"
+    },
+    {
+      "year": 2025,
+      "historical_rows": 15862,
+      "historical_sha256": "ae3677be4d95773d6accf14799485893c4a994952f3190938a4d26fcac96e0fa",
+      "previous_published_rows": 15861,
+      "previous_published_sha256": "f877ebd7af2e3fe5c25824cf1ef48004548649079cee59a3544a4a78b1372c52",
+      "current_rows": 15861,
+      "current_sha256": "e29b09013322c0d7057fcb7c6bd9d6a0ed8dbfe380dcd19afbf892c16aecffc7"
+    }
+  ],
+  "old_current_comparison": [
+    {
+      "year": 2022,
+      "old_rows": 22111,
+      "new_rows": 22111,
+      "removed_orders": 0,
+      "added_orders": 0,
+      "removed_rows": 0,
+      "added_rows": 0,
+      "common_order_field_change_counts": {
+        "DCS_LAST_MOD_DTTM": 20240,
+        "DCS_REC_CRT_DTTM": 20240,
+        "OBJECT_ID": 20202,
+        "REQUESTER": 100,
+        "AGENCY_ACRONYM": 1,
+        "AGENCY_NAME": 1
+      }
+    },
+    {
+      "year": 2023,
+      "old_rows": 21623,
+      "new_rows": 21622,
+      "removed_orders": 1,
+      "added_orders": 0,
+      "removed_rows": 1,
+      "added_rows": 0,
+      "common_order_field_change_counts": {
+        "DCS_LAST_MOD_DTTM": 19412,
+        "DCS_REC_CRT_DTTM": 19412,
+        "OBJECT_ID": 19394,
+        "REQUESTER": 95,
+        "AGENCY_ACRONYM": 1,
+        "AGENCY_NAME": 1
+      }
+    },
+    {
+      "year": 2024,
+      "old_rows": 18463,
+      "new_rows": 18463,
+      "removed_orders": 0,
+      "added_orders": 0,
+      "removed_rows": 0,
+      "added_rows": 0,
+      "common_order_field_change_counts": {
+        "DCS_LAST_MOD_DTTM": 17016,
+        "DCS_REC_CRT_DTTM": 17016,
+        "OBJECT_ID": 16992,
+        "REQUESTER": 80,
+        "AGENCY_ACRONYM": 2,
+        "AGENCY_NAME": 2
+      }
+    },
+    {
+      "year": 2025,
+      "old_rows": 15862,
+      "new_rows": 15861,
+      "removed_orders": 1,
+      "added_orders": 0,
+      "removed_rows": 1,
+      "added_rows": 0,
+      "common_order_field_change_counts": {
+        "DCS_LAST_MOD_DTTM": 14921,
+        "DCS_REC_CRT_DTTM": 14921,
+        "OBJECT_ID": 14905,
+        "REQUESTER": 126,
+        "AGENCY_ACRONYM": 1,
+        "AGENCY_NAME": 1,
+        "STATUS": 1
+      }
+    }
+  ],
+  "source_history_available": false,
+  "source_history_evidence": {
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16?f=pjson",
+    "retrieved_utc": "2026-12-25T21:10:48.108358+00:00",
+    "sha256": "0afa437ecc9ac7d05ba0d471e1b732704cb47e9deea1bda9e0575abd1b42f41b",
+    "selected_metadata": {
+      "name": "PASS Purchase Orders",
+      "type": "Table",
+      "objectIdField": null,
+      "dateFieldsTimeReference": {
+        "timeZone": "Eastern Standard Time",
+        "timeZoneIANA": "America/New_York",
+        "respectsDaylightSaving": true
+      },
+      "datesInUnknownTimezone": false,
+      "isDataVersioned": false,
+      "archivingInfo": {
+        "supportsQueryWithHistoricMoment": false,
+        "startArchivingMoment": -1
+      },
+      "editingInfo": null,
+      "advancedQueryCapabilities": {
+        "useStandardizedQueries": true,
+        "supportsStatistics": true,
+        "supportsPercentileStatistics": true,
+        "supportsHavingClause": true,
+        "supportsOrderBy": true,
+        "supportsDistinct": true,
+        "supportsCountDistinct": true,
+        "supportsPagination": true,
+        "supportsTrueCurve": false,
+        "supportsReturningQueryExtent": true,
+        "supportsQueryWithDistance": true,
+        "supportsSqlExpression": true,
+        "supportsTimeRelation": true,
+        "supportsAdvancedQueryRelated": true,
+        "supportsQueryRelatedPagination": true,
+        "supportsSqlFormat": false,
+        "supportsQueryAnalytic": true,
+        "supportsCurrentUserQueries": true
+      }
+    }
+  },
+  "captures": [
+    {
+      "year": 2022,
+      "offset": 0,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=0&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:48.970052+00:00",
+      "http_status": 200,
+      "sha256": "4d2fd0f571b0d526486cad818e91747e4b6d3f9b3d02e84ce98774a8d863867b",
+      "bytes": 629155,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 1000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=1000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:48.821889+00:00",
+      "http_status": 200,
+      "sha256": "e498df853d01f9d9a3bfe660542bdb70eae546ffab1db46d6507ebfd90d498d2",
+      "bytes": 632277,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 2000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=2000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:49.662887+00:00",
+      "http_status": 200,
+      "sha256": "bba8348ef1fff3f0fb34ead1c4ae803c50420a8ae3cdcb5b60d4b5f2c358dd28",
+      "bytes": 631058,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 3000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=3000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:49.668013+00:00",
+      "http_status": 200,
+      "sha256": "c100c5eb6e4175a80f1082263e8988270766cf1352d1c555430767bb76e29ac0",
+      "bytes": 632542,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 4000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=4000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:50.497401+00:00",
+      "http_status": 200,
+      "sha256": "830cac45cdb897f3314d91752e87d0eacbdf969ed76472cf0217869e977972cd",
+      "bytes": 631073,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 5000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=5000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:50.358456+00:00",
+      "http_status": 200,
+      "sha256": "710f78bbf2aef7aa519af40c97756a9692bae5c1accaf50c559099fc199a0264",
+      "bytes": 631711,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 6000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=6000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:51.049914+00:00",
+      "http_status": 200,
+      "sha256": "b1908eca6bb8ddf10850c2c6d70ad4f5e66875213fb6ced70afd180913d4a8d6",
+      "bytes": 628909,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 7000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=7000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:51.319707+00:00",
+      "http_status": 200,
+      "sha256": "18b20ec83feda1735a42c106df9593b2a80147b30df60d0c2d36f3c464dde6fc",
+      "bytes": 633337,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 8000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=8000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:51.939412+00:00",
+      "http_status": 200,
+      "sha256": "ff11757e8c5c097754c20efa10153eac47615bed109ce67f3d60a0772c1baa23",
+      "bytes": 629227,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 9000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=9000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:52.001380+00:00",
+      "http_status": 200,
+      "sha256": "47cc7617bd4be8bc96d838ec6927bd4c4dbf6354b95e9fc070c4515e22b94b66",
+      "bytes": 633035,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 10000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=10000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:53.254908+00:00",
+      "http_status": 200,
+      "sha256": "dbeb846e454b2ce687f3b7aa60fe249d809dd606c746b0a3515f2fae3b32e878",
+      "bytes": 633051,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 11000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=11000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:52.680397+00:00",
+      "http_status": 200,
+      "sha256": "05a17a109911480ab31455f24c69920ec47a6b2362b2a0f4b43b3cd8cec9e6c5",
+      "bytes": 630925,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 12000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=12000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:53.398542+00:00",
+      "http_status": 200,
+      "sha256": "afea7565f26ac962a325a3294de31f4761624091e6c55671e4c25ee69149702c",
+      "bytes": 632518,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 13000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=13000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:53.940416+00:00",
+      "http_status": 200,
+      "sha256": "20e8a8c1317e2107ca2f9205b0a25bae548f327a0dd67c259501a9f2f193ac06",
+      "bytes": 629799,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 14000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=14000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:54.334215+00:00",
+      "http_status": 200,
+      "sha256": "22a9d077c4aead4377fc6b98cf5d75b379fbcd710da3ba1e4741e59ab026f0a1",
+      "bytes": 633860,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 15000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=15000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:54.880231+00:00",
+      "http_status": 200,
+      "sha256": "8cee07f94bc9ed6038dad92691e6a33aa3ba284da63e7b440c6c49438ed21978",
+      "bytes": 633365,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 16000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=16000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:55.017234+00:00",
+      "http_status": 200,
+      "sha256": "81802fe5b6a87296a8cae51607f75b7a845f05badf8cf47c196044a25f671ad9",
+      "bytes": 632191,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 17000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=17000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:55.586915+00:00",
+      "http_status": 200,
+      "sha256": "c07fffeff97d177c62c32096dfcfcb8e558cc461ebb42264f1d2916abfbb6bdb",
+      "bytes": 629588,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 18000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=18000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:55.873155+00:00",
+      "http_status": 200,
+      "sha256": "606c5e63904b3b718d4ec62a9445601f4a4448420f6d118dbe174ef5db32893a",
+      "bytes": 630341,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 19000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=19000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:56.270583+00:00",
+      "http_status": 200,
+      "sha256": "ee059865f4c05ad7003db31ac2961232b73cbbcdae1190621ed11a33342a9792",
+      "bytes": 631774,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 20000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=20000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:56.983228+00:00",
+      "http_status": 200,
+      "sha256": "e3ec727a4bb91838962ccdce3dced68be8100cfd3f19d38586d20659f7499068",
+      "bytes": 633358,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 21000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=21000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:57.477516+00:00",
+      "http_status": 200,
+      "sha256": "db323ad0f1be7553701dae3b98d8251d81f443479cae0f9d5b5e906c8fe3f464",
+      "bytes": 628261,
+      "rows": 1000
+    },
+    {
+      "year": 2022,
+      "offset": 22000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272022-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272023-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=22000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:57.508073+00:00",
+      "http_status": 200,
+      "sha256": "fb16901e9f3d8548be403de800979f002768144997205e56f14032c4dd1b702a",
+      "bytes": 72443,
+      "rows": 111
+    },
+    {
+      "year": 2023,
+      "offset": 0,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=0&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:58.144163+00:00",
+      "http_status": 200,
+      "sha256": "458e03be98ddcf03935b1af55dc87d70c54df78db8a9f0193823e72d18a4a3a5",
+      "bytes": 629399,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 1000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=1000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:58.369957+00:00",
+      "http_status": 200,
+      "sha256": "2c807f0ba459c4c9d2519e990c82d56e9f10676db72203da0254710b5985fe3b",
+      "bytes": 629193,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 2000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=2000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:58.978281+00:00",
+      "http_status": 200,
+      "sha256": "36fba2f43e150c1ab7be94cb8a771ab8ae6094c3c09ba0009a156937f671a93e",
+      "bytes": 630356,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 3000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=3000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:59.085288+00:00",
+      "http_status": 200,
+      "sha256": "c4e045e7a09f1ef9d9642e067280fb6807597b2016765c18df7a489b4c165483",
+      "bytes": 627256,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 4000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=4000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:59.691122+00:00",
+      "http_status": 200,
+      "sha256": "dd9f09b54446bf9ad1ddcfd879d7476806641a5e907399b45172b8c2b6acd0ba",
+      "bytes": 630937,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 5000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=5000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:11:59.929187+00:00",
+      "http_status": 200,
+      "sha256": "c65a0d234484c7e7b4b5c68129ab6748a9180784da2e46615ca6f97b4140a9c3",
+      "bytes": 629637,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 6000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=6000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:00.599551+00:00",
+      "http_status": 200,
+      "sha256": "b437fe67c98ad841b3922429da3eb69d5507efa6f352b0fe1120c73d2f8643f4",
+      "bytes": 629907,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 7000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=7000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:00.637690+00:00",
+      "http_status": 200,
+      "sha256": "10566a84b5ca6730213b06c19244e1da2041c22f5d4f53eae5087a415d9207be",
+      "bytes": 629845,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 8000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=8000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:01.271622+00:00",
+      "http_status": 200,
+      "sha256": "df8367cffcb05781baa14a9670dd787d58f16805f86d18aed6f1e92461592366",
+      "bytes": 634112,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 9000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=9000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:01.495961+00:00",
+      "http_status": 200,
+      "sha256": "6200708f3397483b23b1832139c63bba051aaac7ed4bbf74e91dfeb132b819c8",
+      "bytes": 629239,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 10000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=10000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:02.179960+00:00",
+      "http_status": 200,
+      "sha256": "1dbcd65e8223367a5549eb08876757cdb2034b9ad61582b311aed5871bf1d39e",
+      "bytes": 631486,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 11000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=11000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:02.226925+00:00",
+      "http_status": 200,
+      "sha256": "3718a9673af6a17d86facba17af568733464787f26fcb47916b47236dff2ff7e",
+      "bytes": 631037,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 12000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=12000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:02.871877+00:00",
+      "http_status": 200,
+      "sha256": "2cf2bc658d79fba745beb1e18346a87b5f7c62a1ba1491336979ebfe566d5d9f",
+      "bytes": 634841,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 13000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=13000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:03.038065+00:00",
+      "http_status": 200,
+      "sha256": "e82f2e1ef72dce20b05d2db5ae87cfa65cadac4332f34a3d1708bb3f5e308557",
+      "bytes": 630430,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 14000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=14000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:03.557663+00:00",
+      "http_status": 200,
+      "sha256": "f7f92ddbb33576659e46cd94bae02bfdad01269036f0744863d8811539538dea",
+      "bytes": 632236,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 15000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=15000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:03.858434+00:00",
+      "http_status": 200,
+      "sha256": "85e29e907f0b1487d83ce298adb4e62532213c3f0e00d9c27ce661cb241d0a46",
+      "bytes": 633481,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 16000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=16000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:04.587188+00:00",
+      "http_status": 200,
+      "sha256": "4119f0550f3c8206cc54932eb7e17a723d7dd7bd72e68abadf948cf627e537c6",
+      "bytes": 630320,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 17000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=17000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:04.533504+00:00",
+      "http_status": 200,
+      "sha256": "937075164ed5b0ac26c2bd40fd2b6e5df11bf35931d1c41c89ef200dbd9574bb",
+      "bytes": 629107,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 18000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=18000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:05.213100+00:00",
+      "http_status": 200,
+      "sha256": "c222c0d8accf11ece461852ac1dabba6feccabb274267fc0a0edfec233c2b3a5",
+      "bytes": 633033,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 19000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=19000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:05.467974+00:00",
+      "http_status": 200,
+      "sha256": "9c1a9e02c5d0e8d1993c151c5c76b8d023dce775a122500b6158d1806e91bdc0",
+      "bytes": 628727,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 20000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=20000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:06.071961+00:00",
+      "http_status": 200,
+      "sha256": "de906c7ead9efae28445009a5d424680d3ebf81d07e5a5ab467e483d1cc059e7",
+      "bytes": 633620,
+      "rows": 1000
+    },
+    {
+      "year": 2023,
+      "offset": 21000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272023-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272024-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=21000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:06.027887+00:00",
+      "http_status": 200,
+      "sha256": "bd9e98b37457f9c6ce91909d5b3a9697a0b6f53e872a09b39ab21b903b50db5c",
+      "bytes": 394890,
+      "rows": 622
+    },
+    {
+      "year": 2024,
+      "offset": 0,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=0&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:06.699447+00:00",
+      "http_status": 200,
+      "sha256": "92bbec2837a55d8e6c716297e31a8b255dec61b5a89741a2e2efad06aa56a7e8",
+      "bytes": 631154,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 1000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=1000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:06.968335+00:00",
+      "http_status": 200,
+      "sha256": "98c72b6f275d9542c3b451a5386bc26f91c9831ef9f6d050922e7da235d7c11d",
+      "bytes": 632043,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 2000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=2000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:07.381096+00:00",
+      "http_status": 200,
+      "sha256": "e11b1299da56b9fa95073e6b028bd9303058cab0dc177980394761eb8b037612",
+      "bytes": 633537,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 3000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=3000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:07.882596+00:00",
+      "http_status": 200,
+      "sha256": "10ef1515bcad6a744e07a97d03079847d2b4fed348776d7f87b9ca2ac35ae6c1",
+      "bytes": 637120,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 4000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=4000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:08.086159+00:00",
+      "http_status": 200,
+      "sha256": "68769ba8149bacd21c6064bc4128de37cccaeaaca50358806b667d5c2878f0bf",
+      "bytes": 629478,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 5000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=5000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:09.358002+00:00",
+      "http_status": 200,
+      "sha256": "0c15b23d5d8b79526f081a2686bdb84aba192b09a0d732fb681fbe739c50ac85",
+      "bytes": 634319,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 6000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=6000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:08.732147+00:00",
+      "http_status": 200,
+      "sha256": "35544d0d3f43edb19f366c69c2419033899d1e53ff8ba18e68b43f2c5aa4989c",
+      "bytes": 631529,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 7000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=7000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:09.412860+00:00",
+      "http_status": 200,
+      "sha256": "f878a9f4b9ced9fd3ef8e498f2e697d08169d103a2dba682d65d5a601d29c4b9",
+      "bytes": 633405,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 8000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=8000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:10.193779+00:00",
+      "http_status": 200,
+      "sha256": "90aab172d1de47bba1989879ec3ef41bac878a08e5d31f98128b4fe5af06a386",
+      "bytes": 632997,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 9000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=9000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:10.240168+00:00",
+      "http_status": 200,
+      "sha256": "5662211df10e8f12caa5c31e31c70fa5f5f6b03ccaa3287e276b8a2be2e5c942",
+      "bytes": 633828,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 10000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=10000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:10.893905+00:00",
+      "http_status": 200,
+      "sha256": "4351a54dba6a4eea78b454dadb3cf40888ffcd6dad440d81a7e7625b88a65b67",
+      "bytes": 634523,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 11000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=11000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:10.945193+00:00",
+      "http_status": 200,
+      "sha256": "1f201256acefbb507fc3aa8aaaf41d9f75964de2faf18a10ab1a22f7a1aa1154",
+      "bytes": 635201,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 12000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=12000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:11.723672+00:00",
+      "http_status": 200,
+      "sha256": "79eb5a9f5bcf815c4eca116159c3a3cc401f98b2481a000983d4166407b8d099",
+      "bytes": 636229,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 13000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=13000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:11.774433+00:00",
+      "http_status": 200,
+      "sha256": "1d7e0ac4e6923f5a34518872f51df687c43a2bde0e1b152c71b9ceb520ff75ff",
+      "bytes": 635685,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 14000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=14000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:12.416400+00:00",
+      "http_status": 200,
+      "sha256": "bd1241619f1041a5a4f9b247f0710d7e259324f5c2aa7f79a7e3062e7c37c1e0",
+      "bytes": 638537,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 15000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=15000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:12.426821+00:00",
+      "http_status": 200,
+      "sha256": "36a055d6fb80d206b5f1f73787742c17d62b76d3e326b8238123770bb26cfbd1",
+      "bytes": 634222,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 16000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=16000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:13.225799+00:00",
+      "http_status": 200,
+      "sha256": "579bbeb2542d14f723cb508710c56c009f6a22bef118a78f999f0cf53382a47e",
+      "bytes": 631460,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 17000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=17000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:13.078953+00:00",
+      "http_status": 200,
+      "sha256": "3646fe8c094a9fc14c390bef83b86e6d283b851da34a553f0042e727fa3173c0",
+      "bytes": 637147,
+      "rows": 1000
+    },
+    {
+      "year": 2024,
+      "offset": 18000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272024-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272025-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=18000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:13.683354+00:00",
+      "http_status": 200,
+      "sha256": "162c09216a1305a913c68f022b8d89fdcea9a8cb7f1a09ef1e9f8fc39fd7d3f8",
+      "bytes": 293594,
+      "rows": 463
+    },
+    {
+      "year": 2025,
+      "offset": 0,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=0&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:13.857327+00:00",
+      "http_status": 200,
+      "sha256": "ddcdb9f231032c53a39187815ca60320c21be61f8764ce30065f7ea71183cdd9",
+      "bytes": 637637,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 1000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=1000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:14.296386+00:00",
+      "http_status": 200,
+      "sha256": "9c7f306ac441044bb5b1c9abf7bda707c471eb67a20760a0e95081bec3b44d9e",
+      "bytes": 637737,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 2000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=2000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:14.620308+00:00",
+      "http_status": 200,
+      "sha256": "571b1dedf3423cd609adeabe4d95d4b5c1ae4e03f3abc52f296556a150c70daf",
+      "bytes": 638612,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 3000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=3000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:14.957330+00:00",
+      "http_status": 200,
+      "sha256": "46c8ab231d8b6b69c77530537e9c43cd4fb7e332005f61733a4d78a6f41cc5a2",
+      "bytes": 633813,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 4000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=4000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:15.405964+00:00",
+      "http_status": 200,
+      "sha256": "21029a580dbe41c9e8096b84ac46ad267f0981d1920f5f65d94da36127e7828e",
+      "bytes": 636633,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 5000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=5000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:15.761452+00:00",
+      "http_status": 200,
+      "sha256": "944ec627086915686d580e6345e973d63509504f02d2ecb4760ecf4c85ef6fc2",
+      "bytes": 634531,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 6000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=6000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:16.025077+00:00",
+      "http_status": 200,
+      "sha256": "d317dbabf9ce578c5cd64f4ec78b2756aa1254b131db55d6ff83354968cc834e",
+      "bytes": 639212,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 7000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=7000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:16.412460+00:00",
+      "http_status": 200,
+      "sha256": "31c34a5d774bd82542cfe8fcb36ff4812a3866d6f6e85f75533cb36cb64e6bc3",
+      "bytes": 637359,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 8000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=8000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:16.842644+00:00",
+      "http_status": 200,
+      "sha256": "a977aae885c5be17a29fa86f3faf438dc91ccbc16b316a8e1e7d1f6223748ebc",
+      "bytes": 636326,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 9000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=9000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:17.224429+00:00",
+      "http_status": 200,
+      "sha256": "cecf534c024415329f81bd90ab8fe21a81ab54182629bdd9fcfa8e908d4a4306",
+      "bytes": 637526,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 10000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=10000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:17.515417+00:00",
+      "http_status": 200,
+      "sha256": "3a1ac0ce5d1dddc469d1075ec26abba48547ebc9cde6cefbb711421186832a0b",
+      "bytes": 640025,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 11000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=11000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:18.019043+00:00",
+      "http_status": 200,
+      "sha256": "fef2c1977b52be29b6b08c1e0a51d4247ad6cf05f95d05332979e4cd90914fac",
+      "bytes": 637583,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 12000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=12000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:18.153549+00:00",
+      "http_status": 200,
+      "sha256": "eefc97fd5f061427bf2bfc7d5ab8034665e70274452d8d409e540027d267d849",
+      "bytes": 639233,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 13000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=13000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:18.804575+00:00",
+      "http_status": 200,
+      "sha256": "58957899bac1016652d7b76614c7ff52e2e2e0c71780b4b46cc705c3ef3b0594",
+      "bytes": 639239,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 14000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=14000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:18.817680+00:00",
+      "http_status": 200,
+      "sha256": "8f63bfa7f7616f80792595edbc6e1680ea3861a9534196510c1e998bdcc9d4ae",
+      "bytes": 642663,
+      "rows": 1000
+    },
+    {
+      "year": 2025,
+      "offset": 15000,
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=ORDEREDDATE+%3E%3D+TIMESTAMP+%272025-01-01+05%3A00%3A00%27+AND+ORDEREDDATE+%3C+TIMESTAMP+%272026-01-01+05%3A00%3A00%27&outFields=%2A&returnGeometry=false&orderByFields=OBJECT_ID+ASC&resultOffset=15000&resultRecordCount=1000",
+      "retrieved_utc": "2026-12-25T21:12:19.542516+00:00",
+      "http_status": 200,
+      "sha256": "01de6bc214b458db45c9392d9dbe571dab8a0ad30fc82474e432a2f32aee9962",
+      "bytes": 550177,
+      "rows": 861
+    }
+  ],
+  "limits": [
+    "The earlier annual files and all current raw API responses remain private and unchanged. No identifiers or withheld text are included in this report.",
+    "The service does not support historical queries. The exact 22 December original bytes were not recovered.",
+    "This is an independent reproduction from a new capture, not recovery of the old snapshot.",
+    "The two orders absent from the current response cannot be explained by the corrected date bounds: all retained old rows fall within those bounds. Their absence does not establish cancellation, payment reversal or misconduct.",
+    "Differences in source row IDs, refresh timestamps and requester fields are counted without exposing values or reconstructing identities."
+  ]
+}

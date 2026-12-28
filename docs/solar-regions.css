@@ -1,0 +1,60 @@
+main.solar{max-width:980px}
+.solar{--rust:#87340f;--sea:#185755}
+.solar .instrument{padding:clamp(12px,3vw,28px);background:#f4f1e6;border-block:3px double #737e6c;color:#213328}
+.instrument fieldset{border:0;padding:0;margin:0;min-width:0}
+.instrument legend{font-weight:650;font-size:clamp(18px,2vw,22px);line-height:1.3;padding:0;margin-bottom:14px}
+.switches{display:flex;gap:6px;flex-wrap:wrap}
+.switches label{display:flex;cursor:pointer;align-items:center;gap:8px;padding:7px 12px;border:1px solid #738875;background:#fffdf8;min-height:44px;font-size:15px;font-weight:550}
+.switches input{margin:0;width:17px;height:17px;accent-color:var(--sea)}
+.switches label:has(:checked){background:var(--sea);color:white}
+.switches label:focus-within{outline:3px solid var(--rust);outline-offset:2px}
+.instrument .rule{max-width:64ch;line-height:1.5}
+.solar table{font-size:16px;line-height:1.45;font-variant-numeric:tabular-nums}
+.solar caption{text-align:left;padding:8px 0;font-weight:650}
+.solar th{color:inherit}
+.instrument :is(td,th){padding:7px 5px;vertical-align:middle;border-bottom:1px solid #cad0c3}
+.instrument thead th{font-size:14px;color:#405448;vertical-align:bottom;border-bottom:2px solid #627567}
+.instrument th:first-child{width:5rem}
+.instrument th:nth-child(2){width:8rem}
+.instrument th:last-child{width:6rem}
+.instrument .axis{padding-inline:0}
+.axis-label{display:block}
+.ticks{display:flex;font-weight:450;margin-top:6px;font-size:13px}
+.ticks span{flex:0 0 40%}
+.ticks span:last-child{flex-basis:20%}
+.track{position:relative;background:repeating-linear-gradient(to right,#c1c7b8 0 1px,transparent 1px 20%)}
+.track:before{content:'';position:absolute;top:50%;left:calc((var(--angle) - 155)*4%);width:12px;height:12px;background:var(--sea);border:1px solid #fff;transform:translate(-50%,-50%);border-radius:50%}
+.flag .track:before{border-radius:0;transform:translate(-50%,-50%) rotate(45deg);background:var(--rust)}
+.instrument .flag,.instrument .flag th{color:var(--rust);font-weight:700}
+.instrument .status{border-left:4px solid var(--sea);padding-left:14px;margin:20px 0 16px;max-width:68ch}
+.status strong{font-size:19px;line-height:1.3}
+.status p,.miss p{margin:5px 0;line-height:1.5}
+.solar figcaption,.solar .note{font-size:14px;line-height:1.55;color:#465047}
+.totals{max-width:720px}
+.totals :is(th,td){padding:10px 6px}
+.totals tbody tr:last-child{border-top:2px solid #608077}
+.solar .miss{margin:24px 0;max-width:780px;border-block:1px solid #acc2ba;background:#eaf2ee;padding:18px}
+.miss h4{font-size:19px;margin:0 0 14px}
+.miss ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 16px;padding:0}
+.miss li{margin:0;font-size:15px;line-height:1.4}
+.miss li strong{display:block;font:600 24px/1.4 ui-monospace,monospace;color:var(--sea)}
+.solar details p{font-size:16px;max-width:72ch}
+.solar details summary{min-height:44px}
+@media(max-width:640px){
+ .switches label{flex:1 1 100%}
+ .solar table{font-size:14px}
+ .instrument :is(th,td){padding:8px 2px}
+ .instrument th:first-child{width:3.7em}
+ .instrument th:nth-child(2){width:6.6em}
+ .instrument th:last-child{width:5.1em}
+ .instrument thead th{font-size:13px}
+ .ticks,.axis-label{display:none}
+ .instrument .axis:before{content:'Angle'}
+ .track:before{width:9px;height:9px}
+ .totals :is(th,td){padding:9px 3px}
+ .miss ol{display:block}
+ .miss li{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:9px 0;border-bottom:1px solid #abbdb0}
+ .miss li strong{font-size:19px}
+ .status strong{font-size:17px}
+}
+@media(forced-colors:active){.track:before{background:CanvasText;forced-color-adjust:none}}

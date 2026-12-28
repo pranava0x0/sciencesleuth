@@ -1,0 +1,673 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [
+  "Formost Advanced Creations"
+ ],
+ "searches": [
+  {
+   "filter": "Supplier",
+   "value": "Formost Advanced Creations",
+   "results": 21
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "BPA-KVO-24-2569346",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Base Year Mod 1 - DC-RFQ-24-FR0-04-BY2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C12264",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C1300",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C14621-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C14733-V6",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17343-V3",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17343-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17343-V5",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17343-V6",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17354-V4",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17354-V5",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C17354-V7",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C18927",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "C19765-V2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW11986-TO1",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "CW90177",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "DC-RFQ-24-FR0-04-BY2",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "KVO-24-256349",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "PO Issue",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Quote no 66475 & line2 66478 DFS BPA no DC-RFQ-24-FR0-04-BY2 Base Year",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "Quote no 66637 dated 12/12/24",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK216492",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "RK227325",
+   "results": 0
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "quoted pricing 7-12-24 (BPA mod)",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "BPA-KVO-24-2569346",
+  "Base Year Mod 1 - DC-RFQ-24-FR0-04-BY2",
+  "C12264",
+  "C1300",
+  "C14621-V2",
+  "C14733-V6",
+  "C17343-V3",
+  "C17343-V4",
+  "C17343-V5",
+  "C17343-V6",
+  "C17354-V4",
+  "C17354-V5",
+  "C17354-V7",
+  "C18927",
+  "C19765-V2",
+  "CW11986-TO1",
+  "CW90177",
+  "DC-RFQ-24-FR0-04-BY2",
+  "KVO-24-256349",
+  "PO Issue",
+  "Quote no 66475 & line2 66478 DFS BPA no DC-RFQ-24-FR0-04-BY2 Base Year",
+  "Quote no 66637 dated 12/12/24",
+  "RK216492",
+  "RK227325",
+  "quoted pricing 7-12-24 (BPA mod)"
+ ],
+ "rows": [
+  {
+   "contract": "CW65110",
+   "title": "Agency Business Cards",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 3",
+   "start": "2021-10-01",
+   "end": "2022-09-30",
+   "award": "2018-10-01",
+   "amount": 10000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW62120",
+   "title": "Consolidated Agency Wide Printing",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Health Care Finance (DHCF)"
+   ],
+   "period": "Option 4",
+   "start": "2022-06-11",
+   "end": "2023-06-10",
+   "award": "2018-06-19",
+   "amount": 156022.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW83502",
+   "title": "FY20 DCSS Formost Advanced Creations, LLC",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    null
+   ],
+   "period": "Option 2",
+   "start": "2022-06-29",
+   "end": "2023-06-28",
+   "award": "2020-06-29",
+   "amount": 750000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW83502-Option 2-Modifications-Modification No. M0003  Living Wage  .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpns2MDc2RDVGRC1DNTdCLTRBQzgtOTg0NC1BNzM4MTFEMTlBRUR9"
+    },
+    {
+     "name": "CW83502-Option 2-Modifications-Modification No. M0005 - COVID-19.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpntGMDVEMTNBNy03NzlELTRFRTQtQjc5NC01RkE5ODRDNkNBQUZ9"
+    },
+    {
+     "name": "CW83502-Option 2-Modifications-Optin Year One - Mod No. M0002.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpntBRkI2RUI0Qy1BRDA5LTQ3NzEtOTJGQi02MDk5OURBNTZDOTh9"
+    },
+    {
+     "name": "CW83502-Option 2-D&Fs-Determination and Findings.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpnsxRTNFNEU5Qy1FNEVELTQ1RTUtQUU3Qi1CM0ZCQzc5MUNCREZ9"
+    },
+    {
+     "name": "CW83502-Option 2-Modifications-Modification No. M0004 - Option Year Two.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpns0RTM0QkRFRi00MjY1LTQ1N0MtOUE2RC0yNTIzRDYwRkQyNzd9"
+    },
+    {
+     "name": "CW83502-Option 2-Contract Award-Contract No. CW83502.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpns4NkQwNzBDNC1DRTJDLTRFQzktOTExOC04M0VCRDVFMzgyM0R9"
+    },
+    {
+     "name": "CW83502-Option 2-Modifications-Living Wage - Modification No M0001.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDLCpnsyMUZDREYwQi0zOEFELTRGMjEtQUVDNC00REFFQkE1NTYxNTl9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW83411",
+   "title": "DCSS-Advertising & Novelties-Formost Advanced Creations",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 2",
+   "start": "2022-07-21",
+   "end": "2023-07-20",
+   "award": "2020-07-21",
+   "amount": 400000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW65110",
+   "title": "Agency Business Cards",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Employment Services (DOES)"
+   ],
+   "period": "Option 4",
+   "start": "2022-10-01",
+   "end": "2023-09-30",
+   "award": "2018-10-01",
+   "amount": 100000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW104489",
+   "title": "Promotional Products",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Insurance, Securities and Banking (DISB)"
+   ],
+   "period": "Base Period",
+   "start": "2022-12-14",
+   "end": "2023-12-13",
+   "award": "2022-12-13",
+   "amount": 171972.54,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW105953",
+   "title": "DCKT FY23 - Print and Mail Services",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Public Works (DPW)"
+   ],
+   "period": "Base Period",
+   "start": "2023-02-27",
+   "end": "2023-09-30",
+   "award": "2023-02-27",
+   "amount": 164552.76,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW105953-Base Period-Contract Award-CW105953 - OWD-Printing and Mailing Services signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDU5NTPCpkJhc2UgUGVyaW9kwqZ7OEZEQjEzN0MtMjlDOS00NDQ4LUFFRjktRDlFRjhFRTMxNUY3fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW83502",
+   "title": "FY20 DCSS Formost Advanced Creations, LLC",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    null
+   ],
+   "period": "Option 3",
+   "start": "2023-06-29",
+   "end": "2024-06-28",
+   "award": "2020-06-29",
+   "amount": 750000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW83502-Option 3-Modifications-Modification No. M0003  Living Wage  .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpns3REQ2RTkyMy01MzAyLTQzMTEtQTc5OC0xRkQ1OEY2Q0YyRkN9"
+    },
+    {
+     "name": "CW83502-Option 3-Contract Award-Contract No. CW83502.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpns1NTE0Qzg1MS1GRkZFLTRDOTYtQjk2Qy01N0UwMTE1NzBFOUF9"
+    },
+    {
+     "name": "CW83502-Option 3-Modifications-Modification No. M0007 - Option Year Three.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpnsxRDY4RDY2NS1CMjM5LTQ0NzMtQTQ4RS1FMEE1OEI1QjJENzh9"
+    },
+    {
+     "name": "CW83502-Option 3-Modifications-Modificaton No. M0006- Living Wage.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpntGNDcyRDg5Qi01RkU2LTQ4MEMtOTNCOC01NTgxODZDMzE5OTd9"
+    },
+    {
+     "name": "CW83502-Option 3-Modifications-Living Wage - Modification No M0001.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpns5RThGMjkyOC1DMUUwLTRCOUEtQUQxOC0zNDhCNEY4RDFDNzd9"
+    },
+    {
+     "name": "CW83502-Option 3-D&Fs-Determination and Findings.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpnsyMkQ2ODhEMi1FODNBLTQxOTItQjA3OC1ENjk5RkJFNUVDQTN9"
+    },
+    {
+     "name": "CW83502-Option 3-Modifications-Modification No. M0005 - COVID-19.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpnszMjRGOEE2Qy0xNzI1LTRCQjctQTg2QS0wRUEyMjM3NzMyQkZ9"
+    },
+    {
+     "name": "CW83502-Option 3-Modifications-Optin Year One - Mod No. M0002.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpns4ODE4QzlGQi02NThCLTRBNkQtQUJBRi1FMzZCMThGQjczNzB9"
+    },
+    {
+     "name": "CW83502-Option 3-Modifications-Modification No. M0004 - Option Year Two.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1c4MzUwMsKmT3B0aW9uIDPCpns3OUEwRjYyNC01OEUxLTQ5M0QtQTg1Mi03RDVCQUQ4OEYxMDN9"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109101",
+   "title": "Agency Wide Printing Services",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Health Care Finance (DHCF)"
+   ],
+   "period": "Base Period",
+   "start": "2023-07-13",
+   "end": "2024-07-12",
+   "award": "2023-07-03",
+   "amount": 114048.57,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW109101-Base Period-D&Fs-DF Price Reasonableness .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkxMDHCpkJhc2UgUGVyaW9kwqZ7MDJENzU5MEEtQThGNS00MEZCLUFENkItNUUzNUVEQ0I5RUJGfQ%3D%3D"
+    },
+    {
+     "name": "CW109101-Base Period-Contract Award-CW109101-Contract-Agency Wide printing.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkxMDHCpkJhc2UgUGVyaW9kwqZ7MDQxODUxOTQtOTAxNy00OTIzLUE3ODEtMDQ1MTI2MDJBNDI1fQ%3D%3D"
+    },
+    {
+     "name": "CW109101-Base Period-D&Fs-D&F Contractor Responsibility- .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMDkxMDHCpkJhc2UgUGVyaW9kwqZ7MTEzQzAyNzUtRTkyMy00RTRGLUI4NTQtQjI4REM0QjY5QjVEfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW83411",
+   "title": "DCSS-Advertising & Novelties-Formost Advanced Creations",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 3",
+   "start": "2023-07-21",
+   "end": "2024-07-20",
+   "award": "2020-07-21",
+   "amount": 400000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW110921",
+   "title": "DHS-Supplies for Employees",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Human Services (DHS)"
+   ],
+   "period": "Base Period",
+   "start": "2023-09-06",
+   "end": "2023-09-30",
+   "award": "2023-09-06",
+   "amount": 22308.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW110921-Base Period-Contract Award-Executed CW110921 - FAC.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTA5MjHCpkJhc2UgUGVyaW9kwqZ7OEQzMzhDMDQtNTVBNC00Q0FDLTk4MzItQjZENjUxQjNBNjkyfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115624",
+   "title": "Stuff We All Get (SWAG) and Promotional Items",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Public Works (DPW)"
+   ],
+   "period": "Base Period",
+   "start": "2024-04-01",
+   "end": "2025-03-31",
+   "award": "2024-04-01",
+   "amount": 250000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115624-Base Period-Contract Award-CW115624-CON-0-Formost Advance Creations Contract FE R.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU2MjTCpkJhc2UgUGVyaW9kwqZ7RTQxNjVEMzMtRTc3RC00Nzk2LUE3MUEtRTNBOTk5RTBEMzc5fQ%3D%3D"
+    },
+    {
+     "name": "CW115624-Base Period-D&Fs-CW115624-DET-0-Formost DF Responsibility FE.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU2MjTCpkJhc2UgUGVyaW9kwqZ7MDU3NTkwQkMtNjIwQy00MUE0LUJEQUEtNDEyMEIyNjYwNjYzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109101",
+   "title": "Agency Wide Printing Services",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Health Care Finance (DHCF)"
+   ],
+   "period": "Option 1",
+   "start": "2024-07-13",
+   "end": "2025-07-12",
+   "award": "2023-07-03",
+   "amount": 114048.57,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115732",
+   "title": "DCSS-OSG20246-Office Supplies-Formost Advanced Creations, LLC",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    null
+   ],
+   "period": "Base Period",
+   "start": "2024-07-17",
+   "end": "2025-07-16",
+   "award": "2024-07-17",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115732-Base Period-Contract Award-CW115732-Final Award Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpkJhc2UgUGVyaW9kwqZ7MzUwQTI0NzItQzRBRi00RDkzLTgyOUQtMDFFQTg5MDMwREIzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW83411",
+   "title": "DCSS-Advertising & Novelties-Formost Advanced Creations",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Option 4",
+   "start": "2024-07-21",
+   "end": "2025-07-20",
+   "award": "2020-07-21",
+   "amount": 400000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW127545",
+   "title": "Formost Advanced Creations, LLC- DCSS- PDMS",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    null
+   ],
+   "period": "Base Period",
+   "start": "2025-07-09",
+   "end": "2026-07-08",
+   "award": "2025-06-25",
+   "amount": 750000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW127545-Base Period-Contract Award-CW127545- Formost Advanced Creations- PDMS executed Base Contract award 2.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjc1NDXCpkJhc2UgUGVyaW9kwqZ7MEU0Q0UxMDctNTE4NC00NDM4LUJGOUYtNTUyMzA3QTgyOTFDfQ%3D%3D"
+    },
+    {
+     "name": "CW127545-Base Period-D&Fs-CW127545 Formost Advanced Creation LLC executed D and F.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjc1NDXCpkJhc2UgUGVyaW9kwqZ7NTA1RkM2MzQtMjA0RS00NjMwLTkwMEUtNDNFRTk2NTlEMTIzfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109101",
+   "title": "Agency Wide Printing Services",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Health Care Finance (DHCF)"
+   ],
+   "period": "Option 2",
+   "start": "2025-07-13",
+   "end": "2026-07-12",
+   "award": "2023-07-03",
+   "amount": 114048.57,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115732",
+   "title": "DCSS-OSG20246-Office Supplies-Formost Advanced Creations, LLC",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    null
+   ],
+   "period": "Option 1",
+   "start": "2025-07-17",
+   "end": "2026-07-16",
+   "award": "2024-07-17",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115732-Option 1-Modifications-MODS-1-3.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAxwqZ7MTk2OTUwRDUtODlCMy00MDA5LTlBNjMtQTk4QUJFNjA3RDNBfQ%3D%3D"
+    },
+    {
+     "name": "CW115732-Option 1-Contract Award-CW115732-Final Award Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAxwqZ7RDYzQ0ZDOTYtQkY4Qi00NDMzLTg2NzQtOTY5RkM5MjI1NUU1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW128301",
+   "title": "CW128301-Formost Advance Creations, LLC Advertising Novelties, Souvenirs, Promotional and Speciality Products",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Contracting and Procurement (OCP)"
+   ],
+   "period": "Base Period",
+   "start": "2025-10-22",
+   "end": "2026-10-21",
+   "award": "2025-10-22",
+   "amount": 950000.0,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW128301-Base Period-Contract Award-Executed CW128301-Foremost Creations.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjgzMDHCpkJhc2UgUGVyaW9kwqZ7ODZGNzVGRDctMjQyQi00QkQ0LUFGQUYtQ0IwRkQ3Njk2NjhBfQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW109101",
+   "title": "Agency Wide Printing Services",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    "Health Care Finance (DHCF)"
+   ],
+   "period": "Option 3",
+   "start": "2026-07-13",
+   "end": "2027-07-12",
+   "award": "2023-07-03",
+   "amount": 114048.57,
+   "contract_type": "Firm Fixed Price",
+   "market_type": "Set Aside",
+   "documents": [],
+   "found_by": "supplier name"
+  },
+  {
+   "contract": "CW115732",
+   "title": "DCSS-OSG20246-Office Supplies-Formost Advanced Creations, LLC",
+   "vendor": "Formost Advanced Creations",
+   "agencies": [
+    null
+   ],
+   "period": "Option 2",
+   "start": "2026-07-17",
+   "end": "2027-07-16",
+   "award": "2024-07-17",
+   "amount": 950000.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Set Aside",
+   "documents": [
+    {
+     "name": "CW115732-Option 2-Modifications-M0005- Way to Work-CW115732.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAywqZ7Qjg1RUUyOUMtQTY5NC00NkZFLTg2QjItRThBQkEyNEMzOEFGfQ%3D%3D"
+    },
+    {
+     "name": "CW115732-Option 2-Modifications-M0004- Changing CO-CW115732.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAywqZ7NUQxNUI3RkEtNDIwOS00RTJELTgwQzAtNUJEQkUwNjVEOUVEfQ%3D%3D"
+    },
+    {
+     "name": "CW115732-Option 2-Modifications-M0006- Option Year 2-CW115732.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAywqZ7QzI2MDU3OTctMEQ2Ri00NEJGLThFRkQtMkZDOUMxQUY3QjdFfQ%3D%3D"
+    },
+    {
+     "name": "CW115732-Option 2-Modifications-MODS-1-3.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAywqZ7MzEyRjRFNjktREM4MC00QkM2LUFERDEtOTc5ODk3RkJBQ0I2fQ%3D%3D"
+    },
+    {
+     "name": "CW115732-Option 2-Contract Award-CW115732-Final Award Contract.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMTU3MzLCpk9wdGlvbiAywqZ7RjhDODc5MTQtMUFDQi00MzE0LTk4RkMtMUZEMEUxQjU0N0Y1fQ%3D%3D"
+    }
+   ],
+   "found_by": "supplier name"
+  }
+ ]
+}

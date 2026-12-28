@@ -1,0 +1,362 @@
+{
+  "groups": [
+    {
+      "agency": "DCPS",
+      "supplier": "METROPOLITAN OFFICE PRODUCTS",
+      "title": "CLUSTER8_FY24_CARDOZOEC_METROPOLITAN OFFICE PRODUCTS EDUCATIONAL SUPPLIES",
+      "orders": 4,
+      "total": 24841.74,
+      "screen_amount": 10000,
+      "rows": [
+        {
+          "OBJECT_ID": 120252,
+          "PONUMBER": "PO710238",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "C12770-V3",
+          "SUPPLIER": "METROPOLITAN OFFICE PRODUCTS",
+          "POTOTAL": 9999.82,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "DCPS",
+          "ORDEREDDATE": 1720649177000,
+          "POTITLE": "Cluster8_FY24_CardozoEC_Metropolitan Office Products Educational Supplies",
+          "REQUISTIONNUMBER": "RK278918"
+        },
+        {
+          "OBJECT_ID": 18470,
+          "PONUMBER": "PO710458",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "C12770-V3",
+          "SUPPLIER": "METROPOLITAN OFFICE PRODUCTS",
+          "POTOTAL": 2423.81,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "DCPS",
+          "ORDEREDDATE": 1721147783000,
+          "POTITLE": "Cluster8_FY24_CardozoEC_Metropolitan Office Products Educational Supplies",
+          "REQUISTIONNUMBER": "RK278909"
+        },
+        {
+          "OBJECT_ID": 141984,
+          "PONUMBER": "PO710468",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "C13260-V5",
+          "SUPPLIER": "METROPOLITAN OFFICE PRODUCTS",
+          "POTOTAL": 2423.81,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "DCPS",
+          "ORDEREDDATE": 1721151390000,
+          "POTITLE": "Cluster8_FY24_CardozoEC_Metropolitan Office Products Educational Supplies",
+          "REQUISTIONNUMBER": "RK279093"
+        },
+        {
+          "OBJECT_ID": 56324,
+          "PONUMBER": "PO710574",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "C12770-V3",
+          "SUPPLIER": "METROPOLITAN OFFICE PRODUCTS",
+          "POTOTAL": 9994.3,
+          "FISCALYEAR": "2024",
+          "AGENCY_ACRONYM": "DCPS",
+          "ORDEREDDATE": 1721253780000,
+          "POTITLE": "Cluster8_FY24_CardozoEC_Metropolitan Office Products EDUCATIONAL SUPPLIES",
+          "REQUISTIONNUMBER": "RK279060"
+        }
+      ]
+    },
+    {
+      "agency": "OSSE",
+      "supplier": "ADVANCED NETWORK CONSULTING",
+      "title": "FY23 - OSSE -DELL IT EQUIPMENT ON BPA W/ANC TECHNICAL - FEDERAL FUNDING - READY FOR APPROVAL (WPP)-",
+      "orders": 2,
+      "total": 198180,
+      "screen_amount": 100000,
+      "rows": [
+        {
+          "OBJECT_ID": 37395,
+          "PONUMBER": "PO685218",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "C16679-V4",
+          "SUPPLIER": "ADVANCED NETWORK CONSULTING",
+          "POTOTAL": 99090,
+          "FISCALYEAR": "2023",
+          "AGENCY_ACRONYM": "OSSE",
+          "ORDEREDDATE": 1679697902000,
+          "POTITLE": "FY23 - OSSE -Dell IT Equipment on BPA w/ANC Technical  - Federal Funding - Ready for Approval (WPP)-",
+          "REQUISTIONNUMBER": "RK242605"
+        },
+        {
+          "OBJECT_ID": 247989,
+          "PONUMBER": "PO685423",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "C16679-V4",
+          "SUPPLIER": "ADVANCED NETWORK CONSULTING",
+          "POTOTAL": 99090,
+          "FISCALYEAR": "2023",
+          "AGENCY_ACRONYM": "OSSE",
+          "ORDEREDDATE": 1680125991000,
+          "POTITLE": "FY23 - OSSE -Dell IT Equipment on BPA w/ANC Technical  - Federal Funding - Ready for Approval (WPP)-",
+          "REQUISTIONNUMBER": "RK243218"
+        }
+      ]
+    },
+    {
+      "agency": "DCPS",
+      "supplier": "7 POINTE PLANNING INC.",
+      "title": "CLUSTER 8_DUNBAR HS_FY23_LOCAL_ NEED BY 8/1/23_7 POINTE PLANNING INC._ENSURE EXCELLENCE SCHOOLS",
+      "orders": 2,
+      "total": 19986.65,
+      "screen_amount": 10000,
+      "rows": [
+        {
+          "OBJECT_ID": 43939,
+          "PONUMBER": "PO688518-V2",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "N/A",
+          "SUPPLIER": "7 POINTE PLANNING INC.",
+          "POTOTAL": 9989.2,
+          "FISCALYEAR": "2023",
+          "AGENCY_ACRONYM": "DCPS",
+          "ORDEREDDATE": 1690837768000,
+          "POTITLE": "Cluster 8_Dunbar HS_FY23_Local_ Need by 8/1/23_7 Pointe Planning Inc._Ensure Excellence Schools",
+          "REQUISTIONNUMBER": "RK245939-V2"
+        },
+        {
+          "OBJECT_ID": 22791,
+          "PONUMBER": "PO688517-V2",
+          "STATUS": "Received",
+          "CONTRACTNUMBER": "N/A",
+          "SUPPLIER": "7 POINTE PLANNING INC.",
+          "POTOTAL": 9997.45,
+          "FISCALYEAR": "2023",
+          "AGENCY_ACRONYM": "DCPS",
+          "ORDEREDDATE": 1690841348000,
+          "POTITLE": "Cluster 8_Dunbar HS_FY23_Local_ Need by 8/1/23_7 Pointe Planning Inc._Ensure Excellence Schools",
+          "REQUISTIONNUMBER": "RK245933-V2"
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO710238"
+      },
+      "retrieved_utc": "2026-12-22T15:33:58.772232+00:00",
+      "source_sha256": "3517c56a108f3b8e3d35eaba6d85d6ab96755b699973365238b3a4fb95a9df6d",
+      "rows": [
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO710238",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$9,999.82",
+          "PaymentDate": "10/22/2024",
+          "VoucherNumber": "VOO04892",
+          "ContractNumber": "C12770-V3"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO710458"
+      },
+      "retrieved_utc": "2026-12-22T15:33:59.839804+00:00",
+      "source_sha256": "4225844571053957a76c36e86b01191d315ae6df87db8a4233c4c2fce129486c",
+      "rows": [
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO710458",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$2,423.81",
+          "PaymentDate": "10/12/2024",
+          "VoucherNumber": "VOO02809",
+          "ContractNumber": "C12770-V3"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO710468"
+      },
+      "retrieved_utc": "2026-12-22T15:34:00.703824+00:00",
+      "source_sha256": "c503d6f07bb9a46a990d2bbbe9dc313dba98719d74d6e5f8ad736e5dede93805",
+      "rows": [
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO710468",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$2,423.81",
+          "PaymentDate": "10/22/2024",
+          "VoucherNumber": "VOO04921",
+          "ContractNumber": "C13260-V5"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO710574"
+      },
+      "retrieved_utc": "2026-12-22T15:34:01.809321+00:00",
+      "source_sha256": "e19dea9020415615ec42885142d89852f920c9bd768499a008f2b2b8486ad7f6",
+      "rows": [
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO710574",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$9,994.30",
+          "PaymentDate": "10/22/2024",
+          "VoucherNumber": "VOO02766",
+          "ContractNumber": "C12770-V3"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO685218"
+      },
+      "retrieved_utc": "2026-12-22T15:34:03.111395+00:00",
+      "source_sha256": "b2534bd02999899cfe263d16c4826fe750b853d4371adb742f002f51f8c1e082",
+      "rows": [
+        {
+          "AgencyName": "OSSE",
+          "PONumber": "PO685218",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$99,090.00",
+          "PaymentDate": "6/13/2023",
+          "VoucherNumber": "VOM11312",
+          "ContractNumber": "C16679-V4"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO685423"
+      },
+      "retrieved_utc": "2026-12-22T15:34:04.085381+00:00",
+      "source_sha256": "d8fcdafcce7a64791e2b401e7460d001c422507e362b0543345e74a4f3fa2c6c",
+      "rows": [
+        {
+          "AgencyName": "OSSE",
+          "PONumber": "PO685423",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$99,090.00",
+          "PaymentDate": "6/17/2023",
+          "VoucherNumber": "VOM27272",
+          "ContractNumber": "C16679-V4"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO688518"
+      },
+      "retrieved_utc": "2026-12-22T15:34:05.106347+00:00",
+      "source_sha256": "a730ae3e77a9b0bc18b1f574899b2933aaea9232229f0eed2ba586b7b3f58c11",
+      "rows": [
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO688518",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$9,985.20",
+          "PaymentDate": "11/21/2023",
+          "VoucherNumber": "VOM87691",
+          "ContractNumber": "N/A"
+        },
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO688518",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$4.00",
+          "PaymentDate": "10/7/2023",
+          "VoucherNumber": "VOM65899",
+          "ContractNumber": "N/A"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    },
+    {
+      "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+      "request": {
+        "PONumber": "PO688517"
+      },
+      "retrieved_utc": "2026-12-22T15:34:06.241595+00:00",
+      "source_sha256": "1b6410c8e182ee4d5b7f0e7ac0b83e6261e7fdb1af065743c277b600f2869dd8",
+      "rows": [
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO688517",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$9,993.45",
+          "PaymentDate": "10/21/2023",
+          "VoucherNumber": "VOM66905",
+          "ContractNumber": "N/A"
+        },
+        {
+          "AgencyName": "DCPS",
+          "PONumber": "PO688517",
+          "InvoiceNumber": null,
+          "InvoiceDate": null,
+          "VoucherAmount": "$4.00",
+          "PaymentDate": "10/3/2023",
+          "VoucherNumber": "VOM65898",
+          "ContractNumber": "N/A"
+        }
+      ],
+      "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+    }
+  ],
+  "contracts": [
+    {
+      "number": "C12770-V3",
+      "returned_count": 0,
+      "rows": []
+    },
+    {
+      "number": "C12770",
+      "returned_count": 0,
+      "rows": []
+    },
+    {
+      "number": "C13260-V5",
+      "returned_count": 0,
+      "rows": []
+    },
+    {
+      "number": "C13260",
+      "returned_count": 0,
+      "rows": []
+    },
+    {
+      "number": "C16679-V4",
+      "returned_count": 0,
+      "rows": []
+    },
+    {
+      "number": "C16679",
+      "returned_count": 0,
+      "rows": []
+    }
+  ],
+  "coverage": 93215,
+  "limits": "Distinct vouchers do not establish distinct invoices or deliveries. No improper purchase established."
+}

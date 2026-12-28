@@ -1,0 +1,753 @@
+{
+  "updated_at": "2026-12-18T18:27:01.088808-05:00",
+  "timezone": "America/New_York",
+  "payment_coverage": {
+    "updated_at": "2026-12-18T18:21:57.747962-05:00",
+    "raw_file": "data/raw/new/history/streetcar-payments-by-contract.json",
+    "source_url": "https://contracts.ocp.dc.gov/api/payments/search",
+    "response_filters": [],
+    "request_caveat": "Original request used an unsupported ContractNumber filter; API silently discarded it and returned empty response filters. This file is a broad unfiltered response, not a streetcar-only response.",
+    "sha256": "95a44c17bfe3f119cedc98a583af992fde9fbbce5fe7f0f360db1303c4a62090",
+    "bytes": 268337625,
+    "returned_rows": 889324,
+    "distinct_response_ids": 875149,
+    "earliest_payment_date": "2016-10-06",
+    "latest_payment_date": "2026-12-19",
+    "rows_by_calendar_year": {
+      "2016": 12142,
+      "2017": 97840,
+      "2018": 97196,
+      "2019": 95576,
+      "2020": 86250,
+      "2021": 88406,
+      "2022": 94726,
+      "2023": 93599,
+      "2024": 83434,
+      "2025": 72205,
+      "2026": 67950
+    },
+    "invalid_dates_count": 0,
+    "limitations": [
+      "Returned rows are not necessarily unique vouchers or payments; response IDs can repeat.",
+      "The public payment portal is not a complete District expenditure ledger and earliest date is source availability, not procurement inception.",
+      "A negative or credit payment would require documentation before attribution to an audit recovery.",
+      "No separate total-count endpoint or pagination completeness proof has been obtained for this large response."
+    ],
+    "streetcar_exact_contract_local_match": {
+      "contract_number": "DCKA-2010-C-0145",
+      "rows": 59,
+      "distinct_response_ids": 59,
+      "earliest_payment_date": "2016-11-21",
+      "latest_payment_date": "2019-10-04",
+      "negative_or_parenthesized_payment_rows": 0,
+      "actual_recovery_proven": false,
+      "note": "All locally matched rows predate the September2020 audit; absence of later portal rows is not proof of no cash recovery, offset or settlement."
+    }
+  },
+  "payment_identity_quality": {
+    "repeated_id_groups": 8552,
+    "rows_beyond_first_per_id": 14175,
+    "groups_with_different_fields": {
+      "paymentDate": 7200,
+      "paymentNumber": 7651,
+      "voucherNumber": 5683,
+      "paymentAmount": 6802,
+      "voucherAmount": 5749,
+      "vendorName": 306,
+      "agencyName": 223
+    },
+    "deduplication_rule": "No deduplication by response ID. Full rows retained; candidate voucher totals withheld when IDs/vouchers repeat, voucher numbers are absent, or dates are future.",
+    "payment_amount_caution": "paymentAmount can be whole-check/batch value and is not attributable to one PO. voucherAmount is separately labeled and not proof of cleared cash.",
+    "future_dated_rows": 15
+  },
+  "historical_screen": {
+    "distinct_nonblank_full_pos": 258900,
+    "screen": "At least two positive orders no more than $10,000 sharing requisition or exact title, vendor, agency and America/New_York order day; combined commitments greater than $10,000. Number in $9,500\u2013$10,000 band retained as a screen feature, not an exclusion.",
+    "groups": 131,
+    "groups_with_exact_vendor_payment_rows": 47,
+    "exact_vendor_payment_rows_across_groups": 382,
+    "raw_cluster_file": "data/raw/new/history/related-purpose-payment-clusters.json",
+    "limitations": [
+      "$10,000 screen is not a determination of historically applicable procurement thresholds.",
+      "PO ORDEREDDATE can be revision date, not original commitment date.",
+      "Requester name does not establish a personal relationship or procurement authority.",
+      "Exact vendor matches are conservative; unverified name variants are not joined.",
+      "A shared title/requisition and multiple small orders can have lawful administrative or program reasons.",
+      "FK0 individual support records excluded from leads.",
+      "Portal payment records can contain duplicate IDs, reissued checks and future dates; raw amounts retained and ambiguous sums withheld."
+    ]
+  },
+  "examples": [
+    {
+      "id": "hist-b095671a126f",
+      "date": "2017-08-17",
+      "vendor": "MACKIN BOOK CO DBA MACKIN EDUC",
+      "agency_code": "GA0",
+      "shared_fields": [
+        "REQUISTIONNUMBER",
+        "POTITLE"
+      ],
+      "shared_value": "RQ962380",
+      "po_commitments_sum_usd": "24665.0",
+      "orders": [
+        {
+          "po": "PO567739",
+          "po_total_usd": 2123.0,
+          "title": "FY17 Inner Core Library Programs (Modernization Mackin $740,664.96 )",
+          "requisition": "RQ962380",
+          "contract": "R170704",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF16602",
+              "payment_date": "9/27/2017",
+              "voucher_amount": "$2,123.00",
+              "portal_response_id": "UE81Njc3MznCpjUwNzAyMA=="
+            }
+          ]
+        },
+        {
+          "po": "PO567738",
+          "po_total_usd": 2751.0,
+          "title": "FY17 Inner Core Library Programs (Modernization Mackin $740,664.96 )",
+          "requisition": "RQ962380",
+          "contract": "R170704",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF20808",
+              "payment_date": "10/6/2017",
+              "voucher_amount": "$2,751.00",
+              "portal_response_id": "UE81Njc3MzjCpjUwNzQ3NA=="
+            }
+          ]
+        },
+        {
+          "po": "PO567740",
+          "po_total_usd": 10000.0,
+          "title": "FY17 Inner Core Library Programs (Modernization Mackin $740,664.96 )",
+          "requisition": "RQ962380",
+          "contract": "R170704",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF20755",
+              "payment_date": "10/6/2017",
+              "voucher_amount": "$9,325.48",
+              "portal_response_id": "UE81Njc3NDDCpjUwNzczMw=="
+            },
+            {
+              "voucher_number": "VOF20797",
+              "payment_date": "10/6/2017",
+              "voucher_amount": "$674.52",
+              "portal_response_id": "UE81Njc3NDDCpjUwODE3NQ=="
+            }
+          ]
+        },
+        {
+          "po": "PO567737",
+          "po_total_usd": 5576.0,
+          "title": "FY17 Inner Core Library Programs (Modernization Mackin $740,664.96 )",
+          "requisition": "RQ962380",
+          "contract": "R170704",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF16598",
+              "payment_date": "9/27/2017",
+              "voucher_amount": "$5,576.00",
+              "portal_response_id": "UE81Njc3MzfCpjUwNzA0MA=="
+            }
+          ]
+        },
+        {
+          "po": "PO567736",
+          "po_total_usd": 4215.0,
+          "title": "FY17 Inner Core Library Programs (Modernization Mackin $740,664.96 )",
+          "requisition": "RQ962380",
+          "contract": "R170704",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF20820",
+              "payment_date": "10/6/2017",
+              "voucher_amount": "$112.89",
+              "portal_response_id": "UE81Njc3MzbCpjUwOTE0OQ=="
+            },
+            {
+              "voucher_number": "VOF18908",
+              "payment_date": "10/2/2017",
+              "voucher_amount": "$4,076.28",
+              "portal_response_id": "UE81Njc3MzbCpjUwNzkxMA=="
+            }
+          ]
+        }
+      ],
+      "payment_join": {
+        "match_basis": "exact full PO number and vendor string after case/whitespace normalization only",
+        "raw_exact_vendor_rows": 7,
+        "distinct_full_row_tuples": 7,
+        "same_po_other_vendor_rows": 0,
+        "ambiguous_response_ids": [],
+        "repeated_voucher_numbers": [],
+        "future_dated_rows": 0,
+        "unambiguous_reported_voucher_amount_sum_usd": "24639.17",
+        "note": "Voucher sum withheld if response IDs or voucher numbers repeat, voucher numbers are absent, or dates are in the future. paymentAmount may be a whole-check/batch amount and is not summed by PO. Voucher values do not prove bank clearing; no recovery or misconduct inferred."
+      },
+      "assessment": "Same requisition and title refer to a larger $740,664.96 library modernization project and contain contract R170704. Multiple POs may allocate work within an existing procurement; no evidence of evading competition established.",
+      "review_status": "Linked records; no misconduct determination",
+      "po_source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO567739%27%2C%27PO567738%27%2C%27PO567740%27%2C%27PO567737%27%2C%27PO567736%27%29&outFields=%2A&returnGeometry=false",
+      "payment_source_url": "https://contracts.ocp.dc.gov/payments/search"
+    },
+    {
+      "id": "hist-ac49ada77776",
+      "date": "2017-10-04",
+      "vendor": "PREMIER OFFICE & MEDICAL SUPPL",
+      "agency_code": "RM0",
+      "shared_fields": [
+        "REQUISTIONNUMBER",
+        "POTITLE"
+      ],
+      "shared_value": "RQ967950",
+      "po_commitments_sum_usd": "18495.00",
+      "orders": [
+        {
+          "po": "PO571021",
+          "po_total_usd": 4623.75,
+          "title": "FY2018/DBH/Property Management/OY4 Con't/Premier Office & Medical Supply/Angela Hill",
+          "requisition": "RQ967950",
+          "contract": "RM-13-RFQ-009-BY4-TLW",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF63566",
+              "payment_date": "3/13/2018",
+              "voucher_amount": "$1,294.65",
+              "portal_response_id": "UE81NzEwMjHCplNBSi8yMDE4LzEzODE="
+            },
+            {
+              "voucher_number": "VOF58645",
+              "payment_date": "2/27/2018",
+              "voucher_amount": "$1,109.70",
+              "portal_response_id": "UE81NzEwMjHCplNBSi8yMDE4LzEzNTc="
+            },
+            {
+              "voucher_number": "VOF48607",
+              "payment_date": "1/22/2018",
+              "voucher_amount": "$369.90",
+              "portal_response_id": "UE81NzEwMjHCplNBSi8yMDE4LzEyODE="
+            }
+          ]
+        },
+        {
+          "po": "PO571022",
+          "po_total_usd": 4623.75,
+          "title": "FY2018/DBH/Property Management/OY4 Con't/Premier Office & Medical Supply/Angela Hill",
+          "requisition": "RQ967950",
+          "contract": "RM-13-RFQ-009-BY4-TLW",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF75082",
+              "payment_date": "4/24/2018",
+              "voucher_amount": "$554.85",
+              "portal_response_id": "UE81NzEwMjLCplNBSi8yMDE4LzEzODI="
+            },
+            {
+              "voucher_number": "VOF75084",
+              "payment_date": "4/24/2018",
+              "voucher_amount": "$554.85",
+              "portal_response_id": "UE81NzEwMjLCplNBSi8yMDE4LzEzODM="
+            },
+            {
+              "voucher_number": "VOF75085",
+              "payment_date": "4/24/2018",
+              "voucher_amount": "$739.80",
+              "portal_response_id": "UE81NzEwMjLCplNBSi8yMDE4LzEzOTg="
+            },
+            {
+              "voucher_number": "VOF60158",
+              "payment_date": "3/6/2018",
+              "voucher_amount": "$184.95",
+              "portal_response_id": "UE81NzEwMjLCplNBSi8yMDE4LzEzNTY="
+            },
+            {
+              "voucher_number": "VOF54346",
+              "payment_date": "2/9/2018",
+              "voucher_amount": "$739.80",
+              "portal_response_id": "UE81NzEwMjLCplNBSi8yMDE4LzEyODRB"
+            }
+          ]
+        },
+        {
+          "po": "PO571020",
+          "po_total_usd": 4623.75,
+          "title": "FY2018/DBH/Property Management/OY4 Con't/Premier Office & Medical Supply/Angela Hill",
+          "requisition": "RQ967950",
+          "contract": "RM-13-RFQ-009-BY4-TLW",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF53468",
+              "payment_date": "2/6/2018",
+              "voucher_amount": "$554.85",
+              "portal_response_id": "UE81NzEwMjDCplNBSi8yMDE4LzEyODNB"
+            },
+            {
+              "voucher_number": "VOF53456",
+              "payment_date": "2/6/2018",
+              "voucher_amount": "$1,294.65",
+              "portal_response_id": "UE81NzEwMjDCplNBSi8yMDE4LzEyOTA="
+            },
+            {
+              "voucher_number": "VOF41053",
+              "payment_date": "12/15/2017",
+              "voucher_amount": "$1,294.65",
+              "portal_response_id": "UE81NzEwMjDCplNBSi8yMDE3LzEyNjY="
+            }
+          ]
+        },
+        {
+          "po": "PO571023",
+          "po_total_usd": 4623.75,
+          "title": "FY2018/DBH/Property Management/OY4 Con't/Premier Office & Medical Supply/Angela Hill",
+          "requisition": "RQ967950",
+          "contract": "RM-13-RFQ-009-BY4-TLW",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOF99135",
+              "payment_date": "7/20/2018",
+              "voucher_amount": "$1,479.60",
+              "portal_response_id": "UE81NzEwMjPCplNBSi8yMDE4LzE1NTY="
+            },
+            {
+              "voucher_number": "VOF78119",
+              "payment_date": "5/8/2018",
+              "voucher_amount": "$1,109.70",
+              "portal_response_id": "UE81NzEwMjPCplNBSi8yMDE4LzE0NTQ="
+            },
+            {
+              "voucher_number": "VOF55111",
+              "payment_date": "2/12/2018",
+              "voucher_amount": "$554.85",
+              "portal_response_id": "UE81NzEwMjPCplNBSi8yMDE4LzEyODJB"
+            },
+            {
+              "voucher_number": "VOF41064",
+              "payment_date": "12/15/2017",
+              "voucher_amount": "$554.85",
+              "portal_response_id": "UE81NzEwMjPCplNBSi8yMDE3LzEyNTE="
+            }
+          ]
+        }
+      ],
+      "payment_join": {
+        "match_basis": "exact full PO number and vendor string after case/whitespace normalization only",
+        "raw_exact_vendor_rows": 15,
+        "distinct_full_row_tuples": 15,
+        "same_po_other_vendor_rows": 0,
+        "ambiguous_response_ids": [],
+        "repeated_voucher_numbers": [],
+        "future_dated_rows": 0,
+        "unambiguous_reported_voucher_amount_sum_usd": "12391.65",
+        "note": "Voucher sum withheld if response IDs or voucher numbers repeat, voucher numbers are absent, or dates are in the future. paymentAmount may be a whole-check/batch amount and is not summed by PO. Voucher values do not prove bank clearing; no recovery or misconduct inferred."
+      },
+      "assessment": "Four equal amounts share a requisition and existing option-year-four contract. This is consistent with administrative allocation or scheduled services; invoice content and contract scope needed before drawing conclusions.",
+      "review_status": "Linked records; no misconduct determination",
+      "po_source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO571021%27%2C%27PO571022%27%2C%27PO571020%27%2C%27PO571023%27%29&outFields=%2A&returnGeometry=false",
+      "payment_source_url": "https://contracts.ocp.dc.gov/payments/search"
+    },
+    {
+      "id": "hist-d610f9e6bd84",
+      "date": "2019-04-18",
+      "vendor": "LOLA SINGLETARY",
+      "agency_code": "GD0",
+      "shared_fields": [
+        "REQUISTIONNUMBER",
+        "POTITLE"
+      ],
+      "shared_value": "RK117089",
+      "po_commitments_sum_usd": "15000.0",
+      "orders": [
+        {
+          "po": "PO602736",
+          "po_total_usd": 5000.0,
+          "title": "FY19_GD0_PostSec_GEDPO_Pathways Consultant (LSingletary)3_Split-Local-DYRS-DOC_Ready for DM approval",
+          "requisition": "RK117089",
+          "contract": "WS266738-06",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOH67777",
+              "payment_date": "10/16/2019",
+              "voucher_amount": "$1,225.00",
+              "portal_response_id": "UE82MDI3MzbCpjAxMUI="
+            },
+            {
+              "voucher_number": "VOH67797",
+              "payment_date": "10/16/2019",
+              "voucher_amount": "$925.00",
+              "portal_response_id": "UE82MDI3MzbCpjAxMkI="
+            },
+            {
+              "voucher_number": "VOH51126",
+              "payment_date": "9/16/2019",
+              "voucher_amount": "$1,000.00",
+              "portal_response_id": "UE82MDI3MzbCpjEwQg=="
+            },
+            {
+              "voucher_number": "VOH31581",
+              "payment_date": "8/5/2019",
+              "voucher_amount": "$762.50",
+              "portal_response_id": "UE82MDI3MzbCpjAwOUI="
+            },
+            {
+              "voucher_number": "VOH20731",
+              "payment_date": "6/28/2019",
+              "voucher_amount": "$375.00",
+              "portal_response_id": "UE82MDI3MzbCpjAwOEE="
+            }
+          ]
+        },
+        {
+          "po": "PO602735",
+          "po_total_usd": 10000.0,
+          "title": "FY19_GD0_PostSec_GEDPO_Pathways Consultant (LSingletary)3_Split-Local-DYRS-DOC_Ready for DM approval",
+          "requisition": "RK117089",
+          "contract": "WS266738-06",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOH67776",
+              "payment_date": "10/16/2019",
+              "voucher_amount": "$762.50",
+              "portal_response_id": "UE82MDI3MzXCpjAxMUE="
+            },
+            {
+              "voucher_number": "VOH67779",
+              "payment_date": "10/16/2019",
+              "voucher_amount": "$912.50",
+              "portal_response_id": "UE82MDI3MzXCpjAxMkE="
+            },
+            {
+              "voucher_number": "VOH51111",
+              "payment_date": "9/16/2019",
+              "voucher_amount": "$2,762.50",
+              "portal_response_id": "UE82MDI3MzXCpjEwQQ=="
+            },
+            {
+              "voucher_number": "VOH32318",
+              "payment_date": "8/5/2019",
+              "voucher_amount": "$1,950.00",
+              "portal_response_id": "UE82MDI3MzXCpjAwOUE="
+            },
+            {
+              "voucher_number": "VOH20734",
+              "payment_date": "6/28/2019",
+              "voucher_amount": "$2,112.50",
+              "portal_response_id": "UE82MDI3MzXCpjAwOEI="
+            },
+            {
+              "voucher_number": "VOH10184",
+              "payment_date": "6/3/2019",
+              "voucher_amount": "$1,500.00",
+              "portal_response_id": "UE82MDI3MzXCpjAwN0I="
+            }
+          ]
+        }
+      ],
+      "payment_join": {
+        "match_basis": "exact full PO number and vendor string after case/whitespace normalization only",
+        "raw_exact_vendor_rows": 11,
+        "distinct_full_row_tuples": 11,
+        "same_po_other_vendor_rows": 0,
+        "ambiguous_response_ids": [],
+        "repeated_voucher_numbers": [],
+        "future_dated_rows": 0,
+        "unambiguous_reported_voucher_amount_sum_usd": "14287.50",
+        "note": "Voucher sum withheld if response IDs or voucher numbers repeat, voucher numbers are absent, or dates are in the future. paymentAmount may be a whole-check/batch amount and is not summed by PO. Voucher values do not prove bank clearing; no recovery or misconduct inferred."
+      },
+      "assessment": "Title explicitly refers to local, DYRS and DOC funding splits under one consultant contract. Separate funding sources are a concrete alternative explanation; no official-vendor personal relationship inferred.",
+      "review_status": "Linked records; no misconduct determination",
+      "po_source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO602736%27%2C%27PO602735%27%29&outFields=%2A&returnGeometry=false",
+      "payment_source_url": "https://contracts.ocp.dc.gov/payments/search"
+    },
+    {
+      "id": "hist-941ef939aff5",
+      "date": "2020-09-02",
+      "vendor": "AGE OF MONTESSORI, INC.",
+      "agency_code": "GA0",
+      "shared_fields": [
+        "POTITLE"
+      ],
+      "shared_value": "C7_CAPITOL_HILL_MONTESSORI_FY20_EDUCATIONALSERVICES/EDUCATETHEWHOLECHILD",
+      "po_commitments_sum_usd": "17110.0",
+      "orders": [
+        {
+          "po": "PO628480",
+          "po_total_usd": 8555.0,
+          "title": "C7_Capitol_Hill_Montessori_FY20_EducationalServices/EducateTheWholeChild",
+          "requisition": "RK157255",
+          "contract": "N/A",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOI79249",
+              "payment_date": "9/22/2020",
+              "voucher_amount": "$8,555.00",
+              "portal_response_id": "UE82Mjg0ODDCpkVMMVMyMC02MTU="
+            }
+          ]
+        },
+        {
+          "po": "PO628479",
+          "po_total_usd": 8555.0,
+          "title": "C7_Capitol_Hill_Montessori_FY20_EducationalServices/EducateTheWholeChild",
+          "requisition": "RK157251",
+          "contract": "N/A",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOI79244",
+              "payment_date": "9/22/2020",
+              "voucher_amount": "$8,555.00",
+              "portal_response_id": "UE82Mjg0NznCpkVMMVMyMC02MTQ="
+            }
+          ]
+        }
+      ],
+      "payment_join": {
+        "match_basis": "exact full PO number and vendor string after case/whitespace normalization only",
+        "raw_exact_vendor_rows": 2,
+        "distinct_full_row_tuples": 2,
+        "same_po_other_vendor_rows": 0,
+        "ambiguous_response_ids": [],
+        "repeated_voucher_numbers": [],
+        "future_dated_rows": 0,
+        "unambiguous_reported_voucher_amount_sum_usd": "17110.00",
+        "note": "Voucher sum withheld if response IDs or voucher numbers repeat, voucher numbers are absent, or dates are in the future. paymentAmount may be a whole-check/batch amount and is not summed by PO. Voucher values do not prove bank clearing; no recovery or misconduct inferred."
+      },
+      "assessment": "Two equal educational-services POs share a school and exact purpose but have different requisitions. Contracts, deliverables and invoices needed to determine whether services are distinct.",
+      "review_status": "Linked records; no misconduct determination",
+      "po_source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO628480%27%2C%27PO628479%27%29&outFields=%2A&returnGeometry=false",
+      "payment_source_url": "https://contracts.ocp.dc.gov/payments/search"
+    },
+    {
+      "id": "hist-ce499b039c9d",
+      "date": "2015-08-18",
+      "vendor": "NORTH CAPITOL PARTNERS IN",
+      "agency_code": "TO0",
+      "shared_fields": [
+        "POTITLE"
+      ],
+      "shared_value": "BPA - FY15 - P1 - OCTO - CENTRAL RECEIVING OPERATION - LOCAL",
+      "po_commitments_sum_usd": "30000.0",
+      "orders": [
+        {
+          "po": "PO526407",
+          "po_total_usd": 10000.0,
+          "title": "BPA - FY15 - P1 - OCTO - Central Receiving Operation - local",
+          "requisition": "RQ901031",
+          "contract": "C1786-V5",
+          "voucher_rows": []
+        },
+        {
+          "po": "PO526409",
+          "po_total_usd": 10000.0,
+          "title": "BPA - FY15 - P1 - OCTO - Central Receiving Operation - local",
+          "requisition": "RQ901025",
+          "contract": "C1786-V5",
+          "voucher_rows": []
+        },
+        {
+          "po": "PO526427",
+          "po_total_usd": 10000.0,
+          "title": "BPA - FY15 - P1 - OCTO - Central Receiving Operation - local",
+          "requisition": "RQ900931",
+          "contract": "C1786-V5",
+          "voucher_rows": []
+        }
+      ],
+      "payment_join": {
+        "match_basis": "exact full PO number and vendor string after case/whitespace normalization only",
+        "raw_exact_vendor_rows": 0,
+        "distinct_full_row_tuples": 0,
+        "same_po_other_vendor_rows": 0,
+        "ambiguous_response_ids": [],
+        "repeated_voucher_numbers": [],
+        "future_dated_rows": 0,
+        "unambiguous_reported_voucher_amount_sum_usd": null,
+        "note": "Voucher sum withheld if response IDs or voucher numbers repeat, voucher numbers are absent, or dates are in the future. paymentAmount may be a whole-check/batch amount and is not summed by PO. Voucher values do not prove bank clearing; no recovery or misconduct inferred."
+      },
+      "assessment": "Three $10,000 POs share a blanket-purchase-agreement title. Public payment response starts October2016, so absence of matched payments for2015 is an expected coverage gap, not a finding.",
+      "review_status": "Linked records; no misconduct determination",
+      "po_source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO526407%27%2C%27PO526409%27%2C%27PO526427%27%29&outFields=%2A&returnGeometry=false",
+      "payment_source_url": "https://contracts.ocp.dc.gov/payments/search"
+    },
+    {
+      "id": "hist-51e190dd48e6",
+      "date": "2022-08-01",
+      "vendor": "LASER ART INC",
+      "agency_code": "GA0",
+      "shared_fields": [
+        "REQUISTIONNUMBER",
+        "POTITLE"
+      ],
+      "shared_value": "RK216601",
+      "po_commitments_sum_usd": "99997.40",
+      "orders": [
+        {
+          "po": "PO668165",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36189",
+              "payment_date": "10/18/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjXCpjAwNDcw"
+            }
+          ]
+        },
+        {
+          "po": "PO668168",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36186",
+              "payment_date": "10/18/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjjCpjAwNDY4"
+            }
+          ]
+        },
+        {
+          "po": "PO668163",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36224",
+              "payment_date": "10/6/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjPCpjAwNDc1"
+            }
+          ]
+        },
+        {
+          "po": "PO668164",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36197",
+              "payment_date": "10/18/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjTCpjAwNDY3"
+            }
+          ]
+        },
+        {
+          "po": "PO668166",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36225",
+              "payment_date": "10/17/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjbCpjAwNDc0"
+            }
+          ]
+        },
+        {
+          "po": "PO668160",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": []
+        },
+        {
+          "po": "PO668167",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36228",
+              "payment_date": "10/18/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjfCpjAwNTgw"
+            }
+          ]
+        },
+        {
+          "po": "PO668162",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36226",
+              "payment_date": "10/17/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjLCpjAwNDcz"
+            }
+          ]
+        },
+        {
+          "po": "PO668161",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36196",
+              "payment_date": "10/18/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNjHCpjAwNDcx"
+            }
+          ]
+        },
+        {
+          "po": "PO668159",
+          "po_total_usd": 9999.74,
+          "title": "OSIS_FY22_ESSER2_IntentionRoomSupplies for SMH/RJ PilotSchools_EducateTheWholeChild",
+          "requisition": "RK216601",
+          "contract": "C1652-V5",
+          "voucher_rows": [
+            {
+              "voucher_number": "VOL36195",
+              "payment_date": "10/17/2022",
+              "voucher_amount": "$9,999.74",
+              "portal_response_id": "UE82NjgxNTnCpjAwNDY5"
+            }
+          ]
+        }
+      ],
+      "payment_join": {
+        "match_basis": "exact full PO number and vendor string after case/whitespace normalization only",
+        "raw_exact_vendor_rows": 9,
+        "distinct_full_row_tuples": 9,
+        "same_po_other_vendor_rows": 0,
+        "ambiguous_response_ids": [],
+        "repeated_voucher_numbers": [],
+        "future_dated_rows": 0,
+        "unambiguous_reported_voucher_amount_sum_usd": "89997.66",
+        "note": "Voucher sum withheld if response IDs or voucher numbers repeat, voucher numbers are absent, or dates are in the future. paymentAmount may be a whole-check/batch amount and is not summed by PO. Voucher values do not prove bank clearing; no recovery or misconduct inferred."
+      },
+      "assessment": "Previously reviewed ten-order shared-requisition case; nine exact-vendor voucher rows are in this broad portal snapshot. This join confirms available headers and does not establish payment or procurement irregularity.",
+      "review_status": "Linked records; no misconduct determination",
+      "po_source_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?f=json&where=PONUMBER+IN+%28%27PO668165%27%2C%27PO668168%27%2C%27PO668163%27%2C%27PO668164%27%2C%27PO668166%27%2C%27PO668160%27%2C%27PO668167%27%2C%27PO668162%27%2C%27PO668161%27%2C%27PO668159%27%29&outFields=%2A&returnGeometry=false",
+      "payment_source_url": "https://contracts.ocp.dc.gov/payments/search"
+    }
+  ],
+  "reproduce": [
+    "python3 scripts/dc_history_payment_coverage.py",
+    "python3 scripts/dc_history_clusters.py",
+    "python3 scripts/dc_history_payment_summary.py"
+  ]
+}

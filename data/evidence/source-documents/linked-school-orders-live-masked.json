@@ -1,0 +1,112 @@
+{
+ "displayFieldName": "COMMODITYNAME",
+ "fieldAliases": {
+  "PONUMBER": "Purchase Order Number",
+  "POTOTAL": "Purchase Order Total",
+  "POTITLE": "Purchase Order Title",
+  "CONTRACTNUMBER": "Contract Number",
+  "AGENCY_ACRONYM": "Agency Acronym",
+  "SUPPLIER": "Supplier",
+  "ORDEREDDATE": "Order Date"
+ },
+ "fields": [
+  {
+   "name": "PONUMBER",
+   "type": "esriFieldTypeString",
+   "alias": "Purchase Order Number",
+   "length": 150
+  },
+  {
+   "name": "POTOTAL",
+   "type": "esriFieldTypeDouble",
+   "alias": "Purchase Order Total"
+  },
+  {
+   "name": "POTITLE",
+   "type": "esriFieldTypeString",
+   "alias": "Purchase Order Title",
+   "length": 100
+  },
+  {
+   "name": "CONTRACTNUMBER",
+   "type": "esriFieldTypeString",
+   "alias": "Contract Number",
+   "length": 100
+  },
+  {
+   "name": "AGENCY_ACRONYM",
+   "type": "esriFieldTypeString",
+   "alias": "Agency Acronym",
+   "length": 500
+  },
+  {
+   "name": "SUPPLIER",
+   "type": "esriFieldTypeString",
+   "alias": "Supplier",
+   "length": 500
+  },
+  {
+   "name": "ORDEREDDATE",
+   "type": "esriFieldTypeDate",
+   "alias": "Order Date",
+   "length": 8
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "PONUMBER": "PO722484",
+    "POTOTAL": 10000.0,
+    "POTITLE": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+    "CONTRACTNUMBER": "N/A",
+    "AGENCY_ACRONYM": "DCPS",
+    "SUPPLIER": "BAYNE LLC",
+    "ORDEREDDATE": 1739901190000
+   }
+  },
+  {
+   "attributes": {
+    "PONUMBER": "PO722485",
+    "POTOTAL": 6800.0,
+    "POTITLE": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+    "CONTRACTNUMBER": "N/A",
+    "AGENCY_ACRONYM": "DCPS",
+    "SUPPLIER": "BAYNE LLC",
+    "ORDEREDDATE": 1739901299000
+   }
+  },
+  {
+   "attributes": {
+    "PONUMBER": "PO722492",
+    "POTOTAL": 8200.0,
+    "POTITLE": "Cluster7_KramerMS_Local_FY25_BayneLLC_ClassroomSupplies_WholeChild",
+    "CONTRACTNUMBER": "N/A",
+    "AGENCY_ACRONYM": "DCPS",
+    "SUPPLIER": "BAYNE LLC",
+    "ORDEREDDATE": 1739902646000
+   }
+  },
+  {
+   "attributes": {
+    "PONUMBER": "PO712860",
+    "POTOTAL": 99900.0,
+    "POTITLE": "FY24 OSSE TAL- PD on Design Sprints for OSSE-LEA Staff - Local Funds - Ready for Approval (WPP) 9.4.",
+    "CONTRACTNUMBER": "N/A",
+    "AGENCY_ACRONYM": "OSSE",
+    "SUPPLIER": "CitySchools Collaborative",
+    "ORDEREDDATE": 1725477914000
+   }
+  },
+  {
+   "attributes": {
+    "PONUMBER": "PO712808",
+    "POTOTAL": 99900.0,
+    "POTITLE": "FY24 OSSE TAL - PD on Design Sprint Framework for LEA/Schools - Local Funds - Ready for Approval (WP",
+    "CONTRACTNUMBER": "N/A",
+    "AGENCY_ACRONYM": "OSSE",
+    "SUPPLIER": "CitySchools Collaborative",
+    "ORDEREDDATE": 1725388661000
+   }
+  }
+ ]
+}
