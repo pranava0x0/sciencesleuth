@@ -1,0 +1,1568 @@
+{
+  "plan_sha256": "8c4fe88c80a797487521291ca72db62dfd98c0a8bb72cd4f1e0b3b8b26459347",
+  "accessed": "2026-12-27",
+  "source": "Fetterer et al. (2025), NSIDC Sea Ice Index v4, doi:10.7265/a98x-0f50, Southern Hemisphere daily concentration GeoTIFFs.",
+  "units": "Patch and escape in tenths of a percent with 15% floor. Grid rows and columns from zero. Projected distances in km. Cell and class counts unweighted.",
+  "maps": {
+    "20160915": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2016/09_Sep/S_20160915_concentration_v4.0.tif",
+      "sha256": "2d5f60fb80258930af19ac2d2f516945df8d98bd369c56e75cf8d143480fb613",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53214,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              64,
+              127
+            ],
+            "km": 175.2387,
+            "patch": 804,
+            "escape": 800
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              127
+            ],
+            "km": 175.2387,
+            "patch": 804,
+            "escape": 800
+          },
+          "wide": {
+            "rc": [
+              64,
+              127
+            ],
+            "km": 175.2387,
+            "patch": 804,
+            "escape": 804
+          },
+          "single": {
+            "rc": [
+              65,
+              127
+            ],
+            "km": 169.4528,
+            "patch": 788,
+            "escape": 800
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              57,
+              162
+            ],
+            "km": 164.981,
+            "patch": 868,
+            "escape": 884
+          },
+          "diagonal": {
+            "rc": [
+              57,
+              162
+            ],
+            "km": 164.981,
+            "patch": 868,
+            "escape": 884
+          },
+          "wide": {
+            "rc": [
+              57,
+              162
+            ],
+            "km": 164.981,
+            "patch": 868,
+            "escape": 884
+          },
+          "single": {
+            "rc": [
+              57,
+              162
+            ],
+            "km": 164.981,
+            "patch": 848,
+            "escape": 884
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              65,
+              184
+            ],
+            "km": 187.2938,
+            "patch": 860,
+            "escape": 868
+          },
+          "diagonal": {
+            "rc": [
+              65,
+              184
+            ],
+            "km": 187.2938,
+            "patch": 860,
+            "escape": 868
+          },
+          "wide": {
+            "rc": [
+              65,
+              184
+            ],
+            "km": 187.2938,
+            "patch": 860,
+            "escape": 872
+          },
+          "single": {
+            "rc": [
+              65,
+              186
+            ],
+            "km": 145.3467,
+            "patch": 852,
+            "escape": 868
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20161001": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2016/10_Oct/S_20161001_concentration_v4.0.tif",
+      "sha256": "e69fdc722ac8d2386f836ed5e8d7f32b6b7abb727e2c7732b5ce010b92ad1808",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 52895,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              64,
+              126
+            ],
+            "km": 199.2357,
+            "patch": 740,
+            "escape": 724
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              126
+            ],
+            "km": 199.2357,
+            "patch": 740,
+            "escape": 724
+          },
+          "wide": {
+            "rc": [
+              64,
+              126
+            ],
+            "km": 199.2357,
+            "patch": 740,
+            "escape": 740
+          },
+          "single": {
+            "rc": [
+              64,
+              126
+            ],
+            "km": 199.2357,
+            "patch": 724,
+            "escape": 724
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              58,
+              157
+            ],
+            "km": 192.6001,
+            "patch": 752,
+            "escape": 784
+          },
+          "diagonal": {
+            "rc": [
+              58,
+              157
+            ],
+            "km": 192.6001,
+            "patch": 752,
+            "escape": 780
+          },
+          "wide": {
+            "rc": [
+              58,
+              157
+            ],
+            "km": 192.6001,
+            "patch": 752,
+            "escape": 816
+          },
+          "single": {
+            "rc": [
+              60,
+              158
+            ],
+            "km": 140.0545,
+            "patch": 736,
+            "escape": 784
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 876,
+            "escape": 872
+          },
+          "diagonal": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 876,
+            "escape": 868
+          },
+          "wide": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 876,
+            "escape": 876
+          },
+          "single": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 860,
+            "escape": 872
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20161015": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2016/10_Oct/S_20161015_concentration_v4.0.tif",
+      "sha256": "e3de649bacd469b884e1adbff2d51fb5ce4b4915c8d9902d92b7065dca73071f",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53617,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              60,
+              129
+            ],
+            "km": 192.2592,
+            "patch": 824,
+            "escape": 808
+          },
+          "diagonal": {
+            "rc": [
+              60,
+              129
+            ],
+            "km": 192.2592,
+            "patch": 824,
+            "escape": 808
+          },
+          "wide": {
+            "rc": [
+              60,
+              129
+            ],
+            "km": 192.2592,
+            "patch": 824,
+            "escape": 824
+          },
+          "single": {
+            "rc": [
+              60,
+              131
+            ],
+            "km": 166.5567,
+            "patch": 808,
+            "escape": 816
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              70,
+              167
+            ],
+            "km": 198.6814,
+            "patch": 816,
+            "escape": 872
+          },
+          "diagonal": {
+            "rc": [
+              70,
+              167
+            ],
+            "km": 198.6814,
+            "patch": 816,
+            "escape": 872
+          },
+          "wide": {
+            "rc": [
+              70,
+              167
+            ],
+            "km": 198.6814,
+            "patch": 816,
+            "escape": 880
+          },
+          "single": {
+            "rc": [
+              69,
+              168
+            ],
+            "km": 196.4474,
+            "patch": 800,
+            "escape": 872
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              75,
+              187
+            ],
+            "km": 183.7951,
+            "patch": 848,
+            "escape": 872
+          },
+          "diagonal": {
+            "rc": [
+              75,
+              187
+            ],
+            "km": 183.7951,
+            "patch": 848,
+            "escape": 872
+          },
+          "wide": {
+            "rc": [
+              75,
+              187
+            ],
+            "km": 183.7951,
+            "patch": 848,
+            "escape": 880
+          },
+          "single": {
+            "rc": [
+              73,
+              184
+            ],
+            "km": 198.2025,
+            "patch": 824,
+            "escape": 872
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20161101": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2016/11_Nov/S_20161101_concentration_v4.0.tif",
+      "sha256": "e3f62860c5ffbec262f5c31ea9dd6768e5234acb56deefe941a58a3361d93150",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 55662,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              60,
+              134
+            ],
+            "km": 152.5857,
+            "patch": 824,
+            "escape": 812
+          },
+          "diagonal": {
+            "rc": [
+              60,
+              134
+            ],
+            "km": 152.5857,
+            "patch": 824,
+            "escape": 808
+          },
+          "wide": {
+            "rc": [
+              60,
+              134
+            ],
+            "km": 152.5857,
+            "patch": 824,
+            "escape": 828
+          },
+          "single": {
+            "rc": [
+              59,
+              134
+            ],
+            "km": 177.5578,
+            "patch": 800,
+            "escape": 812
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              71,
+              163
+            ],
+            "km": 186.0162,
+            "patch": 700,
+            "escape": 792
+          },
+          "diagonal": {
+            "rc": [
+              71,
+              163
+            ],
+            "km": 186.0162,
+            "patch": 700,
+            "escape": 784
+          },
+          "wide": {
+            "rc": [
+              71,
+              163
+            ],
+            "km": 186.0162,
+            "patch": 700,
+            "escape": 828
+          },
+          "single": {
+            "rc": [
+              71,
+              163
+            ],
+            "km": 186.0162,
+            "patch": 608,
+            "escape": 792
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 728,
+            "escape": 792
+          },
+          "diagonal": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 728,
+            "escape": 784
+          },
+          "wide": {
+            "rc": [
+              65,
+              185
+            ],
+            "km": 165.7628,
+            "patch": 728,
+            "escape": 828
+          },
+          "single": {
+            "rc": [
+              64,
+              185
+            ],
+            "km": 180.49,
+            "patch": 688,
+            "escape": 792
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20170915": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/09_Sep/S_20170915_concentration_v4.0.tif",
+      "sha256": "6718141d74742a82ee90eb0255c439093d84e6e651eff84c9bcf3b2b0caacae9",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53199,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              59,
+              131
+            ],
+            "km": 189.6984,
+            "patch": 764,
+            "escape": 752
+          },
+          "diagonal": {
+            "rc": [
+              59,
+              131
+            ],
+            "km": 189.6984,
+            "patch": 764,
+            "escape": 752
+          },
+          "wide": {
+            "rc": [
+              59,
+              131
+            ],
+            "km": 189.6984,
+            "patch": 764,
+            "escape": 764
+          },
+          "single": {
+            "rc": [
+              59,
+              131
+            ],
+            "km": 189.6984,
+            "patch": 752,
+            "escape": 752
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              60,
+              167
+            ],
+            "km": 147.9198,
+            "patch": 150,
+            "escape": 792
+          },
+          "diagonal": {
+            "rc": [
+              60,
+              167
+            ],
+            "km": 147.9198,
+            "patch": 150,
+            "escape": 792
+          },
+          "wide": {
+            "rc": [
+              60,
+              167
+            ],
+            "km": 147.9198,
+            "patch": 150,
+            "escape": 812
+          },
+          "single": {
+            "rc": [
+              61,
+              165
+            ],
+            "km": 93.602,
+            "patch": 150,
+            "escape": 792
+          },
+          "cells50": 101,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              71,
+              183
+            ],
+            "km": 198.9587,
+            "patch": 848,
+            "escape": 828
+          },
+          "diagonal": {
+            "rc": [
+              71,
+              183
+            ],
+            "km": 198.9587,
+            "patch": 848,
+            "escape": 828
+          },
+          "wide": {
+            "rc": [
+              71,
+              183
+            ],
+            "km": 198.9587,
+            "patch": 848,
+            "escape": 848
+          },
+          "single": {
+            "rc": [
+              71,
+              183
+            ],
+            "km": 198.9587,
+            "patch": 828,
+            "escape": 828
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20171001": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/10_Oct/S_20171001_concentration_v4.0.tif",
+      "sha256": "ac4d344d01a281ada2fd3e885bf69af8e2f15ab50210eb1408e332fa47759cc0",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53396,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              61,
+              128
+            ],
+            "km": 190.9332,
+            "patch": 780,
+            "escape": 764
+          },
+          "diagonal": {
+            "rc": [
+              61,
+              128
+            ],
+            "km": 190.9332,
+            "patch": 780,
+            "escape": 764
+          },
+          "wide": {
+            "rc": [
+              61,
+              128
+            ],
+            "km": 190.9332,
+            "patch": 780,
+            "escape": 784
+          },
+          "single": {
+            "rc": [
+              62,
+              127
+            ],
+            "km": 196.08,
+            "patch": 756,
+            "escape": 764
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              63,
+              167
+            ],
+            "km": 118.463,
+            "patch": 150,
+            "escape": 760
+          },
+          "diagonal": {
+            "rc": [
+              63,
+              167
+            ],
+            "km": 118.463,
+            "patch": 150,
+            "escape": 760
+          },
+          "wide": {
+            "rc": [
+              63,
+              167
+            ],
+            "km": 118.463,
+            "patch": 150,
+            "escape": 784
+          },
+          "single": {
+            "rc": [
+              65,
+              163
+            ],
+            "km": 39.3144,
+            "patch": 150,
+            "escape": 760
+          },
+          "cells50": 116,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              63,
+              185
+            ],
+            "km": 197.2967,
+            "patch": 796,
+            "escape": 776
+          },
+          "diagonal": {
+            "rc": [
+              63,
+              185
+            ],
+            "km": 197.2967,
+            "patch": 796,
+            "escape": 776
+          },
+          "wide": {
+            "rc": [
+              63,
+              185
+            ],
+            "km": 197.2967,
+            "patch": 796,
+            "escape": 796
+          },
+          "single": {
+            "rc": [
+              61,
+              189
+            ],
+            "km": 193.5668,
+            "patch": 752,
+            "escape": 752
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20171015": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/10_Oct/S_20171015_concentration_v4.0.tif",
+      "sha256": "9b4e4ba99530e9bdf581faf25f9849bb2df6e4e2b3caab465f7d312a7e74711a",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53526,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              69,
+              141
+            ],
+            "km": 196.6706,
+            "patch": 808,
+            "escape": 800
+          },
+          "diagonal": {
+            "rc": [
+              69,
+              141
+            ],
+            "km": 196.6706,
+            "patch": 808,
+            "escape": 796
+          },
+          "wide": {
+            "rc": [
+              69,
+              141
+            ],
+            "km": 196.6706,
+            "patch": 808,
+            "escape": 808
+          },
+          "single": {
+            "rc": [
+              69,
+              140
+            ],
+            "km": 173.6824,
+            "patch": 792,
+            "escape": 800
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 792
+          },
+          "diagonal": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 792
+          },
+          "wide": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 796
+          },
+          "single": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 792
+          },
+          "cells50": 106,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              63,
+              187
+            ],
+            "km": 165.7489,
+            "patch": 760,
+            "escape": 780
+          },
+          "diagonal": {
+            "rc": [
+              63,
+              187
+            ],
+            "km": 165.7489,
+            "patch": 760,
+            "escape": 776
+          },
+          "wide": {
+            "rc": [
+              63,
+              187
+            ],
+            "km": 165.7489,
+            "patch": 760,
+            "escape": 784
+          },
+          "single": {
+            "rc": [
+              63,
+              185
+            ],
+            "km": 197.2967,
+            "patch": 728,
+            "escape": 780
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20171101": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2017/11_Nov/S_20171101_concentration_v4.0.tif",
+      "sha256": "455e18f5038c4be8e8fc88c23b6adb353c15259becb722a2038bde91eeadaaf6",
+      "bytes": 603702,
+      "land": 21103,
+      "coast": 902,
+      "floor": 54660,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              70,
+              128
+            ],
+            "km": 172.4996,
+            "patch": 824,
+            "escape": 824
+          },
+          "diagonal": {
+            "rc": [
+              70,
+              128
+            ],
+            "km": 172.4996,
+            "patch": 824,
+            "escape": 824
+          },
+          "wide": {
+            "rc": [
+              70,
+              128
+            ],
+            "km": 172.4996,
+            "patch": 824,
+            "escape": 840
+          },
+          "single": {
+            "rc": [
+              70,
+              128
+            ],
+            "km": 172.4996,
+            "patch": 808,
+            "escape": 824
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              63,
+              163
+            ],
+            "km": 22.9524,
+            "patch": 150,
+            "escape": 848
+          },
+          "diagonal": {
+            "rc": [
+              63,
+              163
+            ],
+            "km": 22.9524,
+            "patch": 150,
+            "escape": 848
+          },
+          "wide": {
+            "rc": [
+              63,
+              163
+            ],
+            "km": 22.9524,
+            "patch": 150,
+            "escape": 860
+          },
+          "single": {
+            "rc": [
+              64,
+              162
+            ],
+            "km": 12.6312,
+            "patch": 150,
+            "escape": 848
+          },
+          "cells50": 92,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              75,
+              195
+            ],
+            "km": 194.8524,
+            "patch": 828,
+            "escape": 852
+          },
+          "diagonal": {
+            "rc": [
+              75,
+              195
+            ],
+            "km": 194.8524,
+            "patch": 828,
+            "escape": 852
+          },
+          "wide": {
+            "rc": [
+              75,
+              195
+            ],
+            "km": 194.8524,
+            "patch": 828,
+            "escape": 880
+          },
+          "single": {
+            "rc": [
+              75,
+              195
+            ],
+            "km": 194.8524,
+            "patch": 800,
+            "escape": 852
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20180915": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2018/09_Sep/S_20180915_concentration_v4.0.tif",
+      "sha256": "f46f1aca0c80be4ca718283777dd2acd941455a8395d1277dae61db1413b00ce",
+      "bytes": 606230,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53652,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              59,
+              130
+            ],
+            "km": 199.9294,
+            "patch": 744,
+            "escape": 696
+          },
+          "diagonal": {
+            "rc": [
+              59,
+              130
+            ],
+            "km": 199.9294,
+            "patch": 744,
+            "escape": 696
+          },
+          "wide": {
+            "rc": [
+              59,
+              130
+            ],
+            "km": 199.9294,
+            "patch": 744,
+            "escape": 744
+          },
+          "single": {
+            "rc": [
+              60,
+              129
+            ],
+            "km": 192.2592,
+            "patch": 688,
+            "escape": 696
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              58,
+              162
+            ],
+            "km": 140.0112,
+            "patch": 696,
+            "escape": 776
+          },
+          "diagonal": {
+            "rc": [
+              58,
+              162
+            ],
+            "km": 140.0112,
+            "patch": 696,
+            "escape": 764
+          },
+          "wide": {
+            "rc": [
+              58,
+              162
+            ],
+            "km": 140.0112,
+            "patch": 696,
+            "escape": 784
+          },
+          "single": {
+            "rc": [
+              59,
+              160
+            ],
+            "km": 128.3908,
+            "patch": 648,
+            "escape": 776
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              69,
+              187
+            ],
+            "km": 90.148,
+            "patch": 892,
+            "escape": 932
+          },
+          "diagonal": {
+            "rc": [
+              69,
+              187
+            ],
+            "km": 90.148,
+            "patch": 892,
+            "escape": 928
+          },
+          "wide": {
+            "rc": [
+              69,
+              187
+            ],
+            "km": 90.148,
+            "patch": 892,
+            "escape": 940
+          },
+          "single": {
+            "rc": [
+              69,
+              188
+            ],
+            "km": 65.3836,
+            "patch": 884,
+            "escape": 932
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20181001": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2018/10_Oct/S_20181001_concentration_v4.0.tif",
+      "sha256": "5b45ffcd03824f73c6a09cea18aba1c4553f196057e4a38c56e162547b2b322e",
+      "bytes": 606230,
+      "land": 21103,
+      "coast": 902,
+      "floor": 52657,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              66,
+              128
+            ],
+            "km": 142.2449,
+            "patch": 868,
+            "escape": 864
+          },
+          "diagonal": {
+            "rc": [
+              66,
+              128
+            ],
+            "km": 142.2449,
+            "patch": 868,
+            "escape": 864
+          },
+          "wide": {
+            "rc": [
+              66,
+              128
+            ],
+            "km": 142.2449,
+            "patch": 868,
+            "escape": 876
+          },
+          "single": {
+            "rc": [
+              67,
+              128
+            ],
+            "km": 144.0113,
+            "patch": 856,
+            "escape": 864
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              63,
+              158
+            ],
+            "km": 108.4826,
+            "patch": 816,
+            "escape": 868
+          },
+          "diagonal": {
+            "rc": [
+              63,
+              158
+            ],
+            "km": 108.4826,
+            "patch": 816,
+            "escape": 868
+          },
+          "wide": {
+            "rc": [
+              63,
+              158
+            ],
+            "km": 108.4826,
+            "patch": 816,
+            "escape": 876
+          },
+          "single": {
+            "rc": [
+              63,
+              158
+            ],
+            "km": 108.4826,
+            "patch": 740,
+            "escape": 868
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              68,
+              192
+            ],
+            "km": 38.3117,
+            "patch": 932,
+            "escape": 936
+          },
+          "diagonal": {
+            "rc": [
+              68,
+              192
+            ],
+            "km": 38.3117,
+            "patch": 932,
+            "escape": 936
+          },
+          "wide": {
+            "rc": [
+              68,
+              192
+            ],
+            "km": 38.3117,
+            "patch": 932,
+            "escape": 936
+          },
+          "single": {
+            "rc": [
+              67,
+              192
+            ],
+            "km": 53.0766,
+            "patch": 916,
+            "escape": 936
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20181015": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2018/10_Oct/S_20181015_concentration_v4.0.tif",
+      "sha256": "e5df097cfe300a1a35a2c4eb5ae28f685e93cf09758411f685c30b9c9157c208",
+      "bytes": 606230,
+      "land": 21103,
+      "coast": 902,
+      "floor": 53295,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              59,
+              137
+            ],
+            "km": 195.7499,
+            "patch": 912,
+            "escape": 932
+          },
+          "diagonal": {
+            "rc": [
+              59,
+              137
+            ],
+            "km": 195.7499,
+            "patch": 912,
+            "escape": 932
+          },
+          "wide": {
+            "rc": [
+              59,
+              137
+            ],
+            "km": 195.7499,
+            "patch": 912,
+            "escape": 944
+          },
+          "single": {
+            "rc": [
+              59,
+              137
+            ],
+            "km": 195.7499,
+            "patch": 892,
+            "escape": 932
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              58,
+              161
+            ],
+            "km": 143.5321,
+            "patch": 856,
+            "escape": 896
+          },
+          "diagonal": {
+            "rc": [
+              58,
+              161
+            ],
+            "km": 143.5321,
+            "patch": 856,
+            "escape": 892
+          },
+          "wide": {
+            "rc": [
+              58,
+              161
+            ],
+            "km": 143.5321,
+            "patch": 856,
+            "escape": 900
+          },
+          "single": {
+            "rc": [
+              57,
+              160
+            ],
+            "km": 174.5434,
+            "patch": 840,
+            "escape": 896
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              76,
+              189
+            ],
+            "km": 189.6787,
+            "patch": 876,
+            "escape": 904
+          },
+          "diagonal": {
+            "rc": [
+              76,
+              189
+            ],
+            "km": 189.6787,
+            "patch": 876,
+            "escape": 904
+          },
+          "wide": {
+            "rc": [
+              76,
+              189
+            ],
+            "km": 189.6787,
+            "patch": 876,
+            "escape": 912
+          },
+          "single": {
+            "rc": [
+              76,
+              189
+            ],
+            "km": 189.6787,
+            "patch": 860,
+            "escape": 904
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    },
+    "20181101": {
+      "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/geotiff/2018/11_Nov/S_20181101_concentration_v4.0.tif",
+      "sha256": "7fe48197aee8315ddf7769b7ca1111a115acc388ba2fa8bab181be08d6d39ff8",
+      "bytes": 606230,
+      "land": 21103,
+      "coast": 902,
+      "floor": 55242,
+      "sites": {
+        "west": {
+          "sides": {
+            "rc": [
+              70,
+              127
+            ],
+            "km": 193.6295,
+            "patch": 836,
+            "escape": 856
+          },
+          "diagonal": {
+            "rc": [
+              70,
+              127
+            ],
+            "km": 193.6295,
+            "patch": 836,
+            "escape": 856
+          },
+          "wide": {
+            "rc": [
+              70,
+              127
+            ],
+            "km": 193.6295,
+            "patch": 836,
+            "escape": 864
+          },
+          "single": {
+            "rc": [
+              70,
+              127
+            ],
+            "km": 193.6295,
+            "patch": 808,
+            "escape": 856
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "summit": {
+          "sides": {
+            "rc": [
+              59,
+              168
+            ],
+            "km": 183.0233,
+            "patch": 684,
+            "escape": 848
+          },
+          "diagonal": {
+            "rc": [
+              59,
+              168
+            ],
+            "km": 183.0233,
+            "patch": 684,
+            "escape": 848
+          },
+          "wide": {
+            "rc": [
+              59,
+              168
+            ],
+            "km": 183.0233,
+            "patch": 684,
+            "escape": 856
+          },
+          "single": {
+            "rc": [
+              60,
+              169
+            ],
+            "km": 190.0884,
+            "patch": 572,
+            "escape": 848
+          },
+          "cells50": 0,
+          "exterior50": false
+        },
+        "east": {
+          "sides": {
+            "rc": [
+              74,
+              186
+            ],
+            "km": 177.4306,
+            "patch": 868,
+            "escape": 884
+          },
+          "diagonal": {
+            "rc": [
+              74,
+              186
+            ],
+            "km": 177.4306,
+            "patch": 868,
+            "escape": 880
+          },
+          "wide": {
+            "rc": [
+              74,
+              186
+            ],
+            "km": 177.4306,
+            "patch": 868,
+            "escape": 884
+          },
+          "single": {
+            "rc": [
+              74,
+              186
+            ],
+            "km": 177.4306,
+            "patch": 844,
+            "escape": 884
+          },
+          "cells50": 0,
+          "exterior50": false
+        }
+      }
+    }
+  }
+}

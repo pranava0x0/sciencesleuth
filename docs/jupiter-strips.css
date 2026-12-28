@@ -1,0 +1,44 @@
+.jupiter{--night:#152741;--umber:#853811;--paper:#f9efd9;font-variant-numeric:tabular-nums}
+.jupiter #desk,.jupiter table,.jupiter details{max-width:780px}
+.jupiter #desk{border-block:2px solid var(--night);padding-bottom:18px;margin:22px 0}
+.jupiter #desk h3{margin:18px 0 8px}
+.jupiter #desk p{margin:6px 0 16px}
+.jupiter label,.jupiter #verdict{font:600 16px/1.5 system-ui,sans-serif;color:var(--night)}
+.jupiter select,.jupiter button{min-height:44px;background:white;color:var(--night);border:1px solid var(--night);font:inherit;padding:6px;cursor:pointer}
+.jupiter select{display:block;width:100%;margin-top:3px}
+.jupiter button{font:600 15px/1.3 system-ui,sans-serif;flex:1}
+.jupiter button:hover{background:var(--paper)}
+.jupiter :is(select,input,button):focus-visible{outline:3px solid #ac491d;outline-offset:2px}
+.jupiter .choices,.jupiter .shortcuts{display:flex;gap:9px;flex-wrap:wrap}
+.jupiter .choices label{flex:1 1 215px}
+.jupiter .shortcuts{margin:14px 0}
+.jupiter .date{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.jupiter output{color:var(--umber)}
+.jupiter #start{width:100%;display:block;accent-color:var(--night);height:42px;margin:0;cursor:pointer}
+.jupiter #verdict{padding:9px 12px;background:var(--night);color:#fff}
+.jupiter #desk figure{margin:0}
+.jupiter #desk figcaption{color:#384551;font-size:15px;padding:12px 0;line-height:1.45}
+.jupiter table{border-collapse:collapse;width:100%;font-size:16px}
+.jupiter th,.jupiter td{white-space:normal;text-align:left;padding:9px 6px;border-bottom:1px solid #c3c8c9}
+.jupiter .scores caption{text-align:left;padding:12px 0;font-weight:600}
+.jupiter .strips :is(th,td){text-align:center;font-size:15px;padding:5px 0;color:var(--night);background:#f4f6f7}
+.jupiter .strips :is(th,td):nth-child(2){background:var(--paper);width:36%}
+.jupiter .strips :is(th,td):nth-child(3){background:var(--night);color:white;border-color:#3b5069;width:36%}
+.jupiter .strips td.miss{color:var(--umber);font-weight:700;background:#ffe4cb}
+.jupiter .marks,.jupiter .marks>span{display:flex;align-items:center;gap:clamp(2px,.65vw,6px)}
+.jupiter .marks{justify-content:center}
+.jupiter .marks>span:not(.planet){flex:1}
+.jupiter .marks>span:first-child{justify-content:flex-end}
+.jupiter .marks i{display:block;width:clamp(6px,1.6vw,10px);aspect-ratio:1;background:currentColor;border-radius:50%}
+.jupiter .planet{width:clamp(13px,3.5vw,21px);aspect-ratio:1;border-radius:50%;background:linear-gradient(#d19d6b 23%,#ffe2a4 24% 39%,#b55f3e 40% 55%,#ffe2a4 56% 73%,#cb8856 74%);outline:1px solid currentColor}
+.jupiter .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:510px){
+ .jupiter .scores :is(th,td){font-size:14px;padding:8px 3px}
+ .jupiter .strips :is(th,td){font-size:13px}
+ .jupiter .strips :is(th,td):nth-child(2),.jupiter .strips :is(th,td):nth-child(3){width:33%}
+ .jupiter .shortcuts{gap:5px}
+ .jupiter button{font-size:14px;padding:6px 3px}
+}
+
+.jupiter #doubt:not([hidden]){display:flex;align-items:center;gap:10px;padding:10px;background:var(--paper);cursor:pointer;margin-top:12px}
+.jupiter #extra{width:22px;height:22px;accent-color:var(--night);flex-shrink:0}

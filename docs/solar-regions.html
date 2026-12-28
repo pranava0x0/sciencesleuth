@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why does one sunspot group put the Sun’s central meridian five degrees away? — Science Sleuth</title>
+<meta name="description" content="Six groups imply 157° and one implies 162° in a NOAA report. Compare the seven rows and see why a shift shared by all of them goes undetected.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="solar-regions.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case solar" id="main">
+<p class="category">Space · Solar records</p>
+<h2>Why does one sunspot group put the Sun’s central meridian five degrees away?</h2>
+<p>Six groups in a <a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141003SRS.txt">US solar report issued October 3, 2014</a> put the center line of the visible Sun at <strong>157°</strong>. Group 2173 implies <strong>162°</strong>. We found the difference while testing whether positions could recover hidden group numbers. The records leave the cause open.</p>
+<figure class="instrument">
+<fieldset hidden>
+<legend>What can the comparison detect?</legend>
+<div class="switches">
+<label><input type="radio" name="shift" value="original" checked> Published values</label>
+<label><input type="radio" name="shift" value="one"> Add 15° to 2178</label>
+<label><input type="radio" name="shift" value="all"> Add 15° to all</label>
+</div>
+</fieldset>
+<p class="rule">Start with the group’s longitude on the rotating Sun. Subtract its distance west of the center line or add its distance east.</p>
+<table>
+<caption>October 2 at 24:00 UTC · Section I</caption>
+<thead><tr><th scope="col">Group</th><th scope="col">Calculation</th><th scope="col" class="axis"><span class="axis-label">Implied longitude</span><span class="ticks" aria-hidden="true"><span>155°</span><span>165°</span><span>175°</span></span></th><th scope="col">Result</th></tr></thead>
+<tbody>
+<tr data-group="2172" data-lo="239" data-west="82" style="--angle:157"><th scope="row">2172</th><td>239 − 82</td><td class="track"></td><td>157°</td></tr>
+<tr data-group="2173" data-lo="247" data-west="85" class="flag" style="--angle:162"><th scope="row">2173</th><td>247 − 85</td><td class="track"></td><td>162° flag</td></tr>
+<tr data-group="2176" data-lo="209" data-west="52" style="--angle:157"><th scope="row">2176</th><td>209 − 52</td><td class="track"></td><td>157°</td></tr>
+<tr data-group="2177" data-lo="168" data-west="11" style="--angle:157"><th scope="row">2177</th><td>168 − 11</td><td class="track"></td><td>157°</td></tr>
+<tr data-group="2178" data-lo="152" data-west="-5" style="--angle:157"><th scope="row">2178</th><td>152 + 5</td><td class="track"></td><td>157°</td></tr>
+<tr data-group="2179" data-lo="142" data-west="-15" style="--angle:157"><th scope="row">2179</th><td>142 + 15</td><td class="track"></td><td>157°</td></tr>
+<tr data-group="2181" data-lo="162" data-west="5" style="--angle:157"><th scope="row">2181</th><td>162 − 5</td><td class="track"></td><td>157°</td></tr>
+</tbody></table>
+<div class="status" aria-live="polite" aria-atomic="true">
+<strong id="headline">Six rows agree at 157°. One stands apart.</strong>
+<p id="explain">Group 2173 differs by 5° from the median of the other six. We flag a difference greater than 2°.</p>
+</div>
+<figcaption>Science Sleuth calculation from US Air Force and National Oceanic and Atmospheric Administration (NOAA) data. The added angles are simulations. A flag marks a disagreement, without identifying which field to change.</figcaption>
+</figure>
+
+<h3>What did the weekly report preserve?</h3>
+<p>The <a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/weekly_reports/PRFs_of_SGD/2014/10/prf2040.pdf#page=10">October 6 weekly table, page 10</a>, repeats <strong>S13W85 and 247°</strong> on the October 2 line for region 2173. That means 13° south, 85° west of the center line and a longitude of 247° in the Sun’s rotating coordinate system. The weekly table could draw on the same compilation.</p>
+<p>Keeping 247° would require 90° west to give 157°. Keeping 85° west would require 242°. Both calculations fit the other rows. Neither tells us what the observers measured. We found no independent position for this group with the same time and rotation convention.</p>
+
+<h3>What gets past the check?</h3>
+<p>Only <strong>1 of 151 eligible rows</strong> differed by more than two degrees. Adding 15° to each row in turn produced a flag in 151 of 151 trials. That means 150 new flags and one row that already stood out.</p>
+<p><strong>A shared shift is invisible.</strong> Adding 15° to every longitude on the same day left all 151 differences unchanged. The test checks agreement within a report. It cannot establish absolute accuracy.</p>
+<details><summary>Longitude methods, dates and excluded rows</summary>
+<p>The <a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/docs/SolarRegionSummary.pdf#page=1">NOAA field guide</a> describes the location as rotated to 24:00 Coordinated Universal Time (UTC) on the preceding day. The October 3 report came out at 00:30 UTC. Its locations apply at the end of October 2, 30 minutes earlier.</p>
+<p>We treated the position and Carrington longitude, labeled Lo, as describing the same place at that time. We subtracted the west-positive angle from Lo, wrapping around 360°. For each row we centered the other angles on the first of those other rows and took their median. We measured the shortest angular difference. A difference of exactly 2° passed.</p>
+<p>We needed at least three other groups. The October 12–14 and 18–19 issues had too few, leaving 14 of 165 rows untested. We tested the other 151 rows across 25 days. Different times, processing or transcription could affect agreement. We have no way to choose among them from these rows.</p>
+</details>
+
+<h3>Could we recover hidden group numbers?</h3>
+<p>We hid the numbers in software and used only positions to link groups across consecutive reports. The rule recovered <strong>69 of 70</strong> available links, withheld one and made no wrong links. Those 70 comparisons covered just <strong>24 distinct recurring numbers</strong>. A group can appear in several pairs, so the trials are dependent.</p>
+<table class="totals"><caption>Which earlier rows found a partner?</caption>
+<thead><tr><th scope="col">Test</th><th scope="col">Possible pairs</th><th scope="col">Outcome</th></tr></thead>
+<tbody>
+<tr><th scope="row">Partner present</th><td>440</td><td>69/70 correct</td></tr>
+<tr><th scope="row">Partner absent from the next list</th><td>62</td><td>13/13 rejected</td></tr>
+<tr><th scope="row">Partner removed for the test</th><td>370</td><td>70/70 rejected</td></tr>
+</tbody></table>
+<p class="note">The first two rows divide 502 possible pairs. The third counts the alternatives left when we removed each known partner in a separate rerun.</p>
+<div class="miss">
+<h4>Why the rule missed group 2184</h4>
+<ol>
+<li><a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141007SRS.txt">October 7 issue</a><strong>S17E26</strong></li>
+<li>Project 13° west<strong>S17E13</strong></li>
+<li><a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/20141008SRS.txt">October 8 issue</a><strong>S23E22</strong></li>
+</ol>
+<p>The nearest of six candidates lay 6° farther south and 9° farther east than predicted. Its score of <strong>6² + 9² = 117</strong> exceeded the limit of 25 square degrees. The <a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/weekly_reports/PRFs_of_SGD/2014/10/prf2042.pdf#page=8">October 20 weekly table, page 8</a>, lists both positions under 2184 for October 6 and 7.</p>
+</div>
+<p>The numbers tell us how the catalog linked groups. They cannot tell us whether exactly the same individual spots persisted.</p>
+
+<details><summary>Matching methods, candidates and decision rules</summary>
+<p>We used the first month found in the archive search. We paired issue days 1–2 through 29–30, with no overlapping days. October 31 lacked an October partner. The 15 pairs contained 83 earlier and 82 later rows, including 12 later arrivals. Only Section I, groups with spots, counted. Absence from that list does not mean a group disappeared.</p>
+<p>We projected every earlier position 13° west without wrapping. We squared the latitude and east–west differences and added them. Each row had to be the other’s unique closest choice. The score could be at most 25, with the next candidate at least 9 square degrees worse on both sides. Without a rival the margin passed. The matcher never saw the published order, number, Lo, size or class.</p>
+<p>We also removed each later row in turn, keeping all earlier competitors. We graded just the earlier row whose partner we removed. The original program saved predictions before grading. The local plan required at least 30 available links, five natural absences, at least 75% correct recoveries and no false choices in any test. The sample met that rule. The plan has no independent timestamp.</p>
+</details>
+<details><summary>Sources, original file checks and replay</summary>
+<p>We retrieved all 30 original daily files from <a href="https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/2014/10/">NOAA’s October 2014 archive</a>. The earlier web copies lacked a trailing space in each Section I heading. Every selected field agreed. We visually checked the two weekly tables. These are publications from the same reporting system.</p>
+<p>Joint US Air Force and NOAA Space Weather Prediction Center records. The US government data are public under the <a href="https://www.weather.gov/disclaimer">National Weather Service reuse notice</a>. The analysis and simulations are ours.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/solar-regions.json">Selected fields and source hashes</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/solar-regions.md">All 15 pairs and original protocol</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/solar_regions.py">Reproduction code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const choices = document.querySelector('.instrument fieldset');
+  const rows = [...document.querySelectorAll('.instrument tbody tr')];
+  const summary = {
+    original: ['Six rows agree at 157°. One stands apart.', 'Group 2173 differs by 5° from the median of the other six. We flag a difference greater than 2°.'],
+    one: ['Two rows now stand apart.', 'We added 15° to group 2178 alone. It now implies 172°. The original 5° difference at 2173 remains.'],
+    all: ['Six rows now agree at 172°. The same row stands apart.', 'Every longitude rose by 15°. Group 2173 now implies 177°. Its difference is still 5°, so the shared change goes undetected.']
+  };
+  function show() {
+    const mode = choices.querySelector(':checked').value;
+    const values = rows.map(row => {
+      const extra = mode === 'all' || (mode === 'one' && row.dataset.group === '2178');
+      const lon = Number(row.dataset.lo) + (extra ? 15 : 0);
+      const west = Number(row.dataset.west);
+      row.cells[1].textContent = lon + (west < 0 ? ' + ' : ' − ') + Math.abs(west);
+      return (lon - west + 360) % 360;
+    });
+    // The seven displayed angles never cross zero, even in the simulations.
+    rows.forEach((row,i) => {
+      const others = values.filter((_,j) => j !== i).sort((a,b) => a-b);
+      const flag = Math.abs(values[i] - (others[2]+others[3])/2) > 2;
+      row.classList.toggle('flag',flag);
+      row.style.setProperty('--angle',values[i]);
+      row.cells[3].textContent = values[i] + '°' + (flag ? ' flag' : '');
+    });
+    document.querySelector('#headline').textContent = summary[mode][0];
+    document.querySelector('#explain').textContent = summary[mode][1];
+  }
+  choices.hidden = false;
+  choices.addEventListener('change', show);
+  show();
+})();
+</script>
+</body></html>

@@ -1,0 +1,101 @@
+200 400 600 800 1000 1200 1400
+−15
+−10
+−5
+0
+5
+x 10−4
+Q1 [19.4] Q2 [9.4] Q3 [7.4] Q4 [17.4] Q5 [19.4] Q6 [9.4] Q7 [7.4] Q8 [17.4] Q9 [19.4] Q10 [9.4] Q11 [7.4] Q12 [17.4] Q13 [19.4] Q14 [9.4] Q15 [7.4] Q16 [17.4] Q17 [19.4]
+Kp: 14.32 R*: 0.94 Rs Teff: 6174.0 K Logg: 4.50 Fe/H: −0.300
+Time [BKJD]
+Relative Flux
+−40 −20 0 20 40 60 80 100 120
+−10
+−5
+0
+5
+x 10−4
+Phase [Days]
+Relative Flux
+−40 −30 −20 −10 0 10 20 30 40
+−5
+0
+5
+x 10−4 Sec Depth: 125.7 [44.3] ppm Sec Phase: 23.403 Days Sec MES: 3.3
+Phase [Hours]
+Relative Flux
+−20 −15 −10 −5 0 5 10 15 20
+−1
+−0.5
+0
+0.5
+1 x 10−3
+Phase [Hours]
+Relative Flux
+−20 −15 −10 −5 0 5 10 15 20
+−2
+0
+2
+4
+6
+MES: 7.6 Transits: 8
+SNR: 9.2 χ2/DoF: 0.9 Depth: 357.2 [41.0] ppm
+Phase [Hours]
+Whitened Flux Value [σ
+]
+−40 −30 −20 −10 0 10 20 30 40
+−1
+−0.5
+0
+0.5
+1 x 10−3 Odd Even Depth−sig: 94.3% [0.07σ]
+Phase [Hours]
+Relative Flux
+2 1 0 −1 −2 −3
+−1
+−0.5
+0
+0.5
+1
+1.5
+ Q3 Q7
+ Q9
+ Q10
+ Q14
+ Q16
+ 7300182, 14.321
+Difference Image
+Out of Transit Centroid Offsets
+RA Offset (arcsec)
+Dec Offset (arcsec)
+DV Fit Results:
+Period = 172.82696 [0.00226] d
+Epoch = 302.0065 [0.0100] BKJD
+Rp/R* = 0.0195 [0.0045]
+a/R* = 110.95 [126.39]
+b = 0.84 [0.42]
+Seff = 3.08 [1.20]
+Teq = 338 [33] K
+Rp = 1.99 [0.75] Re
+a = 0.6103 [0.1519] AU
+Ag = 6479.50 [4443.43] [1.46σ]
+Teffp = 4687 [699] K [6.22σ]
+DV Diagnostic Results:
+ShortPeriod−sig: N/A
+LongPeriod−sig: N/A
+ModelChiSquare2−sig: 49.9%
+ModelChiSquareGof−sig: 99.8%
+Bootstrap−pfa: 1.36e−11
+RollingBand−fgt: 1.00 [8/8]
+GhostDiagnostic−chr: 4.431
+Centroid−sig: 2.7%
+Centroid−so: 1.412 arcsec [1.49σ]
+OotOffset−rm: 0.918 arcsec [3.58σ]
+KicOffset−rm: 1.041 arcsec [4.14σ]
+OotOffset−st: 2/2/1/1 [6]
+KicOffset−st: 2/2/1/1 [6]
+DiffImageQuality−fgm: 1.00 [6/6]
+DiffImageOverlap−fno: 1.00 [6/6]
+KIC: 7300182 Candidate: 1 of 1 Period: 172.827 d
+Software Revision: svn+ssh://murzim/repo/soc/tags/release/9.3.42@60958 −− Date Generated: 30−Jan−2016 19:30:40 Z
+This Data Validation Report Summary was produced in the Kepler Science Operations Center Pipeline at NASA Ames Research Center

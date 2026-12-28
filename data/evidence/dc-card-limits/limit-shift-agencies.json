@@ -1,0 +1,461 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics response read in a browser on 2026-12-19 and transcribed; rebuilt live by scripts/dc_card_limits.py --fetch.",
+ "query_id": "limit_shift_agencies",
+ "split_date": "2025-10-29",
+ "periods": {
+  "before": [
+   "2024-10-29",
+   "2025-10-28"
+  ],
+  "after": [
+   "2025-10-29",
+   "2026-11-30"
+  ]
+ },
+ "bands": {
+  "base10": "$9,000-$9,899.99",
+  "near10": "$9,900-$9,999.99"
+ },
+ "rows": [
+  {
+   "agency": "Board of Elections & Ethics",
+   "period": "after",
+   "band": "base10",
+   "count": 8
+  },
+  {
+   "agency": "Board of Elections & Ethics",
+   "period": "after",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "City Administrator/Deputy Mayor",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Commission on Arts & Humanities",
+   "period": "after",
+   "band": "base10",
+   "count": 5
+  },
+  {
+   "agency": "DC Department of Human Resources",
+   "period": "after",
+   "band": "base10",
+   "count": 4
+  },
+  {
+   "agency": "DC Lottery & Charitable Games Control Board",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "DC Lottery & Charitable Games Control Board",
+   "period": "before",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "DC Public Library",
+   "period": "after",
+   "band": "base10",
+   "count": 4
+  },
+  {
+   "agency": "DC Public Library",
+   "period": "after",
+   "band": "near10",
+   "count": 3
+  },
+  {
+   "agency": "DC Taxicab Commission",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+   "period": "after",
+   "band": "base10",
+   "count": 3
+  },
+  {
+   "agency": "DEPARTMENT OF FORENSICS SCIENCES",
+   "period": "after",
+   "band": "near10",
+   "count": 3
+  },
+  {
+   "agency": "DEPUTY MAYOR FOR PUBLIC SAFETY & JUSTICE",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Youth Rehabilitation Services",
+   "period": "after",
+   "band": "base10",
+   "count": 8
+  },
+  {
+   "agency": "Department of Youth Rehabilitation Services",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Youth Rehabilitation Services",
+   "period": "before",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Employment Services",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Employment Services",
+   "period": "after",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "Department of Health",
+   "period": "after",
+   "band": "base10",
+   "count": 12
+  },
+  {
+   "agency": "Department of Health",
+   "period": "after",
+   "band": "near10",
+   "count": 5
+  },
+  {
+   "agency": "Department of Health",
+   "period": "before",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Housing & Community Development",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Housing & Community Development",
+   "period": "before",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Human Services",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Mental Health",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Mental Health",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Motor Vehicles",
+   "period": "after",
+   "band": "base10",
+   "count": 6
+  },
+  {
+   "agency": "Department of Motor Vehicles",
+   "period": "after",
+   "band": "near10",
+   "count": 3
+  },
+  {
+   "agency": "Department of Parks & Recreation",
+   "period": "after",
+   "band": "base10",
+   "count": 2
+  },
+  {
+   "agency": "Department of Parks & Recreation",
+   "period": "after",
+   "band": "near10",
+   "count": 6
+  },
+  {
+   "agency": "Department of Property Management",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Public Works",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Public Works",
+   "period": "after",
+   "band": "near10",
+   "count": 5
+  },
+  {
+   "agency": "Department of Public Works",
+   "period": "before",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Department of Public Works",
+   "period": "before",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Department on Disability Services",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "District Department of Transportation",
+   "period": "after",
+   "band": "base10",
+   "count": 3
+  },
+  {
+   "agency": "District Department of the Environment",
+   "period": "after",
+   "band": "base10",
+   "count": 2
+  },
+  {
+   "agency": "District Department of the Environment",
+   "period": "after",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "District of Columbia Public Schools",
+   "period": "before",
+   "band": "base10",
+   "count": 3
+  },
+  {
+   "agency": "Fire & Emergency Medical Services",
+   "period": "after",
+   "band": "base10",
+   "count": 13
+  },
+  {
+   "agency": "Fire & Emergency Medical Services",
+   "period": "after",
+   "band": "near10",
+   "count": 5
+  },
+  {
+   "agency": "Homeland Security/Emergency Management",
+   "period": "after",
+   "band": "base10",
+   "count": 4
+  },
+  {
+   "agency": "Homeland Security/Emergency Management",
+   "period": "after",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Metropolitan Police Department",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Office of Contracting & Procurement",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Office of Contracting & Procurement",
+   "period": "before",
+   "band": "base10",
+   "count": 4
+  },
+  {
+   "agency": "Office of Contracting & Procurement",
+   "period": "before",
+   "band": "near10",
+   "count": 4
+  },
+  {
+   "agency": "Office of Disability Rights",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Office of Finance & Resource Management",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Office of Justice Grants Administration",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "period": "after",
+   "band": "base10",
+   "count": 2
+  },
+  {
+   "agency": "Office of Unified Communications",
+   "period": "after",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "Office of the Chief Financial Officer",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Office of the Chief Medical Examiner",
+   "period": "after",
+   "band": "base10",
+   "count": 2
+  },
+  {
+   "agency": "Office of the Chief Technology Officer",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Office of the Chief Technology Officer",
+   "period": "after",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "Office of the Inspector General",
+   "period": "after",
+   "band": "base10",
+   "count": 1
+  },
+  {
+   "agency": "Office of the Mayor",
+   "period": "after",
+   "band": "base10",
+   "count": 11
+  },
+  {
+   "agency": "Office of the Mayor",
+   "period": "after",
+   "band": "near10",
+   "count": 10
+  },
+  {
+   "agency": "Office of the Mayor",
+   "period": "before",
+   "band": "near10",
+   "count": 2
+  },
+  {
+   "agency": "Office of the Secretary",
+   "period": "after",
+   "band": "base10",
+   "count": 2
+  },
+  {
+   "agency": "Office of the Secretary",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Office of the Secretary",
+   "period": "before",
+   "band": "base10",
+   "count": 2
+  },
+  {
+   "agency": "Office of the State Superintendent of Education",
+   "period": "after",
+   "band": "base10",
+   "count": 4
+  },
+  {
+   "agency": "Office on Aging",
+   "period": "after",
+   "band": "base10",
+   "count": 3
+  },
+  {
+   "agency": "Office on Aging",
+   "period": "after",
+   "band": "near10",
+   "count": 1
+  },
+  {
+   "agency": "Unknown New Agency",
+   "period": "after",
+   "band": "base10",
+   "count": 11
+  },
+  {
+   "agency": "Unknown New Agency",
+   "period": "after",
+   "band": "near10",
+   "count": 3
+  },
+  {
+   "agency": "Unknown New Agency",
+   "period": "before",
+   "band": "base10",
+   "count": 3
+  },
+  {
+   "agency": "Unknown New Agency",
+   "period": "before",
+   "band": "near10",
+   "count": 3
+  }
+ ]
+}

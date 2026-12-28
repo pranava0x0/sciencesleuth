@@ -1,0 +1,77 @@
+{
+ "source": "https://contracts.ocp.dc.gov/contracts/search",
+ "api": "https://contracts.ocp.dc.gov/api/contracts/search",
+ "retrieved": "2026-12-20",
+ "supplier_names_matched": [],
+ "searches": [
+  {
+   "filter": "ContractNumber",
+   "value": "CW120067",
+   "results": 1
+  },
+  {
+   "filter": "ContractNumber",
+   "value": "GAGA-2024-C-0312",
+   "results": 0
+  }
+ ],
+ "cited_numbers_not_in_list": [
+  "GAGA-2024-C-0312"
+ ],
+ "rows": [
+  {
+   "contract": "CW120067",
+   "title": "High-Impact Tutoring Professional Development Services",
+   "vendor": "CityBridge Education",
+   "agencies": [
+    "State Superintendent of Education (OSSE)"
+   ],
+   "period": "Option 1",
+   "start": "2025-09-26",
+   "end": "2026-09-25",
+   "award": "2024-09-26",
+   "amount": 997132.0,
+   "contract_type": "Indefinite Delivery Indefinite Quantity",
+   "market_type": "Open",
+   "documents": [
+    {
+     "name": "CW120067-Option 1-Task Orders-CW120067_T0003.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7MEQ5ODc1OTUtNzAwNi00NkVGLThGOTEtN0I0MDMwRDZGMThGfQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-D&Fs-Final_D&F for Non-Use of DCSS or SBE Set-Aside Market 1 - signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7NDJBRURFNzItNEQ3Ny00Q0NBLUFBOUMtQTE5Q0M0RDY2REQwfQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-Modifications-Modification_T002-M001_CW120067_City_Tutor_Fully Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7NTZGOUNEQjQtREFDRS00NkVDLUIwQjMtMEE1NEZFMEQ3NEU0fQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-Task Orders-CW120067_T0001.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7OTg3NUVGQ0QtRUNEMC00MjM4LUJBREMtRUVBQjQ2RDkxREJEfQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-Contract Award-Final Contract_City Tutor DC - Requirement Contract CW120067 -Fully Executed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7NzI5RDk5MzctMDVGQS00Q0NELUEzRjgtQjJERDgyMDgwOUJDfQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-Task Orders-CW120067_T0002.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7MzEyMDIyN0ItMjc3Ny00NDU5LUE4MEEtQTY5MzU0QkYyNkRBfQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-D&Fs-Final _DF for Price Reasonableness - signed.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7REE2Q0NERTItNDc1RC00NDFCLUE0RUItQ0VBRTc2MzFEMzk3fQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-D&Fs-Final_D&F for contract responsibility.pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7MTEyQUYzQkQtRDE3Ni00NzZGLUI0REMtRjI5RTM0NjcwQ0UxfQ%3D%3D"
+    },
+    {
+     "name": "CW120067-Option 1-Modifications-Contract Mod-M0001_Exercised_OY-1 .pdf",
+     "url": "https://contracts.ocp.dc.gov/contracts/attachments/Q1cxMjAwNjfCpk9wdGlvbiAxwqZ7MThGOEY4NkMtNkU2QS00QzBGLUE2OUItOEZERUMzODU0NzE2fQ%3D%3D"
+    }
+   ],
+   "found_by": "number cited on an order"
+  }
+ ]
+}

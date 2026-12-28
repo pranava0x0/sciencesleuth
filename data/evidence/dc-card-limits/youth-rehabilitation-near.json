@@ -1,0 +1,13 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-20",
+ "capture": "Live server-side statistics fetched by scripts/dc_card_limits.py --fetch.",
+ "query_id": "youth_rehabilitation_near",
+ "agency_names_in_layer": [
+  "Department of  Youth Rehabilitation Services"
+ ],
+ "note": "The layer spells this agency with two spaces after \"of\"; a query for the single-space name returns no rows.",
+ "near": 18,
+ "base": 60,
+ "mid": 12
+}

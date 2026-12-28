@@ -1,0 +1,5 @@
+# What happens if cloudy nights leave no trace?
+
+Local follow-up, 27 December 2026. The two starts won at 18 UT with the gaps preserved. We know the source and model now. This is a stress test on those same data, written before searching unknown gaps. No new holdout.
+
+Erase every blank from each sequence. Retain only the knowledge that each spanned 17 calendar dates, allowing unobserved nights even at the ends. Score every placement of the 14 or 15 observations into those slots for every start and orientation, with the same 18 UT model. No missing-night penalty because the number skipped is fixed. Count distinct optimal alignments, dates and orientations. Predict loss of unique reconstruction of the original start, orientation and exact gap pattern on at least one strip. Distinguish a different best position from a tie and report whether the first observed night has a unique date in the optimal alignments. If both complete reconstructions remain uniquely correct, this prediction fails.

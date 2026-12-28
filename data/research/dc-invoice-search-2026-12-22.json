@@ -1,0 +1,388 @@
+{
+  "checked_on": "2026-12-22",
+  "result": "No invoice and receiving-report pair was established. No duplicate-payment or delivery finding is claimed.",
+  "sources": [
+    {
+      "name": "dgs-attachments",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/02/attachments-1.pdf",
+      "sha256": "3b9cbf4ba952e4e67c2126caf7a14f4f662023e9f743a6f81e5056dddebd056a",
+      "coverage": {
+        "pages": 1,
+        "ocr_pages": [],
+        "unresolved_pages": []
+      },
+      "selected_embedded": [
+        {
+          "number": 26,
+          "sha256": "8df4ed620c2a7e6eb11424081eceb80f955c4f60777c5613274304d32f390b02",
+          "coverage": {
+            "pages": 55,
+            "ocr_pages": [
+              46,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ],
+            "unresolved_pages": [
+              46,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "sha256": "aa37ccdf2a18ba48db8827524c641140f1e3e81258782801d0f7508992d4b1e6",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 53,
+          "sha256": "93e327dd4c409eb6d5ac206a603afa4cbbc2abaaef877d94daed545c86372d91",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [
+              1,
+              2
+            ],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 54,
+          "sha256": "bd2a41e988367c841fe11079aaabc01fc549260195ef4e1b0cbca3713200e04d",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [
+              1,
+              2
+            ],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 55,
+          "sha256": "08b91cb88bc7593048146e933c9a548ffbcadd18f16f3478f4090fca65beaf71",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 56,
+          "sha256": "f842f499cf379540beb526940163f36951baca56bb24fc8436227ea46e16cb7c",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [
+              1,
+              2
+            ],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 57,
+          "sha256": "2dc3cea081b8694967faee81244dd65463aea4d1098dc3615b72907ba5598335",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 58,
+          "sha256": "43112a32209fb7cdae15bd1765b0893c4e64a5f9c6100dca4ea71730facdb2e6",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 59,
+          "sha256": "d7e932a6c40f234f9145e1c1642b8fecf2e1e400b20dfb5edeb416df9313b501",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 60,
+          "sha256": "4f96a76272d1bd12149a77d94efa5c8a460d593496632c35a7c7b642d7439d3f",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 61,
+          "sha256": "84146a804328839c0164fa13a72842db032b1a900fde46d38311d9c1fb8a3468",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 62,
+          "sha256": "f579c9e01247565d49563305c9449fb5bdfc9d43951ec47b5341e98f0f3c61bd",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 63,
+          "sha256": "5e170d5fe7dd3390dc8850ec8566879fb08d57bf40510da621b5d65830f523c0",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [
+              1,
+              2
+            ],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 64,
+          "sha256": "a6a7a77ceb80b022b27a4d9692f61a53fd59ebfd0ad263cd09743de5cdf5cb7d",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 65,
+          "sha256": "634b953a2baad35078ab596ba89bc770eb81db80b31db397d972233bf183c519",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 66,
+          "sha256": "aaf38042126278238c5895c2d62098cd667fc5485434f14ed311fb0cdf3873a3",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 67,
+          "sha256": "6f8d40a39a17b2d1a526ecaf1d19a0a2006c1b64520deed46fedc635f0c41ae2",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 68,
+          "sha256": "26c04bb608fd6742f7ec927886f38abda8955886ee95e56cddb1d3e0f659d4c7",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 69,
+          "sha256": "6b8f6649c41ddc1147717278c2b6ddd51dd0966b4dc098dbc1da194f2cfde856",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 70,
+          "sha256": "def7a33187e5502ada3d56c2960b1256bd2886bfb729bbd37373a59171f610b7",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 71,
+          "sha256": "c56d1219f5139b022979feadcb370b0085b9b70eee466a87d62e3ca73d3ee41f",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 72,
+          "sha256": "bfa16d4e41e9d1e6f2500178d26134be4650498fee77168d11c09a7267b0f9c8",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        },
+        {
+          "number": 73,
+          "sha256": "495436d76ff2a553bfc9ff328b42ce6dc004a70af695a8e61c1e143915c12de7",
+          "coverage": {
+            "pages": 2,
+            "ocr_pages": [],
+            "unresolved_pages": []
+          }
+        }
+      ],
+      "candidate_pages": []
+    },
+    {
+      "name": "eom-attachments",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/03/EOM-Combined-Attachments-1.pdf",
+      "sha256": "4e774043cc13bf2bd5548c03043784cd4196b63712cea3d886822f89995416a0",
+      "coverage": {
+        "pages": 87,
+        "ocr_pages": [
+          49,
+          50,
+          52
+        ],
+        "unresolved_pages": [
+          49,
+          50
+        ]
+      },
+      "candidate_pages": []
+    },
+    {
+      "name": "boe-attachments",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/03/BOE-Attachments-for-POH-responses.pdf",
+      "sha256": "c1cf1bc429ce1468e584fa4f60552acfe8e33bf910120b2fe13f545106bcd797",
+      "coverage": {
+        "pages": 85,
+        "ocr_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85
+        ],
+        "unresolved_pages": [
+          3,
+          4,
+          5,
+          14,
+          16,
+          26,
+          42,
+          49,
+          75,
+          80,
+          83
+        ]
+      },
+      "candidate_pages": []
+    }
+  ],
+  "limitations": [
+    "DGS inspection covered procurement/protest attachments 26–27 and vendor evaluations 53–73, not all 83 embedded files.",
+    "EOM pages 49–50 and 11 BOE pages remained unreadable after OCR; DGS procurement attachment 26 has seven unresolved pages.",
+    "Contract Appeals Board queries returned zero even for broad positive controls. That interface search is inconclusive.",
+    "Original PDFs were saved before native extraction and per-page OCR. Contact-bearing originals and derivatives are excluded from the public repository and CI artifacts.",
+    "Cardozo and OSSE records requests remain unsent drafts."
+  ]
+}
