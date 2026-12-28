@@ -1,0 +1,115 @@
+{
+ "catalogue": {
+  "neighbours_within_120_arcsec": [
+   [
+    66.0,
+    "N13300315217",
+    18.96
+   ],
+   [
+    84.9,
+    "APASS_J155923.9+255500",
+    17.68
+   ]
+  ],
+  "qualifying": 4,
+  "radius_arcsec": 2400,
+  "stars": 2759
+ },
+ "first_rule": {
+  "catalogue_stars": 688,
+  "qualifying": 0,
+  "radius_arcsec": 1200,
+  "v_flag": 0,
+  "v_flag_set": 669
+ },
+ "manifest": {
+  "catalog-r1200.json": {
+   "body": {
+    "dec_deg": 25.92017,
+    "ra_deg": 239.87567,
+    "radius_arcsec": 1200,
+    "refcat": "apass"
+   },
+   "bytes": 96869,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:25:18Z",
+   "sha256": "f93b0b89d3ee56a05165bc94b38d8bcd9304597356a4373d83962209708a6255",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat"
+  },
+  "catalog-r2400.json": {
+   "body": {
+    "dec_deg": 25.92017,
+    "ra_deg": 239.87567,
+    "radius_arcsec": 2400,
+    "refcat": "apass"
+   },
+   "bytes": 387070,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:27:50Z",
+   "sha256": "80adc954f8dd9cc09325adc86191f3a643b5bbdfc982e20092db442e4c8ca85c",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat"
+  },
+  "lc-415581051261430.json": {
+   "body": {
+    "gsc_bin_index": 121842653,
+    "ref_number": 415581051261430,
+    "refcat": "apass"
+   },
+   "bytes": 1622463,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:27:56Z",
+   "sha256": "053e172880817b3b33a73ff23d8aae7dae9d75b264475d0a309a02f9d34b4e45",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve"
+  },
+  "lc-415582841255631.json": {
+   "body": {
+    "gsc_bin_index": 121449534,
+    "ref_number": 415582841255631,
+    "refcat": "apass"
+   },
+   "bytes": 1364159,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:27:51Z",
+   "sha256": "a387a321124d46dd932189931a208d3064ec4784bf2bc6442dc61c31f2ab8852",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve"
+  },
+  "lc-415591001253650.json": {
+   "body": {
+    "gsc_bin_index": 121013885,
+    "ref_number": 415591001253650,
+    "refcat": "apass"
+   },
+   "bytes": 914576,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:27:53Z",
+   "sha256": "da74430293063ff4307a8dfdf9e45d20c943dbe5e0cb2e82941a7cdf0ad2cec4",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve"
+  },
+  "lc-416005801255432.json": {
+   "body": {
+    "gsc_bin_index": 121408131,
+    "ref_number": 416005801255432,
+    "refcat": "apass"
+   },
+   "bytes": 1147820,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:27:54Z",
+   "sha256": "884166786735fbd694cf6ab7debc1711341c5c0d54ceffae026204db34c7ee5f",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve"
+  },
+  "lc-target.json": {
+   "body": {
+    "gsc_bin_index": 121408110,
+    "ref_number": 415593021255513,
+    "refcat": "apass"
+   },
+   "bytes": 1125419,
+   "method": "POST",
+   "retrieved": "2026-12-22T05:25:19Z",
+   "sha256": "3c87a270374e4a9961b666ff25edd9070e8e6671e7d99c63e9217f027c2e765c",
+   "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve"
+  }
+ },
+ "raw_folder": "data/raw/new/tcrb-dip/2026-12-22"
+}

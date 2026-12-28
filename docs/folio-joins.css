@@ -1,0 +1,48 @@
+.folio {--wine:#822d24;--ink:#35261b;--rule:#927f67}
+.folio #desk {max-width:820px;border-block:2px solid var(--ink);padding-bottom:16px;margin-top:26px}
+.folio #desk h3 {margin:18px 0 8px}
+.folio #desk p {margin:5px 0;line-height:1.45}
+.folio .switches {display:flex;margin:15px 0;gap:5px}
+.folio button {cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 16px system-ui;flex:1;min-height:44px}
+.folio button[aria-pressed=true] {background:var(--ink);color:white;text-decoration:underline;text-underline-offset:4px}
+.folio .press {padding:20px;background:#e7dece;color:var(--ink);font-family:Georgia,serif}
+.folio .foot,.folio .openings>div {background:#fffaf0;border:1px solid #ad997d;box-shadow:2px 3px 0 #4330171f;padding:14px 18px}
+.folio .foot {display:grid;grid-template-columns:1fr auto;align-items:end;border-bottom:4px double var(--rule);margin:0 auto 16px;width:78%}
+.folio .foot span:first-child,.folio .title {font-size:clamp(17px,2.4vw,23px);font-style:italic}
+.folio .foot span:nth-child(2),.folio small {grid-area:2/1;font:14px/1.3 system-ui,sans-serif;color:#615041}
+.folio .foot b {grid-area:1/2/3/3;font:italic 500 clamp(30px,5vw,52px)/1 Georgia,serif;color:var(--wine)}
+.folio .openings {display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.folio .title {display:block;text-align:center;border-block:1px solid var(--rule);padding:3px 0}
+.folio #desk .openings p {font-size:clamp(18px,2.5vw,23px);margin:10px 0;line-height:1.25;min-height:2.5em}
+.folio .openings p::first-letter {color:var(--wine);font-weight:bold}
+.folio .openings .absent {border:1px dashed #70573e;background:transparent;box-shadow:none}
+.folio .openings .absent p {font-style:italic;color:#574534}
+.folio .openings .mistake {outline:3px solid var(--wine)}
+.folio .toggle {cursor:pointer;display:flex;align-items:center;gap:10px;min-height:46px;padding:7px 2px;font:500 16px/1.45 system-ui,sans-serif}
+.folio .toggle+.toggle {border-top:1px solid #c9bcac}
+.folio input {appearance:auto;cursor:pointer;width:22px;height:22px;flex:none;accent-color:var(--wine);margin:0}
+.folio :is(input,button):focus-visible {outline:3px solid #175b80;outline-offset:3px}
+.folio .answer-box {padding:10px 16px;border-left:4px solid var(--wine);background:#f2e9df;margin:8px 0}
+.folio #verdict {color:var(--wine);font-size:19px}
+.folio .note {font-size:14px;color:#584839}
+.folio table {max-width:745px;font-size:16px;line-height:1.4;font-variant-numeric:tabular-nums}
+.folio caption {text-align:left;font-weight:600;padding:10px 0;border-bottom:2px solid var(--ink)}
+.folio :is(th,td) {color:var(--ink);text-align:right}
+.folio :is(th,td):first-child {text-align:left;padding-left:0}
+.folio :is(th,td):last-child {padding-right:0}
+.folio details p {max-width:780px}
+@media(max-width:600px){
+  .folio .press {padding:10px}
+  .folio .foot {width:100%;margin-bottom:10px;padding:9px}
+  .folio .openings {gap:8px}
+  .folio .openings>div {padding:7px}
+  .folio .title {font-size:16px}
+  .folio .openings>div {display:flex;flex-direction:column}
+  .folio .openings small {margin-top:auto;font-size:12px}
+  .folio #desk .openings p {font-size:17px;overflow-wrap:anywhere}
+  .folio .foot span:nth-child(2) {font-size:13px}
+  .folio .toggle {font-size:15px}
+  .folio table {font-size:13px}
+  .folio :is(th,td) {padding:8px 3px}
+  .folio th:first-child {overflow-wrap:anywhere}
+}

@@ -1,0 +1,298 @@
+{
+  "generated_utc": "2026-12-19T00:17:27.463399+00:00",
+  "target": "K07833.01 / KIC7300182 / TIC272708009",
+  "conclusion": "TESS covers one predicted transit but its precision is inadequate to test the shallow Kepler signal.",
+  "inventory": [
+    {
+      "sector": 74,
+      "start_bjd": 2460312.8565090448,
+      "end_bjd": 2460339.5658023953,
+      "quality_zero": 18604,
+      "crowding_fraction": 0.5659669,
+      "median_point_error_ppm": 21972.5
+    },
+    {
+      "sector": 75,
+      "start_bjd": 2460339.776912036,
+      "end_bjd": 2460367.4798533977,
+      "quality_zero": 19474,
+      "crowding_fraction": 0.54104656,
+      "median_point_error_ppm": 20083.23046875
+    },
+    {
+      "sector": 81,
+      "start_bjd": 2460506.549605654,
+      "end_bjd": 2460533.1789545966,
+      "quality_zero": 18410,
+      "crowding_fraction": 0.47179914,
+      "median_point_error_ppm": 19733.111328125
+    },
+    {
+      "sector": 82,
+      "start_bjd": 2460533.390064986,
+      "end_bjd": 2460559.24805282,
+      "quality_zero": 18138,
+      "crowding_fraction": 0.43315822,
+      "median_point_error_ppm": 20003.0
+    }
+  ],
+  "events": [
+    {
+      "sector": 74,
+      "cycle": 30,
+      "center_bjd_tdb": 2460319.64734,
+      "calendar_tdb": "2024-01-10 03:32:10.176",
+      "uncorrelated_ephemeris_sigma_hours": 3.6954605918071968,
+      "ephemeris_covariance_available": false,
+      "primary": {
+        "depth_ppm": -3669.4678781350403,
+        "error_ppm": 2048.385125368319,
+        "n_in": 220,
+        "n_window": 1282,
+        "baseline": 358.99859423296084,
+        "noise_scale": 1
+      },
+      "baseline_checks": [
+        {
+          "window_days": 0.75,
+          "polynomial_degree": 2,
+          "depth_ppm": -3493.2213883692934,
+          "error_ppm": 2299.094853903538,
+          "n_in": 220,
+          "n_window": 924,
+          "baseline": 359.06192442603117,
+          "noise_scale": 1
+        },
+        {
+          "window_days": 1.0,
+          "polynomial_degree": 2,
+          "depth_ppm": -3292.1188549601998,
+          "error_ppm": 2016.675363394184,
+          "n_in": 220,
+          "n_window": 1282,
+          "baseline": 359.1349235544857,
+          "noise_scale": 1
+        },
+        {
+          "window_days": 1.0,
+          "polynomial_degree": 3,
+          "depth_ppm": -3669.4678781350403,
+          "error_ppm": 2048.385125368319,
+          "n_in": 220,
+          "n_window": 1282,
+          "baseline": 358.99859423296084,
+          "noise_scale": 1
+        },
+        {
+          "window_days": 1.5,
+          "polynomial_degree": 3,
+          "depth_ppm": -3172.7376821114785,
+          "error_ppm": 1810.975152462297,
+          "n_in": 220,
+          "n_window": 2002,
+          "baseline": 359.17807969171605,
+          "noise_scale": 1
+        }
+      ],
+      "shifted_controls": [
+        {
+          "shift_days": -5.0,
+          "depth_ppm": 796.940582443014,
+          "error_ppm": 2005.0310010537453,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 358.9533928432403,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -4.5,
+          "depth_ppm": 3707.0658223351447,
+          "error_ppm": 1991.3942174732695,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 359.5493564398952,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -4.0,
+          "depth_ppm": -2919.8306761132862,
+          "error_ppm": 1901.1482133029458,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 360.81676506424606,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -3.5,
+          "depth_ppm": -2346.30939679036,
+          "error_ppm": 1851.8151145076383,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 361.898084664307,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -3.0,
+          "depth_ppm": 145.8818070346378,
+          "error_ppm": 1812.023464656399,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 362.6045196639901,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -2.5,
+          "depth_ppm": 2121.259886780816,
+          "error_ppm": 1837.833402592959,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 363.7925391290904,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -2.0,
+          "depth_ppm": -7744.739715755857,
+          "error_ppm": 1865.5293541944325,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 362.26144331252686,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -1.5,
+          "depth_ppm": 7633.195348670895,
+          "error_ppm": 1925.953903770755,
+          "n_in": 220,
+          "n_window": 1437,
+          "baseline": 362.71506457887665,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": -1.0,
+          "depth_ppm": -3636.5082654519592,
+          "error_ppm": 1984.0551018049634,
+          "n_in": 218,
+          "n_window": 1282,
+          "baseline": 358.36834091636456,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 1.0,
+          "depth_ppm": 564.5560878509718,
+          "error_ppm": 1769.2653680288684,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 359.21176015625554,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 1.5,
+          "depth_ppm": -3450.2944924648464,
+          "error_ppm": 1709.321565891855,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 357.67628358830507,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 2.0,
+          "depth_ppm": 4878.892764848888,
+          "error_ppm": 1615.5188920505702,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 360.630424890932,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 2.5,
+          "depth_ppm": -8113.304761076686,
+          "error_ppm": 1532.7121378808147,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 360.6381461608219,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 3.0,
+          "depth_ppm": 1723.2148382457844,
+          "error_ppm": 1447.8700339283448,
+          "n_in": 220,
+          "n_window": 1440,
+          "baseline": 362.1834495151645,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 3.5,
+          "depth_ppm": -1817.6247998638614,
+          "error_ppm": 1435.5594096296354,
+          "n_in": 220,
+          "n_window": 1438,
+          "baseline": 360.6980636051781,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 4.0,
+          "depth_ppm": -31.992846914975882,
+          "error_ppm": 1438.2958347738943,
+          "n_in": 220,
+          "n_window": 1438,
+          "baseline": 360.0204301786895,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 4.5,
+          "depth_ppm": -1406.2325529211364,
+          "error_ppm": 1441.6512654034902,
+          "n_in": 220,
+          "n_window": 1438,
+          "baseline": 359.5039148339649,
+          "noise_scale": 1
+        },
+        {
+          "shift_days": 5.0,
+          "depth_ppm": -1963.8998766907403,
+          "error_ppm": 1440.7205332873457,
+          "n_in": 220,
+          "n_window": 1438,
+          "baseline": 359.98888091548577,
+          "noise_scale": 1
+        }
+      ],
+      "expected_276ppm_signal_to_formal_error": 0.1347402871568756
+    }
+  ],
+  "sources": [
+    {
+      "file": "tess2024003055635-s0074-0000000272708009-0269-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2024003055635-s0074-0000000272708009-0269-s_lc.fits",
+      "sha256": "911649d5748bcd3103a7a9400194058e6091c62b700d3d9bfe0b8b64d1549e45"
+    },
+    {
+      "file": "tess2024030031500-s0075-0000000272708009-0270-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2024030031500-s0075-0000000272708009-0270-s_lc.fits",
+      "sha256": "372fcd87c194c7a2d28ab79d9caa1a4220a18a516e500624d233ac662a74cc7e"
+    },
+    {
+      "file": "tess2024196212429-s0081-0000000272708009-0276-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2024196212429-s0081-0000000272708009-0276-s_lc.fits",
+      "sha256": "798298fe5d212340cced79ae5d14e950bdeb0a6e0ae4f182ecc0f2a6eb790827"
+    },
+    {
+      "file": "tess2024223182411-s0082-0000000272708009-0278-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2024223182411-s0082-0000000272708009-0278-s_lc.fits",
+      "sha256": "aed6136a4cd899d03f65d8db99463966b22123628e4ee50d68d8fb8209b9934d"
+    }
+  ],
+  "limitations": [
+    "This is not a meaningful exclusion of a roughly276 ppm transit.",
+    "TESS has different bandpass and blending; PDCSAP crowding correction is model-dependent.",
+    "Catalog period and epoch covariance is unavailable; extrapolated uncertainty shown assumes zero covariance and no transit timing variations.",
+    "Fixed-center box estimates and white-noise errors are conditional on baseline/shape; overlapping shifted controls are not independent trials.",
+    "Full-frame products from the same TESS exposures are not independent additional observations."
+  ],
+  "plot": "assets/tess-k07833-precision.png",
+  "reproduce": [
+    "python3 scripts/environment_tess_fetch.py",
+    ".venv-kepler/bin/python scripts/environment_tess_k07833.py"
+  ]
+}

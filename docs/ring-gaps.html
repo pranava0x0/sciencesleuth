@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can two forests tell us when rings went missing in a third? — Science Sleuth</title>
+<meta name="description" content="Narrow rings in two forests picked five of ten decade peaks in missing rings at El Malpais. The rule missed the two biggest years.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="ring-gaps.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case gaps">
+<p class="category">Environment · Tree rings</p>
+<h2>Can two forests tell us when rings went missing in a third?</h2>
+<p>Sometimes a tree adds so little wood that a ring is absent where someone sampled it. Using narrow rings from two other forests, we picked the peak year for missing rings at El Malpais in <strong>five of ten decades</strong>. We missed the two biggest years of the test.</p>
+<figure id="board" hidden>
+<div class="tools">
+<label>Choose a rule<select id="rule"><option value="combined">Both forests</option><option value="sandia">Sandia Crest alone</option><option value="catalina">Santa Catalina alone</option><option value="wide">Widest rings instead</option></select></label>
+<label>Inspect a decade<select id="decade"></select></label>
+<button id="next" type="button">Next decade →</button>
+</div>
+<div id="totals"></div>
+<p id="plot-title"></p>
+<div id="bars" role="img"></div>
+<div class="key"><span>◆ Rule’s pick</span><span>Bars count samples with a missing ring</span></div>
+<div id="reading" role="status" aria-atomic="true"></div>
+<figcaption>Each column represents one year. The numbers count zero-width entries in the El Malpais collection. Multiple samples can come from the same tree. The totals above the chart cover the selected period.</figcaption>
+</figure>
+
+<h3 data-short-title="The 1950s">What happened in the 1950s?</h3>
+<p>The two forests disagreed. Sandia Crest in New Mexico pointed to 1951. The Santa Catalina Mountains in Arizona pointed to 1956. Combining their rankings favored 1956, when <strong>none of the 70</strong> complete El Malpais samples recorded a missing ring.</p>
+<p>In 1951, 40 of those samples recorded a missing ring. Another 30 entries were zero in 1959. The two years alone account for 70 of 135 missing-ring entries across the century we tested.</p>
+<p>We then checked the nearby <a href="https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USC00292785/detail">El Morro precipitation gauge</a>. The October–March total was lower ahead of the 1959 growing season than in 1956. Six days were missing for the 1951 comparison, so the winter explanation remains unresolved. July–September 1956 was the driest summer of the decade at that gauge.</p>
+
+<h3 data-short-title="The misses">What did the score hide?</h3>
+<p>The two-forest rule captured <strong>39 of 135</strong> missing-ring entries. Sandia Crest alone captured <strong>77</strong> with the same five-decade score. Our test gave a decade with two missing rings as much weight as one with 70.</p>
+<p>One win depended on a tie. The two forests gave 1946 and 1948 the same score. Our preset rule picked the earlier year. Choosing the later one would have meant four wins and a failed test. In a separate comparison covering 1800–1859, the combined rule missed all six decades.</p>
+<p>Tree-ring researchers already use shared growth patterns to line up samples. Our test used dated records and hid the third forest’s measurements. The uneven results give little reason to substitute a regional guess for local evidence.</p>
+
+<details><summary>Methods, controls and limits</summary>
+<p>We selected three collections cataloged as Douglas-fir with overlapping records. For each complete ten-year sample we ranked widths from narrowest to widest. Each forest contributed its middle rank for each year. We averaged the two forests’ ranks and chose the lowest average, taking the earlier year on ties. We saved all picks before reading the El Malpais widths. The plan and predictions have local checksums without independent timestamps.</p>
+<p>A hit required the only peak in the decade and at least two recorded zeros. The 1860s and 1870s had none. The 1930s had only one. All three counted as misses. Across 1860–1959 the average missing fraction was 4.26% in chosen years and 1.43% in the others, weighting decades equally. Shifting the picks by one to nine years within each decade gave at most one hit. Picking the widest growth instead gave none.</p>
+<p>All numerical thresholds were met. A source discrepancy limits that result. Eight negative Sandia Crest entries appear as zeros in a second format. Excluding incomplete samples changed some ranks but left all selected years unchanged. The Sandia files also disagree on the species name. We used the archived collections as labeled and cannot verify individual specimens.</p>
+<p>Local absence at a sample point says little about the whole tree. Researchers may have consulted regional patterns when dating these records. A shared climate signal, dating practices and multiple samples per tree can all affect agreement.</p>
+</details>
+<details><summary>Sources and replay files</summary>
+<p>Raw total widths for 1800–1959, accessed 27 December 2026 through the National Oceanic and Atmospheric Administration’s International Tree-Ring Data Bank. K. R. Briffa and F. H. Schweingruber, <a href="https://doi.org/10.25921/k4q1-gh21">Sandia Crest</a> · T. P. Harlan, <a href="https://doi.org/10.25921/1e1k-xw71">Santa Catalina Mountains High</a> · H. D. Grissino-Mayer, <a href="https://doi.org/10.25921/ct0t-bq88">El Malpais National Monument</a>.</p>
+<p><a href="https://www.ncei.noaa.gov/pub/data/paleo/templates/contributing-itrdb.pdf#page=1">Missing-ring conventions</a> · Menne and colleagues, <a href="https://doi.org/10.7289/V5D21VHZ">Global Historical Climatology Network daily observations</a>, El Morro, 1939–1959, accessed 27 December 2026.</p>
+<p><a href="data/ring-gaps.json">All counts, ranks and gauge coverage</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ring-gaps-plan.md">Test plan</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/ring-gaps.md">Evidence and sources</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/ring_gaps.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script><script src="ring-gaps.js"></script>
+</body></html>

@@ -1,0 +1,108 @@
+{
+ "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50",
+ "retrieved": "2026-12-19",
+ "capture": "Server-side statistics responses read in a browser on 2026-12-19 and transcribed to this compact form; the sandbox shell could not reach the host. `python3 scripts/dc_card_limits.py --fetch` rebuilds this file from live responses.",
+ "query_id": "year_band",
+ "rows": [
+  {
+   "year": 2022,
+   "band": "a",
+   "count": 38124,
+   "total": 17917354.98
+  },
+  {
+   "year": 2022,
+   "band": "b",
+   "count": 3100,
+   "total": 11444065.6
+  },
+  {
+   "year": 2022,
+   "band": "c",
+   "count": 113,
+   "total": 1129584.63
+  },
+  {
+   "year": 2023,
+   "band": "a",
+   "count": 38710,
+   "total": 19045814.33
+  },
+  {
+   "year": 2023,
+   "band": "b",
+   "count": 3377,
+   "total": 12382459.1
+  },
+  {
+   "year": 2023,
+   "band": "c",
+   "count": 134,
+   "total": 2061151.63
+  },
+  {
+   "year": 2024,
+   "band": "a",
+   "count": 37751,
+   "total": 19195150.35
+  },
+  {
+   "year": 2024,
+   "band": "b",
+   "count": 3500,
+   "total": 12752677.85
+  },
+  {
+   "year": 2024,
+   "band": "c",
+   "count": 156,
+   "total": 1278457.74
+  },
+  {
+   "year": 2025,
+   "band": "a",
+   "count": 25891,
+   "total": 13675296.88
+  },
+  {
+   "year": 2025,
+   "band": "b",
+   "count": 2979,
+   "total": 11053741.79
+  },
+  {
+   "year": 2025,
+   "band": "c",
+   "count": 196,
+   "total": 1742633.69
+  }
+ ],
+ "year_totals": [
+  {
+   "year": 2022,
+   "count": 41337,
+   "total": 30491005.21
+  },
+  {
+   "year": 2023,
+   "count": 42221,
+   "total": 33489425.06
+  },
+  {
+   "year": 2024,
+   "count": 41407,
+   "total": 33226285.94
+  },
+  {
+   "year": 2025,
+   "count": 29066,
+   "total": 26471672.36
+  }
+ ],
+ "layer_totals": {
+  "count": 651612,
+  "total": 452420749.84,
+  "first_date": "2000-08-06",
+  "last_date": "2026-11-30"
+ }
+}

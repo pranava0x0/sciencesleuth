@@ -1,0 +1,245 @@
+{
+  "updated_at": "2026-12-18T19:38:45.072605-05:00",
+  "timezone": "America/New_York",
+  "title": "DCPS purchase-card splits: cards closed, recovery not pursued in the later agency response",
+  "summary": "A 2003 audit identifies four specific groups of purchases split around a $2,500 card limit during FY 2001. A 2005 follow-up records that the card program had been suspended and accounts closed in 2003. It also quotes DCPS saying that, after a compliance review, the interim superintendent had decided not to pursue recommended recovery.",
+  "review_scope": "Splitting finding, original agency responses, and the full six-page DCPS section of the 2005 follow-up individually read. Original splitting page, later response and follow-up cover visually checked.",
+  "agency": "District of Columbia Public Schools",
+  "audited_fiscal_year": 2001,
+  "historical_limit": {
+    "usd": 2500,
+    "type": "Single purchase-card purchase limit in the audited program.",
+    "source_id": "audit",
+    "pdf_page": 18,
+    "caution": "This is a historical program limit, not a present-day universal procurement threshold."
+  },
+  "documented_split_groups": [
+    {
+      "purpose": "Classroom supplies",
+      "reported_total_usd": 3620.83,
+      "transactions": 4,
+      "grouping": "Same vendor and same day, according to the audit.",
+      "cardholder_identity": "Not named in the finding.",
+      "vendor_identity": "Not named in the finding."
+    },
+    {
+      "purpose": "Classroom supplies",
+      "reported_total_usd": 4115.55,
+      "transactions": 5,
+      "date": "2001-03-03",
+      "grouping": "Same cardholder as the preceding classroom-supply group, according to the audit.",
+      "cardholder_identity": "Not named in the finding.",
+      "vendor_identity": "Not named in the finding."
+    },
+    {
+      "purpose": "Plumbing supplies and materials",
+      "reported_total_usd": 4346.85,
+      "transactions": 4,
+      "grouping": "One vendor and same day, according to the audit.",
+      "cardholder_identity": "Not named in the finding.",
+      "vendor_identity": "Not named in the finding."
+    },
+    {
+      "purpose": "Prom-night supplies",
+      "reported_total_usd": 2655.43,
+      "transactions": 2,
+      "grouping": "Same day, according to the audit.",
+      "cardholder_identity": "Not named in the finding.",
+      "vendor_identity": "Not named in the finding."
+    }
+  ],
+  "finding_source": {
+    "source_id": "audit",
+    "pdf_page": 19,
+    "printed_page": 11,
+    "page_check": "The splitting section starts after the page-10 footer, at the top of printed page 11 (PDF page 19); the $2,500 limit footnote is on printed page 10 (PDF page 18). Checked 2026-12-19.",
+    "attribution": "DC Auditor finding that these purchases circumvented the card limit; not an inference from amounts alone.",
+    "amount_scope": "Purchase-group amounts, not established loss or a net recovery balance. No vendor/cardholder identities are inferred from other appendix transactions."
+  },
+  "original_responses": [
+    {
+      "agency": "DCPS",
+      "date": "2003-05-16",
+      "source_id": "audit",
+      "pdf_pages": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "position": "Concurred with controls and recovery recommendations, promised documentation and training changes, review of questioned transactions, suspension of noncompliant cards, and repayment procedures."
+    },
+    {
+      "agency": "OCP",
+      "date": "2003-05-08",
+      "source_id": "audit",
+      "pdf_pages": [
+        38,
+        39,
+        40
+      ],
+      "position": "Agreed on controls and refresher training. Separately disputed the blanket finding that competitive quotes were required for every purchase at or below $2,500, citing the applicable small-purchase rule. This response does not negate the separate card-limit splitting examples."
+    }
+  ],
+  "later_reported_outcomes": [
+    {
+      "id": "program-closed",
+      "source_id": "followup",
+      "pdf_pages": [
+        31,
+        32,
+        33
+      ],
+      "agency_response_dates": [
+        "2005-01-31",
+        "2005-02-10"
+      ],
+      "position": "OCP reported all DCPS cards retrieved and associated accounts closed in July 2003, with no later DCPS cards issued by OCP. DCPS reported the program suspended in 2003 and not re-established as of its February 2005 response.",
+      "status_scope": "Agency-reported historical corrective action; no claim about all later DCPS purchasing systems."
+    },
+    {
+      "id": "recovery-not-pursued",
+      "source_id": "followup",
+      "pdf_pages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "agency_response_date": "2005-02-10",
+      "position": "Superintendent Janey reported Compliance had reviewed the questioned transactions, but the interim superintendent at the time of the audit decided not to act on recovery recommendations.",
+      "amount_usd": null,
+      "status_scope": "No dollar-specific collection ledger or case-by-case decision supplied. This does not establish an exact unrecovered balance or that every split purchase was an unallowable item."
+    }
+  ],
+  "limits": [
+    "The original audit contains broader documentation, prohibited-purchase and tax concerns. They are not summed with these splitting examples.",
+    "The follow-up reproduces agency statements; it is not independent bank-level confirmation of recovery or non-recovery.",
+    "No personal official-vendor tie, theft, fraud intent or criminal conviction is inferred from the splitting finding.",
+    "A different Public Works/Environment catalog entry points to the same Finance and Revenue PDF; this case cites the verified Finance and Revenue source and cover date."
+  ],
+  "sources": [
+    {
+      "id": "audit",
+      "title": "Mismanagement, Noncompliance, and Ineffective Internal Controls Exposed School System Funds to a Significant Risk of Fraud, Waste, and Abuse",
+      "catalog_date": "2003-06-16",
+      "verified_cover_date": "2003-06-16",
+      "official_url": "https://dcauditor.org/report/mismanagement-noncompliance-and-ineffective-internal-controls-exposed-school-system-funds-to-a-significant-risk-of-fraud-waste-and-abuse/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf",
+      "raw_file": "data/raw/new/history/report-c4488c8e6ba36391.pdf",
+      "native_text_file": "data/raw/new/history/report-c4488c8e6ba36391.pages.json",
+      "priority_ocr_file": "data/raw/new/history/report-c4488c8e6ba36391.priority.ocr.json",
+      "sha256": "1992917ec780731d0caff1a6998441c2a6fa1b62c9e65605531a00977accbd9f",
+      "pdf_pages": 45,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 18,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=18"
+        },
+        {
+          "pdf_page": 19,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=19"
+        },
+        {
+          "pdf_page": 20,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=20"
+        },
+        {
+          "pdf_page": 23,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=23"
+        },
+        {
+          "pdf_page": 38,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=38"
+        },
+        {
+          "pdf_page": 39,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=39"
+        },
+        {
+          "pdf_page": 40,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=40"
+        },
+        {
+          "pdf_page": 41,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=41"
+        },
+        {
+          "pdf_page": 42,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=42"
+        },
+        {
+          "pdf_page": 43,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=43"
+        },
+        {
+          "pdf_page": 44,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=44"
+        },
+        {
+          "pdf_page": 45,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA082003.pdf#page=45"
+        }
+      ]
+    },
+    {
+      "id": "followup",
+      "title": "Implementation Status of Auditor Recommendations Pertaining to Audits of Agencies Under the Purview of the Committee on Finance and Revenue (FR)",
+      "catalog_date": "2005-02-28",
+      "verified_cover_date": "2005-02-28",
+      "official_url": "https://dcauditor.org/report/implementation-status-of-auditor-recommendations-pertaining-to-audits-of-agencies-under-the-purview-of-the-committee-on-finance-and-revenue-fr/",
+      "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf",
+      "raw_file": "data/raw/new/history/report-bd460cbb707b4d75.pdf",
+      "native_text_file": "data/raw/new/history/report-bd460cbb707b4d75.pages.json",
+      "priority_ocr_file": null,
+      "sha256": "70cf4ad0a3fad9ce0f98850947251eaf1e0c6f924645f2d4c6795327ba5dfc79",
+      "pdf_pages": 45,
+      "pdf_page_anchors": [
+        {
+          "pdf_page": 1,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=1"
+        },
+        {
+          "pdf_page": 31,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=31"
+        },
+        {
+          "pdf_page": 32,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=32"
+        },
+        {
+          "pdf_page": 33,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=33"
+        },
+        {
+          "pdf_page": 34,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=34"
+        },
+        {
+          "pdf_page": 35,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=35"
+        },
+        {
+          "pdf_page": 36,
+          "url": "https://dcauditor.org/wp-content/uploads/2023/08/DCA1405.pdf#page=36"
+        }
+      ]
+    }
+  ],
+  "reproduce": "python3 scripts/dc_history_dcps_split_curate.py",
+  "case_provenance": {
+    "previous_official_investigation": true,
+    "origin": "Previously investigated: ODCA 2003 purchase-card audit and 2005 implementation follow-up.",
+    "our_new_check": "We linked transaction-specific splitting examples to original agency responses and the later reported card shutdown and recovery decision; no new finding of supplier wrongdoing.",
+    "new_independent_finding_of_misconduct": false,
+    "interpretation": "Prior findings remain attributed to their investigators. Our contribution is the specified source/record reconciliation; unresolved questions and data flags are not findings of misconduct."
+  },
+  "agency_and_acronym_guide": {
+    "ODCA": "Office of the District of Columbia Auditor, the District’s independent auditing office.",
+    "DCPS": "District of Columbia Public Schools.",
+    "OCP": "Office of Contracting and Procurement, the District procurement office.",
+    "OCFO": "Office of the Chief Financial Officer."
+  }
+}

@@ -1,0 +1,51 @@
+.clock {--ocean:#0d2936; --blue:#18495d; --gold:#ffda79}
+.clock #watch {max-width:900px; font-variant-numeric:tabular-nums; background:var(--ocean); color:#fff}
+.clock .options {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; padding:18px 24px; gap:10px; border-bottom:1px solid #557680}
+.clock .options div {display:flex; border:1px solid #a7c1c8}
+.clock button,.clock select {min-height:44px; font:600 16px/1.35 system-ui,sans-serif; padding:6px 20px; color:#fff; background:transparent; border:none; cursor:pointer}
+.clock button {transition:none}
+.clock button[aria-pressed=true] {background:var(--gold); color:var(--ocean)}
+.clock button:hover {text-decoration:underline; text-underline-offset:4px}
+.clock :is(button,select):focus-visible {outline:3px solid #fff; outline-offset:3px}
+.clock .instrument {display:grid; align-items:center; grid-template-columns:1fr 1fr; gap:22px; padding:22px 26px}
+.clock .dial,.clock .readout {min-width:0}
+.clock .dial {text-align:center}
+.clock svg {width:100%; max-width:415px; display:block; margin:auto}
+.clock svg text {fill:#fff; font:600 15px system-ui,sans-serif; text-anchor:middle}
+.clock svg #score {font:400 32px Georgia,serif; fill:var(--gold)}
+.clock svg .target {font-size:13px}
+.clock .dial p {margin:5px 0 0; color:#d0e0e6; font-size:14px}
+.clock .readout {padding-inline:12px}
+.clock label {display:block; font-size:15px; color:#d0e0e6; margin-bottom:6px}
+.clock select {background:#fff; color:var(--ocean); width:100%; padding:6px 10px; border-radius:0}
+.clock dl {margin:0}
+.clock dl div {display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px; padding:6px 0; border-bottom:1px solid #47636f}
+.clock dt {color:#d5e6e9}
+.clock dd {margin:0; font-weight:600}
+.clock #message,.clock #status {margin:14px 0 0; font-weight:600; line-height:1.45}
+.clock #message {color:var(--gold); min-height:2.9em}
+.clock #status {margin-bottom:7px}
+.clock figcaption {margin:0; background:var(--paper); color:#44524b; font-size:14px; padding:10px 0}
+.clock table {font-size:16px; line-height:1.4; font-variant-numeric:tabular-nums; max-width:740px}
+.clock caption {text-align:left; font-weight:600; padding:10px 0; border-bottom:2px solid var(--blue)}
+.clock th {color:var(--blue)}
+.clock :is(th,td):not(:first-child) {text-align:right}
+.clock details p {max-width:780px}
+.clock :is(th,td):last-child {padding-right:0}
+@media(max-width:760px) {
+  .clock .instrument {grid-template-columns:1fr; gap:12px; padding:9px 14px}
+  .clock .options {padding:10px; gap:8px}
+  .clock button {padding:5px 10px; font-size:15px}
+  .clock svg {max-width:315px}
+  .clock .readout {padding:0; font-size:15px}
+  .clock #message {margin-top:9px}
+  .clock .dial p {margin:0}
+  .clock table {font-size:14px}
+  .clock :is(th,td) {padding:9px 3px}
+}
+@media(max-width:410px) {
+  .clock button {font-size:14px; padding:4px 5px}
+  .clock .options {padding:9px 5px; gap:5px}
+  .clock table {font-size:13px}
+  .clock :is(th,td) {padding-inline:2px; overflow-wrap:anywhere}
+}

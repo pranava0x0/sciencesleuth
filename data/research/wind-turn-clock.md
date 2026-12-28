@@ -1,0 +1,7 @@
+# Exploratory chronology control · 27 December 2026
+
+Written after seeing the main scores and the 45/52 Atlantic and 13/14 Pacific earlier-is-west baselines. Local record only. Use the two already specified files. Can ordinary aging of a westbound storm account for the drop in north share? Analyze only selected west-then-east pairs. Match against storms in the same basin with eligible westward fixes but no eligible eastward fix. This describes the observed sample only. Allow neither another selected storm nor a second use of a comparison storm.
+
+Require two eligible westbound fixes with the same elapsed time as the target, satisfying the original 24-hour and 15-knot pair gates. Require each maximum wind to be within 10 knots of its corresponding target and each latitude within 10 degrees. Select by minimum sum of absolute wind differences then sum of absolute latitude differences, storm ID and earliest time. Assign greedily in increasing order of initial number of available comparison storms then target ID. No replacement or caliper relaxation.
+
+Compare early minus late A in each target to the same quantity in its control. Count strict wins, ties, and median paired excess. Check median paired excess again with all four individual latitudes restricted to ensure corresponding fixes are within 5 degrees on the existing matches. Do not reassign. Report unmatched cases and the residual latitude and duration limitations. No pass threshold or independent confirmation.

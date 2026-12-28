@@ -1,0 +1,442 @@
+{
+  "question": "Does one observed event carry the repeated dimming?",
+  "targets": {
+    "K02770.01": {
+      "input_sha256": "c32a58f97419738fb6563e04f7da86c0d8c46f7ac843176d5a0ab3e60777ea49",
+      "phases": {
+        "primary": {
+          "available": true,
+          "events": [
+            {
+              "quarter": 3,
+              "depth": 1081.5985973618417,
+              "error": 164.8832753962096,
+              "n": 16,
+              "cycle": 0
+            },
+            {
+              "quarter": 5,
+              "depth": 1120.543473712003,
+              "error": 147.62587528805165,
+              "n": 18,
+              "cycle": 1
+            },
+            {
+              "quarter": 7,
+              "depth": 880.4309739397592,
+              "error": 149.17174284958872,
+              "n": 15,
+              "cycle": 2
+            },
+            {
+              "quarter": 9,
+              "depth": 974.1668965646235,
+              "error": 169.6472372484512,
+              "n": 16,
+              "cycle": 3
+            },
+            {
+              "quarter": 12,
+              "depth": 1173.2995468026586,
+              "error": 149.10527343343574,
+              "n": 17,
+              "cycle": 4
+            },
+            {
+              "quarter": 14,
+              "depth": 1109.2919243865788,
+              "error": 146.36191741703402,
+              "n": 17,
+              "cycle": 5
+            },
+            {
+              "quarter": 16,
+              "depth": 924.599485326091,
+              "error": 157.2765434662316,
+              "n": 16,
+              "cycle": 6
+            }
+          ],
+          "depth_ppm": 1041.1295873456313,
+          "error_ppm": 58.27741417639075,
+          "formal_z": 17.865061483242886,
+          "leave_one_out": [
+            {
+              "omitted_cycle": 0,
+              "omitted_quarter": 3,
+              "depth_ppm": 1035.3522949305275,
+              "error_ppm": 62.29848575660886,
+              "formal_z": 16.61922087441256
+            },
+            {
+              "omitted_cycle": 1,
+              "omitted_quarter": 5,
+              "depth_ppm": 1026.4691598205604,
+              "error_ppm": 63.42895818576475,
+              "formal_z": 16.18297366345407
+            },
+            {
+              "omitted_cycle": 2,
+              "omitted_quarter": 7,
+              "depth_ppm": 1070.0739649707484,
+              "error_ppm": 63.30858501994966,
+              "formal_z": 16.902509582761155
+            },
+            {
+              "omitted_cycle": 3,
+              "omitted_quarter": 9,
+              "depth_ppm": 1050.088898394268,
+              "error_ppm": 62.05369552077087,
+              "formal_z": 16.922262076120475
+            },
+            {
+              "omitted_cycle": 4,
+              "omitted_quarter": 12,
+              "depth_ppm": 1017.2986169630852,
+              "error_ppm": 63.31367003996533,
+              "formal_z": 16.067598297823178
+            },
+            {
+              "omitted_cycle": 5,
+              "omitted_quarter": 14,
+              "depth_ppm": 1028.2868854663227,
+              "error_ppm": 63.53076059558945,
+              "formal_z": 16.185653623950323
+            },
+            {
+              "omitted_cycle": 6,
+              "omitted_quarter": 16,
+              "depth_ppm": 1059.6756318503399,
+              "error_ppm": 62.74376008655536,
+              "formal_z": 16.888940515973406
+            }
+          ],
+          "min_leave_one_out_z": 16.067598297823178,
+          "max_weight_fraction": 0.15854201233026136,
+          "heterogeneity_q": 3.217535728868493,
+          "heterogeneity_df": 6
+        },
+        "half_period": {
+          "available": true,
+          "events": [
+            {
+              "quarter": 4,
+              "depth": -14.281975245621714,
+              "error": 137.71857604648216,
+              "n": 16,
+              "cycle": 0
+            },
+            {
+              "quarter": 6,
+              "depth": 211.70160338223434,
+              "error": 158.5009136106888,
+              "n": 17,
+              "cycle": 1
+            },
+            {
+              "quarter": 8,
+              "depth": 297.591691416752,
+              "error": 140.70156680452956,
+              "n": 16,
+              "cycle": 2
+            },
+            {
+              "quarter": 11,
+              "depth": -1.6573302553995914,
+              "error": 162.11682726516526,
+              "n": 16,
+              "cycle": 3
+            },
+            {
+              "quarter": 13,
+              "depth": 168.01738130916124,
+              "error": 143.14326231510825,
+              "n": 16,
+              "cycle": 4
+            }
+          ],
+          "depth_ppm": 134.1601429840397,
+          "error_ppm": 65.95296960240371,
+          "formal_z": 2.0341789580184444,
+          "leave_one_out": [
+            {
+              "omitted_cycle": 0,
+              "omitted_quarter": 4,
+              "depth_ppm": 178.3354050289629,
+              "error_ppm": 75.12829266157375,
+              "formal_z": 2.373744946292078
+            },
+            {
+              "omitted_cycle": 1,
+              "omitted_quarter": 6,
+              "depth_ppm": 117.92303094633021,
+              "error_ppm": 72.53025017811329,
+              "formal_z": 1.6258461904756347
+            },
+            {
+              "omitted_cycle": 2,
+              "omitted_quarter": 8,
+              "depth_ppm": 88.13908321822933,
+              "error_ppm": 74.66366316225427,
+              "formal_z": 1.1804816357147003
+            },
+            {
+              "omitted_cycle": 3,
+              "omitted_quarter": 11,
+              "depth_ppm": 161.0968624692331,
+              "error_ppm": 72.19757727633582,
+              "formal_z": 2.231333356971741
+            },
+            {
+              "omitted_cycle": 4,
+              "omitted_quarter": 13,
+              "depth_ppm": 125.0355952812037,
+              "error_ppm": 74.31060865875929,
+              "formal_z": 1.6826076052664016
+            }
+          ],
+          "min_leave_one_out_z": 1.1804816357147003,
+          "max_weight_fraction": 0.229342035396543,
+          "heterogeneity_q": 3.5081332613343275,
+          "heterogeneity_df": 4
+        }
+      }
+    },
+    "K03508.01": {
+      "input_sha256": "46c12e62cc60bab4ffa5187f6521286c5eccc04fb5b38a5fa89df7f6843ed908",
+      "phases": {
+        "primary": {
+          "available": true,
+          "events": [
+            {
+              "quarter": 2,
+              "depth": 288.08601090623944,
+              "error": 69.9812657677256,
+              "n": 15,
+              "cycle": 0
+            },
+            {
+              "quarter": 4,
+              "depth": 80.19846571926259,
+              "error": 71.11885456720246,
+              "n": 15,
+              "cycle": 1
+            },
+            {
+              "quarter": 6,
+              "depth": 237.8083664182864,
+              "error": 65.10778655980273,
+              "n": 15,
+              "cycle": 2
+            },
+            {
+              "quarter": 10,
+              "depth": 438.2830366463495,
+              "error": 67.20645215184389,
+              "n": 15,
+              "cycle": 4
+            },
+            {
+              "quarter": 13,
+              "depth": 267.8491881249827,
+              "error": 72.07666506195184,
+              "n": 14,
+              "cycle": 5
+            },
+            {
+              "quarter": 15,
+              "depth": 273.2942078913904,
+              "error": 81.06139634601116,
+              "n": 15,
+              "cycle": 6
+            },
+            {
+              "quarter": 17,
+              "depth": 287.68954914660566,
+              "error": 73.76049670462315,
+              "n": 15,
+              "cycle": 7
+            }
+          ],
+          "depth_ppm": 269.40164500204713,
+          "error_ppm": 26.844459131800367,
+          "formal_z": 10.035651814750468,
+          "leave_one_out": [
+            {
+              "omitted_cycle": 0,
+              "omitted_quarter": 2,
+              "depth_ppm": 266.1779872233561,
+              "error_ppm": 29.068128885751744,
+              "formal_z": 9.15703890916171
+            },
+            {
+              "omitted_cycle": 1,
+              "omitted_quarter": 4,
+              "depth_ppm": 300.8372367016938,
+              "error_ppm": 28.988874765299997,
+              "formal_z": 10.377678993659986
+            },
+            {
+              "omitted_cycle": 2,
+              "omitted_quarter": 6,
+              "depth_ppm": 275.8724593372308,
+              "error_ppm": 29.46558392671881,
+              "formal_z": 9.362531556249767
+            },
+            {
+              "omitted_cycle": 4,
+              "omitted_quarter": 10,
+              "depth_ppm": 237.34223656539743,
+              "error_ppm": 29.281803517571383,
+              "formal_z": 8.105451442667233
+            },
+            {
+              "omitted_cycle": 5,
+              "omitted_quarter": 13,
+              "depth_ppm": 269.6516749613065,
+              "error_ppm": 28.92550409040436,
+              "formal_z": 9.322280922694786
+            },
+            {
+              "omitted_cycle": 6,
+              "omitted_quarter": 15,
+              "depth_ppm": 268.9221711126433,
+              "error_ppm": 28.449768873711744,
+              "formal_z": 9.452525688570136
+            },
+            {
+              "omitted_cycle": 7,
+              "omitted_quarter": 17,
+              "depth_ppm": 266.6095348173545,
+              "error_ppm": 28.820939956452488,
+              "formal_z": 9.250549608034744
+            }
+          ],
+          "min_leave_one_out_z": 8.105451442667233,
+          "max_weight_fraction": 0.16999785989811864,
+          "heterogeneity_q": 13.763150841255994,
+          "heterogeneity_df": 6
+        },
+        "half_period": {
+          "available": true,
+          "events": [
+            {
+              "quarter": 1,
+              "depth": 4.11801972275812,
+              "error": 85.06310074227336,
+              "n": 11,
+              "cycle": -1
+            },
+            {
+              "quarter": 3,
+              "depth": -12.99037923686571,
+              "error": 70.52805945430701,
+              "n": 14,
+              "cycle": 0
+            },
+            {
+              "quarter": 5,
+              "depth": -54.466048490239956,
+              "error": 63.55391464847121,
+              "n": 16,
+              "cycle": 1
+            },
+            {
+              "quarter": 7,
+              "depth": -34.445601035071846,
+              "error": 82.31515258402926,
+              "n": 16,
+              "cycle": 2
+            },
+            {
+              "quarter": 9,
+              "depth": -14.18527073455741,
+              "error": 79.4109643620065,
+              "n": 16,
+              "cycle": 3
+            },
+            {
+              "quarter": 14,
+              "depth": -47.57150383333232,
+              "error": 76.0197897856629,
+              "n": 16,
+              "cycle": 5
+            },
+            {
+              "quarter": 16,
+              "depth": 7.411791957754667,
+              "error": 71.67168872186602,
+              "n": 16,
+              "cycle": 6
+            }
+          ],
+          "depth_ppm": -23.518095480360472,
+          "error_ppm": 28.16405780226021,
+          "formal_z": -0.8350393130663547,
+          "leave_one_out": [
+            {
+              "omitted_cycle": -1,
+              "omitted_quarter": 1,
+              "depth_ppm": -26.920703161808724,
+              "error_ppm": 29.847547466592452,
+              "formal_z": -0.9019402077152348
+            },
+            {
+              "omitted_cycle": 0,
+              "omitted_quarter": 3,
+              "depth_ppm": -25.515404127961578,
+              "error_ppm": 30.719733260313195,
+              "formal_z": -0.8305867733859823
+            },
+            {
+              "omitted_cycle": 1,
+              "omitted_quarter": 5,
+              "depth_ppm": -15.955182013792463,
+              "error_ppm": 31.417448196808273,
+              "formal_z": -0.5078446191378893
+            },
+            {
+              "omitted_cycle": 2,
+              "omitted_quarter": 7,
+              "depth_ppm": -22.06924460671372,
+              "error_ppm": 29.973062072704916,
+              "formal_z": -0.7363026357861235
+            },
+            {
+              "omitted_cycle": 3,
+              "omitted_quarter": 9,
+              "depth_ppm": -24.860936086213965,
+              "error_ppm": 30.12216252544394,
+              "formal_z": -0.8253370276856496
+            },
+            {
+              "omitted_cycle": 5,
+              "omitted_quarter": 14,
+              "depth_ppm": -19.69132229081043,
+              "error_ppm": 30.321781472444393,
+              "formal_z": -0.64941178699231
+            },
+            {
+              "omitted_cycle": 6,
+              "omitted_quarter": 16,
+              "depth_ppm": -29.166389400409713,
+              "error_ppm": 30.62789232663206,
+              "formal_z": -0.952281962120145
+            }
+          ],
+          "min_leave_one_out_z": -0.952281962120145,
+          "max_weight_fraction": 0.19638388222693826,
+          "heterogeneity_q": 0.6827463857126109,
+          "heterogeneity_df": 6
+        }
+      }
+    }
+  },
+  "method": "Local cubic baseline plus box depth; delete each event in turn and recombine inverse-variance weights. Same fixed ephemerides and extraction as the earlier analysis.",
+  "limits": [
+    "This is a sensitivity analysis of already known candidates, not a new planet detection.",
+    "Formal errors do not calibrate correlated noise, stellar variability or source confusion.",
+    "The half-period test is a fixed phase; it does not correct a wider secondary search for multiple trials."
+  ],
+  "archive": "https://github.com/pranava0x0/sciencesleuth/actions/runs/50881200480/artifacts/17473095645"
+}

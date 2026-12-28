@@ -1,0 +1,58 @@
+.ice {--sea:#0c5764; --rust:#a04420; --glaze:#e5f1f1; --rule:#b6ccce}
+.ice #explorer {max-width:890px; border-block:2px solid var(--sea); font-variant-numeric:tabular-nums}
+.ice .switch {display:flex; align-items:center; justify-content:space-between; padding-top:16px; gap:12px; flex-wrap:wrap}
+.ice .switch strong {font:400 26px/1.2 Georgia,serif}
+.ice .switch div {display:flex; border:1px solid var(--sea)}
+.ice button {font:inherit; min-height:44px; appearance:none; border:0; background:none; color:inherit; cursor:pointer}
+.ice .switch button {padding:6px 16px; font-weight:600}
+.ice .switch button[aria-pressed=true] {background:var(--sea); color:white}
+.ice button:hover {text-decoration:underline; text-underline-offset:4px}
+.ice button:focus-visible {outline:3px solid var(--rust); outline-offset:2px; position:relative; z-index:2}
+.ice .hint {margin:8px 0 14px; font-size:15px}
+.ice .axis,.ice #pairs button {display:grid; grid-template-columns:126px 1fr 105px; width:100%; text-align:left; padding:0 8px; gap:10px; align-items:center}
+.ice .axis {color:#39595d; font-size:14px; padding-bottom:4px}
+.ice .axis div {display:flex; position:relative; justify-content:space-between}
+.ice .axis div :nth-child(2) {position:absolute; left:22.2222%; transform:translateX(-50%); color:var(--rust)}
+.ice .axis>span:last-child,.ice #pairs button span:last-child {text-align:right}
+.ice #pairs button {border-top:1px solid var(--rule); font-weight:550; color:#203f46}
+.ice #pairs button[aria-pressed=true] {background:var(--glaze); box-shadow:inset 4px 0 var(--sea); font-weight:700}
+.ice .bar {background:#d4e3e4; height:10px; position:relative}
+.ice .bar::after {content:""; position:absolute; top:50%; transform:translateY(-50%); left:22.2222%; height:44px; border-left:1px dashed var(--rust)}
+.ice .bar i {display:block; height:100%; background:var(--sea)}
+.ice #pairs button:first-child .bar i {background:var(--rust)}
+.ice .reading {background:#113941; padding:17px 22px; color:#fff}
+.ice .reading strong {font:400 23px/1.24 Georgia,serif}
+.ice .reading p {margin:6px 0 0; line-height:1.45; color:#e6f6f7}
+.ice #calendar {margin:12px 0; max-width:670px}
+.ice #calendar div {display:flex; align-items:center; gap:3px; font-size:14px; margin-block:3px}
+.ice #calendar span {width:44px; flex:none}
+.ice #calendar i {flex:1; height:15px; border:1px solid #94b6ba}
+.ice #calendar .present {background:#a1e2df}
+.ice #dates,.ice figcaption {font-size:14px}
+.ice figcaption {padding:4px 0 12px}
+.ice table {max-width:680px; font-size:16px; font-variant-numeric:tabular-nums; line-height:1.45}
+.ice caption {text-align:left; font-weight:600; padding:10px 0; border-bottom:2px solid var(--sea)}
+.ice th {color:#23474b}
+.ice :is(th,td):last-child {padding-right:0}
+.ice ul,.ice details p {max-width:780px}
+.ice li {margin-bottom:10px}
+@media(max-width:640px) {
+  .ice .switch strong {font-size:23px}
+  .ice .switch div {width:100%}
+  .ice .switch button {flex:1; padding:5px}
+  .ice .axis,.ice #pairs button {grid-template-columns:94px 1fr 80px; font-size:14px; padding:0 4px 0 9px; gap:6px}
+  .ice .axis {font-size:12px; margin-bottom:4px}
+  .ice .reading {padding:15px 12px}
+  .ice .reading p {font-size:14px}
+  .ice .reading strong {font-size:20px}
+  .ice #calendar div {gap:2px; font-size:13px}
+  .ice table {font-size:14px}
+  .ice :is(th,td) {padding:9px 3px}
+}
+@media(max-width:380px) {
+  .ice .axis,.ice #pairs button {grid-template-columns:79px 1fr 72px; gap:4px; font-size:13px}
+  .ice .axis {font-size:12px}
+  .ice .axis div span:first-child {visibility:hidden}
+  .ice #calendar div {gap:1px}
+  .ice table {font-size:13px}
+}

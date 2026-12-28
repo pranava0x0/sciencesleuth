@@ -1,0 +1,59 @@
+{
+ "candidate": "K00422.01",
+ "kic": 9214713,
+ "retrieved": "2026-12-22",
+ "kepler_table": {
+  "source": "NASA Exoplanet Archive cumulative table (DR25 stellar parameters)",
+  "koi_period": 809.0141881,
+  "koi_time0bk": 250.634242,
+  "koi_duration_hours": 8.3017,
+  "koi_ror": 0.125784,
+  "koi_impact": 0.717,
+  "koi_dor": 646.2,
+  "koi_srad": 1.047,
+  "koi_srad_err": [
+   0.326,
+   -0.14
+  ],
+  "koi_smass": 0.993,
+  "koi_steff": 6230,
+  "koi_slogg": 4.397,
+  "koi_num_transits": 4
+ },
+ "gaia_dr4": {
+  "source": "gaiadr4.gaia_source",
+  "teff": 6214.6,
+  "logg": 4.1236,
+  "ebpminrp": 0.1771,
+  "distance_gspphot_pc": 1553.9,
+  "parallax_mas": 0.5875,
+  "phot_g_mean_mag": 14.72,
+  "radial_velocity_kms": -13.4,
+  "radial_velocity_error_kms": 3.03,
+  "radius_flame": 1.54,
+  "radius_flame_range": [
+   1.48,
+   1.6
+  ],
+  "mass_flame": 1.24,
+  "mass_flame_range": [
+   1.18,
+   1.27
+  ],
+  "mass_gspphot": 1.16
+ },
+ "kepler_transits_observed": 2,
+ "kepler_transits_note": "With this period and first crossing at day 250.6 (BJD - 2454833), crossings fall on days 250.6 and 1059.6; the next, day 1868.7, is after Kepler stopped near day 1591. The table value of 4 cannot be a count of observed crossings.",
+ "star_radius_rsun": {
+  "value": 1.54,
+  "low": 1.45,
+  "high": 1.7,
+  "basis": "Gaia DR4 (ap_xp, FLAME) gives 1.54 (1.48 to 1.60). Our own estimates from Gaia brightness, distance, reddening and temperature give 1.57 to 1.72, and Gaia surface gravity gives about 1.5. The project validation check reports 1.53 from Berger et al. 2018. The Kepler table value of 1.047 is too small for a star this luminous."
+ },
+ "star_mass_msun": {
+  "value": 1.2,
+  "low": 1.1,
+  "high": 1.3,
+  "basis": "Gaia DR4 gives 1.24 (FLAME) and 1.16 (GSP-Phot); the project validation check reports 1.13 from the TESS Input Catalog v8. The Kepler table gives 0.993."
+ }
+}

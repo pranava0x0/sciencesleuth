@@ -1,0 +1,49 @@
+.arcs {--navy:#153850; --ember:#97340f; font-variant-numeric:tabular-nums}
+.arcs #recorder {max-width:830px; margin:28px 0; border-block:3px solid var(--navy); padding:0 0 16px; color:var(--navy)}
+.arcs #tape {margin:18px 0 8px}
+.arcs #recorder p {margin:7px 0;line-height:1.46}
+.arcs .settings,.arcs .models {display:flex;gap:10px;margin:15px 0}
+.arcs .settings label {flex:1;min-width:0;font-size:15px;font-weight:600}
+.arcs :is(button,select) {color:var(--navy);background:white;border:1px solid var(--navy);font:600 16px/1.25 system-ui,sans-serif;min-height:44px;cursor:pointer}
+.arcs select {display:block;margin-top:5px;padding:5px;width:100%}
+.arcs .models {gap:0}
+.arcs button {flex:1;padding:5px 2px}
+.arcs button[aria-pressed=true] {background:var(--navy);color:white;text-decoration:underline;text-underline-offset:4px}
+.arcs :is(button,input,select):focus-visible {outline:3px solid var(--ember);outline-offset:3px;z-index:1}
+.arcs .summary {background:#e1eef2;padding:12px 14px;font-size:15px}
+.arcs .summary strong {font:400 clamp(21px,3.5vw,31px)/1.2 Georgia,serif}
+.arcs #recorder .summary p {margin:4px 0 0}
+.arcs .legend {display:flex;justify-content:space-between;margin:17px 0 10px;font-size:14px;align-items:center}
+.arcs .legend::after {content:"";background:linear-gradient(90deg,#0f5491,#fff,#af3a0b);height:10px;flex:1;margin:0 8px}
+.arcs .legend span:last-child {order:1}
+.arcs .line {display:grid;grid-template-columns:135px 1fr 60px;align-items:center;gap:8px;font-size:15px}
+.arcs .line>span:last-child {text-align:right}
+.arcs .labels {font-size:13px;border-bottom:1px solid #537282;padding:6px 0}
+.arcs .labels span:nth-child(2) {text-align:center}
+.arcs .trace {border-bottom:1px solid #d2dee0;line-height:1.2}
+.arcs .trace>span:first-child {padding:4px 0;overflow-wrap:anywhere}
+.arcs .trace small {display:block;font-size:12px;color:#455865}
+.arcs .band {display:flex;background:white;height:100%}
+.arcs .band i {flex:1;box-shadow:inset 1px 0 #17334812}
+.arcs .band .picked {outline:2px solid #0d202c;outline-offset:-2px}
+.arcs .cursor {display:flex;justify-content:space-between;align-items:center;margin:14px 0 0;gap:6px;font-size:15px}
+.arcs output {white-space:nowrap;font-weight:bold}
+.arcs input {width:100%;accent-color:var(--navy);height:44px;margin:0}
+.arcs #column {font-weight:600}
+.arcs :is(.note,#omitted) {font-size:14px;color:#455865}
+.arcs table {max-width:740px;font-size:16px;line-height:1.45}
+.arcs caption {text-align:left;font-weight:600;padding:10px 0;border-bottom:2px solid var(--navy)}
+.arcs :is(th,td) {color:var(--navy);text-align:right}
+.arcs :is(th,td):first-child {text-align:left;padding-left:0}
+.arcs :is(th,td):last-child {padding-right:0}
+.arcs details p {max-width:780px}
+@media(max-width:600px){
+  .arcs .line {grid-template-columns:86px 1fr 44px;font-size:13px;gap:4px}
+  .arcs .labels {font-size:12px}
+  .arcs .settings {display:block}
+  .arcs .settings label {display:block;margin-top:8px}
+  .arcs button {font-size:14px}
+  .arcs table {font-size:13px}
+  .arcs :is(th,td) {padding:8px 2px;overflow-wrap:anywhere}
+  .arcs .legend {font-size:13px}
+}

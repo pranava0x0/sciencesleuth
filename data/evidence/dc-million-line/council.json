@@ -1,0 +1,3281 @@
+{
+ "source": "https://lims.dccouncil.gov/api/Search/SearchResult",
+ "retrieved": "2026-12-19",
+ "rule": "Document search for each quoted contract number. A record counts only when its title or returned text excerpt contains the exact number.",
+ "by_contract": {
+  "C15299-V5": [],
+  "C16679-V4": [],
+  "CW100751": [],
+  "CW101233": [
+   {
+    "number": "PR26-0127",
+    "introduced": "2025-03-06",
+    "title": "Modification Nos. M0008, M0009, M0010, M0011, M0012, and M0013 to Contract No. CW101233 with My Sister\u2019s Place, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2025"
+   },
+   {
+    "number": "B26-0171",
+    "introduced": "2025-03-06",
+    "title": "Modification Nos. M0008, M0009, M0010, M0011, M0012, and M0013 to Contract No. CW101233 with My Sister\u2019s Place, Inc. Approval and Payment Authorization Emergency Act of 2025"
+   },
+   {
+    "number": "CA25-0372",
+    "introduced": "2023-09-05",
+    "title": "Proposed contract with My Sister\u2019s Place Inc."
+   },
+   {
+    "number": "CA25-0188",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with My Sister's Place Inc."
+   }
+  ],
+  "CW101398": [
+   {
+    "number": "CA25-0062",
+    "introduced": "2023-03-07",
+    "title": "Proposed contract with Capitol Paving of DC Inc."
+   }
+  ],
+  "CW101484": [
+   {
+    "number": "CA25-0062",
+    "introduced": "2023-03-07",
+    "title": "Proposed contract with Capitol Paving of DC Inc."
+   },
+   {
+    "number": "CA25-0053",
+    "introduced": "2023-02-24",
+    "title": "Proposed contract with United Rentals, Inc."
+   }
+  ],
+  "CW101556": [
+   {
+    "number": "CA26-1000",
+    "introduced": "2026-09-16",
+    "title": "Proposed Contract No. CW101556 with East River Family Strengthening Collaborative, Inc."
+   },
+   {
+    "number": "CA26-0392",
+    "introduced": "2025-09-11",
+    "title": "Proposed Contract with East River Family Strengthening Collaborative, Inc. to Human Care Agreement No. CW101556"
+   },
+   {
+    "number": "CA25-0998",
+    "introduced": "2024-09-12",
+    "title": "Proposed contract with East River Family Strengthening to Contract No. CW101556"
+   },
+   {
+    "number": "CA25-0395",
+    "introduced": "2023-09-14",
+    "title": "Proposed contract with East River Family Strengthening"
+   },
+   {
+    "number": "CA25-0191",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with East River Family Strengthening Collaborative, Inc."
+   }
+  ],
+  "CW101622": [
+   {
+    "number": "CA25-1026",
+    "introduced": "2024-09-19",
+    "title": "Proposed contract with North Capitol Collaborative, Inc.to Contract No. CW101622"
+   },
+   {
+    "number": "CA25-0384",
+    "introduced": "2023-09-11",
+    "title": "Proposed contract with North Capitol Collaborative, Inc."
+   },
+   {
+    "number": "CA25-0189",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with North Capitol Collaborative, Inc."
+   }
+  ],
+  "CW101628": [
+   {
+    "number": "CA26-0982",
+    "introduced": "2026-09-14",
+    "title": "Proposed Contract No. CW101628 with Echelon Community Services Inc."
+   },
+   {
+    "number": "CA26-0391",
+    "introduced": "2025-09-11",
+    "title": "Proposed Contract with Echelon Community Services, Inc. to Human Care Agreement No. CW101628"
+   },
+   {
+    "number": "CA25-1000",
+    "introduced": "2024-09-12",
+    "title": "Proposed contract with Echelon Community Services, Inc. to Contract No. CW101628"
+   },
+   {
+    "number": "CA25-0378",
+    "introduced": "2023-09-06",
+    "title": "Proposed contract with Echelon Community Services, Inc."
+   },
+   {
+    "number": "CA25-0193",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with Echelon Community Services, Inc."
+   }
+  ],
+  "CW101638": [
+   {
+    "number": "CA26-0964",
+    "introduced": "2026-09-11",
+    "title": "Proposed Human Care Agreement No. CW101638 with Community of Hope, Inc."
+   },
+   {
+    "number": "B26-0508",
+    "introduced": "2025-11-24",
+    "title": "Modification Nos. M0015, M0016, and M0017 to Contract No. CW100384 with Community of Hope, Inc. Approval and Payment Authorization Emergency Act of 2025"
+   },
+   {
+    "number": "CA26-0401",
+    "introduced": "2025-09-16",
+    "title": "Proposed Contract with Community of Hope, Inc. to Human Care Agreement No. CW101638"
+   },
+   {
+    "number": "CA25-0979",
+    "introduced": "2024-09-10",
+    "title": "Proposed contract with Community of Hope, Inc. to Contract No. CW101638"
+   },
+   {
+    "number": "CA25-0375",
+    "introduced": "2023-09-05",
+    "title": "Proposed contract with Community of Hope, Inc."
+   },
+   {
+    "number": "CA25-0190",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with Everyone Home DC"
+   },
+   {
+    "number": "CA25-0192",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with Community of Hope, Inc."
+   }
+  ],
+  "CW101640": [
+   {
+    "number": "CA25-1006",
+    "introduced": "2024-09-13",
+    "title": "Proposed contract with Transitional Housing Corporation dba Housing Up for Contract No. CW101640"
+   },
+   {
+    "number": "CA25-0396",
+    "introduced": "2023-09-14",
+    "title": "Proposed contract with Transitional Housing Corporation dba Housing Up"
+   },
+   {
+    "number": "CA25-0378",
+    "introduced": "2023-09-06",
+    "title": "Proposed contract with Echelon Community Services, Inc."
+   },
+   {
+    "number": "CA25-0191",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with East River Family Strengthening Collaborative, Inc."
+   },
+   {
+    "number": "CA25-0184",
+    "introduced": "2023-05-19",
+    "title": "Proposed contract with Transitional Housing Corporation dba Housing Up"
+   }
+  ],
+  "CW102565": [],
+  "CW102708": [
+   {
+    "number": "CA25-1135",
+    "introduced": "2024-12-10",
+    "title": "Proposed contract with Galls, LLC to Contract No. CW119948"
+   }
+  ],
+  "CW103703": [],
+  "CW103730": [
+   {
+    "number": "CA26-0673",
+    "introduced": "2026-03-30",
+    "title": "Proposed Contract with Bound Tree Medical, LLC to Contract No. CW130722"
+   },
+   {
+    "number": "B26-0290",
+    "introduced": "2025-06-24",
+    "title": "Contract No. CW103730 with Bound Tree Medical, LLC, Approval and Payment Authorization Emergency Act of 2025"
+   },
+   {
+    "number": "PR26-0241",
+    "introduced": "2025-06-24",
+    "title": "Contract No. CW103730 with Bound Tree Medical, LLC, Approval and Payment Authorization Emergency Declaration Resolution of 2025"
+   }
+  ],
+  "CW103950": [],
+  "CW104624": [
+   {
+    "number": "CA26-0541",
+    "introduced": "2025-12-09",
+    "title": "Proposed Contract with MBI Health Services, LLC, to Human Care Agreement No. CW104624"
+   },
+   {
+    "number": "CA25-1131",
+    "introduced": "2024-12-06",
+    "title": "Proposed Contract Human with MBI Health Services, LLC to Care Agreement No. CW104624"
+   },
+   {
+    "number": "CA25-0526",
+    "introduced": "2023-11-22",
+    "title": "Proposed contract with MBI Health Services, LLC"
+   },
+   {
+    "number": "CA25-0094",
+    "introduced": "2023-03-16",
+    "title": "Proposed contract with MBI Health Services, LLC"
+   }
+  ],
+  "CW104822": [],
+  "CW105084": [],
+  "CW106369": [],
+  "CW107371": [],
+  "CW107413": [],
+  "CW108672": [],
+  "CW108696": [],
+  "CW109045": [],
+  "CW109132": [],
+  "CW111483": [],
+  "CW113290": [],
+  "CW113404": [],
+  "CW113581": [],
+  "CW113639": [
+   {
+    "number": "PR26-0740",
+    "introduced": "2026-06-03",
+    "title": "Modification Nos. M0008 and M0009 to Contract No. CW113639 with Safeware, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2026"
+   },
+   {
+    "number": "B26-0701",
+    "introduced": "2026-06-03",
+    "title": "Modification Nos. M0008 and M0009 to Contract No. CW113639 with Safeware, Inc. Approval and Payment Authorization Emergency Act of 2026"
+   }
+  ],
+  "CW114149": [],
+  "CW114700": [],
+  "CW114812": [
+   {
+    "number": "CA26-0163",
+    "introduced": "2025-05-07",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW122440"
+   },
+   {
+    "number": "CA25-1100",
+    "introduced": "2024-11-14",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CWl17814"
+   }
+  ],
+  "CW115239": [],
+  "CW115321": [],
+  "CW116144": [],
+  "CW116146": [],
+  "CW116571": [
+   {
+    "number": "CA25-0951",
+    "introduced": "2024-08-19",
+    "title": "Proposed contract with OceanPro Industries, Ltd. to Human Care Agreement No. CW116571"
+   }
+  ],
+  "CW119135": [],
+  "CW120616": [
+   {
+    "number": "CA26-0986",
+    "introduced": "2026-09-14",
+    "title": "Proposed Contract No. CW120616 with Sagitec Solutions, LLC"
+   }
+  ],
+  "CW121104": [],
+  "CW122944": [
+   {
+    "number": "RC26-0277",
+    "introduced": "2026-11-06",
+    "title": "Fiscal Year (FY) 2027 Acquisition Plan"
+   },
+   {
+    "number": "CA26-0650",
+    "introduced": "2026-03-19",
+    "title": "Proposed Contract with Ernst and Young LLP to Contract No. CW122944"
+   },
+   {
+    "number": "RC26-0124",
+    "introduced": "2025-11-03",
+    "title": "Office of Contracting and Procurement (OCP) Acquisition Plan: Fiscal Year (FY) 2026"
+   }
+  ],
+  "CW123260": [],
+  "CW123756": [],
+  "CW125408": [],
+  "CW125434": [],
+  "CW126747": [],
+  "CW127489": [
+   {
+    "number": "CA26-0942",
+    "introduced": "2026-08-27",
+    "title": "Proposed Contract No. CW137380 with Election Systems & Software LLC"
+   }
+  ],
+  "CW128527": [
+   {
+    "number": "CA26-0941",
+    "introduced": "2026-08-27",
+    "title": "Proposed Contract No. CW128527 with AVID Systems, LLC"
+   },
+   {
+    "number": "CA26-0630",
+    "introduced": "2026-03-11",
+    "title": "Proposed Contract with AVID Systems, LLC to Contract No. CW128527"
+   }
+  ],
+  "CW129167": [
+   {
+    "number": "CA26-0650",
+    "introduced": "2026-03-19",
+    "title": "Proposed Contract with Ernst and Young LLP to Contract No. CW122944"
+   }
+  ],
+  "CW129605": [],
+  "CW47430": [
+   {
+    "number": "CA23-0689",
+    "introduced": "2020-09-17",
+    "title": "Proposed contract with Open Arms Housing, Inc."
+   }
+  ],
+  "CW55833": [],
+  "CW56285": [
+   {
+    "number": "B24-0212",
+    "introduced": "2021-04-19",
+    "title": "Modifications to Human Care Agreement No. CW56285 with Community of Hope, Inc. Approval and Payment Authorization Emergency Act of 2021"
+   },
+   {
+    "number": "PR24-0202",
+    "introduced": "2021-04-19",
+    "title": "Modifications to Human Care Agreement No. CW56285 with Community of Hope, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2021"
+   }
+  ],
+  "CW64376": [
+   {
+    "number": "CA25-0876",
+    "introduced": "2024-06-18",
+    "title": "Proposed contract with Ramsell Corporation"
+   },
+   {
+    "number": "RC24-0015",
+    "introduced": "2021-02-08",
+    "title": "Correspondence from the Mayor - FY21 Acquisition Plan for Agencies Under the Authority of the Chief Procurement Offices and the Office of Contracting and Procurement"
+   }
+  ],
+  "CW64488": [
+   {
+    "number": "PR25-0147",
+    "introduced": "2023-03-20",
+    "title": "Modifications to Contract No. CW64488 with Capital Area Asset Builders (CAAB) Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0201",
+    "introduced": "2023-03-20",
+    "title": "Modifications to Contract No. CW64488 with Capital Area Asset Builders (CAAB) Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "PR24-0826",
+    "introduced": "2022-06-21",
+    "title": "Modification Nos. 7, 8, and 9 to Contract No. CW64488 with Capital Area Asset Builders Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-0872",
+    "introduced": "2022-06-21",
+    "title": "Modification Nos. 7, 8, and 9 to Contract No. CW64488 with Capital Area Asset Builders Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "B24-0255",
+    "introduced": "2021-05-20",
+    "title": "Modifications to Contract No. CW64488 with Capital Area Asset Builders (CAAB) Approval and Payment Authorization Emergency Act of 2021"
+   },
+   {
+    "number": "PR24-0256",
+    "introduced": "2021-05-20",
+    "title": "Modifications to Contract No. CW64488 with Capital Area Asset Builders (CAAB) Approval and Payment Authorization Emergency Declaration Resolution of 2021"
+   }
+  ],
+  "CW66162": [
+   {
+    "number": "CA25-0126",
+    "introduced": "2023-04-04",
+    "title": "Proposed contract with Tetra Tech, Inc."
+   },
+   {
+    "number": "B25-0105",
+    "introduced": "2023-01-31",
+    "title": "Modification Nos. 3, 4, 5, 6, and 7 to Contract No. CW66162 with Tetra Tech, Inc. Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "PR25-0102",
+    "introduced": "2023-01-31",
+    "title": "Modification Nos. 3, 4, 5, 6, and 7 to Contract No. CW66162 with Tetra Tech, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   }
+  ],
+  "CW74033": [],
+  "CW80333": [],
+  "CW80465": [
+   {
+    "number": "CA26-0163",
+    "introduced": "2025-05-07",
+    "title": "Proposed Contract with Carahsoft Technology Corporation to Contract No. CW122440"
+   },
+   {
+    "number": "RC24-0015",
+    "introduced": "2021-02-08",
+    "title": "Correspondence from the Mayor - FY21 Acquisition Plan for Agencies Under the Authority of the Chief Procurement Offices and the Office of Contracting and Procurement"
+   }
+  ],
+  "CW80632": [],
+  "CW81676": [
+   {
+    "number": "RC24-0015",
+    "introduced": "2021-02-08",
+    "title": "Correspondence from the Mayor - FY21 Acquisition Plan for Agencies Under the Authority of the Chief Procurement Offices and the Office of Contracting and Procurement"
+   }
+  ],
+  "CW82657": [
+   {
+    "number": "CA26-0281",
+    "introduced": "2025-06-24",
+    "title": "Proposed Multiyear Contract with Science Applications International Corporation  to Contract No. CW126113"
+   },
+   {
+    "number": "CA25-0811",
+    "introduced": "2024-06-07",
+    "title": "Proposed contract with Science Applications International Corporation (\u201cSAIC\u201d)"
+   },
+   {
+    "number": "CA25-0245",
+    "introduced": "2023-06-05",
+    "title": "Proposed contract with Science Applications International Corporation"
+   },
+   {
+    "number": "CA24-0586",
+    "introduced": "2022-06-28",
+    "title": "Proposed contact with Science Applications International Corporation (SAIC)"
+   },
+   {
+    "number": "CA24-0144",
+    "introduced": "2021-06-02",
+    "title": "Proposed contract for Science Applications International Corporation (SAIC)"
+   },
+   {
+    "number": "CA23-0633",
+    "introduced": "2020-07-15",
+    "title": "Proposed contract Science Applications International Corporation"
+   }
+  ],
+  "CW83468": [],
+  "CW83615": [
+   {
+    "number": "RC24-0015",
+    "introduced": "2021-02-08",
+    "title": "Correspondence from the Mayor - FY21 Acquisition Plan for Agencies Under the Authority of the Chief Procurement Offices and the Office of Contracting and Procurement"
+   }
+  ],
+  "CW86212": [],
+  "CW88823": [
+   {
+    "number": "PR26-0188",
+    "introduced": "2025-05-01",
+    "title": "Modification Nos. 4, 5, and 6 to Contract No. CW88823 with Mansfield Oil Company of Gainesville, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2025"
+   },
+   {
+    "number": "B26-0238",
+    "introduced": "2025-05-01",
+    "title": "Modification Nos. 4, 5, and 6 to Contract No. CW88823 with Mansfield Oil Company of Gainesville, Inc. Approval and Payment Authorization Emergency Act of 2025"
+   },
+   {
+    "number": "CA25-0493",
+    "introduced": "2023-11-08",
+    "title": "Proposed contract for Mansfield Oil Company of Gainesville, Inc."
+   },
+   {
+    "number": "CA25-0341",
+    "introduced": "2023-08-17",
+    "title": "Proposed contract with Mansfield Oil Company of Gainesville, Inc."
+   },
+   {
+    "number": "CA24-0693",
+    "introduced": "2022-10-27",
+    "title": "Proposed contract with Mansfield Oil Company of Gainesville, Inc."
+   },
+   {
+    "number": "CA24-0323",
+    "introduced": "2021-11-05",
+    "title": "Proposed contract for Mansfield Oil Company of Gainesville, Inc."
+   }
+  ],
+  "CW90336 - LETTER CONTRACT": [],
+  "CW90443": [
+   {
+    "number": "RC26-0277",
+    "introduced": "2026-11-06",
+    "title": "Fiscal Year (FY) 2027 Acquisition Plan"
+   },
+   {
+    "number": "RC26-0124",
+    "introduced": "2025-11-03",
+    "title": "Office of Contracting and Procurement (OCP) Acquisition Plan: Fiscal Year (FY) 2026"
+   },
+   {
+    "number": "CA25-0645",
+    "introduced": "2024-03-18",
+    "title": "Proposed contract with Motorola Solutions, Inc."
+   },
+   {
+    "number": "CA25-0331",
+    "introduced": "2023-07-03",
+    "title": "Proposed contract with Motorola Solutions, Inc."
+   },
+   {
+    "number": "RC24-0243",
+    "introduced": "2022-12-21",
+    "title": "Fiscal Year (FY) 2023 Acquisition Plan"
+   },
+   {
+    "number": "CA24-0346",
+    "introduced": "2021-12-15",
+    "title": "Proposed contract with Motorola Solutions, Inc."
+   },
+   {
+    "number": "PR24-0516",
+    "introduced": "2021-12-15",
+    "title": "Contract No. CW90443 with Motorola Solutions, Inc. Emergency Declaration Resolution of 2021"
+   },
+   {
+    "number": "PR24-0517",
+    "introduced": "2021-12-15",
+    "title": "Contract No CW90443 with Motorola Solutions, Inc. Emergency Approval Resolution of 2021"
+   }
+  ],
+  "CW93185": [
+   {
+    "number": "PR25-1060",
+    "introduced": "2024-11-05",
+    "title": "Contract No. CW93185 with Genuine Parts Company dba NAPA  Approval and Payment Authorization Emergency Declaration Resolution of 2024"
+   },
+   {
+    "number": "B25-1025",
+    "introduced": "2024-11-05",
+    "title": "Modification Nos. 15, 16, 17, and 18 to Contract No. CW93185 with Genuine Parts Company dba NAPA Approval and Payment Authorization Emergency Act of 2024"
+   },
+   {
+    "number": "CA25-0273",
+    "introduced": "2023-06-16",
+    "title": "Proposed contract with Genuine Parts Company dba NAPA Auto Parts"
+   },
+   {
+    "number": "PR25-0100",
+    "introduced": "2023-01-31",
+    "title": "Modification Nos. 6, 7, 8, and 9 to Contract No. CW93185 with Genuine Parts Company d/b/a/ NAPA Auto Parts Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0103",
+    "introduced": "2023-01-31",
+    "title": "Modification Nos. 6, 7, 8, and 9 to Contract No. CW93185 with Genuine Parts Company d/b/a/ NAPA Auto Parts Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "CA24-0405",
+    "introduced": "2022-02-17",
+    "title": "Proposed contract with Genuine Parts Company"
+   }
+  ],
+  "CW93388": [],
+  "CW94365": [],
+  "CW94766": [],
+  "CW95511": [
+   {
+    "number": "CA25-0756",
+    "introduced": "2024-05-24",
+    "title": "Proposed contract with AECOM Services of DC"
+   },
+   {
+    "number": "PR24-0872",
+    "introduced": "2022-07-06",
+    "title": "Contract No. CW95511 with AECOM Services of 21 DC, LLC Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-0927",
+    "introduced": "2022-07-06",
+    "title": "Contract No. CW95511 with AECOM Services of DC, LLC Approval and Payment Authorization Emergency Act of 2022"
+   }
+  ],
+  "CW95951": [],
+  "CW96958": [],
+  "CW97594": [],
+  "CW97894": [
+   {
+    "number": "CA26-1044",
+    "introduced": "2026-10-23",
+    "title": "Proposed Contract No. CW137999 with Prime Therapeutics State Government Solutions, LLC"
+   },
+   {
+    "number": "CA26-0882",
+    "introduced": "2026-06-25",
+    "title": "Proposed Contract No. CW97894 with Prime Therapeutics State Government Solutions, LLC"
+   },
+   {
+    "number": "CA26-0181",
+    "introduced": "2025-05-15",
+    "title": "Proposed Contract with Prime Therapeutics State Government Solutions, LLC to Contract No. CW97894"
+   },
+   {
+    "number": "CA25-0752",
+    "introduced": "2024-05-24",
+    "title": "Proposed contract with Magellan Medicaid Administration, Inc"
+   },
+   {
+    "number": "CA25-0239",
+    "introduced": "2023-06-05",
+    "title": "Proposed contract with Magellan Medicaid Administration, Inc."
+   },
+   {
+    "number": "CA24-0648",
+    "introduced": "2022-09-14",
+    "title": "Proposed contract with Magellan Medicaid Administration"
+   }
+  ],
+  "CW98261": [],
+  "DCAM-20-CS-RFQ-0001I": [
+   {
+    "number": "CA25-1045",
+    "introduced": "2024-10-07",
+    "title": "Proposed Contract with Bennett Group, Inc. to Contract No. DCAM-20-CS-RFQ-0001I"
+   },
+   {
+    "number": "CA25-0532",
+    "introduced": "2023-11-22",
+    "title": "Proposed contract with Bennett Group, Inc."
+   },
+   {
+    "number": "CA24-0707",
+    "introduced": "2022-10-28",
+    "title": "Proposed contract with Bennett Group, Inc."
+   },
+   {
+    "number": "PR24-0815",
+    "introduced": "2022-06-16",
+    "title": "Modification Nos. 1 and 2 to Contract No. DCAM-20-CS-RFQ-0001I with Bennett Group, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-0862",
+    "introduced": "2022-06-16",
+    "title": "Modification Nos. 1 and 2 to Contract No. DCAM-20-CS-RFQ-0001I with Bennett Group, Inc. Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "CA23-0794",
+    "introduced": "2020-12-18",
+    "title": "Proposed contract with Bennett Group, Inc."
+   },
+   {
+    "number": "CA23-0785",
+    "introduced": "2020-12-16",
+    "title": "Proposed contract with Cinnovas Development Group, LLC"
+   },
+   {
+    "number": "CA23-0779",
+    "introduced": "2020-12-10",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   }
+  ],
+  "DCAM-20-CS.RFQ-0001S": [],
+  "DCAM-21-AE-0006": [
+   {
+    "number": "CA26-0542",
+    "introduced": "2025-12-09",
+    "title": "Proposed Contact with McGraw Bagnoli Architects, PLLC DBA StudioMB to Contract No. DCAM-24-CS-RFP-0026"
+   },
+   {
+    "number": "PR24-0853",
+    "introduced": "2022-07-08",
+    "title": "Proposed Contract with McGraw Bagnoli Architects, PLLC Disapproval Resolution of 2022"
+   },
+   {
+    "number": "CA24-0589",
+    "introduced": "2022-06-28",
+    "title": "Proposed contract with McGraw Bagnoli Architects, PLLC, DBA StudioMB"
+   }
+  ],
+  "DCAM-21-CS-RFP-0009": [
+   {
+    "number": "CA24-0581",
+    "introduced": "2022-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA24-0582",
+    "introduced": "2022-06-24",
+    "title": "Proposed contract with Parkinson Construction Co. Inc."
+   }
+  ],
+  "DCAM-21-CS-RFP-0010": [
+   {
+    "number": "CA26-0560",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0014"
+   },
+   {
+    "number": "CA26-0553",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0036"
+   },
+   {
+    "number": "CA26-0554",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-SIGAL to Contract No. DCAM-25-CS-RFP-0002"
+   },
+   {
+    "number": "CA26-0335",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-Sigal to Contract No. DCAM-23-CS-RFP-0005"
+   },
+   {
+    "number": "CA26-0297",
+    "introduced": "2025-06-27",
+    "title": "Proposed Contract with Grunley Construction Company, Inc., to Contract No. DCAM-24-CS-RFP-0019"
+   },
+   {
+    "number": "CA26-0255",
+    "introduced": "2025-06-12",
+    "title": "Proposed Contract with GCS, Inc. dba GCS -SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "CA25-1126",
+    "introduced": "2024-12-05",
+    "title": "Proposed Contract with GCS, Inc. dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   },
+   {
+    "number": "CA25-0295",
+    "introduced": "2023-06-28",
+    "title": "Proposed Contract with GCS Sigal-Grunley JV"
+   },
+   {
+    "number": "B25-0301",
+    "introduced": "2023-06-01",
+    "title": "Modification Nos. 4 and 5 to Contract No. DCAM-20-CS-RFP-0020 with GCS, Inc. Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "CA24-0702",
+    "introduced": "2022-10-27",
+    "title": "Proposed contact for GCS Sigal-Grunley JV"
+   },
+   {
+    "number": "CA24-0537",
+    "introduced": "2022-06-03",
+    "title": "Proposed contract with GCS Sigal-Grunley JV"
+   }
+  ],
+  "DCAM-21-CS-RFP-0013": [
+   {
+    "number": "AU26-0042",
+    "introduced": "2026-06-18",
+    "title": "Top District\u2019s Contract Spending: Healthcare, Construction"
+   },
+   {
+    "number": "CA26-0366",
+    "introduced": "2025-08-27",
+    "title": "Proposed Contract with MCN Build, Inc to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA25-0924",
+    "introduced": "2024-06-28",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0886",
+    "introduced": "2024-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0266",
+    "introduced": "2023-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA24-0745",
+    "introduced": "2022-11-28",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA24-0581",
+    "introduced": "2022-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-21-CS-RFP-0017": [
+   {
+    "number": "CA25-0209",
+    "introduced": "2023-05-23",
+    "title": "Proposed contract with Gilbane Building Company"
+   },
+   {
+    "number": "CA24-0728",
+    "introduced": "2022-11-07",
+    "title": "Proposed contract with Gilbane Building Company"
+   },
+   {
+    "number": "CA24-0585",
+    "introduced": "2022-06-27",
+    "title": "Proposed contract with Gilbane Building Company"
+   }
+  ],
+  "DCAM-21-CS-RFP-0019": [
+   {
+    "number": "AU26-0042",
+    "introduced": "2026-06-18",
+    "title": "Top District\u2019s Contract Spending: Healthcare, Construction"
+   },
+   {
+    "number": "CA26-0366",
+    "introduced": "2025-08-27",
+    "title": "Proposed Contract with MCN Build, Inc to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA25-0924",
+    "introduced": "2024-06-28",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0886",
+    "introduced": "2024-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0267",
+    "introduced": "2023-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA24-0721",
+    "introduced": "2022-10-31",
+    "title": "Proposed contract with MCN Build Inc."
+   },
+   {
+    "number": "CA24-0543",
+    "introduced": "2022-06-07",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-21-NC-GSA-0003": [],
+  "DCAM-21-NC-GSA-0015": [],
+  "DCAM-21-NC-RFQ-0002AF": [
+   {
+    "number": "B26-0594",
+    "introduced": "2026-02-06",
+    "title": "Contracting and Procurement Reform Amendment Act of 2026"
+   },
+   {
+    "number": "CA26-0355",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with Community Bridge, Inc. to Contract No. DCAM-21-NC-RFQ-0002AF"
+   },
+   {
+    "number": "CA25-0995",
+    "introduced": "2024-09-12",
+    "title": "Proposed contract with Community Bridge, Inc. to Contract No. DCAM-21-NC-RFQ-0002AF"
+   }
+  ],
+  "DCAM-22-AE-0001": [],
+  "DCAM-22-AE-0007": [
+   {
+    "number": "B25-0238",
+    "introduced": "2023-03-31",
+    "title": "Modification Nos. 2 and 3 to Contract No. DCAM-22-AE-0007 with BELL Architects, P.C. Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "PR25-0190",
+    "introduced": "2023-03-31",
+    "title": "Modification Nos. 2 and 3 to Contract No. DCAM-22-AE-0007 with BELL Architects, P.C. Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   }
+  ],
+  "DCAM-22-AE-RFP-0001": [
+   {
+    "number": "CA26-0262",
+    "introduced": "2025-06-13",
+    "title": "Proposed Contract with Shinberg Levinas Architectural Design, Inc.to Contract No. DCAM-22-AE-RFP-0001"
+   },
+   {
+    "number": "CA26-0031",
+    "introduced": "2025-01-29",
+    "title": "Proposed Contract with Shinberg Levinas Architectural Design, Inc. to Contract No. DCAM-22-AE-RFP-0001"
+   }
+  ],
+  "DCAM-22-AE-RFP-0002": [
+   {
+    "number": "B26-0293",
+    "introduced": "2025-06-25",
+    "title": "Modification Nos. 1, 2, 3, 4, 5, 6, 7, and 8 Contract No. DCAM-20-AE-0019 with DLR Group of DC, P.C., Approval and Payment Authorization Emergency Act of 2025"
+   },
+   {
+    "number": "CA25-0320",
+    "introduced": "2023-06-30",
+    "title": "Proposed contract with DLR Group of DC, P.C."
+   }
+  ],
+  "DCAM-22-AE-RFP-0004": [
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   },
+   {
+    "number": "CA25-0588",
+    "introduced": "2024-01-25",
+    "title": "Proposed contract with Sorg and Associates, P.C."
+   }
+  ],
+  "DCAM-22-AE-RFP-0005": [
+   {
+    "number": "CA25-0459",
+    "introduced": "2023-10-11",
+    "title": "Proposed contract with MTFA Design & Preservation, PLLC"
+   }
+  ],
+  "DCAM-22-CS-0009": [],
+  "DCAM-22-CS-RFP-0004": [
+   {
+    "number": "CA26-0074",
+    "introduced": "2025-02-27",
+    "title": "Proposed Contract with Chiaramonte-DAVIS, A Joint Venture to Contract No. DCAM-24-CS-RFP-0030"
+   },
+   {
+    "number": "CA25-0604",
+    "introduced": "2024-02-12",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0210",
+    "introduced": "2023-05-23",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA24-0775",
+    "introduced": "2022-12-20",
+    "title": "Proposed Contract with Chiaramonte Construction Company"
+   }
+  ],
+  "DCAM-22-CS-RFP-0008": [
+   {
+    "number": "CA26-0353",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-21-NC-RFQ-0002S"
+   },
+   {
+    "number": "CA26-0126",
+    "introduced": "2025-04-10",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0074",
+    "introduced": "2025-02-27",
+    "title": "Proposed Contract with Chiaramonte-DAVIS, A Joint Venture to Contract No. DCAM-24-CS-RFP-0030"
+   },
+   {
+    "number": "CA25-0911",
+    "introduced": "2024-06-26",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0883",
+    "introduced": "2024-06-21",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0837",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0643",
+    "introduced": "2024-03-18",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0604",
+    "introduced": "2024-02-12",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0147",
+    "introduced": "2023-04-24",
+    "title": "Proposed contract with Chiaramonte Construction Company (Old Miner Early Learning Center )"
+   }
+  ],
+  "DCAM-22-CS-RFP-0009": [
+   {
+    "number": "CA26-0903",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-22-CS-RFP-0006 with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA26-0754",
+    "introduced": "2026-05-20",
+    "title": "Proposed Contract to Contract No. DCAM-25-NC-RFP-0020D with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA26-0688",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-0001C"
+   },
+   {
+    "number": "CA26-0126",
+    "introduced": "2025-04-10",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0107",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-000lC"
+   },
+   {
+    "number": "CA26-0074",
+    "introduced": "2025-02-27",
+    "title": "Proposed Contract with Chiaramonte-DAVIS, A Joint Venture to Contract No. DCAM-24-CS-RFP-0030"
+   },
+   {
+    "number": "CA26-0025",
+    "introduced": "2025-01-24",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-24-CS-RFP-0001"
+   },
+   {
+    "number": "CA25-0883",
+    "introduced": "2024-06-21",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0837",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0604",
+    "introduced": "2024-02-12",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0148",
+    "introduced": "2023-04-24",
+    "title": "Proposed contract with Chiaramonte Construction Company (Stoddert Elementary School Classroom)"
+   }
+  ],
+  "DCAM-22-CS-RFP-0010": [
+   {
+    "number": "CA26-0353",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-21-NC-RFQ-0002S"
+   },
+   {
+    "number": "CA25-0911",
+    "introduced": "2024-06-26",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0578",
+    "introduced": "2024-01-17",
+    "title": "Proposed contract for Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0169",
+    "introduced": "2023-05-15",
+    "title": "Proposed contract for Chiaramonte Construction Company"
+   }
+  ],
+  "DCAM-22-CS-RFP-0012": [
+   {
+    "number": "CA26-0270",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-24-CS-RFP-0002"
+   },
+   {
+    "number": "CA26-0250",
+    "introduced": "2025-06-11",
+    "title": "Proposed Contract with BSC-CWC Truesdell JV, LLC to Contract No. DCAM-22-CS-RFP-0012"
+   },
+   {
+    "number": "CA25-0734",
+    "introduced": "2024-05-23",
+    "title": "Proposed contract with BSC-CWC Truesdell JV, LLC"
+   },
+   {
+    "number": "CA25-0495",
+    "introduced": "2023-11-08",
+    "title": "Proposed contract with BSC-CWC Truesdell JV, LLC"
+   },
+   {
+    "number": "CA25-0171",
+    "introduced": "2023-05-18",
+    "title": "Proposed contract with BSC-CWC Truesdell JV"
+   }
+  ],
+  "DCAM-22-CS-RFP-0015": [
+   {
+    "number": "CA26-0291",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with Consigli/Keystone \u2013 Adams EC Joint Venture to Contract No. DCAM-22-CS-RFP-0015"
+   },
+   {
+    "number": "CA26-0219",
+    "introduced": "2025-06-05",
+    "title": "Proposed Contract to Contract No. DCAM-20-CS-RFQ-000lAA with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0108",
+    "introduced": "2025-03-28",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-22-CS-RFQ-0001H"
+   },
+   {
+    "number": "CA26-0069",
+    "introduced": "2025-02-25",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0034",
+    "introduced": "2025-01-31",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0025"
+   },
+   {
+    "number": "CA25-1084",
+    "introduced": "2024-11-04",
+    "title": "Proposed Contract with The Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0006"
+   },
+   {
+    "number": "CA25-0873",
+    "introduced": "2024-06-18",
+    "title": "Proposed contract with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0857",
+    "introduced": "2024-06-17",
+    "title": "Proposed contract with The Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0841",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with Consigli/Keystone \u2013 Adams EC Joint Venture"
+   },
+   {
+    "number": "CA25-0579",
+    "introduced": "2024-01-17",
+    "title": "Proposed contract with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0469",
+    "introduced": "2023-10-27",
+    "title": "Proposed Contract with Consigli/Keystone - Adams EC Joint Venture"
+   },
+   {
+    "number": "CA25-0255",
+    "introduced": "2023-06-09",
+    "title": "Proposed contract with Consigli/Keystone - Adams EC Joint Venture"
+   }
+  ],
+  "DCAM-22-CS-RFP-0018": [
+   {
+    "number": "CA26-0366",
+    "introduced": "2025-08-27",
+    "title": "Proposed Contract with MCN Build, Inc to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0271",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0018"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0011",
+    "introduced": "2025-01-14",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA25-1149",
+    "introduced": "2024-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0035"
+   },
+   {
+    "number": "CA25-0924",
+    "introduced": "2024-06-28",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0886",
+    "introduced": "2024-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0301",
+    "introduced": "2023-06-29",
+    "title": "Proposed Contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0227",
+    "introduced": "2023-05-25",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-22-CS-RFQ-0001C": [
+   {
+    "number": "CA26-0754",
+    "introduced": "2026-05-20",
+    "title": "Proposed Contract to Contract No. DCAM-25-NC-RFP-0020D with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA26-0688",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-0001C"
+   },
+   {
+    "number": "CA26-0353",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-21-NC-RFQ-0002S"
+   },
+   {
+    "number": "CA26-0107",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-000lC"
+   },
+   {
+    "number": "CA25-0911",
+    "introduced": "2024-06-26",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0671",
+    "introduced": "2024-04-03",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0064",
+    "introduced": "2023-03-07",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA24-0467",
+    "introduced": "2022-04-18",
+    "title": "Proposed contact with Chiaramonte Construction Company"
+   }
+  ],
+  "DCAM-22-CS-RFQ-0016B": [
+   {
+    "number": "CA26-1047",
+    "introduced": "2026-10-26",
+    "title": "Proposed Contract No. DCAM-26-CS-RFP-0001 with Atmos Solutions, Inc."
+   },
+   {
+    "number": "CA26-0895",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-25-CS-RFQ-0003AE with Atmos Solutions, Inc."
+   },
+   {
+    "number": "CA26-0908",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-25-CS-RFP-0014 with Atmos Solutions, Inc."
+   },
+   {
+    "number": "CA26-0880",
+    "introduced": "2026-06-25",
+    "title": "Proposed Contract No. DCAM-25-CS-RFQ-0011A with the Atmos Solutions, Inc."
+   },
+   {
+    "number": "CA26-0791",
+    "introduced": "2026-05-28",
+    "title": "Proposed to Contract No. DCAM-25-CS-RFQ-0012A with the Atmos Solutions, Inc."
+   },
+   {
+    "number": "CA26-0760",
+    "introduced": "2026-05-21",
+    "title": "Proposed Contract with Atmos Solutions, Inc.t o Contract No. DCAM-22-CS-RFQ-0016B"
+   },
+   {
+    "number": "CA26-0759",
+    "introduced": "2026-05-20",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-25-NC-RFP-0020A"
+   },
+   {
+    "number": "CA26-0723",
+    "introduced": "2026-05-01",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-25-CS-RFP-0001"
+   },
+   {
+    "number": "CA26-0561",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-24-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0547",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with Atmos Solutions for Contract No. DCAM-25-CS-RFP-0001"
+   },
+   {
+    "number": "CA26-0549",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with Atmos Solutions, Inc.to Contract No. DCAM-24-CS-RFP-0013"
+   },
+   {
+    "number": "CA26-0465",
+    "introduced": "2025-10-30",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-25-NC-RFP-0020A"
+   },
+   {
+    "number": "CA26-0259",
+    "introduced": "2025-06-13",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-24-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0219",
+    "introduced": "2025-06-05",
+    "title": "Proposed Contract to Contract No. DCAM-20-CS-RFQ-000lAA with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0161",
+    "introduced": "2025-05-06",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-22-CS-RFQ-0016B"
+   },
+   {
+    "number": "CA25-1061",
+    "introduced": "2024-10-18",
+    "title": "Proposed Contract with Atmos Solutions, Inc, to Contract No. DCAM-20-CS-RFQ-0001T"
+   },
+   {
+    "number": "CA25-0882",
+    "introduced": "2024-06-21",
+    "title": "Proposed contract with Atmos Solutions, Inc."
+   },
+   {
+    "number": "CA25-0808",
+    "introduced": "2024-06-07",
+    "title": "Proposed contract with Atmos Solutions, Inc."
+   }
+  ],
+  "DCAM-22-CS-SS-0006": [
+   {
+    "number": "CA24-0580",
+    "introduced": "2022-06-24",
+    "title": "Proposed contract with R. McGhee & Associates, PLLC"
+   }
+  ],
+  "DCAM-22-NC-COVID-0007D": [],
+  "DCAM-22-NC-COVID-0008B": [],
+  "DCAM-22-NC-COVID-0012D": [],
+  "DCAM-22-NC-COVID-0019A": [],
+  "DCAM-22-NC-COVID-0019B": [],
+  "DCAM-22-NC-EM-0031G": [],
+  "DCAM-22-NC-EM-0067E": [],
+  "DCAM-22-NC-GSA-0003": [],
+  "DCAM-23-CS-IFB-0003": [
+   {
+    "number": "CA26-0152",
+    "introduced": "2025-05-02",
+    "title": "Proposed Contract with Winmar, Inc. to Contract No. DCAM-24-CS-IFB-0014"
+   },
+   {
+    "number": "CA25-0586",
+    "introduced": "2024-01-23",
+    "title": "Proposed contract with Winmar, Inc."
+   }
+  ],
+  "DCAM-23-CS-RFP-0004": [
+   {
+    "number": "CA26-1062",
+    "introduced": "2026-11-09",
+    "title": "Proposed Contract No. DCAM-25-CS-RFP-0002 with GCS, Inc. DBA GCS-SIGAL"
+   },
+   {
+    "number": "CA26-0830",
+    "introduced": "2026-06-17",
+    "title": "Proposed Contract No. DCAM-23-CS-RFP-0004 with GCS, Inc. DBA GCS-SIGAL"
+   },
+   {
+    "number": "CA26-0677",
+    "introduced": "2026-04-01",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "CA26-0560",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0014"
+   },
+   {
+    "number": "CA26-0553",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0036"
+   },
+   {
+    "number": "CA26-0554",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-SIGAL to Contract No. DCAM-25-CS-RFP-0002"
+   },
+   {
+    "number": "CA26-0335",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-Sigal to Contract No. DCAM-23-CS-RFP-0005"
+   },
+   {
+    "number": "CA26-0261",
+    "introduced": "2025-06-13",
+    "title": "Proposed Contract  with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0255",
+    "introduced": "2025-06-12",
+    "title": "Proposed Contract with GCS, Inc. dba GCS -SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "CA25-1126",
+    "introduced": "2024-12-05",
+    "title": "Proposed Contract with GCS, Inc. dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "B25-0886",
+    "introduced": "2024-07-02",
+    "title": "Modification Nos. 7, 8, and 10 to Contract No. DCAM-20-CS-RFP-0020 with GCS, Inc., Approval and Payment Authorization Emergency Act of 2024"
+   },
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   }
+  ],
+  "DCAM-23-CS-RFP-0005": [
+   {
+    "number": "CA26-1062",
+    "introduced": "2026-11-09",
+    "title": "Proposed Contract No. DCAM-25-CS-RFP-0002 with GCS, Inc. DBA GCS-SIGAL"
+   },
+   {
+    "number": "CA26-0830",
+    "introduced": "2026-06-17",
+    "title": "Proposed Contract No. DCAM-23-CS-RFP-0004 with GCS, Inc. DBA GCS-SIGAL"
+   },
+   {
+    "number": "CA26-0677",
+    "introduced": "2026-04-01",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "CA26-0560",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0014"
+   },
+   {
+    "number": "CA26-0553",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0036"
+   },
+   {
+    "number": "CA26-0335",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-Sigal to Contract No. DCAM-23-CS-RFP-0005"
+   },
+   {
+    "number": "CA26-0255",
+    "introduced": "2025-06-12",
+    "title": "Proposed Contract with GCS, Inc. dba GCS -SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "CA25-1126",
+    "introduced": "2024-12-05",
+    "title": "Proposed Contract with GCS, Inc. dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "CA25-1088",
+    "introduced": "2024-11-08",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-Sigal to Contract No. DCAM-23-CS-RFP-0005"
+   },
+   {
+    "number": "CA25-1085",
+    "introduced": "2024-11-07",
+    "title": "Proposed Contact with GCS, Inc. DBA GCS-Sigal to Contract No. DCAM-23-CS-RFP-0005"
+   },
+   {
+    "number": "B25-0886",
+    "introduced": "2024-07-02",
+    "title": "Modification Nos. 7, 8, and 10 to Contract No. DCAM-20-CS-RFP-0020 with GCS, Inc., Approval and Payment Authorization Emergency Act of 2024"
+   },
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   }
+  ],
+  "DCAM-23-CS-RFP-0006": [
+   {
+    "number": "CA26-0929",
+    "introduced": "2026-08-17",
+    "title": "Proposed Contract No. DCAM-25-NC-IFB-0012A with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0928",
+    "introduced": "2026-08-17",
+    "title": "Proposed Contract No. DCAM-25-NC-IFB-0012B with RSC Electrical & Mechanical Contractors, Inc."
+   },
+   {
+    "number": "CA26-0877",
+    "introduced": "2026-06-24",
+    "title": "Proposed Contract No. DCAM-25-NC-RFP-0020I with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0499",
+    "introduced": "2025-11-13",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-25-NC-RFP-0020I"
+   },
+   {
+    "number": "CA26-0108",
+    "introduced": "2025-03-28",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-22-CS-RFQ-0001H"
+   },
+   {
+    "number": "CA26-0069",
+    "introduced": "2025-02-25",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0034",
+    "introduced": "2025-01-31",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0025"
+   },
+   {
+    "number": "CA25-1084",
+    "introduced": "2024-11-04",
+    "title": "Proposed Contract with The Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0006"
+   },
+   {
+    "number": "CA25-0873",
+    "introduced": "2024-06-18",
+    "title": "Proposed contract with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0857",
+    "introduced": "2024-06-17",
+    "title": "Proposed contract with The Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0579",
+    "introduced": "2024-01-17",
+    "title": "Proposed contract with Keystone Plus Construction Corporation"
+   }
+  ],
+  "DCAM-23-CS-RFP-0009": [
+   {
+    "number": "CA26-0814",
+    "introduced": "2026-06-03",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0030 with Chiaramonte-Davis, A Joint Venture"
+   },
+   {
+    "number": "CA26-0688",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-0001C"
+   },
+   {
+    "number": "CA26-0356",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with Chiaramonte-DAVIS, A Joint Venture to Contract No. DCAM-23-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0126",
+    "introduced": "2025-04-10",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0107",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-000lC"
+   },
+   {
+    "number": "CA26-0025",
+    "introduced": "2025-01-24",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-24-CS-RFP-0001"
+   },
+   {
+    "number": "CA25-0900",
+    "introduced": "2024-06-25",
+    "title": "Proposed contract with Chiaramonte-DAVIS, A Joint Venture"
+   }
+  ],
+  "DCAM-23-CS-RFP-0014": [
+   {
+    "number": "CA26-0833",
+    "introduced": "2026-06-18",
+    "title": "Proposed Contract No. DCAM-23-CS-RFP-0014 with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA26-0754",
+    "introduced": "2026-05-20",
+    "title": "Proposed Contract to Contract No. DCAM-25-NC-RFP-0020D with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA26-0688",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-0001C"
+   },
+   {
+    "number": "CA26-0204",
+    "introduced": "2025-05-28",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-24-CS-RFP-0001"
+   },
+   {
+    "number": "CA26-0126",
+    "introduced": "2025-04-10",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0107",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-000lC"
+   },
+   {
+    "number": "CA26-0025",
+    "introduced": "2025-01-24",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-24-CS-RFP-0001"
+   }
+  ],
+  "DCAM-23-CS-RFP-0016": [
+   {
+    "number": "CA26-1123",
+    "introduced": "2026-12-16",
+    "title": "Proposed Contract No. DCAM-25-CS-RFP-0020 with Smoot Construction Company of Washington DC"
+   },
+   {
+    "number": "CA26-0741",
+    "introduced": "2026-05-13",
+    "title": "Proposed Contract with Smoot Construction Company of Washington, DC to Contract No. DCAM-22-CS-RFP-0019"
+   },
+   {
+    "number": "B26-0528",
+    "introduced": "2025-12-02",
+    "title": "Modification Nos. 6 and 7 to Contract No. DCAM-22-CS-RFP-0019 with Smoot Construction Company of Washington, DC Approval and Payment Authorization  Emergency Act of 2025"
+   },
+   {
+    "number": "CA26-0516",
+    "introduced": "2025-12-01",
+    "title": "Proposed Contract with Smoot Construction Company of Washington, DC to Contract No. DCAM-23-CS-RFP-0016"
+   },
+   {
+    "number": "B26-0293",
+    "introduced": "2025-06-25",
+    "title": "Modification Nos. 1, 2, 3, 4, 5, 6, 7, and 8 Contract No. DCAM-20-AE-0019 with DLR Group of DC, P.C., Approval and Payment Authorization Emergency Act of 2025"
+   },
+   {
+    "number": "CA26-0039",
+    "introduced": "2025-02-03",
+    "title": "Proposed Contract with Smoot Construction Company of Washington, DC to Contract No. DCAM-23-CS-RFP-0016"
+   },
+   {
+    "number": "CA26-0030",
+    "introduced": "2025-01-29",
+    "title": "Proposed Contract with Smoot Construction Company of Washington, DC to Contract No. DCAM-23-CS-RFP-0003"
+   },
+   {
+    "number": "CA25-1150",
+    "introduced": "2024-12-16",
+    "title": "Proposed Contract with Smoot Construction Company of Washington, DC. to Contract No. DCAM-22-CS-RFP-0019"
+   },
+   {
+    "number": "CA25-0692",
+    "introduced": "2024-04-22",
+    "title": "Proposed contract with Smoot Construction Company of Washington, DC"
+   },
+   {
+    "number": "CA25-0659",
+    "introduced": "2024-03-27",
+    "title": "Proposed contract with Smoot Construction Company of Washington, DC"
+   }
+  ],
+  "DCAM-23-CS-RFP-0017": [
+   {
+    "number": "CA26-1033",
+    "introduced": "2026-10-14",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0032 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0902",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0024 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0692",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0604",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0032"
+   },
+   {
+    "number": "CA26-0605",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-25-CS-RFP-0019"
+   },
+   {
+    "number": "CA26-0598",
+    "introduced": "2026-02-18",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0559",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0029"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0361",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA26-0290",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0271",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0018"
+   },
+   {
+    "number": "CA26-0197",
+    "introduced": "2025-05-23",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0002"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA25-1149",
+    "introduced": "2024-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0035"
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-23-CS-RFP-0018": [
+   {
+    "number": "CA26-0366",
+    "introduced": "2025-08-27",
+    "title": "Proposed Contract with MCN Build, Inc to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA25-0924",
+    "introduced": "2024-06-28",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0886",
+    "introduced": "2024-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-23-CS-RFP-0020": [
+   {
+    "number": "CA26-1024",
+    "introduced": "2026-10-01",
+    "title": "Proposed Contract No. DCAM-23-CS-RFP-0020 with Gilbane Building Company/Corenic A Joint Venture"
+   },
+   {
+    "number": "CA26-0863",
+    "introduced": "2026-06-24",
+    "title": "Proposed Contract No. DCAM-25-CS-RFP-0006 with Corenic Construction Group, LLC"
+   },
+   {
+    "number": "CA26-0672",
+    "introduced": "2026-03-30",
+    "title": "Proposed Contract with Gilbane Building Company to Contract No. DCAM-24-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0550",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with Corenic Construction Group, LLC, to Contract No. DCAM-25-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0323",
+    "introduced": "2025-07-02",
+    "title": "Proposed Contract with Contract No. DCAM-22-CS-RFP-0020 with GCS, Inc."
+   },
+   {
+    "number": "CA26-0191",
+    "introduced": "2025-05-22",
+    "title": "Proposed Contract with Gilbane Building Company/Corenic, a Joint Venture  to Contract No. DCAM-23-CS-RFP-0020"
+   }
+  ],
+  "DCAM-23-CS-RFP-0025": [
+   {
+    "number": "CA26-0929",
+    "introduced": "2026-08-17",
+    "title": "Proposed Contract No. DCAM-25-NC-IFB-0012A with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0928",
+    "introduced": "2026-08-17",
+    "title": "Proposed Contract No. DCAM-25-NC-IFB-0012B with RSC Electrical & Mechanical Contractors, Inc."
+   },
+   {
+    "number": "CA26-0877",
+    "introduced": "2026-06-24",
+    "title": "Proposed Contract No. DCAM-25-NC-RFP-0020I with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0846",
+    "introduced": "2026-06-18",
+    "title": "Proposed Contract No. DCAM-25-CS-RFQ-0003R with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0686",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-22-CS-RFQ-0001H"
+   },
+   {
+    "number": "CA26-0499",
+    "introduced": "2025-11-13",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-25-NC-RFP-0020I"
+   },
+   {
+    "number": "CA26-0219",
+    "introduced": "2025-06-05",
+    "title": "Proposed Contract to Contract No. DCAM-20-CS-RFQ-000lAA with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA26-0108",
+    "introduced": "2025-03-28",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-22-CS-RFQ-0001H"
+   },
+   {
+    "number": "CA26-0069",
+    "introduced": "2025-02-25",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0034",
+    "introduced": "2025-01-31",
+    "title": "Proposed Contract with Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0025"
+   },
+   {
+    "number": "CA25-1084",
+    "introduced": "2024-11-04",
+    "title": "Proposed Contract with The Keystone Plus Construction Corporation to Contract No. DCAM-23-CS-RFP-0006"
+   },
+   {
+    "number": "CA25-0873",
+    "introduced": "2024-06-18",
+    "title": "Proposed contract with Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0857",
+    "introduced": "2024-06-17",
+    "title": "Proposed contract with The Keystone Plus Construction Corporation"
+   },
+   {
+    "number": "CA25-0579",
+    "introduced": "2024-01-17",
+    "title": "Proposed contract with Keystone Plus Construction Corporation"
+   }
+  ],
+  "DCAM-23-CS-RFP-0035": [
+   {
+    "number": "CA26-1033",
+    "introduced": "2026-10-14",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0032 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0902",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0024 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0692",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0604",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0032"
+   },
+   {
+    "number": "CA26-0605",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-25-CS-RFP-0019"
+   },
+   {
+    "number": "CA26-0598",
+    "introduced": "2026-02-18",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0559",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0029"
+   },
+   {
+    "number": "CA26-0562",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0035"
+   },
+   {
+    "number": "CA26-0366",
+    "introduced": "2025-08-27",
+    "title": "Proposed Contract with MCN Build, Inc to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0361",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA26-0290",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0271",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0018"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0011",
+    "introduced": "2025-01-14",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA25-1149",
+    "introduced": "2024-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0035"
+   },
+   {
+    "number": "CA25-0886",
+    "introduced": "2024-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-23-CS-RFP-0037": [
+   {
+    "number": "CA26-0856",
+    "introduced": "2026-06-23",
+    "title": "Proposed Contract No. DCAM-23-CS-RFP-0029 with KADCON Corporation"
+   },
+   {
+    "number": "CA26-0727",
+    "introduced": "2026-05-01",
+    "title": "Proposed Contract to Contract No. DCAM-23-CS-RFP-0037 with BSC-CWC New Fort Davis JV LLC"
+   },
+   {
+    "number": "CA26-0497",
+    "introduced": "2025-11-13",
+    "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-22-CS-RFQ-0016S"
+   },
+   {
+    "number": "CA26-0366",
+    "introduced": "2025-08-27",
+    "title": "Proposed Contract with MCN Build, Inc to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0254",
+    "introduced": "2025-06-12",
+    "title": "Proposed Contract with BSC-CWC New Fort Davis JV, LLC to Contract No. DCAM-23-CS-RFP-0037"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA25-0924",
+    "introduced": "2024-06-28",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0886",
+    "introduced": "2024-06-24",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   },
+   {
+    "number": "CA25-0633",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-23-CS-SS-0014": [],
+  "DCAM-23-NC-EM-0030B": [],
+  "DCAM-23-NC-EM-0050B": [],
+  "DCAM-23-NC-RFP-0002": [
+   {
+    "number": "CA26-1007",
+    "introduced": "2026-09-17",
+    "title": "Proposed Contract No. DCAM-23-NC-RFP-0002 with Superior Service & Associates, Inc."
+   },
+   {
+    "number": "CA26-0485",
+    "introduced": "2025-11-07",
+    "title": "Proposed Contract with Superior Services & Associates, Inc. to Contract No. DCAM-23-NC-RFP-0009G"
+   },
+   {
+    "number": "CA26-0349",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with Superior Service & Associates, Inc. to Contract No. DCAM-21-NC-RFQ-0002AG"
+   },
+   {
+    "number": "CA25-0959",
+    "introduced": "2024-08-21",
+    "title": "Proposed Contract with Superior Services & Associates, Inc. to Contract No. DCAM-23-NC-RFP-0009G"
+   }
+  ],
+  "DCAM-23-NC-RFP-0009F": [
+   {
+    "number": "CA25-0973",
+    "introduced": "2024-09-05",
+    "title": "Proposed Contract with Capital Area Building Solutions Group, LLC, to Contract No. DCAM-23-NC-RFP-0009F"
+   },
+   {
+    "number": "CA25-0438",
+    "introduced": "2023-09-18",
+    "title": "Proposed contract with Capital Area Building Solutions Group, LLC"
+   }
+  ],
+  "DCAM-24-CS-RFP-0002": [
+   {
+    "number": "CA26-1066",
+    "introduced": "2026-11-13",
+    "title": "Proposed Contract No. DCAM-22-CS-RFQ-0016S with Blue Skye Construction, LLC"
+   },
+   {
+    "number": "CA26-0497",
+    "introduced": "2025-11-13",
+    "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-22-CS-RFQ-0016S"
+   },
+   {
+    "number": "CA26-0270",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with Blue Skye Construction, LLC to Contract No. DCAM-24-CS-RFP-0002"
+   },
+   {
+    "number": "CA25-0883",
+    "introduced": "2024-06-21",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   },
+   {
+    "number": "CA25-0837",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with Chiaramonte Construction Company"
+   }
+  ],
+  "DCAM-24-CS-RFP-0003": [
+   {
+    "number": "CA26-0677",
+    "introduced": "2026-04-01",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "CA26-0292",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "CA25-1098",
+    "introduced": "2024-11-13",
+    "title": "Proposed Contract with GCS, Inc. dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "B25-0886",
+    "introduced": "2024-07-02",
+    "title": "Modification Nos. 7, 8, and 10 to Contract No. DCAM-20-CS-RFP-0020 with GCS, Inc., Approval and Payment Authorization Emergency Act of 2024"
+   },
+   {
+    "number": "CA25-0647",
+    "introduced": "2024-03-21",
+    "title": "Proposed contract with GCS, Inc. DBA GCS-Sigal"
+   }
+  ],
+  "DCAM-24-CS-RFP-0006": [
+   {
+    "number": "CA26-0699",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with WKM/HESS, A Joint Venture to Contract No. DCAM-24-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0672",
+    "introduced": "2026-03-30",
+    "title": "Proposed Contract with Gilbane Building Company to Contract No. DCAM-24-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0362",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA26-0237",
+    "introduced": "2025-06-11",
+    "title": "Proposed Contract with Gilbane Building Company to Contract No. DCAM-24-CS-RFP-0006"
+   },
+   {
+    "number": "CA26-0105",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0017"
+   },
+   {
+    "number": "CA25-0912",
+    "introduced": "2024-06-26",
+    "title": "Proposed contract with Gilbane Building Company"
+   },
+   {
+    "number": "CA25-0844",
+    "introduced": "2024-06-13",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0759",
+    "introduced": "2024-05-29",
+    "title": "Proposed contract with MCN Build, Inc."
+   },
+   {
+    "number": "CA25-0709",
+    "introduced": "2024-05-01",
+    "title": "Proposed contract with MCN Build, Inc."
+   }
+  ],
+  "DCAM-24-CS-RFP-0014": [
+   {
+    "number": "CA26-1062",
+    "introduced": "2026-11-09",
+    "title": "Proposed Contract No. DCAM-25-CS-RFP-0002 with GCS, Inc. DBA GCS-SIGAL"
+   },
+   {
+    "number": "CA26-0830",
+    "introduced": "2026-06-17",
+    "title": "Proposed Contract No. DCAM-23-CS-RFP-0004 with GCS, Inc. DBA GCS-SIGAL"
+   },
+   {
+    "number": "CA26-0692",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0677",
+    "introduced": "2026-04-01",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "CA26-0604",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0032"
+   },
+   {
+    "number": "CA26-0605",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-25-CS-RFP-0019"
+   },
+   {
+    "number": "CA26-0560",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0014"
+   },
+   {
+    "number": "CA26-0553",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0036"
+   },
+   {
+    "number": "CA26-0554",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-SIGAL to Contract No. DCAM-25-CS-RFP-0002"
+   },
+   {
+    "number": "CA26-0335",
+    "introduced": "2025-08-18",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-Sigal to Contract No. DCAM-23-CS-RFP-0005"
+   },
+   {
+    "number": "CA26-0255",
+    "introduced": "2025-06-12",
+    "title": "Proposed Contract with GCS, Inc. dba GCS -SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "CA26-0126",
+    "introduced": "2025-04-10",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0124",
+    "introduced": "2025-04-09",
+    "title": "Proposed Contract with GCS, Inc. DBA GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0035"
+   },
+   {
+    "number": "CA26-0107",
+    "introduced": "2025-03-27",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-22-CS-RFQ-000lC"
+   },
+   {
+    "number": "CA26-0025",
+    "introduced": "2025-01-24",
+    "title": "Proposed Contract with Chiaramonte Construction Company to Contract No. DCAM-24-CS-RFP-0001"
+   },
+   {
+    "number": "CA26-0011",
+    "introduced": "2025-01-14",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA25-1126",
+    "introduced": "2024-12-05",
+    "title": "Proposed Contract with GCS, Inc. dba GCS-SIGAL to Contract No. DCAM-23-CS-RFP-0027"
+   },
+   {
+    "number": "B25-0886",
+    "introduced": "2024-07-02",
+    "title": "Modification Nos. 7, 8, and 10 to Contract No. DCAM-20-CS-RFP-0020 with GCS, Inc., Approval and Payment Authorization Emergency Act of 2024"
+   },
+   {
+    "number": "CA25-0919",
+    "introduced": "2024-06-28",
+    "title": "Proposed contract with Gilbane Building Company/Corenic \u2013 Joint Venture"
+   }
+  ],
+  "DCAM-24-CS-RFP-0019": [
+   {
+    "number": "CA26-0297",
+    "introduced": "2025-06-27",
+    "title": "Proposed Contract with Grunley Construction Company, Inc., to Contract No. DCAM-24-CS-RFP-0019"
+   }
+  ],
+  "DCAM-24-CS-RFP-0029": [
+   {
+    "number": "CA26-1033",
+    "introduced": "2026-10-14",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0032 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0902",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0024 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0692",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0604",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0032"
+   },
+   {
+    "number": "CA26-0605",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-25-CS-RFP-0019"
+   },
+   {
+    "number": "CA26-0598",
+    "introduced": "2026-02-18",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0559",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0029"
+   },
+   {
+    "number": "CA26-0361",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA26-0290",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0271",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0018"
+   },
+   {
+    "number": "CA26-0197",
+    "introduced": "2025-05-23",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0002"
+   },
+   {
+    "number": "CA25-1149",
+    "introduced": "2024-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0035"
+   }
+  ],
+  "DCAM-24-CS-RFP-0032": [
+   {
+    "number": "CA26-1033",
+    "introduced": "2026-10-14",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0032 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0902",
+    "introduced": "2026-06-29",
+    "title": "Proposed Contract No. DCAM-24-CS-RFP-0024 with MCN Build, Inc."
+   },
+   {
+    "number": "CA26-0692",
+    "introduced": "2026-04-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0028"
+   },
+   {
+    "number": "CA26-0604",
+    "introduced": "2026-02-20",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0032"
+   },
+   {
+    "number": "CA26-0598",
+    "introduced": "2026-02-18",
+    "title": "Proposed Contract  with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0559",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0029"
+   },
+   {
+    "number": "CA26-0361",
+    "introduced": "2025-08-19",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-23-CS-RFP-0008"
+   },
+   {
+    "number": "CA26-0290",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-24-CS-RFP-0004"
+   },
+   {
+    "number": "CA26-0271",
+    "introduced": "2025-06-17",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0018"
+   },
+   {
+    "number": "CA26-0197",
+    "introduced": "2025-05-23",
+    "title": "Proposed Contract with MCN Build, Inc. to Contract No. DCAM-22-CS-RFP-0002"
+   }
+  ],
+  "DCAM-24-NC-EM-0001A": [],
+  "DCAM-24-NC-EM-0001E": [],
+  "DCAM-24-NC-EM-0040": [],
+  "DCAM-24-NC-GSA-0017": [],
+  "DCAM-25-CS-RFP-0009": [
+   {
+    "number": "CA26-0723",
+    "introduced": "2026-05-01",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-25-CS-RFP-0001"
+   },
+   {
+    "number": "CA26-0561",
+    "introduced": "2025-12-16",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-24-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0547",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with Atmos Solutions for Contract No. DCAM-25-CS-RFP-0001"
+   },
+   {
+    "number": "CA26-0549",
+    "introduced": "2025-12-11",
+    "title": "Proposed Contract with Atmos Solutions, Inc.to Contract No. DCAM-24-CS-RFP-0013"
+   },
+   {
+    "number": "CA26-0503",
+    "introduced": "2025-11-14",
+    "title": "Proposed Contract with SPD Contracting, Inc. to Contract No. DCAM-25-NC-RFP-0020M"
+   },
+   {
+    "number": "CA26-0293",
+    "introduced": "2025-06-26",
+    "title": "Proposed Contract with SPD Contracting, Inc., to Contract No. DCAM-23-CS-RFP-0011"
+   },
+   {
+    "number": "CA26-0259",
+    "introduced": "2025-06-13",
+    "title": "Proposed Contract with Atmos Solutions, Inc. to Contract No. DCAM-24-CS-RFP-0009"
+   },
+   {
+    "number": "CA26-0175",
+    "introduced": "2025-05-13",
+    "title": "Proposed Contract with SPD Contracting, Inc. to Contract No. DCAM-20-CS-RFQ-0001AI"
+   }
+  ],
+  "DCAM-25-CS-RFP-0024": [
+   {
+    "number": "CA26-0677",
+    "introduced": "2026-04-01",
+    "title": "Proposed Contract with GCS, Inc., dba GCS-SIGAL to Contract No. DCAM-24-CS-RFP-0003"
+   },
+   {
+    "number": "CA26-0672",
+    "introduced": "2026-03-30",
+    "title": "Proposed Contract with Gilbane Building Company to Contract No. DCAM-24-CS-RFP-0006"
+   }
+  ],
+  "DCEB-2025-C-2006": [],
+  "DCKA-17-C-0047": [],
+  "DCKA-2017-T-0102": [],
+  "DCKA-2017-T-0122": [],
+  "DCKA-2017-T-0139": [
+   {
+    "number": "CA26-0731",
+    "introduced": "2026-05-01",
+    "title": "Proposed Contract with Rummel, Klepper, and Kahl, LLP to Contract No. DCAM-21-CS-RFP-0008R"
+   },
+   {
+    "number": "CA26-0265",
+    "introduced": "2025-06-16",
+    "title": "Proposed Contract with Rummel, Klepper, and Kahl, LLP to Contract No. DCAM-21-CS-RFP-0008R"
+   }
+  ],
+  "DCKA-2019-B-0051-A03": [],
+  "DCKA-2019-C-0021": [],
+  "DCKA-2019-C-0051-A01": [],
+  "DCKA-2020-C-0007": [],
+  "DCKA-2020-C-0023": [],
+  "DCKA-2020-C-0064": [],
+  "DCKA-2021-C-0014": [
+   {
+    "number": "PR24-1070",
+    "introduced": "2022-11-15",
+    "title": "Modification Nos. 10, 11, 12 and 13 to Contract No. DCKA-2021-C-0014 with Conduent State and Local Solutions, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-1108",
+    "introduced": "2022-11-15",
+    "title": "Modifications Nos. 10, 11, 12 and 13 to Contract No. DCKA-2021-C-0014 with Conduent State and Local Solutions, Inc. Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "PR24-0821",
+    "introduced": "2022-06-21",
+    "title": "Modification Nos. 7, 8, and 9 to Contract No. DCKA-2021-C-0014 with Conduent State and Local Solutions, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-0867",
+    "introduced": "2022-06-21",
+    "title": "Modification Nos. 7, 8, and 9 to Contract No. DCKA-2021-C-0014 with Conduent State and Local Solutions, Inc. Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "B24-0678",
+    "introduced": "2022-02-18",
+    "title": "Modification Nos. 3, 4, 5, and 6 to Contract No. DCKA-2021-C-0014 with Conduent State & Local Solutions, Inc. Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "PR24-0593",
+    "introduced": "2022-02-18",
+    "title": "Modification Nos. 3, 4, 5, and 6 to Contract No. DCKA-2021-C-0014 with Conduent State & Local Solutions, Inc. Approval and Payment  Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "CA24-0148",
+    "introduced": "2021-06-03",
+    "title": "Proposed contract with Conduent State & Local Solutions, Inc."
+   }
+  ],
+  "DCKA-2021-C-0061": [
+   {
+    "number": "CA26-0202",
+    "introduced": "2025-05-28",
+    "title": "Proposed Contract with Capitol Paving of DC, Inc. to Contract No. DCKA-2021-C-0061"
+   },
+   {
+    "number": "CA26-0156",
+    "introduced": "2025-05-05",
+    "title": "Proposed Contract with Capitol Paving of D.C., Inc. to Contract No. DCKA-2024-C-0045"
+   },
+   {
+    "number": "CA25-0736",
+    "introduced": "2024-05-23",
+    "title": "Proposed contract with Capitol Paving of DC Inc."
+   },
+   {
+    "number": "CA25-0222",
+    "introduced": "2023-05-25",
+    "title": "Proposed contract with Capitol Paving of DC Inc."
+   },
+   {
+    "number": "B24-1120",
+    "introduced": "2022-11-23",
+    "title": "Modification Nos. 7 and 9 to Contract No. DCKA-2021-C-0061 with Capitol Paving Company of DC, Inc. Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "PR24-1085",
+    "introduced": "2022-11-23",
+    "title": "Modification Nos. 7 and 9 to Contract No. DCKA-2021-C-0061 with Capitol Paving Company of DC, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "CA24-0428",
+    "introduced": "2022-03-14",
+    "title": "Proposed contract with Capitol Paving of DC Inc"
+   }
+  ],
+  "DCKA-2021-C-0062": [
+   {
+    "number": "CA26-0739",
+    "introduced": "2026-05-13",
+    "title": "Proposed Contract to Contract No. DCKA-2021-C-0062 with ParkMobile, LLC"
+   },
+   {
+    "number": "CA26-0308",
+    "introduced": "2025-06-30",
+    "title": "Proposed Contract with ParkMobile, LLC to Contract No. DCKA-2021-C-0062"
+   },
+   {
+    "number": "CA25-0899",
+    "introduced": "2024-06-25",
+    "title": "Proposed contract with ParkMobile, LLC"
+   },
+   {
+    "number": "PR24-1087",
+    "introduced": "2022-11-28",
+    "title": "Contract No. DCKA-2021-C-0062 with ParkMobile, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-1122",
+    "introduced": "2022-11-28",
+    "title": "Contract No. DCKA-2021-C-0062 with ParkMobile, LLC Approval and Payment Authorization Emergency Act of 2022"
+   }
+  ],
+  "DCKA-2022-C-0010": [
+   {
+    "number": "PR25-0347",
+    "introduced": "2023-06-30",
+    "title": "Modification Nos. 5, 6, 7, and 8 to Contract No. DCKA-2022-C-0010 with Lyft Bikes and Scooters, LLC Approval and Payment  Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0402",
+    "introduced": "2023-06-30",
+    "title": "Modification Nos. 5, 6, 7, and 8 to Contract No. DCKA-2022-C-0010 with Lyft Bikes and Scooters, LLC Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "CA24-0433",
+    "introduced": "2022-03-18",
+    "title": "Proposed contract for Lyft Bikes and Scooters LLC"
+   }
+  ],
+  "DCKA-2022-T-0023": [
+   {
+    "number": "CA26-0169",
+    "introduced": "2025-05-09",
+    "title": "Proposed Contract with Precision Systems, Inc. to Contract No. DCKA-2022-T-0023"
+   }
+  ],
+  "DCKA-2022-T-0031": [],
+  "DCKA-2022-T-0046": [
+   {
+    "number": "CA25-1031",
+    "introduced": "2024-09-24",
+    "title": "Proposed contract with EXP US Services, Inc. to  DCKA-2022-T-0046"
+   }
+  ],
+  "DCKA-2023-C-0056": [],
+  "DCKA-2024-C-0013": [],
+  "DCKA-2024-C-0014": [],
+  "DCKA-2024-C-0025": [
+   {
+    "number": "CA26-0956",
+    "introduced": "2026-09-08",
+    "title": "Proposed Contract No. DCKA-2024-C-0025 with Tree Services, Inc. T/A Adirondack Tree Experts"
+   },
+   {
+    "number": "CA26-0520",
+    "introduced": "2025-12-02",
+    "title": "Proposed Contract with Tree Services, Inc. T/A Adirondack Tree Experts to Contract No. DCKA-2024-C-0025"
+   },
+   {
+    "number": "CA25-1118",
+    "introduced": "2024-12-03",
+    "title": "Proposed Contract with Tree Services, Inc. T/A Adirondack Tree Experts to Contract No. DCKA-2024-C-0025"
+   },
+   {
+    "number": "CA25-0632",
+    "introduced": "2024-03-05",
+    "title": "Proposed contract with Tree Services, Inc."
+   }
+  ],
+  "DCKA-2024-C-0038": [
+   {
+    "number": "CA26-0953",
+    "introduced": "2026-09-08",
+    "title": "Proposed Contract No. DCKA-2024-C-0038 with Excel Tree Expert CO Inc"
+   },
+   {
+    "number": "CA26-0539",
+    "introduced": "2025-12-09",
+    "title": "Proposed Contract with Excel Tree Expert Co Inc. to Contract No. DCKA-2024-C-0038"
+   },
+   {
+    "number": "CA25-1114",
+    "introduced": "2024-12-02",
+    "title": "Proposed contract with Excel Tree Expert Co., Inc. to Contract No. DCKA-2024-C-0038"
+   },
+   {
+    "number": "CA25-0642",
+    "introduced": "2024-03-18",
+    "title": "Proposed contract with Excel Tree Expert Company, Inc."
+   }
+  ],
+  "DCKA-2024-C-0039": [
+   {
+    "number": "CA26-0954",
+    "introduced": "2026-09-08",
+    "title": "Proposed Contract No. DCKA-2024-C-0039 with Treeman, Inc."
+   },
+   {
+    "number": "CA26-0513",
+    "introduced": "2025-11-25",
+    "title": "Proposed Contract with Treeman, Inc. to Contract No. DCKA-2024-C-0039"
+   },
+   {
+    "number": "CA25-1116",
+    "introduced": "2024-12-03",
+    "title": "Proposed Contract with Treeman, Inc. (Treeman), to Contract No. DCKA-2024-C-0039"
+   },
+   {
+    "number": "CA25-0644",
+    "introduced": "2024-03-18",
+    "title": "Proposed contract for Treeman, Inc."
+   }
+  ],
+  "DCKA-2024-C-0045": [
+   {
+    "number": "CA26-1049",
+    "introduced": "2026-10-29",
+    "title": "Proposed Contract No. DCKA-2024-C-0045 with Capitol Paving of D.C., Inc."
+   },
+   {
+    "number": "CA26-0156",
+    "introduced": "2025-05-05",
+    "title": "Proposed Contract with Capitol Paving of D.C., Inc. to Contract No. DCKA-2024-C-0045"
+   }
+  ],
+  "DCKA-2024-C-0113": [
+   {
+    "number": "CA26-0987",
+    "introduced": "2026-09-14",
+    "title": "Proposed Contract No. DCKA-2024-C-0113 with Excel Tree Expert CO Inc."
+   },
+   {
+    "number": "CA26-0522",
+    "introduced": "2025-12-02",
+    "title": "Proposed Contract with Excel Tree Expert Co Inc. to Contract No. DCKA-2024-C-0113"
+   },
+   {
+    "number": "CA26-0022",
+    "introduced": "2025-01-24",
+    "title": "Proposed Contract with Excel Tree Experts Co. Inc. to Contract No. DCKA-2024-C-0113"
+   }
+  ],
+  "DCRL-2020-C-0101": [
+   {
+    "number": "B24-0725",
+    "introduced": "2022-03-23",
+    "title": "Modification Nos. 5, 6, and 7 to Contract No. DCRL-2020-C-0101 with Collaborative Solutions for Communities Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "PR24-0653",
+    "introduced": "2022-03-23",
+    "title": "Modification Nos. 5, 6, and 7 to Contract No. DCRL-2020-C-0101 with Collaborative Solutions for Communities Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "RC24-0009",
+    "introduced": "2021-01-28",
+    "title": "Correspondence from the Mayor - Department of Small and Local Business Development\u2019s FY20 Report"
+   },
+   {
+    "number": "CA23-0660",
+    "introduced": "2020-08-11",
+    "title": "Proposed Contract with Edgewood Brookland Family Collaborative"
+   },
+   {
+    "number": "CA23-0657",
+    "introduced": "2020-08-10",
+    "title": "Proposed Contract with East River Family Strengthening Collaborative"
+   },
+   {
+    "number": "CA23-0628",
+    "introduced": "2020-07-09",
+    "title": "Proposed contract with Collaborative Solutions for Communities"
+   }
+  ],
+  "DCRL-2023-F-0014": [],
+  "GAGA-2020-C-0014": [
+   {
+    "number": "B25-0288",
+    "introduced": "2023-05-10",
+    "title": "Milestone Therapeutic Services, Inc. Purchase Orders Approval and Payment Authorization Emergency Act of 2023"
+   }
+  ],
+  "GAGA-2020-T-0125": [
+   {
+    "number": "PR25-0258",
+    "introduced": "2023-06-02",
+    "title": "Modification Nos. 1, 2, 3, 4, 5, 6, and 7 to Contract No. GAGA-2020-T-0125 with CDW Government, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0313",
+    "introduced": "2023-06-02",
+    "title": "Modification Nos. 1, 2, 3, 4, 5, 6, and 7 to Contract No. GAGA-2020-T-0125 with CDW Government, LLC Approval and Payment Authorization Emergency Act of 2023"
+   }
+  ],
+  "GAGA-2021-C-0074": [
+   {
+    "number": "CA26-0213",
+    "introduced": "2025-06-02",
+    "title": "Proposed Contract with Curriculum Associates, LLC to Contract No. GAGA-2021-C-0074"
+   },
+   {
+    "number": "CA25-0905",
+    "introduced": "2024-06-25",
+    "title": "Proposed contract with Curriculum Associates, LLC"
+   },
+   {
+    "number": "CA25-0338",
+    "introduced": "2023-08-17",
+    "title": "Proposed contract with Curriculum Associates, LLC"
+   },
+   {
+    "number": "PR25-0050",
+    "introduced": "2023-01-09",
+    "title": "Modification Nos. 2 & 3 to Contract No. GAGA-2021-C-0074 with Curriculum Associates, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0008",
+    "introduced": "2023-01-09",
+    "title": "Modification Nos. 2 & 3 to Contract No. GAGA-2021-C-0074 with Curriculum Associates, LLC Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "PR24-1117",
+    "introduced": "2022-12-08",
+    "title": "Modification Nos. 2 & 3 to Contract No. GAGA-2021-C-0074 with Curriculum Associates, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-1153",
+    "introduced": "2022-12-08",
+    "title": "Modification Nos. 2 & 3 to Contract No. GAGA-2021-C-0074 with Curriculum Associates, LLC Approval and Payment Authorization Emergency Act of 2022"
+   },
+   {
+    "number": "CA24-0228",
+    "introduced": "2021-07-20",
+    "title": "Proposed contract with Curriculum Associates, LLC."
+   }
+  ],
+  "GAGA-2021-C-0157": [
+   {
+    "number": "PR25-0259",
+    "introduced": "2023-06-02",
+    "title": "Contract No. GAGA-2021-C-0157 with Hi-Tech Solution, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0314",
+    "introduced": "2023-06-02",
+    "title": "Contract No. GAGA-2021-C-0157 with Hi-Tech Solution, Inc. Approval and Payment Authorization Emergency Act of 2023"
+   }
+  ],
+  "GAGA-2022-C-0142": [
+   {
+    "number": "PR25-0209",
+    "introduced": "2023-04-24",
+    "title": "Contract No. GAGA-2022-C-0142 with Maxim Healthcare Staffing Services, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0266",
+    "introduced": "2023-04-24",
+    "title": "Contract No. GAGA-2022-C-0142 with Maxim Healthcare Staffing Services, Inc. Approval and Payment Authorization Emergency Act of 2023"
+   }
+  ],
+  "GAGA-2022-C-0186": [
+   {
+    "number": "CA25-0355",
+    "introduced": "2023-08-17",
+    "title": "Proposed contract with Tamah LLC"
+   },
+   {
+    "number": "PR25-0206",
+    "introduced": "2023-04-25",
+    "title": "Contract No. GAGA-2022-C-0186 with Tamah, LLC Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0263",
+    "introduced": "2023-04-25",
+    "title": "Contract No. GAGA-2022-C-0186 with Tamah, LLC Approval and Payment Authorization Emergency Act of 2023"
+   }
+  ],
+  "GAGA-2022-C-0260": [
+   {
+    "number": "B25-0265",
+    "introduced": "2023-04-24",
+    "title": "Contract No. GAGA-2022-C-0259 with SodexoMagic, LLC Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "PR25-0061",
+    "introduced": "2023-01-19",
+    "title": "Contract No. GAGA-2022-C-0260 with D.C. Central Kitchen, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+   },
+   {
+    "number": "B25-0053",
+    "introduced": "2023-01-19",
+    "title": "Contract No. GAGA-2022-C-0260 with D.C. Central Kitchen, Inc. Approval and Payment Authorization Emergency Act of 2023"
+   },
+   {
+    "number": "PR24-1125",
+    "introduced": "2022-12-14",
+    "title": "Contract No. GAGA-2022-C-0260 with D.C. Central Kitchen, Inc. Approval and Payment Authorization Emergency Declaration Resolution of 2022"
+   },
+   {
+    "number": "B24-1157",
+    "introduced": "2022-12-14",
+    "title": "Contract No. GAGA-2022-C-0260 with D.C. Central Kitchen, Inc. Approval and Payment Authorization Emergency Act of 2022"
+   }
+  ],
+  "GAGA-2022-C-0294": [
+   {
+    "number": "CA25-0879",
+    "introduced": "2024-06-20",
+    "title": "Proposed contract with Miles Away Charter, LLC"
+   }
+  ],
+  "GAGA-2022-E-0059": [],
+  "GAGA-2023-C-0137": [],
+  "GAGA-2023-T-0158": [],
+  "NCPA 11-30/CW97773": [],
+  "SCAM-22-NC-EM-0004": [],
+  "CW103897": [],
+  "CW115323": [],
+  "CW116149": [],
+  "CW117789": [],
+  "CW117791": [],
+  "CW117794": [],
+  "CW117796": [],
+  "CW119257": [],
+  "CW119259": [],
+  "CW119312": [],
+  "CW11932": [],
+  "CW119390": [],
+  "CW120834": [],
+  "CW120881": [],
+  "CW124933": [],
+  "CW126232": [],
+  "CW126234": []
+ },
+ "name_searches": [
+  {
+   "search": "samu-foundation",
+   "number": "B25-0458",
+   "introduced": "2023-09-18",
+   "act": "A25-0219",
+   "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of 2023"
+  },
+  {
+   "search": "samu-foundation",
+   "number": "PR25-0378",
+   "introduced": "2023-09-18",
+   "act": null,
+   "title": "Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Declaration Resolution of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "PR25-0880",
+   "introduced": "2024-06-24",
+   "act": null,
+   "title": "Migrant Services and Supports Extension Emergency Declaration Resolution of 2024"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0865",
+   "introduced": "2024-06-24",
+   "act": "A25-0519",
+   "title": "Migrant Services and Supports Extension Emergency Amendment Act of 2024"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0866",
+   "introduced": "2024-06-24",
+   "act": "A25-0535",
+   "title": "Migrant Services and Supports Extension Temporary Amendment Act of 2024"
+  },
+  {
+   "search": "migrant-services",
+   "number": "PR25-0450",
+   "introduced": "2023-10-02",
+   "act": null,
+   "title": "Migrant Services and Supports Congressional Review Emergency Declaration Resolution of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0505",
+   "introduced": "2023-10-02",
+   "act": "A25-0272",
+   "title": "Migrant Services and Supports Extension Congressional Review Emergency Amendment Act of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0365",
+   "introduced": "2023-07-10",
+   "act": "A25-0193",
+   "title": "Migrant Services and Supports Extension Emergency Amendment Act of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "PR25-0324",
+   "introduced": "2023-07-10",
+   "act": null,
+   "title": "Migrant Services and Supports Extension Emergency Declaration Resolution of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0366",
+   "introduced": "2023-07-10",
+   "act": "A25-0253",
+   "title": "Migrant Services and Supports Extension Temporary Amendment Act of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "PR25-0146",
+   "introduced": "2023-03-16",
+   "act": null,
+   "title": "Migrant Services Eligibility Clarification Emergency Declaration Resolution of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0197",
+   "introduced": "2023-03-16",
+   "act": "A25-0069",
+   "title": "Migrant Services Eligibility Clarification Emergency Amendment Act of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B25-0198",
+   "introduced": "2023-03-16",
+   "act": "A25-0105",
+   "title": "Migrant Services Eligibility Clarification Temporary Amendment Act of 2023"
+  },
+  {
+   "search": "migrant-services",
+   "number": "PR24-1078",
+   "introduced": "2022-11-22",
+   "act": null,
+   "title": "Migrant Services and Supports Congressional Review Emergency Declaration Resolution of 2022"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B24-1117",
+   "introduced": "2022-11-22",
+   "act": null,
+   "title": "Migrant Services and Supports Congressional Review Emergency Amendment Act of 2022"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B24-0990",
+   "introduced": "2022-09-16",
+   "act": "A24-0553",
+   "title": "Migrant Services and Supports Emergency Act of 2022"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B24-0991",
+   "introduced": "2022-09-16",
+   "act": "A24-0618",
+   "title": "Migrant Services and Supports Temporary Act of 2022"
+  },
+  {
+   "search": "migrant-services",
+   "number": "B24-0992",
+   "introduced": "2022-09-16",
+   "act": null,
+   "title": "Migrant Services and Supports Act of 2022"
+  },
+  {
+   "search": "migrant-services",
+   "number": "PR24-0929",
+   "introduced": "2022-09-16",
+   "act": null,
+   "title": "Migrant Services and Supports Emergency Declaration Resolution of 2022"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "B25-0961",
+   "introduced": "2024-09-25",
+   "act": "A25-0576",
+   "title": "Modification Nos. 4 and 5 to Contract No. CW104540 with the Washington Humane Society d/b/a Humane Rescue Alliance Approval and Payment Authorization Emergency Act of 2024"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "PR25-0968",
+   "introduced": "2024-09-25",
+   "act": null,
+   "title": "Modification Nos. 4 and 5 to Contract No. CW104540 with the Washington Humane Society d/b/a Humane Rescue Alliance Approval and Payment Authorization Emergency Declaration Resolution of 2024"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA25-0729",
+   "introduced": "2024-05-22",
+   "act": null,
+   "title": "Proposed contract with Humane Rescue Alliance (HRA)"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA25-0403",
+   "introduced": "2023-09-15",
+   "act": null,
+   "title": "Proposed contact with Washington Humane Society dba Humane Rescue Alliance"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA25-0055",
+   "introduced": "2023-02-28",
+   "act": null,
+   "title": "Proposed contract with Washington Humane Society dba Humane Rescue Alliance"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA24-0308",
+   "introduced": "2021-10-21",
+   "act": null,
+   "title": "Proposed contract with The Washington Humane Society dba Humane Rescue Alliance (HRA)"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CER24-0068",
+   "introduced": "2021-07-09",
+   "act": null,
+   "title": "Humane Rescue Alliance 150th Anniversary Recognition Resolution of 2021"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA23-0735",
+   "introduced": "2020-11-05",
+   "act": null,
+   "title": "Proposed contract for Humane Rescue Alliance (HRA)"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA23-0335",
+   "introduced": "2019-10-30",
+   "act": null,
+   "title": "Proposed contract to Exercise Option Period Two (2) with The Washington Humane Society dba Humane Rescue Alliance"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CA22-0658",
+   "introduced": "2018-10-17",
+   "act": null,
+   "title": "Proposed contract between the Department of Health and The Washington Humane Society dba Humane Rescue Alliance"
+  },
+  {
+   "search": "humane-rescue-alliance",
+   "number": "CER22-0085",
+   "introduced": "2017-04-10",
+   "act": null,
+   "title": "Humane Rescue Alliance's 30th Annual Bark Ball Recognition Resolution of 2017"
+  }
+ ],
+ "samu_2023_act": {
+  "number": "B25-0458",
+  "act": "A25-0219",
+  "introduced": "2023-09-18",
+  "enrolled_excerpt": "ENROLLED ORIGINAL 1 AN ACT __________ IN THE COUNCIL OF THE DISTRICT OF COLUMBIA __________________ To approve, on an emergency basis, Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response to manage migrant service intake centers and temporary lodging sites for the Department of Human Services, and to authorize payment for the goods and services received and to be received under the contract. BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this act may be cited as the Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response Approval and Payment Authorization Emergency Act of 2023 . Sec. 2. Pursuant to section 451 of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 803; D.C. Official Code \u00a7 1-204.51), and notwithstanding the requirements of section 202 of the Procurement Practices Reform Act of 2010, effective April 8, 2011 (D.C. Law 18-371; D.C. Official Code \u00a7 2-352.02), the Council approves Contract No. CW103879 with SAMU Foundation d/b/a SAMU First Response to manage migrant service intake centers and temporary lodging sites for the Department of Human Services and authorizes payment in the not-to-exceed amount of $2,964,514.56 for the goods and services received and to be received from March 6, 2023, through September 30, 2023. Sec. 3. Fiscal impact statement. The Council adopts the fiscal impact statement of the Chief Financial Officer as the fiscal impact statement required by"
+ }
+}
