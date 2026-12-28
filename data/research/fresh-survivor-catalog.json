@@ -1,0 +1,39 @@
+{
+  "source": "https://exofop.ipac.caltech.edu/tess/target.php?id=17632938&json",
+  "sha256": "893c5a7859ccf273df5ab09112ad8f48e2f2f51ff17326e9f8a90d9798f335a6",
+  "top_level_keys": [
+    "basic_info",
+    "coordinates",
+    "ctois",
+    "files",
+    "imaging",
+    "imaging_units",
+    "magnitudes",
+    "planet_parameters",
+    "planet_units",
+    "spectroscopy",
+    "spectroscopy_units",
+    "stellar_companions",
+    "stellar_companions_units",
+    "stellar_parameters",
+    "stellar_units",
+    "time_series",
+    "time_series_units",
+    "tois"
+  ],
+  "basic_info": {
+    "tic_id": "17632938"
+  },
+  "list_counts": {
+    "tois": 0,
+    "ctois": 0,
+    "planet_parameters": 0,
+    "stellar_parameters": 2,
+    "stellar_companions": 0,
+    "magnitudes": 11,
+    "imaging": 0,
+    "spectroscopy": 0,
+    "time_series": 0,
+    "files": 0
+  }
+}

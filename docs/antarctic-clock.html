@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a thermometer give away its longitude under the midnight sun? — Science Sleuth</title>
+<meta name="description" content="Temperature timing put 11 Antarctic stations within two hours of their solar time in two summers. Try the same clock in polar night and see it lose precision.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="antarctic-clock.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case clock" id="main">
+<p class="category">Environment · Antarctica</p>
+<h2>Can a thermometer give away its longitude under the midnight sun?</h2>
+<p><strong>Yes, roughly.</strong> Even when the Sun stays up, it climbs and dips. We used the timing of daily warming to estimate longitude at eleven Antarctic stations. In both summers every estimate came within 30° of the recorded longitude. That’s a generous two hours of solar time. In winter only one station passed in 2019 and five in 2022.</p>
+
+<figure id="watch" hidden>
+<div class="options">
+<div role="group" aria-label="Season"><button aria-pressed="true">Summer</button><button aria-pressed="false">Winter</button></div>
+<div role="group" aria-label="Year"><button aria-pressed="true">2019</button><button aria-pressed="false">2022</button></div>
+</div>
+<div class="instrument">
+<div class="dial">
+<svg viewBox="0 0 340 340" role="img" aria-labelledby="dial-title dial-desc">
+<title id="dial-title">Warm peaks in local mean solar time</title>
+<desc id="dial-desc">The gold sector runs from noon to 4 pm on a 24-hour clock.</desc>
+<g transform="translate(170 170)">
+<circle r="137" fill="#183e4b" stroke="#aecbd1"/>
+<path d="M0 -137 A137 137 0 0 1 118.646 -68.5 L57.158 -33 A66 66 0 0 0 0 -66Z" fill="#876325"/>
+<path d="M0 -66V-137 M57.158 -33L118.646 -68.5" stroke="#ffdd82" stroke-width="1.5"/>
+<g id="ticks"></g>
+<circle r="65" fill="#0d2936" stroke="#7899a1"/>
+<g id="dots"></g>
+<text y="-4" id="score"></text><text y="20" class="target">within 30°</text>
+<text y="-148">12</text><text x="155" y="6">18</text><text y="161">00</text><text x="-155" y="6">06</text>
+</g>
+</svg>
+<p>Local solar time · Noon at the top</p>
+</div>
+<div class="readout">
+<label for="station">Follow one station</label>
+<select id="station">
+<option>Neumayer</option><option>Halley</option><option>Belgrano II</option><option>Rothera</option><option>Novolazarevskaja</option><option>Syowa</option><option>Molodeznaja</option><option>Mawson</option><option selected>Davis</option><option>Vostok</option><option>McMurdo</option>
+</select>
+<div aria-live="polite" aria-atomic="true">
+<p id="status"></p>
+<dl>
+<div><dt>Warm peak in UTC</dt><dd id="utc"></dd></div>
+<div><dt>Estimated longitude</dt><dd id="guess"></dd></div>
+<div><dt>Recorded longitude</dt><dd id="record"></dd></div>
+<div><dt>Peak in solar time</dt><dd id="local"></dd></div>
+<div><dt>Daily amplitude</dt><dd id="amplitude"></dd></div>
+<div><dt>Usable dates</dt><dd id="coverage"></dd></div>
+</dl>
+<p id="message"></p>
+</div>
+</div>
+</div>
+<figcaption>Each dot marks one station’s estimated warm peak, converted to solar time using its recorded longitude for scoring. The ring singles out your station. The gold sector spans noon to 4 pm. Distance from the center simply separates the dots. Switch to winter to see where they scatter.</figcaption>
+</figure>
+
+<h3 data-short-title="Reading the clock">How does temperature become longitude?</h3>
+<p>Earth turns through 15° of longitude per hour. We assumed the warm part of the daily temperature cycle would peak around 2 pm by the local Sun. That’s a guess we fixed before reading temperatures. We estimated the peak in Coordinated Universal Time (UTC) from three weeks of readings, then worked out how far east or west the station would need to be for that peak to fall at 2 pm.</p>
+<p>Take Davis in December 2019. Its fitted peak came at about 08:55 UTC. The difference from 14:00 is just over five hours, putting Davis near 76° E. Its recorded longitude is about 78° E. We used the recorded position only after estimating the longitude.</p>
+<p>We measure the shorter way around the globe. For example, 172° W and 167° E are only 21° apart across the 180° meridian.</p>
+<p>Each summer window falls close to the December solstice. Near the June solstice the Sun stays below the geometric horizon at these latitudes, so we expected a weaker daily heating signal. Local solar time ignores time zones and daylight saving.</p>
+
+<h3 data-short-title="Where it falls short">How much does the two-hour allowance matter?</h3>
+<table><caption>Stations within each distance of their recorded longitude</caption>
+<thead><tr><th scope="col">Season</th><th scope="col">Within 30°</th><th scope="col">Within 15°</th><th scope="col">Median error</th></tr></thead>
+<tbody>
+<tr><th scope="row">Summer 2019</th><td>11 / 11</td><td>6 / 11</td><td>11.9°</td></tr>
+<tr><th scope="row">Winter 2019</th><td>1 / 11</td><td>0 / 11</td><td>60.2°</td></tr>
+<tr><th scope="row">Summer 2022</th><td>11 / 11</td><td>7 / 11</td><td>10.6°</td></tr>
+<tr><th scope="row">Winter 2022</th><td>5 / 11</td><td>4 / 11</td><td>48.8°</td></tr>
+</tbody></table>
+<p>The stricter 15° check came after scoring. At Vostok in summer 2022, the error was <strong>29.74°</strong>, barely inside the original limit. That station also had just 14 usable dates, the minimum allowed. The method gives a broad longitude range. It cannot reliably distinguish nearby stations.</p>
+<p>All five winter hits in 2022 came from cycles with an amplitude below 0.25 °C. Such faint cycles can yield a time even when the signal is hard to distinguish from weather. We kept them all. When we deliberately reassigned the longitudes among stations, the median summer score fell to one of eleven in each year.</p>
+
+<h3 data-short-title="A missing midnight">Does the same hour disappear in a second archive?</h3>
+<p>All eleven files in the Integrated Surface Database’s shorter edition (ISD-Lite) lacked a row at <strong>00:00 UTC on December 16, 2022</strong>. We checked a second archive from the U.S. National Oceanic and Atmospheric Administration (NOAA) for the same stations. Ten files covered all three midnights we wanted to compare. McMurdo’s downloaded portion began too late.</p>
+<table><caption>Stations with a row at midnight UTC, December 2022</caption>
+<thead><tr><th scope="col">Archive</th><th scope="col">15th</th><th scope="col">16th</th><th scope="col">17th</th></tr></thead>
+<tbody><tr><th scope="row">ISD-Lite</th><td>10 / 11</td><td>0 / 11</td><td>11 / 11</td></tr>
+<tr><th scope="row">Global Hourly</th><td>9 / 10</td><td>0 / 10</td><td>10 / 10</td></tr></tbody></table>
+<p>Even allowing 30 minutes either side found no rows on the 16th in those ten files. The gap therefore extends beyond the shorter files. The products draw on related reports, so we cannot tell where the gap arose or whether any instruments stopped. We filled nothing.</p>
+
+<details><summary>Station measurements and coverage</summary>
+<p>Absolute longitude errors in degrees. The number in parentheses gives the count of usable dates out of 21. Each station needed at least 14 dates in both seasons of the same year.</p>
+<table><caption>2019 · Error and usable dates</caption>
+<thead><tr><th scope="col">Station</th><th scope="col">Summer</th><th scope="col">Winter</th></tr></thead><tbody>
+<tr><th scope="row">Neumayer</th><td>18.94° (21)</td><td>48.93° (21)</td></tr>
+<tr><th scope="row">Halley</th><td>20.90° (21)</td><td>97.22° (19)</td></tr>
+<tr><th scope="row">Belgrano II</th><td>5.65° (21)</td><td>16.42° (21)</td></tr>
+<tr><th scope="row">Rothera</th><td>11.87° (21)</td><td>82.52° (20)</td></tr>
+<tr><th scope="row">Novolazarevskaja</th><td>11.90° (21)</td><td>60.18° (21)</td></tr>
+<tr><th scope="row">Syowa</th><td>16.88° (21)</td><td>96.05° (21)</td></tr>
+<tr><th scope="row">Molodeznaja</th><td>2.63° (19)</td><td>118.20° (16)</td></tr>
+<tr><th scope="row">Mawson</th><td>3.16° (21)</td><td>41.46° (21)</td></tr>
+<tr><th scope="row">Davis</th><td>1.60° (19)</td><td>110.80° (21)</td></tr>
+<tr><th scope="row">Vostok</th><td>22.11° (21)</td><td>47.91° (21)</td></tr>
+<tr><th scope="row">McMurdo</th><td>21.24° (19)</td><td>31.37° (19)</td></tr>
+</tbody></table>
+<table><caption>2022 · Error and usable dates</caption>
+<thead><tr><th scope="col">Station</th><th scope="col">Summer</th><th scope="col">Winter</th></tr></thead><tbody>
+<tr><th scope="row">Neumayer</th><td>26.36° (20)</td><td>49.82° (21)</td></tr>
+<tr><th scope="row">Halley</th><td>15.94° (20)</td><td>48.75° (18)</td></tr>
+<tr><th scope="row">Belgrano II</th><td>14.59° (20)</td><td>146.67° (20)</td></tr>
+<tr><th scope="row">Rothera</th><td>1.28° (20)</td><td>6.30° (21)</td></tr>
+<tr><th scope="row">Novolazarevskaja</th><td>6.47° (20)</td><td>16.59° (21)</td></tr>
+<tr><th scope="row">Syowa</th><td>25.22° (20)</td><td>7.34° (21)</td></tr>
+<tr><th scope="row">Molodeznaja</th><td>6.27° (20)</td><td>164.47° (21)</td></tr>
+<tr><th scope="row">Mawson</th><td>5.00° (20)</td><td>9.76° (21)</td></tr>
+<tr><th scope="row">Davis</th><td>9.67° (20)</td><td>2.56° (21)</td></tr>
+<tr><th scope="row">Vostok</th><td>29.74° (14)</td><td>109.13° (14)</td></tr>
+<tr><th scope="row">McMurdo</th><td>10.59° (20)</td><td>167.05° (21)</td></tr>
+</tbody></table>
+</details>
+<details><summary>Methods, selection and controls</summary>
+<p>We chose two non-leap years three years apart. Of 17 stations on the <a href="https://legacy.bas.ac.uk/met/metlog/stations.list.html">British Antarctic Survey list</a> between 67.5° S and the pole, excluding the pole itself, eleven had a unique matching file in both years. All eleven qualified. Using the survey longitudes instead of NOAA’s gave the same hit counts.</p>
+<p>For December 11–31 and June 11–July 1 we examined six readings per date, every six hours from noon the day before through 18:00 UTC. We compared midnight and 06:00 with temperatures twelve hours before and after each. This cancels a steady rise or fall. The resulting two averages set the timing and amplitude of a 24-hour wave. Amplitude is half the fitted swing from low to high. The peak is an estimate between observations. Displayed minutes do not imply minute accuracy.</p>
+<p>We fixed the two-hour allowance and the winter comparison in a <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/antarctic-clock-plan.md">local plan</a>. We also rotated longitudes in station-number order through all ten other assignments. Each summer had to beat half the stations, the winter count and the median rotation count. Both passed. Weather, observation schedules and repeated stations limit independence. This test cannot establish the cause of a daily cycle.</p>
+<p>The <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/antarctic-clock-gap-plan.md">midnight check</a> came after the clock test. We specified the neighboring dates before checking the larger files. Neither plan has an independent timestamp.</p>
+</details>
+<details><summary>Sources, rights and replay</summary>
+<p>We used NOAA’s <a href="https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database">Integrated Surface Database</a>. Its <a href="https://noaa-isd-pds.s3.amazonaws.com/isd-lite/isd-lite-technical-document.txt">ISD-Lite format</a> selects reports near the hour. We used the archived hour labels. The clocks and estimates are Science Sleuth calculations from <a href="https://registry.opendata.aws/noaa-isd/">NOAA open data</a>.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/antarctic-clock.md">Source notes and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/antarctic-clock.json">Temperature inputs</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/antarctic-clock-gap.json">Midnight counts and sources</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/antarctic_clock.py">Calculation code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const series = {"2019":{"summer":[{"wmo":"89002","actual":-8.25,"n":21,"amplitude":1.825774,"peak":15.812713,"longitude":-27.190699,"error":18.940699},{"wmo":"89022","actual":-26.272,"n":21,"amplitude":1.098871,"peak":17.144548,"longitude":-47.168221,"error":20.896221},{"wmo":"89034","actual":-34.617,"n":21,"amplitude":2.036751,"peak":15.931155,"longitude":-28.967323,"error":5.649677},{"wmo":"89062","actual":-68.117,"n":21,"amplitude":1.083102,"peak":19.332566,"longitude":-79.988487,"error":11.871487},{"wmo":"89512","actual":11.833,"n":21,"amplitude":1.741535,"peak":14.004691,"longitude":-0.070367,"error":11.903367},{"wmo":"89532","actual":39.583,"n":21,"amplitude":1.218204,"peak":12.486576,"longitude":22.701361,"error":16.881639},{"wmo":"89542","actual":45.85,"n":19,"amplitude":1.404298,"peak":11.118938,"longitude":43.215928,"error":2.634072},{"wmo":"89564","actual":62.867,"n":21,"amplitude":2.188771,"peak":10.019842,"longitude":59.702363,"error":3.164637},{"wmo":"89571","actual":77.967,"n":19,"amplitude":1.094465,"peak":8.909071,"longitude":76.363928,"error":1.603072},{"wmo":"89606","actual":106.867,"n":21,"amplitude":4.658548,"peak":8.349434,"longitude":84.758483,"error":22.108517},{"wmo":"89664","actual":166.733,"n":19,"amplitude":0.975153,"peak":1.468741,"longitude":-172.031108,"error":21.235892}],"winter":[{"wmo":"89002","actual":-8.25,"n":21,"amplitude":0.072707,"peak":17.812296,"longitude":-57.184443,"error":48.934443},{"wmo":"89022","actual":-26.272,"n":19,"amplitude":0.560194,"peak":22.233009,"longitude":-123.495133,"error":97.223133},{"wmo":"89034","actual":-34.617,"n":21,"amplitude":0.271481,"peak":15.213303,"longitude":-18.19954,"error":16.41746},{"wmo":"89062","actual":-68.117,"n":20,"amplitude":0.338771,"peak":0.042283,"longitude":-150.634245,"error":82.517245},{"wmo":"89512","actual":11.833,"n":21,"amplitude":0.355719,"peak":9.198952,"longitude":72.015718,"error":60.182718},{"wmo":"89532","actual":39.583,"n":21,"amplitude":0.096612,"peak":17.764514,"longitude":-56.467705,"error":96.050705},{"wmo":"89542","actual":45.85,"n":16,"amplitude":0.132601,"peak":3.063656,"longitude":164.045159,"error":118.195159},{"wmo":"89564","actual":62.867,"n":21,"amplitude":0.167354,"peak":12.572748,"longitude":21.408775,"error":41.458225},{"wmo":"89571","actual":77.967,"n":21,"amplitude":0.269492,"peak":1.415827,"longitude":-171.2374,"error":110.7956},{"wmo":"89606","actual":106.867,"n":21,"amplitude":0.331972,"peak":10.069679,"longitude":58.954821,"error":47.912179},{"wmo":"89664","actual":166.733,"n":19,"amplitude":0.427607,"peak":0.793183,"longitude":-161.897738,"error":31.369262}]},"2022":{"summer":[{"wmo":"89002","actual":-8.25,"n":20,"amplitude":1.47779,"peak":16.307028,"longitude":-34.605415,"error":26.355415},{"wmo":"89022","actual":-26.272,"n":20,"amplitude":1.82475,"peak":16.814031,"longitude":-42.21047,"error":15.93847},{"wmo":"89034","actual":-34.617,"n":20,"amplitude":1.928084,"peak":15.334881,"longitude":-20.023213,"error":14.593787},{"wmo":"89062","actual":-68.117,"n":20,"amplitude":0.712054,"peak":18.626412,"longitude":-69.39618,"error":1.27918},{"wmo":"89512","actual":11.833,"n":20,"amplitude":1.331212,"peak":13.642658,"longitude":5.360133,"error":6.472867},{"wmo":"89532","actual":39.583,"n":20,"amplitude":1.632898,"peak":13.042141,"longitude":14.36789,"error":25.21511},{"wmo":"89542","actual":45.85,"n":20,"amplitude":1.569397,"peak":11.361176,"longitude":39.58236,"error":6.26764},{"wmo":"89564","actual":62.867,"n":20,"amplitude":1.986703,"peak":10.141931,"longitude":57.871033,"error":4.995967},{"wmo":"89571","actual":77.967,"n":20,"amplitude":1.044824,"peak":9.446945,"longitude":68.295827,"error":9.671173},{"wmo":"89606","actual":106.867,"n":14,"amplitude":4.805312,"peak":8.858445,"longitude":77.123325,"error":29.743675},{"wmo":"89664","actual":166.733,"n":20,"amplitude":1.061836,"peak":3.590571,"longitude":156.141429,"error":10.591571}],"winter":[{"wmo":"89002","actual":-8.25,"n":21,"amplitude":0.65863,"peak":11.228402,"longitude":41.573966,"error":49.823966},{"wmo":"89022","actual":-26.272,"n":18,"amplitude":0.723335,"peak":19.00157,"longitude":-75.023544,"error":48.751544},{"wmo":"89034","actual":-34.617,"n":20,"amplitude":0.217083,"peak":6.529565,"longitude":112.056528,"error":146.673528},{"wmo":"89062","actual":-68.117,"n":21,"amplitude":0.086044,"peak":18.961385,"longitude":-74.420773,"error":6.303773},{"wmo":"89512","actual":11.833,"n":21,"amplitude":0.071001,"peak":14.317061,"longitude":-4.755913,"error":16.588913},{"wmo":"89532","actual":39.583,"n":21,"amplitude":0.121522,"peak":11.850284,"longitude":32.245743,"error":7.337257},{"wmo":"89542","actual":45.85,"n":21,"amplitude":0.253784,"peak":21.908093,"longitude":-118.621398,"error":164.471398},{"wmo":"89564","actual":62.867,"n":21,"amplitude":0.142385,"peak":9.158123,"longitude":72.628158,"error":9.761158},{"wmo":"89571","actual":77.967,"n":21,"amplitude":0.183523,"peak":8.631497,"longitude":80.52754,"error":2.56054},{"wmo":"89606","actual":106.867,"n":14,"amplitude":0.718212,"peak":23.600394,"longitude":-144.005907,"error":109.127093},{"wmo":"89664","actual":166.733,"n":21,"amplitude":0.700535,"peak":14.020834,"longitude":-0.312506,"error":167.045506}]}};
+  const get = id => document.getElementById(id);
+  const groups = [...document.querySelectorAll('.options div')];
+  const select = get('station');
+  function mark(parent,tag,attrs) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for (const [key,value] of Object.entries(attrs)) node.setAttribute(key,value);
+    parent.append(node);
+  }
+  for(let hour=0;hour<24;hour++) {
+    mark(get('ticks'),'line',{x1:0,x2:0,y1:-137,y2:hour%3?-141:-144,stroke:'#d4e4e8',transform:'rotate('+hour*15+')'});
+  }
+  function time(value) {
+    const mins = Math.round(value*60+1440)%1440;
+    return [Math.floor(mins/60),mins%60].map(n=>String(n).padStart(2,'0')).join(':');
+  }
+  const lon = x => Math.abs(x).toFixed(2)+'° '+(x<0?'W':'E');
+  function draw() {
+    const [season,year] = groups.map(g=>g.querySelector('[aria-pressed=true]').textContent);
+    const rows = series[year][season.toLowerCase()];
+    const i = select.selectedIndex, v = rows[i];
+    const count = rows.filter(x=>x.error<=30).length;
+    const local = x => x.peak+x.actual/15;
+    get('dots').replaceChildren();
+    for(const [j,x] of rows.entries()) {
+      const attrs = {cx:0,cy:-73-j*5.9,transform:'rotate('+((local(x)-12)*15)+')'};
+      mark(get('dots'),'circle',{...attrs,r:4,fill:'#fff',stroke:'#102936','stroke-width':1});
+    }
+    mark(get('dots'),'circle',{cx:0,cy:-73-i*5.9,r:8,fill:'none',stroke:'#ffdb75','stroke-width':2.5,transform:'rotate('+((local(v)-12)*15)+')'});
+    get('score').textContent=count+' / 11';
+    get('dial-desc').textContent=season+' '+year+'. '+count+' stations within two hours of 14:00 solar time.';
+    get('status').textContent=season+' '+year+' · '+count+' of 11 within 30°';
+    get('utc').textContent=time(v.peak);
+    get('guess').textContent=lon(v.longitude);
+    get('record').textContent=lon(v.actual);
+    get('local').textContent=time(local(v));
+    get('amplitude').textContent=v.amplitude.toFixed(3)+' °C';
+    get('coverage').textContent=v.n+' / 21';
+    get('message').textContent=v.error.toFixed(2)+'° off · '+(v.error<=30?'Inside':'Outside')+' the limit.'+(v.amplitude<.25?' Weak cycle.':'');
+  }
+  for (const group of groups) {
+    for(const button of group.children) button.addEventListener('click',()=>{
+      for(const b of group.children) b.setAttribute('aria-pressed',b===button);
+      draw();
+    });
+  }
+  select.addEventListener('change',draw);
+  draw();
+  get('watch').hidden=false;
+})();
+</script>
+</body></html>

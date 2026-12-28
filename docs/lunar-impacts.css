@@ -1,0 +1,63 @@
+.lunar .locator {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  background: #edf3ef;
+  border-block: 2px solid #305550;
+  color: #162e3c;
+  font-variant-numeric: tabular-nums;
+}
+.lunar .controls {padding: 24px clamp(16px,3vw,38px); min-width: 0}
+.lunar fieldset {border: 0; margin: 0; padding: 0; min-width: 0}
+.lunar legend {font-size: 16px; font-weight: 600; padding: 0 0 12px}
+.lunar .stations {display: grid; grid-template-columns: repeat(4,1fr); gap: 5px}
+.lunar label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 1px solid #476e69;
+  background: #fff;
+  gap: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.lunar input {margin: 0; accent-color: #fff; width: 16px; height: 16px; cursor: pointer}
+.lunar label:has(:checked) {background: #106460; color: #fff}
+.lunar label:focus-within {outline: 3px solid #993d0d; outline-offset: 1px}
+.lunar label:hover {box-shadow: inset 0 0 0 2px currentColor}
+.lunar .estimate {margin-top: 26px}
+.lunar .estimate p {margin: 0; line-height: 1.4; font-size: 16px}
+.lunar #offset {font: 400 clamp(36px,4.6vw,57px)/1.15 Georgia,serif; color: #923800; margin: 5px 0}
+.lunar #second {margin-top: 15px; font-size: 15px; min-height: 2.8em}
+.lunar .map {min-width: 0; border-left: 1px solid #abc4bc}
+.lunar .map svg {width: 100%; display: block}
+.lunar .ink,.lunar g[data-point] path {fill: none; stroke: #162e3c; stroke-width: 1.5}
+.lunar .map text {font: 600 16px system-ui,sans-serif; fill: #162e3c; paint-order: stroke; stroke: #edf3ef; stroke-width: 4px}
+.lunar g[data-point],.lunar .legend span:first-child {fill: #106460; color: #106460}
+.lunar g.off {opacity: .16}
+.lunar .legend {display: flex; justify-content: space-evenly; margin: 0; padding: 10px 0; font-weight: 600; font-size: 15px}
+.lunar .legend span:last-child {color: #923800}
+.lunar figcaption {grid-column: 1/-1; background: var(--paper); padding: 12px 0; margin: 0; font-size: 14px}
+.lunar table {max-width: 750px; font-size: 16px; font-variant-numeric: tabular-nums; line-height: 1.45}
+.lunar caption {text-align: left; font-weight: 600; padding-block: 9px; border-bottom: 2px solid #305550}
+.lunar th {color: #305550}
+.lunar :is(th,td):last-child {text-align: right; padding-right: 0}
+.lunar .sources tbody tr:nth-child(2) {background: #e6f1e9}
+.lunar details p {max-width: 780px}
+@media (max-width: 760px) {
+  .lunar .locator {display: block}
+  .lunar .controls {padding: 14px}
+  .lunar .estimate {margin-top: 14px}
+  .lunar #second {margin-top: 6px}
+  .lunar .map {border-left: none; border-top: 1px solid #abc4bc}
+  .lunar .map svg {max-width: 460px; margin: auto}
+  .lunar .legend {font-size: 13px}
+  .lunar table {font-size: 14px}
+  .lunar :is(th,td) {padding: 9px 4px}
+}
+@media (max-width: 380px) {
+  .lunar table,.lunar .legend {font-size: 13px}
+  .lunar :is(th,td) {padding-inline: 2px}
+  .lunar .controls {padding-inline: 9px}
+}

@@ -1,0 +1,523 @@
+{
+ "name": "card_splits",
+ "category": "Split purchases",
+ "question": "Which agencies made several charges with one seller on one day that add up past the limit?",
+ "run_date": "2026-12-20",
+ "params": {
+  "start": "2022-01-01",
+  "end": "2025-10-29",
+  "max_charge": 5000,
+  "min_charges": 3,
+  "min_total": 20000
+ },
+ "inputs": {
+  "same_day": {
+   "retrieved": "2026-12-19",
+   "capture": "Read in a browser on 2026-12-19 and transcribed. Charges of $0.01 to $5,000 dated 2022-01-01 to 2025-10-28, dispute rebills left out, grouped by agency, seller and day; groups with 3 or more charges totaling $20,000 or more.",
+   "query": "card_splits/same_day"
+  }
+ },
+ "queries": {
+  "same_day": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?f=json&where=TRANSACTION_DATE+%3E%3D+TIMESTAMP+%272022-01-01+00%3A00%3A00%27+AND+TRANSACTION_DATE+%3C+TIMESTAMP+%272025-10-29+00%3A00%3A00%27+AND+TRANSACTION_AMOUNT+%3E+0+AND+TRANSACTION_AMOUNT+%3C%3D+5000+AND+VENDOR_NAME+NOT+LIKE+%27%25DISPUTE%25%27&returnGeometry=false&groupByFieldsForStatistics=AGENCY%2CVENDOR_NAME%2CTRANSACTION_DATE&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22t%22%7D%2C%7B%22statisticType%22%3A%22min%22%2C%22onStatisticField%22%3A%22TRANSACTION_AMOUNT%22%2C%22outStatisticFieldName%22%3A%22lo%22%7D%5D&havingClause=COUNT%28OBJECTID%29+%3E%3D+3+AND+SUM%28TRANSACTION_AMOUNT%29+%3E%3D+20000"
+ },
+ "result": {
+  "summary": "52 same-day groups pass the test; 23 are with sellers other than hotels, travel, registrations or marketplaces.",
+  "groups_by_kind": {
+   "lodging": 21,
+   "other": 23,
+   "travel": 3,
+   "marketplace": 4,
+   "registration": 1
+  },
+  "flag_agencies": [
+   [
+    "District of Columbia Public Schools",
+    20
+   ],
+   [
+    "Office of the Mayor",
+    1
+   ],
+   [
+    "Office of the Attorney General",
+    1
+   ],
+   [
+    "Unknown New Agency",
+    1
+   ]
+  ],
+  "flags": [
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "STOCKBRIDGE CONSULTING",
+    "date": "2023-12-05",
+    "charges": 15,
+    "total": 35205.94,
+    "smallest": 110.0,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2025-09-16",
+    "charges": 10,
+    "total": 33597.93,
+    "smallest": 320.1,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "ABC TECHNICAL SOLUTION",
+    "date": "2025-10-22",
+    "charges": 7,
+    "total": 29088.68,
+    "smallest": 2030.4,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "ABC TECHNICAL SOLUTION",
+    "date": "2023-10-25",
+    "charges": 9,
+    "total": 28782.8,
+    "smallest": 1065.86,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2023-09-22",
+    "charges": 9,
+    "total": 27725.05,
+    "smallest": 140.88,
+    "kind": ""
+   },
+   {
+    "agency": "Office of the Mayor",
+    "vendor": "AUDACY OPERATIONS, INC",
+    "date": "2022-06-08",
+    "charges": 9,
+    "total": 25300.0,
+    "smallest": 200.0,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "ABC SUPPLY",
+    "date": "2022-12-12",
+    "charges": 8,
+    "total": 24867.92,
+    "smallest": 1365.6,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2025-09-11",
+    "charges": 8,
+    "total": 24637.73,
+    "smallest": 213.06,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "U.S. OFFICE SOLUTIONS",
+    "date": "2024-09-05",
+    "charges": 5,
+    "total": 24387.96,
+    "smallest": 4427.4,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "ABC TECHNICAL SOLUTION",
+    "date": "2025-09-02",
+    "charges": 7,
+    "total": 23987.16,
+    "smallest": 832.26,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2023-08-03",
+    "charges": 10,
+    "total": 23626.87,
+    "smallest": 478.2,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2024-08-28",
+    "charges": 8,
+    "total": 23431.07,
+    "smallest": 104.05,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN OFFICE",
+    "date": "2022-09-20",
+    "charges": 14,
+    "total": 23422.96,
+    "smallest": 375.53,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2024-09-19",
+    "charges": 13,
+    "total": 22652.11,
+    "smallest": 333.29,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "ABC TECHNICAL SOLUTION",
+    "date": "2025-05-01",
+    "charges": 8,
+    "total": 22476.45,
+    "smallest": 357.2,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "IN *PRECISION CAPITAL",
+    "date": "2024-09-18",
+    "charges": 9,
+    "total": 22464.51,
+    "smallest": 215.22,
+    "kind": ""
+   },
+   {
+    "agency": "Office of the Attorney General",
+    "vendor": "ELLEVEN22 PR",
+    "date": "2022-11-12",
+    "charges": 5,
+    "total": 22418.0,
+    "smallest": 2418.0,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "TOTAL OFFICE PRODUCTS,",
+    "date": "2024-09-18",
+    "charges": 9,
+    "total": 21498.26,
+    "smallest": 90.6,
+    "kind": ""
+   },
+   {
+    "agency": "Unknown New Agency",
+    "vendor": "SENODA INC",
+    "date": "2023-08-17",
+    "charges": 5,
+    "total": 21246.0,
+    "smallest": 2628.0,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "METROPOLITAN",
+    "date": "2024-09-09",
+    "charges": 7,
+    "total": 20852.05,
+    "smallest": 297.3,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "ABC TECHNICAL SOLUTION",
+    "date": "2024-09-18",
+    "charges": 6,
+    "total": 20210.43,
+    "smallest": 209.72,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "PROJECT LEAD THE WAY,",
+    "date": "2024-08-23",
+    "charges": 6,
+    "total": 20020.75,
+    "smallest": 935.0,
+    "kind": ""
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "IN *EDCONNECTIVE",
+    "date": "2023-08-14",
+    "charges": 8,
+    "total": 20000.0,
+    "smallest": 2500.0,
+    "kind": ""
+   }
+  ],
+  "explained": [
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-10-16",
+    "charges": 31,
+    "total": 78057.0,
+    "smallest": 189.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-09-23",
+    "charges": 25,
+    "total": 66150.0,
+    "smallest": 2646.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "PAR *HOTEL ARBORETUM",
+    "date": "2025-10-15",
+    "charges": 37,
+    "total": 57241.0,
+    "smallest": 189.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-04-22",
+    "charges": 18,
+    "total": 48608.0,
+    "smallest": 2646.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "PAR *HOTEL ARBORETUM",
+    "date": "2025-08-07",
+    "charges": 15,
+    "total": 39844.0,
+    "smallest": 1323.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-09-28",
+    "charges": 13,
+    "total": 39312.0,
+    "smallest": 3024.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "FAIRFIELD INN & SUITES",
+    "date": "2023-09-25",
+    "charges": 13,
+    "total": 35532.0,
+    "smallest": 2646.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "RESIDENCE INN CAPITOL",
+    "date": "2024-09-27",
+    "charges": 10,
+    "total": 35266.0,
+    "smallest": 0.04,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "vendor": "AMERICAN AIRLINES",
+    "date": "2022-08-22",
+    "charges": 38,
+    "total": 32733.06,
+    "smallest": 277.43,
+    "kind": "travel"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "FAIRFIELD INN & SUITES",
+    "date": "2023-08-24",
+    "charges": 12,
+    "total": 31563.0,
+    "smallest": 2457.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOLIDAY INN EXPRESS",
+    "date": "2025-06-06",
+    "charges": 23,
+    "total": 31287.74,
+    "smallest": 677.37,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "PAR *HOTEL ARBORETUM",
+    "date": "2025-09-01",
+    "charges": 15,
+    "total": 28035.0,
+    "smallest": 1701.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "BLUEBAY OFFICE INC",
+    "date": "2022-08-17",
+    "charges": 7,
+    "total": 27625.13,
+    "smallest": 1065.72,
+    "kind": "marketplace"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "PAR *HOTEL ARBORETUM",
+    "date": "2025-10-01",
+    "charges": 10,
+    "total": 26460.0,
+    "smallest": 2646.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "vendor": "NRPA HOUSNG 800 906 42",
+    "date": "2023-09-13",
+    "charges": 25,
+    "total": 26429.68,
+    "smallest": 1046.72,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "PAR *HOTEL ARBORETUM",
+    "date": "2025-08-25",
+    "charges": 19,
+    "total": 26152.0,
+    "smallest": 378.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOMEWOOD SUITES WASHIN",
+    "date": "2023-04-27",
+    "charges": 14,
+    "total": 25402.14,
+    "smallest": 1794.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-02-27",
+    "charges": 10,
+    "total": 24060.0,
+    "smallest": 756.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office on Asian/Pacific Affairs",
+    "vendor": "PAYPAL",
+    "date": "2024-09-24",
+    "charges": 8,
+    "total": 22837.62,
+    "smallest": 150.0,
+    "kind": "marketplace"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-10-18",
+    "charges": 8,
+    "total": 22673.0,
+    "smallest": 1323.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "vendor": "NRPA CONFERENCE",
+    "date": "2022-08-05",
+    "charges": 36,
+    "total": 22140.0,
+    "smallest": 615.0,
+    "kind": "registration"
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "BARON TOURS",
+    "date": "2025-03-11",
+    "charges": 14,
+    "total": 21789.65,
+    "smallest": 932.15,
+    "kind": "travel"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2025-01-25",
+    "charges": 8,
+    "total": 21168.0,
+    "smallest": 2646.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2024-01-16",
+    "charges": 8,
+    "total": 20979.0,
+    "smallest": 2457.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "AMZN MKTP US",
+    "date": "2022-09-21",
+    "charges": 78,
+    "total": 20599.03,
+    "smallest": 5.53,
+    "kind": "marketplace"
+   },
+   {
+    "agency": "District of Columbia Public Schools",
+    "vendor": "AMZN MKTP US",
+    "date": "2023-09-21",
+    "charges": 67,
+    "total": 20547.03,
+    "smallest": 9.21,
+    "kind": "marketplace"
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "vendor": "SOUTHWEST",
+    "date": "2023-09-07",
+    "charges": 82,
+    "total": 20496.2,
+    "smallest": 10.1,
+    "kind": "travel"
+   },
+   {
+    "agency": "Office of the Tenant Advocate",
+    "vendor": "HOTEL ARBORETUM",
+    "date": "2025-02-07",
+    "charges": 8,
+    "total": 20405.0,
+    "smallest": 1323.0,
+    "kind": "lodging"
+   },
+   {
+    "agency": "Department of Parks & Recreation",
+    "vendor": "NRPA HOUSNG 800 906 42",
+    "date": "2023-09-12",
+    "charges": 19,
+    "total": 20149.36,
+    "smallest": 1046.72,
+    "kind": "lodging"
+   }
+  ]
+ }
+}

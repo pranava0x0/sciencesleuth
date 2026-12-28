@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nitrogen lines in the Stingray Nebula’s central star — Science Sleuth</title>
+<meta name="description" content="Two nitrogen lines became about twice as asymmetric between two Hubble visits. The detector control is indeterminate.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="evidence.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case evidence">
+<p class="category">Space</p>
+<h2>Nitrogen lines in the Stingray Nebula’s central star</h2>
+<p class="lead">Two ultraviolet nitrogen lines in V839 Ara were about twice as asymmetric in April 2026 as in August 2015. The detector check was indeterminate. Cause and persistence are unresolved.</p>
+
+<section class="evidence-card spectrum" aria-labelledby="stellar-chart">
+<h3 id="stellar-chart">The blue and red wings grew farther apart</h3>
+<p class="chart-key"><span><i class="key-mark old"></i>2015</span><span><i class="key-mark"></i>2026</span><span>Blue wing at left, red wing at right</span></p>
+<div class="profile-grid">
+<figure><canvas id="nv-1238" width="900" height="300" aria-hidden="true" hidden></canvas><figcaption><strong>1238.821 Å</strong> · Contrast 0.1278 → 0.2745</figcaption></figure>
+<figure><canvas id="nv-1242" width="900" height="300" aria-hidden="true" hidden></canvas><figcaption><strong>1242.804 Å</strong> · Contrast 0.1334 → 0.2625</figcaption></figure>
+</div>
+<p class="chart-note">Contrast is the mean red-wing flux minus the mean blue-wing flux, after dividing by the nearby continuum. The plots show only the measured wings.</p>
+<p class="citations">Hubble spectra in the Mikulski Archive for Space Telescopes (MAST) · <a href="https://archive.stsci.edu/proposal_search.php?mission=hst&id=13708">2015 program 13708</a> · <a href="https://archive.stsci.edu/proposal_search.php?mission=hst&id=18063">2026 program 18063</a></p>
+</section>
+
+<details>
+<summary>Detector control, methods and limits</summary>
+<p>The two visits used different settings on Hubble’s Cosmic Origins Spectrograph (COS). We applied the measured response change of the same white dwarf, WD0308−565, to the earlier normalized stellar spectrum. The two standard-star pairs predict changes of −0.0340 and +0.0126 for the first line and −0.0291 and +0.0142 for the second. The observed changes were +0.1466 and +0.1290. Three settings of the sensitivity check exceeded the preset absolute bound of 0.040 in the opposite direction. The formal result is indeterminate and the two pairs share a calibration pipeline and standard star.</p>
+<p class="citations"><a href="https://archive.stsci.edu/proposal_search.php?mission=hst&id=13967">MAST standard program 13967</a> · <a href="https://archive.stsci.edu/proposal_search.php?mission=hst&id=18204">Program 18204</a> · <a href="https://archive.stsci.edu/proposal_search.php?mission=hst&id=18199">Program 18199</a> · <a href="https://www.stsci.edu/contents/news/cos-stans/july-2026-stan.html">STScI calibration update</a></p>
+<p>We measured the wings from 120 to 420 km/s on either side of each line centre. The predicted weakening failed. Restricting the two visits to the same focal-plane position preserves the increase. Changes in detector response, aperture illumination or recording of line shape remain possible.</p>
+<p class="citations"><a href="data/evidence-updates.json">Binned profiles, product IDs and control results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/evidence_updates.py">Reproduce the displayed calculations</a></p>
+</details>
+<details>
+<summary>Earlier observations and failed checks</summary>
+<p>We chose V839 Ara because <a href="https://arxiv.org/abs/1609.07113">Reindl et al. (2017)</a> already reported asymmetric nitrogen lines and evidence for a slowing wind. The archive search yielded two usable visits for this comparison. <a href="https://archive.stsci.edu/iue/">Older International Ultraviolet Explorer spectra</a> missed the signal-to-noise threshold, and the <a href="https://archive.stsci.edu/proposal_search.php?mission=hst&id=7653">1999 Hubble setting</a> missed the lines. A separate helium-wing check across 1999 and 2026 failed its preset test. Other ultraviolet features in the two usable visits are consistent with cooling. Wind geometry, ionization and density can also affect line shape. A new stellar phenomenon or change in mass loss remains unestablished.</p>
+</details>
+<p class="related"><a href="stellar.html">Related investigation: comparing historical observations of V630 Cassiopeiae</a></p>
+</main>
+<footer><a href="./">Science Sleuth</a><span>27 December 2026</span></footer>
+<script src="navigation.js?v=3"></script>
+<script src="stingray-profile.js"></script>
+</body>
+</html>
