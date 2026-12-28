@@ -1,0 +1,278 @@
+{
+  "accessed": "2026-12-27",
+  "method": "Manual visual checks. Only locators, readings and SHA-256 of the exact served image bytes. No photographs included. i is the XML facsimile number or Folger reader index.",
+  "bodleian": "Digital facsimile of the First Folio of Shakespeare’s plays, Bodleian Arch. G c.7. Photo © Bodleian Libraries, University of Oxford. IIIF manifest specifies CC BY-NC 4.0.",
+  "manifest": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/390fd0e8-9eae-475d-9564-ed916ab9035c.json",
+  "manifest_sha256": "1862a6daa06dac23540197ffda1fe890e814d4f9fc658474772e0c026cf8b03d",
+  "folger": "Folger Shakespeare Library STC 22273 Fo.1 no.68, cropped bookreader images, consulted only.",
+  "reader": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/bookreader-68/",
+  "checks": {
+    "754foot": {
+      "i": 754,
+      "label": "fol. mm6v",
+      "area": "foot",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/37e37eed-bf9e-4400-b90d-b77609995dc4/2700,5500,2700,1650/700,/0/default.jpg",
+      "bytes": 88682,
+      "sha256": "16a940261c8784c2510d7d00ad738958151bfcd24edb44852926f2aa06457ef2",
+      "read": "Macb."
+    },
+    "755head": {
+      "i": 755,
+      "label": "fol. nn1r",
+      "area": "head",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/ae12bd83-6807-4661-97b9-81a3a537bff3/0,0,3100,1660/790,/0/default.jpg",
+      "bytes": 106576,
+      "sha256": "9b1eb6f5268d95460d4f72c21ba12a45fe52d19f34f546b6a618fa8b6f52f398",
+      "read": "Macb. Saw you"
+    },
+    "752head": {
+      "i": 752,
+      "label": "fol. mm5v",
+      "area": "head",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/552b1a49-4d41-4950-9571-4b808ded5cef/0,0,3100,1660/790,/0/default.jpg",
+      "bytes": 114318,
+      "sha256": "ce887a3d0396db31bc2c4cb0ca568dba2c08646229e8d1c84af1dfb81d24ec93",
+      "read": "Macb. The Table"
+    },
+    "751foot": {
+      "i": 751,
+      "label": "fol. mm5r",
+      "area": "foot",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/ba53e6ac-431f-4d9b-a47f-ad999e85d990/2700,5500,2700,1650/700,/0/default.jpg",
+      "bytes": 117908,
+      "sha256": "67cd3e5d69575b7b8af9df549936a3af6d7f6d2c91a454c9b274ab79fd7e664d",
+      "read": "Mcab."
+    },
+    "22foot": {
+      "i": 22,
+      "label": "fol. ²A1v",
+      "area": "foot",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/49d2f51e-df8c-4f0d-8f3e-bd6b9982a15b/2700,5500,2700,1650/700,/0/default.jpg",
+      "bytes": 100910,
+      "sha256": "b049890cf041a3156c2e83d90ff549d1c4beb2c8c31b613bfd3f9ece5c4abed3",
+      "read": "Good"
+    },
+    "23head": {
+      "i": 23,
+      "label": "fol. ²A2r",
+      "area": "head",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/aabe327f-13d4-4e8e-baaf-21d5a8acdd48/0,0,3100,1660/790,/0/default.jpg",
+      "bytes": 118005,
+      "sha256": "f6dbe0b74d3dc546e1fe1f8a1dd9ec035d36a4ac0d94153ba8f8f62c0060711f",
+      "read": "Good wombes"
+    },
+    "779foot": {
+      "i": 779,
+      "label": "fol. pp1r",
+      "area": "foot",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/c9a0eda0-8f2a-4722-8416-ae0787df5fa3/2700,5500,2700,1650/700,/0/default.jpg",
+      "bytes": 103384,
+      "sha256": "eaa73bb82504a5cb1e986943a9fba4387fe1ac5c71e05df45b915b07efff98f4",
+      "read": "Which"
+    },
+    "780head": {
+      "i": 780,
+      "label": "fol. pp1v",
+      "area": "head",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/2d8f6aad-3f31-4cb8-b2a3-d2385d021a63/0,0,3100,1660/790,/0/default.jpg",
+      "bytes": 114121,
+      "sha256": "c1afea2f3cfef4411e74f72636a3ba245dccd57a9df815b54195b3d36bde4bb0",
+      "read": "Which now"
+    },
+    "24head": {
+      "i": 24,
+      "label": "fol. ²A2v",
+      "area": "head",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/c5d6f507-3509-4120-a180-c4650a323b90/0,0,3100,1660/790,/0/default.jpg",
+      "bytes": 119663,
+      "sha256": "ad02d76377b709000aed141be896234e06f17a25a1ca6b120dfc9693cf2c0f16",
+      "read": "(Which I"
+    },
+    "766top": {
+      "i": 766,
+      "label": "fol. nn6v",
+      "area": "top",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/3d2f991f-0275-472b-b5ff-1049945d51ce/0,0,5412,1650/1100,/0/default.jpg",
+      "bytes": 121061,
+      "sha256": "d58676baf1523fc64271db384ac6a617baf8312056dce5a81e39bddbc2af999d",
+      "read": "156"
+    },
+    "767top": {
+      "i": 767,
+      "label": "fol. oo1r",
+      "area": "top",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/bba3fa28-ea6e-4446-95cd-7874efa2cd76/0,0,5412,1650/1100,/0/default.jpg",
+      "bytes": 117000,
+      "sha256": "eaffc9271aa7ba386d498f082cafdc74079598d51354573050956c2203c3a9c0",
+      "read": "257"
+    },
+    "766foot": {
+      "i": 766,
+      "label": "fol. nn6v",
+      "area": "foot",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/3d2f991f-0275-472b-b5ff-1049945d51ce/2700,5500,2700,1650/700,/0/default.jpg",
+      "bytes": 83938,
+      "sha256": "1c410673eba6ea43075d44945a82b671f0bf4cdc06ad48476e68ebf546d2fc06",
+      "read": "What"
+    },
+    "26head": {
+      "i": 26,
+      "label": "fol. ²A3v",
+      "area": "head",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/a5270f60-3417-4c0d-b2ac-f6c04c5aaa2a/0,0,3100,1660/790,/0/default.jpg",
+      "bytes": 121816,
+      "sha256": "71fb984351bf746d884c11cbbd7cc7544297c7f253fad5aa5d622c4004cbb93a",
+      "read": "6"
+    },
+    "25num": {
+      "i": 25,
+      "label": "fol. ²A3r",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/f31e0cee-b52a-4f02-b071-80f646bfa619/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 77639,
+      "sha256": "1aa513195b7a84b824859023c94a15abfdf68d9cda22c4e9abd34767f2590c8e",
+      "read": "5"
+    },
+    "26num": {
+      "i": 26,
+      "label": "fol. ²A3v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/a5270f60-3417-4c0d-b2ac-f6c04c5aaa2a/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 82571,
+      "sha256": "cb78f8d3e689baa722516fa85879275967908220388d8902d11b36e24c316d44",
+      "read": "6"
+    },
+    "27num": {
+      "i": 27,
+      "label": "fol. ²A4r",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/192b3535-eaa1-441d-ad8f-32e7339513cd/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 74620,
+      "sha256": "1f14274932a80eaa9be14c4e0990c44878ce0607f74160ba8dcbf1a9a7283c02",
+      "read": "7"
+    },
+    "180num": {
+      "i": 180,
+      "label": "fol. O2v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/e46eb3c3-eeb6-45d7-a4ca-07d317e80130/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 82506,
+      "sha256": "8092c8e1595df54703b1e7ea3b18d27e64ee5df1c249536a304d3f706e22d74c",
+      "read": "160"
+    },
+    "181num": {
+      "i": 181,
+      "label": "fol. O3r",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/d4a0a72a-9faf-4193-8f00-a7744abbf0fe/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 83466,
+      "sha256": "4f562cb6c143f3e2ab35f6d7ae1b406e143624756e88cc37179fba55c1422497",
+      "read": "163"
+    },
+    "182num": {
+      "i": 182,
+      "label": "fol. O3v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/adb058fa-b926-4ad3-ad5d-d5016f555c60/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 81563,
+      "sha256": "dd4cc11293ef74314aa7772b900129c8f830d6b89c4d9f1367d7f22074576ee1",
+      "read": "162"
+    },
+    "788num": {
+      "i": 788,
+      "label": "fol. pp5v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/e67f3883-4bd6-40a7-b1c3-942c1791694d/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 71058,
+      "sha256": "6336996ae2d1ec24bf9254da87c6a22a31e598aba6c860462cb76acc81b85de4",
+      "read": "278"
+    },
+    "789num": {
+      "i": 789,
+      "label": "fol. pp6r",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/27f808fc-5669-40fd-a7e3-d84c49b2a5e4/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 69957,
+      "sha256": "89d15c5d34fff00628caaf6b58392c3dda772fa29d7d19f4b8a06f6a7074989d",
+      "read": "259"
+    },
+    "790num": {
+      "i": 790,
+      "label": "fol. pp6v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/e639f962-de86-4c1e-bbcb-443ff4240adb/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 75582,
+      "sha256": "5206d645bd67d5a4e72732e3d58216c4dbc16e191294374a7ba87c25f5c98181",
+      "read": "280"
+    },
+    "791num": {
+      "i": 791,
+      "label": "fol. qq1r",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/192c01dd-ce9d-4052-aa68-3d77437e6603/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 71661,
+      "sha256": "9d012ccc1a4370cd4eef748d1b9a90bde80ce71149e8f4c00250552c2a6f63e4",
+      "read": "281"
+    },
+    "792num": {
+      "i": 792,
+      "label": "fol. qq1v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/c54ef553-f27c-465c-9ba2-d2796e817d85/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 73556,
+      "sha256": "0755d626611e64a4c68706359cc3087ab6c30d7fac929d80aeca3200b62602ab",
+      "read": "280"
+    },
+    "751close": {
+      "i": 751,
+      "label": "fol. mm5r",
+      "area": "close",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/ba53e6ac-431f-4d9b-a47f-ad999e85d990/3960,6170,510,330/510,/0/default.jpg",
+      "bytes": 60257,
+      "sha256": "750936e9d4b7101d10ea8199fafe374517338488334801d21ca73415faeb6de9",
+      "read": "Mcab."
+    },
+    "23foot": {
+      "i": 23,
+      "label": "fol. ²A2r",
+      "area": "foot",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/aabe327f-13d4-4e8e-baaf-21d5a8acdd48/2700,5500,2700,1650/700,/0/default.jpg",
+      "bytes": 115033,
+      "sha256": "33baa5633edeb0ade2c314889e183c7bbb6854c1e19667a2acbfc991f1f3886d",
+      "read": "Lower edge missing at right"
+    },
+    "28num": {
+      "i": 28,
+      "label": "fol. ²A4v",
+      "area": "num",
+      "link": "https://iiif.bodleian.ox.ac.uk/iiif/image/a5aab526-64d9-41f2-9e3c-173151f60ad5/0,445,5412,645/1350,/0/default.jpg",
+      "bytes": 72377,
+      "sha256": "18845ce4067108e59ff3c58a67eadee57d0c50780415de27a07347f6bcf9d60b",
+      "read": "8"
+    },
+    "23folger": {
+      "i": 23,
+      "label": "Folger 68 reader 23",
+      "area": "folger",
+      "link": "https://bookreader.folger.edu/STC22273Fo1No68/files/large/23.jpg",
+      "bytes": 2087387,
+      "sha256": "26b622da2afeb1192e26ba3bdacd3fa1b1ec79f42a7fdfbeabaf13cbaa4acfd0",
+      "read": "3 / Which"
+    },
+    "751folger": {
+      "i": 751,
+      "label": "Folger 68 reader 751",
+      "area": "folger",
+      "link": "https://bookreader.folger.edu/STC22273Fo1No68/files/large/751.jpg",
+      "bytes": 2132472,
+      "sha256": "df0a479c0f99742bff5e04c31ef07e9335dd8fc24914ab97b5e82acf584808c0",
+      "read": "141 / Mcab.",
+      "alternate": {
+        "bytes": 1997062,
+        "sha256": "4242da63af9db861a94c2b3e8be032a124a065beebcbe3e62d16f1832d8c3dd1",
+        "read": "141 / Mcab.",
+        "note": "Different response bytes at the same reader URL. Both versions inspected at 2078 by 3525 pixels. No claim of identical pixel data or of the reason for the change."
+      }
+    }
+  }
+}

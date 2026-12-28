@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can rain in another town date an Oxford weather ledger? — Science Sleuth</title>
+<meta name="description" content="A simulation with Met Office records dated five of seven Oxford years correctly. With only January to June, it accepted a wrong date for a year in the comparison and a false match for a true year absent from the reference pool.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="rain-ledger.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case rain" id="main">
+<p class="category">Environment · Historical weather</p>
+<h2>Can rain in another town date an Oxford weather ledger?</h2>
+<p>We hid the years on Oxford rainfall records from the scorer and compared their wet and dry months with 20 years at Ross-on-Wye. With a full year we dated <strong>5 of 7</strong> correctly and withheld two. With only January to June we dated <strong>2 of 7</strong> correctly and made a wrong call. We simulated the missing dates with <a href="#sources">Met Office records</a>. There was no lost manuscript.</p>
+<figure class="ledger">
+<fieldset hidden><legend>How much of Oxford’s 1940 page survives?</legend>
+<label><input type="radio" name="months" value="6" checked> Jan–Jun</label>
+<label><input type="radio" name="months" value="12"> Jan–Dec</label>
+</fieldset>
+<p class="key">Each column ranks its own months from driest (1) to wettest (longest bar). Ross is short for Ross-on-Wye.</p>
+<div class="papers">
+<!-- diagram:start -->
+<div class="sheet" data-length="6">
+<div class="call"><p class="reading">6 months · Wrong date</p>
+<p class="pick">Picked 1937</p>
+<p>Ross 1937 scored <strong>0.886</strong>. The runner-up, 1934, scored 0.657.</p>
+<p>The true year ranked <strong>6 of 20</strong> with a score of 0.429.</p></div>
+<table><caption>Rainfall ranks over 6 months</caption><thead><tr><th scope="col">Month</th><th scope="col">Oxford<br>1940</th><th scope="col">Ross<br>1937</th><th scope="col">Ross<br>1940</th></tr></thead>
+<tbody><tr><th scope="row">Jan</th><td><span style="--length:100.00%">6</span></td><td><span style="--length:83.33%">5</span></td><td><span style="--length:83.33%">5</span></td></tr>
+<tr><th scope="row">Feb</th><td><span style="--length:66.67%">4</span></td><td><span style="--length:66.67%">4</span></td><td><span style="--length:66.67%">4</span></td></tr>
+<tr><th scope="row">Mar</th><td><span style="--length:83.33%">5</span></td><td><span style="--length:100.00%">6</span></td><td><span style="--length:33.33%">2</span></td></tr>
+<tr><th scope="row">Apr</th><td><span style="--length:50.00%">3</span></td><td><span style="--length:33.33%">2</span></td><td><span style="--length:100.00%">6</span></td></tr>
+<tr><th scope="row">May</th><td><span style="--length:33.33%">2</span></td><td><span style="--length:50.00%">3</span></td><td><span style="--length:50.00%">3</span></td></tr>
+<tr><th scope="row">Jun</th><td><span style="--length:16.67%">1</span></td><td><span style="--length:16.67%">1</span></td><td><span style="--length:16.67%">1</span></td></tr></tbody></table></div>
+<div class="sheet" data-length="12">
+<div class="call"><p class="reading">12 months · Correct date</p>
+<p class="pick">Picked 1940</p>
+<p>Ross 1940 scored <strong>0.846</strong>. The runner-up, 1937, scored 0.587.</p>
+<p>The true year ranked <strong>1 of 20</strong> with a score of 0.846.</p></div>
+<table><caption>Rainfall ranks over 12 months</caption><thead><tr><th scope="col">Month</th><th scope="col">Oxford<br>1940</th><th scope="col">Ross<br>1937</th><th scope="col">Ross<br>1940</th></tr></thead>
+<tbody><tr><th scope="row">Jan</th><td><span style="--length:91.67%">11</span></td><td><span style="--length:91.67%">11</span></td><td><span style="--length:66.67%">8</span></td></tr>
+<tr><th scope="row">Feb</th><td><span style="--length:58.33%">7</span></td><td><span style="--length:83.33%">10</span></td><td><span style="--length:58.33%">7</span></td></tr>
+<tr><th scope="row">Mar</th><td><span style="--length:75.00%">9</span></td><td><span style="--length:100.00%">12</span></td><td><span style="--length:41.67%">5</span></td></tr>
+<tr><th scope="row">Apr</th><td><span style="--length:50.00%">6</span></td><td><span style="--length:33.33%">4</span></td><td><span style="--length:83.33%">10</span></td></tr>
+<tr><th scope="row">May</th><td><span style="--length:41.67%">5</span></td><td><span style="--length:58.33%">7</span></td><td><span style="--length:50.00%">6</span></td></tr>
+<tr><th scope="row">Jun</th><td><span style="--length:16.67%">2</span></td><td><span style="--length:16.67%">2</span></td><td><span style="--length:16.67%">2</span></td></tr>
+<tr><th scope="row">Jul</th><td><span style="--length:66.67%">8</span></td><td><span style="--length:66.67%">8</span></td><td><span style="--length:75.00%">9</span></td></tr>
+<tr><th scope="row">Aug</th><td><span style="--length:8.33%">1</span></td><td><span style="--length:8.33%">1</span></td><td><span style="--length:8.33%">1</span></td></tr>
+<tr><th scope="row">Sep</th><td><span style="--length:25.00%">3</span></td><td><span style="--length:50.00%">6</span></td><td><span style="--length:25.00%">3</span></td></tr>
+<tr><th scope="row">Oct</th><td><span style="--length:83.33%">10</span></td><td><span style="--length:75.00%">9</span></td><td><span style="--length:91.67%">11</span></td></tr>
+<tr><th scope="row">Nov</th><td><span style="--length:100.00%">12</span></td><td><span style="--length:25.00%">3</span></td><td><span style="--length:100.00%">12</span></td></tr>
+<tr><th scope="row">Dec</th><td><span style="--length:33.33%">4</span></td><td><span style="--length:41.67%">5</span></td><td><span style="--length:33.33%">4</span></td></tr></tbody></table></div>
+<!-- diagram:end -->
+</div>
+<p class="sr-only" aria-live="polite" aria-atomic="true" id="announcement"></p>
+<figcaption>Illustration from Met Office rainfall records. Ranks change when the second half of a year comes into view. We chose 1940 after scoring because the accepted date changes.</figcaption>
+</figure>
+<p class="credit">Met Office · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Contains public sector information licensed under the Open Government Licence v3.0</a></p>
+
+<h3>Why does 1940 look like 1937?</h3>
+<p>January and March were the two wettest months of the first half in both Oxford in 1940 and Ross in 1937. June was driest in both. The ranks of all six months differed by at most one place. The score was high enough to accept 1937, while the real year came sixth.</p>
+<p>The rest of the page changes the comparison. November was the wettest month in both 1940 records. In Ross in 1937, November was the third driest. Across all twelve months the 1940 records agree much more closely.</p>
+
+<h3>What if the right year is missing?</h3>
+<p>We also tried seven earlier Oxford years that Ross could never supply from our chosen range. The full-year rule rejected all seven. With only six months it assigned <strong>1935 to a strip from 1931</strong>. Both this mistake and the wrong date for 1940 cleared the score and lead required for acceptance.</p>
+<table class="counts">
+<caption>Same 20 possible dates in each search</caption>
+<thead><tr><th scope="col">Result</th><th scope="col">Jan–Dec</th><th scope="col">Jan–Jun</th></tr></thead>
+<tbody>
+<tr><th scope="row">True year alone in first place</th><td>7/7</td><td>3/7</td></tr>
+<tr><th scope="row">Correct date accepted</th><td>5/7</td><td>2/7</td></tr>
+<tr><th scope="row">Wrong date accepted</th><td>0/7</td><td>1/7</td></tr>
+<tr><th scope="row">Date withheld</th><td>2/7</td><td>4/7</td></tr>
+<tr><th scope="row">False dates on absent years</th><td>0/7</td><td>1/7</td></tr>
+<tr><th scope="row">Correct by rainfall total alone</th><td>1/7</td><td>2/7</td></tr>
+</tbody></table>
+<p>For comparison we tried picking the year with the closest total rainfall over the same months. It got only 1944 right over a full year. With six months it tied the pattern method on correct dates. The totals method also gave dates to all seven absent years over twelve months and six of seven over six months. A tie prevented the other choice.</p>
+<p><strong>The full year met our local test rule. Six months failed.</strong> The seven target years came from the same pair of stations. They cannot establish how often this would work elsewhere, with an unknown starting month or on a damaged original.</p>
+
+<details><summary>Both methods for all 28 strips, with scores and decisions</summary>
+<p>Rank shows where the true year placed. Absent means it was outside 1932–51. A tie shares the best rank and the later year appears first for display. Total shows the nearest sum over the months available. We rounded scores only for display.</p>
+<div class="books">
+<!-- results:start -->
+<table class="choices"><caption>12 months · All Oxford strips</caption>
+<thead><tr><th scope="col">Oxford<br>year</th><th scope="col">Top two<br>by score</th><th scope="col">Decision<br>and total</th></tr></thead><tbody>
+<tr><th scope="row">1939<small>Rank 1</small></th>
+<td>1939 · 0.881<br>1940 · 0.608</td>
+<td><strong>1939 · right</strong><small>Total · 1937</small></td></tr>
+<tr><th scope="row">1940<small>Rank 1</small></th>
+<td>1940 · 0.846<br>1937 · 0.587</td>
+<td><strong>1940 · right</strong><small>Total · 1945</small></td></tr>
+<tr><th scope="row">1941<small>Rank 1</small></th>
+<td>1941 · 0.790<br>1939 · 0.420</td>
+<td><strong>1941 · right</strong><small>Total · 1943</small></td></tr>
+<tr><th scope="row">1942<small>Rank 1</small></th>
+<td>1942 · 0.762<br>1948 · 0.671</td>
+<td><strong>Withheld</strong><small>Total · 1945</small></td></tr>
+<tr><th scope="row">1943<small>Rank 1</small></th>
+<td>1943 · 0.706<br>1948 · 0.685</td>
+<td><strong>Withheld</strong><small>Total · 1944</small></td></tr>
+<tr><th scope="row">1944<small>Rank 1</small></th>
+<td>1944 · 0.874<br>1938 · 0.566</td>
+<td><strong>1944 · right</strong><small>Total · 1944</small></td></tr>
+<tr><th scope="row">1945<small>Rank 1</small></th>
+<td>1945 · 0.881<br>1948 · 0.378</td>
+<td><strong>1945 · right</strong><small>Total · 1938</small></td></tr>
+<tr><th scope="row">1925<small>Absent</small></th>
+<td>1950 · 0.469<br>1945 · 0.322</td>
+<td><strong>Withheld</strong><small>Total · 1945</small></td></tr>
+<tr><th scope="row">1926<small>Absent</small></th>
+<td>1940 · 0.636<br>1939 · 0.587</td>
+<td><strong>Withheld</strong><small>Total · 1939</small></td></tr>
+<tr><th scope="row">1927<small>Absent</small></th>
+<td>1950 · 0.406<br>1946 · 0.287</td>
+<td><strong>Withheld</strong><small>Total · 1951</small></td></tr>
+<tr><th scope="row">1928<small>Absent</small></th>
+<td>1939 · 0.699<br>1938 · 0.524</td>
+<td><strong>Withheld</strong><small>Total · 1938</small></td></tr>
+<tr><th scope="row">1929<small>Absent</small></th>
+<td>1938 · 0.727<br>1939 · 0.657</td>
+<td><strong>Withheld</strong><small>Total · 1938</small></td></tr>
+<tr><th scope="row">1930<small>Absent</small></th>
+<td>1944 · 0.531<br>1938 · 0.503</td>
+<td><strong>Withheld</strong><small>Total · 1939</small></td></tr>
+<tr><th scope="row">1931<small>Absent</small></th>
+<td>1950 · 0.587<br>1946 · 0.490</td>
+<td><strong>Withheld</strong><small>Total · 1939</small></td></tr>
+</tbody></table>
+<table class="choices"><caption>6 months · All Oxford strips</caption>
+<thead><tr><th scope="col">Oxford<br>year</th><th scope="col">Top two<br>by score</th><th scope="col">Decision<br>and total</th></tr></thead><tbody>
+<tr><th scope="row">1939<small>Rank 1</small></th>
+<td>1939 · 0.829<br>1944 · 0.771</td>
+<td><strong>Withheld</strong><small>Total · 1933</small></td></tr>
+<tr><th scope="row">1940<small>Rank 6</small></th>
+<td>1937 · 0.886<br>1934 · 0.657</td>
+<td><strong>1937 · wrong</strong><small>Total · 1935</small></td></tr>
+<tr><th scope="row">1941<small>Rank 3</small></th>
+<td>1937 · 0.829<br>1933 · 0.829</td>
+<td><strong>Withheld</strong><small>Total · 1950</small></td></tr>
+<tr><th scope="row">1942<small>Rank 1</small></th>
+<td>1942 · 0.829<br>1932 · 0.829</td>
+<td><strong>Withheld</strong><small>Total · 1942</small></td></tr>
+<tr><th scope="row">1943<small>Rank 5</small></th>
+<td>1938 · 0.943<br>1948 · 0.886</td>
+<td><strong>Withheld</strong><small>Total · 1942</small></td></tr>
+<tr><th scope="row">1944<small>Rank 1</small></th>
+<td>1944 · 0.886<br>1939 · 0.771</td>
+<td><strong>1944 · right</strong><small>Total · 1944</small></td></tr>
+<tr><th scope="row">1945<small>Rank 1</small></th>
+<td>1945 · 0.943<br>1938 · 0.771</td>
+<td><strong>1945 · right</strong><small>Total · 1942</small></td></tr>
+<tr><th scope="row">1925<small>Absent</small></th>
+<td>1950 · 0.771<br>1949 · 0.714</td>
+<td><strong>Withheld</strong><small>Total · 1942</small></td></tr>
+<tr><th scope="row">1926<small>Absent</small></th>
+<td>1948 · 0.943<br>1946 · 0.886</td>
+<td><strong>Withheld</strong><small>Total · 1932</small></td></tr>
+<tr><th scope="row">1927<small>Absent</small></th>
+<td>1941 · 0.771<br>1933 · 0.714</td>
+<td><strong>Withheld</strong><small>Total · 1948</small></td></tr>
+<tr><th scope="row">1928<small>Absent</small></th>
+<td>1936 · 0.943<br>1941 · 0.886</td>
+<td><strong>Withheld</strong><small>Total · 1942</small></td></tr>
+<tr><th scope="row">1929<small>Absent</small></th>
+<td>1948 · 0.771<br>1946 · 0.714</td>
+<td><strong>Withheld</strong><small>Total · 1938</small></td></tr>
+<tr><th scope="row">1930<small>Absent</small></th>
+<td>1948 · 0.886<br>1934 · 0.829</td>
+<td><strong>Withheld</strong><small>Total · 1945</small></td></tr>
+<tr><th scope="row">1931<small>Absent</small></th>
+<td>1935 · 0.886<br>1945 · 0.657</td>
+<td><strong>1935 · wrong</strong><small>Total · tie</small></td></tr>
+</tbody></table>
+<!-- results:end -->
+</div>
+</details>
+<details><summary>Methods and the rule for accepting a date</summary>
+<p>Oxford and Ross-on-Wye lie at similar latitudes. We chose two stations with overlapping records, then used the first 20 calendar years after the directory’s listed start year for Ross. We took 1939–45 in Oxford to span the Second World War and 1925–31 as the seven years immediately before the comparison range.</p>
+<p>We kept the January start and month order. Each strip stood alone. The scorer could reuse a Ross year and saw no Oxford year, neighboring strip or other weather variable. It ranked rainfall within each strip and compared corresponding ranks using Spearman correlation. Scores run from −1 for reverse order to 1 for identical order. Tied months share the average rank.</p>
+<p>The leading score had to reach 0.75 and beat second place by at least 0.10. Tied leaders get no date. For 1942 the full-year lead was only 0.091. For 1943 even the leading score was too low. The total comparison picked the smallest absolute difference, withholding tied choices.</p>
+<p>The full-year rule required at least five correct dates, no accepted errors on either set, and more correct dates than the annual total comparison. We reapplied the thresholds to January–June without changing eligibility. The protocol has a local checksum and time record. No independent registration establishes its timing. The people preparing the data could see the labels.</p>
+</details>
+<details id="sources"><summary>Sources, extraction limits and replay files</summary>
+<p>We used the monthly rain column in the Met Office <a href="https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data">historic station directory</a> and its <a href="https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/oxforddata.txt">Oxford</a> and <a href="https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/rossonwyedata.txt">Ross-on-Wye</a> station text. The extract came from rows displayed in a web viewer. We have no original station file snapshots.</p>
+<p>An independent reading of the displayed rows agreed on all 408 selected monthly numbers. All were numeric and unstarred. We filled no gaps. A published monthly total can still lack up to two days of observations. Agreement checks the transcription only. It cannot independently verify the gauges or the station processing.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/rain-ledger.json">Derived results and example ranks</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/rain-ledger.md">Protocol and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/rain_ledger.py">Offline analysis code</a> · <a href="https://www.metoffice.gov.uk/policies/tandc">Met Office terms</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const control = document.querySelector('.ledger fieldset');
+  const sheets = document.querySelectorAll('.sheet');
+  const live = document.querySelector('#announcement');
+  function show() {
+    const months = control.querySelector('input:checked').value;
+    for (const sheet of sheets) {
+      sheet.hidden = sheet.dataset.length !== months;
+      if (!sheet.hidden) live.textContent = sheet.querySelector('.call').innerText;
+    }
+  }
+  control.hidden = false;
+  control.addEventListener('change', show);
+  show();
+})();
+</script>
+</body></html>

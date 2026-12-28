@@ -1,0 +1,7 @@
+# Does the apparent extra distance survive an unusually large wave?
+
+Local extension, 27 December 2026. The first receipt (SHA-256 1e6e93d4cfcbb7003d2e7ef22cdef6eb4ad67aece4e51106b5193f22017b279e) is known. Three qualifying windows gave miles 95.858, 94.942 and 95.902. January 2019 lacked anchor coverage. Keep that verdict unavailable. No spring series inspected. This is an additional prediction of timing at a known station, not an independent estimate of its position after calibration.
+
+Use April 10 through May 7 inclusive UTC in 2023 and 2024, 28 days each. This places the Bureau of Reclamation's April 24–27, 2023 High-Flow Experiment inside the anchor window. The following year is a same-calendar comparison. Use the same series, preprocessing, common anchors per pair, ±72 h scan, block diagnostics and quality gates. Peak confidence requirements and segment closure still apply. These windows cannot repair the original gate.
+
+Predict that a fixed fraction 95.5/225 (three earlier inferred miles averaged and rounded to the nearest half mile) times AC lag will predict AB lag within one hour and strictly better than the uniform-speed fraction 87/225 in BOTH windows. Do not retune. Include a constant 18.25 h prediction (median eligible AB) as a separate benchmark. Give the uncorrected inferred mile either way. Fail if any required timing, peak or closure check fails. Ineligible coverage or constant series means no verdict. Report the removed-block diagnostic where the high release falls. No causality claim from one selected release.

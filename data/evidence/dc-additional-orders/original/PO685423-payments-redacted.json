@@ -1,0 +1,21 @@
+{
+  "source_url": "https://vendorportal.dc.gov/api/payment/searchPublicPayments",
+  "request": {
+    "PONumber": "PO685423"
+  },
+  "retrieved_utc": "2026-12-22T15:34:04.085381+00:00",
+  "source_sha256": "d8fcdafcce7a64791e2b401e7460d001c422507e362b0543345e74a4f3fa2c6c",
+  "rows": [
+    {
+      "AgencyName": "OSSE",
+      "PONumber": "PO685423",
+      "InvoiceNumber": null,
+      "InvoiceDate": null,
+      "VoucherAmount": "$99,090.00",
+      "PaymentDate": "6/17/2023",
+      "VoucherNumber": "VOM27272",
+      "ContractNumber": "C16679-V4"
+    }
+  ],
+  "preservation": "Account and payment-instrument fields omitted before saving; hash identifies original response."
+}

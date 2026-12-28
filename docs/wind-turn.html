@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a cyclone’s wind pattern tell you which way it traveled? — Science Sleuth</title>
+<meta name="description" content="Wind shape identified the westbound snapshot in 46 of 52 Atlantic cyclones. Picking the earlier snapshot got 45. Only 27 showed the expected switch in sides.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="wind-turn.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case turn">
+<p class="category">Environment · Tropical cyclones</p>
+<h2>Can a cyclone’s wind pattern tell you which way it traveled?</h2>
+<p>We selected two snapshots apiece for 52 Atlantic cyclones, one traveling west and one east. The shape of the winds picked out the westbound snapshot in <strong>46 of 52 storms.</strong> There’s a catch. Simply picking the earlier snapshot got <strong>45 of 52</strong> right.</p>
+
+<figure id="game" hidden>
+<div class="toolbar">
+<label>Ocean<select id="basin"><option>Atlantic</option><option>Pacific</option></select></label>
+<label>Storm record<select id="storm"></select></label>
+<button id="next" type="button">Next storm →</button>
+</div>
+<p class="prompt">Which snapshot was westbound?</p>
+<p class="hint">Look for winds reaching farther north relative to the south. Both plots use the same scale.</p>
+<div class="twins">
+<div><div id="shape-a"></div><button type="button" class="pick">Choose A</button></div>
+<div><div id="shape-b"></div><button type="button" class="pick">Choose B</button></div>
+</div>
+<div role="status" aria-atomic="true" id="outcome"></div>
+<figcaption>Each quarter shows the farthest reported reach of winds of at least 34 knots. Read the lengths in nautical miles. The shaded area exaggerates differences in length and does not map the area swept by the wind. North is up.</figcaption>
+</figure>
+
+<h3 data-short-title="Wind reach">Why look north?</h3>
+<p>In the Northern Hemisphere, a cyclone’s winds turn counterclockwise. The storm’s forward motion can add to wind speed on its right. When the storm heads west, that side faces north. On an eastbound course it faces south.</p>
+<p><a href="https://doi.org/10.1175/MWR-D-20-0196.1">Satellite researchers</a> have measured stronger winds on the right. We asked a different question. Does the <em>reach</em> of tropical storm winds switch sides within the same cyclone?</p>
+<div class="tallies" aria-label="Atlantic results out of 52">
+<div><b>46</b><span>Wind pattern ranked the pair correctly</span><meter min="0" max="52" value="46" aria-label="Correct wind rankings">46 of 52</meter></div>
+<div><b>45</b><span>Earlier snapshot was westbound</span><meter min="0" max="52" value="45" aria-label="Correct time rankings">45 of 52</meter></div>
+<div><b>27</b><span>Longer reach switched sides as expected</span><meter min="0" max="52" value="27" aria-label="Expected switches">27 of 52</meter></div>
+</div>
+<p>The distinction matters. In 15 Atlantic pairs, the northern side reached farther <em>both times</em>. A smaller northern advantage on the eastbound trip could still earn a correct answer.</p>
+
+<h3 data-short-title="Timing">Could time between observations explain it?</h3>
+<p>When the westbound snapshot came first, the wind rule got 42 of 45 right. When it came second, the rule got just 4 of 7. With so few storms in the reverse order, separating motion from changes over time is hard.</p>
+<p>After seeing those scores, we found 19 Atlantic comparisons with other storms traveling west at both observations, matched on elapsed time, wind speed and latitude. Allowing a 10° latitude difference at each observation, the turning storm showed a larger shift toward the south in 16 of 19 comparisons. <strong>Only five matches were within 5° both times, and just two favored the turning storm.</strong> All 14 looser matches favored it. We cannot isolate the effect of the turn.</p>
+<p>In the northeast and north-central Pacific, wind shape got 11 of 14 pairs right, earlier time got 13, and only five showed the expected switch. We needed 20 pairs to draw a conclusion there.</p>
+
+<details><summary>Methods, controls and limits</summary>
+<p>We used the National Hurricane Center’s 2004–2025 records because it began recording wind reach systematically in 2004. We compared tropical storms and hurricanes with maximum sustained winds of at least 40 knots. Positions six hours before and after each observation gave the direction. East or west travel had to cover at least 60 nautical miles in those 12 hours and equal or exceed north or south travel.</p>
+<p>We required at least 24 hours between snapshots and at most 15 knots’ difference in maximum wind. We chose the closest wind match, then the shortest gap, then the earliest pair. Each storm contributed at most once. Of 388 Atlantic and 438 Pacific storm records, 52 and 14 qualified. The two snapshots can be days apart and may span several turns.</p>
+<p>We added the two northern distances, subtracted the two southern ones and divided by the sum of all four. This balance runs from −1 to +1. The larger balance predicts westbound. A tie counts as a miss. A switch requires a positive balance westbound and a negative one eastbound.</p>
+<p>The Atlantic cleared the planned thresholds of 20 storms, 75% correct, a median balance difference of at least 0.20 and a lead of 10 percentage points over a sideways comparison. The median difference was 0.242. Comparing east with west reach instead got at most 25 of 52 right. The Pacific median was 0.121. The earlier-time shortcut was a separate check, outside the pass rule. The two rules disagreed on seven Atlantic pairs. Wind shape won four of those seven.</p>
+<p>In a separate planned control, the change in balance was larger between opposite directions than between two same-direction snapshots of the same storm in 32 of 46 Atlantic and 9 of 10 Pacific comparisons. Some comparisons share a snapshot. Observations can reflect wind shear, land, latitude and how analysts estimated the wind field. Wind and track entries come from the same archive. This is a retrospective comparison and cannot forecast a storm’s path.</p>
+</details>
+<details><summary>Sources and replay files</summary>
+<p>Our calculations use the U.S. National Hurricane Center’s <a href="https://www.nhc.noaa.gov/data/">Atlantic and Pacific hurricane databases</a>. See the <a href="https://www.nhc.noaa.gov/data/hurdat/hurdat2-format-atl-1851-2021.pdf">Atlantic field guide</a> and <a href="https://www.nhc.noaa.gov/data/hurdat/hurdat2-format-nencpac-1949-2021.pdf">Pacific field guide</a>. The diagrams are Science Sleuth illustrations of historical estimates. They are not official weather products.</p>
+<p>Tamizi and colleagues, <a href="https://repository.library.noaa.gov/view/noaa/54824">satellite measurements of cyclone wind fields</a> (2020), provide earlier observational evidence for the wind-speed pattern. That study measured wind speed. Our comparison uses distances.</p>
+<p><a href="data/wind-turn.json">All selected observations and comparisons</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/wind-turn-plan.md">Local protocol</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/wind-turn-clock.md">Follow-up design</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/wind-turn.md">Results and exclusions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/wind_turn.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script><script src="wind-turn.js"></script>
+</body></html>

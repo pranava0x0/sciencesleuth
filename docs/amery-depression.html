@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A 2024 depression on the Amery Ice Shelf — Science Sleuth</title>
+<meta name="description" content="Repeat laser measurements and stereo terrain maps agree on about 20 metres of lowering. The cause and any connection to earlier drainage are unresolved.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="evidence.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case evidence">
+<p class="category">Environment</p>
+<h2>A 2024 depression on the Amery Ice Shelf</h2>
+<p class="lead">Laser and terrain measurements agree on about 20 metres of lowering in eastern Amery. The sampled crossings changed between 30 September and 18 December 2024. The cause is unresolved.</p>
+
+<section class="evidence-card" aria-labelledby="amery-chart">
+<h3 id="amery-chart">Two laser beams crossed the lowered surface</h3>
+<p class="chart-key" aria-hidden="true"><span><i class="key-mark"></i>Laser</span><span><i class="key-mark tick"></i>Terrain at matched points</span></p>
+<div class="trace-row"><strong>Beam gt1l</strong><div class="track" style="--fill:84.24%;--prediction:88.64%" aria-hidden="true"><span></span><i class="prediction"></i></div><span>21.06 m</span></div>
+<div class="trace-row"><strong>Beam gt1r</strong><div class="track" style="--fill:73.60%;--prediction:76.68%" aria-hidden="true"><span></span><i class="prediction"></i></div><span>18.40 m</span></div>
+<p class="scale">Bars start at zero. The terrain comparison gives 22.16 m and 19.17 m of lowering along the same crossings.</p>
+<p class="chart-note">The laser repeat runs from 30 September to 30 December. The earlier December endpoint comes from the terrain map.</p>
+<p class="citations"><a href="https://openaltimetry.earthdatacloud.nasa.gov/data/openapi/v3/api-docs">NASA OpenAltimetry</a> · <a href="https://nsidc.org/data/atl06/versions/7">ICESat-2 land-ice heights</a> · <a href="https://doi.org/10.7910/DVN/X7NDNY">Reference Elevation Model of Antarctica (REMA) strips</a></p>
+</section>
+
+<details>
+<summary>Earlier drainage sites and distances</summary>
+<p><a href="https://doi.org/10.1029/2020GL091095">Warner et al. (2021)</a> place the June 2019 disturbance about <strong>263.21 km</strong> from the 2024 core, measured to their published point. Their <a href="https://doi.org/10.5281/zenodo.4747428">data archive</a> has imagery and altimetry. The paper’s September repeat date differs from the archive date, with no effect on the June event interval.</p>
+<p><a href="https://doi.org/10.1029/2021GL095661">Trusel et al. (2022)</a> document repeated drainage at a site <strong>3.04 km</strong> from the core. The nearest lowered grid cell centre is <strong>1.95 km</strong> from their <a href="https://doi.org/10.5281/zenodo.6374343">released historical lake-level contour</a>. Every cell centre in the measured footprint is outside that contour. A connection to the same drainage system remains possible.</p>
+<p>We registered the visible 2019 D32 event in <a href="https://doi.org/10.5194/egusphere-2026-6627">Vomero et al.’s discussion preprint</a> about <strong>5.24 km</strong> away. The released markers leave the D31 and D33 boundaries unknown. Recurrence at the 2024 site remains unresolved.</p>
+</details>
+<details>
+<summary>Measurements, volume and failed checks</summary>
+<p>We selected this site after spotting a change in satellite imagery. The <a href="https://doi.org/10.7910/DVN/X7NDNY">January and December REMA strips</a> give a mean drop of 19.03 m over 7,506 cells of 10 m by 10 m, selected for lowering greater than 10 m. After correcting the map projection’s area scale, summing depth × ground area gives a threshold-dependent <strong>14.25 million m³ change in surface geometry</strong>. Drained water volume and mass are unknown.</p>
+<p>We matched repeat points on track 0218 from <a href="https://openaltimetry.earthdatacloud.nasa.gov/data/openapi/v3/api-docs">NASA OpenAltimetry</a>, corrected for the January terrain slope and used outer flanks for alignment. The September–December comparisons have 39 and 24 matches. The laser sensor is independent of stereo imaging, while the target mask and alignment use the terrain data. The subsets omit the land-ice product’s quality fields.</p>
+<p>The November track missed the depression, so the original timing test remains unscored. The preset rim-uplift test did not pass and the weak beam left one flank unsampled. <a href="https://its-live.jpl.nasa.gov/">NASA ITS_LIVE</a> annual speeds imply about 5 m of motion during the 79-day bracket, small compared with the observed trough widths. The January <a href="https://www.usgs.gov/landsat-missions/landsat-surface-reflectance">Landsat</a> and <a href="https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-2">Sentinel-2</a> views used in the historical check show no broad exposed water at the site. Ice cover and sparse observations leave earlier ponding unresolved.</p>
+<p class="citations"><a href="data/evidence-updates.json">Measurement aggregates and strip identifiers</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/evidence_updates.py">Reproduce the displayed calculations</a></p>
+</details>
+<p class="related"><a href="maud-rise.html">Related investigation: Antarctic sea-ice snapshots</a></p>
+</main>
+<footer><a href="./">Science Sleuth</a><span>27 December 2026</span></footer>
+<script src="navigation.js?v=3"></script>
+</body>
+</html>
