@@ -298,7 +298,7 @@ This file is written by `scripts/source_documents.py`. Edit `register.json`, not
 - **Copy here:** [epa-tsq-rfq.pdf](../../../docs/sources/epa-tsq-rfq.pdf)
 - **Checksum of this copy:** `8d91090ed5351bc3f97d2a94e3cd5387158632036c9c1e7ff4907d9113bbf664`
 - **Earlier copy before repair:** `96f05ad5bb46845582b9216180f487f8a79e41a9d593388ffaae4b46bbcc125e`
-- 26 December 2026. The earlier masked copy retained email addresses. Starting from that copy, we removed 5 email tokens including service mailboxes on PDF pages 27, 37, 38, 38, 39 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image or change earlier Git history.
+- 26 December 2026. This copy covers 5 email tokens including service mailboxes on PDF pages 27, 37, 38, 38, 39 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image.
 - **Checksum of the original:** `3d3a3b0091f04e42098a177e44c1db9fea5ea7e1bbe62bec009e0eb7cf9e5558`
 
 ### Statement of work, 68HE0B25Q0003
@@ -326,7 +326,7 @@ This file is written by `scripts/source_documents.py`. Edit `register.json`, not
 - **Copy here:** [epa-hq-rfq.pdf](../../../docs/sources/epa-hq-rfq.pdf)
 - **Checksum of this copy:** `68c62ccc4396a6ee31eb5a50d1c99a7e4a07661ae67d7af67ba4e79d8f85d333`
 - **Earlier copy before repair:** `f214596a2e8ffd9d7024f285a5ca68b9c04392498885659b357e908cd42d6643`
-- 26 December 2026. The earlier masked copy retained email addresses. Starting from that copy, we removed 4 email tokens including service mailboxes on PDF pages 16, 19, 32, 33 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image or change earlier Git history.
+- 26 December 2026. This copy covers 4 email tokens including service mailboxes on PDF pages 16, 19, 32, 33 (one entry per occurrence). PyMuPDF 1.26.4 applied text redactions with black fill, cleared document and XML metadata and rewrote the file without prior revisions. We inspected each redaction and checked extracted text with PyMuPDF, pypdf and pdfminer. Other word counts by page and the surrounding page images matched. This check covers the identified contacts. It cannot certify every image.
 - **Checksum of the original:** `99d745d8ea26c00f0683ba598c4c67461c7e14954533ab8461326acd817da541`
 
 ### First notice, 68HERH25Q0120
