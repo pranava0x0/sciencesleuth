@@ -45,8 +45,7 @@ class IndependentCounts(unittest.TestCase):
         import holdout_pages as pages
         for path,text in pages.build():
             self.assertEqual(path.read_text(),text)
-            self.assertIn(path.name,(pages.DOCS/'index.html').read_text())
-            self.assertIn(path.name,(pages.DOCS/'navigation.js').read_text())
+            self.assertIn(path.name,(pages.DOCS/'method-tests.html').read_text())
         pairs = pages.rankings(load('etching-edges')['uneven'])
         self.assertEqual(Counter((ok,kept) for v,a,b,ok,kept in pairs),
                          {(True,True):4,(True,False):27,(False,False):7})
