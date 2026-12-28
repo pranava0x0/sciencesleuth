@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do B016 and B16 track the same Antarctic iceberg? — Science Sleuth</title>
+<meta name="description" content="Two Antarctic tracks stay 416.39 km apart on 49 shared dates. Compare six pairs of archive names and see why a third file does not resolve the difference.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="iceberg-b16.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main class="case ice" id="main">
+<p class="category">Environment · Antarctic icebergs</p>
+<h2>Do B016 and B16 track the same Antarctic iceberg?</h2>
+<p><strong>The names alone can’t settle it.</strong> Two tracks in Brigham Young University’s archive put their targets <strong>416.39 km apart</strong> on every shared date in September and October 2011. Removing a zero would combine two very different positions. Five other pairs with the same naming difference stayed within 14 km.</p>
+
+<figure id="explorer" hidden>
+<div class="switch">
+<strong>Median distance between tracks</strong>
+<div role="group" aria-label="Month in 2011">
+<button type="button" aria-pressed="true">September</button>
+<button type="button" aria-pressed="false">October</button>
+</div>
+</div>
+<p class="hint">Choose a pair to compare its dates and positions.</p>
+<div class="axis" aria-hidden="true"><span>Names</span><div><span>0</span><span>100</span><span>450 km</span></div><span>Median</span></div>
+<div id="pairs" role="group" aria-label="Archive name pairs"></div>
+<div class="reading" aria-live="polite" aria-atomic="true">
+<strong id="count"></strong>
+<p id="summary"></p>
+<div id="calendar" aria-hidden="true"></div>
+<p id="dates"></p>
+</div>
+<figcaption>Each square represents one day, starting at the left. A filled square means the file has a row. The dashed line marks 100 km. The test counts individual days over that distance, even when the median is lower.</figcaption>
+</figure>
+
+<h3 data-short-title="Two fixed points">What stayed the same for 49 dates?</h3>
+<p>The <a href="https://usicecenter.gov/Resources/AntarcticIcebergs">U.S. National Ice Center</a> names large Antarctic icebergs by sector and number. That made it natural to ask whether a leading zero was just formatting. In the <a href="https://www.scp.byu.edu/data/iceberg/oscat/default.html">university’s 2015 listing</a>, six numbers appeared both ways among names with one letter followed only by digits.</p>
+<table><caption>Two positions repeated across both months</caption>
+<thead><tr><th scope="col">Track</th><th scope="col">Latitude</th><th scope="col">Longitude</th><th scope="col">Rows</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://www.scp.byu.edu/data/iceberg/oscat/b016.oscat">B016</a></th><td>65.4419° S</td><td>125.4211° E</td><td>55</td></tr>
+<tr><th scope="row"><a href="https://www.scp.byu.edu/data/iceberg/oscat/b16.oscat">B16</a></th><td>65.3693° S</td><td>116.4176° E</td><td>55</td></tr>
+</tbody></table>
+<p>Each file has 24 September dates, with only 18 in common. After seeing that difference in position, we wrote down a test for October. Both tracks had all 31 dates. The coordinates stayed fixed, even as the recorded radar return changed. That gives us <strong>one repeated separation</strong>. Counting it 49 times would exaggerate the evidence for either location.</p>
+
+<h3 data-short-title="The third file">Does a third file settle the question?</h3>
+<p>A satellite scatterometer measures radar energy reflected back to the sensor. The archive lists both tracks under the Oceansat-2 scatterometer (OSCAT). Inside the files, the <a href="https://www.scp.byu.edu/docs/SIRfilename.html">image names</a> tell a more complicated story.</p>
+<ul>
+<li><strong>B016</strong> cites <code>msfa</code> images, the code for the Advanced Scatterometer (ASCAT).</li>
+<li><strong>B16</strong> cites <code>oush</code> images, an OSCAT code.</li>
+<li><a href="https://www.scp.byu.edu/data/iceberg/ascat/b16.ascat">B16 in the ASCAT directory</a> repeats all 55 B16 rows in these months, including the OSCAT image names and radar values. It adds no independent confirmation.</li>
+</ul>
+<p>All six names with an extra zero cite ASCAT images and have 2012 file modification dates. The six shorter names cite OSCAT images and have 2015 dates. We cannot separate the effects of sensor, archive version and naming. Image codes identify the referenced products. We did not inspect those images.</p>
+
+<h3 data-short-title="What to keep separate">Which records should stay separate?</h3>
+<p>Keep both original names and the source file with every position. Check the underlying image references before counting a second measurement. Averaging these two coordinates could put a point where neither file places a target.</p>
+<p>We found no basis here to choose a true position, infer movement, or say how many icebergs were present. A dated ice bulletin or independently located imagery could help. The test covers legacy files only. It leaves the treatment of these names in the consolidated database open.</p>
+
+<details><summary>Measurements for all six pairs</summary>
+<table id="numbers"><caption>Shared days and largest gap in 2011</caption>
+<thead><tr><th scope="col">Names</th><th scope="col">September</th><th scope="col">October</th></tr></thead>
+<tbody>
+<tr><th scope="row">B016 / B16</th><td>18 days<br>416.39 km</td><td>31 days<br>416.39 km</td></tr>
+<tr><th scope="row">C015 / C15</th><td>19 days<br>9.25 km</td><td>29 days<br>9.90 km</td></tr>
+<tr><th scope="row">C016 / C16</th><td>19 days<br>10.53 km</td><td>31 days<br>9.52 km</td></tr>
+<tr><th scope="row">C024 / C24</th><td>18 days<br>9.37 km</td><td>30 days<br>8.86 km</td></tr>
+<tr><th scope="row">D014 / D14</th><td>19 days<br>5.36 km</td><td>30 days<br>9.80 km</td></tr>
+<tr><th scope="row">D015 / D15</th><td>19 days<br>13.33 km</td><td>30 days<br>13.77 km</td></tr>
+</tbody></table>
+<p>In September, 112 of 180 possible pair-days had both rows. In October, 181 of 186 did. The B pair was the only one to cross the distance threshold in either month. No pair met the exact-match rule.</p>
+</details>
+
+<details><summary>Methods, missing dates and controls</summary>
+<p>September followed the August 2011 start given in the <a href="https://www.scp.byu.edu/data/iceberg/database1_last.html">archive description</a>. We reproduced an earlier screen of 28 eligible names. We then checked the next full month using a <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/iceberg-b16-plan.md">local plan</a> written before retrieving the tracks for this replay. The earlier report disclosed a row on October 1. There was no independent timestamp or blind sample.</p>
+<p>For each pairing we used only shared dates, with no gap filling. We counted days over 100 km apart and, separately, days with identical coordinate fields, image name and radar return. Each flag required at least seven days. To call B unique in October we required seven shared dates in every pair and only B to trigger the distance flag.</p>
+<p>We also paired every longer name with the five other shorter names. In these 30 deliberate mismatches all shared dates exceeded 100 km. September had 560 shared dates out of 900 possible pair-days, with a minimum of 408.06 km. October had 905 of 930, with a minimum of 407.82 km. Reusing the tracks makes the comparisons dependent. This control shows what happens with different names. It cannot identify an iceberg.</p>
+</details>
+
+<details><summary>Sources, rights and replay limits</summary>
+<p>Track data © Brigham Young University, <a href="https://www.scp.byu.edu/data/iceberg/database1.html">Scatterometer Climate Record Pathfinder</a>. Its overview lists OSCAT coverage from 2012 while its narrative gives August 2011. We used the actual dated rows. The project describes interpolation for some gaps. We cannot tell whether it explains these fixed points.</p>
+<p>Science Sleuth drew the chart from derived counts and distances. The files and satellite images remain with their providers. The offline check verifies the saved calculations for consistency. The live replay compares the original files against their recorded hashes.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/iceberg-b16.md">Research notes and instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/iceberg-b16.json">Source hashes and comparisons</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/iceberg_b16.py">Replay code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 26 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script>
+(() => {
+  const series = {"September":[{"names":["B016","B16"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,26,27,29,30],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]],"points":[1,1],"km":[416.391177,416.391177,416.391177],"n":18},{"names":["C015","C15"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,26,27,28,29,30],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]],"points":[1,23],"km":[0.898269,5.518039,9.24513],"n":19},{"names":["C016","C16"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,26,27,28,29,30],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]],"points":[24,24],"km":[0.526601,5.164017,10.526768],"n":19},{"names":["C024","C24"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,26,27,29,30],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]],"points":[1,14],"km":[3.073564,5.139669,9.372068],"n":18},{"names":["D014","D14"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,26,27,28,29,30],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]],"points":[1,23],"km":[0.606216,3.698089,5.360573],"n":19},{"names":["D015","D15"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,26,27,28,29,30],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]],"points":[1,24],"km":[3.846645,7.607749,13.327233],"n":19}],"October":[{"names":["B016","B16"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]],"points":[1,1],"km":[416.391177,416.391177,416.391177],"n":31},{"names":["C015","C15"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,13,15,16,17,18,19,21,22,23,24,25,26,27,28,29,30,31],[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]],"points":[1,29],"km":[0.898269,5.166617,9.896486],"n":29},{"names":["C016","C16"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]],"points":[31,31],"km":[0.555246,2.96624,9.520675],"n":31},{"names":["C024","C24"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,24,25,26,27,28,29,30,31],[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]],"points":[1,6],"km":[2.018499,4.327444,8.863829],"n":30},{"names":["D014","D14"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,21,22,23,24,25,26,27,28,29,30,31],[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]],"points":[1,29],"km":[2.994215,5.231736,9.79709],"n":30},{"names":["D015","D15"],"days":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,21,22,23,24,25,26,27,28,29,30,31],[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]],"points":[1,31],"km":[3.881125,8.924628,13.774903],"n":30}]};
+  const get = id => document.getElementById(id);
+  const months = [...document.querySelectorAll('.switch button')];
+  let month = 'September', index = 0;
+  const buttons = series.September.map((row, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.innerHTML = '<span></span><span class="bar" aria-hidden="true"><i></i></span><span></span>';
+    button.firstChild.textContent = row.names.join(' / ');
+    button.addEventListener('click', () => { index = i; draw(); });
+    get('pairs').append(button);
+    return button;
+  });
+  function ranges(days) {
+    const spans = [];
+    for (const day of days) {
+      const last = spans[spans.length-1];
+      if (last && day === last[1]+1) last[1] = day;
+      else spans.push([day,day]);
+    }
+    return spans.map(([a,b]) => a===b ? a : a+'–'+b).join(', ');
+  }
+  function draw() {
+    const rows = series[month], row = rows[index], n = month==='September' ? 30 : 31;
+    months.forEach(b => b.setAttribute('aria-pressed', b.textContent===month));
+    buttons.forEach((b,i) => {
+      const value = rows[i].km[1];
+      b.setAttribute('aria-pressed', i===index);
+      b.querySelector('i').style.width = (value/450*100)+'%';
+      b.lastChild.textContent = value.toFixed(2)+' km';
+    });
+    get('count').textContent = month+' 2011 · '+row.n+' of '+n+' days in common';
+    const gap = row.km[0]===row.km[2] ? row.km[0].toFixed(2)+' km every shared day' :
+      row.km[0].toFixed(2)+' to '+row.km[2].toFixed(2)+' km apart';
+    get('summary').textContent = row.names.map((name,i) => name+' has '+row.points[i]+' distinct position'+(row.points[i]===1?'':'s')).join('. ')+'. '+gap+'.';
+    const calendar = get('calendar');
+    calendar.replaceChildren();
+    row.names.forEach((name,i) => {
+      const line = document.createElement('div');
+      const label = document.createElement('span');
+      label.textContent = name;
+      line.append(label);
+      for (let day=1;day<=n;day++) {
+        const cell = document.createElement('i');
+        if (row.days[i].includes(day)) cell.className='present';
+        line.append(cell);
+      }
+      calendar.append(line);
+    });
+    const shared = row.days[0].filter(day=>row.days[1].includes(day));
+    get('dates').textContent = 'Shared dates in '+month+' are '+ranges(shared)+'.';
+  }
+  months.forEach(b => b.addEventListener('click', () => { month = b.textContent; draw(); }));
+  draw();
+  get('explorer').hidden=false;
+})();
+</script>
+</body></html>

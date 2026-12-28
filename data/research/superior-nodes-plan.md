@@ -1,0 +1,11 @@
+# Does the lunar component strengthen in the predicted years?
+
+Science Sleuth, December 27, 2026. Local follow-up plan, no independent timestamp. The 2018 and 2023 results are known. Their western-minus-eastern M2 amplitudes were about 35 and 34 mm. They motivated this check. Neither is a test year here.
+
+Before retrieving any of the four new years, use Duluth and Point Iroquois only. Same NOAA verified hourly heights, UTC, IGLD metric, same complete paired days and quality gates. Accept a year for this analysis only with at least 300 paired days and at least 18 per month. If a year fails, show coverage and any usable estimates as descriptive only. Do not replace it or drop the threshold.
+
+Test two high-to-low pairs, 1997 versus 2006 and 2015 versus 2025. These years bracket extrema of the lunar nodal factor (https://pure.bangor.ac.uk/ws/portalfiles/portal/89839948/JGR2026-LNC.pdf Table 1 and discussion). For the main semidiurnal lunar component, predict larger amplitude in 1997 and 2015. Use nominal factors 1.038 and 0.963 (Parker, Tidal Analysis and Prediction), roughly 7.8% higher versus lower. Annual fits and local response need not follow the exact theoretical ratio.
+
+For each year separately fit the same two-coefficient centered M2 regression to the west-minus-east difference. Use the coefficient vector length, no imposed 2018 phase. Compare to a separately fitted 12-hour solar clock with the same sampling. Score the directional test only if all four years qualify. Require both high-minus-low amplitude differences positive, both still positive for all 12 same-calendar-month deletions (refit each affected year), and the mean of the two differences positive and larger than the absolute mean signed difference at the solar frequency in mm. Separately report whether each high/low ratio is closer to 1.038/0.963 than to 1. Also compare each pair using only matching month/day positions available on both sides, requiring at least 250 such days per pair, as a diagnostic.
+
+This sparse comparison cannot identify a cycle, isolate lunar forcing, or rule out wind, ice, interannual variation, provisioning or gauge changes. The paired years are neither random nor independent. Do not report a detection of an 18.6-year cycle or a significance level.

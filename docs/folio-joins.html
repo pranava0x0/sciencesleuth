@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a missing page join Hamlet to The Tempest? — Science Sleuth</title>
+<meta name="description" content="We tested the printed clues at the foot of Shakespeare’s First Folio pages. Hiding a page created two false matches, one across plays.">
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="folio-joins.css">
+</head><body>
+<a class="skip" href="#main">Skip to investigation</a>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
+<main id="main" class="case folio">
+<p class="category">Documents · Shakespeare’s First Folio</p>
+<h2>Can a missing page join <i>Hamlet</i> to <i>The Tempest</i>?</h2>
+<p><strong>Yes, if you trust a single word.</strong> Printers put a preview of the next page at the foot of a page. In our test of six plays from 1623, these “catchwords” recovered 56 of 134 joins without a wrong match. When we hid each true successor in turn, two convincing wrong answers appeared. One crossed from <i>Hamlet</i> into <i>The Tempest</i>.</p>
+
+<section id="desk" hidden>
+<h3 data-short-title="Try the match">Take a page out of the search</h3>
+<p>Choose a case, then hide the correct page. The rule needs one matching opening and no other catchword that could claim it. We show page identities here so you can check the result.</p>
+<div class="switches" role="group" aria-label="Case"><button type="button" data-case="779" aria-pressed="true">Hamlet</button><button type="button" data-case="754" aria-pressed="false">Macbeth</button></div>
+<div class="press">
+<div class="foot"><span id="origin"></span><span>At the foot of the page</span><b id="word"></b></div>
+<div class="openings">
+<div id="a"><span class="title"></span><p></p><small></small></div>
+<div id="b"><span class="title"></span><p></p><small></small></div>
+</div>
+</div>
+<label class="toggle"><input type="checkbox" id="hide"><span>Hide the true next page</span></label>
+<label class="toggle"><input type="checkbox" id="extra"><span id="variation"></span></label>
+<div class="answer-box" role="status" aria-atomic="true"><strong id="verdict"></strong><p id="reason"></p></div>
+<p class="note">Typeset excerpts from the Bodleian transcription. The second switch changes one competing clue for comparison. We kept the original text in the scored test.</p>
+</section>
+
+<h3 data-short-title="Two false joins">Why did the wrong page look unique?</h3>
+<p><strong>A torn corner in <i>The Tempest</i>.</strong> The foot of <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/c9a0eda0-8f2a-4722-8416-ae0787df5fa3/2700,5500,2700,1650/700,/0/default.jpg">Hamlet 269</a> says “Which”. Both <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/2d8f6aad-3f31-4cb8-b2a3-d2385d021a63/0,0,3100,1660/790,/0/default.jpg">Hamlet 270</a> and <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/c5d6f507-3509-4120-a180-c4650a323b90/0,0,3100,1660/790,/0/default.jpg">The Tempest 4</a> begin with that word once punctuation is ignored. Hide 270 and only the wrong opening remains. Why didn’t the preceding page of <i>The Tempest</i> claim it?</p>
+<p>Look at the <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/aabe327f-13d4-4e8e-baaf-21d5a8acdd48/2700,5500,2700,1650/700,/0/default.jpg">damaged foot of page 3</a>. The Bodleian editors note a catchword in other copies. We checked <a href="https://bookreader.folger.edu/STC22273Fo1No68/files/large/23.jpg">the same page in Folger copy 68</a> and could read “Which”. Giving that clue to the competing page in a separate calculation blocks the false join. We cannot read the missing corner of the Bodleian copy.</p>
+<p><strong>Two letters in <i>Macbeth</i>.</strong> The catchword <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/37e37eed-bf9e-4400-b90d-b77609995dc4/2700,5500,2700,1650/700,/0/default.jpg">“Macb.” on page 144</a> fits both <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/ae12bd83-6807-4661-97b9-81a3a537bff3/0,0,3100,1660/790,/0/default.jpg">145</a> and <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/552b1a49-4d41-4950-9571-4b808ded5cef/0,0,3100,1660/790,/0/default.jpg">142</a>. Hide 145 and the rule points backward. The catchword that might have claimed 142 reads <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/ba53e6ac-431f-4d9b-a47f-ad999e85d990/3960,6170,510,330/510,/0/default.jpg">“Mcab.” in the Bodleian copy</a> and <a href="https://bookreader.folger.edu/STC22273Fo1No68/files/large/751.jpg">“Mcab.” in the Folger copy</a>. The <a href="https://firstfolio.bodleian.ox.ac.uk/download/xml/F-mac.xml">Bodleian editors already give “Macb.” as a correction</a>. Trying their correction in our comparison blocks this error too. That result explains the matching rule’s behavior. It cannot tell us how the letters came to be printed in that order.</p>
+
+<h3 data-short-title="Test results">How often did the clues work?</h3>
+<p>We mixed the openings from all six plays and withheld page numbers, titles of the source files and reading order from the matching rule. We scored each answer against the Bodleian edition’s sequence. These were simulated gaps in page images. Nobody removed a leaf from either book.</p>
+<table><caption>Results when each side must have exactly one match</caption>
+<thead><tr><th scope="col">Test</th><th scope="col">Trials</th><th scope="col">Right</th><th scope="col">Wrong</th><th scope="col">No join</th></tr></thead>
+<tbody>
+<tr><th scope="row">All pages available</th><td>134</td><td>56</td><td>0</td><td>78</td></tr>
+<tr><th scope="row">True page hidden each time</th><td>134</td><td>0</td><td>2</td><td>132</td></tr>
+<tr><th scope="row">Every fifth hidden, target present</th><td>83</td><td>31</td><td>0</td><td>52</td></tr>
+<tr><th scope="row">Every fifth hidden, target absent</th><td>26</td><td>0</td><td>1</td><td>25</td></tr>
+</tbody></table>
+<p><strong>The method failed our test.</strong> We required at least half of the available joins in each collection and no wrong joins. Knowing the play raised recovery to 90 of 134 with all pages present, but still left two errors when we hid the true next page. A lone match is a reason to check the scans.</p>
+
+<h3 data-short-title="Page numbers">Did the page numbers really jump?</h3>
+<p>In a separate check, we looked at every break in the transcribed number sequence. Six of the eight breaks were visible in print. In <i>Hamlet</i>, <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/3d2f991f-0275-472b-b5ff-1049945d51ce/0,0,5412,1650/1100,/0/default.jpg">156</a> really does lead to <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/bba3fa28-ea6e-4446-95cd-7874efa2cd76/0,0,5412,1650/1100,/0/default.jpg">257</a>. <a href="https://shea.mit.edu/ramparts/commentaryguides/what_is_a_folio/pagenumbers/pagenumbers.htm">MIT’s Hamlet guide</a> already documents the jump. The catchword <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/3d2f991f-0275-472b-b5ff-1049945d51ce/2700,5500,2700,1650/700,/0/default.jpg">“What”</a> fits the next page, but five openings in our pool start that way.</p>
+<p>The other two breaks came from one label in the <a href="https://firstfolio.bodleian.ox.ac.uk/download/xml/F-tem.xml">downloadable transcription of <i>The Tempest</i></a>. It gives 5, 8, 7 where the scans show <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/f31e0cee-b52a-4f02-b071-80f646bfa619/0,445,5412,645/1350,/0/default.jpg">5</a>, <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/a5270f60-3417-4c0d-b2ac-f6c04c5aaa2a/0,445,5412,645/1350,/0/default.jpg">6</a>, <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/192b3535-eaa1-441d-ad8f-32e7339513cd/0,445,5412,645/1350,/0/default.jpg">7</a>. The next scan shows <a href="https://iiif.bodleian.ox.ac.uk/iiif/image/a5aab526-64d9-41f2-9e3c-173151f60ad5/0,445,5412,645/1350,/0/default.jpg">8</a>. We preserved the label and used image order for grading.</p>
+
+<details><summary>Methods, comparisons and missing pages</summary>
+<p>We examined <i>The Comedy of Errors</i> to learn the transcription format, then set it aside. We wrote our <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/folio-joins-plan.md">local plan</a> before reading the six test files. It has no independent timestamp. The plays span comedy, history and tragedy. All come from one copy.</p>
+<p>The files give 140 image positions, including an empty opening record for the back of the catalogue before <i>The Tempest</i>. We counted 134 within-play transitions, including missing clues. Removing that catalogue record leaves 56 of 133 correct and the same two false joins in the single-page deletions.</p>
+<p>We ignored punctuation and case but kept spelling, printed speaker labels and stage directions. The whole catchword had to match the opening word for word. We excluded the sender itself. If any other sender could claim the same opening, we declined the join. In each deletion we removed the hidden page’s own clue as well as its opening.</p>
+<p>Without the competing-clue check, 59 joins were right with all pages present but 12 wrong when the true page was missing. Using only the first word with the competing-clue check gave 55 right and three wrong across the respective tests.</p>
+<p>Hiding every fifth image within each play removed 26 images, including 25 that had a successor. That left 109 trials. The only false join repeated the backward <i>Macbeth</i> match. Trying both clues together stopped both false matches in the single-page test, but still recovered only 56 intact joins. In the every-fifth test, correct joins fell from 31 to 30. The two clue substitutions and the numbering check came after scoring. They do not change the test result.</p>
+</details>
+<details><summary>Sources and replay</summary>
+<p>Text adapted from <a href="https://firstfolio.bodleian.ox.ac.uk/">The Bodleian First Folio, digital facsimile of the First Folio of Shakespeare’s plays, Bodleian Arch. G c.7</a>, under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. We selected and typeset short excerpts, normalized spacing and calculated matches from the <a href="https://firstfolio.bodleian.ox.ac.uk/downloads.html">six digital transcriptions</a>.</p>
+<p>Photographs linked for inspection only. © Bodleian Libraries, University of Oxford. The <a href="https://iiif.bodleian.ox.ac.uk/iiif/manifest/390fd0e8-9eae-475d-9564-ed916ab9035c.json">image catalogue</a> lists CC BY-NC 4.0. The <a href="https://www.folger.edu/explore/shakespeare-in-print/first-folio/bookreader-68/">Folger Shakespeare Library reader</a> identifies its copy as STC 22273 Fo.1 no.68 and cautions that its display images are cropped.</p>
+<p><a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/folio-joins.md">Report and replay instructions</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/folio-joins.json">Page clues</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/research/folio-joins-scans.json">Scan readings and hashes</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/folio_joins.py">Code</a></p>
+</details>
+</main>
+<footer><a href="./">Science Sleuth</a><span>Site analysis · 27 December 2026</span></footer>
+<script src="navigation.js?v=1"></script>
+<script type="application/json" id="joins">{"754":{"clue":"Macb.","competitor":751,"rival":"Mcab.","right":755,"wrong":752,"openings":{"752":"Macb. The Table's full. Lenox. Heere","755":"Macb. Saw you the Weyard Sisters?"}},"779":{"clue":"Which","competitor":23,"rival":"","right":780,"wrong":24,"openings":{"24":"(Which I dispers'd) they all haue","780":"Which now goes too free‑footed. Both."}}}</script>
+<script src="folio-joins.js"></script>
+</body></html>
