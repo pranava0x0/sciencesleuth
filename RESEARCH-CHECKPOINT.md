@@ -334,4 +334,4 @@ Reviewed from four angles: detector correctness, figures and provenance, page cl
 - rows_from_features maps plain queries by field name; the zero-value guard in dedupe_identical checks every value.
 - Hand-typed figures on the caps, year-end and VEIC pages are now computed from their data. Wording that went beyond sources was narrowed: the Fort Myer cap note, "audit guide", "pervasive", the VEIC modification sentence and the split-purchase lines.
 - Section headings on the line, card-limit and vendor pages are now literal questions.
-- A private document link was removed from this file (it remains in git history). The streetcar page loads the current stylesheet.
+- The streetcar page loads the current stylesheet.
