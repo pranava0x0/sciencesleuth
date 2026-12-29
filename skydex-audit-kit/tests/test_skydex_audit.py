@@ -18,6 +18,9 @@ class Flags(unittest.TestCase):
         self.assertEqual(names({"claim": "A new planet"}), ["no_known_check"])
         self.assertEqual(names({"claim": "A new planet", "known_check": "SIMBAD could not be reached"}), ["lookup_failed"])
         self.assertEqual(names({"claim": "A new planet", "known_check": "SIMBAD, VSX: no match"}), [])
+        for failed in ("SIMBAD: HTTP 503", "TNS not reachable", "SIMBAD offline", "not queried: VSX"):
+            self.assertEqual(names({"claim": "A new planet", "known_check": failed}), ["lookup_failed"], failed)
+        self.assertEqual(names({"claim": "Not a new planet"}), [])
         self.assertEqual(names({"claim": "Recovery of a known eclipse"}), [])
 
 
@@ -36,6 +39,14 @@ class Blind(unittest.TestCase):
         for w in ("Ann", "annl", "star-7", "zenodo", "ORCID"):
             self.assertNotIn(w.lower(), t.lower())
         self.assertIn("TESS", t)
+
+    def test_hides_surnames_initials_single_and_accented_names(self):
+        for finder, text in (("Ann Lee (@annl)", "submitted by A. Lee"), ("Hendrik (@Gin)", "Hendrik directed the search"),
+                             ("\u00c1lvaro Menj\u00f3n (@am)", "\u00c1lvaro Menj\u00f3n directed the search")):
+            t = s.blind_text({"discoverer": finder, "claim": "c"}, text)
+            for w in ("Lee", "Hendrik", "\u00c1lvaro", "Menj\u00f3n"):
+                self.assertNotIn(w, t)
+        self.assertIn("found with Claude in Gaia", s.blind_text({"discoverer": "Ann Lee with Claude", "claim": "c"}, "found with Claude in Gaia"))
 
     def test_says_when_text_is_cut(self):
         self.assertIn("cut here", s.blind_text({"claim": "c"}, "x" * 99, limit=50))
@@ -63,6 +74,9 @@ class WholeRun(unittest.TestCase):
             self.assertNotIn("e00", key.values())
             self.assertIn("run the readers first", self.cli("draw", "--out", o).stderr)
             self.assertIn("not found", self.cli("draw", "--out", d / "typo").stderr)
+            for bad in ([{"entry": "N001", "p_fail": "35"}], [{"entry": "N001", "p_fail": 3}] * 2):
+                (o / "read1/scores_set01.json").write_text(json.dumps(bad))
+                self.assertRegex(self.cli("draw", "--out", o).stderr, "not a number|already scored")
             for rd in ("read1", "read2"):
                 self.assertEqual(sum(p.read_text().count("ENTRY N") for p in (o / rd).glob("set*.md")), 44)
                 (o / rd / "scores_set01.json").write_text(json.dumps([{"entry": n, "p_fail": int(n[1:])} for n in key]))
@@ -77,6 +91,14 @@ class WholeRun(unittest.TestCase):
             self.assertNotEqual(self.cli("tally", "--out", o).returncode, 0)  # unknown verdict
             (o / "verdicts.json").write_text(json.dumps(v))
             self.assertIn("10 of 10 against 0 of 10", self.cli("tally", "--out", o).stdout)
+            (o / "verdicts.json").write_text(json.dumps({a: v[a] if g[e] == "riskiest" else "undecided" for a, e in ids.items()}))
+            r = self.cli("tally", "--out", o).stdout
+            self.assertIn("10 of 10 against 0 of 0", r)
+            self.assertIn("no comparison", r)
+            (o / "groups_SEALED.json").write_text(json.dumps({e: "random" if x == "riskiest" else "riskiest" for e, x in g.items()}))
+            r = self.cli("tally", "--out", o)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("groups_SEALED.json is missing or has changed", r.stderr)
 
 
 if __name__ == "__main__":
