@@ -31,31 +31,95 @@ CACHE = ROOT / 'data' / 'raw' / 'skydex'
 INDEX = CACHE / 'index.json.gz'
 TARBALL = 'https://codeload.github.com/macrogrants/skydex/tar.gz/refs/heads/main'
 SITE = 'https://skydex.org/'
+FORMAT = 2  # raise when record() changes, so an old local copy is not searched by mistake
+
+
+def scalar(text):
+    """Read one YAML scalar: quoted or plain, without a trailing comment."""
+    text = text.strip()
+    if text[:1] == "'":
+        match = re.match(r"'((?:[^']|'')*)'", text)
+        return match.group(1).replace("''", "'") if match else text.strip("'")
+    if text[:1] == '"':
+        match = re.match(r'"((?:[^"\\]|\\.)*)"', text)
+        return re.sub(r'\\(["\\/])', r'\1', match.group(1)) if match else text.strip('"')
+    return re.split(r'\s#', text, maxsplit=1)[0].strip()
+
+
+def split_inline(text):
+    """Split the inside of an inline [list] or {map} at commas outside quotes and brackets."""
+    parts, depth, quote, start = [], 0, '', 0
+    for i, char in enumerate(text):
+        if quote:
+            quote = '' if char == quote else quote
+        elif char in '"\'' and not text[start:i].split(':')[-1].strip():
+            quote = char
+        elif char in '[{':
+            depth += 1
+        elif char in ']}':
+            depth -= 1
+        elif char == ',' and not depth:
+            parts.append(text[start:i])
+            start = i + 1
+    return [part.strip() for part in parts + [text[start:]] if part.strip()]
+
+
+def value_of(first, lines):
+    """Read a value from the text after its colon and the lines below it: a string, a list, or a dict of strings."""
+    first = first.strip()
+    if re.fullmatch(r'[>|][+\-0-9]*(?:\s+#.*)?', first):
+        return ' '.join(line.strip() for line in lines if line.strip())
+    if first and not first.startswith('#'):
+        joined = ' '.join([first] + [line.strip() for line in lines if line.strip()])
+        if joined[0] == '[' and ']' in joined:
+            return [scalar(part) for part in split_inline(joined[1:joined.rindex(']')])]
+        if joined[0] == '{' and '}' in joined:
+            pairs = (part.partition(':') for part in split_inline(joined[1:joined.rindex('}')]))
+            return {scalar(name): scalar(value) for name, _, value in pairs}
+        return scalar(joined)
+    lines = [line for line in lines if line.strip() and not line.lstrip().startswith('#')]
+    if not lines:
+        return ''
+    indent = len(lines[0]) - len(lines[0].lstrip())
+    groups = []  # each item or sub-key at this indent, with the deeper lines that belong to it
+    for line in lines:
+        if len(line) - len(line.lstrip()) <= indent or not groups:
+            groups.append([line.strip()])
+        else:
+            groups[-1].append(line)
+    if groups[0][0] == '-' or groups[0][0].startswith('- '):
+        items = (value_of(group[0][1:], group[1:]) for group in groups if group[0].startswith('-'))
+        return [item if isinstance(item, str) else ' '.join(item) for item in items]
+    found = {}
+    for group in groups:
+        match = re.match(r'([^\s:][^:]*):(?:\s+(.*))?$', group[0])
+        if match:
+            value = value_of(match.group(2) or '', group[1:])
+            found[scalar(match.group(1))] = value if isinstance(value, str) else ' '.join(value)
+        elif group[0]:
+            return scalar(' '.join(line.strip() for part in groups for line in part))  # text that starts on the next line
+    return found
 
 
 def front_matter(text):
-    """Return (fields, body). Only top-level scalars and simple lists are read; that is all the search needs."""
-    if not text.startswith('---'):
+    """Return (fields, body). Reads the plain YAML the ledger uses, one level deep; sub-keys become 'key.sub'."""
+    match = re.match(r'---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)', text, re.S)
+    if not match:
         return {}, text
-    end = text.find('\n---', 3)
-    if end < 0:
-        return {}, text
-    head, body = text[3:end], text[end + 4:]
-    fields, key = {}, None
-    for line in head.splitlines():
-        top = re.match(r'^([A-Za-z_]+):\s*(.*)$', line)
+    blocks, fields = [], {}
+    for line in match.group(1).splitlines():
+        top = re.match(r'([A-Za-z_][\w\-]*):(?:\s+(.*))?$', line)
         if top:
-            key, value = top.group(1), top.group(2).strip().strip('"\'')
-            fields[key] = value if value else []
-            continue
-        item = re.match(r'^\s+-\s+(.*)$', line)
-        if item and key and isinstance(fields.get(key), list):
-            fields[key].append(item.group(1).strip().strip('"\''))
-            continue
-        sub = re.match(r'^\s+([A-Za-z_]+):\s*(.*)$', line)
-        if sub and key:
-            fields[f'{key}.{sub.group(1)}'] = sub.group(2).strip().strip('"\'')
-    return fields, body
+            blocks.append((top.group(1), top.group(2) or '', []))
+        elif blocks:
+            blocks[-1][2].append(line)
+    for key, first, lines in blocks:
+        value = value_of(first, lines)
+        if isinstance(value, dict):
+            fields.update({f'{key}.{sub}': item for sub, item in value.items()})
+        else:
+            fields[key] = value
+    return fields, text[match.end():]
 
 
 def number(value):
@@ -112,8 +176,11 @@ def sync(_args):
                 rows.append(record(name, text))
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
     with gzip.open(INDEX, 'wt', encoding='utf-8') as handle:
-        json.dump({'synced': stamp, 'source': TARBALL, 'entries': rows}, handle)
+        json.dump({'format': FORMAT, 'synced': stamp, 'source': TARBALL, 'entries': rows}, handle)
     main_count = sum(1 for row in rows if not row['followup_of'])
+    unread = [row['path'] for row in rows if row['ra'] is None and re.search(r'ra_deg:\s*[\d.]', row['text'][:20000])]
+    if unread:
+        print(f'WARNING: cone cannot see the position in {len(unread)} texts, such as {unread[0]}', file=sys.stderr)
     print(f'{len(rows)} texts saved ({main_count} entries, {len(rows) - main_count} follow-ups), synced {stamp}')
     return 0
 
@@ -123,6 +190,8 @@ def load():
         sys.exit('No local copy yet. Run: python3 scripts/skydex_check.py sync')
     with gzip.open(INDEX, 'rt', encoding='utf-8') as handle:
         data = json.load(handle)
+    if data.get('format') != FORMAT:
+        sys.exit('The local copy was made by an older version of this script. Run: python3 scripts/skydex_check.py sync')
     age = datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.strptime(
         data['synced'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=datetime.timezone.utc)
     if age > datetime.timedelta(hours=12):
@@ -135,28 +204,38 @@ def finder(phrase):
     return re.compile(r'(?<![a-z0-9])' + re.escape(phrase.lower()) + r'(?![a-z0-9])')
 
 
+GREEK = dict(zip('αβγδεζηθικλμνξοπρστυφχψω\u03c2\u00b5', (
+    'alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon '
+    'phi chi psi omega sigma mu').split()))
+SPELLING = str.maketrans({**GREEK, **dict.fromkeys('\u2010\u2011\u2012\u2013\u2212', '-'), '\u2019': "'"})
+
+
+def plain(text):
+    """Lower case, one kind of dash and Greek letters spelled out, so that 'α Cen' and 'alpha Cen' agree."""
+    return text.lower().translate(SPELLING)
+
+
 def name_finder(name):
-    """Match an object name whatever its spacing or hyphens, but only as a whole identifier:
-    'NGC 12' matches 'NGC12' and 'NGC-12', not 'NGC 1234'. A plus or minus between two numbers
-    is a coordinate sign and must match: 'J1234+5678' never matches 'J1234-5678'."""
-    parts = re.findall(r'[a-z]+|[0-9]+|[+\-\u2212]', name.lower().strip())
-    pattern, previous, sign = '', '', ''
-    for part in parts:
-        if part in '+-\u2212':
-            sign = '+' if part == '+' else '-'
-            continue
-        if pattern:
-            if sign and previous.isdigit() and part.isdigit():
-                pattern += r'\+' if sign == '+' else r'[\-\u2212]'
-            elif previous.isdigit() and part.isdigit():
-                pattern += r'[\s_.]*'
-            else:
-                pattern += r'[\s\-_.]*'
+    """Match an object name in plain() text whatever its spacing or punctuation, but only as a whole identifier:
+    'NGC 12' matches 'NGC12' and 'NGC-12', not 'NGC 1234'. A planet or component letter may follow a number, so
+    'WASP-12' matches 'WASP-12b'. Signs count: 'BD+20 307' never matches 'BD-20 307', nor J1234+5678 J1234-5678."""
+    gap = r"[\s\-_.:;/'()\[\]=*`,&#\u00b0]*"
+    pattern, previous = '', ''
+    for sign, part in re.findall(r'([+\-]?)\s*([^\W\d_]+|\d+)', plain(name)):
+        if pattern and part.isdigit() and sign == '+':
+            pattern += r'\s*\+\s*'
+        elif pattern and part.isdigit() and previous.isdigit():
+            pattern += r'\s*-\s*' if sign else gap.replace(r'\-', '')
+        elif pattern:
+            pattern += gap if part.isdigit() else gap.replace('[', '[+', 1)
         pattern += re.escape(part)
-        previous, sign = part, ''
+        previous = part
     if not pattern:
         return None
-    return re.compile(r'(?<![a-z0-9])' + pattern + r'(?![a-z0-9])')
+    end = ''
+    if previous.isdigit():  # 'GJ 1' is not 'GJ 1.2', but a long position such as J181834 may go on with decimals
+        end = r'[a-i]?' if len(previous) > 4 else r'(?!\.\d)[a-i]?'
+    return re.compile(r'(?<![^\W_])' + pattern + end + r'(?![^\W_])')
 
 
 def keep(row, args):
@@ -201,12 +280,14 @@ def search(args):
 def obj(args):
     data = load()
     keys = [name_finder(name) for name in args.names]
+    if None in keys:
+        sys.exit(f'No letters or digits to search for in {args.names[keys.index(None)]!r}')
     found = []
     for row in data['entries']:
         if not keep(row, args):
             continue
-        low = row['text'].lower()
-        matched = [name for name, key in zip(args.names, keys) if key and key.search(low)]
+        low = plain(row['text'])
+        matched = [name for name, key in zip(args.names, keys) if key.search(low)]
         if matched:
             found.append((row, ', '.join(matched)))
     found.sort(key=lambda item: item[0]['date'])
