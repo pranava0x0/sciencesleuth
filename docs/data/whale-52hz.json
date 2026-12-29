@@ -1,0 +1,358 @@
+{
+ "status": "No convincing evidence of the whale. The closest match may be a machine. Unconfirmed. Not reviewed by a whale scientist.",
+ "published": {
+  "pitch_hz": [
+   50,
+   52
+  ],
+  "length_s": [
+   3,
+   10
+  ],
+  "gap_s": [
+   3,
+   30
+  ],
+  "side_tones_hz": [
+   34.5,
+   69.25
+  ],
+  "carrier_hz": 51.75
+ },
+ "series": [
+  {
+   "day": "2016-10-06",
+   "calls": 320,
+   "tones_measured_that_day": 343,
+   "first_utc": "16:32",
+   "last_utc": "19:07",
+   "hours": 2.6,
+   "length_s": {
+    "median": 5.1,
+    "tenth": 2.8,
+    "ninetieth": 8.4
+   },
+   "silence_s": {
+    "median": 13,
+    "quarter": 8,
+    "three_quarters": 26,
+    "share_3_to_30_s": 0.68
+   },
+   "pitch_hz": {
+    "start": 51.5,
+    "peak": 51.8,
+    "end": 51.5
+   },
+   "shape": {
+    "rises_then_falls": 148,
+    "only_falls": 58,
+    "only_rises": 68,
+    "flat": 46
+   },
+   "typical_rise_hz": 0.5,
+   "db_over_noise": 14,
+   "side_tones": {
+    "below": {
+     "hz": 39.1,
+     "extra_db": 1.1,
+     "times_random_spread": 6.6
+    },
+    "above": {
+     "hz": 65.4,
+     "extra_db": 1.8,
+     "times_random_spread": 8.6
+    }
+   },
+   "published_side_tones": {
+    "below": {
+     "hz": 33.7,
+     "extra_db": 0.7,
+     "times_random_spread": 4.7
+    },
+    "above": {
+     "hz": 69.8,
+     "extra_db": 0.0,
+     "times_random_spread": 0.3
+    }
+   },
+   "overtones": {
+    "double": {
+     "hz": 106.0,
+     "extra_db": 1.0,
+     "times_random_spread": 4.8
+    },
+    "triple": {
+     "hz": 158.7,
+     "extra_db": 0.5,
+     "times_random_spread": 2.9
+    }
+   }
+  },
+  {
+   "day": "2019-12-28",
+   "calls": 468,
+   "tones_measured_that_day": 475,
+   "first_utc": "14:20",
+   "last_utc": "17:48",
+   "hours": 3.5,
+   "length_s": {
+    "median": 5.9,
+    "tenth": 2.8,
+    "ninetieth": 10.5
+   },
+   "silence_s": {
+    "median": 14,
+    "quarter": 10,
+    "three_quarters": 20,
+    "share_3_to_30_s": 0.73
+   },
+   "pitch_hz": {
+    "start": 51.5,
+    "peak": 52.0,
+    "end": 51.5
+   },
+   "shape": {
+    "rises_then_falls": 249,
+    "only_falls": 80,
+    "only_rises": 91,
+    "flat": 48
+   },
+   "typical_rise_hz": 0.5,
+   "db_over_noise": 15,
+   "side_tones": {
+    "below": {
+     "hz": 39.1,
+     "extra_db": 0.5,
+     "times_random_spread": 3.3
+    },
+    "above": {
+     "hz": 65.9,
+     "extra_db": 1.9,
+     "times_random_spread": 11.6
+    }
+   },
+   "published_side_tones": {
+    "below": {
+     "hz": 34.7,
+     "extra_db": 0.4,
+     "times_random_spread": 2.7
+    },
+    "above": {
+     "hz": 69.8,
+     "extra_db": 0.2,
+     "times_random_spread": 1.3
+    }
+   },
+   "overtones": {
+    "double": {
+     "hz": 102.5,
+     "extra_db": 0.4,
+     "times_random_spread": 3.0
+    },
+    "triple": {
+     "hz": 153.3,
+     "extra_db": 0.1,
+     "times_random_spread": 0.5
+    }
+   }
+  }
+ ],
+ "coverage": {
+  "first_day": "20150801",
+  "last_day": "20261227",
+  "days_analysed": 1245,
+  "hours": 29880,
+  "days_not_in_archive": 155,
+  "december_january_days_analysed": 615,
+  "december_january_days_not_in_archive": 94,
+  "other_days_analysed": 630,
+  "other_days_in_calendar": 1775,
+  "flagged_half_hours": 3120,
+  "busy_rule": {
+   "low_hz": 51.5,
+   "high_hz": 52.75,
+   "tones": 20
+  },
+  "busy_days": 81,
+  "busy_days_by_year": {
+   "2015": 9,
+   "2016": 9,
+   "2017": 6,
+   "2018": 9,
+   "2019": 13,
+   "2020": 12,
+   "2021": 4,
+   "2022": 3,
+   "2023": 8,
+   "2024": 2,
+   "2025": 4,
+   "2026": 2
+  },
+  "busy_days_on_weekends": 17,
+  "analysed_days_on_weekends": 354,
+  "clearest_series_weekday": "Saturday",
+  "busiest_days": 29,
+  "busiest_days_on_weekends": 4,
+  "busy_half_hours_starting_8_to_12_pacific_standard_time": 44,
+  "pitch_by_period": {
+   "2015-2018": {
+    "busy_half_hours_46_to_53_6_hz": 72,
+    "of_them_in_band": 45,
+    "most_common_pitch_hz": 51.75
+   },
+   "2019-2022": {
+    "busy_half_hours_46_to_53_6_hz": 88,
+    "of_them_in_band": 50,
+    "most_common_pitch_hz": 51.75
+   },
+   "2023-2026": {
+    "busy_half_hours_46_to_53_6_hz": 36,
+    "of_them_in_band": 20,
+    "most_common_pitch_hz": 51.75
+   }
+  },
+  "busy_days_list": [
+   "20150810",
+   "20151023",
+   "20151024",
+   "20151026",
+   "20151101",
+   "20151201",
+   "20151204",
+   "20151213",
+   "20151231",
+   "20160108",
+   "20160128",
+   "20160229",
+   "20160908",
+   "20160920",
+   "20161006",
+   "20161111",
+   "20161207",
+   "20161222",
+   "20170104",
+   "20170801",
+   "20170819",
+   "20170915",
+   "20171203",
+   "20171219",
+   "20180118",
+   "20180124",
+   "20180823",
+   "20180910",
+   "20181004",
+   "20181112",
+   "20181211",
+   "20181213",
+   "20181214",
+   "20190122",
+   "20190129",
+   "20190130",
+   "20190131",
+   "20190207",
+   "20190818",
+   "20190911",
+   "20190929",
+   "20191008",
+   "20191204",
+   "20191209",
+   "20191217",
+   "20191228",
+   "20200113",
+   "20200129",
+   "20200130",
+   "20200818",
+   "20200929",
+   "20201122",
+   "20201201",
+   "20201208",
+   "20201209",
+   "20201215",
+   "20201226",
+   "20201228",
+   "20210116",
+   "20210903",
+   "20210927",
+   "20211009",
+   "20220811",
+   "20221013",
+   "20221019",
+   "20230118",
+   "20230219",
+   "20230929",
+   "20231026",
+   "20231204",
+   "20231214",
+   "20231215",
+   "20231228",
+   "20240118",
+   "20240130",
+   "20250909",
+   "20250915",
+   "20251108",
+   "20251212",
+   "20261028",
+   "20261031"
+  ],
+  "most_tones_in_half_hour_51_to_53_hz": {
+   "2016-10-06": {
+    "20161004": 11,
+    "20161005": 8,
+    "20161006": 36,
+    "20161007": 8,
+    "20161008": 11
+   },
+   "2019-12-28": {
+    "20191226": 18,
+    "20191227": 9,
+    "20191228": 49,
+    "20191229": 9,
+    "20191230": 0
+   }
+  }
+ },
+ "pictures_reviewed": {
+  "pictures": 32,
+  "by_kind": {
+   "dashes": 9,
+   "dashes with steady tone": 4,
+   "machine": 8,
+   "ship": 1,
+   "steady line": 6,
+   "unclear": 2,
+   "other": 2
+  }
+ },
+ "planted_call_test": {
+  "day": "20261015",
+  "hours": 6,
+  "tones_found_before_planting": 513,
+  "planted_call": "4 to 8 s long, 46 to 52 Hz, falling 0.15 Hz per second, one every 97 s",
+  "results": [
+   {
+    "loudness_db_vs_noise_in_45_to_55_hz": -6,
+    "planted": 217,
+    "found": 35,
+    "matched_by_tones_already_there": 6
+   },
+   {
+    "loudness_db_vs_noise_in_45_to_55_hz": 0,
+    "planted": 217,
+    "found": 148,
+    "matched_by_tones_already_there": 6
+   },
+   {
+    "loudness_db_vs_noise_in_45_to_55_hz": 6,
+    "planted": 217,
+    "found": 211,
+    "matched_by_tones_already_there": 6
+   },
+   {
+    "loudness_db_vs_noise_in_45_to_55_hz": 12,
+    "planted": 217,
+    "found": 215,
+    "matched_by_tones_already_there": 6
+   }
+  ]
+ }
+}

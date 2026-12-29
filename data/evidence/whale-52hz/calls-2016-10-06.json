@@ -1,0 +1,2755 @@
+{
+"series": {
+"date": "20161006",
+"start_s": 55800,
+"length_s": 14400,
+"low_hz": 50.0,
+"high_hz": 53.5
+},
+"calls": [
+{
+"start_s": 56004.54,
+"length_s": 4.86,
+"start_hz": 52.49,
+"peak_hz": 52.49,
+"end_hz": 51.51,
+"db_over_noise": 12.6
+},
+{
+"start_s": 56424.9,
+"length_s": 3.07,
+"start_hz": 50.05,
+"peak_hz": 50.05,
+"end_hz": 50.05,
+"db_over_noise": 15.8
+},
+{
+"start_s": 56430.27,
+"length_s": 3.07,
+"start_hz": 50.05,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 11.7
+},
+{
+"start_s": 58102.21,
+"length_s": 4.1,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 15.1
+},
+{
+"start_s": 58203.33,
+"length_s": 3.07,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.88,
+"db_over_noise": 15.4
+},
+{
+"start_s": 58335.42,
+"length_s": 4.86,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.03,
+"db_over_noise": 13.2
+},
+{
+"start_s": 58362.05,
+"length_s": 2.82,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 52.0,
+"db_over_noise": 12.3
+},
+{
+"start_s": 58617.54,
+"length_s": 2.56,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 13.7
+},
+{
+"start_s": 58759.36,
+"length_s": 4.1,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 12.0
+},
+{
+"start_s": 58951.62,
+"length_s": 5.38,
+"start_hz": 51.27,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 14.7
+},
+{
+"start_s": 59083.97,
+"length_s": 3.07,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 52.25,
+"db_over_noise": 14.3
+},
+{
+"start_s": 59123.39,
+"length_s": 6.4,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 52.0,
+"db_over_noise": 17.6
+},
+{
+"start_s": 59155.65,
+"length_s": 3.07,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 52.98,
+"db_over_noise": 12.3
+},
+{
+"start_s": 59209.41,
+"length_s": 3.07,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 13.4
+},
+{
+"start_s": 59230.66,
+"length_s": 7.17,
+"start_hz": 51.76,
+"peak_hz": 52.98,
+"end_hz": 52.49,
+"db_over_noise": 15.5
+},
+{
+"start_s": 59531.2,
+"length_s": 3.58,
+"start_hz": 51.88,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 14.7
+},
+{
+"start_s": 59562.18,
+"length_s": 3.58,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 52.25,
+"db_over_noise": 13.5
+},
+{
+"start_s": 59583.94,
+"length_s": 2.56,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 14.3
+},
+{
+"start_s": 59606.46,
+"length_s": 3.58,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.9
+},
+{
+"start_s": 59627.46,
+"length_s": 3.33,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 50.05,
+"db_over_noise": 13.5
+},
+{
+"start_s": 59645.38,
+"length_s": 5.89,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 15.1
+},
+{
+"start_s": 59666.88,
+"length_s": 2.56,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 13.2
+},
+{
+"start_s": 59712.96,
+"length_s": 4.1,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.03,
+"db_over_noise": 13.0
+},
+{
+"start_s": 59726.53,
+"length_s": 4.1,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 13.4
+},
+{
+"start_s": 59759.3,
+"length_s": 7.94,
+"start_hz": 51.03,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 17.4
+},
+{
+"start_s": 59798.98,
+"length_s": 3.84,
+"start_hz": 51.27,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 14.1
+},
+{
+"start_s": 59813.82,
+"length_s": 11.26,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 52.25,
+"db_over_noise": 14.0
+},
+{
+"start_s": 59839.17,
+"length_s": 7.68,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 15.2
+},
+{
+"start_s": 59879.62,
+"length_s": 3.07,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 52.0,
+"db_over_noise": 13.6
+},
+{
+"start_s": 59918.53,
+"length_s": 4.61,
+"start_hz": 52.25,
+"peak_hz": 52.49,
+"end_hz": 52.0,
+"db_over_noise": 14.2
+},
+{
+"start_s": 59936.7,
+"length_s": 3.33,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 51.88,
+"db_over_noise": 13.6
+},
+{
+"start_s": 59956.16,
+"length_s": 5.38,
+"start_hz": 51.51,
+"peak_hz": 53.22,
+"end_hz": 51.88,
+"db_over_noise": 13.5
+},
+{
+"start_s": 59981.25,
+"length_s": 9.47,
+"start_hz": 50.29,
+"peak_hz": 50.29,
+"end_hz": 50.05,
+"db_over_noise": 13.5
+},
+{
+"start_s": 60164.54,
+"length_s": 7.42,
+"start_hz": 51.39,
+"peak_hz": 52.25,
+"end_hz": 51.76,
+"db_over_noise": 14.8
+},
+{
+"start_s": 60182.21,
+"length_s": 5.12,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 51.15,
+"db_over_noise": 14.1
+},
+{
+"start_s": 60220.86,
+"length_s": 6.66,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 17.5
+},
+{
+"start_s": 60246.98,
+"length_s": 3.07,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.3
+},
+{
+"start_s": 60282.05,
+"length_s": 5.38,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.39,
+"db_over_noise": 17.6
+},
+{
+"start_s": 60297.41,
+"length_s": 8.19,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 14.1
+},
+{
+"start_s": 60341.18,
+"length_s": 3.07,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 13.9
+},
+{
+"start_s": 60399.3,
+"length_s": 6.4,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 51.76,
+"db_over_noise": 17.8
+},
+{
+"start_s": 60462.53,
+"length_s": 4.86,
+"start_hz": 52.0,
+"peak_hz": 52.25,
+"end_hz": 52.12,
+"db_over_noise": 13.3
+},
+{
+"start_s": 60562.11,
+"length_s": 4.61,
+"start_hz": 51.27,
+"peak_hz": 52.73,
+"end_hz": 52.73,
+"db_over_noise": 13.0
+},
+{
+"start_s": 60579.78,
+"length_s": 6.91,
+"start_hz": 52.37,
+"peak_hz": 52.49,
+"end_hz": 52.25,
+"db_over_noise": 13.5
+},
+{
+"start_s": 60599.49,
+"length_s": 7.42,
+"start_hz": 51.27,
+"peak_hz": 52.0,
+"end_hz": 51.27,
+"db_over_noise": 17.1
+},
+{
+"start_s": 60641.98,
+"length_s": 4.86,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 52.0,
+"db_over_noise": 16.8
+},
+{
+"start_s": 60662.46,
+"length_s": 2.82,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 13.0
+},
+{
+"start_s": 60809.66,
+"length_s": 4.35,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 12.7
+},
+{
+"start_s": 60847.81,
+"length_s": 4.61,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 13.8
+},
+{
+"start_s": 60913.6,
+"length_s": 4.86,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 13.1
+},
+{
+"start_s": 60959.17,
+"length_s": 3.07,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 12.5
+},
+{
+"start_s": 60976.06,
+"length_s": 7.94,
+"start_hz": 52.0,
+"peak_hz": 52.25,
+"end_hz": 52.0,
+"db_over_noise": 14.6
+},
+{
+"start_s": 60996.8,
+"length_s": 6.14,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.1
+},
+{
+"start_s": 61016.51,
+"length_s": 6.66,
+"start_hz": 51.88,
+"peak_hz": 52.25,
+"end_hz": 51.76,
+"db_over_noise": 15.6
+},
+{
+"start_s": 61039.3,
+"length_s": 4.61,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 52.25,
+"db_over_noise": 17.3
+},
+{
+"start_s": 61060.03,
+"length_s": 6.4,
+"start_hz": 52.73,
+"peak_hz": 52.73,
+"end_hz": 52.25,
+"db_over_noise": 15.7
+},
+{
+"start_s": 61121.73,
+"length_s": 3.07,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 13.7
+},
+{
+"start_s": 61178.56,
+"length_s": 3.07,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.8
+},
+{
+"start_s": 61217.22,
+"length_s": 5.89,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 13.1
+},
+{
+"start_s": 61280.7,
+"length_s": 6.4,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 14.9
+},
+{
+"start_s": 61306.3,
+"length_s": 4.61,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 52.0,
+"db_over_noise": 16.4
+},
+{
+"start_s": 61322.18,
+"length_s": 7.94,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 52.25,
+"db_over_noise": 16.9
+},
+{
+"start_s": 61347.01,
+"length_s": 3.07,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 14.0
+},
+{
+"start_s": 61374.91,
+"length_s": 2.56,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 12.5
+},
+{
+"start_s": 61390.02,
+"length_s": 5.12,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 14.0
+},
+{
+"start_s": 61443.26,
+"length_s": 7.68,
+"start_hz": 51.27,
+"peak_hz": 52.25,
+"end_hz": 52.0,
+"db_over_noise": 15.8
+},
+{
+"start_s": 61595.33,
+"length_s": 4.61,
+"start_hz": 50.78,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 12.6
+},
+{
+"start_s": 61601.73,
+"length_s": 2.56,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 50.54,
+"db_over_noise": 12.8
+},
+{
+"start_s": 61652.16,
+"length_s": 9.47,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.39,
+"db_over_noise": 13.5
+},
+{
+"start_s": 61754.82,
+"length_s": 5.12,
+"start_hz": 50.78,
+"peak_hz": 51.51,
+"end_hz": 51.39,
+"db_over_noise": 14.3
+},
+{
+"start_s": 61768.13,
+"length_s": 5.63,
+"start_hz": 50.78,
+"peak_hz": 51.51,
+"end_hz": 51.39,
+"db_over_noise": 14.3
+},
+{
+"start_s": 61825.98,
+"length_s": 4.35,
+"start_hz": 50.78,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 11.6
+},
+{
+"start_s": 61835.46,
+"length_s": 4.1,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.0
+},
+{
+"start_s": 61874.11,
+"length_s": 2.82,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.64,
+"db_over_noise": 13.6
+},
+{
+"start_s": 61897.41,
+"length_s": 2.56,
+"start_hz": 51.64,
+"peak_hz": 51.76,
+"end_hz": 51.39,
+"db_over_noise": 13.2
+},
+{
+"start_s": 61912.51,
+"length_s": 9.47,
+"start_hz": 50.78,
+"peak_hz": 51.27,
+"end_hz": 50.66,
+"db_over_noise": 17.5
+},
+{
+"start_s": 61925.82,
+"length_s": 5.89,
+"start_hz": 50.78,
+"peak_hz": 52.73,
+"end_hz": 50.54,
+"db_over_noise": 13.2
+},
+{
+"start_s": 61939.65,
+"length_s": 4.35,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.6
+},
+{
+"start_s": 61977.54,
+"length_s": 7.42,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 14.7
+},
+{
+"start_s": 61989.31,
+"length_s": 7.94,
+"start_hz": 50.66,
+"peak_hz": 51.27,
+"end_hz": 50.78,
+"db_over_noise": 14.9
+},
+{
+"start_s": 61998.02,
+"length_s": 3.33,
+"start_hz": 50.54,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.7
+},
+{
+"start_s": 62014.91,
+"length_s": 5.12,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.03,
+"db_over_noise": 11.9
+},
+{
+"start_s": 62038.72,
+"length_s": 6.4,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 51.27,
+"db_over_noise": 16.6
+},
+{
+"start_s": 62052.8,
+"length_s": 7.94,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 12.9
+},
+{
+"start_s": 62100.16,
+"length_s": 3.33,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 52.0,
+"db_over_noise": 15.0
+},
+{
+"start_s": 62113.22,
+"length_s": 8.7,
+"start_hz": 51.03,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 18.7
+},
+{
+"start_s": 62129.86,
+"length_s": 11.26,
+"start_hz": 50.54,
+"peak_hz": 51.51,
+"end_hz": 50.78,
+"db_over_noise": 14.2
+},
+{
+"start_s": 62147.52,
+"length_s": 8.96,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 18.6
+},
+{
+"start_s": 62162.37,
+"length_s": 3.58,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.15,
+"db_over_noise": 12.6
+},
+{
+"start_s": 62173.63,
+"length_s": 3.07,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 13.6
+},
+{
+"start_s": 62184.9,
+"length_s": 3.84,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 14.2
+},
+{
+"start_s": 62193.6,
+"length_s": 5.89,
+"start_hz": 50.78,
+"peak_hz": 51.76,
+"end_hz": 50.78,
+"db_over_noise": 13.0
+},
+{
+"start_s": 62208.19,
+"length_s": 5.38,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 16.8
+},
+{
+"start_s": 62289.34,
+"length_s": 3.07,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 15.0
+},
+{
+"start_s": 62297.79,
+"length_s": 5.63,
+"start_hz": 52.98,
+"peak_hz": 53.47,
+"end_hz": 53.22,
+"db_over_noise": 13.4
+},
+{
+"start_s": 62306.5,
+"length_s": 5.89,
+"start_hz": 53.1,
+"peak_hz": 53.47,
+"end_hz": 53.1,
+"db_over_noise": 14.1
+},
+{
+"start_s": 62342.85,
+"length_s": 5.38,
+"start_hz": 53.47,
+"peak_hz": 53.47,
+"end_hz": 51.51,
+"db_over_noise": 12.5
+},
+{
+"start_s": 62348.99,
+"length_s": 3.84,
+"start_hz": 51.76,
+"peak_hz": 53.22,
+"end_hz": 52.98,
+"db_over_noise": 13.4
+},
+{
+"start_s": 62362.05,
+"length_s": 4.86,
+"start_hz": 51.76,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 13.6
+},
+{
+"start_s": 62390.21,
+"length_s": 2.82,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.73,
+"db_over_noise": 13.0
+},
+{
+"start_s": 62418.88,
+"length_s": 5.12,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 53.22,
+"db_over_noise": 14.6
+},
+{
+"start_s": 62441.15,
+"length_s": 6.4,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.12,
+"db_over_noise": 16.6
+},
+{
+"start_s": 62448.83,
+"length_s": 4.61,
+"start_hz": 52.86,
+"peak_hz": 52.98,
+"end_hz": 52.73,
+"db_over_noise": 12.4
+},
+{
+"start_s": 62460.61,
+"length_s": 2.56,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 13.9
+},
+{
+"start_s": 62472.13,
+"length_s": 2.82,
+"start_hz": 51.27,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 12.2
+},
+{
+"start_s": 62483.65,
+"length_s": 5.38,
+"start_hz": 52.98,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 15.6
+},
+{
+"start_s": 62490.56,
+"length_s": 6.91,
+"start_hz": 52.0,
+"peak_hz": 53.47,
+"end_hz": 52.98,
+"db_over_noise": 15.9
+},
+{
+"start_s": 62501.31,
+"length_s": 5.38,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 52.98,
+"db_over_noise": 13.1
+},
+{
+"start_s": 62508.99,
+"length_s": 5.12,
+"start_hz": 52.98,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 15.5
+},
+{
+"start_s": 62515.9,
+"length_s": 5.12,
+"start_hz": 52.98,
+"peak_hz": 53.22,
+"end_hz": 53.22,
+"db_over_noise": 15.8
+},
+{
+"start_s": 62533.82,
+"length_s": 3.07,
+"start_hz": 52.73,
+"peak_hz": 53.22,
+"end_hz": 52.98,
+"db_over_noise": 12.6
+},
+{
+"start_s": 62537.92,
+"length_s": 4.61,
+"start_hz": 53.47,
+"peak_hz": 53.47,
+"end_hz": 53.1,
+"db_over_noise": 15.4
+},
+{
+"start_s": 62550.98,
+"length_s": 6.4,
+"start_hz": 52.25,
+"peak_hz": 53.22,
+"end_hz": 52.73,
+"db_over_noise": 14.6
+},
+{
+"start_s": 62564.29,
+"length_s": 4.1,
+"start_hz": 52.98,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 14.7
+},
+{
+"start_s": 62577.6,
+"length_s": 5.63,
+"start_hz": 52.98,
+"peak_hz": 53.47,
+"end_hz": 51.03,
+"db_over_noise": 13.6
+},
+{
+"start_s": 62587.07,
+"length_s": 5.63,
+"start_hz": 52.25,
+"peak_hz": 52.98,
+"end_hz": 52.73,
+"db_over_noise": 14.4
+},
+{
+"start_s": 62617.79,
+"length_s": 6.14,
+"start_hz": 52.73,
+"peak_hz": 52.98,
+"end_hz": 52.73,
+"db_over_noise": 14.8
+},
+{
+"start_s": 62631.1,
+"length_s": 4.35,
+"start_hz": 52.73,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 14.1
+},
+{
+"start_s": 62643.9,
+"length_s": 6.4,
+"start_hz": 52.73,
+"peak_hz": 52.73,
+"end_hz": 51.76,
+"db_over_noise": 17.8
+},
+{
+"start_s": 62651.07,
+"length_s": 2.56,
+"start_hz": 52.73,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 12.5
+},
+{
+"start_s": 62666.94,
+"length_s": 6.4,
+"start_hz": 52.0,
+"peak_hz": 53.22,
+"end_hz": 52.61,
+"db_over_noise": 14.8
+},
+{
+"start_s": 62682.82,
+"length_s": 4.86,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 52.0,
+"db_over_noise": 14.8
+},
+{
+"start_s": 62721.22,
+"length_s": 5.63,
+"start_hz": 53.22,
+"peak_hz": 53.47,
+"end_hz": 51.39,
+"db_over_noise": 12.2
+},
+{
+"start_s": 62730.43,
+"length_s": 8.45,
+"start_hz": 52.73,
+"peak_hz": 53.22,
+"end_hz": 51.27,
+"db_over_noise": 12.9
+},
+{
+"start_s": 62745.79,
+"length_s": 2.56,
+"start_hz": 52.73,
+"peak_hz": 52.73,
+"end_hz": 52.73,
+"db_over_noise": 13.7
+},
+{
+"start_s": 62749.89,
+"length_s": 2.82,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.0
+},
+{
+"start_s": 62761.92,
+"length_s": 4.61,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 13.7
+},
+{
+"start_s": 62773.7,
+"length_s": 3.58,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.73,
+"db_over_noise": 12.2
+},
+{
+"start_s": 62779.84,
+"length_s": 2.56,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 51.88,
+"db_over_noise": 13.3
+},
+{
+"start_s": 62795.71,
+"length_s": 5.89,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.03,
+"db_over_noise": 14.8
+},
+{
+"start_s": 62810.56,
+"length_s": 3.84,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 13.1
+},
+{
+"start_s": 62853.57,
+"length_s": 3.84,
+"start_hz": 50.54,
+"peak_hz": 50.78,
+"end_hz": 50.78,
+"db_over_noise": 13.5
+},
+{
+"start_s": 62871.23,
+"length_s": 2.56,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 12.8
+},
+{
+"start_s": 62902.46,
+"length_s": 6.4,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 50.78,
+"db_over_noise": 13.8
+},
+{
+"start_s": 62924.74,
+"length_s": 6.4,
+"start_hz": 51.03,
+"peak_hz": 52.98,
+"end_hz": 51.27,
+"db_over_noise": 12.7
+},
+{
+"start_s": 62942.91,
+"length_s": 3.33,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.39,
+"db_over_noise": 13.0
+},
+{
+"start_s": 62959.04,
+"length_s": 5.12,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.64,
+"db_over_noise": 17.2
+},
+{
+"start_s": 62992.32,
+"length_s": 4.86,
+"start_hz": 50.9,
+"peak_hz": 52.98,
+"end_hz": 51.03,
+"db_over_noise": 11.4
+},
+{
+"start_s": 63059.9,
+"length_s": 5.12,
+"start_hz": 53.47,
+"peak_hz": 53.47,
+"end_hz": 52.98,
+"db_over_noise": 13.6
+},
+{
+"start_s": 63084.22,
+"length_s": 3.33,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.73,
+"db_over_noise": 12.9
+},
+{
+"start_s": 63088.32,
+"length_s": 6.14,
+"start_hz": 51.27,
+"peak_hz": 52.0,
+"end_hz": 51.64,
+"db_over_noise": 13.3
+},
+{
+"start_s": 63106.24,
+"length_s": 10.5,
+"start_hz": 52.49,
+"peak_hz": 52.98,
+"end_hz": 51.76,
+"db_over_noise": 16.2
+},
+{
+"start_s": 63126.21,
+"length_s": 7.42,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.39,
+"db_over_noise": 18.6
+},
+{
+"start_s": 63135.68,
+"length_s": 2.56,
+"start_hz": 52.98,
+"peak_hz": 53.22,
+"end_hz": 51.27,
+"db_over_noise": 12.5
+},
+{
+"start_s": 63142.08,
+"length_s": 2.82,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.86,
+"db_over_noise": 13.8
+},
+{
+"start_s": 63152.83,
+"length_s": 6.66,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 20.7
+},
+{
+"start_s": 63175.36,
+"length_s": 3.07,
+"start_hz": 51.64,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 13.0
+},
+{
+"start_s": 63191.74,
+"length_s": 11.26,
+"start_hz": 52.49,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 13.9
+},
+{
+"start_s": 63226.56,
+"length_s": 6.14,
+"start_hz": 52.73,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 13.6
+},
+{
+"start_s": 63246.02,
+"length_s": 4.1,
+"start_hz": 53.22,
+"peak_hz": 53.47,
+"end_hz": 53.22,
+"db_over_noise": 15.1
+},
+{
+"start_s": 63251.14,
+"length_s": 4.61,
+"start_hz": 52.0,
+"peak_hz": 52.73,
+"end_hz": 52.73,
+"db_over_noise": 13.3
+},
+{
+"start_s": 63267.52,
+"length_s": 3.58,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 14.8
+},
+{
+"start_s": 63292.61,
+"length_s": 5.12,
+"start_hz": 52.0,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 12.4
+},
+{
+"start_s": 63309.76,
+"length_s": 2.56,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 12.2
+},
+{
+"start_s": 63352.0,
+"length_s": 2.56,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 52.0,
+"db_over_noise": 13.9
+},
+{
+"start_s": 63367.62,
+"length_s": 8.7,
+"start_hz": 51.51,
+"peak_hz": 52.98,
+"end_hz": 52.49,
+"db_over_noise": 12.4
+},
+{
+"start_s": 63380.16,
+"length_s": 3.07,
+"start_hz": 52.25,
+"peak_hz": 53.22,
+"end_hz": 52.49,
+"db_over_noise": 12.7
+},
+{
+"start_s": 63384.26,
+"length_s": 5.12,
+"start_hz": 52.49,
+"peak_hz": 53.22,
+"end_hz": 53.22,
+"db_over_noise": 13.4
+},
+{
+"start_s": 63411.9,
+"length_s": 6.66,
+"start_hz": 51.27,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 14.9
+},
+{
+"start_s": 63427.52,
+"length_s": 7.94,
+"start_hz": 52.98,
+"peak_hz": 53.47,
+"end_hz": 51.51,
+"db_over_noise": 12.5
+},
+{
+"start_s": 63448.51,
+"length_s": 8.19,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 51.39,
+"db_over_noise": 16.6
+},
+{
+"start_s": 63472.32,
+"length_s": 6.4,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.1
+},
+{
+"start_s": 63492.29,
+"length_s": 3.58,
+"start_hz": 52.25,
+"peak_hz": 52.49,
+"end_hz": 52.25,
+"db_over_noise": 12.3
+},
+{
+"start_s": 63507.14,
+"length_s": 4.61,
+"start_hz": 53.47,
+"peak_hz": 53.47,
+"end_hz": 51.39,
+"db_over_noise": 11.7
+},
+{
+"start_s": 63515.58,
+"length_s": 4.1,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 12.9
+},
+{
+"start_s": 63531.2,
+"length_s": 4.86,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 12.8
+},
+{
+"start_s": 63538.62,
+"length_s": 6.4,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 15.9
+},
+{
+"start_s": 63555.26,
+"length_s": 5.89,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 52.0,
+"db_over_noise": 17.8
+},
+{
+"start_s": 63563.2,
+"length_s": 2.56,
+"start_hz": 53.47,
+"peak_hz": 53.47,
+"end_hz": 53.47,
+"db_over_noise": 12.8
+},
+{
+"start_s": 63580.86,
+"length_s": 8.45,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 13.0
+},
+{
+"start_s": 63600.83,
+"length_s": 6.14,
+"start_hz": 51.64,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 13.7
+},
+{
+"start_s": 63623.62,
+"length_s": 8.19,
+"start_hz": 52.73,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 13.9
+},
+{
+"start_s": 63694.53,
+"length_s": 2.82,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 53.22,
+"db_over_noise": 13.0
+},
+{
+"start_s": 63781.82,
+"length_s": 2.56,
+"start_hz": 51.51,
+"peak_hz": 52.49,
+"end_hz": 51.51,
+"db_over_noise": 13.3
+},
+{
+"start_s": 63787.71,
+"length_s": 2.56,
+"start_hz": 53.1,
+"peak_hz": 53.22,
+"end_hz": 53.22,
+"db_over_noise": 13.0
+},
+{
+"start_s": 63969.22,
+"length_s": 4.35,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 14.1
+},
+{
+"start_s": 63992.26,
+"length_s": 4.86,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 50.9,
+"db_over_noise": 14.4
+},
+{
+"start_s": 64005.57,
+"length_s": 6.4,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 51.51,
+"db_over_noise": 15.8
+},
+{
+"start_s": 64035.01,
+"length_s": 3.33,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.3
+},
+{
+"start_s": 64050.88,
+"length_s": 4.1,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 13.2
+},
+{
+"start_s": 64129.22,
+"length_s": 7.94,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.49,
+"db_over_noise": 14.2
+},
+{
+"start_s": 64225.73,
+"length_s": 3.33,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 14.3
+},
+{
+"start_s": 64240.83,
+"length_s": 5.63,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 15.0
+},
+{
+"start_s": 64267.71,
+"length_s": 4.1,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 13.1
+},
+{
+"start_s": 64290.5,
+"length_s": 3.58,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.6
+},
+{
+"start_s": 64371.39,
+"length_s": 4.61,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 16.1
+},
+{
+"start_s": 64396.74,
+"length_s": 4.1,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 13.6
+},
+{
+"start_s": 64416.45,
+"length_s": 8.96,
+"start_hz": 50.9,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 14.6
+},
+{
+"start_s": 64455.87,
+"length_s": 5.89,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 51.51,
+"db_over_noise": 17.1
+},
+{
+"start_s": 64494.27,
+"length_s": 2.56,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.8
+},
+{
+"start_s": 64594.11,
+"length_s": 3.58,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 14.1
+},
+{
+"start_s": 64634.82,
+"length_s": 9.22,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.4
+},
+{
+"start_s": 64654.02,
+"length_s": 8.45,
+"start_hz": 51.03,
+"peak_hz": 52.73,
+"end_hz": 50.78,
+"db_over_noise": 14.1
+},
+{
+"start_s": 64686.78,
+"length_s": 8.45,
+"start_hz": 52.73,
+"peak_hz": 52.73,
+"end_hz": 50.54,
+"db_over_noise": 12.5
+},
+{
+"start_s": 64710.08,
+"length_s": 8.45,
+"start_hz": 51.76,
+"peak_hz": 52.0,
+"end_hz": 51.88,
+"db_over_noise": 15.1
+},
+{
+"start_s": 64843.71,
+"length_s": 3.33,
+"start_hz": 51.76,
+"peak_hz": 52.49,
+"end_hz": 52.49,
+"db_over_noise": 13.9
+},
+{
+"start_s": 64885.18,
+"length_s": 6.66,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 16.3
+},
+{
+"start_s": 64952.51,
+"length_s": 4.1,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 13.2
+},
+{
+"start_s": 64967.36,
+"length_s": 3.07,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 50.78,
+"db_over_noise": 14.1
+},
+{
+"start_s": 64980.16,
+"length_s": 2.56,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.1
+},
+{
+"start_s": 64990.66,
+"length_s": 3.33,
+"start_hz": 51.51,
+"peak_hz": 53.22,
+"end_hz": 53.22,
+"db_over_noise": 12.6
+},
+{
+"start_s": 65008.58,
+"length_s": 4.61,
+"start_hz": 51.64,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 15.9
+},
+{
+"start_s": 65048.51,
+"length_s": 6.4,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 12.7
+},
+{
+"start_s": 65129.92,
+"length_s": 5.63,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.3
+},
+{
+"start_s": 65191.36,
+"length_s": 6.91,
+"start_hz": 51.15,
+"peak_hz": 51.51,
+"end_hz": 50.66,
+"db_over_noise": 13.8
+},
+{
+"start_s": 65207.49,
+"length_s": 3.07,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 11.9
+},
+{
+"start_s": 65223.87,
+"length_s": 8.45,
+"start_hz": 50.54,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 16.3
+},
+{
+"start_s": 65250.5,
+"length_s": 6.14,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 17.0
+},
+{
+"start_s": 65275.84,
+"length_s": 8.19,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 50.78,
+"db_over_noise": 16.6
+},
+{
+"start_s": 65290.43,
+"length_s": 11.01,
+"start_hz": 50.54,
+"peak_hz": 52.73,
+"end_hz": 51.76,
+"db_over_noise": 17.2
+},
+{
+"start_s": 65315.78,
+"length_s": 8.96,
+"start_hz": 51.27,
+"peak_hz": 52.49,
+"end_hz": 52.12,
+"db_over_noise": 17.6
+},
+{
+"start_s": 65333.44,
+"length_s": 9.47,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 19.2
+},
+{
+"start_s": 65353.66,
+"length_s": 9.22,
+"start_hz": 50.9,
+"peak_hz": 51.76,
+"end_hz": 51.03,
+"db_over_noise": 18.8
+},
+{
+"start_s": 65406.4,
+"length_s": 5.63,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 17.6
+},
+{
+"start_s": 65419.2,
+"length_s": 8.7,
+"start_hz": 50.78,
+"peak_hz": 52.25,
+"end_hz": 50.54,
+"db_over_noise": 19.6
+},
+{
+"start_s": 65440.7,
+"length_s": 9.73,
+"start_hz": 51.51,
+"peak_hz": 52.49,
+"end_hz": 51.51,
+"db_over_noise": 14.4
+},
+{
+"start_s": 65481.15,
+"length_s": 9.47,
+"start_hz": 50.54,
+"peak_hz": 52.73,
+"end_hz": 51.76,
+"db_over_noise": 16.3
+},
+{
+"start_s": 65512.13,
+"length_s": 7.17,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 15.2
+},
+{
+"start_s": 65526.72,
+"length_s": 5.89,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 17.8
+},
+{
+"start_s": 65539.78,
+"length_s": 9.98,
+"start_hz": 50.54,
+"peak_hz": 52.49,
+"end_hz": 50.54,
+"db_over_noise": 14.4
+},
+{
+"start_s": 65573.31,
+"length_s": 2.82,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.2
+},
+{
+"start_s": 65584.58,
+"length_s": 5.38,
+"start_hz": 50.78,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 14.6
+},
+{
+"start_s": 65599.42,
+"length_s": 9.98,
+"start_hz": 50.29,
+"peak_hz": 50.78,
+"end_hz": 50.29,
+"db_over_noise": 14.6
+},
+{
+"start_s": 65615.55,
+"length_s": 11.01,
+"start_hz": 50.78,
+"peak_hz": 51.76,
+"end_hz": 50.78,
+"db_over_noise": 18.0
+},
+{
+"start_s": 65634.75,
+"length_s": 9.47,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.03,
+"db_over_noise": 19.6
+},
+{
+"start_s": 65660.86,
+"length_s": 3.58,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 14.2
+},
+{
+"start_s": 65683.39,
+"length_s": 8.96,
+"start_hz": 50.05,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 13.6
+},
+{
+"start_s": 65704.9,
+"length_s": 4.61,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.03,
+"db_over_noise": 14.5
+},
+{
+"start_s": 65711.3,
+"length_s": 4.61,
+"start_hz": 50.54,
+"peak_hz": 50.54,
+"end_hz": 50.54,
+"db_over_noise": 12.2
+},
+{
+"start_s": 65720.0,
+"length_s": 8.96,
+"start_hz": 50.54,
+"peak_hz": 50.78,
+"end_hz": 50.78,
+"db_over_noise": 15.9
+},
+{
+"start_s": 65734.34,
+"length_s": 5.63,
+"start_hz": 50.9,
+"peak_hz": 51.51,
+"end_hz": 51.03,
+"db_over_noise": 13.1
+},
+{
+"start_s": 65751.23,
+"length_s": 6.91,
+"start_hz": 51.51,
+"peak_hz": 52.98,
+"end_hz": 51.76,
+"db_over_noise": 16.9
+},
+{
+"start_s": 65767.62,
+"length_s": 6.91,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.03,
+"db_over_noise": 16.4
+},
+{
+"start_s": 65776.58,
+"length_s": 11.01,
+"start_hz": 50.78,
+"peak_hz": 50.78,
+"end_hz": 50.78,
+"db_over_noise": 15.5
+},
+{
+"start_s": 65788.35,
+"length_s": 11.01,
+"start_hz": 50.78,
+"peak_hz": 51.51,
+"end_hz": 50.54,
+"db_over_noise": 12.9
+},
+{
+"start_s": 65804.48,
+"length_s": 3.84,
+"start_hz": 50.78,
+"peak_hz": 50.78,
+"end_hz": 50.54,
+"db_over_noise": 13.6
+},
+{
+"start_s": 65815.49,
+"length_s": 4.35,
+"start_hz": 50.9,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 15.2
+},
+{
+"start_s": 65830.59,
+"length_s": 6.66,
+"start_hz": 51.76,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 17.3
+},
+{
+"start_s": 65853.63,
+"length_s": 7.42,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.27,
+"db_over_noise": 15.2
+},
+{
+"start_s": 65870.78,
+"length_s": 11.52,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 18.6
+},
+{
+"start_s": 65891.78,
+"length_s": 5.89,
+"start_hz": 51.27,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 18.5
+},
+{
+"start_s": 65935.3,
+"length_s": 7.17,
+"start_hz": 51.39,
+"peak_hz": 51.51,
+"end_hz": 50.78,
+"db_over_noise": 14.8
+},
+{
+"start_s": 65950.14,
+"length_s": 6.14,
+"start_hz": 50.78,
+"peak_hz": 51.51,
+"end_hz": 51.03,
+"db_over_noise": 14.7
+},
+{
+"start_s": 65959.87,
+"length_s": 7.42,
+"start_hz": 50.54,
+"peak_hz": 51.27,
+"end_hz": 50.78,
+"db_over_noise": 13.1
+},
+{
+"start_s": 65974.98,
+"length_s": 8.45,
+"start_hz": 50.78,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 15.7
+},
+{
+"start_s": 65994.94,
+"length_s": 8.45,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 50.78,
+"db_over_noise": 14.0
+},
+{
+"start_s": 66011.33,
+"length_s": 2.82,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 11.8
+},
+{
+"start_s": 66015.94,
+"length_s": 3.07,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.88,
+"db_over_noise": 14.6
+},
+{
+"start_s": 66030.27,
+"length_s": 4.86,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 15.4
+},
+{
+"start_s": 66042.3,
+"length_s": 2.82,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.8
+},
+{
+"start_s": 66050.5,
+"length_s": 4.86,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 13.3
+},
+{
+"start_s": 66065.6,
+"length_s": 6.4,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.03,
+"db_over_noise": 18.8
+},
+{
+"start_s": 66083.78,
+"length_s": 4.61,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 12.5
+},
+{
+"start_s": 66111.94,
+"length_s": 2.56,
+"start_hz": 50.54,
+"peak_hz": 50.54,
+"end_hz": 50.54,
+"db_over_noise": 12.9
+},
+{
+"start_s": 66121.15,
+"length_s": 3.07,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.0
+},
+{
+"start_s": 66134.72,
+"length_s": 4.35,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 15.2
+},
+{
+"start_s": 66148.29,
+"length_s": 4.35,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 14.7
+},
+{
+"start_s": 66183.62,
+"length_s": 4.1,
+"start_hz": 51.03,
+"peak_hz": 51.76,
+"end_hz": 51.03,
+"db_over_noise": 12.6
+},
+{
+"start_s": 66237.89,
+"length_s": 4.61,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.7
+},
+{
+"start_s": 66362.56,
+"length_s": 9.73,
+"start_hz": 52.0,
+"peak_hz": 53.22,
+"end_hz": 53.1,
+"db_over_noise": 15.1
+},
+{
+"start_s": 66384.06,
+"length_s": 5.12,
+"start_hz": 51.76,
+"peak_hz": 52.98,
+"end_hz": 52.86,
+"db_over_noise": 15.0
+},
+{
+"start_s": 66398.91,
+"length_s": 7.17,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.49,
+"db_over_noise": 14.3
+},
+{
+"start_s": 66430.4,
+"length_s": 3.58,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 50.78,
+"db_over_noise": 11.6
+},
+{
+"start_s": 66462.4,
+"length_s": 3.07,
+"start_hz": 50.54,
+"peak_hz": 50.78,
+"end_hz": 50.54,
+"db_over_noise": 12.0
+},
+{
+"start_s": 66476.74,
+"length_s": 4.1,
+"start_hz": 51.51,
+"peak_hz": 52.73,
+"end_hz": 52.49,
+"db_over_noise": 12.7
+},
+{
+"start_s": 66493.38,
+"length_s": 2.56,
+"start_hz": 50.05,
+"peak_hz": 50.54,
+"end_hz": 50.54,
+"db_over_noise": 11.6
+},
+{
+"start_s": 66497.73,
+"length_s": 4.61,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 12.6
+},
+{
+"start_s": 66504.13,
+"length_s": 2.82,
+"start_hz": 52.73,
+"peak_hz": 52.73,
+"end_hz": 51.51,
+"db_over_noise": 12.5
+},
+{
+"start_s": 66545.09,
+"length_s": 9.22,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 51.15,
+"db_over_noise": 17.5
+},
+{
+"start_s": 66561.22,
+"length_s": 9.47,
+"start_hz": 51.76,
+"peak_hz": 52.25,
+"end_hz": 51.27,
+"db_over_noise": 18.2
+},
+{
+"start_s": 66580.93,
+"length_s": 5.12,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 51.27,
+"db_over_noise": 15.6
+},
+{
+"start_s": 66606.02,
+"length_s": 3.07,
+"start_hz": 52.25,
+"peak_hz": 52.49,
+"end_hz": 52.49,
+"db_over_noise": 13.4
+},
+{
+"start_s": 66632.38,
+"length_s": 3.33,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 14.1
+},
+{
+"start_s": 66660.29,
+"length_s": 5.38,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 12.6
+},
+{
+"start_s": 66675.39,
+"length_s": 8.45,
+"start_hz": 51.03,
+"peak_hz": 52.73,
+"end_hz": 51.76,
+"db_over_noise": 17.3
+},
+{
+"start_s": 66699.46,
+"length_s": 2.82,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.9
+},
+{
+"start_s": 66718.66,
+"length_s": 6.14,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.39,
+"db_over_noise": 12.7
+},
+{
+"start_s": 66737.6,
+"length_s": 5.63,
+"start_hz": 51.03,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 14.2
+},
+{
+"start_s": 66756.54,
+"length_s": 7.68,
+"start_hz": 50.9,
+"peak_hz": 51.51,
+"end_hz": 51.03,
+"db_over_noise": 14.5
+},
+{
+"start_s": 66803.65,
+"length_s": 7.42,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 12.9
+},
+{
+"start_s": 66821.06,
+"length_s": 2.56,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 12.9
+},
+{
+"start_s": 66830.53,
+"length_s": 4.35,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 14.2
+},
+{
+"start_s": 66845.89,
+"length_s": 8.19,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 14.6
+},
+{
+"start_s": 66866.37,
+"length_s": 7.94,
+"start_hz": 51.03,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.3
+},
+{
+"start_s": 66889.41,
+"length_s": 8.19,
+"start_hz": 52.98,
+"peak_hz": 52.98,
+"end_hz": 52.98,
+"db_over_noise": 13.4
+},
+{
+"start_s": 66911.42,
+"length_s": 7.42,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 51.03,
+"db_over_noise": 16.9
+},
+{
+"start_s": 66978.75,
+"length_s": 4.61,
+"start_hz": 50.78,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.5
+},
+{
+"start_s": 67038.14,
+"length_s": 8.45,
+"start_hz": 51.51,
+"peak_hz": 51.76,
+"end_hz": 51.15,
+"db_over_noise": 16.9
+},
+{
+"start_s": 67059.65,
+"length_s": 7.17,
+"start_hz": 51.27,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 16.1
+},
+{
+"start_s": 67078.34,
+"length_s": 2.82,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 50.9,
+"db_over_noise": 12.6
+},
+{
+"start_s": 67082.69,
+"length_s": 2.82,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 11.7
+},
+{
+"start_s": 67106.24,
+"length_s": 7.17,
+"start_hz": 51.51,
+"peak_hz": 52.25,
+"end_hz": 51.51,
+"db_over_noise": 15.8
+},
+{
+"start_s": 67123.9,
+"length_s": 2.82,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 14.1
+},
+{
+"start_s": 67309.76,
+"length_s": 3.07,
+"start_hz": 51.51,
+"peak_hz": 52.73,
+"end_hz": 52.73,
+"db_over_noise": 12.1
+},
+{
+"start_s": 67330.75,
+"length_s": 4.86,
+"start_hz": 50.54,
+"peak_hz": 52.73,
+"end_hz": 51.51,
+"db_over_noise": 13.0
+},
+{
+"start_s": 67349.95,
+"length_s": 7.94,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 51.88,
+"db_over_noise": 14.2
+},
+{
+"start_s": 67598.02,
+"length_s": 3.33,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.27,
+"db_over_noise": 13.7
+},
+{
+"start_s": 67608.26,
+"length_s": 2.56,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 13.0
+},
+{
+"start_s": 67632.32,
+"length_s": 4.61,
+"start_hz": 51.51,
+"peak_hz": 52.0,
+"end_hz": 52.0,
+"db_over_noise": 13.8
+},
+{
+"start_s": 67639.49,
+"length_s": 2.56,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 13.5
+},
+{
+"start_s": 67659.46,
+"length_s": 4.35,
+"start_hz": 50.54,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 11.9
+},
+{
+"start_s": 67775.94,
+"length_s": 2.82,
+"start_hz": 50.78,
+"peak_hz": 51.03,
+"end_hz": 50.9,
+"db_over_noise": 12.4
+},
+{
+"start_s": 67779.52,
+"length_s": 2.56,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 51.03,
+"db_over_noise": 12.1
+},
+{
+"start_s": 67817.41,
+"length_s": 4.61,
+"start_hz": 51.76,
+"peak_hz": 52.73,
+"end_hz": 51.76,
+"db_over_noise": 15.4
+},
+{
+"start_s": 67834.82,
+"length_s": 7.68,
+"start_hz": 51.03,
+"peak_hz": 51.76,
+"end_hz": 51.76,
+"db_over_noise": 14.4
+},
+{
+"start_s": 67856.06,
+"length_s": 7.42,
+"start_hz": 51.76,
+"peak_hz": 52.98,
+"end_hz": 51.76,
+"db_over_noise": 14.8
+},
+{
+"start_s": 67872.96,
+"length_s": 7.42,
+"start_hz": 50.54,
+"peak_hz": 52.98,
+"end_hz": 51.88,
+"db_over_noise": 16.3
+},
+{
+"start_s": 67891.39,
+"length_s": 7.68,
+"start_hz": 50.9,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 16.6
+},
+{
+"start_s": 67925.95,
+"length_s": 2.82,
+"start_hz": 50.54,
+"peak_hz": 50.78,
+"end_hz": 50.78,
+"db_over_noise": 12.8
+},
+{
+"start_s": 67931.07,
+"length_s": 8.19,
+"start_hz": 50.05,
+"peak_hz": 51.51,
+"end_hz": 51.27,
+"db_over_noise": 14.6
+},
+{
+"start_s": 67950.27,
+"length_s": 4.61,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 50.78,
+"db_over_noise": 12.3
+},
+{
+"start_s": 67971.26,
+"length_s": 6.4,
+"start_hz": 51.27,
+"peak_hz": 51.27,
+"end_hz": 50.29,
+"db_over_noise": 13.2
+},
+{
+"start_s": 67984.32,
+"length_s": 4.1,
+"start_hz": 51.76,
+"peak_hz": 53.22,
+"end_hz": 52.73,
+"db_over_noise": 12.4
+},
+{
+"start_s": 67992.77,
+"length_s": 3.33,
+"start_hz": 50.29,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 11.8
+},
+{
+"start_s": 68042.18,
+"length_s": 5.12,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 15.1
+},
+{
+"start_s": 68081.6,
+"length_s": 2.56,
+"start_hz": 50.29,
+"peak_hz": 50.54,
+"end_hz": 50.54,
+"db_over_noise": 12.0
+},
+{
+"start_s": 68107.97,
+"length_s": 4.35,
+"start_hz": 52.49,
+"peak_hz": 52.73,
+"end_hz": 51.64,
+"db_over_noise": 14.9
+},
+{
+"start_s": 68125.38,
+"length_s": 6.4,
+"start_hz": 50.78,
+"peak_hz": 52.25,
+"end_hz": 50.29,
+"db_over_noise": 13.3
+},
+{
+"start_s": 68146.37,
+"length_s": 5.89,
+"start_hz": 52.49,
+"peak_hz": 52.73,
+"end_hz": 50.54,
+"db_over_noise": 15.8
+},
+{
+"start_s": 68204.22,
+"length_s": 3.07,
+"start_hz": 51.03,
+"peak_hz": 51.03,
+"end_hz": 51.03,
+"db_over_noise": 14.0
+},
+{
+"start_s": 68211.39,
+"length_s": 5.63,
+"start_hz": 51.39,
+"peak_hz": 52.49,
+"end_hz": 51.39,
+"db_over_noise": 14.4
+},
+{
+"start_s": 68234.69,
+"length_s": 2.82,
+"start_hz": 51.03,
+"peak_hz": 51.27,
+"end_hz": 51.03,
+"db_over_noise": 13.2
+},
+{
+"start_s": 68244.93,
+"length_s": 4.35,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 50.54,
+"db_over_noise": 13.5
+},
+{
+"start_s": 68326.85,
+"length_s": 3.84,
+"start_hz": 50.54,
+"peak_hz": 50.78,
+"end_hz": 50.66,
+"db_over_noise": 15.3
+},
+{
+"start_s": 68409.28,
+"length_s": 2.56,
+"start_hz": 52.49,
+"peak_hz": 52.49,
+"end_hz": 52.25,
+"db_over_noise": 12.0
+},
+{
+"start_s": 68473.79,
+"length_s": 4.86,
+"start_hz": 50.42,
+"peak_hz": 52.73,
+"end_hz": 50.78,
+"db_over_noise": 12.8
+},
+{
+"start_s": 68493.76,
+"length_s": 3.58,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 52.0,
+"db_over_noise": 13.8
+},
+{
+"start_s": 68512.7,
+"length_s": 6.14,
+"start_hz": 51.27,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 16.9
+},
+{
+"start_s": 68536.51,
+"length_s": 5.38,
+"start_hz": 53.22,
+"peak_hz": 53.22,
+"end_hz": 52.49,
+"db_over_noise": 14.4
+},
+{
+"start_s": 68551.87,
+"length_s": 6.4,
+"start_hz": 50.54,
+"peak_hz": 51.03,
+"end_hz": 50.78,
+"db_over_noise": 14.0
+},
+{
+"start_s": 68565.95,
+"length_s": 3.58,
+"start_hz": 52.0,
+"peak_hz": 52.0,
+"end_hz": 51.76,
+"db_over_noise": 13.8
+},
+{
+"start_s": 68599.74,
+"length_s": 3.58,
+"start_hz": 50.05,
+"peak_hz": 51.51,
+"end_hz": 51.51,
+"db_over_noise": 13.4
+},
+{
+"start_s": 68722.62,
+"length_s": 7.17,
+"start_hz": 51.03,
+"peak_hz": 51.76,
+"end_hz": 50.78,
+"db_over_noise": 16.6
+},
+{
+"start_s": 68785.6,
+"length_s": 3.33,
+"start_hz": 52.49,
+"peak_hz": 52.49,
+"end_hz": 52.49,
+"db_over_noise": 11.4
+},
+{
+"start_s": 68863.94,
+"length_s": 2.56,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 52.25,
+"db_over_noise": 12.3
+},
+{
+"start_s": 69151.42,
+"length_s": 3.07,
+"start_hz": 51.76,
+"peak_hz": 52.73,
+"end_hz": 52.49,
+"db_over_noise": 12.3
+},
+{
+"start_s": 69166.53,
+"length_s": 5.38,
+"start_hz": 51.76,
+"peak_hz": 52.98,
+"end_hz": 51.76,
+"db_over_noise": 14.2
+},
+{
+"start_s": 69270.46,
+"length_s": 2.82,
+"start_hz": 52.49,
+"peak_hz": 52.49,
+"end_hz": 51.27,
+"db_over_noise": 12.5
+},
+{
+"start_s": 69307.84,
+"length_s": 2.56,
+"start_hz": 50.29,
+"peak_hz": 50.29,
+"end_hz": 50.29,
+"db_over_noise": 14.6
+},
+{
+"start_s": 69368.77,
+"length_s": 3.07,
+"start_hz": 51.51,
+"peak_hz": 51.51,
+"end_hz": 50.78,
+"db_over_noise": 11.6
+},
+{
+"start_s": 69454.53,
+"length_s": 5.38,
+"start_hz": 52.25,
+"peak_hz": 52.25,
+"end_hz": 50.54,
+"db_over_noise": 12.8
+},
+{
+"start_s": 69619.14,
+"length_s": 2.82,
+"start_hz": 50.29,
+"peak_hz": 50.29,
+"end_hz": 50.29,
+"db_over_noise": 12.3
+},
+{
+"start_s": 69948.35,
+"length_s": 3.33,
+"start_hz": 51.76,
+"peak_hz": 51.76,
+"end_hz": 51.51,
+"db_over_noise": 13.9
+}
+]
+}
