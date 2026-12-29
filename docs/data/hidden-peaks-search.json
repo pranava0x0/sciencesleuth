@@ -1,0 +1,19 @@
+{
+  "question": "Has anyone reported that V745 Sagittarii or AG Sagittarii reached maximum near solar conjunction for years in a row, or measured those maxima from solar spacecraft images?",
+  "new_if_it_holds": "Timing of yearly maxima that no ground observer recorded, for two named stars, and a dated forecast of the next one.",
+  "searches": [
+    {"date": "2026-12-29", "when": "before the analysis", "source": "SkyDex (scripts/skydex_check.py sync, search, object)", "queries": ["LASCO variable", "Mira conjunction", "V745 Sgr", "AG Sgr"], "result": "No entry on these stars or on hidden maxima. One entry of 24 December 2026 uses the same LASCO images to search for novae and lists 132 persistent sources; it does not time variable-star cycles."},
+    {"date": "2026-12-29", "when": "before the analysis", "source": "Web search of papers and arXiv", "queries": ["Mira maximum solar conjunction unobserved", "LASCO C3 variable star photometry", "STEREO HI long period variables"], "result": "Wraight et al. 2012 (arXiv 1206.1485) measured long-period variables with STEREO and noted that it fills seasonal gaps; it does not name these stars. Nothing on either star's hidden maxima."},
+    {"date": "2026-12-29", "when": "before the analysis", "source": "X, signed in, Latest tab", "queries": ["V745 Sgr", "AG Sgr", "LASCO variable star lang:en", "Mira behind the Sun"], "result": "Nothing relevant."},
+    {"date": "2026-12-29", "when": "before the analysis", "source": "AAVSO observation database, public search page", "queries": ["V745 Sgr", "AG Sgr"], "result": "1 record of V745 Sgr; 220 of AG Sgr, none between 22 November and 18 February of any year."},
+    {"date": "2026-12-29", "when": "before publication", "source": "SkyDex, synced 12:00 UTC (3,347 entries, 1,215 follow-ups)", "queries": ["V745 Sgr", "AG Sgr", "solar conjunction maximum", "LASCO Mira"], "result": "No match."},
+    {"date": "2026-12-29", "when": "before publication", "source": "Web search, all sites", "queries": ["\"V745 Sgr\" OR \"AG Sgr\" Mira maximum solar conjunction LASCO OR STEREO"], "result": "Nothing relevant."},
+    {"date": "2026-12-29", "when": "before publication", "source": "Web search limited to zenodo.org, github.com, arxiv.org and x.com", "queries": ["long-period variable maxima unobserved \"solar conjunction\" one-year period LASCO C3 photometry"], "result": "Nothing relevant."}
+  ],
+  "not_searched": [
+    "NASA ADS full text (blocks automated access)",
+    "SIMBAD bibliographies for the two stars (service unreachable)",
+    "Zenodo's and GitHub's own search pages (covered only through the site-limited web search above)",
+    "Signed-in X was not repeated before publication; the signed-in search above was made about six hours earlier the same day"
+  ]
+}
