@@ -145,6 +145,15 @@ class Links(unittest.TestCase):
         big = f.clean_contracts([contract('C2', 'A B', 2e6, '2024-01-01', '2024-12-31')])
         self.assertTrue(f.doubts(c(1.5e6, '2024-01-01', '2026-12-31') + big, 'council')[0].startswith('C1:'))
 
+    def test_option_years_keep_their_own_amount(self):
+        rows = [dict(contract('C1', 'A B', usd, '2024-07-02', end), STARTDATE=ms(start)) for usd, start, end in
+                ((1.1e6, '2024-07-02', '2025-07-01'), (1.2e6, '2026-07-02', '2027-07-01'))]
+        c = f.clean_contracts(rows)
+        self.assertEqual((c[0]['award'], c[0]['end'], c[0]['year_usd']), (date(2024, 7, 2), date(2027, 7, 1), 1.2e6))
+        self.assertEqual(f.doubts(c, 'council'), [])
+        spread = f.clean_contracts([dict(rows[0], ENDDATE=ms('2027-07-01'))])
+        self.assertEqual(len(f.doubts(spread, 'council')), 1)
+
     def test_orders_only(self):
         rows = [(date(2026, 3, 1), 3e5, 'DGS', 'X1'), (date(2026, 3, 1), 9e5, 'OAG', 'X2')]
         self.assertEqual(f.rule_orders(rows, date(2026, 11, 20), 'mayor')['usd'], 300_000)
