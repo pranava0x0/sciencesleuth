@@ -438,12 +438,13 @@ def rule_window(contracts, gift_day, kind, unnamed=False):
 
 
 def doubts(contracts, kind):
-    """What to look up by hand before calling these contracts covered."""
+    """What to look up by hand, contract by contract, before calling a gift covered."""
     out = []
-    if any(c['award'] < RULE_START + timedelta(days=365) for c in contracts):
-        out.append('awarded in the first year of the rule: exempt if it was advertised before 9 November 2022')
-    if kind == 'council' and contracts and not any(yearly(c) > COUNCIL_FLOOR for c in contracts):
-        out.append('may not pass $1 million in 12 months, so may not have needed Council approval')
+    for c in contracts:
+        if c['award'] < RULE_START + timedelta(days=365):
+            out.append(f"{c['number']}: awarded in the first year of the rule, so exempt if it was advertised before 9 November 2022")
+        if kind == 'council' and yearly(c) <= COUNCIL_FLOOR:
+            out.append(f"{c['number']}: may not pass $1 million in 12 months, so may not have needed Council approval")
     return out
 
 

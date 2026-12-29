@@ -142,6 +142,8 @@ class Links(unittest.TestCase):
         self.assertEqual(f.doubts(c(1.5e6, '2024-01-01', '2026-12-31'), 'mayor'), [])
         self.assertEqual(len(f.doubts(c(2e6, '2022-12-19', '2023-12-18'), 'mayor')), 1)
         self.assertEqual(f.doubts([], 'council'), [])
+        big = f.clean_contracts([contract('C2', 'A B', 2e6, '2024-01-01', '2024-12-31')])
+        self.assertTrue(f.doubts(c(1.5e6, '2024-01-01', '2026-12-31') + big, 'council')[0].startswith('C1:'))
 
     def test_orders_only(self):
         rows = [(date(2026, 3, 1), 3e5, 'DGS', 'X1'), (date(2026, 3, 1), 9e5, 'OAG', 'X2')]
