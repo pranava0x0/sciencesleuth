@@ -287,6 +287,14 @@ def clean_orders(rows):
     return [r for r in best if (r['POTOTAL'] or 0) > 0 and not (r['STATUS'] or '').lower().startswith('cancel') and company_key(r['SUPPLIER'])]
 
 
+def yearly(row):
+    """Dollars for each 12 months of one row's own term, or its whole amount when the term is a year or less or undated.
+    An option year has its own row and amount, so a row must not be spread over the whole contract."""
+    start, end = day(row['STARTDATE']) or day(row['AWARDDATE']), day(row['ENDDATE'])
+    days = (end - start).days if start and end else 0
+    return (row['CONTRACTAMOUNT'] or 0) / (days / 365.25 if days > 366 else 1)
+
+
 def clean_contracts(rows):
     """One record per contract number and vendor. The table has a row per version and option period, so take the
     largest amount seen, the first award, the last end date, the usual method and every agency named, rather than adding
@@ -302,7 +310,7 @@ def clean_contracts(rows):
         return min(seen, key=lambda x: (-seen[x], x), default='')
     return [dict(number=n, vendor=v, name=usual(g, 'SUPPLIER'), names=sorted({r['SUPPLIER'] for r in g}), title=usual(g, 'TITLE'),
                  agency=together(r['AGENCY_ACRONYM'] for r in g), award=min(filter(None, (day(r['AWARDDATE']) or day(r['STARTDATE']) for r in g)), default=None),
-                 end=max(filter(None, (day(r['ENDDATE']) for r in g)), default=None), amount=max(r['CONTRACTAMOUNT'] or 0 for r in g),
+                 end=max(filter(None, (day(r['ENDDATE']) for r in g)), default=None), amount=max(r['CONTRACTAMOUNT'] or 0 for r in g), year_usd=max(map(yearly, g)),
                  method=usual(g, 'PROCUREMENTMETHODDESCRIPTION'), market=usual(g, 'MARKETTYPE'), rows=len(g)) for (n, v), g in groups.items()]
 
 
@@ -406,12 +414,6 @@ def favor(orders, contracts, certified=(), p=FAVOR, unfinished=None):
     return out
 
 
-def yearly(contract):
-    """Dollars for each 12 months, or the whole amount when the contract is shorter or has no end date."""
-    years = (contract['end'] - contract['award']).days / 365 if contract['award'] and contract['end'] else 1
-    return contract['amount'] / max(years, 1)
-
-
 def rule_window(contracts, gift_day, kind, unnamed=False):
     """Contracts that made the company 'covered' toward this office on the day of the gift, or [] if under the floor.
 
@@ -443,7 +445,7 @@ def doubts(contracts, kind):
     for c in contracts:
         if c['award'] < RULE_START + timedelta(days=365):
             out.append(f"{c['number']}: awarded in the first year of the rule, so exempt if it was advertised before 9 November 2022")
-        if kind == 'council' and yearly(c) <= COUNCIL_FLOOR:
+        if kind == 'council' and c['year_usd'] <= COUNCIL_FLOOR:
             out.append(f"{c['number']}: may not pass $1 million in 12 months, so may not have needed Council approval")
     return out
 
