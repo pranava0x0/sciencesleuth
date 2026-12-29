@@ -1,0 +1,32 @@
+{
+ "day": "20261015",
+ "hours": 6,
+ "tones_found_before_planting": 513,
+ "planted_call": "4 to 8 s long, 46 to 52 Hz, falling 0.15 Hz per second, one every 97 s",
+ "results": [
+  {
+   "loudness_db_vs_noise_in_45_to_55_hz": -6,
+   "planted": 217,
+   "found": 35,
+   "matched_by_tones_already_there": 6
+  },
+  {
+   "loudness_db_vs_noise_in_45_to_55_hz": 0,
+   "planted": 217,
+   "found": 148,
+   "matched_by_tones_already_there": 6
+  },
+  {
+   "loudness_db_vs_noise_in_45_to_55_hz": 6,
+   "planted": 217,
+   "found": 211,
+   "matched_by_tones_already_there": 6
+  },
+  {
+   "loudness_db_vs_noise_in_45_to_55_hz": 12,
+   "planted": 217,
+   "found": 215,
+   "matched_by_tones_already_there": 6
+  }
+ ]
+}
