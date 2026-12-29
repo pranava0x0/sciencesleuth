@@ -463,7 +463,9 @@ def links(orders, contracts, contributions, owners, certified, offices=None, off
                 for v in by_alias.get(k, ()):
                     if pk:
                         own[v].add(pk)
-    confirmed = {v: {person_key(n) for n in names} - {None} for v, names in (officers or {}).items()}
+    confirmed = defaultdict(set)
+    for v, names in (officers or {}).items():   # a key may give the trade name too, as in 'EXAMPLE T A OTHER'
+        confirmed[company_key(re.sub(r'\bT A\b', 'T/A', v))] |= {person_key(n) for n in names} - {None}
     for v, ps in confirmed.items():
         own[v] |= ps
     owner_of = defaultdict(set)

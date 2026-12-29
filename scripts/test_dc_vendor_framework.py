@@ -108,6 +108,7 @@ class Links(unittest.TestCase):
         self.assertEqual(f.links(*args), [])
         r = f.links(*args, officers={'ACME PAINT': ['Doe, Jane']})[0]
         self.assertEqual(r['named'][0]['employer_match'], 'confirmed officer')
+        self.assertEqual([x['key'] for x in f.links(*args, officers={'ACME PAINT T A BRIGHT WALLS': ['Doe, Jane']})], ['ACME PAINT'])
 
     def test_rule_edges(self):
         c = lambda *a, **k: f.clean_contracts([contract('C1', 'A B', *a, **k)])
