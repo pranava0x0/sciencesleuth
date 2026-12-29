@@ -23,6 +23,7 @@ FIGURE = ROOT / "docs/assets/lake-floods.png"
 PHONE_FIGURE = ROOT / "docs/assets/lake-floods-mobile.png"
 PATCH = 1500  # metres; radius of the circle whose middle value is reported
 KEEP_OUT = 5000  # metres around each patch left out when lining maps up
+ENOUGH = 3000  # pixels needed to fit the plane
 EDGE = 1  # metres of change that marks the edge of a patch for the volume
 RED, BLUE = "#d03b3b", "#2a78d6"
 
@@ -52,10 +53,12 @@ def layout(site):
 def level(diff, quiet, rows, cols):
     """Remove a flat plane fitted to ground away from the patches."""
     use = quiet & np.isfinite(diff)
-    if use.sum() < 3000:
+    if use.sum() < ENOUGH:
         return None
     use &= abs(diff - np.nanmedian(diff[use])) < 6
     for _ in range(3):
+        if use.sum() < ENOUGH:
+            return None
         fit = np.linalg.lstsq(np.c_[np.ones(use.sum()), rows[use], cols[use]], diff[use], rcond=None)[0]
         flat = diff - (fit[0] + fit[1] * rows + fit[2] * cols)
         use &= abs(np.nan_to_num(flat, nan=99)) < 2
@@ -92,9 +95,10 @@ def measure(site):
     for key, distance in away.items():
         sign = -1 if key == "upper" else 1
         nearest = distance == np.min(list(away.values()), axis=0)
-        patch = nearest & (distance < 4000) & (sign * late > EDGE)
+        counted = nearest & (distance < 4000)
+        patch = counted & (sign * late > EDGE)
         volumes[key] = {"millionM3": round(float(late[patch].sum() * (PIXEL / scale) ** 2 / 1e6)),
-                        "coveredShare": round(float(np.isfinite(late[distance < 3000]).mean()), 2)}
+                        "coveredShare": round(float(np.isfinite(late[counted]).mean()), 2)}
     site["strips"] = [n for n in site["strips"] if n in used]
     site["maps"] = {k: sorted(v) for k, v in dated.items()}
     site["volumes"] = volumes
