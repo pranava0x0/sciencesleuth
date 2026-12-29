@@ -21,6 +21,7 @@ from rasterio.warp import transform
 DATA = ROOT / "docs/data/lake-floods.json"
 FIGURE = ROOT / "docs/assets/lake-floods.png"
 PHONE_FIGURE = ROOT / "docs/assets/lake-floods-mobile.png"
+CARD = ROOT / "docs/assets/lake-floods-card.png"
 PATCH = 1500  # metres; radius of the circle whose middle value is reported
 KEEP_OUT = 5000  # metres around each patch left out when lining maps up
 ENOUGH = 3000  # pixels needed to fit the plane
@@ -128,6 +129,7 @@ def draw(sites, maps):
             draw_series(bottom, site)
         figure.tight_layout()
         figure.savefig(path, dpi=120, metadata={"Software": None})
+    plt.imsave(CARD, plt.imread(FIGURE)[103:444, 93:441], metadata={"Software": None})  # first map, for the home page
 
 
 def draw_map(axis, site, late, colours):
