@@ -23,6 +23,8 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from dc_dates import order_time
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / 'data/raw/new/vendor-framework'
 BASE = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/'
@@ -155,6 +157,11 @@ def office(committee, extra=None):
 
 def day(ms):
     return datetime.fromtimestamp(ms / 1000, timezone.utc).date() if isinstance(ms, (int, float)) else None
+
+
+def order_date(ms):
+    """Order timestamps carry the Eastern offset twice (see dc_dates.py); the other layers don't."""
+    return order_time(ms).date() if isinstance(ms, (int, float)) else None
 
 
 def get(url, tries=4):
@@ -372,7 +379,7 @@ def links(orders, contracts, contributions, owners, certified, offices=None, off
     keys, total, placed = defaultdict(set), Counter(), defaultdict(list)
     for r in orders:
         k = company_key(r['SUPPLIER']); total[k] += r['POTOTAL']; keys[k] |= company_keys(r['SUPPLIER']) | {k}
-        d = day(r.get('ORDEREDDATE'))
+        d = order_date(r.get('ORDEREDDATE'))
         if d:
             placed[k].append((d, r['POTOTAL'], (r['AGENCY_ACRONYM'] or '').strip(), (r['CONTRACTNUMBER'] or '').strip()))
     con = defaultdict(list)

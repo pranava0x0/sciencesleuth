@@ -87,6 +87,13 @@ class Links(unittest.TestCase):
         self.assertIsNone(f.rule_orders(rows, date(2026, 11, 20), 'exempt'))
 
 
+    def test_order_dates_use_the_order_layer_correction(self):
+        stamp = 1708478025000                                   # PO684329-V3: 21 Feb 2024 in UTC, placed 20 Feb
+        self.assertEqual(f.day(stamp), date(2024, 2, 21))
+        self.assertEqual(f.order_date(stamp), date(2024, 2, 20))
+        self.assertIsNone(f.order_date(None))
+
+
 class Favor(unittest.TestCase):
     def test_signs(self):
         orders = [order(str(i), 'Acme Paint LLC', 95_000, '2022' if i < 20 else '2023', con='') for i in range(40)]
