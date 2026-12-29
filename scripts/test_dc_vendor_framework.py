@@ -36,6 +36,25 @@ class Names(unittest.TestCase):
         self.assertEqual([f.office(x) for x in ('Zed for Mayor', 'Zed Ward 5', 'Zed for Attorney General', 'Friends of Zed', 'Zed for State Board of Education Ward 2', 'Ward 4 Democrats', 'DC Proud 2023', 'Example DC IEC', 'Zed Constituent Services Fund', "Mayor Bowser's Constituent Service Fund")],
                          ['mayor', 'council', 'attorney general', '', 'school board', 'party', 'exempt', 'independent', 'council', 'mayor'])
 
+    def test_trade_names_stay_with_the_legal_name(self):
+        for name in ('Acme Paint LLC d/b/a Bright Walls', 'ACME PAINT DBA BRIGHT WALLS', 'Acme Paint, Inc. D.B.A. Bright Walls', 'Acme Paint T/A Bright Walls'):
+            self.assertEqual(f.company_key(name), 'ACME PAINT', name)
+        self.assertEqual(f.company_key('DBA Systems Inc'), 'SYSTEMS')
+
+    def test_short_names(self):
+        self.assertEqual(f.employer_match('F3', f.company_keys('F3, Inc.')), 'exact')
+        self.assertEqual(f.company_keys('N/A') & {'NA'} | f.company_keys('NA'), set())
+
+    def test_party_words_do_not_hide_the_office(self):
+        self.assertEqual([f.office(x) for x in ('Democrats for Zed for Mayor', 'Democrats for Zed Ward 5', 'Ward Three Democratic Committee', 'Democrats for Example Reform-DC')],
+                         ['mayor', 'council', 'party', 'party'])
+
+    def test_wording_of_no_competition(self):
+        for m in ('Not Competed', 'Without Competition', 'Not Openly Competed', 'Without Full and Open Competition', 'Non-Competitive', 'Noncompetitive'):
+            self.assertIs(f.noncompetitive(m), True, m)
+        for m in ('Competitive Sealed Proposal (RFP)', 'Full and Open Competition', 'Small Purchase'):
+            self.assertIs(f.noncompetitive(m), False, m)
+
     def test_method(self):
         self.assertEqual([f.noncompetitive(m) for m in ('Sole Source', 'Exempt From Competition', 'Competitive Sealed Bid (IFB)', 'Human Care Agreements', '')], [True, True, False, None, None])
         self.assertEqual(f.company_key('A &amp; B Paint, Inc.'), f.company_key('A and B Paint'))
@@ -58,6 +77,30 @@ class Links(unittest.TestCase):
         r = self.run_links([gift('Doe, Jane', 5, '2024-05-01', employer='AcmePaint'), gift('ACMEPAINT LLC', 5, '2024-05-01', 'Corporation')])['ACME PAINT']
         self.assertEqual([r['sums'][g]['gifts'] for g in 'ABCD'], [1, 1, 0, 0])
         self.assertEqual(f.employer_match('A B Co', {'AB'}), '')
+
+    def test_refunds(self):
+        g = [gift('Acme Paint LLC', 500, '2024-05-01', 'Corporation'), gift('Acme Paint LLC', 300, '2024-05-02', 'Corporation'), gift('ACME PAINT LLC', -400, '2024-06-01', 'Corporation')]
+        self.assertEqual(self.run_links(g)['ACME PAINT']['sums']['A'], dict(gifts=1, usd=400))
+        self.assertEqual(self.run_links(g[:1] + [gift('Acme Paint LLC', -500, '2024-06-01', 'Corporation')]), {})
+        self.assertEqual(g[0]['AMOUNT'], 500)
+        self.assertEqual(self.run_links([gift('Acme Paint LLC', -500, '2024-04-01', 'Corporation'), g[0]])['ACME PAINT']['sums']['A']['usd'], 500)
+
+    def test_blank_donor_type(self):
+        def run(name, employer=''):
+            return f.links([order('1', 'Jane Doe LLC', 3e5)], [], [gift(name, 70, '2024-05-01', '', employer)], [dict(NAME='Jane Doe', BUSINESSNAME='Jane Doe LLC', STATUS='Active')], [])[0]
+        self.assertEqual((run('Jane Doe')['sums']['A']['gifts'], run('Jane Doe')['sums']['D']['gifts'], run('Jane Doe')['named']), (0, 1, []))
+        self.assertEqual(self.run_links([gift('Acme Paint LLC', 70, '2024-05-01', '')])['ACME PAINT']['sums']['A']['gifts'], 1)
+
+    def test_agency_not_recorded(self):
+        for rows, covered, unnamed in ((['', ''], 0, 1), (['', 'DGS'], 1, 0), (['DGS', ''], 1, 0), (['OCP', 'OAG'], 0, 0), (['OAG', 'OCP'], 0, 0)):
+            cs = [contract('C1', 'Acme Paint LLC', 3e5, '2024-01-01', '2024-12-31', ag=a) for a in rows]
+            r = self.run_links([gift('Acme Paint LLC', 500, '2024-05-01', 'Corporation')], cs)['ACME PAINT']
+            self.assertEqual((r['rule_checks'], r['unnamed_checks']), (covered, unnamed), rows)
+
+    def test_contract_without_end_date(self):
+        c = contract('C1', 'Acme Paint LLC', 3e5, '2024-01-01', '2024-12-31'); c['ENDDATE'] = None
+        r = self.run_links([gift('Acme Paint LLC', 500, '2026-05-01', 'Corporation')], [c])['ACME PAINT']
+        self.assertEqual(r['named'][0]['covered_by'][0][3], 'no end date')
 
     def test_confirmed_officer(self):
         g = [gift('Jane Doe', 70, '2024-05-01', employer='Self')]
@@ -102,6 +145,24 @@ class Favor(unittest.TestCase):
         r = f.favor(orders, cs)[0]
         self.assertEqual(r['key'], 'ACME PAINT')
         self.assertEqual(set(r['flags']), {'large share of one agency, repeatedly', 'most contract value awarded without open competition', 'many orders just under $100,000', 'keeps winning contracts', 'most order value cites no contract'})
+
+    def test_order_shared_by_offices(self):
+        rows = [order('1', 'A B', 5, ag=a) for a in ('MOAA', 'EOM', '')]
+        self.assertEqual([r['AGENCY_ACRONYM'] for r in f.clean_orders(rows)], ['EOM/MOAA'])
+        self.assertEqual(f.clean_orders(rows), f.clean_orders(rows[::-1]))
+        self.assertEqual([f.mayoral(a) for a in ('EOM/MOAA', 'OCP/OAG', '')], [True, False, None])
+
+    def test_compare(self):
+        scored, linked = [], []
+        for total, some, n1, few, n0 in ((2e6, 4, 10, 20, 100), (6e6, 6, 20, 10, 100), (3e7, 0, 0, 3, 10)):   # made-up counts
+            for signs, gave, n in ((2, some, n1), (0, few, n0)):
+                for i in range(n):
+                    k = f'{total}{signs}{i}'
+                    scored.append(dict(key=k, total=total, signs=signs)); linked.append(dict(key=k, named=[1] * (i < gave)))
+        r = f.compare(scored, linked)
+        # by hand: (4*80/110 + 6*90/120) / (6*20/110 + 14*10/120) = 7.409 / 2.258
+        self.assertAlmostEqual(r['odds_ratio'], 3.282, 3); self.assertTrue(0.01 < r['p'] < 0.05)
+        self.assertEqual(f.compare([], [])['p'], 1)
 
     def test_orders_deduplicated(self):
         a, b = order('1', 'A B', 5), order('1', 'A B', 5); a['AGENCY_ACRONYM'] = ''
