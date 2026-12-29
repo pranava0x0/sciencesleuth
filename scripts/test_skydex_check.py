@@ -102,6 +102,14 @@ Body""")
         self.assertFalse(self.found('GJ 1', 'the star GJ 1.2'))
         self.assertTrue(self.found('GJ 1', 'the star GJ 1.'))
 
+    def test_decimal_points_and_gaps_between_numbers_count(self):
+        for name, text in (('KOI-7833.01', 'KOI-783301'), ('GJ 1.2', 'GJ 12'), ('KOI-7833.01', 'KOI-7833 01'),
+                           ('BD+20 307', 'BD+20307')):
+            self.assertFalse(self.found(name, text), name)
+        for name, text in (('KOI-7833.01', 'the signal koi 7833.01'), ('GJ 1.2', 'GJ1.2'),
+                           ('J123456.7+012345.6', 'SDSS J123456.7+012345.6')):
+            self.assertTrue(self.found(name, text), name)
+
     def run_cli(self, *argv):
         """Run main() on a two-entry local copy; return (exit code, printed text)."""
         with tempfile.TemporaryDirectory() as folder:

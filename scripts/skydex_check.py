@@ -222,11 +222,13 @@ def name_finder(name):
     'WASP-12' matches 'WASP-12b'. Signs count: 'BD+20 307' never matches 'BD-20 307', nor J1234+5678 J1234-5678."""
     gap = r"[\s\-_.:;/'()\[\]=*`,&#\u00b0]*"
     pattern, previous = '', ''
-    for sign, part in re.findall(r'([+\-]?)\s*([^\W\d_]+|\d+)', plain(name)):
-        if pattern and part.isdigit() and sign == '+':
+    for point, sign, part in re.findall(r'((?<=\d)\.(?=\d))?([+\-]?)\s*([^\W\d_]+|\d+)', plain(name)):
+        if point:  # 'KOI-7833.01' is not 'KOI-783301'
+            pattern += r'\s*\.\s*'
+        elif pattern and part.isdigit() and sign == '+':
             pattern += r'\s*\+\s*'
         elif pattern and part.isdigit() and previous.isdigit():
-            pattern += r'\s*-\s*' if sign else gap.replace(r'\-', '')
+            pattern += r'\s*-\s*' if sign else gap.replace(r'\-', '')[:-1] + '+'
         elif pattern:
             pattern += gap if part.isdigit() else gap.replace('[', '[+', 1)
         pattern += re.escape(part)
