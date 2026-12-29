@@ -79,6 +79,10 @@ Body""")
         self.assertEqual(fields['uat'], ['Stars', 'Novae, dwarf'])
         self.assertEqual((fields['coords.ra_deg'], fields['coords.dec_deg']), ('185.99', '-3.13'))
 
+    def test_windows_line_endings(self):
+        row = sc.record('findings/sample-entry.md', ENTRY.replace('\n', '\r\n'))
+        self.assertEqual((row['ra'], row['identifiers']), (274.6417, ['V6345 Sgr', 'Nova WISE']))
+
     def test_signs_count_after_letters_too(self):
         self.assertTrue(self.found('BD+20 307', 'the star BD+20 307'))
         self.assertTrue(self.found('BD+20 307', 'the star BD +20\u00b0307'))

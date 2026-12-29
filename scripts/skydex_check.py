@@ -103,6 +103,7 @@ def value_of(first, lines):
 
 def front_matter(text):
     """Return (fields, body). Reads the plain YAML the ledger uses, one level deep; sub-keys become 'key.sub'."""
+    text = text.replace('\r\n', '\n')
     match = re.match(r'---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)', text, re.S)
     if not match:
         return {}, text
