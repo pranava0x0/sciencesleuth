@@ -33,7 +33,8 @@ Verdicts are `supported`, `partly supported`, `undecided`, `not supported` and `
 and `--k 4` to `draw`. Run the tests with `python3 -m unittest tests/test_skydex_audit.py`.
 
 Readers and auditors can be people or AI agents. Auditors must not open `scores.json` or `groups_SEALED.json`.
-`LOCK.txt` records a fingerprint of the scores and groups with the time, so later changes show.
+`LOCK.txt` records the time and a fingerprint of the ratings and groups, and `tally` stops if one of those files has changed. Someone could
+rewrite the lock too, so post or save a copy of it elsewhere before the audits. Undecided audits are counted but left out of the comparison.
 
 ## Good practice
 
@@ -52,7 +53,8 @@ Readers and auditors can be people or AI agents. Auditors must not open `scores.
 - `blind` hides names, links and status, but writing style, object names and stray mentions can remain. It lists entries whose text
   mentions a withdrawal or refutation; read those before you use them. Entries over 15,000 characters are cut.
 - `blind` skips entries that have a follow-up, and uses each entry's current text.
-- `no_known_check` looks at one field. Some entries describe their search elsewhere.
+- `flags` finds common wording only, so no flag does not mean the searches worked. `no_known_check` looks at one field, and some entries
+  describe their search elsewhere. `lookup_failed` also fires when a search failed and was then repeated. `p_product` needs three or more factors.
 - The results above came from the working scripts this kit was cleaned up from, on a narrower pool of entries.
 - Ten against ten shows only a large difference: 4 failures against 0 gives p = 0.043.
 

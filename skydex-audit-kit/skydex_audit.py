@@ -15,15 +15,19 @@ import yaml
 
 VERDICTS = ("supported", "partly supported", "undecided", "not supported", "already known")
 FAILS = {"not supported", "already known"}
-NEW = re.compile(r"\b(new|first|uncatalog\w*|unreported|previously unknown|discover\w*)\b", re.I)
+NEW = re.compile(r"(?<!\bnot )(?<!\bnot a )\b(new|newly|first|uncatalog\w*|unreported|previously unknown|discover\w*)\b", re.I)
 FAILED_LOOKUP = re.compile(
-    r"[^.\n]{0,70}(?:timed? ?out|unavailable|was offline|was down|returned (?:an )?error"
-    r"|could not (?:be )?(?:search|quer|check|reach|retriev)\w*|not (?:checked|searched))[^.\n]{0,60}", re.I)
+    r"[^.\n]{0,70}(?:timed? ?out|unavailable|unreachable|\boffline\b|(?:was|were|is) down\b|returned (?:an )?error|HTTP [45]\d\d"
+    r"|could not (?:be )?(?:search|quer|check|reach|retriev)\w*|\bnot (?:checked|searched|queried|reached|reachable))[^.\n]{0,60}", re.I)
 P_PRODUCT = re.compile(r"p[_\w,{}]*\s*[×·*]\s*p[_\w,{}]*(?:\s*[×·*]\s*p[_\w,{}]*)+")
 COMBINED_P = re.compile(r"fisher|brown'?s method|stouffer|harmonic mean p", re.I)
 # fields that identify the author or give away the outcome
 HIDE = {"id", "discoverer", "github", "credit", "images", "viewer", "viewer_data", "plot", "reproduce", "uat", "hunt",
-        "withdrawn", "status", "equation", "orcid", "affiliation", "author"}
+        "withdrawn", "status", "equation", "orcid", "affiliation", "author", "reported_to", "data_credit", "superseded_by"}
+# words in the finder's field that are tools or everyday words, not names
+NOT_NAMES = {"Claude", "Anthropic", "OpenAI", "Codex", "Gemini", "Google", "Code", "Discovery", "Well", "Project", "Epic", "Sky",
+             "Rush", "River", "Will", "Friend", "Anonymous", "University", "Institute", "Observatory", "Independent", "The", "With",
+             "Gaia", "TESS", "Kepler", "Roman", "Euclid", "ZTF", "NASA", "ESA", "Team", "Survey", "Astronomy", "Research"}
 
 
 def flags_for(meta, text):
@@ -73,9 +77,13 @@ def blind_text(meta, body, limit=15000):
     t = re.sub(r"findings/(?:code|assets)/[^\s)\]'\"`]+", "[file]", t)
     if meta.get("id"):
         t = t.replace(str(meta["id"]), "[this entry]")
-    # the finder's name and handle, without the brackets, tool names and joining words around them
-    for who in re.findall(r"@([\w-]+)", str(meta.get("discoverer"))) + re.findall(r"[A-Z][\w.'-]+(?: [A-Z][\w.'-]+)+", str(meta.get("discoverer"))):
-        t = re.sub(rf"(?<!\w){re.escape(who)}(?!\w)", "[person]", t, flags=re.I)
+    finder = str(meta.get("discoverer") or "")
+    for handle in re.findall(r"@([\w-]+)", finder):
+        t = re.sub(rf"(?<!\w){re.escape(handle)}(?!\w)", "[person]", t, flags=re.I)
+    # each part of the finder's name: capitalised words of any alphabet, matched with their capitals
+    for name in set(re.findall(r"[^\W\d_][\w'\u2019-]{2,}", re.sub(r"@[\w-]+", "", finder))) - NOT_NAMES:
+        if name[0].isupper():
+            t = re.sub(rf"(?<!\w)(?:[^\W\d_]\. ?)*{re.escape(name)}(?!\w)", "[person]", t)
     t = re.sub(r"\(?@[\w-]+\)?", "[person]", t)
     return t if len(t) <= limit else t[:limit] + "\n[text cut here for length; do not count that against the entry]"
 
@@ -136,10 +144,14 @@ def cmd_blind(a):
     print("Give each set file to a fresh reader with READER.md; save answers as scores_setNN.json beside it.")
 
 
-def read_json(path, hint):
+def read_json_text(path, hint):
     if not path.exists():
         sys.exit(f"{path} not found: {hint}")
-    return json.loads(path.read_text())
+    return path.read_text()
+
+
+def read_json(path, hint):
+    return json.loads(read_json_text(path, hint))
 
 
 def lock(out, name):
@@ -149,19 +161,33 @@ def lock(out, name):
     return h
 
 
+def check_lock(out):
+    """Stop if a file changed after draw. This catches accidents; keep a copy of LOCK.txt elsewhere to catch more."""
+    locked = [line.split() for line in read_json_text(out / "LOCK.txt", "run draw first, or check --out").splitlines()]
+    names = {name for _, _, name in locked}
+    if not {"key.json", "scores.json", "groups_SEALED.json", "audit_list.json"} <= names:
+        sys.exit(f"{out / 'LOCK.txt'} is incomplete: the draw cannot be trusted")
+    for _, digest, name in locked:
+        if not (out / name).exists() or hashlib.sha256((out / name).read_bytes()).hexdigest() != digest:
+            sys.exit(f"{name} is missing or has changed since the draw: the comparison would not be valid")
+
+
 def cmd_draw(a):
     out = pathlib.Path(a.out)
     if (out / "groups_SEALED.json").exists():
         sys.exit("groups are already drawn; drawing again would break the test")
-    key, reads = read_json(out / "key.json", "run blind first, or check --out"), []
+    key, reads, used = read_json(out / "key.json", "run blind first, or check --out"), [], ["key.json"]
     for rd in ("read1", "read2"):
         s, files = {}, sorted((out / rd).glob("scores_*.json"))
         if not files:
             sys.exit(f"no scores_*.json in {out / rd}: run the readers first (READER.md)")
+        used += [f"{rd}/{f.name}" for f in files]
         for f in files:
             for x in json.loads(f.read_text()):
-                if not 0 <= x["p_fail"] <= 100:
-                    sys.exit(f"{f}: {x['entry']} has p_fail {x['p_fail']}, outside 0 to 100")
+                if type(x["p_fail"]) not in (int, float) or not 0 <= x["p_fail"] <= 100:
+                    sys.exit(f"{f}: {x['entry']} has p_fail {x['p_fail']!r}, not a number from 0 to 100")
+                if x["entry"] in s:
+                    sys.exit(f"{f}: {x['entry']} was already scored in {rd}")
                 s[x["entry"]] = x["p_fail"]
         if set(s) != set(key):
             sys.exit(f"{rd}: missing {sorted(set(key) - set(s))}, unexpected {sorted(set(s) - set(key))}")
@@ -179,7 +205,7 @@ def cmd_draw(a):
     (out / "scores.json").write_text(json.dumps({key[n]: score[n] for n in key}, indent=0))
     (out / "groups_SEALED.json").write_text(json.dumps({key[n]: "riskiest" if n in top else "random" for n in mix}))
     (out / "audit_list.json").write_text(json.dumps({f"A{i + 1:02d}": key[n] for i, n in enumerate(mix)}, indent=0))
-    for f in ("scores.json", "groups_SEALED.json", "audit_list.json"):
+    for f in used + ["scores.json", "groups_SEALED.json", "audit_list.json"]:
         print(lock(out, f), f)
     print("Audit everything in audit_list.json with AUDITOR.md before opening groups_SEALED.json or scores.json.")
 
@@ -192,6 +218,7 @@ def fisher_greater(a, b, c, d):
 
 def cmd_tally(a):
     out = pathlib.Path(a.out)
+    check_lock(out)
     ids, groups = (read_json(out / f, "run draw first, or check --out") for f in ("audit_list.json", "groups_SEALED.json"))
     v = read_json(out / "verdicts.json", 'write it as {"A01": "supported", ...}, one verdict per audit')
     if set(v) != set(ids) or not set(v.values()) <= set(VERDICTS):
@@ -199,10 +226,14 @@ def cmd_tally(a):
     c = {g: collections.Counter(v[x] for x in ids if groups[ids[x]] == g) for g in ("riskiest", "random")}
     for g in c:
         print(g, {k: c[g][k] for k in VERDICTS})
-    n = {g: sum(c[g].values()) for g in c}
+    n = {g: sum(c[g].values()) - c[g]["undecided"] for g in c}  # an undecided audit is not a pass
     bad = {g: sum(c[g][k] for k in FAILS) for g in c}
-    print(f"failed: {bad['riskiest']} of {n['riskiest']} against {bad['random']} of {n['random']}, one-sided p = "
-          f"{fisher_greater(bad['riskiest'], n['riskiest'] - bad['riskiest'], bad['random'], n['random'] - bad['random']):.3f}")
+    print(f"failed, of the audits that reached a verdict: {bad['riskiest']} of {n['riskiest']} against {bad['random']} of {n['random']}")
+    if not all(n.values()):
+        print("no comparison: one group has no audit that reached a verdict")
+    else:
+        p = fisher_greater(bad["riskiest"], n["riskiest"] - bad["riskiest"], bad["random"], n["random"] - bad["random"])
+        print(f"one-sided p = {p:.3f}")
 
 
 def main():
