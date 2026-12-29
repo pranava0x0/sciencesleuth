@@ -20,6 +20,12 @@ def gift(name, amt, when, kind='Individual', employer='', com='Zed for Mayor'):
     return dict(COMMITTEENAME=com, CANDIDATENAME='Z', ELECTIONYEAR=2026, CONTRIBUTORNAME=name, CONTRIBUTORTYPE=kind, CONTRIBUTIONTYPE='Check', EMPLOYER=employer, AMOUNT=amt, DATEOFRECEIPT=ms(when))
 
 
+class Years(unittest.TestCase):
+    def test_new_fiscal_year_starts_in_october(self):
+        self.assertEqual(f.fiscal_years(date(2026, 9, 30))[-1], '2026')
+        self.assertEqual(f.fiscal_years(date(2026, 10, 1)), ['2022', '2023', '2024', '2025', '2026', '2027'])
+
+
 class Names(unittest.TestCase):
     def test_company(self):
         self.assertEqual(f.company_key('The Acme Paint Co., Inc.'), f.company_key('ACME PAINT, L.L.C.'))
@@ -46,8 +52,8 @@ class Names(unittest.TestCase):
         self.assertEqual(f.company_keys('N/A') & {'NA'} | f.company_keys('NA'), set())
 
     def test_party_words_do_not_hide_the_office(self):
-        self.assertEqual([f.office(x) for x in ('Democrats for Zed for Mayor', 'Democrats for Zed Ward 5', 'Ward Three Democratic Committee', 'Democrats for Example Reform-DC')],
-                         ['mayor', 'council', 'party', 'party'])
+        self.assertEqual([f.office(x) for x in ('Democrats for Zed for Mayor', 'Democrats for Zed Ward 5', 'Ward Three Democratic Committee', 'Democrats for Example Reform-DC', 'Zed for US Senator')],
+                         ['mayor', 'council', 'party', 'party', 'other'])
 
     def test_wording_of_no_competition(self):
         for m in ('Not Competed', 'Without Competition', 'Not Openly Competed', 'Without Full and Open Competition', 'Non-Competitive', 'Noncompetitive'):
@@ -123,6 +129,20 @@ class Links(unittest.TestCase):
         self.assertFalse(f.rule_window(c(3e5, '2024-01-01', '2024-12-31', ag='OAG'), date(2024, 5, 1), 'mayor'))
 
 
+    def test_only_overlapping_contracts_add_up(self):
+        def covered(second_award, second_end):
+            cs = f.clean_contracts([contract('C1', 'A B', 1.5e5, '2024-01-01', '2024-03-31'), contract('C2', 'A B', 1.5e5, second_award, second_end)])
+            return len(f.rule_window(cs, date(2024, 12, 1), 'mayor'))
+        self.assertEqual((covered('2024-03-01', '2024-09-30'), covered('2024-04-01', '2024-09-30')), (2, 0))
+
+    def test_doubts(self):
+        c = lambda *a: f.clean_contracts([contract('C1', 'A B', *a)])
+        self.assertEqual(f.doubts(c(2e6, '2024-01-01', '2024-12-31'), 'council'), [])
+        self.assertEqual(len(f.doubts(c(1.5e6, '2024-01-01', '2026-12-31'), 'council')), 1)
+        self.assertEqual(f.doubts(c(1.5e6, '2024-01-01', '2026-12-31'), 'mayor'), [])
+        self.assertEqual(len(f.doubts(c(2e6, '2022-12-19', '2023-12-18'), 'mayor')), 1)
+        self.assertEqual(f.doubts([], 'council'), [])
+
     def test_orders_only(self):
         rows = [(date(2026, 3, 1), 3e5, 'DGS', 'X1'), (date(2026, 3, 1), 9e5, 'OAG', 'X2')]
         self.assertEqual(f.rule_orders(rows, date(2026, 11, 20), 'mayor')['usd'], 300_000)
@@ -146,6 +166,12 @@ class Favor(unittest.TestCase):
         r = f.favor(orders, cs)[0]
         self.assertEqual(r['key'], 'ACME PAINT')
         self.assertEqual(set(r['flags']), {'large share of one agency, repeatedly', 'most contract value awarded without open competition', 'many orders just under $100,000', 'keeps winning contracts', 'most order value cites no contract'})
+
+    def test_unfinished_year_is_not_a_yearly_share(self):
+        orders = [order(y, 'Acme Paint LLC', 2e6, y) for y in ('2026', '2027')]
+        sign = 'large share of one agency, repeatedly'
+        self.assertIn(sign, f.favor(orders, [])[0]['flags'])
+        self.assertNotIn(sign, f.favor(orders, [], unfinished='2027')[0]['flags'])
 
     def test_order_shared_by_offices(self):
         rows = [order('1', 'A B', 5, ag=a) for a in ('MOAA', 'EOM', '')]

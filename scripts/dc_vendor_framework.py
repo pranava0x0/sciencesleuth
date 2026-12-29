@@ -27,14 +27,23 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from dc_dates import order_time
+from dc_vendor_profiles import NO_CONTRACT
+from detectors.common import PO_LAYER
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / 'data/raw/new/vendor-framework'
 BASE = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/'
 PAGE = 1000
-YEARS = ['2022', '2023', '2024', '2025', '2026']
+
+
+def fiscal_years(today):
+    """Fiscal 2022 up to the one that `today` falls in. DC's fiscal year starts on 1 October of the year before."""
+    return [str(y) for y in range(2022, today.year + (today.month >= 10) + 1)]
+
+
+YEARS = fiscal_years(date.today())
 LAYERS = {
-    'orders': (BASE + 'Government_Operations/MapServer/16', 'OBJECT_ID', 'FISCALYEAR IN (%s)' % ','.join(f"'{y}'" for y in YEARS),
+    'orders': (PO_LAYER, 'OBJECT_ID', 'FISCALYEAR IN (%s)' % ','.join(f"'{y}'" for y in YEARS),
                'PONUMBER,STATUS,CONTRACTNUMBER,SUPPLIER,POTOTAL,FISCALYEAR,AGENCY_ACRONYM,ORDEREDDATE,COMMODITYCODE,COMMODITYNAME'),
     'contracts': (BASE + 'Government_Operations/MapServer/37', 'OBJECTID', '1=1',
                   'CONTRACTNUMBER,SUPPLIER,TITLE,AGENCY_ACRONYM,AGENCY_NAME,AWARDDATE,STARTDATE,ENDDATE,CONTRACTAMOUNT,'
@@ -46,19 +55,25 @@ LAYERS = {
     'owners': (BASE + 'Business_Licensing_and_Grants_WebMercator/MapServer/2', 'OBJECTID', '1=1', 'NAME,BUSINESSNAME,STATUS'),
 }
 
-# Pay-to-play rule, DC Code 1-1163.34a and 1-1161.01: contracts entered on or after this day count, a company is
-# covered once its contracts total this much, and the ban lasts one year past the end of the contract.
+# Pay-to-play rule, DC Code 1-1163.34a and 1-1161.01(10C), as read on 28 December 2026: contracts sought and entered on
+# or after this day count, a company is covered once contracts with overlapping periods total this much, and for goods,
+# services and construction the ban lasts one year past the end of the contract. It covers the company and its senior
+# officers, not owners as such, so check a grade B donor's role. City rules (27 DCMR 3901.3) extend it to council gifts
+# when an agency's contract needs Council approval; the code's own wording on that point is unclear.
 RULE_START = date(2022, 11, 9)
 RULE_FLOOR = 250_000
 RULE_TAIL_DAYS = 365
-# Agencies outside the Mayor's line of authority, so a gift to the Mayor is not covered by their contracts.
-NOT_MAYORAL = {'OAG', 'OCFO', 'CFO', 'COUNCIL', 'DCC', 'UDC', 'DCPL', 'OIG', 'BOE', 'DCBOE', 'OCF', 'PSC', 'OPC', 'DCRB', 'DCHA', 'DCHFA', 'ODCA', 'OAH', 'BEGA', 'PCSB', 'DCPCSB', 'SBOE', 'CJCC', 'OPC', 'WMATA', 'DCWATER'}
+COUNCIL_FLOOR = 1_000_000   # in a 12-month period, DC Code 1-204.51
+# Agencies outside the Mayor's line of authority, so a gift to the Mayor is not covered by their contracts. The rule names
+# none; these are bodies the code sets up as independent (for example 1-603.01(13), 3-101, 6-623.01, 31-3171.02, 42-3531.02).
+NOT_MAYORAL = {'OAG', 'OCFO', 'CFO', 'COUNCIL', 'DCC', 'UDC', 'DCPL', 'OIG', 'BOE', 'DCBOE', 'OCF', 'PSC', 'OPC', 'DCRB', 'DCHA', 'DCHFA', 'ODCA', 'OAH', 'BEGA', 'PCSB', 'DCPCSB', 'SBOE', 'CJCC', 'WMATA', 'DCWATER',
+              'HBX', 'SCDC', 'DCOZ', 'OTA', 'ANC', 'PERB', 'OEA'}
 
 FAVOR = dict(
-    min_total=1_000_000,         # vendors below this in five years are not scored
+    min_total=1_000_000,         # vendors below this since fiscal 2022 are not scored
     share=0.25, share_usd=1_000_000, share_years=2,   # same rule as dc_supplier_years.py
     noncomp_share=0.5, noncomp_usd=500_000,           # half of contract value awarded without competition
-    near=(90_000, 100_000), band=(50_000, 150_000), near_min=8, near_ratio=2.0,   # just under the $100,000 posting line
+    near=(90_000, 100_000), band=(50_000, 150_000), near_min=8, near_ratio=2.0,   # just under the $100,000 small-purchase limit
     repeat_contracts=5, repeat_years=4,
     category_share=0.5, category_usd=2_000_000, category_suppliers=5,
     nocontract_share=0.5, nocontract_usd=500_000)
@@ -76,12 +91,11 @@ OFFICES = {
     'COMMITTEE TO RE - ELECT ZACHARY PARKER 2026': 'council', 'RE-ELECT TRAYON WHITE 2024': 'council', "PHIL'S FUND FOR CITIZEN SERVICE": 'council',
     'RE-ELECT MURIEL BOWSER OUR MAYOR': 'mayor',
     'NEIGHBORS UNITED FOR WARD 6': 'independent', 'WARD 1 RESIDENTS FOR BRIANNE': 'independent', 'COMMITTEE TO RECALL CHARLES ALLEN': 'independent',
-    'PAUL STRAUSS': 'other', 'ANKIT JAIN FOR SENATE': 'other', 'OYE 4 DC': 'other', 'KINLOW FOR US SENATOR': 'other',
+    'PAUL STRAUSS': 'other', 'PAUL STRAUSS COMMITTEE 2026': 'other', 'OYE 4 DC': 'other',
 }
 GOVERNMENT = re.compile(r'\b(GENERAL SERVICES? ADMINISTRATION|US TREASURY|DISTRICT OF COLUMBIA|DC WATER|WASHINGTON METROPOLITAN AREA TRANSIT|GOVERNMENT OF|COUNTY|STATE OF)\b')
 
 LEGAL = {'INC', 'INCORPORATED', 'LLC', 'CORP', 'CORPORATION', 'CO', 'COMPANY', 'LTD', 'LIMITED', 'LP', 'LLP', 'PC', 'PLLC', 'THE', 'LC', 'PLC'}
-NO_CONTRACT = {'', 'N/A', 'NA', 'NONE', 'TBD', 'PO', 'SMALL PURCHASE', 'NO CONTRACT', '0'}
 
 
 TRADE_NAME = re.compile(r'\bD\s*[/.]?\s*B\s*[/.]?\s*A\b\.?|\bT/A\b')
@@ -154,6 +168,8 @@ def office(committee, extra=None):
         return known
     if re.search(r'\bIEC\b|INDEPENDENT EXP|\bPAC\b', c):
         return 'independent'
+    if re.search(r'\b(FOR|4)\b.*\bSENAT(E|OR)\b', c):   # DC's shadow senators hold no contracting power
+        return 'other'
     if re.search(r'\bATTORNEY GENERAL\b|\b(FOR|4) AG\b', c):
         return 'attorney general'
     if re.search(r'\bMAYOR(AL)?\b', c):
@@ -292,7 +308,7 @@ def clean_contracts(rows):
 
 def net_gifts(rows):
     """Gifts less any refund. A negative row takes money off the same donor's latest earlier gifts to the same committee.
-    The city's table had no negative rows on 22 December 2026, so a refund may simply be missing from it."""
+    On 28 December 2026 the city's table had no negative row dated after 2015, so a recent refund may be missing from it."""
     rows = [dict(r) for r in rows]
     earlier = defaultdict(list)
     for r in sorted((r for r in rows if r['AMOUNT'] and r['DATEOFRECEIPT']), key=lambda r: (r['DATEOFRECEIPT'], r['AMOUNT'] < 0)):
@@ -322,7 +338,9 @@ def noncompetitive(method):
     return None
 
 
-def favor(orders, contracts, certified=(), p=FAVOR):
+def favor(orders, contracts, certified=(), p=FAVOR, unfinished=None):
+    """Score each vendor on six signs. A fiscal year that is still running (`unfinished`) is left out of the yearly shares,
+    because one early order can look like a large part of an agency's year."""
     agency_year, sup_agency_year = Counter(), Counter()
     cat, cat_sup = Counter(), Counter()
     v = defaultdict(lambda: dict(total=0.0, orders=0, years=set(), agencies=Counter(), near=0, band=0, nocon=0.0, names=Counter()))
@@ -347,7 +365,7 @@ def favor(orders, contracts, certified=(), p=FAVOR):
     big_share, big_cat = defaultdict(lambda: defaultdict(list)), defaultdict(list)
     for (k, ag, fy), amt in sup_agency_year.items():
         s = amt / agency_year[ag, fy]
-        if s >= p['share'] and amt >= p['share_usd']:
+        if fy != unfinished and s >= p['share'] and amt >= p['share_usd']:
             big_share[k][ag].append((fy, round(s, 3)))
     for (c, k), amt in cat_sup.items():
         if suppliers[c] >= p['category_suppliers'] and amt >= p['category_usd'] and amt / cat[c] >= p['category_share']:
@@ -388,12 +406,21 @@ def favor(orders, contracts, certified=(), p=FAVOR):
     return out
 
 
+def yearly(contract):
+    """Dollars for each 12 months, or the whole amount when the contract is shorter or has no end date."""
+    years = (contract['end'] - contract['award']).days / 365 if contract['award'] and contract['end'] else 1
+    return contract['amount'] / max(years, 1)
+
+
 def rule_window(contracts, gift_day, kind, unnamed=False):
     """Contracts that made the company 'covered' toward this office on the day of the gift, or [] if under the floor.
 
-    The ban also covers the bidding period, which the table does not date, so this misses earlier gifts. The council
-    test uses contracts above $1 million, the usual line for Council approval. A contract with no end date counts as still
-    running. One with no agency on record counts toward the Mayor only with unnamed=True."""
+    Only contracts that ran at the same time are added up. The ban also covers the bidding period, which the table does not
+    date, so this misses earlier gifts. The council test uses contracts above $1 million in all; doubts() says
+    which of them may not pass that in 12 months. A contract with no end date counts as still running. One with no agency
+    on record counts toward the Mayor only with unnamed=True."""
+    if kind not in {'mayor', 'council', 'attorney general'}:
+        return []
     hit = []
     for c in contracts:
         if not c['award'] or c['award'] < RULE_START or gift_day < c['award']:
@@ -402,10 +429,22 @@ def rule_window(contracts, gift_day, kind, unnamed=False):
             continue
         if kind == 'mayor' and not (mayoral(c['agency']) or unnamed and not c['agency']) or kind == 'attorney general' and 'OAG' not in agencies(c['agency']):
             continue
-        if kind == 'council' and c['amount'] <= 1_000_000:
+        if kind == 'council' and c['amount'] <= COUNCIL_FLOOR:
             continue
         hit.append(c)
-    return hit if kind in {'mayor', 'council', 'attorney general'} and sum(c['amount'] for c in hit) >= RULE_FLOOR else []
+    groups = [[c for c in hit if c['award'] <= d['award'] and (not c['end'] or c['end'] >= d['award'])] for d in hit]
+    best = max(groups, key=lambda g: sum(c['amount'] for c in g), default=[])
+    return best if sum(c['amount'] for c in best) >= RULE_FLOOR else []
+
+
+def doubts(contracts, kind):
+    """What to look up by hand before calling these contracts covered."""
+    out = []
+    if any(c['award'] < RULE_START + timedelta(days=365) for c in contracts):
+        out.append('awarded in the first year of the rule: exempt if it was advertised before 9 November 2022')
+    if kind == 'council' and contracts and not any(yearly(c) > COUNCIL_FLOOR for c in contracts):
+        out.append('may not pass $1 million in 12 months, so may not have needed Council approval')
+    return out
 
 
 def rule_orders(rows, gift_day, kind):
@@ -520,6 +559,7 @@ def links(orders, contracts, contributions, owners, certified, offices=None, off
             mine, when = con.get(v, []), date.fromisoformat(g['date'])
             hit = rule_window(mine, when, g['office'])
             g['covered_by'] = [(c['number'], round(c['amount']), c['award'].isoformat(), c['end'].isoformat() if c['end'] else 'no end date', c['agency']) for c in hit]
+            g['check'] = doubts(hit, g['office'])
             g['agency_not_recorded'] = [] if hit else [c['number'] for c in rule_window(mine, when, g['office'], unnamed=True)]   # look these up by hand
             g['recent_orders'] = rule_orders(placed.get(v, []), when, g['office'])
         shown = grades['A'] + grades['B']
@@ -575,7 +615,7 @@ def main():
         return print(json.dumps(out))
     orders, contracts, certified = clean_orders(load('orders')), clean_contracts(load('contracts')), load('certified')
     if a.step == 'favor':
-        rows = favor(orders, contracts, certified)
+        rows = favor(orders, contracts, certified, unfinished=YEARS[-1])
         save('favor.json', rows)
         print(len(rows), 'vendors scored;', dict(sorted(Counter(r['signs'] for r in rows).items(), reverse=True)))
     else:
