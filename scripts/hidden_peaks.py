@@ -249,7 +249,8 @@ def stereo_window(ra, de, files, C, jobs):
     sd = np.nanstd(dv - np.nanmedian(dv, 1)[:, None], 0)
     good = sd < 2 * np.nanmedian(sd)
     zp = np.nanmedian(M[:, good] - mz[good], 1)
-    chk, t = M[:, good] - zp[:, None], np.arange(len(names))
+    day = [dt.date(int(d[:4]), int(d[4:6]), int(d[6:])).toordinal() for d in names]
+    chk, t = M[:, good] - zp[:, None], np.array(day) - day[0]     # elapsed days, so a missing day does not steepen a trend
     sl = [np.polyfit(t[np.isfinite(c)], c[np.isfinite(c)], 1)[0] for c in chk.T]
     mt = -2.5 * np.log10(T) - zp
     o = np.isfinite(mt)
