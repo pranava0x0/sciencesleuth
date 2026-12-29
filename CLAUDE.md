@@ -10,3 +10,5 @@ Privacy: run logs and working notes are gitignored and never published. No devic
 Read `AGENTS.md` for the one-folder rule, sharing the checkout, commit and pull request credit, and searching for earlier work before any new analysis. A test of a method on known answers goes in `docs/data/method-tests.json`; run `python3 scripts/method_tests_page.py`.
 
 Navigation: after adding or renaming a page, run `python3 scripts/site_index.py` so the home page directory lists it.
+
+Prior work: before starting an astronomy analysis and again before reporting a result, run `python3 scripts/skydex_check.py sync` and then `search`, `object` or `cone` against SkyDex, the public ledger where similar findings are posted daily. A match means credit it or drop the idea.
