@@ -9,7 +9,7 @@ import re
 CATALOGS = ('data/dc-bega-history-library.json', 'data/dc-history-library.json',
             'data/dc-history-screen-map.json', 'data/dc-bega-2022-25-text-coverage.json')
 FAMILIES = ('bega-dispositions', 'bega-orders')
-CASE = re.compile(r'\bAI-\d{3}-\d{2}\b|\b\d{4}-\d{3}\b|\b\d{2}-\d{4}(?:\s?[-–]?\s?[A-Z]\b(?!\.))?|\b14-CV-\d+|\b20\d\d CA \d+ B')
+CASE = re.compile(r'\bAI-\d{3}-\d{2}\b|\b\d{4}-\d{3}\b|\b\d{2}-\d{4,5}(?!\d)(?:\s?[-–]?\s?[A-Z]\b(?!\.))?|\b14-CV-\d+|\b20\d\d[ -]CA[ -]\d+[ -]B\b')
 KINDS = [re.compile(k, re.I) for k in (
     r'Orders Granting request of certain members .*?Waivers', r'Superior Court Motion for Administrative Stay', r'Memorandum Opinion(?: and Order)?', r'Amended Notice of Hearing',
     r'Non-?\s?public Informal Admonition(?: \d+)?(?: ?- ?\w+ \d+,? \d{4})?', r'Amended Negotiated Dispos\w*', r'Negotiated Disposition and Order', r'Negotiated Disposition Agreement', r'Negotiated Dispos\w*',
@@ -19,6 +19,21 @@ KINDS = [re.compile(k, re.I) for k in (
     r'Appellate Order', r'Superior Court Order', r'Order', r'Disposition')]
 # Titles outside those families that name a person, by a short hash of the official address.
 OTHER = {
+    '3bc2091b7e2b959c': 'Case 1585-002, 003, 004, and 005 Orders Granting request of certain members of the Washington Convention and Sports Authority (Events DC) Board of Directors Regarding Potential Conflict of Interest Waivers',
+    '327483ede12b804b': 'Case 26-0004-F Memorandum Opinion and Order Motion to Compel 9.3.26',
+    'c5315cb584b1f245': 'Case 26-0004-F Order (Updated)',
+    'b342c9dc036ce24c': 'Case 26-0004-F Notice of Scheduling Order',
+    '0808332fe6675baf': 'Payment Order - 9-8-15',
+    'c4be8d26e6c692d9': 'Case 1060-001 Disposition (chief judge)',
+    '2f7d9f7316fe32c5': 'Case 1060-001 Disposition (general counsel)',
+    'fc152a5020ec842a': 'Case 24-0124-P Negotiated Disposition (first employee)',
+    '8fd7b8d844742a22': 'Case 24-0124-P Negotiated Disposition (second employee)',
+    'ce4bc8723f8627ee': 'Case 22-0058-P Ministerial Fine Order',
+    'ed0151f2a6ab51b1': 'Case 22-0102-P Negotiated Disposition',
+    '0f32fa7880953b76': 'Case 23-0046-P Negotiated Disposition',
+    'a061c8a64a27e901': 'Case 22-0097-P Ministerial Fine Order',
+    '7a96aa16a1ca499b': 'Case 23-0029-P Negotiated Disposition',
+    '51bbcfaaf6a8f195': 'Case 21-0059P Negotiated Disposition',
     'c65d6244cf1ed811': 'OIG No. SAR-27-001 | Former DCPS Employee Sentenced to Probation and Ordered to Pay $30,000 in Restitution for Accepting Bribes',
     '413be1afb4b73362': 'OIG Project No. 2026-SAR-02: Person Sentenced and Ordered to Repay $228,991',
     '5994be0ac074e005': 'OIG Project No. CRM-20-00456 - SAR: Person Sentenced and Ordered to Pay $35,300 for Bribing District of Columbia Employees',
@@ -64,5 +79,7 @@ def mask(root, name, text):
         old, new = r['title'], neutral(r['title'], r.get('family') or family.get(r['official_url']), r['official_url'])
         if new != old:
             for ascii_only in (True, False):
-                text = text.replace(f'"title": {json.dumps(old, ensure_ascii=ascii_only)}', f'"title": {json.dumps(new, ensure_ascii=ascii_only)}')
+                find = re.escape(json.dumps(old, ensure_ascii=ascii_only))
+                swap = json.dumps(new, ensure_ascii=ascii_only)
+                text = re.sub(r'("title":\s*)' + find, lambda m: m[1] + swap, text)
     return text

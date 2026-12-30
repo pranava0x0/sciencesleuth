@@ -14,6 +14,8 @@ class CaseTitles(unittest.TestCase):
         for old, new in (('24-0001-P A. Example Negotiated Disposition', 'Case 24-0001-P Negotiated Disposition'),
                          ('24-0073 A. Example Negotiated Disposition', 'Case 24-0073 Negotiated Disposition'),
                          ('A. Example Negotiated Disposition', 'Negotiated Disposition'),
+                         ('DC Superior Court Order Case No. 2014 CA 918 B - Example v. District', 'Case 2014-CA-918-B Superior Court Order'),
+                         ('24-00012-P A. Example Negotiated Disposition', 'Case 24-00012-P Negotiated Disposition'),
                          ('1060-001 Example Amended NOV', 'Case 1060-001 Amended NOV')):
             self.assertEqual(neutral(old, 'bega-dispositions', ''), new)
             self.assertEqual(neutral(new, 'bega-dispositions', ''), new)
