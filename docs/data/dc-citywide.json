@@ -425,11 +425,11 @@
   "large_voucher_total": "2837713.00",
   "documented_findings": {
     "vision": "June 2 2023 OAG memorandum in B25-0315 package: reviews not obtained; modifications missing; advised retroactive Council approval. Separate from small-order clusters; no finding of bribery.",
-    "barnes": "BEGA 23-0007-P: ONSE manager approved payments and monitored ERCPCP while working for it through Bridging the Gap DC; admitted conflict violation; $2,500 fine. Known adjudication, not a new finding."
+    "manager_case": "BEGA 23-0007-P: ONSE manager approved payments and monitored ERCPCP while working for it through Bridging the Gap DC; admitted conflict violation; $2,500 fine. Known adjudication, not a new finding."
   },
   "sources": {
     "vision_packet": "https://legiscan.com/DC/text/B25-0315/id/2823617/Washington_D_C_-2023-B25-0315-Introduced.pdf#page=12",
-    "barnes": "https://www.bega.dc.gov/node/61751",
+    "manager_case": "https://www.bega.dc.gov/node/61751",
     "orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
     "payments": "https://contracts.ocp.dc.gov/payments/search",
     "vision_enrolled": "https://legiscan.com/DC/text/B25-0315/id/2827448/Washington_D_C_-2023-B25-0315-Enrolled.pdf"
@@ -444,7 +444,7 @@
   "input_hashes": {
     "dc-expanded-vendors.json": "023851a72b912581f2fc6577525427c8e87e7d8519903576c94a503606425f8c",
     "dc-orders.json": "e281a82f3861165df706d902ef476c8dbd9f6535b3599155096b729d29306009",
-    "dc-barnes.pdf": "14bf6cfc405229ac2b9a50c412e1ba74903562f7aa810b3899518e38641797a4",
+    "dc-manager-case.pdf": "14bf6cfc405229ac2b9a50c412e1ba74903562f7aa810b3899518e38641797a4",
     "dc-2019-july.pdf": "2f79b7c9795e5bac1a7050d12c696c1a0fe197a6a1b1130ffab0daffe3563ab4",
     "dc-payments-PO603595.json": "838a68163f30a84bfda16eb33149c2937f6cc81093b51088515865f05c464258",
     "dc-payments-PO603596.json": "3c23f38180fbc4302b1c479dcd95e293d829173df944189dd5ce6d20fe2afa60",
