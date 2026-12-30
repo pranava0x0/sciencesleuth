@@ -1,0 +1,474 @@
+{
+ "note": "Fluxes in nJy; AB magnitude = 31.4 - 2.5 log10(flux). Rubin values are nightly averages of difference-image fluxes. DECam values are single-image total fluxes after removing the galaxy's smooth light. The first-night r value for candidate 1 rests on four visits that disagree, so its true error is about twice the one listed.",
+ "objects": {
+  "candidate1": {
+   "rubin_id": "170028529068540016",
+   "ra": 187.53498,
+   "dec": 7.927382,
+   "rubin": [
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-19T06:50",
+     "flux": 1008,
+     "err": 42,
+     "mag": 23.89,
+     "mag_err": 0.04,
+     "visits": 13
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-20T06:06",
+     "flux": 3179,
+     "err": 41,
+     "mag": 22.64,
+     "mag_err": 0.01,
+     "visits": 17
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-23T05:20",
+     "flux": 1515,
+     "err": 27,
+     "mag": 23.45,
+     "mag_err": 0.02,
+     "visits": 24
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-24T04:44",
+     "flux": 1190,
+     "err": 33,
+     "mag": 23.71,
+     "mag_err": 0.03,
+     "visits": 19
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-19T07:38",
+     "flux": 813,
+     "err": 138,
+     "mag": 24.12,
+     "mag_err": 0.18,
+     "visits": 5
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-20T05:51",
+     "flux": 2586,
+     "err": 77,
+     "mag": 22.87,
+     "mag_err": 0.03,
+     "visits": 17
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-23T05:08",
+     "flux": 1847,
+     "err": 56,
+     "mag": 23.23,
+     "mag_err": 0.03,
+     "visits": 22
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-24T04:21",
+     "flux": 1549,
+     "err": 65,
+     "mag": 23.42,
+     "mag_err": 0.05,
+     "visits": 20
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-19T06:23",
+     "flux": 586,
+     "err": 84,
+     "mag": 24.48,
+     "mag_err": 0.16,
+     "visits": 4
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-20T06:16",
+     "flux": 2880,
+     "err": 61,
+     "mag": 22.75,
+     "mag_err": 0.02,
+     "visits": 14
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-23T05:43",
+     "flux": 1540,
+     "err": 37,
+     "mag": 23.43,
+     "mag_err": 0.03,
+     "visits": 19
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-24T04:45",
+     "flux": 1317,
+     "err": 44,
+     "mag": 23.6,
+     "mag_err": 0.04,
+     "visits": 19
+    }
+   ],
+   "decam": [
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-27T04:29",
+     "flux": 1832,
+     "err": 436,
+     "mag": 23.24,
+     "mag_err": 0.26,
+     "visits": 1
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-03-07T07:01",
+     "flux": -877,
+     "err": 787,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-03-12T07:33",
+     "flux": 369,
+     "err": 246,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-03-30T03:51",
+     "flux": -996,
+     "err": 777,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-27T04:23",
+     "flux": 755,
+     "err": 332,
+     "mag": 24.21,
+     "mag_err": 0.48,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-03-07T06:04",
+     "flux": 444,
+     "err": 448,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-03-12T08:20",
+     "flux": 173,
+     "err": 268,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-03-30T04:22",
+     "flux": 11,
+     "err": 440,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    }
+   ]
+  },
+  "candidate2": {
+   "rubin_id": "170046108480307262",
+   "ra": 187.403375,
+   "dec": 7.980051,
+   "rubin": [
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-23T05:23",
+     "flux": 1113,
+     "err": 29,
+     "mag": 23.78,
+     "mag_err": 0.03,
+     "visits": 23
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-24T04:48",
+     "flux": 1235,
+     "err": 31,
+     "mag": 23.67,
+     "mag_err": 0.03,
+     "visits": 22
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-25T08:47",
+     "flux": 1493,
+     "err": 27,
+     "mag": 23.46,
+     "mag_err": 0.02,
+     "visits": 32
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-26T08:16",
+     "flux": 1362,
+     "err": 29,
+     "mag": 23.56,
+     "mag_err": 0.02,
+     "visits": 21
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-27T04:44",
+     "flux": 1195,
+     "err": 38,
+     "mag": 23.71,
+     "mag_err": 0.03,
+     "visits": 42
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-23T05:27",
+     "flux": 795,
+     "err": 82,
+     "mag": 24.15,
+     "mag_err": 0.11,
+     "visits": 10
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-24T04:20",
+     "flux": 1150,
+     "err": 66,
+     "mag": 23.75,
+     "mag_err": 0.06,
+     "visits": 21
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-25T08:13",
+     "flux": 1585,
+     "err": 43,
+     "mag": 23.4,
+     "mag_err": 0.03,
+     "visits": 37
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-26T07:57",
+     "flux": 1688,
+     "err": 56,
+     "mag": 23.33,
+     "mag_err": 0.04,
+     "visits": 22
+    },
+    {
+     "filter": "i",
+     "utc_mid": "2026-02-27T04:19",
+     "flux": 1515,
+     "err": 48,
+     "mag": 23.45,
+     "mag_err": 0.04,
+     "visits": 36
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-23T05:46",
+     "flux": 875,
+     "err": 37,
+     "mag": 24.04,
+     "mag_err": 0.05,
+     "visits": 21
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-24T04:48",
+     "flux": 1151,
+     "err": 44,
+     "mag": 23.75,
+     "mag_err": 0.04,
+     "visits": 22
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-26T09:09",
+     "flux": 1912,
+     "err": 66,
+     "mag": 23.2,
+     "mag_err": 0.04,
+     "visits": 9
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-27T05:02",
+     "flux": 1501,
+     "err": 40,
+     "mag": 23.46,
+     "mag_err": 0.03,
+     "visits": 33
+    }
+   ],
+   "decam": [
+    {
+     "filter": "g",
+     "utc_mid": "2026-02-27T04:29",
+     "flux": 1420,
+     "err": 519,
+     "mag": 23.52,
+     "mag_err": 0.4,
+     "visits": 1
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-03-07T07:01",
+     "flux": -101,
+     "err": 803,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-03-12T07:33",
+     "flux": 510,
+     "err": 325,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "g",
+     "utc_mid": "2026-03-30T03:51",
+     "flux": 930,
+     "err": 787,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-02-27T04:23",
+     "flux": 861,
+     "err": 418,
+     "mag": 24.06,
+     "mag_err": 0.53,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-03-07T06:04",
+     "flux": -138,
+     "err": 552,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-03-12T08:20",
+     "flux": 143,
+     "err": 368,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    },
+    {
+     "filter": "r",
+     "utc_mid": "2026-03-30T04:22",
+     "flux": 200,
+     "err": 564,
+     "mag": null,
+     "mag_err": null,
+     "visits": 1
+    }
+   ]
+  }
+ },
+ "fits": {
+  "candidate1": {
+   "peak_g_mag": 22.644,
+   "peak_g_abs_mag": -8.6,
+   "g_fade_mag_per_day": [
+    0.271,
+    0.006
+   ],
+   "position_scatter_arcsec": [
+    0.095,
+    0.091
+   ],
+   "typical_position_error_arcsec": 0.09,
+   "alerts": 146
+  },
+  "candidate2": {
+   "peak_g_mag": 23.465,
+   "peak_g_abs_mag": -7.8,
+   "g_fade_mag_per_day": [
+    0.124,
+    0.02
+   ],
+   "position_scatter_arcsec": [
+    0.099,
+    0.106
+   ],
+   "typical_position_error_arcsec": 0.11,
+   "alerts": 95
+  }
+ },
+ "decam_chance_match": {
+  "method": "Share of blank positions within 1 arcminute at least as bright as the candidate in both 27 February images",
+  "candidate1": 7e-05,
+  "candidate2": 0.00022
+ },
+ "expected_events": {
+  "area": "within 7 arcminutes of M49, over nine nights",
+  "distance_mpc": 17.14,
+  "novae_as_bright_as_candidate1": 0.24,
+  "novae_as_bright_as_candidate2": 1.0,
+  "background_flashes": 0.009,
+  "assumptions": "189 novae a year in M49; 60% of its light within 7 arcminutes; nova peaks at absolute magnitude -7.5 with a spread of 0.8; 5% of core-collapse supernovae show an early flash and 3% of the core-collapse rate is fast blue transients. Apart from the nova rate, these are rough values from general knowledge."
+ },
+ "older_images": {
+  "source": "Next Generation Virgo Cluster Survey (Canada-France-Hawaii Telescope)",
+  "nothing_to_g_mag": {
+   "candidate1": 26.7,
+   "candidate2": 26.3
+  }
+ },
+ "searches": {
+  "date": "2026-12-30",
+  "register_copy": "https://transients.fyi/api/objects?tns=named&window=1Y&ra=187.445&dec=8.0004&r=15&limit=100",
+  "control": "AT 2026enz and AT 2026ftn, both known, were returned",
+  "telegram_titles_searched": 18228,
+  "not_done": [
+   "The register's own position search, which is behind a bot check",
+   "Published star cluster tables in VizieR, which was offline"
+  ]
+ },
+ "decam_inputs": {
+  "url": "https://astroarchive.noirlab.edu/api/retrieve/<id>/?hdus=0,47,53",
+  "files": {
+   "r_2026-02-27T0423": "19c9d229ca661c46dba9fd1b509dfa22",
+   "g_2026-02-27T0429": "29332c533e93a94eb9795f6203e2cc77",
+   "r_2026-03-07T0604": "aba5efffdc920d9248b9d94531571a30",
+   "g_2026-03-07T0701": "19c4a8530adc3021c81e86facaf22a0a",
+   "g_2026-03-12T0733": "fce1a2dc8b57e3724a917510360d2b7d",
+   "r_2026-03-12T0820": "1a98333bf04127897a1525069a806c21",
+   "g_2026-03-30T0351": "2069f98e4f63deabcb533433e0f84675",
+   "r_2026-03-30T0422": "2439d1d0641d93e1f606ef40fce315d0"
+  }
+ }
+}
