@@ -7,7 +7,7 @@ import unittest
 
 from study_audit import (
     claim_scope, contrast_support, count_partition, equivalence_support,
-    evidence_timing, null_tail, retention_gap, run, unit_overlap,
+    evidence_timing, null_tail, printed_numbers, retention_gap, run, unit_overlap,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,6 +46,14 @@ class Checks(unittest.TestCase):
         self.assertEqual(result["metrics"]["missing"], ["endpoint"])
         self.assertEqual(result["metrics"]["differences"]["population"]["evidence"], "group_b")
         self.assertEqual(claim_scope(wanted, {"population": "group_a"})["status"], "unresolved")
+
+    def test_printed_numbers_distinguish_rounding_from_adjacent_printed_values(self):
+        self.assertEqual(printed_numbers({"upper": "1.5"}, {"upper": "1.47"})["status"], "pass")
+        self.assertEqual(printed_numbers({"lower": "0.10"}, {"lower": "0.11"})["status"], "flag")
+        self.assertEqual(printed_numbers({"lower": "0.10"}, {"lower": None})["status"], "unresolved")
+        self.assertEqual(printed_numbers({"lower": "-0.10"}, {"lower": "-0.0991"})["status"], "pass")
+        with self.assertRaises(ValueError):
+            printed_numbers({"lower": "0.10"}, {"lower": "Infinity"})
 
     def test_null_ties_and_empty_comparisons(self):
         result = null_tail(4, [1, 2, 4, 5], 0.25)

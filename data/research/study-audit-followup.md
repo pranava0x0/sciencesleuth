@@ -4,6 +4,8 @@ This targeted review covered 24 primary papers, 13 on prostate cancer and 11 on 
 
 [Paper manifest](../evidence/study-audit-followup-papers.json) · [Machine-readable results](study-audit-followup-results.json) · [Initial project and paper audit](study-audit.md)
 
+The [ERSPC interval follow-up](study-audit-erspc-intervals.md) reproduces both printed 23-year intervals to rounding precision under two public-data calculations and extends the chart-to-table checks to ten additional publications.
+
 ## The Oslo registration and protocol
 
 | Date | What the record establishes |
