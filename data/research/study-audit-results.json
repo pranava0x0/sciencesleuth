@@ -1,0 +1,1516 @@
+{
+  "cases": [
+    {
+      "id": "dc-contract-and-payment-counts",
+      "title": "DC purchasing summaries and payment coverage",
+      "sources": [
+        "docs/data/detectors/2026-12-20/contract_spend.json",
+        "docs/data/dc-historical-payment-coverage.json"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Does the Council filing summary display its full denominator?",
+          "status": "flag",
+          "summary": "Displayed buckets cover 58 of 69.",
+          "metrics": {
+            "stated_total": 69,
+            "bucket_total": 69,
+            "displayed_total": 58,
+            "buckets": {
+              "none found": 14,
+              "names the vendor only": 23,
+              "not searched": 11,
+              "names the contract": 21
+            },
+            "omitted": {
+              "not searched": 11
+            }
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do saved payment rows reconcile to the year counts?",
+          "status": "pass",
+          "summary": "All 889,324 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 889324,
+            "bucket_total": 889324,
+            "displayed_total": 889324,
+            "buckets": {
+              "2016": 12142,
+              "2017": 97840,
+              "2018": 97196,
+              "2019": 95576,
+              "2020": 86250,
+              "2021": 88406,
+              "2022": 94726,
+              "2023": 93599,
+              "2024": 83434,
+              "2025": 72205,
+              "2026": 67950,
+              "invalid_dates": 0
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do repeated response identifiers reconcile to the row count?",
+          "status": "pass",
+          "summary": "All 889,324 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 889324,
+            "bucket_total": 889324,
+            "displayed_total": 889324,
+            "buckets": {
+              "distinct_response_ids": 875149,
+              "rows_beyond_first": 14175
+            },
+            "omitted": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "dc-bloom-forecast-time",
+      "title": "Cherry-blossom weather availability",
+      "sources": [
+        "docs/data/cherry-bloom.json",
+        "docs/cherry-bloom.html"
+      ],
+      "checks": [
+        {
+          "kind": "evidence_timing",
+          "question": "Was the complete March 14 weather available before peak?",
+          "status": "pass",
+          "summary": "27 before, 0 on the boundary, 0 after, 0 unknown.",
+          "metrics": {
+            "before": 27,
+            "same_day": 0,
+            "after": 0,
+            "unknown": 0,
+            "late": [],
+            "allow_same_day": false
+          }
+        },
+        {
+          "kind": "evidence_timing",
+          "question": "Was the complete March 31 weather available before peak?",
+          "status": "flag",
+          "summary": "11 before, 2 on the boundary, 14 after, 0 unknown.",
+          "metrics": {
+            "before": 11,
+            "same_day": 2,
+            "after": 14,
+            "unknown": 0,
+            "late": [
+              "2000",
+              "2004",
+              "2006",
+              "2008",
+              "2010",
+              "2011",
+              "2012",
+              "2016",
+              "2017",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "allow_same_day": false
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the published before-March-31 count use a strict boundary?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "strictly_before_count": {
+                "requested": "14",
+                "evidence": "16"
+              }
+            },
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tess-holdout-membership",
+      "title": "TESS target independence across sector splits",
+      "sources": [
+        "data/research/planet-search-104-fresh.json",
+        "data/research/planet-search-105-fresh.json",
+        "data/research/planet-search-106-expanded.json",
+        "data/research/planet-search-107-expanded.json"
+      ],
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Would the four sector files form a disjoint unseen-star split?",
+          "status": "flag",
+          "summary": "1,000 rows refer to 989 distinct units. Largest pair overlap: 11.",
+          "metrics": {
+            "rows": 1000,
+            "distinct_units": 989,
+            "allowed": 0,
+            "group_counts": {
+              "sector_104": 250,
+              "sector_105": 250,
+              "sector_106": 250,
+              "sector_107": 250
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "sector_104",
+                "right": "sector_105",
+                "shared": 0
+              },
+              {
+                "left": "sector_104",
+                "right": "sector_106",
+                "shared": 0
+              },
+              {
+                "left": "sector_104",
+                "right": "sector_107",
+                "shared": 0
+              },
+              {
+                "left": "sector_105",
+                "right": "sector_106",
+                "shared": 0
+              },
+              {
+                "left": "sector_105",
+                "right": "sector_107",
+                "shared": 0
+              },
+              {
+                "left": "sector_106",
+                "right": "sector_107",
+                "shared": 11
+              }
+            ]
+          }
+        },
+        {
+          "kind": "unit_overlap",
+          "question": "Were the fresh and earlier campaign targets disjoint?",
+          "status": "pass",
+          "summary": "989 rows refer to 989 distinct units. Largest pair overlap: 0.",
+          "metrics": {
+            "rows": 989,
+            "distinct_units": 989,
+            "allowed": 0,
+            "group_counts": {
+              "fresh": 500,
+              "earlier": 489
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "fresh",
+                "right": "earlier",
+                "shared": 0
+              }
+            ]
+          }
+        }
+      ],
+      "interpretation": "The search used repeat targets for corroboration. The first check tests a hypothetical unseen-star split."
+    },
+    {
+      "id": "kepler-search-and-followup",
+      "title": "Kepler selected peak and independent follow-up",
+      "sources": [
+        "docs/data/kepler-phase-null.json",
+        "docs/data/kepler-tess-check.json"
+      ],
+      "checks": [
+        {
+          "kind": "null_tail",
+          "question": "Does the selected dip beat 95% of same-pipeline comparison scans?",
+          "status": "flag",
+          "summary": "280 of 400 comparisons matched or exceeded the observation.",
+          "metrics": {
+            "observed": 4.690856851584501,
+            "trials": 400,
+            "exceedances": 280,
+            "empirical_fraction": 0.7,
+            "comparison_threshold": 0.05
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can a covered TESS event reach three formal errors at the expected depth?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "expected_depth_testability": {
+                "requested": "at least three formal errors",
+                "evidence": "0.135 expected signal per formal error"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "interpretation": "Comparison scans reuse the same Kepler light curve. The three-error check is a sensitivity diagnostic, not a detection rule."
+    },
+    {
+      "id": "roman-reproduction-coverage",
+      "title": "Roman image-analysis input coverage",
+      "sources": [
+        "docs/data/roman-kepler-field.json",
+        "data/research/roman-source-recheck.json"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the source-recheck outcomes cover every original input?",
+          "status": "pass",
+          "summary": "All 15 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 15,
+            "bucket_total": 15,
+            "displayed_total": 15,
+            "buckets": {
+              "http_error": 1,
+              "matches_published_hash": 7,
+              "not_retrieved": 7
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do the recovered inputs support a full input-level reproduction?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "matching_source_files": {
+                "requested": "15",
+                "evidence": "7"
+              }
+            },
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "shred-known-answer",
+      "title": "Document reconstruction benchmark",
+      "sources": [
+        "docs/data/shredded.json"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do scored and excluded strips reconcile to the source scan?",
+          "status": "pass",
+          "summary": "All 30 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 30,
+            "bucket_total": 30,
+            "displayed_total": 30,
+            "buckets": {
+              "scored": 28,
+              "excluded": 2
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Could reference-assisted registration establish a blind reconstruction?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "registration_inputs": {
+                "requested": "fragments only",
+                "evidence": "known original and fragments"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "correct_edge_only_neighbors": 0,
+        "testable_neighbors": 27
+      }
+    },
+    {
+      "id": "riverdale-oxygen-count-and-threshold",
+      "title": "Riverdale oxygen surveillance sample and threshold",
+      "sources": [
+        "docs/data/anacostia-oxygen-monitoring.json"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the early events reconcile across years?",
+          "status": "pass",
+          "summary": "All 20 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 20,
+            "bucket_total": 20,
+            "displayed_total": 20,
+            "buckets": {
+              "2008": 1,
+              "2009": 3,
+              "2010": 0,
+              "2011": 6,
+              "2012": 7,
+              "2013": 0,
+              "2014": 0,
+              "2015": 3,
+              "2016": 0
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do the late events reconcile across years?",
+          "status": "pass",
+          "summary": "All 87 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 87,
+            "bucket_total": 87,
+            "displayed_total": 87,
+            "buckets": {
+              "2017": 3,
+              "2018": 1,
+              "2019": 22,
+              "2020": 0,
+              "2021": 0,
+              "2022": 0,
+              "2023": 16,
+              "2024": 45,
+              "2025": 0
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the stricter 2 mg/L analysis in the early interval meet the original count gate?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "minimum_support": {
+                "requested": "at least 20 events in at least three years",
+                "evidence": "0 events in 0 years"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the stricter 2 mg/L analysis in the late interval meet the original count gate?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "minimum_support": {
+                "requested": "at least 20 events in at least three years",
+                "evidence": "7 events in 1 years"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "primary": [
+          {
+            "interval": "early",
+            "eligible_days": 1002,
+            "event_days": 20,
+            "event_years": 5,
+            "missed_days": 20,
+            "missed_fraction": 1.0,
+            "year_bootstrap_95": [
+              1.0,
+              1.0
+            ],
+            "minimum_passed": true,
+            "material_blind_spot_passed": true
+          },
+          {
+            "interval": "late",
+            "eligible_days": 976,
+            "event_days": 87,
+            "event_years": 5,
+            "missed_days": 75,
+            "missed_fraction": 0.8620689655172413,
+            "year_bootstrap_95": [
+              0.49295774647887325,
+              1.0
+            ],
+            "minimum_passed": true,
+            "material_blind_spot_passed": true
+          }
+        ],
+        "stricter_threshold": [
+          {
+            "interval": "early",
+            "eligible_days": 1002,
+            "event_days": 0,
+            "event_years": 0,
+            "missed_days": 0,
+            "missed_fraction": null,
+            "year_bootstrap_95": [
+              null,
+              null
+            ],
+            "minimum_passed": false,
+            "material_blind_spot_passed": false
+          },
+          {
+            "interval": "late",
+            "eligible_days": 976,
+            "event_days": 7,
+            "event_years": 1,
+            "missed_days": 6,
+            "missed_fraction": 0.8571428571428571,
+            "year_bootstrap_95": [
+              0.8571428571428571,
+              0.8571428571428571
+            ],
+            "minimum_passed": false,
+            "material_blind_spot_passed": false
+          }
+        ]
+      },
+      "interpretation": "A count gate qualified for 5 mg/L does not imply a comparable estimate at 2 mg/L."
+    },
+    {
+      "id": "superior-lunar-holdout",
+      "title": "Lake Superior lunar clock versus frozen controls",
+      "sources": [
+        "data/research/superior-tide-plan.md",
+        "data/research/superior-tide-fit.json",
+        "data/research/superior-tide-holdout.json"
+      ],
+      "checks": [
+        {
+          "kind": "null_tail",
+          "question": "Does the frozen lunar wave beat every planned control for the ends pair?",
+          "status": "pass",
+          "summary": "0 of 22 comparisons matched or exceeded the observation.",
+          "metrics": {
+            "observed": 0.11084873564096723,
+            "trials": 22,
+            "exceedances": 0,
+            "empirical_fraction": 0.0,
+            "comparison_threshold": 0
+          }
+        },
+        {
+          "kind": "null_tail",
+          "question": "Does the frozen lunar wave beat every planned control for the inner pair?",
+          "status": "pass",
+          "summary": "0 of 22 comparisons matched or exceeded the observation.",
+          "metrics": {
+            "observed": 0.08496089626017236,
+            "trials": 22,
+            "exceedances": 0,
+            "empirical_fraction": 0.0,
+            "comparison_threshold": 0
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the tested baseline match a real-time lake-level forecast?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "observational_baseline": {
+                "requested": "available before forecast",
+                "evidence": "mean of the entire observed UTC day"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "ends": {
+          "lunar_improvement_fraction": 0.11084873564096723,
+          "best_control": "solar",
+          "best_control_improvement_fraction": 0.020998753869826223
+        },
+        "inner": {
+          "lunar_improvement_fraction": 0.08496089626017236,
+          "best_control": "solar",
+          "best_control_improvement_fraction": 0.019930373799299045
+        }
+      },
+      "interpretation": "Control ranks are descriptive. The two gauge pairs measure the same lake in the same holdout year."
+    },
+    {
+      "id": "antarctic-clock-regional-holdout",
+      "title": "Antarctic clock calibration across longitude regions",
+      "sources": [
+        "data/research/antarctic-clock.json",
+        "data/research/antarctic-clock-plan.md"
+      ],
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Are training and evaluation sites disjoint in region 1?",
+          "status": "pass",
+          "summary": "11 rows refer to 11 distinct units. Largest pair overlap: 0.",
+          "metrics": {
+            "rows": 11,
+            "distinct_units": 11,
+            "allowed": 0,
+            "group_counts": {
+              "training_2019": 7,
+              "holdout_2022": 4
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "training_2019",
+                "right": "holdout_2022",
+                "shared": 0
+              }
+            ]
+          }
+        },
+        {
+          "kind": "unit_overlap",
+          "question": "Are training and evaluation sites disjoint in region 2?",
+          "status": "pass",
+          "summary": "11 rows refer to 11 distinct units. Largest pair overlap: 0.",
+          "metrics": {
+            "rows": 11,
+            "distinct_units": 11,
+            "allowed": 0,
+            "group_counts": {
+              "training_2019": 6,
+              "holdout_2022": 5
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "training_2019",
+                "right": "holdout_2022",
+                "shared": 0
+              }
+            ]
+          }
+        },
+        {
+          "kind": "unit_overlap",
+          "question": "Are training and evaluation sites disjoint in region 3?",
+          "status": "pass",
+          "summary": "11 rows refer to 11 distinct units. Largest pair overlap: 0.",
+          "metrics": {
+            "rows": 11,
+            "distinct_units": 11,
+            "allowed": 0,
+            "group_counts": {
+              "training_2019": 9,
+              "holdout_2022": 2
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "training_2019",
+                "right": "holdout_2022",
+                "shared": 0
+              }
+            ]
+          }
+        }
+      ],
+      "measurements": {
+        "candidate_hours": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "folds": [
+          {
+            "longitude_region": 1,
+            "train_sites": 7,
+            "held_out_sites": 4,
+            "selected_warm_peak_hour": 15,
+            "selected_hour_hits_within_30_degrees": 4,
+            "fixed_14h_hits_within_30_degrees": 4,
+            "selected_hour_errors_degrees": [
+              11.3554,
+              0.9385,
+              29.5938,
+              13.7208
+            ],
+            "fixed_14h_errors_degrees": [
+              26.3554,
+              15.9385,
+              14.5938,
+              1.2792
+            ]
+          },
+          {
+            "longitude_region": 2,
+            "train_sites": 6,
+            "held_out_sites": 5,
+            "selected_warm_peak_hour": 15,
+            "selected_hour_hits_within_30_degrees": 5,
+            "fixed_14h_hits_within_30_degrees": 5,
+            "selected_hour_errors_degrees": [
+              8.5271,
+              10.2151,
+              8.7324,
+              10.004,
+              5.3288
+            ],
+            "fixed_14h_errors_degrees": [
+              6.4729,
+              25.2151,
+              6.2676,
+              4.996,
+              9.6712
+            ]
+          },
+          {
+            "longitude_region": 3,
+            "train_sites": 9,
+            "held_out_sites": 2,
+            "selected_warm_peak_hour": 15,
+            "selected_hour_hits_within_30_degrees": 2,
+            "fixed_14h_hits_within_30_degrees": 2,
+            "selected_hour_errors_degrees": [
+              14.7437,
+              4.4084
+            ],
+            "fixed_14h_errors_degrees": [
+              29.7437,
+              10.5916
+            ]
+          }
+        ]
+      },
+      "interpretation": "Retrospective use of two already inspected years. Regions are fixed 90° longitude bins. Calibration minimizes median training error, with ties going to the earlier hour."
+    },
+    {
+      "id": "fjord-event-time-availability",
+      "title": "Fjord sensor benchmark with later comparison days removed",
+      "sources": [
+        "data/evidence/fjord-waves/sensor-rerun/summary.json",
+        "data/evidence/fjord-waves/README.md"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the earlier-reference coverage buckets reconcile?",
+          "status": "pass",
+          "summary": "All 50 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 50,
+            "bucket_total": 50,
+            "displayed_total": 50,
+            "buckets": {
+              "no_comparable_checkpoint": 48,
+              "at_least_one_comparable_checkpoint": 2
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can all site–earthquake pairs be rescored using only earlier reference days?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "scorable_site_event_pairs": {
+                "requested": "50",
+                "evidence": "2"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "original_distinct_events": 48,
+        "original_distinct_event_alarms": 5,
+        "earlier_reference_scorable_site_pairs": 2,
+        "earlier_reference_pair_crossings": 0
+      },
+      "interpretation": "A reference must finish its four-hour archive window by the earthquake origin. A score needs at least one earlier comparison. This availability diagnostic cannot remove future information that was already used to calculate archived scores."
+    },
+    {
+      "id": "prostate-cap",
+      "title": "CAP prostate screening across trial reports",
+      "sources": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2673968",
+        "https://jamanetwork.com/journals/jama/fullarticle/2817322",
+        "https://www.isrctn.com/pdf/ISRCTN92187251#page=4",
+        "https://research-information.bris.ac.uk/en/publications/cluster-randomised-trial-of-psa-testing-for-prostate-cancer-cap-s/"
+      ],
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Are the 10-year and 15-year papers independent cohorts?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "10-year report": 1,
+              "15-year report": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "10-year report",
+                "right": "15-year report",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the CAP 15-year follow-up reconcile to its eligible population?",
+          "status": "pass",
+          "summary": "All 415,357 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 415357,
+            "bucket_total": 415357,
+            "displayed_total": 415357,
+            "buckets": {
+              "invitation_followup": 189326,
+              "control_followup": 219395,
+              "invitation_without_followup": 6586,
+              "control_without_followup": 50
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "retention_gap",
+          "question": "Did practice consent differ by more than five percentage points?",
+          "status": "flag",
+          "summary": "Group coverage differs by 9.95 percentage points.",
+          "metrics": {
+            "group_counts": {
+              "invitation": {
+                "retained": 271,
+                "eligible": 398
+              },
+              "usual_care": {
+                "retained": 302,
+                "eligible": 387
+              }
+            },
+            "rates": {
+              "invitation": 0.6809045226130653,
+              "usual_care": 0.7803617571059431
+            },
+            "gap_percentage_points": 9.94572344928778,
+            "review_threshold_percentage_points": 5.0
+          }
+        },
+        {
+          "kind": "retention_gap",
+          "question": "Did follow-up availability differ by more than five percentage points?",
+          "status": "pass",
+          "summary": "Group coverage differs by 3.34 percentage points.",
+          "metrics": {
+            "group_counts": {
+              "invitation": {
+                "retained": 189326,
+                "eligible": 195912
+              },
+              "usual_care": {
+                "retained": 219395,
+                "eligible": 219445
+              }
+            },
+            "rates": {
+              "invitation": 0.966382865776471,
+              "usual_care": 0.9997721524755634
+            },
+            "gap_percentage_points": 3.3389286699092358,
+            "review_threshold_percentage_points": 5.0
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Is the 15-year mortality endpoint labeled the same in the current registry and paper?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "15_year_mortality_role": {
+                "requested": "primary in registry after 2021 update",
+                "evidence": "secondary relative to original trial primary outcome"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "evidence_timing",
+          "question": "Was the dated 15-year analysis plan available before follow-up ended?",
+          "status": "pass",
+          "summary": "1 before, 0 on the boundary, 0 after, 0 unknown.",
+          "metrics": {
+            "before": 1,
+            "same_day": 0,
+            "after": 0,
+            "unknown": 0,
+            "late": [],
+            "allow_same_day": false
+          }
+        }
+      ],
+      "interpretation": "The registry promotes the 15-year outcome for the later analysis. The 2024 article explicitly calls it a prespecified secondary outcome relative to the original 10-year primary endpoint. The dated plan predates the end of follow-up, which cannot alone establish analyst blinding. Practice-level differential participation merits scrutiny and does not establish biased mortality results. The consent and follow-up thresholds are audit thresholds.",
+      "measurements": {
+        "original_primary_years": 10,
+        "later_followup_years": 15,
+        "mortality_risk_pct": {
+          "invitation": 0.69,
+          "usual_care": 0.78
+        },
+        "absolute_risk_difference_percentage_points": -0.09,
+        "risk_difference_ci95_percentage_points": [
+          -0.15,
+          -0.03
+        ]
+      }
+    },
+    {
+      "id": "prostate-plco",
+      "title": "PLCO comparator and precision",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/27911486/",
+        "https://clinicaltrials.gov/study/NCT00002540"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the reported randomized arm sizes reconcile?",
+          "status": "pass",
+          "summary": "All 76,683 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 76683,
+            "bucket_total": 76683,
+            "displayed_total": 76683,
+            "buckets": {
+              "organized_screening": 38340,
+              "usual_care": 38343
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can the follow-up be described as PSA screening versus no PSA testing?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "comparator": {
+                "requested": "no PSA testing",
+                "evidence": "usual care with opportunistic PSA testing"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "equivalence_support",
+          "question": "Does the reported rate ratio establish practical equivalence?",
+          "status": "unresolved",
+          "summary": "Missing prespecified margin.",
+          "metrics": {
+            "interval": [
+              0.87,
+              1.24
+            ],
+            "margin": null,
+            "null": 1
+          }
+        }
+      ],
+      "interpretation": "The trial compared invitations to organized screening with usual care. Any PSA testing is an estimate for the observed trial arms. The reported confidence interval refers to that contrast, not a policy comparison with a never-tested group.",
+      "measurements": {
+        "intervention_any_psa_estimated_pct": 99,
+        "control_any_psa_estimated_pct": 86,
+        "prostate_mortality_deaths": {
+          "intervention": 255,
+          "control": 244
+        },
+        "prostate_mortality_rate_ratio": 1.04,
+        "prostate_mortality_rate_ratio_ci95": [
+          0.87,
+          1.24
+        ]
+      }
+    },
+    {
+      "id": "prostate-mri-verification",
+      "title": "PRECISION versus PROMIS prostate MRI verification",
+      "sources": [
+        "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1801993#page=7",
+        "https://pubmed.ncbi.nlm.nih.gov/28110982/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK513443/?report=printable"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Does the PRECISION MRI-arm assessment reconcile?",
+          "status": "pass",
+          "summary": "All 252 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 252,
+            "bucket_total": 252,
+            "displayed_total": 252,
+            "buckets": {
+              "MRI_negative": 71,
+              "MRI_positive": 175,
+              "MRI_not_completed": 6
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do follow-up routes for the 71 MRI-negative participants reconcile?",
+          "status": "pass",
+          "summary": "All 71 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 71,
+            "bucket_total": 71,
+            "displayed_total": 71,
+            "buckets": {
+              "discharged": 3,
+              "PSA_monitoring": 62,
+              "subsequent_biopsy": 3,
+              "repeat_MRI": 1,
+              "missing_information": 2
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can PRECISION directly measure false negatives in everyone with a negative MRI?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "reference_test": {
+                "requested": "uniform reference verification for MRI-negative participants",
+                "evidence": "protocol biopsy omitted for negative MRI"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the paired PROMIS sample reconcile for MRI-negative results?",
+          "status": "pass",
+          "summary": "All 158 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 158,
+            "bucket_total": 158,
+            "displayed_total": 158,
+            "buckets": {
+              "clinically_significant_on_reference": 17,
+              "without_clinically_significant_on_reference": 141
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the paired PROMIS design apply a common reference to its evaluated cohort?",
+          "status": "pass",
+          "summary": "0 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {},
+            "missing": []
+          }
+        }
+      ],
+      "interpretation": "PRECISION tests the performance of a diagnostic pathway. PROMIS estimates diagnostic accuracy using a common reference standard in its evaluated sample. The counts are from separate studies and do not estimate the false negatives among the 71 PRECISION participants.",
+      "measurements": {
+        "PRECISION_negative_MRI_without_protocol_biopsy": 71,
+        "PRECISION_eligible_for_MRI_pathway": 252,
+        "PRECISION_negative_MRI_with_later_biopsy": 3,
+        "PROMIS_negative_MRI_paired_sample": 158,
+        "PROMIS_clinically_significant_cancers_on_reference_in_that_subset": 17
+      }
+    },
+    {
+      "id": "gluten-fructan-symptoms",
+      "title": "Skodje fructan crossover reporting and endpoint scope",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0016508517363023",
+        "https://hdl.handle.net/10852/65660",
+        "https://clinicaltrials.gov/study/NCT02464150",
+        "https://pubmed.ncbi.nlm.nih.gov/28779027/"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Does the randomized participant flow reconcile to the analyzed cohort?",
+          "status": "pass",
+          "summary": "All 68 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 68,
+            "bucket_total": 68,
+            "displayed_total": 68,
+            "buckets": {
+              "not_allocated": 2,
+              "no_followup": 4,
+              "excluded_from_analysis": 3,
+              "analyzed": 59
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do planned periods reconcile with early cessations among analyzed participants?",
+          "status": "pass",
+          "summary": "All 177 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 177,
+            "bucket_total": 177,
+            "displayed_total": 177,
+            "buckets": {
+              "completed_planned_period": 159,
+              "gluten_stopped_early": 7,
+              "fructan_stopped_early": 7,
+              "placebo_stopped_early": 4
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "contrast_support",
+          "question": "Did fructan score higher than gluten on the overall symptom endpoint?",
+          "status": "pass",
+          "summary": "The named superiority test crossed alpha (0.049 < 0.05).",
+          "metrics": {
+            "requested": "fructan vs gluten",
+            "reported": "fructan vs gluten",
+            "p_value": 0.049,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "contrast_support",
+          "question": "Does that same result establish fructan superiority over placebo?",
+          "status": "flag",
+          "summary": "The cited test compares a different pair of groups.",
+          "metrics": {
+            "requested": "fructan vs placebo",
+            "reported": "fructan vs gluten",
+            "p_value": 0.049,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "contrast_support",
+          "question": "Did the direct fructan-versus-placebo comparison cross 0.05 on that endpoint?",
+          "status": "flag",
+          "summary": "The named superiority test did not cross alpha (0.19 ≥ 0.05).",
+          "metrics": {
+            "requested": "fructan vs placebo",
+            "reported": "fructan vs placebo",
+            "p_value": 0.19,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the trial population support a claim about confirmed celiac disease?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "population": {
+                "requested": "confirmed celiac disease",
+                "evidence": "self-reported sensitivity with celiac disease excluded"
+              },
+              "endpoint": {
+                "requested": "celiac disease activity",
+                "evidence": "patient-reported gastrointestinal symptoms"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the cited current registry match the symptom trial?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "population": {
+                "requested": "self-reported sensitivity with celiac disease excluded",
+                "evidence": "treated celiac disease"
+              },
+              "primary_endpoint": {
+                "requested": "overall gastrointestinal symptom score",
+                "evidence": "gluten-specific T-cell transcriptome"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "evidence_timing",
+          "question": "Was the cited record publicly posted by the reported study start month?",
+          "status": "flag",
+          "summary": "0 before, 0 on the boundary, 1 after, 0 unknown.",
+          "metrics": {
+            "before": 0,
+            "same_day": 0,
+            "after": 1,
+            "unknown": 0,
+            "late": [
+              "latest possible date in reported start month"
+            ],
+            "allow_same_day": false
+          }
+        }
+      ],
+      "interpretation": "The direct adjusted pairwise values above refer to the overall GSRS-IBS period scores. The article also reports change-score analyses that use a different outcome definition. The present registry description and first-post date do not verify the proposed symptom analysis prospectively. An original archived registration or protocol is still needed. A separate celiac diagnostic paper also cites this registry number and studies an endpoint closer to the current entry.",
+      "measurements": {
+        "analyzed_of_randomized": {
+          "analyzed": 59,
+          "randomized": 68
+        },
+        "overall_mean_gsrs_ibs": {
+          "gluten": 33.1,
+          "fructan": 38.6,
+          "placebo": 34.3
+        },
+        "overall_pairwise_adjusted_p": {
+          "fructan_vs_gluten": 0.049,
+          "fructan_vs_placebo": 0.19,
+          "gluten_vs_placebo": 0.99
+        },
+        "challenge_periods_stopped_early": 18,
+        "challenge_periods_expected_among_analyzed": 177
+      }
+    },
+    {
+      "id": "gluten-fructan-followup",
+      "title": "Gluten crossover publications and cohort dependence",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0016508517363023",
+        "https://link.springer.com/article/10.1186/s12916-024-03562-1",
+        "https://clinicaltrials.gov/study/NCT02464150"
+      ],
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Do the symptom and microbiota reports supply independent cohorts?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "2018 symptom report": 1,
+              "2024 microbiota report": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "2018 symptom report",
+                "right": "2024 microbiota report",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can the microbiota article replicate the symptom trial's primary endpoint?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "analysis_endpoint": {
+                "requested": "gastrointestinal symptom score as primary outcome",
+                "evidence": "microbiota, metabolites and intestinal inflammation marker"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the stated missing stool collection reconcile to the planned sample slots?",
+          "status": "pass",
+          "summary": "All 236 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 236,
+            "bucket_total": 236,
+            "displayed_total": 236,
+            "buckets": {
+              "sample_slots_with_no_reported_collection_gap": 227,
+              "missing_baseline": 1,
+              "missing_gluten": 4,
+              "missing_fructan": 1,
+              "missing_placebo": 3
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do all 59 participants have every planned stool collection?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "all_planned_collections": {
+                "requested": "59 complete participant series",
+                "evidence": "54 complete series from the reported collection gaps"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "interpretation": "The methods identify the same crossover study and 59 participants. The later paper extends the analyses with stool-based endpoints. The reused cohort is disclosed in the publication lineage. The reported collection gaps concern five people and nine measurement slots. Assay-specific exclusions further reduce some endpoints.",
+      "measurements": {
+        "participants_in_each_article": 59,
+        "missing_planned_stool_collection_slots": 9,
+        "expected_stool_collection_slots": 236
+      }
+    },
+    {
+      "id": "celiac-catassi",
+      "title": "Catassi celiac microchallenge flow and safety inference",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/17209192/",
+        "https://celiac.org/wp-content/uploads/2009/12/catassi-study-on-gluten-tolerance.pdf"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Does the full flow reconcile enrolled participants with completers?",
+          "status": "pass",
+          "summary": "All 49 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 49,
+            "bucket_total": 49,
+            "displayed_total": 49,
+            "buckets": {
+              "excluded_at_baseline": 7,
+              "did_not_complete_challenge": 3,
+              "placebo_completers": 13,
+              "low_dose_completers": 13,
+              "high_dose_completers": 13
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "equivalence_support",
+          "question": "Does the article establish equivalence for low-dose exposure versus placebo?",
+          "status": "unresolved",
+          "summary": "Missing contrast interval and prespecified margin.",
+          "metrics": {
+            "interval": null,
+            "margin": null,
+            "null": 0
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can completer-only histology account for every participant's post-challenge outcome?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "coverage": {
+                "requested": "all enrolled participants",
+                "evidence": "39 completers"
+              },
+              "symptom_withdrawals": {
+                "requested": "included in post-challenge histology",
+                "evidence": "no repeat biopsy in one symptomatic withdrawal"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "interpretation": "The published low-dose uncertainty is for change within an arm. It is not an equivalence interval for that arm versus placebo. The missing repeat biopsy is documented. These checks do not determine an individual safe exposure.",
+      "measurements": {
+        "enrolled": 49,
+        "completed": 39,
+        "low_dose_within_arm_histology_change_ci95_pct": [
+          -18,
+          68
+        ],
+        "documented_symptomatic_withdrawals_without_repeat_biopsy": 1
+      }
+    },
+    {
+      "id": "celiac-infant-introduction",
+      "title": "PreventCD and CELIPREV scope and endpoint timing",
+      "sources": [
+        "https://www.nejm.org/doi/10.1056/NEJMoa1404172",
+        "https://www.nejm.org/doi/10.1056/NEJMoa1400697"
+      ],
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the reported PreventCD randomization arms reconcile?",
+          "status": "pass",
+          "summary": "All 944 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 944,
+            "bucket_total": 944,
+            "displayed_total": 944,
+            "buckets": {
+              "gluten": 475,
+              "placebo": 469
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Can the CELIPREV enrollment and completed HLA subset be reconciled?",
+          "status": "pass",
+          "summary": "All 832 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 832,
+            "bucket_total": 832,
+            "displayed_total": 832,
+            "buckets": {
+              "not_remaining_at_36_months": 125,
+              "remaining_outside_reported_completed_HLA_subset": 154,
+              "completed_standard_or_high_HLA_risk_subset": 553
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Did the two trials test the same feeding intervention at the same endpoint time?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "intervention": {
+                "requested": "small fixed early dose versus placebo",
+                "evidence": "introduce dietary gluten at six versus twelve months"
+              },
+              "endpoint_time": {
+                "requested": "age three years",
+                "evidence": "age five years"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "equivalence_support",
+          "question": "Does the PreventCD hazard ratio establish equivalence?",
+          "status": "unresolved",
+          "summary": "Missing prespecified margin.",
+          "metrics": {
+            "interval": [
+              0.79,
+              1.91
+            ],
+            "margin": null,
+            "null": 1
+          }
+        }
+      ],
+      "interpretation": "Both studies concern selected at-risk infants. Their intervention schedules and endpoint ages differ. The 154 CELIPREV records are a residual category, with no inferred exclusion reason.",
+      "measurements": {
+        "preventcd_clinical_celiac_hr": 1.23,
+        "preventcd_hr_ci95": [
+          0.79,
+          1.91
+        ],
+        "celiprev_overt_celiac_pct": {
+          "age_two_years": [
+            12,
+            5
+          ],
+          "age_five_years": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "imaging-hospital-holdout",
+      "title": "Radiograph classifier internal and external evaluations",
+      "sources": [
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683"
+      ],
+      "checks": [
+        {
+          "kind": "claim_scope",
+          "question": "Can the pooled internal AUROC be quoted as the held-out hospital score?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "validation_population": {
+                "requested": "Indiana external cohort",
+                "evidence": "pooled NIH and Mount Sinai internal test"
+              },
+              "AUROC": {
+                "requested": "0.815",
+                "evidence": "0.931"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "interpretation": "The publication itself reports the lower external performance. This is a known-answer scope control for the checker.",
+      "measurements": {
+        "pooled_internal_auc": 0.931,
+        "heldout_indiana_auc": 0.815
+      }
+    }
+  ],
+  "counts": {
+    "flag": 28,
+    "pass": 29,
+    "unresolved": 3
+  }
+}
