@@ -75,11 +75,12 @@ def mask(root, name, text):
     d = json.loads(text)
     library = json.loads((root / CATALOGS[0]).read_text())
     family = {r['official_url']: r['family'] for r in library['reports']}
-    for r in d.get('reports') or d.get('records'):
-        old, new = r['title'], neutral(r['title'], r.get('family') or family.get(r['official_url']), r['official_url'])
-        if new != old:
-            for ascii_only in (True, False):
-                find = re.escape(json.dumps(old, ensure_ascii=ascii_only))
-                swap = json.dumps(new, ensure_ascii=ascii_only)
-                text = re.sub(r'("title":\s*)' + find, lambda m: m[1] + swap, text)
-    return text
+    out, at = [], 0
+    for r in d.get('reports') or d.get('records'):  # in file order, so equal titles stay apart
+        new = neutral(r['title'], r.get('family') or family.get(r['official_url']), r['official_url'])
+        forms = '|'.join(re.escape(json.dumps(r['title'], ensure_ascii=a)) for a in (True, False))
+        m = re.compile(r'"title":\s*(' + forms + ')').search(text, at)
+        ascii_only = m[1].isascii()
+        out += [text[at:m.start(1)], m[1] if new == r['title'] else json.dumps(new, ensure_ascii=ascii_only)]
+        at = m.end(1)
+    return ''.join(out) + text[at:]
