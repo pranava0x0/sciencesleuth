@@ -314,5 +314,157 @@
     765
    ]
   }
+ },
+ "ohio_dust": {
+  "fireball": "2026-03-17T12:56:42",
+  "light": {
+   "8": [
+    0.02,
+    0.0
+   ],
+   "9": [
+    0.02,
+    0.02
+   ],
+   "10": [
+    0.03,
+    0.06
+   ],
+   "11": [
+    1.12,
+    0.47
+   ],
+   "12": [
+    1.79,
+    0.13
+   ],
+   "13": [
+    1.17,
+    0.68
+   ],
+   "14": [
+    0.8,
+    0.75
+   ],
+   "15": [
+    0.55,
+    0.78
+   ],
+   "16": [
+    0.48,
+    0.42
+   ]
+  },
+  "misfit": {
+   "grey": 356,
+   "ozone": 136,
+   "broad": 54,
+   "dust_with_ozone": 54,
+   "measurements_minus_free_values": 5,
+   "center": 9.4,
+   "width": 1.4,
+   "broad_by_temperature": {
+    "264": 79,
+    "300": 63,
+    "350": 57,
+    "400": 56,
+    "450": 55,
+    "500": 55,
+    "600": 54,
+    "800": 54,
+    "1500": 54,
+    "3000": 55
+   }
+  },
+  "later": [
+   {
+    "satellite": "goes19",
+    "picture": "C",
+    "seconds_after": 11,
+    "times_noise": 66.4,
+    "share_of_other_places_as_bright": 0.0,
+    "light": 14.16,
+    "pixels_east_of_still_streak": 0.3,
+    "pixels_east_if_carried": 0.2,
+    "spot": [
+     14,
+     18
+    ]
+   },
+   {
+    "satellite": "goes19",
+    "picture": "F",
+    "seconds_after": 269,
+    "times_noise": 9.1,
+    "share_of_other_places_as_bright": 0.0,
+    "light": 1.56,
+    "pixels_east_of_still_streak": 4.3,
+    "pixels_east_if_carried": 5.2,
+    "spot": [
+     13,
+     22
+    ],
+    "moved_east_km": 8.9,
+    "meters_per_second": 34,
+    "plus_or_minus": 8
+   },
+   {
+    "satellite": "goes19",
+    "picture": "C",
+    "seconds_after": 311,
+    "times_noise": 7.6,
+    "share_of_other_places_as_bright": 0.0,
+    "light": 1.75,
+    "pixels_east_of_still_streak": 5.3,
+    "pixels_east_if_carried": 6.1,
+    "spot": [
+     13,
+     23
+    ],
+    "moved_east_km": 11.0,
+    "meters_per_second": 37,
+    "plus_or_minus": 7
+   },
+   {
+    "satellite": "goes19",
+    "picture": "C",
+    "seconds_after": 611,
+    "times_noise": 5.8,
+    "share_of_other_places_as_bright": 0.0018,
+    "light": 1.1,
+    "pixels_east_of_still_streak": 10.3,
+    "pixels_east_if_carried": 11.9,
+    "spot": [
+     13,
+     28
+    ],
+    "moved_east_km": 21.5,
+    "meters_per_second": 36,
+    "plus_or_minus": 4
+   },
+   {
+    "satellite": "goes18",
+    "picture": "F",
+    "seconds_after": 273,
+    "times_noise": 7.0,
+    "share_of_other_places_as_bright": 0.0,
+    "light": 1.37,
+    "pixels_east_of_still_streak": -0.7,
+    "pixels_east_if_carried": 2.5,
+    "spot": [
+     13,
+     16
+    ]
+   }
+  ],
+  "forecast_wind_east_m_s": {
+   "41.7 km": 36,
+   "47.0 km": 41
+  },
+  "air_kelvin": 264,
+  "tons_of_dust_at_air_temperature": [
+   1.2,
+   1.3
+  ]
  }
 }
