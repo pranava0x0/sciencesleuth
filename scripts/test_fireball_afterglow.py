@@ -1,5 +1,6 @@
 """Checks of the fireball afterglow page against its measurements (standard library only)."""
 import csv
+import json
 import re
 import unittest
 
@@ -10,7 +11,8 @@ class Page(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.summary, cls.cases = f.load()
-        cls.html = f.page(cls.summary, cls.cases)
+        cls.dust = json.loads((f.EVIDENCE / 'dust.json').read_text())
+        cls.html = f.page(cls.summary, cls.cases, cls.dust)
 
     def test_saved_files_are_current(self):
         self.assertTrue(f.main(check=True))
@@ -41,6 +43,16 @@ class Page(unittest.TestCase):
         for band in ('11', '13'):
             value, scatter = light[band]
             self.assertGreater(value, 3 * scatter)
+
+    def test_dust_fits_better_than_ozone_or_a_plain_surface(self):
+        misfit = self.dust['misfit']
+        self.assertLess(misfit['broad'] + 50, min(misfit['ozone'], misfit['grey']))
+
+    def test_later_spots_stand_out_and_move_with_the_wind(self):
+        for look in self.dust['later'][1:]:
+            self.assertLess(look['share_of_other_places_as_bright'], .005)
+            if look['satellite'] == 'goes19':
+                self.assertLess(abs(look['meters_per_second'] - 38), look['plus_or_minus'])
 
     def test_page_has_no_unfilled_values(self):
         self.assertIsNone(re.search(r'\{[a-z]|None|nan\b', self.html.split('<main')[1]))
