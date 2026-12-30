@@ -1,0 +1,1331 @@
+{
+  "cases": [
+    {
+      "id": "oslo-2015-registry-history",
+      "title": "Oslo gluten crossover registry and ethics history",
+      "sources": [
+        "https://web.archive.org/web/20220925210701/https://www.clinicaltrials.gov/ct2/show/record/NCT02464150",
+        "https://clinicaltrials.gov/study/NCT02464150",
+        "https://hdl.handle.net/11250/2684610",
+        "https://hdl.handle.net/10852/65660",
+        "https://web.archive.org/web/20150922103343/https://clinicaltrials.gov/ct2/show/NCT02464150"
+      ],
+      "interpretation": "The archived tabular view recovers the original symptom endpoint. The ethics letter supports the three-arm design before enrollment. Public registration followed the reported start. The full amendment application, original protocol and dated analysis plan are still missing.",
+      "checks": [
+        {
+          "kind": "claim_scope",
+          "question": "Does the original registry cover the non-celiac symptom challenge?",
+          "status": "pass",
+          "summary": "0 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {},
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can today’s sole registry endpoint stand in for the historical symptom outcome?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "cohort": {
+                "requested": "non-celiac sensitivity",
+                "evidence": "treated celiac disease"
+              },
+              "outcome": {
+                "requested": "GI symptoms after blinded gluten, FODMAP or placebo",
+                "evidence": "T-cell transcriptome at day 6"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "evidence_timing",
+          "question": "Did the ethics amendment precede the October 2014 start?",
+          "status": "pass",
+          "summary": "1 before, 0 on the boundary, 0 after, 0 unknown.",
+          "metrics": {
+            "before": 1,
+            "same_day": 0,
+            "after": 0,
+            "unknown": 0,
+            "late": [],
+            "allow_same_day": false
+          }
+        },
+        {
+          "kind": "evidence_timing",
+          "question": "Was the registry public before the October 2014 start?",
+          "status": "flag",
+          "summary": "0 before, 0 on the boundary, 1 after, 0 unknown.",
+          "metrics": {
+            "before": 0,
+            "same_day": 0,
+            "after": 1,
+            "unknown": 0,
+            "late": [
+              "first registry posting"
+            ],
+            "allow_same_day": false
+          }
+        },
+        {
+          "kind": "evidence_timing",
+          "question": "Can a dated full protocol and SAP establish prespecification?",
+          "status": "unresolved",
+          "summary": "0 before, 0 on the boundary, 0 after, 2 unknown.",
+          "metrics": {
+            "before": 0,
+            "same_day": 0,
+            "after": 0,
+            "unknown": 2,
+            "late": [],
+            "allow_same_day": false
+          }
+        }
+      ],
+      "measurements": {
+        "start_precision": "month only; first day used as lower bound; the ordering holds for any day in October",
+        "original_qc_date": "2015-06-04",
+        "registry_revision_submitted": "2017-05-26",
+        "first_submission": "2015-03-30",
+        "first_public_posting": "2015-06-08",
+        "original_umbrella_enrollment": 86,
+        "2017_revised_enrollment": 10,
+        "original_primary_outcomes": [
+          "villus-height-to-crypt-depth ratio after the celiac challenge",
+          "GI symptoms after the non-celiac crossover challenge"
+        ],
+        "archive_sha256": "9e53794db29dec4e5f3e49c11f611944271aff7bfa83258deb5b300a7ba004ac"
+      }
+    },
+    {
+      "id": "oslo-symptom-figures",
+      "title": "Skodje 2018 symptom contrasts and post-hoc trajectories",
+      "sources": [
+        "https://hdl.handle.net/10852/65660",
+        "https://www.sciencedirect.com/science/article/pii/S0016508517363023"
+      ],
+      "interpretation": "The same contrast crosses 0.05 in Figure 3 and misses it under the Figure 2 analysis. Figure 4 defines groups from those same observed outcomes. Its curves describe the selection rule and need a repeat challenge to establish stable person-level phenotypes.",
+      "checks": [
+        {
+          "kind": "contrast_support",
+          "question": "Does fructan versus gluten cross 0.05 in the adjusted Figure 2 analysis?",
+          "status": "pass",
+          "summary": "The named superiority test crossed alpha (0.049 < 0.05).",
+          "metrics": {
+            "requested": "fructan versus gluten",
+            "reported": "fructan versus gluten",
+            "p_value": 0.049,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "contrast_support",
+          "question": "Does fructan versus placebo cross 0.05 in the adjusted Figure 2 analysis?",
+          "status": "flag",
+          "summary": "The named superiority test did not cross alpha (0.19 ≥ 0.05).",
+          "metrics": {
+            "requested": "fructan versus placebo",
+            "reported": "fructan versus placebo",
+            "p_value": 0.19,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "contrast_support",
+          "question": "Does fructan versus placebo cross 0.05 in the Figure 3 paired test?",
+          "status": "pass",
+          "summary": "The named superiority test crossed alpha (0.04 < 0.05).",
+          "metrics": {
+            "requested": "fructan versus placebo",
+            "reported": "fructan versus placebo",
+            "p_value": 0.04,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "equivalence_support",
+          "question": "Was formal gluten-placebo equivalence established?",
+          "status": "unresolved",
+          "summary": "Missing contrast interval and prespecified margin.",
+          "metrics": {
+            "interval": null,
+            "margin": null,
+            "null": 0
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do the categories defined by each person’s maximum score cover 59 participants?",
+          "status": "pass",
+          "summary": "All 59 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 59,
+            "bucket_total": 59,
+            "displayed_total": 59,
+            "buckets": {
+              "gluten": 13,
+              "fructan": 24,
+              "placebo": 22
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does Figure 4 independently validate a stable responder subgroup?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "group_definition": {
+                "requested": "defined before challenge",
+                "evidence": "defined from observed challenge scores"
+              },
+              "validation": {
+                "requested": "repeat challenge",
+                "evidence": "same challenge scores"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "figure_2_adjusted_p": {
+          "fructan_vs_gluten": 0.049,
+          "fructan_vs_placebo": 0.19,
+          "gluten_vs_placebo": 0.99
+        },
+        "figure_3_paired_p": {
+          "fructan_vs_gluten": 0.01,
+          "fructan_vs_placebo": 0.04,
+          "gluten_vs_placebo": 0.55
+        },
+        "locators": [
+          "primary outcome section and Figure 2",
+          "p. 534, Figures 3 and 4 discussion"
+        ]
+      }
+    },
+    {
+      "id": "oslo-microbiome-2024",
+      "title": "Herfindal 2024 microbiome figures and test families",
+      "sources": [
+        "https://link.springer.com/article/10.1186/s12916-024-03562-1",
+        "https://link.springer.com/article/10.1186/s12916-024-03562-1/figures/5",
+        "https://link.springer.com/article/10.1186/s12916-024-03562-1/figures/6",
+        "https://hdl.handle.net/10852/65660"
+      ],
+      "interpretation": "The symptom cohort is reused. The paper reports zero Table 2 taxa after correcting across 81 main tests. Figure 6A selects rows with nominal significance and the paper reports only baseline NGAL/LCN2 correlations surviving its stated adjustment. Predictor and mechanism claims remain exploratory.",
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Is the microbiome analysis a new symptom cohort?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "2018 symptom report": 1,
+              "2024 stool report": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "2018 symptom report",
+                "right": "2024 stool report",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does Figure 2 reconcile 68 randomized participants?",
+          "status": "pass",
+          "summary": "All 68 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 68,
+            "bucket_total": 68,
+            "displayed_total": 68,
+            "buckets": {
+              "available": 59,
+              "redundant_participation": 2,
+              "loss_to_followup": 1,
+              "withdrawal": 3,
+              "protocol_violations": 3
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does Figure 3 show 169 follow-up samples from 177 possible person-periods?",
+          "status": "pass",
+          "summary": "All 177 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 177,
+            "bucket_total": 177,
+            "displayed_total": 177,
+            "buckets": {
+              "displayed": 169,
+              "missing_in_two_periods": 4,
+              "missing_in_one_period": 1,
+              "missing_all_periods": 3
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do all 12 nominal taxa remain significant under the across-taxon sensitivity analysis?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "significant_taxa": {
+                "requested": "12",
+                "evidence": "0"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do the Figure 6A stars use multiplicity-adjusted p-values?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "star_basis": {
+                "requested": "adjusted for the tests in the stated family",
+                "evidence": "nominal p-values on selected rows"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Are the 169 points in Figure 3 independent participant records?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "unit": {
+                "requested": "unique randomized participant",
+                "evidence": "follow-up sample within a participant"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "taxa_tested": 81,
+        "nominal_main_effects": 12,
+        "main_effects_after_reported_BH_adjustment": 0,
+        "figure_6_reported_adjusted_survivors": "baseline NGAL/LCN2 correlations",
+        "data_file_available": "aggregate figures and supplement; participant-level data not publicly posted"
+      }
+    },
+    {
+      "id": "oslo-celiac-cd38",
+      "title": "Oslo CD38 celiac cohort report",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6894002/",
+        "https://web.archive.org/web/20220925210701/https://www.clinicaltrials.gov/ct2/show/record/NCT02464150",
+        "https://hdl.handle.net/10852/65660"
+      ],
+      "interpretation": "Endpoint and disease status distinguish the celiac biomarker report from the non-celiac symptom report. A shared umbrella entry is insufficient evidence of participant reuse across these two cohorts. The paper uses noninferiority language in the Discussion, but reports a non-significant difference without a stated margin or a between-protocol confidence interval. Duration also coincides with fresh versus frozen processing and automated versus manual enrichment.",
+      "checks": [
+        {
+          "kind": "claim_scope",
+          "question": "Does the CD38 report estimate gluten versus placebo symptom effects in non-celiac volunteers?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "population": {
+                "requested": "non-celiac crossover participants",
+                "evidence": "people with treated celiac disease"
+              },
+              "outcome": {
+                "requested": "patient-reported GI symptoms",
+                "evidence": "immune biomarkers of gluten re-exposure"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the CD38 result report a formal noninferiority comparison?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "analysis": {
+                "requested": "between-protocol noninferiority with a margin",
+                "evidence": "no significant between-protocol difference reported"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do the one-day and three-day biomarker protocols use the same processing?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "processing": {
+                "requested": "same sample preparation across challenge durations",
+                "evidence": "one-day fresh and automated; three-day frozen and manual"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "analyzed_participants": 13,
+        "day_6_median_percent_CD38_positive": {
+          "one_day": 83.0,
+          "three_day": 93.6
+        },
+        "locators": [
+          "Methods: sample processing and data analysis",
+          "Results: Figure 2",
+          "Discussion: final paragraph"
+        ]
+      }
+    },
+    {
+      "id": "elli-glutox",
+      "title": "Elli 2016 GLUTOX flow and Figure 2",
+      "sources": [
+        "https://www.mdpi.com/2072-6643/8/2/84"
+      ],
+      "interpretation": "The paired summary reconstructs the reported confidence interval and p-value at the precision shown. The selected crossover sample and net excess response do not estimate general-population prevalence.",
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the blinded challenge initiators reconcile to completers and interruptions?",
+          "status": "pass",
+          "summary": "All 98 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 98,
+            "bucket_total": 98,
+            "displayed_total": 98,
+            "buckets": {
+              "complete_gluten_positive": 28,
+              "complete_gluten_negative": 69,
+              "interruption": 1
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the gluten-free-diet responder cohort reconcile to challenge entry?",
+          "status": "pass",
+          "summary": "All 101 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 101,
+            "bucket_total": 101,
+            "displayed_total": 101,
+            "buckets": {
+              "started_challenge": 98,
+              "declined": 3
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the selected challenge sample estimate population prevalence?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "denominator": {
+                "requested": "unselected population",
+                "evidence": "challenge completers selected through diet response"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "mean_paired_vas_difference": 0.74,
+        "sd": 3.62,
+        "n_complete": 97,
+        "results_ci": [
+          0.01,
+          1.47
+        ],
+        "figure_2_caption_ci": [
+          0.01,
+          1.5
+        ],
+        "paper_p": 0.047
+      }
+    },
+    {
+      "id": "biesiekierski-gluten",
+      "title": "Biesiekierski 2011 and 2013 challenges",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/21224837/",
+        "https://pubmed.ncbi.nlm.nih.gov/23648697/"
+      ],
+      "interpretation": "A six-week parallel challenge and a low-FODMAP run-in crossover address different questions. The 2013 three-day challenge uses a returning subset. The 2011 longitudinal analysis cannot be replicated by comparing its headline count fractions once.",
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the 2011 arm allocations account for its 34 completers?",
+          "status": "pass",
+          "summary": "All 34 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 34,
+            "bucket_total": 34,
+            "displayed_total": 34,
+            "buckets": {
+              "gluten": 19,
+              "placebo": 15
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can a one-time 2×2 comparison recover the 2011 longitudinal p-value?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "analysis": {
+                "requested": "single participant-level contingency table",
+                "evidence": "repeated symptom assessments"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do the 2011 and 2013 papers repeat the same treatment protocol?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "design": {
+                "requested": "parallel six-week challenge",
+                "evidence": "crossover after low-FODMAP run-in"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the 2013 re-challenge split reconcile to 37 initial participants?",
+          "status": "pass",
+          "summary": "All 37 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 37,
+            "bucket_total": 37,
+            "displayed_total": 37,
+            "buckets": {
+              "repeat_substudy": 22,
+              "other_initial_participants": 15
+            },
+            "omitted": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "di-sabatino-crossover",
+      "title": "Di Sabatino 2015 gluten-placebo crossover",
+      "sources": [
+        "https://www.cghjournal.org/article/S1542-3565%2815%2900153-6/fulltext"
+      ],
+      "interpretation": "The 59-person per-protocol result concerns selected participants with suspected non-celiac gluten sensitivity and its predefined global symptom score.",
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do participants included in the reported per-protocol analysis and exclusions sum to enrollment?",
+          "status": "pass",
+          "summary": "All 61 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 61,
+            "bucket_total": 61,
+            "displayed_total": 61,
+            "buckets": {
+              "completed": 59,
+              "other": 2
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "contrast_support",
+          "question": "Did the completer-level primary contrast cross 0.05?",
+          "status": "pass",
+          "summary": "The named superiority test crossed alpha (0.034 < 0.05).",
+          "metrics": {
+            "requested": "gluten versus placebo overall symptoms",
+            "reported": "gluten versus placebo overall symptoms",
+            "p_value": 0.034,
+            "alpha": 0.05
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the abstract’s p-value estimate the effect in all randomized participants?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "analysis": {
+                "requested": "all randomized participants",
+                "evidence": "per-protocol completers"
+              }
+            },
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "pediatric-celiac-diagnostics",
+      "title": "ProCeDE and Wolf 2017 pediatric celiac diagnostic validation",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0016508517357360",
+        "https://pubmed.ncbi.nlm.nih.gov/28461188/"
+      ],
+      "interpretation": "ProCeDE positive predictive value applies to the reported rule in the study referral population. Wolf’s European biopsy-referral design also evaluates an explicit biopsy-required category.",
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the ProCeDE recruited and analyzed numbers reconcile?",
+          "status": "pass",
+          "summary": "All 803 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 803,
+            "bucket_total": 803,
+            "displayed_total": 803,
+            "buckets": {
+              "analyzed": 707,
+              "excluded": 96
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Is the 99.75% predictive value a screening sensitivity estimate for all children?",
+          "status": "flag",
+          "summary": "2 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "metric": {
+                "requested": "sensitivity",
+                "evidence": "positive predictive value"
+              },
+              "population": {
+                "requested": "all children screened",
+                "evidence": "referred children meeting the antibody and symptom criteria"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Did Wolf’s design estimate accuracy among unselected children?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "population": {
+                "requested": "unselected children",
+                "evidence": "children undergoing duodenal biopsy evaluation"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "procede_assessed": 968,
+        "procede_rule_positive": 399,
+        "procede_ppv_percent": 99.75,
+        "procede_ppv_ci_percent": [
+          98.61,
+          99.99
+        ],
+        "wolf_biopsy_cohort": 898
+      }
+    },
+    {
+      "id": "larazotide-2015",
+      "title": "Leffler 2015 larazotide placebo run-in and dose comparisons",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4446229/",
+        "https://clinicaltrials.gov/study/NCT01396213"
+      ],
+      "interpretation": "The 342 randomized participants are a subset of 454 who entered placebo run-in. Its reported 0.5 mg result concerns symptomatic treated celiac patients and does not establish a higher-dose or histologic effect.",
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the assigned doses and placebo account for 342 randomized participants?",
+          "status": "pass",
+          "summary": "All 342 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 342,
+            "bucket_total": 342,
+            "displayed_total": 342,
+            "buckets": {
+              "placebo": 84,
+              "dose_0_5": 86,
+              "dose_1": 85,
+              "dose_2": 87
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the placebo run-in reconcile with randomization?",
+          "status": "pass",
+          "summary": "All 454 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 454,
+            "bucket_total": 454,
+            "displayed_total": 454,
+            "buckets": {
+              "randomized": 342,
+              "not_randomized": 112
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Is a histologic improvement the paper’s primary endpoint?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "endpoint": {
+                "requested": "mucosal histology",
+                "evidence": "average on-treatment celiac symptom score"
+              }
+            },
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "zed1227-2021",
+      "title": "Schuppan 2021 ZED1227 primary biopsy coverage",
+      "sources": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2032441",
+        "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-002241-30/results"
+      ],
+      "interpretation": "The registry confirms protocol-defined evaluable biopsies. The 20.12-point maximum coverage gap warrants sensitivity analysis. Its direction alone cannot determine attrition bias. Histology and symptoms are separate endpoints.",
+      "checks": [
+        {
+          "kind": "count_partition",
+          "question": "Do the four biopsy-evaluable counts cover the 142-person analysis?",
+          "status": "pass",
+          "summary": "All 142 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 142,
+            "bucket_total": 142,
+            "displayed_total": 142,
+            "buckets": {
+              "dose_10": 35,
+              "dose_50": 39,
+              "dose_100": 38,
+              "placebo": 30
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do the randomization counts and missing primary biopsies reconcile?",
+          "status": "pass",
+          "summary": "All 163 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 163,
+            "bucket_total": 163,
+            "displayed_total": 163,
+            "buckets": {
+              "primary_evaluable": 142,
+              "primary_not_evaluable": 21
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "retention_gap",
+          "question": "Does primary biopsy coverage differ by more than ten percentage points?",
+          "status": "flag",
+          "summary": "Group coverage differs by 20.12 percentage points.",
+          "metrics": {
+            "group_counts": {
+              "10 mg": {
+                "retained": 35,
+                "eligible": 41
+              },
+              "50 mg": {
+                "retained": 39,
+                "eligible": 41
+              },
+              "100 mg": {
+                "retained": 38,
+                "eligible": 41
+              },
+              "placebo": {
+                "retained": 30,
+                "eligible": 40
+              }
+            },
+            "rates": {
+              "10 mg": 0.8536585365853658,
+              "50 mg": 0.9512195121951219,
+              "100 mg": 0.926829268292683,
+              "placebo": 0.75
+            },
+            "gap_percentage_points": 20.12195121951219,
+            "review_threshold_percentage_points": 10.0
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Is the primary result a direct symptom or long-term clinical outcome?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "endpoint": {
+                "requested": "long-term patient symptom benefit",
+                "evidence": "six-week villus height to crypt depth ratio"
+              }
+            },
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "erspc-23-year",
+      "title": "ERSPC 2025 absolute-risk interval consistency",
+      "sources": [
+        "https://pure.eur.nl/ws/portalfiles/portal/212967818/NEJMoa2503223.pdf",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2503223",
+        "https://www.nejm.org/doi/10.1056/NEJMx250018"
+      ],
+      "interpretation": "The same 23-year absolute mortality reduction has two printed 95% intervals. The journal correction covers a separate incidence-versus-mortality wording change. The source gives no explanation for the interval difference.",
+      "checks": [
+        {
+          "kind": "claim_scope",
+          "question": "Do abstract and Results give the same 23-year absolute interval?",
+          "status": "pass",
+          "summary": "0 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {},
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does Table 2 match the abstract’s 23-year absolute interval?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "95_ci_pp": {
+                "requested": "0.10 to 0.34",
+                "evidence": "0.11 to 0.33"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can Figure 2 pointwise bands establish multiplicity-adjusted significance?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "band_type": {
+                "requested": "simultaneous or adjusted",
+                "evidence": "pointwise, unadjusted"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "rate_ratio": 0.87,
+        "rate_ratio_95_ci": [
+          0.8,
+          0.95
+        ],
+        "number_needed_to_invite": 456,
+        "locators": [
+          "p. 1669 abstract",
+          "p. 1673 Results",
+          "p. 1677 Table 2 and Figure 2 legend"
+        ]
+      }
+    },
+    {
+      "id": "erspc-goteborg-plco",
+      "title": "European and US prostate screening cohort linkage",
+      "sources": [
+        "https://pure.eur.nl/ws/portalfiles/portal/212967818/NEJMoa2503223.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9275849/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3260132/"
+      ],
+      "interpretation": "The Göteborg randomization contributes 11,850 participants to ERSPC’s Swedish core, alongside its separate 20,000-person report. PLCO is separately randomized and its screening contrast differs.",
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Are the full Göteborg report and ERSPC independent?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "ERSPC": 1,
+              "Göteborg": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "ERSPC",
+                "right": "Göteborg",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "unit_overlap",
+          "question": "Does the US PLCO trial share the same randomized cohort?",
+          "status": "pass",
+          "summary": "2 rows refer to 2 distinct units. Largest pair overlap: 0.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 2,
+            "allowed": 0,
+            "group_counts": {
+              "European trial": 1,
+              "US trial": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "European trial",
+                "right": "US trial",
+                "shared": 0
+              }
+            ]
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Do the Swedish ERSPC subset and other Göteborg allocations reconcile to 20,000?",
+          "status": "pass",
+          "summary": "All 20,000 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 20000,
+            "bucket_total": 20000,
+            "displayed_total": 20000,
+            "buckets": {
+              "swedish_erspc_core": 11850,
+              "other_goteborg": 8150
+            },
+            "omitted": {}
+          }
+        }
+      ],
+      "measurements": {
+        "overlap_fraction_of_goteborg": 0.5925,
+        "source_locators": [
+          "ERSPC Table 1",
+          "Göteborg Abstract",
+          "PLCO Discussion"
+        ]
+      }
+    },
+    {
+      "id": "cap-and-protect",
+      "title": "CAP and ProtecT screening and treatment publications",
+      "sources": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2673968",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10999004/",
+        "https://research-information.bris.ac.uk/ws/files/86254953/nejmoa1606220.pdf",
+        "https://ora.ox.ac.uk/objects/uuid%3Ab3f24670-b965-4fd7-abb4-5939ae7b7b12"
+      ],
+      "interpretation": "Follow-up publications preserve their own randomizations. The exact number of shared participants between CAP and ProtecT is unresolved. A weakly determined mortality contrast and a more precise metastasis contrast can coexist.",
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Can CAP’s 10-year and 15-year effects be treated as independent?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "10-year": 1,
+              "15-year": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "10-year",
+                "right": "15-year",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "unit_overlap",
+          "question": "Can ProtecT’s 10-year and 15-year effects be treated as independent?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "10-year": 1,
+              "15-year": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "10-year",
+                "right": "15-year",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "count_partition",
+          "question": "Does the ProtecT 15-year arm denominator sum to 1,643?",
+          "status": "pass",
+          "summary": "All 1,643 units reconcile across the stated buckets.",
+          "metrics": {
+            "stated_total": 1643,
+            "bucket_total": 1643,
+            "displayed_total": 1643,
+            "buckets": {
+              "monitoring": 545,
+              "surgery": 553,
+              "radiotherapy": 545
+            },
+            "omitted": {}
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Do the CAP 15-year p-values of .02 and .03 test the same estimand?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "estimand": {
+                "requested": "fixed-horizon cumulative risk difference",
+                "evidence": "adjusted mortality rate ratio"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Does the ProtecT metastasis plot establish a mortality effect?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "outcome": {
+                "requested": "prostate cancer death",
+                "evidence": "metastasis"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "equivalence_support",
+          "question": "Does the ProtecT mortality report establish equivalence for surgery versus monitoring?",
+          "status": "unresolved",
+          "summary": "Missing prespecified margin.",
+          "metrics": {
+            "interval": [
+              0.31,
+              1.39
+            ],
+            "margin": null,
+            "null": 1
+          }
+        }
+      ],
+      "measurements": {
+        "protect_15_year_deaths": [
+          17,
+          12,
+          16
+        ],
+        "protect_15_year_metastases": [
+          51,
+          26,
+          27
+        ],
+        "cap_10_year_primary_adjusted_rate_ratio": 0.96,
+        "cap_15_year_secondary_adjusted_rate_ratio": 0.92
+      }
+    },
+    {
+      "id": "pivots-and-spcg4",
+      "title": "PIVOT and SPCG-4 repeated follow-ups and cumulative plots",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429335/",
+        "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1615869",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4118145/",
+        "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1807801"
+      ],
+      "interpretation": "PIVOT and SPCG-4 each have repeated publications. SPCG-4 Table 2 mixes 23-year cumulative risk with a ratio over the full 29-year period, and Figure 2 layers metastasis with competing deaths.",
+      "checks": [
+        {
+          "kind": "unit_overlap",
+          "question": "Are PIVOT 2012 and 2017 independent treatment comparisons?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "2012": 1,
+              "2017": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "2012",
+                "right": "2017",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "unit_overlap",
+          "question": "Are SPCG-4 2014 and 2018 independent treatment comparisons?",
+          "status": "flag",
+          "summary": "2 rows refer to 1 distinct unit. Largest pair overlap: 1.",
+          "metrics": {
+            "rows": 2,
+            "distinct_units": 1,
+            "allowed": 0,
+            "group_counts": {
+              "2014": 1,
+              "2018": 1
+            },
+            "pairwise_overlaps": [
+              {
+                "left": "2014",
+                "right": "2018",
+                "shared": 1
+              }
+            ]
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Can the SPCG-4 relative risk be obtained by dividing the adjacent 23-year cumulative risks?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "horizon": {
+                "requested": "23-year cumulative risk",
+                "evidence": "full 29-year follow-up"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Is the top of the SPCG-4 Figure 2 stack the incidence of metastasis?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "line": {
+                "requested": "metastasis alone",
+                "evidence": "metastasis plus death without metastasis"
+              }
+            },
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "pivot_randomized": 731,
+        "spcg4_randomized": 695,
+        "spcg4_23_year_cancer_mortality_percent": [
+          19.6,
+          31.3
+        ],
+        "spcg4_29_year_reported_relative_risk": 0.55,
+        "spcg4_23_year_metastasis_percent": [
+          26.6,
+          43.3
+        ]
+      }
+    },
+    {
+      "id": "prostate-plos-fig6",
+      "title": "Li 2013 prostate-cell microscopy image check",
+      "sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0054592",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0314356",
+        "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0054592.g006"
+      ],
+      "interpretation": "Known-positive control. Both retraction-notice pairs rank first or second among all 28 pairs in Figure 6. The remaining pair scores are within-figure controls and give no general detection threshold.",
+      "checks": [
+        {
+          "kind": "null_tail",
+          "question": "How often do other panel pairs match the first named retraction pair?",
+          "status": "pass",
+          "summary": "0 of 26 comparisons matched or exceeded the observation.",
+          "metrics": {
+            "observed": 0.975496,
+            "trials": 26,
+            "exceedances": 0,
+            "empirical_fraction": 0.0,
+            "comparison_threshold": 0
+          }
+        },
+        {
+          "kind": "null_tail",
+          "question": "How often do other panel pairs match the second named retraction pair?",
+          "status": "pass",
+          "summary": "0 of 26 comparisons matched or exceeded the observation.",
+          "metrics": {
+            "observed": 0.952974,
+            "trials": 26,
+            "exceedances": 0,
+            "empirical_fraction": 0.0,
+            "comparison_threshold": 0
+          }
+        }
+      ],
+      "measurements": {
+        "matched_pairs": [
+          {
+            "left": "6A DH/+",
+            "right": "6B DH/−",
+            "score": 0.975496,
+            "left_xy": [
+              17,
+              238
+            ],
+            "right_xy": [
+              35,
+              80
+            ]
+          },
+          {
+            "left": "6A DV/−",
+            "right": "6A DH/+",
+            "score": 0.952974,
+            "left_xy": [
+              125,
+              215
+            ],
+            "right_xy": [
+              112,
+              10
+            ]
+          }
+        ],
+        "remaining_pair_max": 0.407972,
+        "panel_pairs": 28,
+        "patch_size_pixels": 64
+      }
+    },
+    {
+      "id": "prostate-nature-aging-correction",
+      "title": "Cheng 2025 corrected panel, labels and plot",
+      "sources": [
+        "https://www.nature.com/articles/s43587-025-00842-0",
+        "https://www.nature.com/articles/s43587-025-00892-4.pdf"
+      ],
+      "interpretation": "Known-positive control. The official before/after figure changes the fifth 14-day Sham:Aged image and corresponding graph. It assigns the same ADT p-value and changes the Sham p-value. Figure 5a cohort labels also changed.",
+      "checks": [
+        {
+          "kind": "claim_scope",
+          "question": "Can the source graph’s Sham p-value be carried unchanged into the corrected figure?",
+          "status": "flag",
+          "summary": "1 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {
+              "Sham p": {
+                "requested": "0.8685",
+                "evidence": "0.7031"
+              }
+            },
+            "missing": []
+          }
+        },
+        {
+          "kind": "claim_scope",
+          "question": "Is the ADT p-value the same in the original and corrected figures?",
+          "status": "pass",
+          "summary": "0 scope differences, 0 fields without evidence.",
+          "metrics": {
+            "differences": {},
+            "missing": []
+          }
+        }
+      ],
+      "measurements": {
+        "correction_figure": "Figure 1, p. 1371",
+        "original_figure": "Figures 5a, 7d and 7e",
+        "sham_p_original": 0.8685,
+        "sham_p_corrected": 0.7031,
+        "ADT_p_both_versions": 0.0065
+      }
+    }
+  ],
+  "counts": {
+    "flag": 32,
+    "pass": 25,
+    "unresolved": 3
+  }
+}
