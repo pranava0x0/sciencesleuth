@@ -21,7 +21,9 @@ class Page(unittest.TestCase):
         early = [d for d, _ in scenes if d < '19790101']
         self.assertEqual((len(scenes), len(early)), (62, 7))
         self.assertIn('62 remained: 7 from 1975 to 1978 and 55 later', self.page)
-        self.assertEqual(sum(1 for _ in csv.DictReader((DATA / 'scenes_T0.06.csv').open())), 87)
+        moving = [r for r in csv.DictReader((DATA / 'scenes_T0.06.csv').open()) if r['band'] == 'SWIR']
+        self.assertEqual((len(moving), min(r['date'] for r in moving)[:4]), (80, '1988'))
+        self.assertIn('80 pictures from 1988 to 2026', self.page)
 
     def test_match_with_depth(self):
         def match(band):
