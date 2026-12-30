@@ -18,7 +18,7 @@ DOCS = ROOT / 'docs'
 REPO = 'https://github.com/pranava0x0/sciencesleuth'
 e = html.escape
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-HEAD = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="{desc}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
+HEAD = '''<!doctype html><html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">'''
 FOOT = '''<p><a href="dc-review.html">← DC spending investigations</a></p>
@@ -93,8 +93,7 @@ def veic_page():
     since_txt = ' '.join(f'{e(a)}: {e(b)} ({link(s, k)}).' for a, b, k in v['since'])
     out = {'orders_2022_2025': n['window_total'], 'po650904_total': po['pototal'], 'po650904_paid': paid,
            'po650904_vouchers': len(n['payments']), 'paid_share': round(share, 4), 'retrieved': v['retrieved']}
-    page = HEAD.format(title="Why does one company hold most of Energy and Environment's purchase orders?",
-                       desc="Vermont Energy Investment Corp runs DC's Sustainable Energy Utility: the law behind it, why it is paid in many vouchers, its limits and who has reviewed it.") + f'''
+    page = HEAD.format(title="Why does one company hold most of Energy and Environment's purchase orders?") + f'''
 <p class="category">DC spending · Case study</p>
 <h2>Why does one company hold most of Energy and Environment's purchase orders?</h2>
 <p>Because DC law requires one Sustainable Energy Utility, and Vermont Energy Investment Corp has run it under the same contract since 2017. Its orders in 2022–2025 total {money(n['window_total'])}, {veic_share():.0%} of the agency's order dollars. Each order is a yearly ceiling, not a payment: the fiscal 2022 order was {money(po['pototal'])} and {money(paid)} was paid against it, in {len(n['payments'])} vouchers.</p>
@@ -147,8 +146,7 @@ def cases_page():
 <p><strong>Against the rules:</strong> {e(x['verdict'])}</p>
 <p><strong>The cap behind it:</strong> {e(x['cap']['text'])} <a href="dc-caps.html#{x['cap']['anchor']}">Why the cap exists and how often it is passed</a>.</p>
 <details><summary>Rules, records and remaining questions</summary><p>Rules that apply:</p><ul>{rules}</ul><ul><li><strong>What the data shows:</strong> {e(x['data'])}</li><li><strong>Ordinary explanation:</strong> {e(x['ordinary'])}</li><li><strong>What would make it a problem:</strong> {e(x['problem'])}</li><li><strong>Records that would settle it:</strong> {e(x['records'])}</li></ul><p>What public sources say:</p><ul>{src}</ul></details>''')
-    page = HEAD.format(title='What do public records say about the patterns the checks flag?',
-                       desc="Press releases, Council records, audits and news that explain or leave open the unusual DC card charges and purchase orders.") + f'''
+    page = HEAD.format(title='What do public records say about the patterns the checks flag?') + f'''
 <p class="category">DC spending · Case studies</p>
 <h2>What do public records say about the patterns the checks flag?</h2>
 <p>Public records give a likely explanation for six of the nine patterns and leave three open. For each one, this page says why it stood out, how it compares with other agencies and years, and which rule it is measured against. In no case does the public record show a rule broken; in three, a charge is far above the card limit and the approval that would allow it is not public. Each source line is that source's own claim; how it fits the record is our reading.</p>

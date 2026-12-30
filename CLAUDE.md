@@ -12,3 +12,5 @@ Read `AGENTS.md` for the one-folder rule, sharing the checkout, commit and pull 
 Navigation: after adding or renaming a page, run `python3 scripts/site_index.py` so the home page directory lists it.
 
 Prior work: before starting an astronomy analysis and again before reporting a result, run `python3 scripts/skydex_check.py sync` and then `search`, `object` or `cone` against SkyDex, the public ledger where similar findings are posted daily. A match means credit it or drop the idea.
+
+Search: the site stays out of search engines and AI answers. `scripts/site_privacy.py` adds a noindex tag to every page and strips descriptions and link-preview tags. Do not add `llms.txt`, a sitemap or a feed.
