@@ -12,7 +12,7 @@
 <main id="main" class="case evidence">
 <p class="category">Environment</p>
 <h2>Is water moving between hidden lakes in Antarctica?</h2>
-<p class="lead">At three places in Antarctica, the ice surface sank by 3 to 6 metres while ice 8 to 19 km away, on lower ground, rose by about 3 to 6 metres. The best explanation is water flowing from one lake under the ice to another. Satellite maps and laser heights agree at all three. We found no earlier report of these events. No ice scientist has checked them, and nobody has seen the water itself.</p>
+<p class="lead">At three places in Antarctica, the ice surface sank by 3 to 6 metres while ice 8 to 19 km away, on lower ground, rose by about 3 to 6 metres. The best explanation is water flowing from one lake under the ice to another. Satellite maps and laser heights agree at all three. Radar and ice-speed checks fit that explanation but do not prove it, and in Marie Byrd Land the path of the water is not settled. We found no earlier report of these events. No ice scientist has checked them, and nobody has seen the water itself.</p>
 <figure><picture><source media="(max-width:700px)" srcset="assets/lake-floods-mobile.png" width="624" height="3000"><img style="max-height:none;height:auto" src="assets/lake-floods.png" width="1620" height="1032" alt="Three maps, each with a red patch that sank and a blue patch that rose nearby. Below them, dated heights show each upper patch falling 3 to 6 metres as its lower patch rises about 3 to 6 metres."></picture><figcaption>Red ground sank and blue ground rose. White has no data. The striped corner of the middle map is measurement noise.</figcaption></figure>
 
 <h3>Why it matters</h3>
@@ -33,26 +33,34 @@
 <tr><th scope="row">Marie Byrd Land</th><td>75.776° S, 130.103° W</td><td>82</td><td>94, in two patches</td><td>131 km</td></tr>
 <tr><th scope="row">Queen Maud Land</th><td>72.266° S, 15.515° E</td><td>121</td><td>53</td><td>110 km</td></tr>
 </tbody></table></div>
+
+<h3>Does the ground fit?</h3>
+<p>Aircraft with radar had already flown over two of the patches, years before the ice moved. Both flights cross a low in the ground where water could collect. Near the Pole the patch sits over it. In Marie Byrd Land the low is about 1.5 km from the patch centre.</p>
+<figure><img style="max-height:none;height:auto" src="assets/lake-floods-ground.png" width="1040" height="1248" loading="lazy" alt="Two slices through the ice from radar flights. At the first, the patch that later moved sits over a flat low in the rock. At the second, the low is at the edge of the patch. Both lows are about 1.6 kilometres down."><figcaption>Heights are stretched to show the ground. The shaded band is the 3 km nearest the centre of each patch.</figcaption></figure>
+<p>That is weaker evidence than it looks. Between a fifth and a quarter of all stretches in the same surveys cross a low at least as deep, so it fits a lake but does not prove one.</p>
+<p>We then drew 120 possible shapes of the ground for each place, all matching the radar, and followed the water downhill. Near the South Pole it passed the lower patch in about half of them, against a quarter for other low ground the same distance away. In Queen Maud Land it was about two in three, against just over a third. <strong>In Marie Byrd Land it did little or no better than chance.</strong> The surface slopes from patch to patch there, but we found no radar flight over the upper two, and the best public map of it would send the water elsewhere.</p>
+<p>Ice also sinks where it stretches. In Marie Byrd Land and Queen Maud Land, satellites that track ice speed show no stretching near the amount needed. They do not cover the place near the Pole.</p>
+
 <p>The process itself is well known. <a href="https://doi.org/10.1038/nature04660">Wingham et al. (2006)</a> described water passing between Antarctic lakes, and a <a href="https://www.nature.com/articles/s41467-025-63773-9">2025 survey</a> added 85 lakes to the list. What we add is these three places, with dates and sizes.</p>
 
 <details>
 <summary>What we could not show</summary>
 <ul>
-<li>Nobody has drilled here, and we have not checked radar for water or the shape of the ground. The link between each pair rests on timing, position and surface slope.</li>
+<li>Nobody has drilled here. The radar flights measured ice thickness; we have not seen the radar pictures, and lakes that fill and drain <a href="https://par.nsf.gov/biblio/10538338-entrained-water-basal-ice-suppresses-radar-bedecho-power-active-subglacial-lakes">often lack the bright echo</a> that marks a still lake. The link between each pair rests mainly on timing, position and matching size.</li>
 <li>Chance pairs do happen. In the whole search, 136 places sank. We found a matching rise downhill of 22 and uphill of 13. Water rarely flows uphill, so a rise nearby is weak evidence alone. These three stand out because the timing also matches.</li>
 <li>Volumes are uncertain by about 20%, and ice flowing sideways can hide part of a change. The Marie Byrd Land figures compare maps up to January 2022, before the upper patch reached its lowest point.</li>
 <li>The laser crosses each patch on a few lines and can miss the deepest part.</li>
-<li>“No earlier report” means none turned up in published lake lists, papers, Zenodo, GitHub or X by 29 December 2026. We could not open every paper. <a href="https://doi.org/10.5194/tc-19-375-2025">Arthur et al. (2025)</a> studied lakes along the Queen Maud Land coast; their <a href="https://zenodo.org/records/13640820">published list</a> of seven does not include ours.</li>
+<li>“No earlier report” means none turned up in published lake lists, papers, Zenodo, GitHub or X by 29 December 2026. The nearest entry in a <a href="https://doi.org/10.15131/shef.data.18094037">2022 list of 675 Antarctic lakes</a>, which includes lakes found by radar, is 129 km from any of the patches. We could not open every paper. <a href="https://doi.org/10.5194/tc-19-375-2025">Arthur et al. (2025)</a> studied lakes along the Queen Maud Land coast; their <a href="https://zenodo.org/records/13640820">published list</a> of seven does not include ours.</li>
 </ul>
 </details>
 <details>
 <summary>Data and code</summary>
-<p>Maps are <a href="https://doi.org/10.7910/DVN/X7NDNY">Reference Elevation Model of Antarctica strips</a>. Each was lined up on the surrounding ice and compared with the maps from before the event. Laser heights are <a href="https://nsidc.org/data/atl06/versions/7">ICESat-2 land-ice heights</a> read through <a href="https://openaltimetry.earthdatacloud.nasa.gov/">OpenAltimetry</a>, compared with earlier laser points within 90 metres. Dated heights are middle values within about 1.5 km of each patch centre. Volume counts ground that changed by more than 1 metre.</p>
-<p class="citations"><a href="data/lake-floods.json">Every dated height, volume and map name</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/lake_floods.py">Code that repeats the map measurements and draws the figure</a></p>
+<p>Maps are <a href="https://doi.org/10.7910/DVN/X7NDNY">Reference Elevation Model of Antarctica strips</a>. Each was lined up on the surrounding ice and compared with the maps from before the event. Laser heights are <a href="https://nsidc.org/data/atl06/versions/7">ICESat-2 land-ice heights</a> read through <a href="https://openaltimetry.earthdatacloud.nasa.gov/">OpenAltimetry</a>, compared with earlier laser points within 90 metres. Dated heights are middle values within about 1.5 km of each patch centre. Volume counts ground that changed by more than 1 metre. Ice thickness comes from <a href="https://doi.org/10.1038/s41597-025-04672-y">Bedmap survey points</a>: a 2016 British flight near the Pole and a 2010 American flight in Marie Byrd Land. Ice speeds are from <a href="https://its-live.jpl.nasa.gov/">NASA’s ITS_LIVE</a>.</p>
+<p class="citations"><a href="data/lake-floods.json">Every dated height, volume and map name</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/lake_floods.py">Code that repeats the map measurements and draws the figure</a> · <a href="data/lake-floods-ground.json">Radar, route and stretching results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/lake_floods_ground.py">Code for those checks</a></p>
 </details>
 <p class="related"><a href="ice-drops.html">Related investigation: Where did Antarctic ice suddenly drop?</a></p>
 </main>
-<footer><a href="./">Science Sleuth</a><span>29 December 2026</span></footer>
+<footer><a href="./">Science Sleuth</a><span>30 December 2026</span></footer>
 <script src="navigation.js?v=3"></script>
 </body>
 </html>
