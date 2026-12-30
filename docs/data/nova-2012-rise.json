@@ -1,0 +1,196 @@
+{
+ "object": "V5592 Sagittarii (Nova Sagittarii 2012 No. 4)",
+ "ra_deg": 275.11358,
+ "dec_deg": -27.74064,
+ "discovery_utc": "2012-07-07T11:58",
+ "earliest_published_image_utc": "2012-07-07T04:48",
+ "light_curve": {
+  "file": "nova-2012-rise.csv",
+  "bins_hours": 4,
+  "flux_unit": "1 = magnitude 10 on the camera's scale; magnitude = 10 - 2.5 log10(flux)",
+  "reference": "median of 28-30 June 2012 at the same position",
+  "time": "UT at the spacecraft; at Earth 13.2 minutes earlier for STEREO-A, 10.9 for STEREO-B"
+ },
+ "inputs": {
+  "product": "STEREO SECCHI HI-2 level 2, br11 (11-day background already removed)",
+  "images_used": {
+   "A": 274,
+   "B": 275
+  },
+  "sha256_of_sorted_hash_list": "1563b7032f3e76ec0f88441569d0e5387b4d10f363732c55a9596a99ae565de6",
+  "star_list": "Tycho-2, VizieR I/259/tyc2, VT brighter than 9.8, 268,661 stars"
+ },
+ "start": {
+  "first_3_sigma_utc": {
+   "A": "2012-07-02T10:58",
+   "B": "2012-07-02T22:59",
+   "both": "2012-07-02T06:58"
+  },
+  "range_over_methods_utc": {
+   "A": [
+    "2012-07-01T22:58",
+    "2012-07-02T18:58"
+   ],
+   "B": [
+    "2012-07-01T20:59",
+    "2012-07-02T22:59"
+   ],
+   "both": [
+    "2012-07-01T20:58",
+    "2012-07-02T08:58"
+   ]
+  },
+  "first_5_sigma_both_utc": "2012-07-02T14:58",
+  "fitted_start_95_percent_utc": [
+   "2012-06-27T06:30",
+   "2012-07-02T01:30"
+  ],
+  "limit_per_image_magnitude_before_rise": {
+   "A": 9.4,
+   "B": 8.6
+  }
+ },
+ "peak": {
+  "A_utc": "2012-07-04T16:04",
+  "A_95_percent": [
+   "2012-07-04T14:37",
+   "2012-07-04T17:30"
+  ],
+  "B_utc": "2012-07-04T16:37",
+  "B_95_percent": [
+   "2012-07-04T10:02",
+   "2012-07-04T23:06"
+  ],
+  "range_over_methods_utc": [
+   "2012-07-04T11:43",
+   "2012-07-04T16:34"
+  ],
+  "A_magnitudes_brighter_than_7_july": {
+   "value": 0.31,
+   "error": 0.07,
+   "range_over_methods": [
+    0.14,
+    0.38
+   ]
+  },
+  "B_magnitudes_brighter_than_7_july": {
+   "value": 0.1,
+   "error": 0.15,
+   "range_over_methods": [
+    -0.23,
+    0.25
+   ]
+  }
+ },
+ "position": {
+  "offset_arcsec": {
+   "A": 18,
+   "B": 59
+  },
+  "error_arcsec_west_north": {
+   "A": [
+    27,
+    42
+   ],
+   "B": [
+    32,
+    84
+   ]
+  },
+  "spacecraft_separation_au": 1.75,
+  "minimum_distance_au": 1900,
+  "catalogued_variables_in_3_sigma_circle": 41,
+  "brightest_of_them_magnitude": 12.1
+ },
+ "scale_check": {
+  "date": "2012-07-07",
+  "A": 7.3,
+  "A_error": 0.11,
+  "ground_Rc": 7.31,
+  "ground_V": 7.77,
+  "ground_source": "CBET 3166, H. Maehara"
+ },
+ "false_alarms": {
+  "positions": 600,
+  "without_blank_image_areas": 368,
+  "note": "positions that rose at least this share of the nova's rise; counts are A, B, both",
+  "same_dates": {
+   "all": {
+    "1": [
+     0,
+     1,
+     0
+    ],
+    "0.5": [
+     0,
+     17,
+     0
+    ],
+    "0.25": [
+     3,
+     52,
+     0
+    ]
+   },
+   "clean": {
+    "1": [
+     0,
+     0,
+     0
+    ],
+    "0.5": [
+     0,
+     1,
+     0
+    ],
+    "0.25": [
+     2,
+     22,
+     0
+    ]
+   }
+  },
+  "any_dates": {
+   "all": {
+    "1": [
+     0,
+     17,
+     0
+    ],
+    "0.5": [
+     7,
+     101,
+     7
+    ],
+    "0.25": [
+     60,
+     253,
+     52
+    ]
+   },
+   "clean": {
+    "1": [
+     0,
+     10,
+     0
+    ],
+    "0.5": [
+     5,
+     61,
+     5
+    ],
+    "0.25": [
+     44,
+     148,
+     42
+    ]
+   }
+  }
+ },
+ "failed_checks": [
+  "STEREO-B alone exceeded the 1% false-alarm limit set in advance (17 of 600 on any dates).",
+  "The dip late on 3 July did not reach three times its error in both cameras, as the rule required.",
+  "From 5 July STEREO-B's measured position drifts away from the nova, probably because a neighbouring star's light leaks in.",
+  "The automatic asteroid lookup was unavailable; asteroids are excluded by distance."
+ ]
+}
