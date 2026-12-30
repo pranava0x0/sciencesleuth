@@ -5,7 +5,8 @@ Usage: python3 scripts/hidden_peaks_chart.py [--check]
 Reads docs/data/hidden-peaks.json. For every fit that the STEREO-A check did not rule out, it lists
 the dates of maximum, measures how many days each fell from the star's yearly closest approach to
 the Sun, and counts the unbroken run of peaks inside the hidden window. --check only compares the
-counts with those stored in the data file.
+counts with those stored in the data file. The chart headings use the lower counts of the stricter
+check, read from docs/data/hidden-peaks-survey.json.
 """
 import datetime as dt
 import json
@@ -14,9 +15,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'docs/data/hidden-peaks.json'
+SURVEY = ROOT / 'docs/data/hidden-peaks-survey.json'
 ASSETS = ROOT / 'docs/assets'
 J2000 = dt.datetime(2000, 1, 1, 12)
 YEARS = (1997, 2027)
+WIDTH = 25
 NAMES = {'V745 Sgr': 'V745 Sagittarii', 'AG Sgr': 'AG Sagittarii'}
 
 
@@ -53,7 +56,7 @@ def hidden_run(days, conjunction, width):
     return best
 
 
-def summary(data, width=25):
+def summary(data, width=WIDTH):
     out = {}
     for star, fit in data['fits'].items():
         conj = data['stars'][star]['conjunction']
@@ -87,7 +90,13 @@ def check(data, result):
     return problems
 
 
-def svg(result, width, height, stacked):
+def strict_counts():
+    """Hidden peaks in a row in every allowed fit, whichever way bad days are dropped."""
+    two = json.loads(SURVEY.read_text())['two_stars']
+    return {s: min(len(v['hidden_in_every_allowed_fit']), v['count_new_bad_day']) for s, v in two.items()}
+
+
+def svg(result, strict, width, height, stacked):
     stars = list(NAMES)
     pad_l, pad_r, pad_t, pad_b = 84, 18, 50, 44
     cols, rows = (1, 2) if stacked else (2, 1)
@@ -102,7 +111,7 @@ def svg(result, width, height, stacked):
         y = lambda off: oy + pad_t + (hi - off) / (hi - lo) * (ph - pad_t - pad_b)
         r = result[star]
         out.append(f'<text x="{ox + pad_l}" y="{oy + 26}" font-weight="600" fill="#1a1a1a">{NAMES[star]}: '
-                   f'{r["firm"]} hidden in a row</text>')
+                   f'{strict[star]} hidden in every fit</text>')
         out.append(f'<rect x="{x(YEARS[0])}" y="{y(25):.1f}" width="{x(YEARS[1] + 1) - x(YEARS[0]):.1f}" '
                    f'height="{y(-25) - y(25):.1f}" fill="#f3d9a4"/>')
         for off in (-100, -50, 0, 50, 100):
@@ -135,8 +144,8 @@ def main():
     if problems:
         sys.exit('\n'.join(problems))
     if '--check' not in sys.argv:
-        (ASSETS / 'hidden-peaks.svg').write_text(svg(result, 1380, 620, False))
-        (ASSETS / 'hidden-peaks-mobile.svg').write_text(svg(result, 624, 900, True))
+        (ASSETS / 'hidden-peaks.svg').write_text(svg(result, strict_counts(), 1380, 620, False))
+        (ASSETS / 'hidden-peaks-mobile.svg').write_text(svg(result, strict_counts(), 624, 900, True))
 
 
 if __name__ == '__main__':

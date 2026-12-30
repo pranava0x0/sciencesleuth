@@ -40,10 +40,19 @@ class Page(unittest.TestCase):
         self.assertNotIn('ground only', self.result['V745 Sgr']['per_fit'])
 
     def test_page_states_the_counts_and_forecast(self):
-        rows = re.findall(r'<tr><th scope="row">(.*?)</th><td>.*?</td><td>(\d+) in a row.*?</td><td>(\d+),', self.page)
-        self.assertEqual(rows, [('V745 Sagittarii', '6', '8'), ('AG Sagittarii', '8', '9')])
-        self.assertEqual(self.data['forecast'], dict(star='V745 Sgr', **{'from': '2027-01-26', 'to': '2027-02-09'}))
-        self.assertIn('26 January and 9 February 2027', self.page)
+        rows = re.findall(r'<tr><th scope="row">(.*?)</th><td>.*?</td><td>(\d+) in a row.*?</td><td>(\d+)</td>', self.page)
+        self.assertEqual(rows, [('V745 Sagittarii', '3', '6'), ('AG Sagittarii', '4', '8')])
+        self.assertEqual(h.strict_counts(), {'V745 Sgr': 3, 'AG Sgr': 4})
+        survey = json.loads(h.SURVEY.read_text())
+        self.assertEqual((survey['forecast']['from'], survey['forecast']['to']), ('2027-01-03', '2027-02-12'))
+        self.assertIn('3 January and 12 February 2027', self.page)
+
+    def test_strict_peaks_lie_inside_the_window(self):
+        for star, v in json.loads(h.SURVEY.read_text())['two_stars'].items():
+            conj = self.data['stars'][star]['conjunction']
+            for lo, hi in v['hidden_in_every_allowed_fit']:
+                for d in (lo, hi):
+                    self.assertLessEqual(abs(h.offset(dt.date.fromisoformat(d), conj)), h.WIDTH)
 
     def test_observer_records_match(self):
         self.assertEqual(self.data['aavso']['V745 Sgr']['records'], 1)
