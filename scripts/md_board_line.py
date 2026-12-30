@@ -204,7 +204,7 @@ def analyze():
 
     return dict(
         retrieved=pop['retrieved'],
-        title="Can Maryland payment records reveal purchases split to avoid review?",
+        title="How often do Maryland payments fall just under the review limit?",
         status='New check of public records. No finding that Board review was avoided.',
         sources=dict(dataset=DATASET, bpw_chart=BPW_CHART, comar_delegation=COMAR_DELEG, comar_delegation_notice=MDR_5317, comar_small_procurement=COMAR_DEF, statute=STATUTE, emma_help=EMMA_HELP, section_15_111_reports=DLS),
         population=dict(records_fy2019_2026=sum(p['records'] for p in pop['by_fiscal_year']), by_fiscal_year=pop['by_fiscal_year'], partial_fy2027=pop['partial_fiscal_year_2027'],

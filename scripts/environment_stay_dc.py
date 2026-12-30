@@ -124,7 +124,7 @@ def main():
              "qualification": "Status does not identify a refund or settled balance for the FY2022 payment errors."},
             {"fiscal_year": 2025, "finding": None, "qualification": "No 2022-004/2023-010 entry or $315,572 receipt identified. Separate ERA reporting finding 2024-004 marked Corrected at PDF page 120."},
         ],
-        "exclusions": ["No resident identities", "No presumption of recipient or vendor fraud", "No cross-year loss total", "No inference that accounting reclassification returns cash", "No assumption that an omitted or corrected finding proves repayment"],
+        "exclusions": ["No resident identities", "No presumption of recipient or vendor wrongdoing", "No cross-year loss total", "No inference that accounting reclassification returns cash", "No assumption that an omitted or corrected finding proves repayment"],
     }
     # Inventory is a reproducible coverage check, not proof of repayment absence.
     result["later_document_search"] = {

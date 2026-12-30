@@ -827,18 +827,18 @@
     "url": "https://opendata.dc.gov/datasets/purchase-orders"
    },
    {
-    "label": "IIA GTAG 13, Fraud prevention and detection in an automated world",
+    "label": "IIA GTAG 13",
     "url": "https://www.theiia.org/en/content/guidance/recommended/supplemental/gtags/gtag-fraud-prevention-and-detection-in-an-automated-world/"
    },
    {
-    "label": "UK National Fraud Initiative report 2022-24",
+    "label": "UK government data-matching report 2022-24",
     "url": "https://gov.uk/government/publications/national-fraud-initiative-reports/national-fraud-initiative-report-2022-2024-html"
    }
   ],
   "limits": [
    "These are orders, not payments. Two identical orders can fund two buildings, two schools, two grant periods or two budget lines.",
    "The data has no invoice number, so a true duplicate-payment test is not possible here.",
-   "In one National Fraud Initiative pilot a council cleared 428 of 456 matches. Most matches of this kind have an ordinary explanation.",
+   "In one UK government data-matching pilot a council cleared 428 of 456 matches. Most matches of this kind have an ordinary explanation.",
    "A revised order shows only its latest total.",
    "The two thresholds are the District\u2019s. Another government\u2019s orders need that government\u2019s limits.",
    "Supplier names with no company word may be people, such as grant recipients; those names are not printed."
