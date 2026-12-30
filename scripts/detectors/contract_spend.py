@@ -50,7 +50,7 @@ def analyze(data, p):
         'summary': f"{len({r['contract'] for r in out}):,} contracts whose listed amounts are all under $1 million have orders totalling more than $1 million in a fiscal year "
                    f"({len(out):,} contract-years). In {len(one_vendor):,} contract-years every order went to one supplier; {len(flags):,} of those are not standing agreements. "
                    f"Among those {len(flags):,}, a Council filing names the contract number in {count('names the contract'):,}, "
-                   f"names only the vendor in {count('names the vendor only'):,}, and none was found for {count('none found'):,}.",
+                   f"names only the vendor in {count('names the vendor only'):,}, none was found for {count('none found'):,}, and {count('not searched'):,} were not searched.",
         'council_counts': {k: count(k) for k in order},
         'contract_years': len(out), 'contracts': len({r['contract'] for r in out}), 'single_supplier_contract_years': len(one_vendor),
         'rows': out[:p['list_top']], 'flags': flags[:p['list_top']], 'flag_count': len(flags),

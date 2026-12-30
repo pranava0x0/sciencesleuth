@@ -43,7 +43,7 @@ Eleven small Vision orders were matched individually to payment vouchers. The Ju
 
 The OAG memorandum was read on pages 12–13 of the B25-0315 introduction packet via the web reader; direct PDF download was blocked. The enrolled text was also checked: its operative section 2 covers option years two and four, not the introduced approval provision naming the two POs. The later July 2025 OIG DCPS report lists all four Vision option years as retroactively approved through A25-0141 on 27 June 2023 (PDF p43). The operative enrolled text and the later audit describe the approval scope differently. The June 2023 memo establishes the earlier approval problem, not that it continued indefinitely. The PASS contract field for PO656346 differs from the memo; matching is by explicit PO number. These larger orders are distinct from the C15185 small-order groups.
 
-BEGA's redacted disposition in case 23-0007P was downloaded, hashed, rendered with PDFium, and visually checked on pages 1–2. The relationship diagram summarizes that adjudicated conflict. The settlement contains inconsistent subcontract dates, so no date-specific match to a public prime-vendor payment is claimed. It is a 2023 ethics settlement, not a newly proven criminal fraud. No personal tie was established for the three expanded vendors.
+BEGA's redacted disposition in case 23-0007P was downloaded, hashed, rendered with PDFium, and visually checked on pages 1–2. The relationship diagram summarizes that adjudicated conflict. The settlement contains inconsistent subcontract dates, so no date-specific match to a public prime-vendor payment is claimed. It is a 2023 ethics settlement, not a new finding. No personal tie was established for the three expanded vendors.
 
 ## DC full review, 2022–2025
 

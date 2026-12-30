@@ -98,7 +98,7 @@ try {
   assert.deepEqual(errors,[]);
   for (const width of [800,375,1280]) {
     await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:false});
-    for (const page of ['dc-review.html','federal.html','dc.html','dc-school-laptops.html','dc-case-studies.html','dc-fraud-methods.html']) {
+    for (const page of ['dc-review.html','federal.html','dc.html','dc-school-laptops.html','dc-case-studies.html','dc-record-checks.html']) {
       await call('Page.navigate',{url:origin+'/'+page});
       await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
       assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
@@ -110,7 +110,7 @@ try {
         assert.ok(await evaluate("document.querySelector('#all-groups-label').textContent.includes('flagged groups')"));
         const widths=await evaluate("([...document.querySelectorAll('.investigation-card:not(:has(>img))')].map(x=>({row:x.clientWidth,text:x.querySelector('div').clientWidth})))");
         assert.ok(widths.length>0);assert.ok(widths.every(x=>x.text>x.row*.85),JSON.stringify(widths));
-        await evaluate("document.querySelector('.investigation-card[href=\"dc-fraud-methods.html\"]').scrollIntoView()");
+        await evaluate("document.querySelector('.investigation-card[href=\"dc-record-checks.html\"]').scrollIntoView()");
         if(width!==800){
           const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
           for(let i=0;i<shot.data.length;i+=16000)console.log('CARD_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
@@ -120,8 +120,8 @@ try {
         assert.ok(await evaluate("([...document.querySelectorAll('.reading-section>h3')].some(h=>h.textContent==='What the purchasing terms say'))"));
         assert.ok(await evaluate("document.querySelectorAll('.page-jumps a').length")>=2);
       }
-      if(page==='dc-fraud-methods.html'){
-        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'How do auditors look for fraud in spending records?');
+      if(page==='dc-record-checks.html'){
+        assert.equal(await evaluate("document.querySelector('main h2').textContent"),'How do auditors check spending records?');
         assert.equal(await evaluate("document.querySelectorAll('.case-examples>section').length"),7);
         await evaluate("document.querySelector('.case-examples').closest('details').open=true");
         const filter=await evaluate("document.querySelector('.table-search input')!==null");
