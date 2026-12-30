@@ -5,7 +5,8 @@
 
 Owner's rule: do not publish staff contact details, including emails, phone numbers
 or street addresses. Documents are published as copies with those details covered;
-names on public contracts are shown. Files under data/ are not touched here.
+names on public contracts are shown. Catalog titles lose the names of people in ethics and
+misconduct cases (case_titles.py). Files under data/ are not touched here.
 It also redirects dead links listed in link_redirects.py and adds the noindex tag from noindex.py.
 This text gate does not inspect raster images. Standard library only."""
 import hashlib
@@ -14,6 +15,7 @@ import re
 import sys
 from pathlib import Path
 
+from case_titles import mask
 from link_redirects import redirect
 from noindex import hide
 
@@ -59,7 +61,7 @@ def main(check=False):
         if f.suffix not in TYPES or not f.is_file():
             continue
         text = f.read_text(errors='ignore')
-        new = scrub(text)
+        new = mask(DOCS, str(f.relative_to(DOCS)), scrub(text))
         if f.suffix == '.html':
             new = hide(redirect(new))
         if new != text:
