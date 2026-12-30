@@ -42,7 +42,7 @@ FLIGHTS = {"south-pole": ("BAS_2015_POLARGAP_AIR_BM3", (-61.2, -370.7), "upper")
 ICE, BED = 0.917, 0.083  # weights of surface and bed height in the water-pressure height
 HALF, CELLS = 30, 120    # route grid: half-width in km and cells across (500 m)
 PASS = 2.5               # km; a route this close to a patch counts as reaching it
-BEDS = 60
+BEDS = 150
 
 
 def survey(name):
@@ -153,7 +153,7 @@ def one_bed(job):
     axis = np.arange(CELLS) * 0.5 - HALF + 0.25
     gx, gy = np.meshgrid(centre[0] + axis, centre[1] - axis)
     cells, m = np.c_[gx.ravel(), gy.ravel()], 300
-    waves = rng.standard_normal((m, 2)) / np.sqrt(rng.gamma(1.0, 1, (m, 1))) / bump
+    waves = rng.standard_normal((m, 2)) * np.sqrt(rng.gamma(1.0, 1, (m, 1))) / bump  # gives exactly the spread in cov()
     phase = rng.uniform(0, 2 * np.pi, m)
 
     def field(q):

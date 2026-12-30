@@ -688,66 +688,66 @@
  },
  "routes": {
   "south-pole": {
-   "beds": 60,
+   "beds": 150,
    "radarPoints": 70,
    "patches": {
     "lower": [
      {
       "bumpKm": 3.0,
-      "reached": 0.6,
-      "otherLowerGround": 0.25
+      "reached": 0.59,
+      "otherLowerGround": 0.26
      },
      {
       "bumpKm": 8.0,
-      "reached": 0.45,
-      "otherLowerGround": 0.25
+      "reached": 0.4,
+      "otherLowerGround": 0.28
      }
     ]
    }
   },
   "marie-byrd": {
-   "beds": 60,
+   "beds": 150,
    "radarPoints": 408,
    "patches": {
     "middle": [
      {
       "bumpKm": 3.0,
-      "reached": 0.33,
-      "otherLowerGround": 0.28
+      "reached": 0.39,
+      "otherLowerGround": 0.25
      },
      {
       "bumpKm": 8.0,
-      "reached": 0.45,
-      "otherLowerGround": 0.26
+      "reached": 0.51,
+      "otherLowerGround": 0.27
      }
     ],
     "lower": [
      {
       "bumpKm": 3.0,
-      "reached": 0.12,
+      "reached": 0.15,
       "otherLowerGround": 0.14
      },
      {
       "bumpKm": 8.0,
-      "reached": 0.12,
-      "otherLowerGround": 0.15
+      "reached": 0.3,
+      "otherLowerGround": 0.13
      }
     ]
    }
   },
   "queen-maud": {
-   "beds": 60,
+   "beds": 150,
    "radarPoints": 207,
    "patches": {
     "lower": [
      {
       "bumpKm": 3.0,
-      "reached": 0.67,
-      "otherLowerGround": 0.36
+      "reached": 0.75,
+      "otherLowerGround": 0.34
      },
      {
       "bumpKm": 8.0,
-      "reached": 0.6,
+      "reached": 0.66,
       "otherLowerGround": 0.38
      }
     ]
