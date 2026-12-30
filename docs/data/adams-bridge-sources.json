@@ -1,0 +1,135 @@
+{
+  "question": "How did Adam's Bridge form, what do the old records and NASA say about it, which satellites show it best, and how fast do its sand islands move?",
+  "how_read": "Each book was read in the Internet Archive's text of the scanned pages on 30 December 2026. Page images were not compared letter by letter.",
+  "passages": [
+    {
+      "year": 1876,
+      "work": "H. J. Suckling, Ceylon: a general description of the island, vol. 1",
+      "archive_item": "ceylonagenerald02suckgoog",
+      "place_described": "Pamban",
+      "summary": "In a description of the Paumben passage: the records of the pagoda at Rameswaram relate that the island was joined to the continent by a narrow neck of land until 1480, when a storm breached it. The author adds that vessels before the 15th century therefore passed through openings in Adam's Bridge itself."
+    },
+    {
+      "year": 1881,
+      "work": "W. W. Hunter, Imperial Gazetteer of India, 1st ed., vol. 1, entry Adam's Bridge",
+      "archive_item": "in.ernet.dli.2015.166953",
+      "place_described": "Adam's Bridge",
+      "summary": "A ridge of sand and rocks covered by three or four feet of water in places at high tide. No storm, no 1480, no walking. Read through a page-fetching tool only."
+    },
+    {
+      "year": 1885,
+      "work": "W. W. Hunter, Imperial Gazetteer of India, 2nd ed., vol. 1, entry Adam's Bridge",
+      "archive_item": "wbsl.15828",
+      "place_described": "Adam's Bridge",
+      "summary": "About 17 miles of sand and rocks; three or four feet of water cover the ridge in places at high tide. No storm and no 1480; the year does not occur anywhere in the volume's text."
+    },
+    {
+      "year": 1886,
+      "work": "W. W. Hunter, Imperial Gazetteer of India, 2nd ed., vol. 11, entry Pambam Passage",
+      "archive_item": "dli.ernet.523833",
+      "place_described": "Pamban",
+      "summary": "The channel between the mainland and Rameswaram island, called the first link in the chain forming Adam's Bridge. Temple records relate that in 1480 a violent storm breached the isthmus and later storms made the breach permanent."
+    },
+    {
+      "year": 1890,
+      "work": "J. Walther, Report of a journey through India in the winter of 1888-89, translated by R. B. Foote, Records of the Geological Survey of India 23, pp. 110-119",
+      "place_described": "Adam's Bridge",
+      "summary": "Page 116: Adam's Bridge existed long ago, was destroyed, was cemented together again and broke apart in the beginning of the 15th century. No storm and no 1480 in the passage quoted. Read only as quoted by Chatterjee (2023)."
+    },
+    {
+      "year": 1893,
+      "work": "C. D. Maclean, Manual of the Administration of the Madras Presidency, vol. 3 (glossary)",
+      "archive_item": "in.ernet.dli.2015.32119",
+      "place_described": "both",
+      "summary": "The Pamban entry repeats the temple-record sentence. A separate Adam's bridge entry says it joined Ceylon to India until 1480, when a storm made a breach, and that after a second storm foot traffic ceased. That entry names no source."
+    }
+  ],
+  "earlier_work": [
+    {
+      "who": "Historic Alleys (blog), 2022",
+      "url": "https://historicalleys.blogspot.com/2022/08/the-pamban-channel-at-rameswaram.html",
+      "what": "Places the 1480 storm at the Pamban channel."
+    },
+    {
+      "who": "Chatterjee, Island Studies Journal, 2023",
+      "url": "https://islandstudiesjournal.org/article/84214.pdf",
+      "what": "Also ties the 1480 breach to Pamban."
+    },
+    {
+      "who": "Lost Futures (newsletter)",
+      "url": "https://lostfutures.substack.com/p/when-sri-lanka-was-connected-to-india",
+      "what": "Quotes the 1876 wording and reports that the temple record could not be verified."
+    },
+    {
+      "who": "Dandabathula and others, Scientific Data and Scientific Reports, 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211400",
+      "what": "Depth map from ICESat-2; notes that the banks shift with the seasons, without a time series."
+    },
+    {
+      "who": "Dubey, Chaubey, Gaur and Joglekar, Quaternary Research, 2022",
+      "url": "https://doi.org/10.1017/qua.2022.41",
+      "what": "Buried river channels; walkable in the driest part of the ice age; boats needed for about the last 7,000 years. Abstract read only."
+    },
+    {
+      "who": "Bristow, Sandeman, Stracey and others, Proceedings of the Institution of Civil Engineers, 1917",
+      "url": "https://doi.org/10.1680/imotp.1917.15883",
+      "what": "Railway engineers explain the ridge as sand moved by alternating monsoons."
+    },
+    {
+      "who": "Ratnayake, Discover Geoscience, 2026",
+      "url": "https://doi.org/10.1007/s44288-026-00806-w",
+      "what": "Sea level around Sri Lanka near present or 1 to 2 m higher between 6,000 and 2,000 years ago."
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-30",
+      "when": "before the analysis",
+      "source": "Web search and page reads (papers, blogs, GitHub, Zenodo)",
+      "queries": [
+        "Adam's Bridge 1480 storm temple records source",
+        "Ram Setu sand islands change Landsat time series",
+        "Pamban 1480 Hunter gazetteer"
+      ],
+      "result": "The three earlier works above on the 1480 claim. No multi-decade measurement of the islands found."
+    },
+    {
+      "date": "2026-12-30",
+      "when": "before publication",
+      "source": "X, signed in, Latest tab",
+      "queries": [
+        "(1480 OR Maclean OR gazetteer) (Pamban OR Paumben) (\"Adam's Bridge\" OR \"Ram Setu\")"
+      ],
+      "result": "Posts repeating that the bridge was above sea level or walkable until 1480. None traces the source."
+    },
+    {
+      "date": "2026-12-30",
+      "when": "before publication",
+      "source": "SkyDex (scripts/skydex_check.py sync, search)",
+      "queries": [
+        "Adam's Bridge",
+        "Ram Setu",
+        "Pamban"
+      ],
+      "result": "No match."
+    },
+    {
+      "date": "2026-12-30",
+      "when": "before publication",
+      "source": "Web, GitHub repositories and SkyDex",
+      "queries": [
+        "satellite-derived bathymetry Adam's Bridge time series",
+        "adams bridge bathymetry",
+        "ram setu satellite",
+        "ramsetu"
+      ],
+      "result": "Two 2024 depth-map papers. No comparison of satellite types against the laser depth map found."
+    }
+  ],
+  "not_searched": [
+    "Books before 1876, including Nelson's Madura Country (1868) and Pharoah's gazetteer (1855)",
+    "Temple archives and Tamil-language records",
+    "Old Portuguese, Dutch and British charts",
+    "Journal databases behind logins; Zenodo's and GitHub's own search pages beyond one web search"
+  ]
+}
