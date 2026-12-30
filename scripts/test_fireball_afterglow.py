@@ -12,7 +12,7 @@ class Page(unittest.TestCase):
     def setUpClass(cls):
         cls.summary, cls.cases = f.load()
         cls.dust = json.loads((f.EVIDENCE / 'dust.json').read_text())
-        cls.html = f.page(cls.summary, cls.cases, cls.dust)
+        cls.html = f.page(cls.summary, cls.cases, cls.dust, f.reports())
 
     def test_saved_files_are_current(self):
         self.assertTrue(f.main(check=True))
@@ -53,6 +53,17 @@ class Page(unittest.TestCase):
             self.assertLess(look['share_of_other_places_as_bright'], .005)
             if look['satellite'] == 'goes19':
                 self.assertLess(abs(look['meters_per_second'] - 38), look['plus_or_minus'])
+
+    def test_every_other_report_has_a_source_and_ours_match_the_measured_cases(self):
+        rows = f.reports()
+        self.assertEqual([r['date'] for r in rows], sorted(r['date'] for r in rows))
+        self.assertEqual({r['date'] for r in rows if r['ours'] == 'yes'}, set(self.cases))
+        for row in rows:
+            if row['ours'] == 'yes':
+                self.assertAlmostEqual(float(row['latitude']), self.cases[row['date']]['latitude'], places=1)
+                self.assertTrue(row['source'] or row['seen_by'].startswith('No witness'))
+            else:
+                self.assertTrue(row['source'].startswith('https://'))
 
     def test_page_has_no_unfilled_values(self):
         self.assertIsNone(re.search(r'\{[a-z]|None|nan\b', self.html.split('<main')[1]))
