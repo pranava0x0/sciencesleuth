@@ -103,7 +103,7 @@ def dc_citywide():
     (RAW/'dc-expanded-vendors.json').write_text(json.dumps(rows))
     for po in ['PO603595','PO603596','PO625571','PO625572','PO625573','PO625574','PO629153','PO629154','PO629155','PO629156','PO629157','PO614749','PO656346']:
         save('dc-payments-'+po+'.json','https://contracts.ocp.dc.gov/api/payments/search',{'FilterBy':[{'name':'PONumber','value':po}],'OrderBy':[]})
-    save('dc-barnes.pdf','https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0007P%20In%20re%20K.%20Barnes%20-%20Negotiated%20Disposition.signed_Redacted.pdf')
+    save('dc-manager-case.pdf','https://www.bega.dc.gov/sites/bega/files/publication/attachments/23-0007P%20In%20re%20K.%20Barnes%20-%20Negotiated%20Disposition.signed_Redacted.pdf')
     save('dc-2019-july.pdf','https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20II%20PO%20Report%20-%20July%2015%202019.REV_.pdf')
     print('Expanded vendor rows:',len(rows))
 

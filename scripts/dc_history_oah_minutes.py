@@ -1,11 +1,11 @@
-"""Acquire targeted 2014 BEGA meeting minutes for Walker/Tyson fine follow-up."""
+"""Acquire targeted 2014 BEGA meeting minutes for the case 1060-001 fine follow-up."""
 import concurrent.futures,hashlib,html,json,re,urllib.parse
 from pypdf import PdfReader
 from dc_history_acquire import ROOT,RAW,get,write,now,clean
 from dc_history_bega_scope import publication_attachments
 records=[]
 for n in range(10):
- u='https://www.bega.dc.gov/publications?'+urllib.parse.urlencode({'type':1431,'keys':'2014','page':n});p=get(f'bega/walker-minutes-catalog-{n}.html',u);new=[]
+ u='https://www.bega.dc.gov/publications?'+urllib.parse.urlencode({'type':1431,'keys':'2014','page':n});p=get(f'bega/oah-minutes-catalog-{n}.html',u);new=[]
  for chunk in re.split(r'<div class="views-row views-row-',p.read_text())[1:]:
   d=re.search(r'content="(\d{4}-\d\d-\d\d)T',chunk);a=re.search(r'<div class="views-field views-field-title-1">.*?<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',chunk,re.S)
   if d and a:new.append({'title':clean(a[2]),'date':d[1],'url':urllib.parse.urljoin(u,html.unescape(a[1])),'attachments':publication_attachments(chunk,u,'views-field-field-attachment')})
@@ -21,4 +21,4 @@ def fetch(r):
    if re.search(r'Walker|1060.?001|Tyson',s,re.I):print('HIT',r['title'],'PDF page',i+1,s,flush=True)
  return r
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:results=list(ex.map(fetch,records))
-write(RAW/'bega/walker-targeted-minutes.json',{'updated_at':now(),'records':results,'limitation':'Targeted2014 keyword query only; not a full meeting-minutes inventory.'})
+write(RAW/'bega/oah-targeted-minutes.json',{'updated_at':now(),'records':results,'limitation':'Targeted2014 keyword query only; not a full meeting-minutes inventory.'})

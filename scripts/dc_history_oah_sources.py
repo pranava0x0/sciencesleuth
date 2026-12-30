@@ -1,7 +1,7 @@
-"""Acquire later Walker adjudication and original official project context."""
+"""Acquire the later court decision and original official project context."""
 from pypdf import PdfReader
 from dc_history_acquire import get,write
-SOURCES=[('bega/walker-dcca-2024.pdf','https://www.dccourts.gov/sites/default/files/2024-02/Walker%20v.%20D.C.%20DOES%2021-CV-0275.pdf'),('bega/walker-dgs-buildout.html','https://dgs.dc.gov/page/office-administrative-hearings-build-out-project'),('bega/walker-oah-fy2011-par.pdf','https://oca.dc.gov/sites/default/files/dc/sites/oca/publication/attachments/OAH_FY11PAR.pdf')]
+SOURCES=[('bega/oah-dcca-2024.pdf','https://www.dccourts.gov/sites/default/files/2024-02/Walker%20v.%20D.C.%20DOES%2021-CV-0275.pdf'),('bega/oah-dgs-buildout.html','https://dgs.dc.gov/page/office-administrative-hearings-build-out-project'),('bega/oah-oah-fy2011-par.pdf','https://oca.dc.gov/sites/default/files/dc/sites/oca/publication/attachments/OAH_FY11PAR.pdf')]
 def main():
  for name,url in SOURCES:
   p=get(name,url)

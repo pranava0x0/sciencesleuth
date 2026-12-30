@@ -19,7 +19,7 @@ PATTERNS={
 RX={k:[re.compile(x,re.I) for x in xs] for k,xs in PATTERNS.items()}
 PREFILTER={k:re.compile(x,re.I) for k,x in {'procurement_splitting':'split|threshold|circumvent|avoid','undisclosed_relationship':'disclos|friend|partner|family|relationship|interest|owner|owned|owns','questioned_or_improper_costs':'question|improper|unsupported|unallow|unauthor|unnecessary|overpaid|overpayment|billed|duplicate','recovery_request':'recoup|recover|reimburse|repay|refund|restitution|credit','noncompetitive_selection':'sole|competitive|competition|preferential','agency_dispute':'disagree|dispute|refute|rebut|reject|unresolved'}.items()}
 MIXED=json.loads((RAW/'mixed-image-pages.json').read_text()).get('documents',{}) if (RAW/'mixed-image-pages.json').exists() else {}
-KNOWN=re.compile(r'Bobb|Streetcar|Curtis Lewis|Sports.*Entertainment.*Program Management|Watson|Mitchell|Walker|Tyson|Haith|STAY DC|2022-004',re.I)
+KNOWN=re.compile(r'Bobb|Streetcar|Curtis Lewis|Sports.*Entertainment.*Program Management|Watson|Mitchell|1060-001|2017-0537|26-0006|STAY DC|2022-004',re.I)
 def page_sources(d):
  p=ROOT/d['raw_file']; native=[];mixed=MIXED.get(d.get('sha256'),{}).get('page_indices',[])
  if d.get('text_file') and (ROOT/d['text_file']).exists():
