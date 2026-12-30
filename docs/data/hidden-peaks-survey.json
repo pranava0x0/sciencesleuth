@@ -1,0 +1,308 @@
+{
+ "title": "Stricter check of two stars and survey of 63 more",
+ "made": "2026-12-30",
+ "status": "exploratory; not peer reviewed",
+ "rules": {
+  "hidden": "fitted maximum within 25 days of solar conjunction",
+  "pass": "at least 4 hidden maxima in a row, the same ones in every allowed fit of every surviving version",
+  "versions": "16 per star: four data mixes (ground only; plus LASCO brightness, LASCO trends or both, with STEREO), two or three harmonics, constant or changing period",
+  "allowed_fits": "constant periods within 0.88 to 1.12 of the catalogue period and within 9 x max(1, reduced chi-square) of the version's best; a period is removed if any LASCO season or STEREO trend is missed by more than 4 sigma or the fitted range is over 1.5 times the catalogue range; a version is dropped above reduced chi-square 2.25 or when no period is left",
+  "fixed_in_advance": "before the survey's brightness data were opened, but after the data for V745 Sgr and AG Sgr had been seen",
+  "sha256_of_rules_text": "75f221d015e402ac58a83d49269dc8c5bb3c56475cb162e49eea2dc5e8cfb8e7",
+  "changed_later": "new_bad_day: a different way of dropping bad days, chosen after a Mercury spike in November 2015 had ruled out every Z Sco fit",
+  "unclear_in_advance": "whether a broken limit removes one period or the whole version; the main counts remove one period"
+ },
+ "two_stars": {
+  "V745 Sgr": {
+   "versions_tried": 16,
+   "versions_surviving": 10,
+   "hidden_in_every_allowed_fit": [
+    [
+     "2020-11-27",
+     "2020-12-28"
+    ],
+    [
+     "2021-12-03",
+     "2022-01-04"
+    ],
+    [
+     "2022-12-09",
+     "2023-01-12"
+    ]
+   ],
+   "count_new_bad_day": 3,
+   "count_if_whole_versions_are_dropped": 3,
+   "count_if_contradicted_periods_are_kept": 0,
+   "runs_at_shifted_dates_91_182_273_days": [
+    0,
+    0,
+    7
+   ]
+  },
+  "AG Sgr": {
+   "versions_tried": 16,
+   "versions_surviving": 16,
+   "hidden_in_every_allowed_fit": [
+    [
+     "1999-12-19",
+     "2000-01-28"
+    ],
+    [
+     "2000-12-19",
+     "2001-01-21"
+    ],
+    [
+     "2001-12-18",
+     "2002-01-14"
+    ],
+    [
+     "2002-12-18",
+     "2003-01-08"
+    ],
+    [
+     "2003-12-13",
+     "2004-01-02"
+    ]
+   ],
+   "common_to_all_readings": [
+    "2000-12-19",
+    "2001-12-18",
+    "2002-12-18",
+    "2003-12-13"
+   ],
+   "count_new_bad_day": 4,
+   "count_if_whole_versions_are_dropped": 5,
+   "count_if_contradicted_periods_are_kept": 4,
+   "runs_at_shifted_dates_91_182_273_days": [
+    0,
+    0,
+    4
+   ]
+  }
+ },
+ "forecast": {
+  "star": "V745 Sgr",
+  "centre": "2027-01-24",
+  "from": "2027-01-03",
+  "to": "2027-02-12",
+  "range_95_percent_with_typical_misses": [
+   "2026-11-21",
+   "2027-03-07"
+  ]
+ },
+ "recovery_test": {
+  "stars": 44,
+  "miss_days_68_percent": 8.7,
+  "miss_days_90_percent": 27.5,
+  "fraction_missing_by_over_25_days": 0.12,
+  "note": "known maxima hidden from the fit, ground data only"
+ },
+ "survey": {
+  "selection": "AAVSO VSX, long-period types, maximum 10.5 or brighter in the listed band, ecliptic latitude within 7 degrees, listed range at least 0.8 magnitude; V745 Sgr and AG Sgr left out",
+  "passes_order": "at conjunction, then with the conjunction date shifted by 91, 182 and 273 days",
+  "groups": {
+   "one_year_335_400_days": {
+    "stars": 63,
+    "periodic": 48,
+    "not_periodic": 5,
+    "irregular": 1,
+    "too_little_data": 9,
+    "passes_ground_only": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "with_spacecraft": {
+     "fitted": 42,
+     "passes": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    "with_spacecraft_new_bad_day": {
+     "fitted": 26,
+     "passes": [
+      2,
+      0,
+      3,
+      4
+     ],
+     "names_at_conjunction": [
+      "Z Sco",
+      "OGLE BUL_SC14 295082 (not credible)"
+     ]
+    }
+   },
+   "half_year": {
+    "stars": 14,
+    "passes_ground_only": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "with_spacecraft": {
+     "fitted": 8,
+     "passes": [
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    "note": "every second maximum only"
+   },
+   "two_year": {
+    "stars": 4,
+    "passes_ground_only": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "with_spacecraft": {
+     "fitted": 1,
+     "passes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "control_periods_far_from_a_year": {
+    "stars": 20,
+    "passes_ground_only": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "with_spacecraft": {
+     "fitted": 13,
+     "passes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "control_steady_stars": {
+    "stars": 20,
+    "periodic": 0,
+    "too_little_data": 4
+   }
+  },
+  "one_year_stars": {
+   "periodic": [
+    "AM Gem",
+    "Mis V0878",
+    "ASAS J183005-2916.0",
+    "ASAS J165428-2847.1",
+    "ASAS J182232-2832.3",
+    "Mis V0493",
+    "Gaia DR3 6044564044135660672",
+    "AC Sco",
+    "ASAS J165733-2710.9",
+    "V0939 Sgr",
+    "ASAS J184556-2511.8",
+    "ASAS J182703-2500.2",
+    "OR Lib",
+    "OGLE BUL-SC12 300629",
+    "IRAS 17452-2317",
+    "V2587 Oph",
+    "OGLE BUL_SC14 295082",
+    "ASAS J173358-2230.5",
+    "V2108 Sgr",
+    "Z Sco",
+    "RU Cap",
+    "ASAS J165114-2044.2",
+    "V3876 Sgr",
+    "RX Sgr",
+    "ASAS J183022-1837.1",
+    "AN Sgr",
+    "ASAS J175615-1738.3",
+    "ASAS J185646-1735.2",
+    "ASAS J172958-1710.8",
+    "T Sgr",
+    "BG Oph",
+    "T Oph",
+    "BI Sgr",
+    "R Cap",
+    "Y Cap",
+    "S Vir",
+    "T Vir",
+    "SS Vir",
+    "R Psc",
+    "W Leo",
+    "U Ari",
+    "UZ Gem",
+    "EI Tau",
+    "RT Gem",
+    "U Ori",
+    "CG Gem",
+    "R Gem",
+    "HV Gem"
+   ],
+   "irregular": [
+    "ASAS J065528+2725.4"
+   ],
+   "not_periodic": [
+    "OGLE-BLG-LPV-102370",
+    "OGLE-BLG-LPV-190633",
+    "ASAS J190226-2037.7",
+    "ASAS J182104-1746.6",
+    "ASAS J185242-1618.0"
+   ],
+   "too_little_data": [
+    "IRAS 17490-2959",
+    "2MASS J17551681-2944540",
+    "V5360 Sgr",
+    "OGLE-BLG-LPV-214361",
+    "OGLE-BLG-LPV-224560",
+    "OGLE BUL_SC17 463906",
+    "V1950 Sgr",
+    "V5168 Sgr",
+    "Gaia DR3 4096004039829255040"
+   ]
+  },
+  "seen_before_the_survey": [
+   "Z Sco",
+   "T Oph",
+   "BI Sgr",
+   "T Sgr"
+  ]
+ },
+ "lead": {
+  "star": "Z Sco",
+  "status": "lead only; found after a change made with the data in view",
+  "period_days": [
+   354.6,
+   357.9
+  ],
+  "conjunction": "11-25",
+  "allowed_maxima": [
+   [
+    "2006-11-23",
+    "2006-12-20"
+   ],
+   [
+    "2007-11-16",
+    "2007-12-10"
+   ],
+   [
+    "2008-11-08",
+    "2008-11-29"
+   ],
+   [
+    "2009-11-01",
+    "2009-11-22"
+   ]
+  ]
+ },
+ "known_failure": "V6514 Sgr, a control with a 410-day period, was pulled to 365 days by the LASCO data, so a LASCO-driven period very close to a year is suspect"
+}
