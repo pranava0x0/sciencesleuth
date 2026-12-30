@@ -510,8 +510,8 @@ def chart(d, wide):
 
 # ------------------------------------------------------------ page
 
-HEAD = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title>'
-        '<meta name="description" content="{desc}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case>figure{{max-width:720px}}</style>'
+HEAD = ('<!doctype html><html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title>'
+        '<link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case>figure{{max-width:720px}}</style>'
         '<link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary>'
         '<nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a>'
         '<a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a>'
@@ -580,7 +580,6 @@ def page(d):
     months = {m['month']: m for m in t['monthly']}
     mon_rows = [[m['month'], m['complete_days'], m['low_2h'], m['low_instant']] for m in t['monthly']]
     cont = table(['Month, 2023', 'Complete days', 'Two hours below 5', 'Any reading below 5'], mon_rows)
-    desc = 'Did low-oxygen days in the Anacostia River fall after DC Water’s sewer tunnels opened? Summer oxygen readings, 2000–2025, with the Potomac and an upstream gauge as controls.'
     body = f'''<p class="category">Environment · River monitoring</p><h2>{e(d['title'])}</h2>
 <p>No fall shows up in the public data we found. Dissolved oxygen is the oxygen in the water that fish breathe; Maryland’s general standard is at least 5 mg/L (milligrams per liter); we use that line as a common yardstick, and DC’s own criteria for this river differ. In DC’s own summer readings from the tidal Anacostia, the average summer had {pct(pre)} of readings below 5 mg/L before the first tunnel opened in 2018, {pct(art)} in 2018–2023 and {pct(nebt)} in 2024–2025, after the second. The tidal Potomac, which these tunnels do not serve, stayed near {pct(Po['before']['mean_share'])}. No continuous tidal oxygen record exists before 2023, so a day-by-day test is not possible.</p>
 <figure><picture><source media="(max-width:600px)" srcset="assets/river-tunnels-mobile.svg"><img src="assets/river-tunnels.svg" alt="Line chart, 2000 to 2025. The share of summer surface oxygen readings below 5 mg/L in the tidal Anacostia ranges from {pct(min(r['anacostia']['share'] for r in d['yearly'] if r['anacostia'] and r['anacostia']['covered']))} to {pct(max(r['anacostia']['share'] for r in d['yearly'] if r['anacostia'] and r['anacostia']['covered']))} and does not fall after the tunnel openings in March 2018 and September 2023. The tidal Potomac stays near zero."></picture><figcaption>Each dot is one summer (June–September); open circles show what that summer’s weather predicts. <a href="data/river-tunnels.json">Counts</a> from the DC Department of Energy and Environment’s <a href="{WQP_URL}">monitoring results</a>.</figcaption></figure>
@@ -601,7 +600,7 @@ def page(d):
 <p class="small">Tunnel dates and capture claims: DC Water’s <a href="{ART_URL}">28 March 2018 release</a> and <a href="{NEBT_URL}">Northeast Boundary Tunnel project page</a>, read {long_date(d['retrieved'])}. Code and frozen inputs: <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/river_tunnels.py">scripts/river_tunnels.py</a>, <a href="data/river-tunnels.json">results</a>.</p></details>
 <p><a href="./">← All investigations</a></p>
 '''
-    return HEAD.format(title=e(d['title']), desc=e(desc)) + body + FOOT.format(checked=long_date(d['retrieved']))
+    return HEAD.format(title=e(d['title'])) + body + FOOT.format(checked=long_date(d['retrieved']))
 
 
 def main():

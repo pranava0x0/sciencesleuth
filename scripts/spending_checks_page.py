@@ -72,7 +72,7 @@ def build():
     open_contracts = sum(n for k, n in c['outcomes'][2:])
     lead = (f'Most of what we checked has an ordinary explanation. DC orders do pile up just under the city’s spending limits, and {open_contracts} of the '
             f'{c["checked"]:,} contracts we checked were paid past $1 million without a Council filing we could match to them. Those need records we do not have.')
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TITLE} — Science Sleuth</title><meta name="description" content="{e(lead)}"><link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="spending-checks.css"></head><body>
+    return f'''<!doctype html><html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TITLE} — Science Sleuth</title><link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="spending-checks.css"></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a></nav></details></header>
 <main class="case">
 <p class="category">DC spending · Results so far</p>
