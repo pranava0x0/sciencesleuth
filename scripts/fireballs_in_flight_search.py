@@ -29,8 +29,8 @@ from fireballs_in_flight import EQUATOR, EVIDENCE, ORBIT, scan_angles
 LAYER = 35   # km: assumed height of a fireball
 MATCH = 2    # seconds
 PIXEL = 5.6e-5   # radians
-# Satellite, longitude, first and last day used.
-SATELLITES = [('goes16', -75.0, '2017-07-10', '2025-04-07'), ('goes17', -137.0, '2018-11-13', '2023-01-10'),
+# Satellite, longitude, first and last day used. GOES-16 sat elsewhere (89.5 west) until December 2017.
+SATELLITES = [('goes16', -75.0, '2017-12-20', '2025-04-07'), ('goes17', -137.0, '2018-11-13', '2023-01-10'),
               ('goes18', -137.0, '2022-07-28', '2026-12-24'), ('goes19', -75.0, '2025-04-01', '2026-12-24'),
               ('himawari8', 140.7, '2015-07-07', '2022-12-13T05:00'), ('himawari9', 140.7, '2022-12-13T05:00', '2026-12-24')]
 # First pixel row of each strip of the full disk, and seconds from file start to the strip's
@@ -98,7 +98,7 @@ def goes_files(satellite, product, hour):
 def himawari_gap(satellite, moment, x, y):
     """Seconds from the fireball to the nearest look, read from the scan times in the file."""
     best = None
-    for shift in (-1, 0):
+    for shift in (-1, 0, 1):
         began = moment.replace(minute=moment.minute // 10 * 10, second=0) + dt.timedelta(minutes=10 * shift)
         rough = began + dt.timedelta(seconds=600 * (.1535 - y) / .307 * .96 + 12)
         gap = (rough - moment).total_seconds()

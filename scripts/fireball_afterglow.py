@@ -1,0 +1,137 @@
+"""Page on the glow some fireballs leave in weather satellite heat pictures (standard library only).
+
+  python3 scripts/fireball_afterglow.py          # rebuild the page, picture and data file
+  python3 scripts/fireball_afterglow.py --check  # exit 1 if they are out of date
+
+Input: looks.csv and cases.json from scripts/fireball_afterglow_measure.py.
+"""
+import csv
+import json
+import sys
+
+from fireballs_in_flight import DOCS, ROOT, png
+
+EVIDENCE = ROOT / 'data/evidence/fireball-afterglow'
+RULE, CHANCE = 7, .005   # the rule fixed before the pictures were opened
+CLEAR = 20               # set afterward: above every comparison picture of the "after" test
+CASES = (('2026-03-17', '17 March 2026, Ohio'), ('2025-06-22', '22 June 2025, near Fiji'),
+         ('2022-01-28', '28 January 2022, Peru'), ('2025-09-28', '28 September 2025, eastern Pacific'))
+BAND = {'10': '7.3', '11': '8.4', '12': '9.6', '13': '10.3', '14': '11.2', '15': '12.3'}
+
+
+def load():
+    with open(EVIDENCE / 'looks.csv', newline='') as f:
+        rows = list(csv.DictReader(f))
+    passed = lambda r, which: r[f'{which}_score'] and float(r[f'{which}_score']) >= RULE and float(r[f'{which}_chance']) <= CHANCE
+    summary = {}
+    for test in ('after', 'during'):
+        chosen = [r for r in rows if r['test'] == test]
+        beside = [(r, w) for r in chosen for w in ('before', 'next') if r[f'{w}_score']]
+        summary[test] = dict(
+            pictures=len(chosen), scored=sum(bool(r['event_score']) for r in chosen), fireballs=len({r['time_utc'] for r in chosen}),
+            passed=[{k: r[k] for k in ('time_utc', 'satellite', 'seconds_after', 'event_score')} for r in chosen if passed(r, 'event')],
+            comparison_pictures=len(beside), comparison_passed=sum(bool(passed(r, w)) for r, w in beside),
+            comparison_highest_passing_score=max([float(r[f'{w}_score']) for r, w in beside if passed(r, w)], default=0))
+    return summary, json.loads((EVIDENCE / 'cases.json').read_text())
+
+
+def chart(cases, phone=False, shown=CASES):
+    size, gap = (104, 10) if phone else (200, 16)
+    body, y = [], 0
+    for key, title in shown:
+        case = cases[key]
+        y += 24
+        body.append(f'<text x="0" y="{y - 7}" font-size="{13 if phone else 17}" font-weight="600">{title}</text>')
+        after = f"{float(case['seconds_after']):.0f} s after"
+        minutes = 5 if case['picture'] == 'US sector' else 10
+        for n, (label, values) in enumerate(zip((f'{minutes} min earlier', after, f'{minutes} min later'), case['noise_ratio'])):
+            x = n * (size + gap)
+            body.append(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" fill="{"#eee" if values is None else "#000"}"/>')
+            if values is None:
+                body.append(f'<text x="{x + size / 2}" y="{y + size / 2}" font-size="12" text-anchor="middle" fill="#444">No picture</text>')
+            else:
+                shades = [round(255 * min(1, max(0, (v + 4) / 24))) for line in values for v in line]
+                body.append(f'<image x="{x}" y="{y}" width="{size}" height="{size}" preserveAspectRatio="none" image-rendering="pixelated" href="{png(shades, len(values[0]))}"/>')
+            if 'nasa_path' in case and n == 1:
+                # corner is the middle of the first pixel; the picture is 31 pixels of 56 microradians
+                place = lambda p: (x + (p[0] - case['corner_microradians'][0] + 28) / 56 / 31 * size, y + (case['corner_microradians'][1] - p[1] + 28) / 56 / 31 * size)
+                (ax, ay), (bx, by) = map(place, case['nasa_path']['ends_in_view_microradians'])
+                off = 5 if phone else 9   # drawn beside the glow so it does not hide it
+                body.append(f'<svg x="{x}" y="{y}" width="{size}" height="{size}" viewBox="{x} {y} {size} {size}"><path d="M{ax + off:.1f} {ay:.1f}L{bx + off:.1f} {by:.1f}" stroke="#ff9d2e" stroke-width="2" fill="none"/></svg>')
+            body.append(f'<text x="{x}" y="{y + size + 15}" font-size="12">{label}</text>')
+        y += size + 32
+    width = 3 * size + 2 * gap
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {y - 10}" width="{width}" height="{y - 10}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#222">'
+            '<rect width="100%" height="100%" fill="#fff"/>' + '\n'.join(body) + '</svg>\n')
+
+
+def page(summary, cases):
+    after, during = summary['after'], summary['during']
+    clear = [r for r in after['passed'] if float(r['event_score']) >= CLEAR]
+    weak = [r for r in after['passed'] if float(r['event_score']) < CLEAR]
+    words = {2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six'}
+    ohio, path, fiji = cases['2026-03-17'], cases['2026-03-17']['nasa_path'], cases['2025-06-22']
+    seconds = sorted(round(float(r['seconds_after'])) for r in clear)
+    scores = sorted(round(float(r['event_score'])) for r in clear)
+    assert len(clear) == 3
+    table = ''.join(f"<tr><td>{title}</td><td>{cases[k]['satellite'].replace('goes', 'GOES-').replace('himawari', 'Himawari-')}</td><td>{float(cases[k]['seconds_after']):.0f}</td><td>{cases[k]['pixels']}</td><td>{float(cases[k]['event_score']):.0f}</td></tr>" for k, title in CASES)
+    colors = ''.join(f"<tr><td>{BAND[b]} µm</td>" + ''.join(("<td>{:.2f} ± {:.2f}</td>".format(*cases[k]['spectrum'][b]) if b in cases[k]['spectrum'] else '<td>No picture</td>') for k, _ in CASES) + '</tr>' for b in BAND)
+    months = 'January February March April May June July August September October November December'.split()
+    day = lambda t: f"{int(t[8:10])} {months[int(t[5:7]) - 1]} {t[:4]}"
+    weak_text = ' and '.join(f"{day(r['time_utc'])} (score {float(r['event_score']):.0f})" for r in weak)
+    return f'''<!doctype html><html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Do fireballs leave a warm trail that satellites can see? — Science Sleuth</title><link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><style>.case p{{max-width:780px}}.case .table-wrap{{margin:18px 0}}.case .table-wrap td{{min-width:80px}}</style></head><body>
+<header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="./?category=spending">Spending</a><a href="./?category=science">Science</a><a href="./?category=documents">Documents</a></nav></details></header><main class="case"><p class="category">Space · Satellite pictures</p>
+<h2>Do fireballs leave a warm trail that satellites can see?</h2>
+<p><strong>Yes, some do.</strong> Weather satellites recorded a heat glow at the places of three fireballs, {seconds[0]}, {seconds[1]} and {seconds[2]} seconds after they burned up. Over Ohio in March 2026 the glow is a streak that follows the path NASA measured with ground cameras. We do not know yet what glows. Warm dust from the rock fits, and we could not confirm our first idea, ozone. We found no earlier report of these glows.</p>
+<figure><picture><source media="(max-width:600px)" srcset="assets/fireball-afterglow-mobile.svg"><img src="assets/fireball-afterglow.svg" alt="Four rows of satellite heat pictures, one row per fireball. The middle picture of each row has a bright streak or spot that is missing from the earlier picture. The later picture is missing for the Fiji fireball; in the others the streak or spot is gone, apart from a faint dot over Ohio. In the Ohio row the streak runs beside a line marking the path NASA measured."></picture><figcaption>Heat pictures at a wavelength of 9.6 µm, with clouds and ground removed. Each square is about 65 km wide where the satellite looks straight down, and wider elsewhere. The orange line is NASA’s camera path for the Ohio fireball, moved slightly to the right so the glow stays visible.</figcaption></figure>
+<h3>The challenge</h3>
+<p>A fireball is a piece of space rock that burns up in the air. The flash lasts seconds, and what it leaves behind is hard to study because nobody knows where the next one will fall. Weather satellites take heat pictures of half the Earth every ten minutes, but clouds and warm ground hide anything faint.</p>
+<h3>The goal</h3>
+<p>Check whether the air or dust along a fireball’s path stays warm long enough for a satellite to see it.</p>
+<h3>The approach</h3>
+<p>While studying <a href="fireballs-in-flight.html">fireballs that satellites photographed in flight</a>, we noticed that several looked unusually bright at 9.6 µm, a wavelength where ozone gives off heat. So we looked at what happens afterward. We took NASA’s list of fireballs and found every picture taken 3 to 150 seconds after one: {after['pictures']} pictures of {after['fireballs']} fireballs. In each we used the other heat colors to predict the 9.6 µm picture, which removes clouds and ground, and looked for anything left over near the listed place.</p>
+<p>We wrote down the rule for a detection before opening the pictures. We then applied the same rule to the pictures taken just before and after, where there should be nothing.</p>
+<h3>The results</h3>
+<p>Three fireballs stand out clearly, with scores of {scores[0]}, {scores[1]} and {scores[2]} times the background noise. No comparison picture in this check that passed the rule scored above {after['comparison_highest_passing_score']:.0f}. Two more passed only weakly, {weak_text}, and we do not count them. The first barely passed, and the second sits on a cloud feature. {after['comparison_passed']} of {after['comparison_pictures']} comparison pictures also passed, so a weak pass means little. Two of those belong to our own cases. The Ohio picture five minutes later has a faint dot a few pixels from the streak (score {float(ohio['next_score']):.0f}), which may be a last trace of the glow or chance. The Fiji picture ten minutes earlier has a spot of cloud texture (score {float(fiji['before_score']):.0f}). The later Fiji picture is missing from the archive, so that case was compared on one side only.</p>
+<p>The Ohio streak is the best evidence. It covers {path['pixels']} pixels, and every one lies within {path['farthest_from_path_pixels']} pixels of the path <a href="https://fireballs.ndc.nasa.gov/skyfalls/events/20260317-125642">NASA worked out from ground cameras</a>, continued in a straight line. The matching heights run from about {path['height_km'][1]} down to {path['height_km'][0]} km. Heights below 49 km, where NASA’s path ends, are our extension of it. More than half of the glow is there.</p>
+<div class="table-wrap"><table><thead><tr><th>Fireball</th><th>Satellite</th><th>Seconds after</th><th>Glowing pixels</th><th>Times the noise</th></tr></thead><tbody>{table}</tbody></table></div>
+<p>The fourth fireball in the picture comes from a second check. We checked {during['pictures']} pictures of mostly smaller fireballs on <a href="https://neo-bolide.ndc.nasa.gov/">NASA’s lightning-detector list</a>, taken between 3 seconds before and 20 seconds after the flash. {words[len(during['passed'])].capitalize()} passed the rule, against {words[during['comparison_passed']]} of {during['comparison_pictures']} comparison pictures. The one shown is new and clear. The others are a fireball already known from our earlier work, one more caught at the moment of its flash, and {words[len(during['passed']) - 3]} too weak to count. One comparison picture scored {during['comparison_highest_passing_score']:.0f}, almost as high as the Peru fireball. It is the sharp edge of a storm cloud near Jamaica, so a high score alone is not proof. The Peru spot has other support: a second satellite shows it faintly in line with the first.</p>
+<h3>What is glowing?</h3>
+<p>We first thought it was ozone, because the glow is brightest at 9.6 µm. The Ohio streak argues against ozone alone. Averaged over the streak, it also shows, less surely, at 8.4, 10.3 and 11.2 µm, where ozone gives off little heat. Warm rock dust would glow across all of these colors. A mix is possible. For the other fireballs, clouds hide too much to tell.</p>
+<h3>What is new and what is not</h3>
+<p>Satellites have seen heat from fireballs before. A <a href="https://www.aanda.org/10.1051/0004-6361/200912639">2009 study</a> found the asteroid 2008 TC3 in European satellite heat pictures, including one near this color. The University of Wisconsin’s satellite blog <a href="https://cimss.ssec.wisc.edu/satellite-blog/archives/42759">noted a 2021 meteor that was hot at 9.6 µm</a>. What we add is the glow after these four fireballs and the match with a measured path. We searched the web, research papers, GitHub, the SkyDex list of findings and X, signed in. Google Scholar was not available, and we did not search conference abstracts directly.</p>
+<h3>What this does not show</h3>
+<p>We cannot say how long a glow lasts or how fast it fades. Only the Peru fireball was seen by two satellites, 29 and 55 seconds after, and they view it from different angles with different sharpness. Most fireballs we checked showed nothing, often because of clouds, distance or a late picture. Times for US satellites are good to about a second. This analysis was done with AI tools. A second AI model repeated the main cases with its own code; it confirmed the glows and rejected our ozone explanation. No meteor scientist has reviewed it.</p>
+<details><summary>Brightness in each heat color</summary><p>Extra light averaged over the glowing pixels, in milliwatts per square meter, steradian and inverse centimeter. The ± value is the scatter of the same shape placed elsewhere in the picture. The pixels were chosen at 9.6 µm, which favors that color a little.</p><div class="table-wrap"><table><thead><tr><th>Color</th>{''.join(f'<th>{title}</th>' for _, title in CASES)}</tr></thead><tbody>{colors}</tbody></table></div></details>
+<details><summary>How a detection was defined</summary><p>For each picture we fit the 9.6 µm band as a mix of six other heat bands (6.2, 7.3, 8.4, 10.3, 11.2 and 12.3 µm), subtract the fit and any slow change, and divide by the noise. We subtract the brighter of the pictures before and after (or the only one available), then take the highest value within about 30 km of the listed place (20 km for the lightning-detector list). A detection needs a value of at least {RULE} that is matched at no more than 0.5 percent of 400 other places in the same picture.</p><p>We changed one thing after seeing the first scores. The other places had included the tested place itself, so no result could ever pass. We removed that overlap for every picture, including the comparison ones. The cutoff of {CLEAR} for a clear case was also chosen afterward.</p><p>Our first version of the lightning-detector check paired 50 fireballs with pictures taken 40 seconds too early. We replaced them with 232 correctly timed ones. That added no clear case.</p></details>
+<details><summary>Data and code</summary><p>Pictures: NOAA’s public archives of <a href="https://registry.opendata.aws/noaa-goes/">GOES-16 to 19</a> and <a href="https://registry.opendata.aws/noaa-himawari/">Himawari-8 and 9</a>. Fireball list: <a href="https://cneos.jpl.nasa.gov/fireballs/">NASA Jet Propulsion Laboratory</a>, copy of 18 December 2026.</p><p><a href="data/fireball-afterglow.json" download>Summary and measurements (JSON)</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/data/evidence/fireball-afterglow/looks.csv">Every picture checked (CSV)</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireball_afterglow_measure.py">Measuring script</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/fireball_afterglow.py">Page script</a></p></details>
+<p><a href="./">← All investigations</a></p>
+</main><footer><a href="./">Science Sleuth</a><span>Data retrieved 30 December 2026</span></footer><script src="navigation.js?v=3"></script></body></html>
+'''
+
+
+def outputs():
+    summary, cases = load()
+    small = {k: {n: v for n, v in c.items() if n not in ('noise_ratio', 'radiance_9_6')} for k, c in cases.items()}
+    return {DOCS / 'data/fireball-afterglow.json': json.dumps(dict(summary=summary, cases=small), indent=1) + '\n',
+            DOCS / 'assets/fireball-afterglow.svg': chart(cases),
+            DOCS / 'assets/fireball-afterglow-mobile.svg': chart(cases, phone=True),
+            DOCS / 'assets/fireball-afterglow-card.svg': chart(cases, shown=CASES[:1]),
+            DOCS / 'fireball-afterglow.html': page(summary, cases)}
+
+
+def main(check=False):
+    current = True
+    for path, text in outputs().items():
+        if check:
+            same = path.exists() and path.read_text(encoding='utf-8') == text
+            current &= same
+            if not same:
+                print('Out of date:', path.relative_to(ROOT))
+        else:
+            path.write_text(text, encoding='utf-8')
+    return current
+
+
+if __name__ == '__main__':
+    sys.exit(0 if main(check='--check' in sys.argv) else 1)
