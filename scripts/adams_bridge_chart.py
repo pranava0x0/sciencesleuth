@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'docs', 'data', 'adams-bridge')
 LABELS = {1: '2 weeks', 17: '1 month', 46: '3 months', 121: '6 months', 300: '1 year', 431: '1½–2 years', 801: '2–4 years',
           1501: '4–7 years', 2601: '7–12 years', 4501: '12–20 years', 7501: '20–30 years', 11001: '30–41 years'}
-CHANCE = 0.03    # overlap expected if sand were placed at random in the zone (printed by measure.py)
+CHANCE = 0.03    # larger sand area as a share of the search zone, median of all picture pairs
 
 
 def rows(name):
