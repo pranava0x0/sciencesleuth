@@ -49,8 +49,6 @@ def build(d):
     g = datetime.date.fromisoformat(d['generated'])
     checked = f'{g.day} {g:%B %Y}'
     title = 'Does a Roman telescope image show a second star next to K07833.01?'
-    desc = (f'Two Roman commissioning exposures show no second star near KIC {t["kic"]}, but they are deep '
-            f'enough to rule out every possible culprit only from 1.25 arcseconds outward.')
     curve_rows = [(f'{c["sep_arcsec"]}″', f'{c["dmag_90"]} mag',
                    'yes' if c['dmag_90'] >= limit else 'no') for c in curve]
     src_rows = [(f'{s["sep_arcsec"]:.2f}″', f'{s["pa_deg"]:.0f}°',
@@ -76,7 +74,7 @@ def build(d):
 <details><summary>What this check cannot show</summary><div class="connection"><ul>{limits}</ul><p>{e(d["status"])}</p><p>This page was drafted with an AI assistant (Claude). Every figure on it is read from the results file or computed from it by the page script.</p></div></details>
 <p><a href="data/roman-kepler-field.json">Results file</a> · <a href="{REPO}docs/ROMAN-METHOD.md">Method and reproduction commands</a> · <a href="{REPO}scripts/roman_kepler_field.py">Analysis code</a> · <a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">NASA's first Roman images</a></p>
 <p><a href="kepler.html">← The Kepler pixel investigation of K07833.01</a> · <a href="./">All investigations</a></p>'''
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><meta name="description" content="{e(desc)}"><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case>figure{{max-width:860px}}.case table{{display:block;overflow-x:auto}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case">{body}
+    return f'''<!doctype html><html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Science Sleuth</title><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case>figure{{max-width:860px}}.case table{{display:block;overflow-x:auto}}</style><link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space &amp; environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header><main class="case">{body}
 </main><footer><a href="./">Science Sleuth</a><span>Data checked {checked}</span></footer><script src="navigation.js?v=1"></script></body></html>
 '''
 
