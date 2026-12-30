@@ -81,8 +81,6 @@ def main():
         f"<td>{E(str(r['estimate']))} ({E(str(r['ci_lower']))} to {E(str(r['ci_upper']))})</td></tr>"
         for r in d['examples']['negative_ratio_registry_label'])
     title = 'Do the statistics posted on ClinicalTrials.gov agree with themselves?'
-    desc = (f"Posted p-values and confidence intervals agree {pv['agree_percent']}% of the time. "
-            f"But in {sd_trials} of {n(sd['trials'])} trials checked, a figure labelled standard deviation is a standard error.")
     body = f'''<p class="category">Medicine · Independent replication</p>
 <h2>{title}</h2>
 <p>Mostly, with one exception that matters to anyone who reuses the numbers. ClinicalTrials.gov is the United States registry where trial sponsors must post summary results. Across {n(pv['comparable_analyses'])} posted comparisons, the p-value and the confidence interval beside it tell the same story {pv['agree_percent']}% of the time. The exception is the label on the spread of each group's results: in {sd_trials} of the {n(sd['trials'])} trials where it can be tested ({pct(sd_trials, sd['trials'])}), at least one figure posted as a standard deviation is a standard error, a number several times smaller.</p>
@@ -121,8 +119,8 @@ def main():
 </ul><p>This page was drafted with an AI assistant (Claude). Every figure on it is computed by the reproduction script from the registry download.</p>
 <p><a href="data/trial-stats.json">Results file</a> · {f'<a href="data/trial-stats-flagged.csv">All {n(d["flagged_records"])} flagged records</a> · ' if has_csv else ''}<a href="{REPO}/blob/main/scripts/trial_stats_fetch.py">Download code</a> · <a href="{REPO}/blob/main/scripts/trial_stats.py">Checking code</a></p></details>
 <p><a href="./">All investigations</a></p>'''
-    page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{E(title)} — Science Sleuth</title><meta name="description" content="{E(desc)}">'
+    page = (f'<!doctype html><html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<title>{E(title)} — Science Sleuth</title>'
             '<link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><style>.case table{display:block;overflow-x:auto}</style>'
             '<link rel="stylesheet" href="navigation.css?v=1"></head><body><header class="site-header"><h1><a href="./">Science Sleuth</a></h1>'
             '<details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a>'

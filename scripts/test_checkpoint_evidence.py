@@ -52,10 +52,9 @@ class Sources(unittest.TestCase):
 
     def test_transit_page_limits(self):
         page = (ROOT/'docs/gaia-dr4-transits.html').read_text()
-        meta = page.split('<meta name="description" content="')[1].split('"')[0]
-        self.assertIn('matched two Gaia transit rows',meta)
-        self.assertIn('could not verify the original 214-row search',meta)
-        self.assertIn('did not repeat the Kepler',meta)
+        self.assertIn('reproduced two Gaia transit rows',page)
+        self.assertIn('The full search failed on replay',page)
+        self.assertIn('did not repeat the Kepler',page)
         self.assertNotIn('Not as planets',page)
         self.assertNotIn('known Kepler false positive',(ROOT/'docs/contributions.html').read_text())
         self.assertIn('The Kepler classification applies to the Kepler signal',page)
