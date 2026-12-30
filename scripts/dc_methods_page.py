@@ -1,4 +1,4 @@
-"""Build docs/dc-fraud-methods.html: the published methods for finding fraud in government spending
+"""Build docs/dc-record-checks.html: the published methods for checking government spending
 data, which of them DC's public records support, and what six checks built on them flag.
 
   python3 scripts/run_detectors.py && python3 scripts/dc_methods_page.py
@@ -46,7 +46,7 @@ CASES = [
      'Card purchases out of pattern for the office', a('https://sao.wa.gov/node/2270', 'Washington State Auditor')],
     ['Chicago red-light camera contract (about $124m)', 'A former employee of the vendor was a source in the complaint; how it first surfaced is not established in what was read',
      'One vendor with a long tie to an official on the evaluation committee', a('https://occrp.org/en/news/us-trappers-become-the-trapped-in-red-light-camera-bribe-case', 'OCCRP')],
-    ['English councils, duplicate creditor payments 2022–24 (819 found, about £11m)', 'By data matching in the National Fraud Initiative',
+    ['English councils, duplicate creditor payments 2022–24 (819 found, about £11m)', 'By a UK government data-matching programme',
      'The same invoice and amount paid twice', a(NFI, 'UK Cabinet Office')],
 ]
 
@@ -58,7 +58,7 @@ METHODS = [
      'Buyer, seller, date, amount', 'Partly: no cardholder, so agency stands in', '<a href="dc-detectors.html#splits">Card splits</a>; <a href="#series">contract series</a>'],
     ['Spending against the authorised ceiling', 'Standard contract audit test', 'Orders or payments by contract; ceiling', 'Yes', '<a href="#spend">Orders past listed amounts</a>'],
     ['Digit tests: first two digits against Benford’s law; round endings', a('https://ideascripting.com/node/6', 'Nigrini, summarised'), 'Thousands of amounts per group', 'Yes, with weak meaning for capped or fixed prices', '<a href="#digits">Order digits</a>'],
-    ['Duplicates: same supplier, date and amount; same invoice twice', a(GTAG, 'IIA GTAG 13') + '; ' + a(NFI, 'National Fraud Initiative'), 'Invoice number, supplier, date, amount', 'Partly: orders only, no invoice numbers', '<a href="#duplicates">Repeated orders</a>'],
+    ['Duplicates: same supplier, date and amount; same invoice twice', a(GTAG, 'IIA GTAG 13') + '; ' + a(NFI, 'UK data-matching programme'), 'Invoice number, supplier, date, amount', 'Partly: orders only, no invoice numbers', '<a href="#duplicates">Repeated orders</a>'],
     ['Relative size factor: largest amount for a supplier against the second largest', a('https://ideascripting.com/node/6', 'Nigrini, summarised'), 'Supplier and amount', 'Yes', '<a href="#outsize">Outsize orders</a>'],
     ['Award-level risk flags: non-open procedure, direct awards near a threshold, amendments, one supplier’s share', a(OCP, 'Open Contracting Partnership, 73 red flags'),
      'Procedure type, supplier, amendments', 'Partly: no bidder counts or advertisement dates', '<a href="dc-detectors.html#labels">Sole-source and emergency labels</a>; <a href="dc-detectors.html#revisions">revisions</a>; <a href="dc-detectors.html#vendor-share">supplier share</a>'],
@@ -122,7 +122,7 @@ def sections(r):
 {dp.table(['First two digits', 'Orders', 'Expected', 'Where most fall'], rows)}
 <p>{len(res['flags'])} of {len(res['agencies'])} agencies with 1,000 or more orders use totals beginning 99 more than the other agencies do, after false-discovery control.</p>
 {dp.table(['Agency', 'Orders', 'Begin with 99', 'Share', 'Other agencies'], arows)}
-<p>This test shows where people or rules set the amounts. It does not show fraud. Order totals include ceilings, fixed grants and catalogue prices, which depart from Benford’s law with nothing wrong. We have not checked why so many orders are just under $10,000.</p>
+<p>This test shows where people or rules set the amounts. It does not show that anything is wrong. Order totals include ceilings, fixed grants and catalogue prices, which depart from Benford’s law with nothing wrong. We have not checked why so many orders are just under $10,000.</p>
 {dp.method(dg, 'Takes the first two significant digits of each order total of $10 or more and compares their frequencies with log10(1 + 1/d). The mean absolute deviation is ' + str(res['mad']) + '; Nigrini’s rule-of-thumb bands call anything above 0.0022 nonconforming, and Cerqueti and Lupi show the bands depend on sample size. Agencies are compared on the share of totals beginning 99 by a one-sided binomial test with Benjamini–Hochberg control at 5%. This is new work by this site.')}''')
     du = r['order_duplicates']
     res = du['result']
@@ -132,7 +132,7 @@ def sections(r):
 <p>{res['sets']:,} sets of orders share an agency, supplier, day and a total of $5,000 or more: {res['orders']:,} orders worth {dp.money(res['combined'])}. In {res['flag_count']} sets each order is just under $100,000 or just under $1 million, so the set together passes a threshold that each order stays under.</p>
 {dp.table(['Agency', 'Supplier', 'Day', 'Orders', 'Each', 'Together'], rows)}
 {dp.table(['Agency', 'Sets', 'Dollars in sets'], brow)}
-<p>These are orders, not payments, and the file has no invoice numbers. Identical orders can fund two buildings, two schools or two budget lines. In one UK National Fraud Initiative pilot a council cleared 428 of 456 duplicate matches, and the programme says no assumption can be made that a match is fraud or error.</p>
+<p>These are orders, not payments, and the file has no invoice numbers. Identical orders can fund two buildings, two schools or two budget lines. In one UK government data-matching pilot a council cleared 428 of 456 duplicate matches, and the programme says no assumption can be made that a match is an error or anything worse.</p>
 {dp.method(du, 'Groups orders by agency, supplier, order day and exact total. A set is listed among the threshold cases when each order is from $90,000 to under $100,000, or from $900,000 to under $1 million with the set passing $1 million. Supplier names with no company word may be people and are not printed. This is new work by this site.')}''')
     ou = r['order_outsize']
     res = ou['result']
@@ -159,15 +159,15 @@ def build():
     folder = DATA / latest['folder']
     r = {n: json.loads((folder / f'{n}.json').read_text()) for n in NAMES}
     run_date = latest['run_date']
-    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How do auditors look for fraud in spending records? — Science Sleuth</title><meta name="description" content="School payment and staffing-order follow-ups, with the underlying records and broader purchasing checks."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"><style>.connection td,.connection th{{min-width:130px;vertical-align:top}}</style></head><body>
+    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How do auditors check spending records? — Science Sleuth</title><meta name="description" content="School payment and staffing-order follow-ups, with the underlying records and broader purchasing checks."><link rel="stylesheet" href="style.css?v=7"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="dc-review.css?v=4"><link rel="stylesheet" href="navigation.css?v=1"><style>.connection td,.connection th{{min-width:130px;vertical-align:top}}</style></head><body>
 <header class="site-header"><h1><a href="./">Science Sleuth</a></h1><details class="site-menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="./">All investigations</a><a href="dc-review.html">DC spending</a><a href="./?category=science">Space & environment</a><a href="shredded.html">Document reconstruction</a><a href="ppp.html">Pandemic business loans</a><a href="federal.html">Federal contracts</a><a href="dc-archive.html">Search DC records</a></nav></details></header>
 <main class="case">
 <p class="category">DC spending</p>
-<h2>How do auditors look for fraud in spending records?</h2>
+<h2>How do auditors check spending records?</h2>
 <p class="answer"><strong>Start with the payments and the work they paid for.</strong> The school records contain matching vouchers; staffing orders repeat the same role and amount across funding sources. Both need underlying invoices and delivery or timesheet records. Amounts clustered near a limit are a weaker lead. <a href="data/dc-school-reconciliation.json">School payment rows</a> · <a href="data/dc-repeated-role-orders.json">Staffing orders</a>.</p>
-<details class="reference"><summary>Background: audit methods and earlier cases</summary><h3 id="detection">How is fraud in organisations usually found?</h3>
-<p>By tips. In the Association of Certified Fraud Examiners’ 2026 study of 2,402 cases, 43% were found through a tip, 15% by internal audit and 13% by management review. Automated data monitoring found 3% and 4% were found by accident. Cases found by data monitoring had run a median of 7 months, against 12 months for all cases and 24 for cases first reported by law enforcement. Where proactive data analysis was in place the median loss was $70,000, against $150,000 without it. The 336 cases at government organizations had a median loss of $110,000; the 109 at local governments, $79,000 ({a(ACFE, 'ACFE, Occupational Fraud 2026')}).</p>
-<p>The sample is cases that fraud examiners worked on, so it says nothing about fraud nobody found. It describes how these reported cases were detected; it cannot establish that monitoring caused shorter cases.</p>
+<details class="reference"><summary>Background: audit methods and earlier cases</summary><h3 id="detection">How are problems in spending records usually found?</h3>
+<p>By tips. In a professional association’s 2026 study of 2,402 confirmed cases, 43% were found through a tip, 15% by internal audit and 13% by management review. Automated data monitoring found 3% and 4% were found by accident. Cases found by data monitoring had run a median of 7 months, against 12 months for all cases and 24 for cases first reported by law enforcement. Where proactive data analysis was in place the median loss was $70,000, against $150,000 without it. The 336 cases at government organizations had a median loss of $110,000; the 109 at local governments, $79,000 ({a(ACFE, 'ACFE 2026 report')}).</p>
+<p>The sample is cases that examiners worked on, so it says nothing about cases nobody found. It describes how these reported cases were detected; it cannot establish that monitoring caused shorter cases.</p>
 <h3 id="cases">How were known municipal cases found, and what did the data look like?</h3>
 {case_examples()}
 <p>These are earlier investigations by the named authorities and reporters.</p>
@@ -175,7 +175,7 @@ def build():
 {dp.table(['Method', 'Published source', 'Fields it needs', 'In DC’s public files?', 'Check on this site'], METHODS)}
 <p>DC’s public files have no supplier addresses or bank accounts, no employee or approver identifiers, no line items, no cardholder and no bids. That rules out the tests that caught the vendor-and-employee cases above. Open Contracting Partnership’s guide makes the general point: “the indicator signals a risk – it is not evidence that illicit behavior is present” ({a(OCP, 'Red flags in public procurement, 2024')}).</p>
 <h3 id="standards">What standard does a flag have to meet before it supports anything?</h3>
-<p>Follow-up on the documents. GAO’s card audit guide says flagged transactions “should always be submitted to follow-up procedures” ({a(GAO, 'GAO-04-87G')}). Fraud examiners’ standards require predication before an examination: “the totality of circumstances that would lead a reasonable, professionally trained and prudent individual to believe a fraud has occurred, is occurring or will occur” ({a(PREDICATION, 'ACFE standards guidance')}). The checks below also follow three rules from the research: thresholds are fixed in code before results are read, each threshold test is shown with placebo windows where no rule applies, and when many agencies are tested at once the false-discovery rate is held at 5%.</p>
+<p>Follow-up on the documents. GAO’s card audit guide says flagged transactions “should always be submitted to follow-up procedures” ({a(GAO, 'GAO-04-87G')}). The checks below also follow three rules from the research: thresholds are fixed in code before results are read, each threshold test is shown with placebo windows where no rule applies, and when many agencies are tested at once the false-discovery rate is held at 5%.</p>
 </details>
 {sections(r)}
 <h3 id="jurisdiction">Do these thresholds apply outside DC?</h3>
@@ -190,8 +190,8 @@ def build():
 '''
     from dc_spending_followup_page import augment_methods
     page = augment_methods(page)
-    (ROOT / 'docs/dc-fraud-methods.html').write_text(page)
-    print('wrote docs/dc-fraud-methods.html')
+    (ROOT / 'docs/dc-record-checks.html').write_text(page)
+    print('wrote docs/dc-record-checks.html')
 
 
 if __name__ == '__main__':

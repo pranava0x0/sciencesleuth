@@ -205,7 +205,7 @@ def thresholds_doc():
                  rule='Agencies may buy goods themselves up to a delegated limit; above it, requisitions go to the Department of General Services. The November 2022 edition says $50,000 (agencies could ask for $100,000). The July 2025 edition says $100,000. We did not establish the date of the change.',
                  quote='The general delegation threshold for the purchase of goods including printing is up to and including $50,000.', section='APSPM 1.5.a', pdf_page={'2022-11': 17, '2025-07': 17}),
             dict(id='splitting', amount=None, label='Order splitting',
-                 rule='The manual lists "order splitting to avoid bidding" among the signs of procurement fraud for buyers to watch for.',
+                 rule='The manual lists "order splitting to avoid bidding" among the signs for buyers to watch for.',
                  quote='Order splitting to avoid bidding ($27,000 house repair in under $10,000 increments).', section='APSPM 4 (red flags)', pdf_page={'2022-11': 105, '2025-07': 105}),
             dict(id='pim37', amount=100_000, label='Small purchases raised to $100,000 (PIM 98-037)',
                  rule='The 1 July 2020 update raised the exception to competitive requirements to $100,000. The $10,000 and $100,000 tiers already appear in that update.',
