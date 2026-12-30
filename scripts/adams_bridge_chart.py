@@ -69,18 +69,6 @@ def svg(over, mobile):
     return '\n'.join(o + ['</svg>'])
 
 
-def strip():
-    """Three of the six dated pictures, stacked, for the page's first figure."""
-    from PIL import Image
-    src = Image.open(os.path.join(ROOT, 'docs', 'assets', 'adams-bridge-six-dates.png'))
-    rows6 = src.height // 6
-    keep = [1, 2, 5]                 # 1988, 2006, 2026
-    out = Image.new(src.mode, (src.width, rows6 * len(keep)))
-    for i, k in enumerate(keep):
-        out.paste(src.crop((0, k * rows6, src.width, (k + 1) * rows6)), (0, i * rows6))
-    out.save(os.path.join(ROOT, 'docs', 'assets', 'adams-bridge-three-dates.png'), optimize=True)
-
-
 if __name__ == '__main__':
     s = summary()
     print(json.dumps(s, indent=1))
@@ -88,4 +76,3 @@ if __name__ == '__main__':
         for mobile in (False, True):
             name = 'adams-bridge-overlap' + ('-mobile' if mobile else '') + '.svg'
             open(os.path.join(ROOT, 'docs', 'assets', name), 'w').write(svg(s['overlap'], mobile))
-        strip()
