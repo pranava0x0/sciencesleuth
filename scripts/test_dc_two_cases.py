@@ -24,7 +24,8 @@ class TwoCases(unittest.TestCase):
         d = self.film
         self.assertEqual(sum(r[4] for r in d['program']), 750000)
         self.assertTrue(all(r[4] < 100000 and r[4] == r[5] for r in d['program']))
-        self.assertEqual(sum(d['office']['bins'][7:10]), d['office']['in_band'])
+        at_edge = sum(a == 85000 for _, a, _ in d['six_orders'])   # a bin leaves out its lower edge
+        self.assertEqual(sum(d['office']['bins'][7:10]) + at_edge, d['office']['in_band'])
         self.assertEqual(len(d['six_orders']), sum(r[1] for r in d['six']))
         self.assertLess(max(a for _, a, _ in d['six_orders']), 100000)
         for name, orders, total, band, _, largest in d['six']:

@@ -140,7 +140,8 @@
    1,
    4
   ],
-  "period": "fiscal 2022 to 30 December 2026"
+  "period": "fiscal 2022 to 30 December 2026",
+  "bins_note": "Each bin leaves out its lower edge and includes its upper edge, so orders for exactly $85,000 are in the bin below. in_band counts them."
  },
  "six_columns": [
   "vendor",
