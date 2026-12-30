@@ -1,0 +1,173 @@
+{
+ "about": "Figures behind docs/dc-auto-parts.html, re-read from the city's public tables. Totals are this site's own calculations.",
+ "read": "2026-12-30",
+ "sources": {
+  "orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "payments": "https://contracts.ocp.dc.gov/payments/search",
+  "contracts": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/37"
+ },
+ "orders_columns": [
+  "order",
+  "date",
+  "contract",
+  "amount",
+  "paid",
+  "last_paid"
+ ],
+ "orders": [
+  [
+   "PO703332",
+   "2024-01-25",
+   "CW112199",
+   1000000,
+   922180.49,
+   "2024-03-29"
+  ],
+  [
+   "PO705299",
+   "2024-03-11",
+   "CW114152",
+   1000000,
+   838067.44,
+   "2024-05-11"
+  ],
+  [
+   "PO721288",
+   "2025-01-23",
+   "CW116016",
+   1000000,
+   1000000,
+   "2025-03-08"
+  ],
+  [
+   "PO721871",
+   "2025-02-04",
+   "CW123186",
+   1000000,
+   1000000,
+   "2025-05-18"
+  ],
+  [
+   "PO725100",
+   "2025-05-01",
+   "CW123186",
+   1000000,
+   1000000,
+   "2025-08-06"
+  ],
+  [
+   "PO727617",
+   "2025-07-17",
+   "CW122609",
+   1000000,
+   914422.28,
+   "2026-01-15"
+  ],
+  [
+   "PO728883",
+   "2025-08-21",
+   "CW128340",
+   1000000,
+   1000000,
+   "2025-08-31"
+  ],
+  [
+   "PO731941",
+   "2025-10-16",
+   "CW129565",
+   1000000,
+   1000000,
+   "2026-02-07"
+  ],
+  [
+   "PO736179",
+   "2026-01-05",
+   "CW131490",
+   1000000,
+   1000000,
+   "2026-08-08"
+  ],
+  [
+   "PO741008",
+   "2026-06-04",
+   "CW131490",
+   1000000,
+   1000000,
+   "2026-10-07"
+  ],
+  [
+   "PO742406",
+   "2026-07-17",
+   "CW137193",
+   1000000,
+   954313.52,
+   "2026-10-07"
+  ],
+  [
+   "PO744754",
+   "2026-09-16",
+   "CW138207",
+   1000000,
+   631962.41,
+   "2026-10-21"
+  ]
+ ],
+ "contracts_columns": [
+  "contract",
+  "start",
+  "end",
+  "listed",
+  "title"
+ ],
+ "contracts": [
+  [
+   "CW116016",
+   "2024-03-21",
+   "2025-03-20",
+   6000000,
+   "Fleet Automotive Shop"
+  ],
+  [
+   "CW123186",
+   "2025-01-23",
+   "2026-01-22",
+   1000000,
+   "Genuine Parts Company (dba) NAPA"
+  ],
+  [
+   "CW124306",
+   "2025-04-25",
+   "2026-04-24",
+   1000000,
+   "Genuine Parts Company (NAPA)"
+  ],
+  [
+   "CW122609",
+   "2025-07-15",
+   "2026-07-14",
+   1000000,
+   "NAPA"
+  ],
+  [
+   "CW128340",
+   "2025-07-30",
+   "2025-12-31",
+   1000000,
+   "Parts, Services and Integrated Business Solutions (emergency contract)"
+  ],
+  [
+   "CW129565",
+   "2025-09-18",
+   "2026-09-17",
+   1000000,
+   "NAPA (DPW)"
+  ],
+  [
+   "CW131490",
+   "2025-12-09",
+   "2026-12-08",
+   1000000,
+   "NAPA - Parts, Services, and Integrated Business Solutions"
+  ]
+ ]
+}

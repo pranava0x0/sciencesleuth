@@ -1,6 +1,6 @@
 """Join historical related-purpose PO clusters to exact PO/vendor portal payment rows.
 $10,000 is a screening band, not a claim about law applicable in every historical year.
-Do not treat portal rows, reissued checks, repeated invoice IDs, or PO revisions as fraud.
+Do not treat portal rows, reissued checks, repeated invoice IDs, or PO revisions as problems.
 """
 import collections,hashlib,json,re
 from datetime import datetime

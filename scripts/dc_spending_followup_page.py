@@ -93,7 +93,7 @@ def main():
         return value.replace("<table>","<table><caption>"+a(url,"Contract price schedule")+"</caption>",1)
     text=re.sub(r"<table>.*?</table>",cite_table,text,flags=re.S)
     school.write_text(text)
-    methods=ROOT/"docs/dc-fraud-methods.html";methods.write_text(augment_methods(methods.read_text()))
+    methods=ROOT/"docs/dc-record-checks.html";methods.write_text(augment_methods(methods.read_text()))
     for path in [ROOT/"docs/data/dc-school-reconciliation.json",school,methods]:
         text=path.read_text()
         for offset in range(0,len(text),10000):
