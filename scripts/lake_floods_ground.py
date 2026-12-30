@@ -217,23 +217,28 @@ def speeds(cube, box):
     return part.vx.values, part.vy.values, *np.meshgrid(part.x.values, part.y.values), ds.mid_date.values, gap
 
 
-def stretch(site, cubes, centre, flow, during, sunk, thick):
-    """Speed 2.5 km past the centre minus speed 2.5 km before it: during the fall against before it."""
-    centre, flow, reach = np.array(centre) * 1e3, np.array(flow), 2500
-    edges = []
-    for side, cube in zip((-1, 1), cubes):
-        spot = centre + side * reach * flow
-        vx, vy, x, y, mid, gap = speeds(cube, (spot[0] - 1200, spot[0] + 1200, spot[1] - 1200, spot[1] + 1200))
-        near = np.hypot(x - spot[0], y - spot[1]) < 1000
-        along = np.nanmedian(vx[:, near] * flow[0] + vy[:, near] * flow[1], 1)
-        edges.append({(str(t)[:16], round(float(g), 1)): v for t, g, v in zip(mid, gap, along) if g >= 20 and np.isfinite(v)})
-    shared = sorted(set(edges[0]) & set(edges[1]))
-    when = np.array([np.datetime64(t, "D").astype(float) / 365.25 + 1970 for t, _ in shared])
-    diff = np.array([edges[1][k] - edges[0][k] for k in shared])
-    a, b = diff[(when >= during[0]) & (when < during[1])], diff[when < during[0] - 0.3]
-    error = [1.86 * np.median(abs(v - np.median(v))) / len(v) ** 0.5 for v in (a, b)]
-    return dict(site=site, during=during, pairs=len(a), pairsBefore=len(b), change=round(float(np.median(a) - np.median(b)), 1),
-                error=round(float(np.hypot(*error)), 1),
+def stretch(site, cube_at, centre, flow, during, sunk, thick):
+    """Spreading of the ice across a patch, along and across the flow: during the fall against before it.
+
+    Each direction compares speeds 2.5 km either side of the centre. Their sum is what thins the ice."""
+    centre, reach, parts = np.array(centre) * 1e3, 2500, {}
+    for name, way in dict(along=np.array(flow), across=np.array([-flow[1], flow[0]])).items():
+        edges = []
+        for side in (-1, 1):
+            spot = centre + side * reach * way
+            vx, vy, x, y, mid, gap = speeds(cube_at(spot), (spot[0] - 1200, spot[0] + 1200, spot[1] - 1200, spot[1] + 1200))
+            near = np.hypot(x - spot[0], y - spot[1]) < 1000
+            pull = np.nanmedian(vx[:, near] * way[0] + vy[:, near] * way[1], 1)
+            edges.append({(str(t)[:16], round(float(g), 1)): v for t, g, v in zip(mid, gap, pull) if g >= 20 and np.isfinite(v)})
+        shared = sorted(set(edges[0]) & set(edges[1]))
+        when = np.array([np.datetime64(t, "D").astype(float) / 365.25 + 1970 for t, _ in shared])
+        diff = np.array([edges[1][k] - edges[0][k] for k in shared])
+        a, b = diff[(when >= during[0]) & (when < during[1])], diff[when < during[0] - 0.3]
+        error = [1.86 * np.median(abs(v - np.median(v))) / len(v) ** 0.5 for v in (a, b)]
+        parts[name] = dict(pairs=len(a), pairsBefore=len(b), change=round(float(np.median(a) - np.median(b)), 1),
+                           error=round(float(np.hypot(*error)), 1))
+    return dict(site=site, during=during, **parts, change=round(sum(p["change"] for p in parts.values()), 1),
+                error=round(float(np.hypot(*(p["error"] for p in parts.values()))), 1),
                 needed=round(sunk / (during[1] - during[0]) / thick * 2 * reach, 1))
 
 
@@ -275,13 +280,18 @@ def main():
         km = (xy - centre) @ way
         found[site] = dict(patch=patch, survey=name, tests=tests, profile=[
             [round(float(k), 2), round(float(s)), round(float(b))] for k, s, b in sorted(zip(km, near.surface, near.bed)) if abs(k) <= 8])
-    marie = [f"S70W1{a}/ITS_LIVE_vel_EPSG3031_G0120_X-1150000_Y-{b}.zarr" for a, b in ((20, 950000), (30, 1050000))]
-    queen = ["S70E010/ITS_LIVE_vel_EPSG3031_G0120_X550000_Y1850000.zarr"] * 2
+    def marie(spot):
+        a, b = (20, 950000) if spot[1] > -1e6 else (30, 1050000)  # the two speed maps meet at y = -1,000 km
+        return f"S70W1{a}/ITS_LIVE_vel_EPSG3031_G0120_X-1150000_Y-{b}.zarr"
+
+    def queen(spot):
+        return "S70E010/ITS_LIVE_vel_EPSG3031_G0120_X550000_Y1850000.zarr"
+
     data = dict(
         note="Checks of docs/data/lake-floods.json against radar and ice speed. 'lows': the deepest closed low in water-pressure height "
              "within 2 km of a patch on the radar flight that crosses it, and the share of all such stretches of the same survey with one at least as deep. "
              "'routes': share of simulated beds whose water route passes within 2.5 km of a patch, and the same share averaged over other lower ground "
-             "at the same distance. 'stretch': change in the speed difference across a patch, metres a year, against the change needed to explain the fall.",
+             "at the same distance. 'stretch': change in how fast the two sides of a patch move apart, along plus across the flow, metres a year, against the change needed to explain the fall.",
         lows=found, routes={site: routes(site) for site in SITES},
         stretch=[stretch("marie-byrd", marie, (-1188, -1000.5), (-.4, -.92), (2020.95, 2021.7), 3.0, 1591),
                  stretch("marie-byrd", marie, (-1188, -1000.5), (-.4, -.92), (2020.95, 2023.0), 4.8, 1591),

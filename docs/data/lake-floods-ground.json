@@ -1,5 +1,5 @@
 {
- "note": "Checks of docs/data/lake-floods.json against radar and ice speed. 'lows': the deepest closed low in water-pressure height within 2 km of a patch on the radar flight that crosses it, and the share of all such stretches of the same survey with one at least as deep. 'routes': share of simulated beds whose water route passes within 2.5 km of a patch, and the same share averaged over other lower ground at the same distance. 'stretch': change in the speed difference across a patch, metres a year, against the change needed to explain the fall.",
+ "note": "Checks of docs/data/lake-floods.json against radar and ice speed. 'lows': the deepest closed low in water-pressure height within 2 km of a patch on the radar flight that crosses it, and the share of all such stretches of the same survey with one at least as deep. 'routes': share of simulated beds whose water route passes within 2.5 km of a patch, and the same share averaged over other lower ground at the same distance. 'stretch': change in how fast the two sides of a patch move apart, along plus across the flow, metres a year, against the change needed to explain the fall.",
  "lows": {
   "south-pole": {
    "patch": "upper",
@@ -761,10 +761,20 @@
     2020.95,
     2021.7
    ],
-   "pairs": 16,
-   "pairsBefore": 93,
-   "change": -10.0,
-   "error": 6.2,
+   "along": {
+    "pairs": 16,
+    "pairsBefore": 93,
+    "change": -10.0,
+    "error": 6.2
+   },
+   "across": {
+    "pairs": 17,
+    "pairsBefore": 85,
+    "change": 20.6,
+    "error": 6.7
+   },
+   "change": 10.6,
+   "error": 9.1,
    "needed": 12.6
   },
   {
@@ -773,10 +783,20 @@
     2020.95,
     2023.0
    ],
-   "pairs": 181,
-   "pairsBefore": 93,
-   "change": 0.3,
-   "error": 2.9,
+   "along": {
+    "pairs": 181,
+    "pairsBefore": 93,
+    "change": 0.3,
+    "error": 2.9
+   },
+   "across": {
+    "pairs": 177,
+    "pairsBefore": 85,
+    "change": 2.1,
+    "error": 4.2
+   },
+   "change": 2.4,
+   "error": 5.1,
    "needed": 7.4
   },
   {
@@ -785,10 +805,20 @@
     2018.3,
     2019.7
    ],
-   "pairs": 83,
-   "pairsBefore": 425,
-   "change": 0.0,
-   "error": 0.9,
+   "along": {
+    "pairs": 83,
+    "pairsBefore": 425,
+    "change": 0.0,
+    "error": 0.9
+   },
+   "across": {
+    "pairs": 94,
+    "pairsBefore": 459,
+    "change": 0.1,
+    "error": 1.5
+   },
+   "change": 0.1,
+   "error": 1.7,
    "needed": 6.4
   }
  ]
