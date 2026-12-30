@@ -1,6 +1,6 @@
 """Digit tests on purchase order totals (Nigrini, Forensic Analytics, 2011): first-two digits against
 Benford's expected frequencies, and the share of totals ending in round hundreds. The tests show where
-amounts are set by people or rules. They do not show fraud: capped, catalogue and recurring amounts
+amounts are set by people or rules. They do not show that anything is wrong: capped, catalogue and recurring amounts
 fail Benford with nothing wrong (Journal of Accountancy 2022; Cerqueti and Lupi 2021)."""
 import math
 from collections import Counter, defaultdict

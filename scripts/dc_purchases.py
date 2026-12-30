@@ -1,4 +1,4 @@
-"""Measure purchase-order patterns; never infer fraud from amounts alone.
+"""Measure purchase-order patterns; never draw conclusions from amounts alone.
 Input: PASS rows within $7,500–$12,500 plus an independent unbounded ID query.
 Deduplicate repeated commodity rows, collapse PO revisions, compare same-day
 orders, and verify the two displayed groups against the independent query.

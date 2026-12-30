@@ -34,7 +34,7 @@ jobs:
           from pathlib import Path
           sys.path.insert(0, 'scripts')
           import dc_spending_followup_page as page
-          files = [Path('docs/dc-school-laptops.html'), Path('docs/dc-fraud-methods.html')]
+          files = [Path('docs/dc-school-laptops.html'), Path('docs/dc-record-checks.html')]
           before = [hashlib.sha256(p.read_bytes()).hexdigest() for p in files]
           with contextlib.redirect_stdout(io.StringIO()):
               page.main()
@@ -48,7 +48,7 @@ jobs:
               for offset in range(0,len(text),10000):
                   print('GENERATED_CHUNK '+json.dumps(dict(path=filename,offset=offset,text=text[offset:offset+10000])))
           PY
-          git diff --exit-code -- docs/data/dc-school-reconciliation.json docs/dc-school-laptops.html docs/dc-fraud-methods.html docs/dc-detectors.html docs/index.html docs/navigation.js
+          git diff --exit-code -- docs/data/dc-school-reconciliation.json docs/dc-school-laptops.html docs/dc-record-checks.html docs/dc-detectors.html docs/index.html docs/navigation.js
       - name: Run offline failure-path regressions
         run: python3 scripts/test_review_regressions.py -v
       - name: Run all standard-library test scripts

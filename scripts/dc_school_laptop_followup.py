@@ -20,7 +20,7 @@ for stem in ['f8193acc53fc0fed','a2581caf587f5b00','afc648c290b5e384']:
  doc=next(r for r in json.loads((D/'documents.json').read_text())['documents'] if Path(r.get('file','')).stem==stem);sources.append(doc)
 out={
  'updated_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
- 'case_status':'New check of later purchases; unresolved competition lead, not a new official finding or fraud determination.',
+ 'case_status':'New check of later purchases; unresolved competition lead, not a new official finding.',
  'selection_reason':'Earlier Inspector General findings named 2022 laptop contracts missing Council approval as of June 2024. We tested later contracts for recurrence and reconciled quantities, prices, competition and payment records.',
  'prior_investigation':'The 2022 contract-approval problem was previously investigated by the DC Office of the Inspector General. It does not establish that this separate 2025 contract had the same problem.',
  'vendor':{'name':'MVS, Inc.','role':'Technology supplier selling laptops, warranties and configuration services to DC Public Schools. MVS is the vendor name in the source contracts; no unsupported expansion of its name is supplied.'},

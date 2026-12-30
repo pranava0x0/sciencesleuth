@@ -1,0 +1,829 @@
+{
+ "about": "Figures behind docs/dc-film-office.html, re-read from the city's public tables. Companies are named as the city lists them; no people are named. Counts and comparisons are this site's own calculations.",
+ "read": "2026-12-30",
+ "sources": {
+  "orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "payments": "https://contracts.ocp.dc.gov/payments/search",
+  "contracts": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/37"
+ },
+ "program_columns": [
+  "order",
+  "date",
+  "vendor",
+  "service",
+  "amount",
+  "paid",
+  "last_paid",
+  "contract_field",
+  "request"
+ ],
+ "program": [
+  [
+   "PO683609",
+   "2023-02-17",
+   "The Coles Group, LLC",
+   "Equipment and party rental",
+   96800,
+   96800,
+   "2023-10-10",
+   "C14271-V7",
+   "RK239782"
+  ],
+  [
+   "PO683647",
+   "2023-02-17",
+   "Capitol Percussion LLC",
+   "Branding and marketing",
+   79950,
+   79950,
+   "2023-10-17",
+   "N/A",
+   "RK239785"
+  ],
+  [
+   "PO683837",
+   "2023-02-23",
+   "Capitol Percussion LLC",
+   "Production",
+   97000,
+   97000,
+   "2023-10-17",
+   "N/A",
+   "RK239787"
+  ],
+  [
+   "PO683838",
+   "2023-02-24",
+   "The Coles Group, LLC",
+   "Party rentals and catering",
+   94750,
+   94750,
+   "2023-10-10",
+   "C17884",
+   "RK239865"
+  ],
+  [
+   "PO683840",
+   "2023-02-24",
+   "Mitchell Services, LLC",
+   "Talent agency",
+   95000,
+   95000,
+   "2023-10-28",
+   "n/a",
+   "RK239784"
+  ],
+  [
+   "PO683842",
+   "2023-02-24",
+   "The Coles Group, LLC",
+   "Public relations and community outreach",
+   97500,
+   97500,
+   "2023-10-10",
+   "n/a",
+   "RK239864"
+  ],
+  [
+   "PO683843",
+   "2023-02-24",
+   "Capitol Services Management, Inc.",
+   "Concert production",
+   96500,
+   96500,
+   "2023-10-10",
+   "n/a",
+   "RK239866"
+  ],
+  [
+   "PO683964",
+   "2023-02-25",
+   "Capitol Percussion LLC",
+   "Event management",
+   92500,
+   92500,
+   "2023-10-17",
+   "N/A",
+   "RK239786"
+  ]
+ ],
+ "office": {
+  "orders": 351,
+  "vendors": 131,
+  "total": 19221541.11,
+  "band": [
+   85000,
+   100000
+  ],
+  "in_band": 38,
+  "from": 50000,
+  "step": 5000,
+  "bins": [
+   12,
+   7,
+   7,
+   8,
+   6,
+   8,
+   6,
+   0,
+   22,
+   13,
+   0,
+   1,
+   0,
+   0,
+   4,
+   0,
+   2,
+   1,
+   1,
+   4
+  ],
+  "period": "fiscal 2022 to 30 December 2026",
+  "bins_note": "Each bin leaves out its lower edge and includes its upper edge, so orders for exactly $85,000 are in the bin below. in_band counts them."
+ },
+ "six_columns": [
+  "vendor",
+  "orders",
+  "total",
+  "orders_85k_100k",
+  "no_contract_cited",
+  "largest"
+ ],
+ "six": [
+  [
+   "Capitol Services Management",
+   26,
+   1889380,
+   7,
+   21,
+   96500
+  ],
+  [
+   "Capital Business Solutions",
+   20,
+   1492231.04,
+   7,
+   20,
+   94400
+  ],
+  [
+   "The Coles Group",
+   11,
+   950632,
+   9,
+   7,
+   97500
+  ],
+  [
+   "Capitol Percussion",
+   13,
+   929265,
+   6,
+   13,
+   98800
+  ],
+  [
+   "Forte Management Services",
+   8,
+   647520,
+   5,
+   5,
+   98800
+  ],
+  [
+   "Mitchell Services",
+   1,
+   95000,
+   1,
+   1,
+   95000
+  ]
+ ],
+ "agencies": [
+  [
+   "Film and TV office",
+   351,
+   38
+  ],
+  [
+   "Neighborhood Safety and Engagement",
+   332,
+   27
+  ],
+  [
+   "Board of Elections",
+   399,
+   25
+  ],
+  [
+   "Inspector General",
+   297,
+   16
+  ],
+  [
+   "Contracting and Procurement",
+   371,
+   16
+  ],
+  [
+   "Victim Services and Justice Grants",
+   325,
+   11
+  ],
+  [
+   "Lottery and Gaming",
+   399,
+   13
+  ],
+  [
+   "Licensing and Consumer Protection",
+   346,
+   8
+  ],
+  [
+   "For-Hire Vehicles",
+   320,
+   7
+  ],
+  [
+   "Small and Local Business Development",
+   358,
+   7
+  ],
+  [
+   "Human Rights",
+   298,
+   2
+  ]
+ ],
+ "agencies_rule": "The ten agencies whose number of orders above $0 was nearest the film office's in the same period.",
+ "same_price_columns": [
+  "job",
+  "amount",
+  "orders"
+ ],
+ "same_price": [
+  [
+   "Go-Go People’s Plan event management",
+   98800,
+   [
+    [
+     "PO639358",
+     "2021-02-05",
+     "Capitol Percussion"
+    ],
+    [
+     "PO655966",
+     "2021-12-03",
+     "Capitol Percussion"
+    ],
+    [
+     "PO676106",
+     "2022-11-03",
+     "Capitol Percussion"
+    ],
+    [
+     "PO703680",
+     "2024-02-01",
+     "Forte Management Services"
+    ]
+   ]
+  ],
+  [
+   "Event production services",
+   97000,
+   [
+    [
+     "PO643347",
+     "2021-05-21",
+     "Capitol Percussion"
+    ],
+    [
+     "PO656618",
+     "2021-12-13",
+     "Capitol Percussion"
+    ],
+    [
+     "PO676105",
+     "2022-11-03",
+     "Capitol Percussion"
+    ],
+    [
+     "PO703697",
+     "2024-02-02",
+     "Forte Management Services"
+    ]
+   ]
+  ],
+  [
+   "Branding and marketing services",
+   51920,
+   [
+    [
+     "PO658986",
+     "2022-01-27",
+     "Capitol Percussion"
+    ],
+    [
+     "PO676087",
+     "2022-11-02",
+     "Capitol Percussion"
+    ],
+    [
+     "PO703369",
+     "2024-01-26",
+     "Forte Management Services"
+    ]
+   ]
+  ],
+  [
+   "Go-Go activations",
+   49800,
+   [
+    [
+     "PO665765",
+     "2022-06-14",
+     "Capitol Percussion"
+    ],
+    [
+     "PO676084",
+     "2022-11-02",
+     "Capitol Percussion"
+    ],
+    [
+     "PO703688",
+     "2024-02-01",
+     "Forte Management Services"
+    ]
+   ]
+  ]
+ ],
+ "pairs_columns": [
+  "order",
+  "date",
+  "vendor",
+  "amount",
+  "contract_field"
+ ],
+ "pairs": [
+  [
+   "PO723465",
+   "2025-03-13",
+   "Capitol Services Management",
+   95000,
+   "n/a"
+  ],
+  [
+   "PO727741",
+   "2025-07-18",
+   "Forte Management Services",
+   95000,
+   "CW127751"
+  ],
+  [
+   "PO730964",
+   "2025-10-02",
+   "Forte Management Services",
+   95000,
+   "CW127751"
+  ],
+  [
+   "PO731217",
+   "2025-10-06",
+   "Capitol Services Management",
+   95000,
+   "N/A"
+  ],
+  [
+   "PO747017",
+   "2026-10-14",
+   "Forte Management Services",
+   95000,
+   "CW127751"
+  ],
+  [
+   "PO746914-V2",
+   "2026-12-19",
+   "Capitol Services Management",
+   95000,
+   "N/A"
+  ]
+ ],
+ "shared_owner": {
+  "companies": [
+   "Capitol Percussion",
+   "Forte Management Services"
+  ],
+  "files": [
+   "L00004852903",
+   "L00006854940"
+  ],
+  "register": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/MapServer/2",
+  "note": "The owner table gives the same owner name for both company files. It appears on no other company in the table. Capitol Percussion's last report was filed 2023-03-31, according to the company register, so its ownership entry may be out of date.",
+  "companies_register": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/MapServer/0"
+ },
+ "six_orders_columns": [
+  "date",
+  "amount",
+  "vendor"
+ ],
+ "six_orders": [
+  [
+   "2021-11-17",
+   90250,
+   "The Coles Group"
+  ],
+  [
+   "2021-11-18",
+   50000,
+   "The Coles Group"
+  ],
+  [
+   "2021-11-23",
+   95000,
+   "The Coles Group"
+  ],
+  [
+   "2021-11-24",
+   80000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2021-11-24",
+   85000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2021-11-24",
+   95000,
+   "The Coles Group"
+  ],
+  [
+   "2021-11-30",
+   94400,
+   "Capital Business Solutions"
+  ],
+  [
+   "2021-12-01",
+   61000,
+   "Capitol Services Management"
+  ],
+  [
+   "2021-12-01",
+   70000,
+   "Capitol Services Management"
+  ],
+  [
+   "2021-12-03",
+   98800,
+   "Capitol Percussion"
+  ],
+  [
+   "2021-12-07",
+   95000,
+   "Capitol Services Management"
+  ],
+  [
+   "2021-12-09",
+   59000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2021-12-13",
+   97000,
+   "Capitol Percussion"
+  ],
+  [
+   "2021-12-16",
+   60000,
+   "Capitol Percussion"
+  ],
+  [
+   "2021-12-23",
+   54280,
+   "Capital Business Solutions"
+  ],
+  [
+   "2022-01-27",
+   51920,
+   "Capitol Percussion"
+  ],
+  [
+   "2022-06-14",
+   49800,
+   "Capitol Percussion"
+  ],
+  [
+   "2022-06-22",
+   84960,
+   "Capitol Services Management"
+  ],
+  [
+   "2022-06-29",
+   41000,
+   "Capitol Services Management"
+  ],
+  [
+   "2022-08-16",
+   59000,
+   "Capitol Services Management"
+  ],
+  [
+   "2022-11-02",
+   49800,
+   "Capitol Percussion"
+  ],
+  [
+   "2022-11-02",
+   51920,
+   "Capitol Percussion"
+  ],
+  [
+   "2022-11-02",
+   59000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2022-11-03",
+   61000,
+   "Capitol Services Management"
+  ],
+  [
+   "2022-11-03",
+   85000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2022-11-03",
+   97000,
+   "Capitol Percussion"
+  ],
+  [
+   "2022-11-03",
+   98800,
+   "Capitol Percussion"
+  ],
+  [
+   "2022-11-04",
+   70000,
+   "Capitol Services Management"
+  ],
+  [
+   "2022-11-04",
+   78543,
+   "Capital Business Solutions"
+  ],
+  [
+   "2022-11-04",
+   91332,
+   "The Coles Group"
+  ],
+  [
+   "2022-11-04",
+   95000,
+   "The Coles Group"
+  ],
+  [
+   "2022-11-08",
+   94400,
+   "Capital Business Solutions"
+  ],
+  [
+   "2022-11-09",
+   80000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2022-12-29",
+   50000,
+   "The Coles Group"
+  ],
+  [
+   "2022-12-30",
+   95000,
+   "The Coles Group"
+  ],
+  [
+   "2023-01-25",
+   41000,
+   "Capitol Services Management"
+  ],
+  [
+   "2023-01-25",
+   84960,
+   "Capitol Services Management"
+  ],
+  [
+   "2023-01-25",
+   95000,
+   "Capitol Services Management"
+  ],
+  [
+   "2023-01-31",
+   9975,
+   "Capital Business Solutions"
+  ],
+  [
+   "2023-02-15",
+   60000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2023-02-17",
+   79950,
+   "Capitol Percussion"
+  ],
+  [
+   "2023-02-17",
+   96800,
+   "The Coles Group"
+  ],
+  [
+   "2023-02-22",
+   80000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2023-02-23",
+   97000,
+   "Capitol Percussion"
+  ],
+  [
+   "2023-02-24",
+   94750,
+   "The Coles Group"
+  ],
+  [
+   "2023-02-24",
+   95000,
+   "Mitchell Services"
+  ],
+  [
+   "2023-02-24",
+   96500,
+   "Capitol Services Management"
+  ],
+  [
+   "2023-02-24",
+   97500,
+   "The Coles Group"
+  ],
+  [
+   "2023-02-25",
+   92500,
+   "Capitol Percussion"
+  ],
+  [
+   "2023-12-14",
+   94233,
+   "Capital Business Solutions"
+  ],
+  [
+   "2023-12-29",
+   94400,
+   "Capital Business Solutions"
+  ],
+  [
+   "2024-01-08",
+   85000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2024-01-23",
+   80000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2024-01-26",
+   51920,
+   "Forte Management Services"
+  ],
+  [
+   "2024-02-01",
+   41000,
+   "Capitol Services Management"
+  ],
+  [
+   "2024-02-01",
+   49800,
+   "Forte Management Services"
+  ],
+  [
+   "2024-02-01",
+   61000,
+   "Capitol Services Management"
+  ],
+  [
+   "2024-02-01",
+   70000,
+   "Capitol Services Management"
+  ],
+  [
+   "2024-02-01",
+   95000,
+   "Capitol Services Management"
+  ],
+  [
+   "2024-02-01",
+   98800,
+   "Forte Management Services"
+  ],
+  [
+   "2024-02-02",
+   79000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2024-02-02",
+   80000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2024-02-02",
+   84960,
+   "Capitol Services Management"
+  ],
+  [
+   "2024-02-02",
+   97000,
+   "Forte Management Services"
+  ],
+  [
+   "2024-02-06",
+   60000,
+   "Capital Business Solutions"
+  ],
+  [
+   "2024-09-27",
+   4775,
+   "Capitol Percussion"
+  ],
+  [
+   "2024-12-13",
+   65000,
+   "Forte Management Services"
+  ],
+  [
+   "2025-03-13",
+   95000,
+   "Capitol Services Management"
+  ],
+  [
+   "2025-05-23",
+   61000,
+   "Capitol Services Management"
+  ],
+  [
+   "2025-05-23",
+   70000,
+   "Capitol Services Management"
+  ],
+  [
+   "2025-07-18",
+   95000,
+   "Forte Management Services"
+  ],
+  [
+   "2025-10-01",
+   70000,
+   "Capitol Services Management"
+  ],
+  [
+   "2025-10-02",
+   95000,
+   "Forte Management Services"
+  ],
+  [
+   "2025-10-06",
+   61000,
+   "Capitol Services Management"
+  ],
+  [
+   "2025-10-06",
+   95000,
+   "Capitol Services Management"
+  ],
+  [
+   "2026-10-14",
+   95000,
+   "Forte Management Services"
+  ],
+  [
+   "2026-12-19",
+   61000,
+   "Capitol Services Management"
+  ],
+  [
+   "2026-12-19",
+   70000,
+   "Capitol Services Management"
+  ],
+  [
+   "2026-12-19",
+   95000,
+   "Capitol Services Management"
+  ]
+ ]
+}

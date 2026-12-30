@@ -23,7 +23,7 @@
 - [x] Analyze actual SBA loan rows beyond the cited prosecution.
 - [x] Test DC purchase splitting below competition thresholds; verify any personal connections independently.
 
-Implementation choice: use original tabular/image archives and publish computed results with downloadable evidence. A literature-only recap would not answer this request; automated anomaly scores alone cannot establish fraud. Each page leads with measured results and figures, with methods collapsed. Numerical checks must reproduce source rows and distinguish known cases, newly measured patterns, and unresolved explanations.
+Implementation choice: use original tabular/image archives and publish computed results with downloadable evidence. A literature-only recap would not answer this request; automated anomaly scores alone cannot establish a problem. Each page leads with measured results and figures, with methods collapsed. Numerical checks must reproduce source rows and distinguish known cases, newly measured patterns, and unresolved explanations.
 
 ## Navigation and investigation priorities (21 December 2026)
 - [x] Consolidate navigation into one subject menu with submenus; retain access to every investigation.
