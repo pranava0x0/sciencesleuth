@@ -160,7 +160,7 @@ def build():
         plan = link(REPO+'data/research/etching-island-plan-2026-12-26.md','Original test plan')
         notes = link(REPO+'data/research/etching-island-results-2026-12-26.md','Results and replay instructions')
         yield DOCS/(name+'.html'),f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} — Science Sleuth</title>
 <link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="holdouts.css">
 </head><body><a class="skip" href="#main">Skip to investigation</a>

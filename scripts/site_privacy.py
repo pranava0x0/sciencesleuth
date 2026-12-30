@@ -6,7 +6,7 @@
 Owner's rule: do not publish staff contact details, including emails, phone numbers
 or street addresses. Documents are published as copies with those details covered;
 names on public contracts are shown. Files under data/ are not touched here.
-It also redirects dead links listed in link_redirects.py.
+It also redirects dead links listed in link_redirects.py and adds the noindex tag from noindex.py.
 This text gate does not inspect raster images. Standard library only."""
 import hashlib
 import json
@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 from link_redirects import redirect
+from noindex import hide
 
 DOCS = Path(__file__).resolve().parent.parent / 'docs'
 TYPES = ('.html', '.json', '.csv', '.md', '.js', '.txt', '.svg')
@@ -60,7 +61,7 @@ def main(check=False):
         text = f.read_text(errors='ignore')
         new = scrub(text)
         if f.suffix == '.html':
-            new = redirect(new)
+            new = hide(redirect(new))
         if new != text:
             changed.append(str(f.relative_to(DOCS)))
             if not check:
