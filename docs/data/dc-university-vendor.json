@@ -18,7 +18,7 @@
   },
   "prior_official_findings": [
     {
-      "fact": "C. Troxler, a UDC/CAUSES marketing assistant, recommended her company Carbon Black DC LLC without disclosing ownership, then purchased $380.17 of backpack seals on August 23, 2022.",
+      "fact": "A UDC/CAUSES marketing assistant recommended her company Carbon Black DC LLC without disclosing ownership, then purchased $380.17 of backpack seals on August 23, 2022.",
       "source_id": "settlement",
       "pdf_pages": [
         1,
@@ -33,7 +33,7 @@
   ],
   "response_and_limits": [
     {
-      "fact": "The seals were supplied. Other vendors could not meet the small, urgent request; Troxler reported no prior ethics training and cooperated.",
+      "fact": "The seals were supplied. Other vendors could not meet the small, urgent request; the employee reported no prior ethics training and cooperated.",
       "source_id": "settlement",
       "pdf_pages": [
         1,
@@ -85,7 +85,7 @@
   "sources": [
     {
       "id": "settlement",
-      "title": "23-0012-P C. Troxler Negotiated Disposition",
+      "title": "Case 23-0012-P Negotiated Disposition",
       "catalog_date": "2023-03-03",
       "official_url": "https://www.bega.dc.gov/publication/23-0012-p-c-troxler-negotiated-disposition",
       "url": "https://www.bega.dc.gov/sites/bega/files/publication/attachments/C_Troxler-ND-23-0012-P_fully-executed_Redacted.pdf",
@@ -159,7 +159,7 @@
     }
   ],
   "reproduce": [
-    "python3 scripts/dc_history_troxler_curate.py"
+    "python3 scripts/dc_history_university_vendor_curate.py"
   ],
   "independent_checks": [
     {
