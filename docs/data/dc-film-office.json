@@ -421,7 +421,8 @@
    "L00006854940"
   ],
   "register": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/MapServer/2",
-  "note": "The owner table gives the same owner name for both company files. It appears on no other company in the table. Capitol Percussion's last report was filed 2023-03-31, so its entry may be out of date."
+  "note": "The owner table gives the same owner name for both company files. It appears on no other company in the table. Capitol Percussion's last report was filed 2023-03-31, according to the company register, so its ownership entry may be out of date.",
+  "companies_register": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/MapServer/0"
  },
  "six_orders_columns": [
   "date",

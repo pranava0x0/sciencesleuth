@@ -35,3 +35,4 @@
 .dots .x{position:absolute;bottom:-24px;transform:translateX(-50%);font-size:12px;color:var(--muted)}
 @media(max-width:700px){.limit-bars li{grid-template-columns:1fr 76px;gap:0 10px}.limit-bars span{grid-column:1/-1}.dots{height:240px}.dots i{width:9px;height:9px}}
 .case .connection.records td,.case .connection.records td:first-child,.case .connection.records th{white-space:nowrap;overflow-wrap:normal;word-break:normal;padding-right:18px}
+.columns{padding-top:0}.columns li{padding-top:20px;box-sizing:border-box}.columns i{flex:none;height:calc(var(--v)*(100% - 18px))}

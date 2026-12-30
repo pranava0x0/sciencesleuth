@@ -19,7 +19,7 @@ class SpendingChecks(unittest.TestCase):
         self.assertEqual(page.build(), self.html)
 
     def test_parts_add_up(self):
-        c, f = self.d['contracts'], self.d['favored']
+        c, f = self.d['contracts'], self.d['vendor_signs']
         self.assertEqual(sum(n for _, n in c['outcomes']), c['flagged'])
         self.assertEqual(sum(n for _, n in f['by_number_of_signs']), f['vendors'])
         for limit in self.d['limits']:

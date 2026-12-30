@@ -13,6 +13,7 @@ from urllib.parse import urlencode
 DOCS = Path(__file__).resolve().parent.parent / 'docs'
 e = html.escape
 LAW = 'https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07'
+OIG = 'https://www.oig.dc.gov/sites/default/files/Documents/OIG%20Management%20Implication%20Report%2023-R-002%20--%20Contracts%20in%20Excess%20of%20%241%20Million%20Awarded%20Without%20Council%20Approval.pdf'
 COUNCIL = 'https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51'
 FILM_TITLE = 'Why did eight DC film office orders add up to exactly $750,000?'
 AUTO_TITLE = 'Why were two $1 million DC auto parts contracts each paid $2 million?'
@@ -90,7 +91,7 @@ def film():
     so = d['shared_owner']
     same = ''.join(f'<tr><td>{e(job)}</td><td>{usd(a)}</td><td>' + '<br>'.join(f'{day(x[1])}, {e(x[2])} ({x[0]})' for x in rows) + '</td></tr>' for job, a, rows in d['same_price'])
     all_same = [x[0] for _, _, rows in d['same_price'] for x in rows]
-    where = "POTOTAL>100000 AND (SUPPLIER LIKE 'CAPITOL SERVICES MAN%' OR SUPPLIER LIKE 'CAPITAL BUSINESS SOL%' OR SUPPLIER LIKE '%COLES GROUP%')"
+    where = "POTOTAL>100000 AND AGENCY_ACRONYM<>'OCTFME' AND FISCALYEAR IN ('2022','2023','2024','2025','2026','2027') AND (SUPPLIER LIKE 'CAPITOL SERVICES MAN%' OR SUPPLIER LIKE 'CAPITAL BUSINESS SOL%' OR SUPPLIER LIKE '%COLES GROUP%')"
     larger = e(d['sources']['orders'] + '/query?' + urlencode({'where': where, 'outFields': 'PONUMBER,SUPPLIER,AGENCY_ACRONYM,POTOTAL,ORDEREDDATE,CONTRACTNUMBER', 'returnGeometry': 'false', 'f': 'html'}))
     body = f'''<h3>What were the eight orders?</h3>
 <p>All eight titles say “Cultural Creative Activations”. Four companies got them, and all were paid in full by the end of October 2023. {NUM[none_cited]} of the eight orders do not cite a contract.</p>
@@ -104,19 +105,19 @@ def film():
 <p>More often than similar agencies. {o['in_band']} of its {o['orders']} orders since October 2021, or {100 * o['in_band'] / o['orders']:.1f}%, were for $85,000 to $100,000. At ten agencies with a similar number of orders, the share ran from {rate[-1][1]:.1f}% to {[r for r in rate if not r[0].startswith('Film')][0][1]:.1f}%.</p>
 <figure><ul class="bars">{agency}</ul><figcaption>Share of each agency’s orders between $85,000 and $100,000, from the city’s <a href="{d['sources']['orders']}">purchase orders</a>, {e(o['period'])}. {e(d['agencies_rule'])}</figcaption></figure>
 <h3>Who gets these orders?</h3>
-<p>Six companies got {six_band} of the {o['in_band']} orders in that range. They had {six_orders} orders from the office in all, and none was above $100,000. The office used {o['vendors']} vendors over the same period.</p>
+<p>Six companies got {six_band} of the {o['in_band']} orders in that range. Since October 2021 they have had {six_orders} orders from the office, and none was above $100,000. (Two orders to The Coles Group before then were larger.) The office used {o['vendors']} vendors over the same period.</p>
 <figure>{dots(d['six_orders'], 100000)}<figcaption>Each dot is one order to the six companies. Dashed line: $100,000.</figcaption></figure>
 {table(['Company', 'Orders', 'Total', '$85,000 to $100,000', 'Cite no contract', 'Largest order'], [(e(r[0]), r[1], usd(round(r[2])), r[3], r[4], usd(r[5])) for r in d['six']])}
-<p>Three of these companies also hold <a href="{larger}">orders above $100,000</a> from other DC agencies, so small orders are not all they do.</p>
+<p>Over the same period, three of these companies also had <a href="{larger}">orders above $100,000</a> from other DC agencies, so small orders are not all they do.</p>
 <h3>Why do the same jobs keep the same price?</h3>
-<p>Four jobs that {e(so['companies'][0])} did for the office went to {e(so['companies'][1])} in early 2024 at the same prices. The city’s <a href="{so['register']}">company ownership table</a> gives the same owner for both (company files {so['files'][0]} and {so['files'][1]}). The ordinary reading is that one owner moved the work from one company to the other. We saw no sign that the two competed for the same order. {e(so['companies'][0])}’s entry was last updated in March 2023 and may be out of date.</p>
+<p>Four jobs that {e(so['companies'][0])} did for the office were ordered from {e(so['companies'][1])} in early 2024 at the same prices. The city’s <a href="{so['register']}">company ownership table</a> gives the same owner name for both (company files {so['files'][0]} and {so['files'][1]}). The order records do not say why the work changed companies. The last report we found for {e(so['companies'][0])} in the <a href="{so['companies_register']}">company register</a> was filed in March 2023, so the ownership entry may be out of date.</p>
 <details><summary>The four jobs, order by order</summary><div class="connection records"><table><thead><tr><th>Job</th><th>Price</th><th>Orders</th></tr></thead><tbody>{same}</tbody></table></div><p><a href="{link(d, all_same)}">City records for these orders</a>. Titles vary slightly from year to year.</p></details>
 <p>Two companies also received matching $95,000 orders for “production and event management” in each of three fiscal years. In October 2025 the two orders came four days apart. The city’s records do not say how the work was divided.</p>
 {table(['Date', 'Company', 'Amount', 'Contract field', 'Order'], [(day(r[1]), e(r[2]), usd(r[3]), e(r[4]), r[0]) for r in d['pairs']])}
 <p class="small"><a href="{link(d, [r[0] for r in d['pairs']])}">City records for these six orders</a>. The last one is a revised order, so its date is the revision date.</p>
 <h3>What would answer the question?</h3>
 <p>The requests, the list of companies asked to quote, each quote, and the document that approved the $750,000. We did not find these in public records. We have not asked the office or the companies for comment.</p>
-<p><strong>What this does not show.</strong> Nothing here shows that the office or any company did anything wrong. We searched the web and X and found no earlier report about these orders. In May 2026 <a href="https://wjla.com/features/i-team/donnie-simpson-dc-taxpayers-octfme-show-government-spending-wpgc-bet-cable-office-matthew-frumin-taxpayer-transparency-carol-joynt-qa-cafe-media-funding-budget-oversight-public-access-television-politics-wjla-i-team-district-of-columbia-local-talk-shows">7News reported</a> on a separate question, the cost of talk shows the office produces.</p>
+<p><strong>What this does not show.</strong> Nothing here shows that the office or any company did anything wrong. We searched the web and X and found no earlier report about these orders.</p>
 <p class="data-link"><a href="data/dc-film-office.json">Download the figures</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/dc_two_cases_page.py">Page code</a></p>'''
     return shell(FILM_TITLE, 'DC spending · Film and TV office', lead, body, d['read'])
 
@@ -133,12 +134,12 @@ def auto():
     lead = ('DC’s Public Works department has two auto parts contracts with NAPA’s parent company listed at $1 million each. Each was paid $2 million within a year. '
             'DC contracts above $1 million a year normally go to the Council. We found no filing for either, but the public lists are incomplete.')
     body = f'''<h3>What do the records show?</h3>
-<p>Since January 2024 the department has placed 12 orders of exactly $1,000,000 for NAPA parts, and {usd(round(sum(r[4] for r in rows)))} has been paid. Two contracts, {over[0]} and {over[1]}, each had two of those orders, and all four orders were paid in full.</p>
+<p>Since January 2024 the department has placed 12 orders of exactly $1,000,000 for NAPA parts, and {usd(round(sum(r[4] for r in rows)))} has been paid. Two contracts, {over[0]} and {over[1]}, each had two of those orders, and all four orders were paid in full. That is how the city’s contract field reads; four of the 12 orders cite contracts that are missing from its contract table.</p>
 <figure>{limit_bars([(f'{c} · started {day(listed[c][1])}', paid[c], f'{c}: listed at {usd(listed[c][3])}, paid {usd(paid[c])}') for c in over], 1000000, 2200000)}<figcaption>Paid on each contract. Dashed line: the $1,000,000 listed for it in the city’s <a href="{d['sources']['contracts']}">contract table</a>. Orders are in the <a href="{link(d, [r[0] for r in rows if r[2] in over])}">city’s purchase records</a>.</figcaption></figure>
 <h3>Why does $1 million matter?</h3>
-<p>A DC contract that spends more than $1 million in 12 months <a href="{COUNCIL}">needs Council approval</a>. A contract for exactly $1 million does not. The rule applies to each contract, so several separate $1 million contracts are not a problem by themselves.</p>
+<p>A DC contract that spends more than $1 million in 12 months <a href="{COUNCIL}">needs Council approval</a>. A contract for exactly $1 million does not. The rule applies to each contract, so several separate $1 million contracts are not a problem by themselves. In 2023 DC’s inspector general <a href="{OIG}">reported</a> that contracts above $1 million without Council approval were common across the city government.</p>
 <h3>What could explain it?</h3>
-<ul><li><strong>A change we cannot see.</strong> The ceilings may have been raised, with approval, in papers that are not in the public table.</li><li><strong>Filed another way.</strong> Council filing titles often leave out the contract number. We searched the titles and the Council’s public web pages by contract number and by company name.</li><li><strong>A gap between contracts.</strong> A $6 million contract, CW116016, ended in March 2025. The later ones may have kept parts coming while a new contract was prepared.</li></ul>
+<ul><li><strong>A change we cannot see.</strong> The ceilings may have been raised, with approval, in papers that are not in the public table.</li><li><strong>Filed another way.</strong> Council filing titles often leave out the contract number. We searched the titles and the Council’s public web pages by contract number and by company name.</li><li><strong>A larger contract ending.</strong> A $6 million contract, CW116016, ended in March 2025. The $1 million contracts, the first of which began that January, may have been a way to keep parts coming.</li><li><strong>A shared purchasing agreement.</strong> Most of the <a href="{link(d, [r[0] for r in rows])}">order titles</a> name Sourcewell, which bids out agreements that other governments can use. That can explain how the supplier was chosen. It does not settle whether the Council needed to approve the amounts.</li></ul>
 <p>The fire department’s NAPA contract shows one way this can be handled. In 2024 the Council took up an <a href="https://dccouncil.gov/legislative-requests-for-november-26-2024-legislative-meeting/">emergency approval of payments</a> on it.</p>
 <h3>All 12 orders</h3>
 {table(['Date', 'Order', 'Contract', 'Ordered', 'Paid', 'Last paid'], [(day(r[1]), r[0], r[2], usd(r[3]), usd(r[4]), day(r[5])) for r in rows])}

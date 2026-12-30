@@ -4,11 +4,14 @@
  "sources": {
   "dc_orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
   "small_purchase_law": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07",
+  "contracts": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/37",
+  "payments": "https://contracts.ocp.dc.gov/payments/search",
+  "inspector_general": "https://www.oig.dc.gov/sites/default/files/Documents/OIG%20Management%20Implication%20Report%2023-R-002%20--%20Contracts%20in%20Excess%20of%20%241%20Million%20Awarded%20Without%20Council%20Approval.pdf",
   "council_law": "https://code.dccouncil.gov/us/dc/council/code/sections/1-204.51"
  },
  "orders": {"rows": 98566, "distinct": 88809, "fiscal_years": "2022 to December 2026 (fiscal 2027 is partial)"},
  "limits": [
-  {"limit": 10000, "from": 7000, "step": 500, "above": "three written quotes",
+  {"limit": 10000, "from": 7000, "step": 500, "above": "some competition may be required",
    "years": {"2022": [283,224,182,258,195,822,102,149,99,118,129,88], "2023": [275,287,160,294,245,884,77,125,81,134,91,95], "2024": [207,226,158,224,201,807,84,117,108,128,108,94], "2025": [176,163,146,186,143,588,59,90,74,101,77,77], "2026": [158,173,119,146,146,559,62,82,73,93,71,83], "2027": [44,63,18,45,32,214,18,26,16,35,17,26]}},
   {"limit": 100000, "from": 70000, "step": 5000, "above": "full bidding or proposals",
    "years": {"2022": [289,232,202,196,208,385,104,119,145,154,155,101], "2023": [295,198,190,188,167,399,94,124,120,131,119,94], "2024": [260,180,150,164,134,361,62,83,73,100,79,67], "2025": [219,171,117,159,102,313,79,91,81,111,61,80], "2026": [146,146,139,144,119,279,66,81,69,76,79,73], "2027": [86,68,66,65,35,134,26,29,20,43,37,29]}},
@@ -20,15 +23,6 @@
   "rows": [{"limit": 10000, "found": 90, "chance_mean": 82.8, "chance_low": 69, "chance_high": 96}, {"limit": 100000, "found": 24, "chance_mean": 20.3, "chance_low": 17, "chance_high": 25}]},
  "contracts": {"checked": 3264, "flagged": 77, "rule": "Listed at $1 million or less, but more than $1.1 million paid within 12 months.",
   "outcomes": [["Two years of orders probably paid in one 12-month window", 45], ["A Council filing names the contract", 3], ["A Council filing names the vendor, not the contract", 14], ["No Council filing found", 15]]},
- "favored": {"vendors": 1463, "by_number_of_signs": [["None", 812], ["One", 550], ["Two", 85], ["Three or more", 16]],
-  "signs": [["Keeps winning contracts", 278], ["Most order value cites no contract", 267], ["Most contract value awarded without open competition", 99], ["Dominates a type of purchase", 90], ["Large share of one agency, repeatedly", 24], ["Many orders just under $100,000", 13]]},
- "checks": [
-  ["Repeat DC orders just under $100,000", "31,442 orders", "24", "About 20 expected by chance"],
-  ["Repeat DC orders just under $10,000", "31,442 orders", "90", "About 83 expected by chance"],
-  ["DC contracts paid past $1 million", "3,264 contracts", "77", "45 probably timing, 3 with a matching filing, 29 unexplained"],
-  ["The same DC invoice paid twice", "258,173 payments", "116", "The largest were read; most had an ordinary reason and a few remain open"],
-  ["The same odd amount paid by DC and Montgomery County", "369 shared vendors", "1", "Different invoice numbers, so probably the same price"],
-  ["Nonprofits whose tax returns show less than half of what Maryland paid", "1,179 nonprofits", "54", "37 explained, 17 open"],
-  ["DC shop grants paid above the order total", "2,401 orders", "49", "47 were replacement payments, 2 open"]
- ]
+ "vendor_signs": {"vendors": 1463, "by_number_of_signs": [["None", 812], ["One", 550], ["Two", 85], ["Three or more", 16]],
+  "signs": [["Keeps winning contracts", 278], ["Most order value cites no contract", 267], ["Most contract value awarded without open competition", 99], ["Dominates a type of purchase", 90], ["Large share of one agency, repeatedly", 24], ["Many orders just under $100,000", 13]]}
 }
