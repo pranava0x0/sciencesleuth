@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from datetime import date
+from decimal import Decimal, InvalidOperation
 from itertools import combinations
 import json
 import math
@@ -99,6 +100,37 @@ def claim_scope(question, evidence):
                    differences=differences, missing=missing)
 
 
+def printed_numbers(left, right):
+    """Compare the same quantities, using trailing digits to represent rounding precision."""
+    if not left or left.keys() != right.keys():
+        raise ValueError("printed-number comparisons need matching, nonempty fields")
+    differences = {}
+    missing = []
+    for field, left_text in left.items():
+        right_text = right[field]
+        values = []
+        for reported in (left_text, right_text):
+            if reported is None:
+                continue
+            try:
+                value = Decimal(reported) if isinstance(reported, str) else Decimal("NaN")
+            except InvalidOperation as error:
+                raise ValueError("use decimal strings for printed values") from error
+            if not value.is_finite():
+                raise ValueError("use finite decimal strings for printed values")
+            values.append(value)
+        if len(values) < 2:
+            missing.append(field)
+            continue
+        a, b = values
+        rounding_radius = sum(Decimal("0.5").scaleb(value.as_tuple().exponent) for value in values)
+        if abs(a - b) >= rounding_radius:
+            differences[field] = {"left": left_text, "right": right_text}
+    status = "flag" if differences else "unresolved" if missing else "pass"
+    return outcome(status, f"{len(differences)} fields conflict at printed precision, {len(missing)} unavailable.",
+                   left=left, right=right, differences=differences, missing=missing)
+
+
 def null_tail(observed, comparison, max_fraction):
     """Count equally strong comparisons. These may share data with the observed statistic."""
     if not math.isfinite(observed) or not 0 <= max_fraction <= 1:
@@ -172,6 +204,7 @@ CHECKS = {
     "unit_overlap": unit_overlap,
     "evidence_timing": evidence_timing,
     "claim_scope": claim_scope,
+    "printed_numbers": printed_numbers,
     "null_tail": null_tail,
     "contrast_support": contrast_support,
     "retention_gap": retention_gap,
