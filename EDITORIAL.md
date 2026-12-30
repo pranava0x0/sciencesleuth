@@ -6,7 +6,7 @@ Apply user feedback to every investigation, including existing pages.
 - Give each investigation a recognizable category title in normal sentence case, not small uppercase labels. Do not stack category, slogan, eyebrow, subheading and caption above the result.
 - State whether a case was already investigated, whether this is our new check, or whether a scientific result remains unconfirmed. Never present an old audit finding as a new discovery.
 - Explain acronyms on first use; prefer the ordinary name when an abbreviation saves little. Explain vendor names and technical terms that the reader needs.
-- Distinguish a documented finding, an unresolved lead and a failed experiment. Suspicious amounts alone establish neither improper splitting nor fraud.
+- Distinguish a documented finding, an unresolved lead and a failed experiment. Unusual amounts alone do not establish that anything was wrong. For our own results in local spending, use plain words such as “unusual” or “worth investigating”, not legal terms. Give the ordinary explanation equal weight and link the record.
 - Show the actual document, data or useful chart early. Captions identify the image or its necessary limitation; they do not repeat the surrounding text.
 - Put methods, record counts, coverage gaps and long source lists behind clearly named disclosures. Keep the evidence available.
 - Explain why the specific document or target was selected.

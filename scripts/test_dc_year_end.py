@@ -48,7 +48,7 @@ class YearEnd(unittest.TestCase):
  def test_page_follows_writing_rules(self):
   h=self.html;self.assertIn('<strong>New check.</strong>',h);self.assertIn('<strong>What this does not show.</strong>',h);self.assertIn(self.d['title'],h);self.assertTrue(self.d['title'].endswith('?'))
   self.assertLess(h.index('<figure>'),h.index('<strong>New check.</strong>'))
-  self.assertNotRegex(h.lower(),r'fraud(ulent)? (was|is|found)|wasted');self.assertIn('Timing alone shows no waste or fraud',h);self.assertNotRegex(h,r'[\w.]+@[\w.]+\.\w+')
+  self.assertNotRegex(h.lower(),r'fraud(ulent)? (was|is|found)|wasted');self.assertIn('Timing alone does not show that anything is wrong',h);self.assertNotRegex(h,r'[\w.]+@[\w.]+\.\w+')
   outside=re.sub(r'<details>.*?</details>','',h,flags=re.S)
   for t in re.findall(r'<table>.*?</table>',outside,flags=re.S):self.assertLessEqual(t.count('<th>'),4)
   self.assertGreaterEqual(h.count('<details>'),5)
