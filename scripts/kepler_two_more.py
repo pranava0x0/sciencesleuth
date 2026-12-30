@@ -862,7 +862,6 @@ def page(d):
             if t['verdict']['status'] == 'cannot_tell':
                 parts.append(f"{n}: " + '; '.join(t['verdict']['unclear']) + '.')
         return ' '.join(parts)
-    desc = f"Kepler light curves and pixel images for K02770.01 and K03508.01: does the dimming come from the target star?"
     cannot = [n for n, t in T.items() if t['verdict']['status'] == 'cannot_tell']
     unclear_para = (f"<p>{e(conflict_text())} These reasons keep the page from calling the dimming on-target" + (', although our own fit shows no significant offset.' if all(T[n]['pixels'].get('offset_sigma', 9) < 3 for n in cannot) else '.') + '</p>') if cannot else ''
     lc_a, lc_b = a['lightcurve'], b['lightcurve']
@@ -899,8 +898,8 @@ def page(d):
 <p>Limits: all errors are statistical and conditional on the baseline and pixel-response models. The phase scan is coarse. A close companion star is not excluded. For K02770.01, ExoFOP lists two high-resolution imaging observations: Robo-AO (LP600 band), with a listed contrast of 3.0 magnitudes at 3.0 arcseconds, and Lick IRCal (H band), 5.4 magnitudes at 1 arcsecond (<a href="https://exofop.ipac.caltech.edu/tess/target.php?id=KIC%2010917043">ExoFOP, KIC 10917043</a>). Those limits leave room for a fainter or closer companion. NASA’s catalog is itself a model, and the depths are not directly comparable to ours.</p>
 <ul><li><a href="data/kepler-two-more.json">All computed results</a> · <a href="https://github.com/pranava0x0/sciencesleuth/blob/main/scripts/kepler_two_more.py">Reproduction script</a></li><li>NASA’s validation summaries: <a href="https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/{e(a['archive']['koi_datalink_dvs'] if 'koi_datalink_dvs' in a['archive'] else '')}">{names[0]}</a>, <a href="https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/{e(b['archive']['koi_datalink_dvs'] if 'koi_datalink_dvs' in b['archive'] else '')}">{names[1]}</a></li></ul></details>
 <p><a href="./">← All investigations</a></p>'''
-    head = (f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
-            f'<title>{e(d["title"])} — Science Sleuth</title>\n<meta name="description" content="{e(desc)}">\n'
+    head = (f'<!doctype html>\n<html lang="en">\n<head><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">\n<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
+            f'<title>{e(d["title"])} — Science Sleuth</title>\n'
             f'<link rel="stylesheet" href="style.css?v=4">\n<style>\n{STYLE}\n</style>\n<link rel="stylesheet" href="navigation.css?v=1"></head>\n<body>\n'
             f'<a class="skip" href="#case">Skip to investigation</a>\n{HEAD_MENU}\n<main id="case" class="case">\n')
     foot = f'\n</main>\n<footer><a href="./">Science Sleuth</a><span>Data checked {checked}</span></footer>\n<script src="navigation.js?v=1"></script></body></html>\n'
