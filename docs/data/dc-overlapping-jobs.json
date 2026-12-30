@@ -2,7 +2,7 @@
   "reviewed_at": "2026-12-19",
   "category": "DC spending \u00b7 Ethics enforcement",
   "title": "A $165,000 ethics fine went to court",
-  "finding": "BEGA\u2019s January 21, 2026 oversight response lists an open OAG collection action for the fine imposed on David DeBoer in February 2024.",
+  "finding": "BEGA\u2019s January 21, 2026 oversight response lists an open OAG collection action for the fine imposed on a city employee in February 2024.",
   "court_case": "2025-CAB-007876",
   "court_status_as_reported": "Open",
   "status_source_date": "2026-01-21",
@@ -224,19 +224,19 @@
       "url": "https://dccouncil.gov/wp-content/uploads/2026/02/Binder1.pdf",
       "sha256": "f08fb9f1d19c3a7eefcf0fb456197b9d6ac2c4579d5dbaff617f9f6043c73585",
       "id": "bega-2026-oversight",
-      "local_file": "data/raw/new/history/deboer/bega-2026-oversight.pdf"
+      "local_file": "data/raw/new/history/overlapping-jobs/bega-2026-oversight.pdf"
     },
     {
       "url": "https://dccouncil.gov/wp-content/uploads/2023/02/CJCC-Responses-to-Performance-Oversight-Pre-Hearing-Questions-FY22-FY23-to-date.pdf",
       "sha256": "95e119d4c151cdd8119fead32648d5f04c1f853ff3a1897d7ed583b3a49e4753",
       "id": "cjcc-2023-oversight",
-      "local_file": "data/raw/new/history/deboer/cjcc-2023-oversight.pdf"
+      "local_file": "data/raw/new/history/overlapping-jobs/cjcc-2023-oversight.pdf"
     },
     {
       "url": "https://dccouncil.gov/wp-content/uploads/2025/02/CJCC-Responses-to-FY24-25-Oversight-Pre-Hearing-Questions-with-Attachments.pdf",
       "sha256": "27557c43758233609ce0d9d084b20d7370598bfb12dab554c4af01183d36935e",
       "id": "cjcc-2025-oversight",
-      "local_file": "data/raw/new/history/deboer/cjcc-2025-oversight.pdf"
+      "local_file": "data/raw/new/history/overlapping-jobs/cjcc-2025-oversight.pdf"
     },
     {
       "id": "final-decision",
@@ -246,7 +246,7 @@
     }
   ],
   "reproduce": [
-    "scripts/dc_deboer_sources.py",
-    "scripts/dc_deboer_curate.py"
+    "scripts/dc_overlapping_jobs_sources.py",
+    "scripts/dc_overlapping_jobs_curate.py"
   ]
 }

@@ -5,7 +5,7 @@
   "decision": {
     "case": "23-0091-P",
     "approved_date": "2024-01-11",
-    "respondent": "C. Garris",
+    "respondent": "Parks employee (name in the source)",
     "company": "Innovative Recordings",
     "fine_usd": "15000.00",
     "finding": "BEGA\u2019s negotiated disposition says the DPR recreation specialist wrote scopes of work, bid through his company, and approved the company\u2019s work before payment. Other personnel also reviewed invoices.",
@@ -185,5 +185,5 @@
       "coverage_file": "docs/data/dc-history-coverage.json"
     }
   ],
-  "reproduce": "python3 scripts/dc_garris_curate.py"
+  "reproduce": "python3 scripts/dc_employee_vendor_curate.py"
 }

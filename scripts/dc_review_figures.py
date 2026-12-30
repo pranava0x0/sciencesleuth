@@ -36,11 +36,11 @@ for g in cases:
  ticks.append(sum(ys)/len(ys));labs.append(g['vendor'].replace(' OFFICE SYSTEMS INC','').replace(' TECHNICAL SOLUTIONS INC',' Technical')+'\n'+g['date']);pos-=.5
 ax.axvline(10000,color='#b07b40',ls='--',lw=1);ax.set_xlim(0,11000);ax.set_xticks([0,5000,10000],['$0','$5,000','$10,000']);ax.set_yticks(ticks,labs);ax.spines[['top','right','left']].set_visible(False)
 fig.tight_layout();fig.savefig(OUT/'assets/dc-new-order-groups-mobile.png',dpi=170);plt.close(fig)
-# Relationships documented in BEGA's signed Stinson settlement, PDF pages 1–3.
+# Relationships documented in BEGA's signed settlement in case 25-0008-F, PDF pages 1–3.
 fig,ax=plt.subplots(figsize=(6.4,4.8));ax.set_xlim(0,1);ax.set_ylim(0,1);ax.axis('off')
 box=dict(boxstyle='round,pad=.65',fc='#eef2ed',ec='#78917e',lw=1)
 ax.text(.19,.76,'DCPS\nprincipal',ha='center',va='center',fontsize=14,bbox=box)
-ax.text(.80,.76,'M. Stinson\nSuperintendent',ha='center',va='center',fontsize=14,bbox=box)
+ax.text(.80,.76,'Superintendent',ha='center',va='center',fontsize=14,bbox=box)
 ax.text(.49,.20,'Relay\nOutside employer',ha='center',va='center',fontsize=14,bbox=box)
 arrow=dict(arrowstyle='-|>',color='#275441',lw=1.6,mutation_scale=15)
 ax.annotate('',xy=(.31,.77),xytext=(.64,.77),arrowprops=arrow)
@@ -49,4 +49,4 @@ ax.annotate('',xy=(.36,.28),xytext=(.21,.65),arrowprops=arrow)
 ax.text(.13,.43,'$30,000\nschool\ncommitment\nMay 2023',ha='center',va='center',fontsize=12)
 ax.annotate('',xy=(.78,.65),xytext=(.63,.28),arrowprops=arrow)
 ax.text(.81,.43,'$169,464.82\nconsulting fees\n2018–2023',ha='center',va='center',fontsize=12)
-fig.tight_layout();fig.savefig(OUT/'assets/dc-stinson-relay.png',dpi=170);plt.close(fig)
+fig.tight_layout();fig.savefig(OUT/'assets/dc-superintendent-relay.png',dpi=170);plt.close(fig)

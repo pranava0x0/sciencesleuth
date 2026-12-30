@@ -1,8 +1,8 @@
-"""Acquire original contracts and later ethics enforcement status for the DeBoer case."""
+"""Acquire original contracts and later ethics enforcement status for the overlapping-jobs case."""
 from pathlib import Path
 import concurrent.futures,hashlib,json,sys,urllib.parse
 sys.path.insert(0,str(Path(__file__).parent));from fetch_cases import fetch
-P=Path('data/raw/new/history/deboer');P.mkdir(exist_ok=True)
+P=Path('data/raw/new/history/overlapping-jobs');P.mkdir(exist_ok=True)
 S=[('bega-2026-oversight','https://dccouncil.gov/wp-content/uploads/2026/02/Binder1.pdf'),('cjcc-2023-oversight','https://dccouncil.gov/wp-content/uploads/2023/02/CJCC-Responses-to-Performance-Oversight-Pre-Hearing-Questions-FY22-FY23-to-date.pdf'),('cjcc-2025-oversight','https://dccouncil.gov/wp-content/uploads/2025/02/CJCC-Responses-to-FY24-25-Oversight-Pre-Hearing-Questions-with-Attachments.pdf')]
 def get(s):
  name,url=s;p=P/(name+'.pdf')

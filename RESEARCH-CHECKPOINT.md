@@ -128,7 +128,7 @@ for Bayne, teacher cards, FY2025 payments, DHS, CFSA and TCP keep them.
 - Second round: Bayne, housing trust (PDF page 43) and TCP wording corrected
   in their files; DYRS card rows and two Auditor cover dates confirmed; 28 of
   29 key claims in the construction-terms, Eliot-Hine, snow, streetcar and
-  Walker-Tyson files confirmed (the BEGA spreadsheet dates could not be
+  OAH settlement files confirmed (the BEGA spreadsheet dates could not be
   reopened). The $10,000 limit's October 29, 2025 date rests only on LIMS
   hearing attachment 150FE589-4E5E-4EB6-9B52-6764F4F6742B, page 252, which
   downloads rather than opens here. Read on 21 December: the row says "went
