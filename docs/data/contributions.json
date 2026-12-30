@@ -53,6 +53,26 @@
       "title": "What did our checks of local spending find?"
     },
     {
+      "id": "dc-film-office",
+      "page": "dc-film-office.html",
+      "category": "spending",
+      "kind": "unresolved",
+      "known": "The orders, the $100,000 rule and the company register are public.",
+      "work": "We grouped eight orders under one program title, compared the office with ten similar agencies and traced repeated jobs and prices.",
+      "limit": "The orders total exactly $750,000. Quotes and approvals are not public, so the reason is not known, and nothing shows that anyone did anything wrong.",
+      "title": "Why did eight DC film office orders add up to exactly $750,000?"
+    },
+    {
+      "id": "dc-auto-parts",
+      "page": "dc-auto-parts.html",
+      "category": "spending",
+      "kind": "unresolved",
+      "known": "The orders, contract amounts and Council approval rule are public.",
+      "work": "We added up payments by contract and searched public Council lists for a filing on each.",
+      "limit": "Two contracts listed at $1 million were each paid $2 million. Changes to the contracts may not be in the public table.",
+      "title": "Why were two $1 million DC auto parts contracts each paid $2 million?"
+    },
+    {
       "id": "dc-card-charges",
       "page": "dc-card-charges.html",
       "category": "spending",
