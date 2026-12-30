@@ -732,6 +732,16 @@
       "work": "Including that effect cut the average error in estimated light by 24% at four weather stations during the October 2023 eclipse.",
       "limit": "Using only the earlier readings to estimate ordinary daylight reduced the gain to 6%. A fifth station lacked usable readings.",
       "title": "Could weather stations see the dimmer edge of the Sun?"
+    },
+    {
+      "id": "nova-2012-rise",
+      "page": "nova-2012-rise.html",
+      "category": "science",
+      "kind": "measurement",
+      "known": "The nova was discovered on 7 July 2012; published studies place its peak near that date.",
+      "work": "We measured its brightness in 549 STEREO images and tested 600 empty spots the same way.",
+      "limit": "The exact start is unknown, one journal index was not searched, and no astronomer has reviewed it.",
+      "title": "When did the 2012 nova V5592 Sagittarii start to brighten?"
     }
   ]
 }
