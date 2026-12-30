@@ -1,7 +1,7 @@
 {
  "question": "Has anyone reported V5592 Sagittarii brightening before 7 July 2012, or measured it in STEREO images?",
  "new_if_it_holds": "The rise and the peak of this nova, which no ground observer reported.",
- "note": "The nova turned up in a survey of 211 known novae in STEREO images. Prior work on this star was searched after it turned up.",
+ "note": "The nova turned up in a survey of 211 known novae in STEREO images. Prior work on this star was searched after it turned up. That is later than our own rule asks, and it is why the page says only that we found no earlier published detection.",
  "searches": [
   {
    "date": "2026-12-28",
@@ -74,6 +74,18 @@
     "\"V5592 Sgr\" prediscovery"
    ],
    "result": "No earlier detection."
+  },
+  {
+   "date": "2026-12-30",
+   "when": "before publication",
+   "source": "GitHub repository search (names, descriptions, readme files)",
+   "queries": [
+    "V5592 Sgr",
+    "V5592 nova",
+    "nova STEREO heliospheric",
+    "STEREO HI nova photometry"
+   ],
+   "result": "No repository on this star."
   }
  ],
  "not_searched": [
