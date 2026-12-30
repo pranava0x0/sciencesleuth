@@ -1,0 +1,84 @@
+{
+ "question": "Has anyone reported V5592 Sagittarii brightening before 7 July 2012, or measured it in STEREO images?",
+ "new_if_it_holds": "The rise and the peak of this nova, which no ground observer reported.",
+ "note": "The nova turned up in a survey of 211 known novae in STEREO images. Prior work on this star was searched after it turned up.",
+ "searches": [
+  {
+   "date": "2026-12-28",
+   "when": "after the first measurement",
+   "source": "Discovery notices CBET 3166 and 3177, their follow-up page, and VSNET alerts of July 2012",
+   "queries": [
+    "V5592 Sgr"
+   ],
+   "result": "Nothing seen on 28 and 29 June. No image reported from then until 7.200 July (MASTER)."
+  },
+  {
+   "date": "2026-12-28",
+   "when": "after the first measurement",
+   "source": "OpenAlex full text, arXiv, and nova catalogues and theses",
+   "queries": [
+    "V5592 Sgr",
+    "STEREO nova"
+   ],
+   "result": "Nine papers name the star. None gives an earlier detection or STEREO data on it."
+  },
+  {
+   "date": "2026-12-28",
+   "when": "after the first measurement",
+   "source": "AAVSO observation database and SMARTS nova atlas",
+   "queries": [
+    "V5592 Sgr"
+   ],
+   "result": "No observation from before 8 July 2012 in AAVSO."
+  },
+  {
+   "date": "2026-12-30",
+   "when": "before publication",
+   "source": "SkyDex, synced 19:20 UTC (3,852 entries, 1,351 follow-ups)",
+   "queries": [
+    "V5592",
+    "V5592 Sgr",
+    "300 arcsecond circle",
+    "nova STEREO",
+    "heliospheric imager",
+    "HI-1"
+   ],
+   "result": "No match on this star or on novae in STEREO."
+  },
+  {
+   "date": "2026-12-30",
+   "when": "before publication",
+   "source": "X, signed in, Latest tab",
+   "queries": [
+    "\"V5592 Sgr\"",
+    "nova STEREO (\"HI-2\" OR \"heliospheric imager\" OR \"Nova Sgr 2012\")"
+   ],
+   "result": "No results."
+  },
+  {
+   "date": "2026-12-30",
+   "when": "before publication",
+   "source": "The Astronomer's Telegram",
+   "queries": [
+    "all 18,228 titles",
+    "full text of 192 nova and transient telegrams, numbers 4220 to 4700"
+   ],
+   "result": "None mentions this nova."
+  },
+  {
+   "date": "2026-12-30",
+   "when": "before publication",
+   "source": "Web search, all sites, and limited to x.com, astronomerstelegram.org, zenodo.org and github.com",
+   "queries": [
+    "\"V5592 Sgr\" STEREO",
+    "\"V5592 Sgr\" prediscovery"
+   ],
+   "result": "No earlier detection."
+  }
+ ],
+ "not_searched": [
+  "NASA ADS full text (asks visitors to prove they are human)",
+  "SIMBAD reference list (service unavailable)",
+  "Papers behind paywalls that no open index covers"
+ ]
+}
