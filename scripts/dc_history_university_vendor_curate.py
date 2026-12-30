@@ -1,11 +1,10 @@
 """Curate a previously settled ethics case and separately reported collection statuses."""
 import json,hashlib
-from case_titles import neutral
 from dc_history_acquire import ROOT,RAW,write,now
 reports=json.loads((RAW/'bega/documents.json').read_text())['reports']
 def source(sid,path,pages):
  r,d=next((r,d) for r in reports for d in r.get('documents',[]) if d.get('raw_file')==path)
- return {'id':sid,'title':neutral(r['title'],r['family'],r['url']),'catalog_date':r['date'],'official_url':r['url'],'url':d['url'],'raw_file':path,'sha256':hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),'pdf_pages':pages,'anchors':[{'pdf_page':n,'url':d['url']+'#page='+str(n)} for n in pages]}
+ return {'id':sid,'title':r['title'],'catalog_date':r['date'],'official_url':r['url'],'url':d['url'],'raw_file':path,'sha256':hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),'pdf_pages':pages,'anchors':[{'pdf_page':n,'url':d['url']+'#page='+str(n)} for n in pages]}
 out={
  'updated_at':now(),'timezone':'America/New_York','case_number':'23-0012-P',
  'title':'UDC employee purchase from undisclosed own company',
