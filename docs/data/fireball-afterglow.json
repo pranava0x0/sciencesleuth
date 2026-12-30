@@ -1,0 +1,314 @@
+{
+ "summary": {
+  "after": {
+   "pictures": 87,
+   "scored": 87,
+   "fireballs": 67,
+   "passed": [
+    {
+     "time_utc": "2020-08-02T16:36:24",
+     "satellite": "goes16",
+     "seconds_after": "107.3",
+     "event_score": "7.5"
+    },
+    {
+     "time_utc": "2022-01-28T05:04:45",
+     "satellite": "goes16",
+     "seconds_after": "54.6",
+     "event_score": "28.4"
+    },
+    {
+     "time_utc": "2025-06-22T14:37:02",
+     "satellite": "himawari9",
+     "seconds_after": "16.8",
+     "event_score": "29.8"
+    },
+    {
+     "time_utc": "2026-03-17T12:56:42",
+     "satellite": "goes19",
+     "seconds_after": "10.8",
+     "event_score": "67.0"
+    },
+    {
+     "time_utc": "2026-05-30T18:06:23",
+     "satellite": "goes19",
+     "seconds_after": "30.2",
+     "event_score": "11.3"
+    }
+   ],
+   "comparison_pictures": 172,
+   "comparison_passed": 5,
+   "comparison_highest_passing_score": 9.0
+  },
+  "during": {
+   "pictures": 343,
+   "scored": 343,
+   "fireballs": 337,
+   "passed": [
+    {
+     "time_utc": "2025-09-28T08:43:38.790000",
+     "satellite": "goes18",
+     "seconds_after": "3.3",
+     "event_score": "55.9"
+    },
+    {
+     "time_utc": "2022-10-16T20:31:43.350000",
+     "satellite": "goes16",
+     "seconds_after": "-0.2",
+     "event_score": "8.6"
+    },
+    {
+     "time_utc": "2025-04-30T19:34:35.800000",
+     "satellite": "goes19",
+     "seconds_after": "-0.1",
+     "event_score": "188.8"
+    },
+    {
+     "time_utc": "2022-03-30T16:41:15.200000",
+     "satellite": "goes17",
+     "seconds_after": "-0.1",
+     "event_score": "8.9"
+    },
+    {
+     "time_utc": "2020-11-16T08:18:31.200000",
+     "satellite": "goes16",
+     "seconds_after": "16.6",
+     "event_score": "8.3"
+    },
+    {
+     "time_utc": "2022-07-28T13:02:42.900000",
+     "satellite": "goes16",
+     "seconds_after": "6.4",
+     "event_score": "11.1"
+    }
+   ],
+   "comparison_pictures": 686,
+   "comparison_passed": 4,
+   "comparison_highest_passing_score": 26.7
+  }
+ },
+ "cases": {
+  "2022-01-28": {
+   "test": "after",
+   "time_utc": "2022-01-28T05:04:45",
+   "latitude": -4.5,
+   "longitude": -73.9,
+   "satellite": "goes16",
+   "picture": "full disk",
+   "seconds_after": 54.6,
+   "event_score": 28.4,
+   "event_chance": 0.0,
+   "before_score": 4.9,
+   "before_chance": 0.225,
+   "next_score": 5.8,
+   "next_chance": 0.1025,
+   "start_of_picture": "2022-01-28T05:00:20.500000",
+   "pixels": 5,
+   "spectrum": {
+    "8": [
+     0.02,
+     0.06
+    ],
+    "10": [
+     0.11,
+     0.29
+    ],
+    "11": [
+     0.82,
+     1.06
+    ],
+    "12": [
+     3.18,
+     0.81
+    ],
+    "13": [
+     1.74,
+     1.72
+    ],
+    "14": [
+     1.27,
+     1.8
+    ],
+    "15": [
+     0.72,
+     2.01
+    ]
+   },
+   "corner_microradians": [
+    -827,
+    672
+   ]
+  },
+  "2025-06-22": {
+   "test": "after",
+   "time_utc": "2025-06-22T14:37:02",
+   "latitude": -18.8,
+   "longitude": 175.7,
+   "satellite": "himawari9",
+   "picture": "full disk",
+   "seconds_after": 16.8,
+   "event_score": 29.8,
+   "event_chance": 0.0,
+   "before_score": 8.8,
+   "before_chance": 0.0,
+   "next_score": "",
+   "next_chance": "",
+   "start_of_picture": "2025-06-22T14:30:00",
+   "pixels": 6,
+   "spectrum": {
+    "8": [
+     0.06,
+     0.06
+    ],
+    "10": [
+     0.98,
+     0.66
+    ],
+    "11": [
+     -0.38,
+     3.86
+    ],
+    "12": [
+     2.88,
+     2.54
+    ],
+    "13": [
+     -0.06,
+     5.66
+    ],
+    "14": [
+     -0.84,
+     5.73
+    ],
+    "15": [
+     -1.43,
+     5.62
+    ]
+   },
+   "corner_microradians": [
+    -424,
+    464
+   ]
+  },
+  "2026-03-17": {
+   "test": "after",
+   "time_utc": "2026-03-17T12:56:42",
+   "latitude": 41.2,
+   "longitude": -82.0,
+   "satellite": "goes19",
+   "picture": "US sector",
+   "seconds_after": 10.8,
+   "event_score": 67.0,
+   "event_chance": 0.0,
+   "before_score": 5.0,
+   "before_chance": 0.0575,
+   "next_score": 7.3,
+   "next_chance": 0.0,
+   "start_of_picture": "2026-03-17T12:56:18.200000",
+   "pixels": 27,
+   "spectrum": {
+    "8": [
+     0.02,
+     0.0
+    ],
+    "10": [
+     0.05,
+     0.03
+    ],
+    "11": [
+     1.38,
+     0.21
+    ],
+    "12": [
+     1.87,
+     0.06
+    ],
+    "13": [
+     1.59,
+     0.3
+    ],
+    "14": [
+     1.22,
+     0.31
+    ],
+    "15": [
+     0.9,
+     0.33
+    ]
+   },
+   "corner_microradians": [
+    -664,
+    1107
+   ],
+   "nasa_path": {
+    "pixels": 27,
+    "farthest_from_path_pixels": 1.5,
+    "height_km": [
+     40,
+     60
+    ],
+    "ends_in_view_microradians": [
+     [
+      -257,
+      1691
+     ],
+     [
+      148,
+      335
+     ]
+    ]
+   }
+  },
+  "2025-09-28": {
+   "test": "during",
+   "time_utc": "2025-09-28T08:43:38.790000",
+   "latitude": 12.33,
+   "longitude": -129.41,
+   "satellite": "goes18",
+   "picture": "full disk",
+   "seconds_after": 3.3,
+   "event_score": 55.9,
+   "event_chance": 0.0,
+   "before_score": 5.4,
+   "before_chance": 0.17,
+   "next_score": 3.1,
+   "next_chance": 0.66,
+   "start_of_picture": "2025-09-28T08:40:22.200000",
+   "pixels": 3,
+   "spectrum": {
+    "8": [
+     0.03,
+     0.03
+    ],
+    "10": [
+     0.11,
+     0.13
+    ],
+    "11": [
+     0.78,
+     0.88
+    ],
+    "12": [
+     4.43,
+     0.67
+    ],
+    "13": [
+     1.31,
+     1.38
+    ],
+    "14": [
+     0.79,
+     1.44
+    ],
+    "15": [
+     0.23,
+     1.48
+    ]
+   },
+   "corner_microradians": [
+    -932,
+    765
+   ]
+  }
+ }
+}

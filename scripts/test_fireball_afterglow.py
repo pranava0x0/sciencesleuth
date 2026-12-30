@@ -1,0 +1,50 @@
+"""Checks of the fireball afterglow page against its measurements (standard library only)."""
+import csv
+import re
+import unittest
+
+import fireball_afterglow as f
+
+
+class Page(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.summary, cls.cases = f.load()
+        cls.html = f.page(cls.summary, cls.cases)
+
+    def test_saved_files_are_current(self):
+        self.assertTrue(f.main(check=True))
+
+    def test_every_picture_is_listed_once(self):
+        with open(f.EVIDENCE / 'looks.csv', newline='') as file:
+            rows = [(r['test'], r['time_utc'], r['satellite'], r['picture'], r['seconds_after']) for r in csv.DictReader(file)]
+        self.assertEqual(len(rows), len(set(rows)))
+        for test, *_, seconds in rows:
+            if test == 'after':
+                self.assertTrue(3 <= float(seconds) <= 150)
+            else:
+                self.assertTrue(-3.1 <= float(seconds) <= 20.1)
+
+    def test_clear_cases_beat_every_comparison_picture(self):
+        self.assertLess(self.summary['after']['comparison_highest_passing_score'], f.CLEAR)
+        highest = max(s['comparison_highest_passing_score'] for s in self.summary.values())
+        for key, _ in f.CASES:
+            self.assertGreater(float(self.cases[key]['event_score']), highest)
+
+    def test_ohio_streak_follows_the_measured_path(self):
+        path = self.cases['2026-03-17']['nasa_path']
+        self.assertGreater(path['pixels'], 20)
+        self.assertLess(path['farthest_from_path_pixels'], 2)
+
+    def test_ohio_glow_is_not_only_at_9_6(self):
+        light = self.cases['2026-03-17']['spectrum']
+        for band in ('11', '13'):
+            value, scatter = light[band]
+            self.assertGreater(value, 3 * scatter)
+
+    def test_page_has_no_unfilled_values(self):
+        self.assertIsNone(re.search(r'\{[a-z]|None|nan\b', self.html.split('<main')[1]))
+
+
+if __name__ == '__main__':
+    unittest.main()
