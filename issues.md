@@ -117,9 +117,9 @@ New page `dc-vendor-profiles.html` (13 vendors): order titles and purchase categ
 - Four background sources were seen only as search results and are listed on the page as not relied on.
 - Add a vendor by adding an entry to `data/evidence/dc-vendor-profiles/vendors.json` and running `python3 scripts/dc_vendor_profiles.py --fetch --only <key>`; background and document notes are separate hand-gathered files.
 
-## Fraud methods and contract checks, 2026-12-20
+## Audit methods and contract checks, 2026-12-20
 
-Added `docs/dc-fraud-methods.html` (built by `scripts/dc_methods_page.py`) and six detectors: `contract_ceilings`, `contract_series`, `contract_spend`, `order_digits`, `order_duplicates`, `order_outsize`. Inputs are in `data/evidence/dc-contract-list/`; refresh with `dc_contract_list_fetch.py`, `dc_orders_by_contract_fetch.py`, `dc_order_amounts_fetch.py`, then `run_detectors.py`, then `dc_contract_council_fetch.py`, then `run_detectors.py` again.
+Added `docs/dc-record-checks.html` (built by `scripts/dc_methods_page.py`) and six detectors: `contract_ceilings`, `contract_series`, `contract_spend`, `order_digits`, `order_duplicates`, `order_outsize`. Inputs are in `data/evidence/dc-contract-list/`; refresh with `dc_contract_list_fetch.py`, `dc_orders_by_contract_fetch.py`, `dc_order_amounts_fetch.py`, then `run_detectors.py`, then `dc_contract_council_fetch.py`, then `run_detectors.py` again.
 
 Open items:
 - The 14 contract-years with orders over $1 million, a listed amount under it and no Council filing found by number or vendor name have not been checked against contract files. A listed amount may be one period or one agency's ceiling.
