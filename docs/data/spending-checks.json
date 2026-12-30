@@ -3,6 +3,7 @@
  "retrieved": "2026-12-28",
  "sources": {
   "dc_orders": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16",
+  "quote_rule": "https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=27-1800",
   "small_purchase_law": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07",
   "contracts": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/37",
   "payments": "https://contracts.ocp.dc.gov/payments/search",
@@ -11,7 +12,7 @@
  },
  "orders": {"rows": 98566, "distinct": 88809, "fiscal_years": "2022 to December 2026 (fiscal 2027 is partial)"},
  "limits": [
-  {"limit": 10000, "from": 7000, "step": 500, "above": "some competition may be required",
+  {"limit": 10000, "from": 7000, "step": 500, "above": "three written quotes",
    "years": {"2022": [283,224,182,258,195,822,102,149,99,118,129,88], "2023": [275,287,160,294,245,884,77,125,81,134,91,95], "2024": [207,226,158,224,201,807,84,117,108,128,108,94], "2025": [176,163,146,186,143,588,59,90,74,101,77,77], "2026": [158,173,119,146,146,559,62,82,73,93,71,83], "2027": [44,63,18,45,32,214,18,26,16,35,17,26]}},
   {"limit": 100000, "from": 70000, "step": 5000, "above": "full bidding or proposals",
    "years": {"2022": [289,232,202,196,208,385,104,119,145,154,155,101], "2023": [295,198,190,188,167,399,94,124,120,131,119,94], "2024": [260,180,150,164,134,361,62,83,73,100,79,67], "2025": [219,171,117,159,102,313,79,91,81,111,61,80], "2026": [146,146,139,144,119,279,66,81,69,76,79,73], "2027": [86,68,66,65,35,134,26,29,20,43,37,29]}},
