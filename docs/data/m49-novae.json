@@ -455,8 +455,25 @@
   "telegram_titles_searched": 18228,
   "not_done": [
    "The register's own position search, which is behind a bot check",
-   "Published star cluster tables in VizieR, which was offline"
-  ]
+   "Cluster measurements by Rhode and Zepf, and by Geisler and Lee: no VizieR copy found"
+  ],
+  "star_cluster_lists": {
+   "date": "2026-12-31",
+   "radius_arcsec": 3,
+   "matches": 0,
+   "control": "A known M49 cluster was returned by three of the lists",
+   "cover_both_positions": [
+    "J/ApJ/591/850",
+    "J/ApJS/250/17",
+    "J/ApJ/812/34"
+   ],
+   "do_not_cover": [
+    "J/ApJS/180/54",
+    "J/ApJ/586/814",
+    "J/ApJ/690/512"
+   ],
+   "note": "Coverage was judged from where each list's entries fall. The three that cover both positions hold only bright or selected clusters."
+  }
  },
  "decam_inputs": {
   "url": "https://astroarchive.noirlab.edu/api/retrieve/<id>/?hdus=0,47,53",
