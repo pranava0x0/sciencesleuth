@@ -68,4 +68,4 @@ For the known-positive crop check, save the [publisher PNG](https://journals.plo
 python3 -B scripts/study_audit_figures.py figure-6.png
 ```
 
-The paper manifest records manual readings of public materials, and the runner checks the resulting structured records. Coverage ranges from published abstracts and endpoint tables to inspected figure panels and supplements. Individual-level data, raw imaging for the journal notices, and ERSPC bootstrap outputs were unavailable for this review. A rerun of the existing project suite also completed 26 checks across 10 project cases, with 14 passes and 12 flags.
+The paper manifest records manual readings of public materials, and the runner checks the resulting structured records. Coverage ranges from published abstracts and endpoint tables to inspected figure panels and supplements. Individual-level data, raw imaging for the journal notices, and ERSPC bootstrap outputs were unavailable for this review. A rerun of the existing project suite also completed 26 checks across 10 project cases, with 14 passes and 12 flags. One of those flags has since been resolved by a corrected summary.
