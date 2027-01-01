@@ -1,0 +1,29 @@
+{
+  "question": "Has anyone already searched public NOAA depth grids automatically for shipwrecks, and has anyone reported the unidentified Golden Gate feature?",
+  "new_if_it_holds": "Nothing new in method. At most one unidentified seabed feature that a second sonar pass could identify.",
+  "searches": [
+    {
+      "date": "2027-01-01",
+      "when": "after the analysis, before publication",
+      "source": "Web search of papers and arXiv",
+      "queries": [
+        "automated bathymetry wreck detection NOAA multibeam shipwreck detection algorithm false positives"
+      ],
+      "result": "Established field. Character et al. 2021 (Remote Sensing 13, 1759) detect wrecks in NOAA topo-bathymetric data for the US coasts with a trained model, recall 0.946 on 40 test wrecks. Sheppard et al. 2025 (arXiv 2509.21386) publish a QGIS wreck-segmentation tool and compare with Davis et al. 2020. The page credits both and claims no new method."
+    },
+    {
+      "date": "2026-12-30",
+      "when": "during the analysis",
+      "source": "NOAA chart layers (wrecks, obstructions, rocks, pipelines) and NOAA's local wreck map",
+      "queries": [
+        "features near the Golden Gate lead"
+      ],
+      "result": "No charted feature matched the lead."
+    }
+  ],
+  "not_done": [
+    "No search was recorded before the analysis began.",
+    "Signed-in X, GitHub and Zenodo were not searched.",
+    "No search of dive or wreck-hunting forums for the Golden Gate feature."
+  ]
+}
