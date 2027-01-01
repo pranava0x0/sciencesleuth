@@ -1,11 +1,15 @@
 """Checks of the Virginia purchase-limit page against its frozen inputs."""
+import gzip
+import hashlib
 import json
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 EVID = ROOT / 'data/evidence/va-purchase-limits'
@@ -172,6 +176,27 @@ class VaPurchaseLimits(unittest.TestCase):
         before = [p.read_bytes() for p in files]
         subprocess.run([sys.executable, 'scripts/va_purchase_limits.py'], cwd=ROOT, stdout=subprocess.DEVNULL, check=True)
         self.assertEqual(before, [p.read_bytes() for p in files])
+
+
+class CompressedCopies(unittest.TestCase):
+    def test_gz_copy_reads_like_the_original(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import va_purchase_limits as va
+        import va_purchase_limits_fetch as fetch
+        content = '\ufeffOrder_#,Vendor\r\n1,"Caf\u00e9\r\nLLC"\r\n'.encode('utf-8')
+        with tempfile.TemporaryDirectory() as d:
+            raw = Path(d)
+            (raw / 'plain.csv').write_bytes(content)
+            (raw / 'packed.csv.gz').write_bytes(gzip.compress(content))
+            with mock.patch.object(va, 'RAW', raw), mock.patch.object(fetch, 'RAW', raw):
+                with va.open_csv('plain.csv') as a, va.open_csv('packed.csv') as b:
+                    self.assertEqual(a.read(), b.read())
+                with self.assertRaises(FileNotFoundError):
+                    va.open_csv('missing.csv')
+                # a kept .gz is not downloaded again, and its recorded size and hash are the original's
+                with mock.patch.object(fetch.urllib.request, 'urlopen', side_effect=AssertionError('downloaded')):
+                    kept = fetch.download('packed.csv', 'https://example.invalid')
+                self.assertEqual(fetch.size_and_sha256(kept), (len(content), hashlib.sha256(content).hexdigest()))
 
 
 if __name__ == '__main__':

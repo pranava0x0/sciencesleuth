@@ -1,11 +1,12 @@
 """Fetch Virginia eVA purchase-order files (fiscal years 2022-2025) and the procurement rules that set the limits.
 
 Large files go to data/raw/new/virginia/ (or $SLEUTH_VA_RAW), which is not committed.
-Existing files are kept, so a second run only re-checks hashes.
+Existing files, or .gz copies of them, are kept, so a second run only re-checks hashes.
 
     python3 scripts/va_purchase_limits_fetch.py
 """
 import datetime
+import gzip
 import hashlib
 import json
 import os
@@ -32,8 +33,10 @@ FILES = {
 
 def download(name, url):
     p = RAW / name
-    if p.exists() and p.stat().st_size > 0:
-        return p
+    packed = p.with_name(name + '.gz')
+    for kept in (p, packed):
+        if kept.exists() and kept.stat().st_size > 0:
+            return kept
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
@@ -51,12 +54,15 @@ def download(name, url):
             time.sleep(5 * (attempt + 1))
 
 
-def sha256(p):
+def size_and_sha256(p):
+    """Size and hash of the file as published, so a .gz copy gives the same values as the original."""
     h = hashlib.sha256()
-    with open(p, 'rb') as f:
+    size = 0
+    with (gzip.open if p.suffix == '.gz' else open)(p, 'rb') as f:
         for b in iter(lambda: f.read(1 << 22), b''):
             h.update(b)
-    return h.hexdigest()
+            size += len(b)
+    return size, h.hexdigest()
 
 
 def main():
@@ -64,8 +70,9 @@ def main():
     rows = []
     for name, url in FILES.items():
         p = download(name, url)
-        rows.append(dict(file=name, url=url, bytes=p.stat().st_size, sha256=sha256(p)))
-        print(name, p.stat().st_size)
+        size, digest = size_and_sha256(p)
+        rows.append(dict(file=name, url=url, bytes=size, sha256=digest))
+        print(name, size)
     (RAW / 'manifest.json').write_text(json.dumps(dict(retrieved_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(), files=rows), indent=1))
 
 
