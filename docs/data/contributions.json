@@ -782,6 +782,16 @@
       "work": "We measured two more in Rubin alerts, found faint matching light in Dark Energy Camera images, and tested other explanations.",
       "limit": "No spectrum exists, the official register’s own search was not used, and no astronomer has reviewed it.",
       "title": "Did two unreported novae flare in the galaxy M49?"
+    },
+    {
+      "id": "shipwreck-search",
+      "page": "shipwreck-search.html",
+      "category": "science",
+      "kind": "lead",
+      "known": "NOAA documented Fernstream and a charted wreck off Rocky Point.",
+      "work": "We screened 29.7 square kilometres of depth data. The filter found neither of the two known wrecks cleanly and kept 317 patches.",
+      "limit": "The false-alarm rate is not measured. One Golden Gate feature is unidentified and not confirmed as a wreck.",
+      "title": "Can public sonar data find shipwrecks?"
     }
   ]
 }
