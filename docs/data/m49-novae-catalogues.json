@@ -1,0 +1,410 @@
+{
+ "radius_arcsec": 3,
+ "positions": {
+  "candidate1": "187.53498+7.92738",
+  "candidate2": "187.40338+7.98005"
+ },
+ "server": "https://vizier.idia.ac.za/viz-bin/asu-tsv",
+ "lists": {
+  "J/ApJ/591/850": {
+   "holds": "star clusters with measured speeds (Cote 2003)",
+   "table": "J/ApJ/591/850/table2",
+   "positions": {
+    "candidate1": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/591/850&-c=187.53498+7.92738&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:22:42",
+     "sha256": "420ef1bf7aba21592e1de064110df51ef60c1515b42f446ff36c544f6f3d35a1",
+     "rows": []
+    },
+    "candidate2": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/591/850&-c=187.40338+7.98005&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:22:41",
+     "sha256": "d10733d4ff03aafe94bc92e011d597671aeb087f7dd654ec8563da1b84d5b6cf",
+     "rows": []
+    }
+   },
+   "control": {
+    "name": "[GLK96] 85",
+    "position": "187.4077917+7.8816389",
+    "returned": true,
+    "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/591/850&-c=187.4077917+7.8816389&-c.rs=3&-out.add=_r&-out.max=50",
+    "source": "live query",
+    "success": true,
+    "server_time": "2027-01-01T18:22:43",
+    "sha256": "9546a8f8372f24e1884461ac5dd6e8bba832ff5ef6e3e77c2634952408a39f5e",
+    "rows": [
+     {
+      "table": "J/ApJ/591/850/table2",
+      "_r": "0.00",
+      "Class": "GC",
+      "[GLK96]": "85",
+      "RAJ2000": "12 29 37.87",
+      "DEJ2000": "+07 52 53.9",
+      "T1mag": "20.52",
+      "C-T1": "1.30",
+      "[Fe/H]": "-1.43",
+      "RV": "826",
+      "e_RV": "152",
+      "r_RV": "1",
+      "RVwm": "826",
+      "e_RVwm": "62"
+     },
+     {
+      "table": "J/ApJ/591/850/table2",
+      "_r": "0.00",
+      "Class": "GC",
+      "[GLK96]": "85",
+      "RAJ2000": "12 29 37.87",
+      "DEJ2000": "+07 52 53.9",
+      "T1mag": "20.52",
+      "C-T1": "1.30",
+      "[Fe/H]": "-1.43",
+      "RV": "826",
+      "e_RV": "68",
+      "r_RV": "3",
+      "RVwm": "826",
+      "e_RVwm": "62"
+     }
+    ]
+   }
+  },
+  "J/ApJS/250/17": {
+   "holds": "ultra-compact dwarf galaxies (Liu 2020)",
+   "table": "J/ApJS/250/17/ucds",
+   "positions": {
+    "candidate1": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/250/17&-c=187.53498+7.92738&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:22:56",
+     "sha256": "85201111760af57581208d151b340c4dcf807bf0ea123bf30c12902470c5ce45",
+     "rows": []
+    },
+    "candidate2": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/250/17&-c=187.40338+7.98005&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:22:59",
+     "sha256": "2a0fc7c4d2e667a5e1dd049875231ef113d2cd49c958da3014bb0f37ff7bc524",
+     "rows": []
+    }
+   },
+   "control": {
+    "name": "NGVS J122911.27+075749.5",
+    "position": "187.2969534+7.9637561",
+    "returned": true,
+    "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/250/17&-c=187.2969534+7.9637561&-c.rs=3&-out.add=_r&-out.max=50",
+    "source": "live query",
+    "success": true,
+    "server_time": "2027-01-01T18:22:59",
+    "sha256": "8ce95f97b145a40a288a89997d2f5677d370bb25ae3b85f37f6ead4a017ebe42",
+    "rows": [
+     {
+      "table": "J/ApJS/250/17/ucds",
+      "_r": "0.000",
+      "NGVS": "J122911.27+075749.5",
+      "Tobs": "l",
+      "RAJ2000": "187.2969534",
+      "DEJ2000": "+07.9637561",
+      "E(B-V)": "0.023",
+      "g0mag": "20.878",
+      "Kmag": "18.286",
+      "(g-z)0": "0.699",
+      "Denv": "-0.046",
+      "BMAG": "-9.86",
+      "VMAG": "-9.37",
+      "rh": "14.71",
+      "e_rh": "0.24",
+      "Mstar": "6.3",
+      "HRV": "1291",
+      "r_HRV": "MMT14"
+     }
+    ]
+   }
+  },
+  "J/ApJ/812/34": {
+   "holds": "ultra-compact dwarf galaxies near M49 (Liu 2015)",
+   "table": "J/ApJ/812/34/table4",
+   "positions": {
+    "candidate1": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/812/34&-c=187.53498+7.92738&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:11",
+     "sha256": "37ba7b3982511a85cca88ddfb02533d6fdbc0fbd94f32f7e8be71cf28e39addf",
+     "rows": []
+    },
+    "candidate2": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/812/34&-c=187.40338+7.98005&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:12",
+     "sha256": "43d0d02629629bab94b6d339155a75d3a8e21455bbde483775bf68a25e2137cb",
+     "rows": []
+    }
+   },
+   "control": {
+    "name": "NGVS J122922.85+074901.2",
+    "position": "187.3452098+7.8169941",
+    "returned": true,
+    "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/812/34&-c=187.3452098+7.8169941&-c.rs=3&-out.add=_r&-out.max=50",
+    "source": "live query",
+    "success": true,
+    "server_time": "2027-01-01T18:23:13",
+    "sha256": "74f88bccf4c2be33dfbea8f7890bd388e9ab6b54888b308ef121a642ff08c4ea",
+    "rows": [
+     {
+      "table": "J/ApJ/812/34/table4",
+      "_r": "0.000",
+      "ID": "19",
+      "NGVS": "J122922.85+074901.2",
+      "RAJ2000": "187.3452098",
+      "DEJ2000": "+07.8169941",
+      "E(B-V)": "0.025",
+      "gmag": "20.813",
+      "u*-g": "1.022",
+      "g-i": "0.762",
+      "g-z": "0.843",
+      "Deltaenv": "0.088",
+      "UCD": "1",
+      "SimbadName": "NGVS J122922.85+074901.2"
+     }
+    ]
+   }
+  },
+  "J/ApJS/180/54": {
+   "holds": "star cluster candidates in Hubble images (Jordan 2009)",
+   "table": "J/ApJS/180/54/table4",
+   "positions": {
+    "candidate1": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/180/54&-c=187.53498+7.92738&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:27",
+     "sha256": "3e7fa68e2b6ca4da79608e3ad51a5175f35a62378c67ba3c2bcb29e8d2052d40",
+     "rows": []
+    },
+    "candidate2": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/180/54&-c=187.40338+7.98005&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:22",
+     "sha256": "8590b0bc788e78ed3558bfa769900df64f7c9ad2792bf961397785f41bbb137d",
+     "rows": []
+    }
+   },
+   "control": {
+    "name": "entry in galaxy VCC 1226 (M49), green magnitude 21.288; the list gives no name",
+    "position": "187.4468670+7.9982008",
+    "returned": true,
+    "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJS/180/54&-c=187.4468670+7.9982008&-c.rs=3&-out.add=_r&-out.max=50",
+    "source": "live query",
+    "success": true,
+    "server_time": "2027-01-01T18:23:29",
+    "sha256": "5fd2b4a002e4e840724cec09d17cc7d61f59f3554e30b59267e1321c488e6d20",
+    "rows": [
+     {
+      "table": "J/ApJS/180/54/table4",
+      "_r": "1.712",
+      "VCC": "1226",
+      "RAJ2000": "187.4464555",
+      "DEJ2000": "+07.9979555",
+      "GDist": "10.688",
+      "zmag": "23.410",
+      "zamag": "23.437",
+      "gmag": "23.974",
+      "gamag": "23.926",
+      "rhz": "0.0077",
+      "rhg": "0.0358",
+      "pGC": "0.99",
+      "E(B-V)": "0.022"
+     },
+     {
+      "table": "J/ApJS/180/54/table4",
+      "_r": "0.000",
+      "VCC": "1226",
+      "RAJ2000": "187.4468670",
+      "DEJ2000": "+07.9982008",
+      "GDist": "10.933",
+      "zmag": "19.889",
+      "zamag": "19.891",
+      "gmag": "21.288",
+      "gamag": "21.290",
+      "rhz": "0.0375",
+      "rhg": "0.0349",
+      "pGC": "1.00",
+      "E(B-V)": "0.022"
+     }
+    ]
+   }
+  },
+  "J/ApJ/586/814": {
+   "holds": "objects in Hubble images of M49 (Maccarone 2003)",
+   "table": "J/ApJ/586/814/table2",
+   "positions": {
+    "candidate1": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/586/814&-c=187.53498+7.92738&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:32",
+     "sha256": "feb0c5b140a064b12fa586e6194374d8841b80f9ca81de4b035c251bf6bf8690",
+     "rows": []
+    },
+    "candidate2": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/586/814&-c=187.40338+7.98005&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:37",
+     "sha256": "cb66337d97f896f9c0f5aab233805179791430b6cd11c24f96dc0865e258a1be",
+     "rows": []
+    }
+   },
+   "control": {
+    "name": "entry at 12 29 47.3 +07 59 54.3, visual magnitude 21.03; the list gives no name",
+    "position": "187.4470833+7.9984167",
+    "returned": true,
+    "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/586/814&-c=187.4470833+7.9984167&-c.rs=3&-out.add=_r&-out.max=50",
+    "source": "live query",
+    "success": true,
+    "server_time": "2027-01-01T18:23:42",
+    "sha256": "bc96cff59662bace430cdbaed8ad733587540f1bd4d50f4b557c9633b8e67339",
+    "rows": [
+     {
+      "table": "J/ApJ/586/814/table2",
+      "_r": "0.00",
+      "RAJ2000": "12 29 47.3",
+      "DEJ2000": "+07 59 54.3",
+      "Vmag": "21.03",
+      "e_Vmag": "0.01",
+      "V-I": "1.23",
+      "e_V-I": "0.02",
+      "HLRad": "3.0",
+      "e_HLRad": "0.2",
+      "XID": ""
+     }
+    ]
+   }
+  },
+  "J/ApJ/690/512": {
+   "holds": "star cluster candidates in Hubble images (Humphrey 2009)",
+   "table": "J/ApJ/690/512/table5",
+   "positions": {
+    "candidate1": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/690/512&-c=187.53498+7.92738&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:42",
+     "sha256": "cece80dae3d9398e65919f4573e55a647b058a47086257eb60e570547f596f01",
+     "rows": []
+    },
+    "candidate2": {
+     "row_count": 0,
+     "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/690/512&-c=187.40338+7.98005&-c.rs=3&-out.add=_r&-out.max=50",
+     "source": "live query",
+     "success": true,
+     "server_time": "2027-01-01T18:23:49",
+     "sha256": "67e2c036cc99ff48f11881f198d03cbc0e78900ebaf20a358a86016696248a72",
+     "rows": []
+    }
+   },
+   "control": {
+    "name": "[H2009] NGC 4472 5",
+    "position": "187.4469583+7.9981389",
+    "returned": true,
+    "url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/ApJ/690/512&-c=187.4469583+7.9981389&-c.rs=3&-out.add=_r&-out.max=50",
+    "source": "live query",
+    "success": true,
+    "server_time": "2027-01-01T18:24:02",
+    "sha256": "5bd64910203e34c0936f607c64b5d7dc31316da4a55beb9f810683ba8b95f793",
+    "rows": [
+     {
+      "table": "J/ApJ/690/512/table5",
+      "_r": "0.00",
+      "Name": "NGC 4472",
+      "Seq": "5",
+      "RAJ2000": "12 29 47.27",
+      "DEJ2000": "+07 59 53.3",
+      "Vmag": "21.280",
+      "e_Vmag": "0.010",
+      "Imag": "20.170",
+      "e_Imag": "0.010",
+      "Mass": "2.180",
+      "E_Mass": "0.100",
+      "e_Mass": "0.070",
+      "[Z/H]": "-0.33",
+      "E_[Z/H]": "0.09",
+      "e_[Z/H]": "0.07"
+     },
+     {
+      "table": "J/ApJ/690/512/table5",
+      "_r": "1.74",
+      "Name": "NGC 4472",
+      "Seq": "8",
+      "RAJ2000": "12 29 47.17",
+      "DEJ2000": "+07 59 52.4",
+      "Vmag": "23.800",
+      "e_Vmag": "0.100",
+      "Imag": "23.100",
+      "e_Imag": "0.200",
+      "Mass": "0.121",
+      "E_Mass": "0.020",
+      "e_Mass": "0.010",
+      "[Z/H]": "-2.25",
+      "E_[Z/H]": "1.00",
+      "e_[Z/H]": "0.01"
+     }
+    ]
+   }
+  }
+ },
+ "earlier_failed_attempts": [
+  {
+   "date": "2026-12-30",
+   "server": "vizier.cds.unistra.fr",
+   "result": "404, page unavailable, for every request"
+  },
+  {
+   "date": "2026-12-30",
+   "server": "vizier.cds.unistra.fr",
+   "result": "still 404 on a later try"
+  },
+  {
+   "date": "2026-12-30",
+   "time_utc": "20:49",
+   "server": "vizier.cfa.harvard.edu",
+   "result": "every address tried redirected to itself; the main site still gave 404"
+  },
+  {
+   "date": "2026-12-31",
+   "time_utc": "14:50",
+   "server": "vizier.cds.unistra.fr",
+   "result": "404 for every query"
+  },
+  {
+   "date": "2026-12-31",
+   "time_utc": "14:50",
+   "server": "vizier.cfa.harvard.edu",
+   "result": "still redirected to itself"
+  },
+  {
+   "date": "2026-12-31",
+   "server": "vizier.idia.ac.za",
+   "result": "searches of all catalogues at once timed out and were not used; searches of single lists worked"
+  }
+ ]
+}
