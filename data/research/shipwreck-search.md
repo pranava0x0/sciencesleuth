@@ -1,6 +1,6 @@
 # Searching public sonar for shipwrecks
 
-The first search screened 29.70 km² of NOAA bathymetry near the Golden Gate and off Rocky Point, New York. Targeted checks recovered the documented *Fernstream* and the unnamed charted Rocky Point wreck. One isolated Golden Gate feature remains unidentified. The screen ranked raised shapes. Its hits include natural topography and survey artifacts.
+The first search screened 29.70 km² of NOAA bathymetry near the Golden Gate and off Rocky Point, New York. The automatic filter missed one of two known wrecks, the unnamed charted wreck off Rocky Point, and located the other, *Fernstream*, only weakly. Both were seen by checking their charted positions. The filter kept 317 patches, including natural topography and survey artifacts, and its false-alarm rate has not been measured. One isolated Golden Gate feature is unidentified and is not confirmed as a wreck.
 
 [Investigation page](../../docs/shipwreck-search.html) · [Source and hash manifest](../evidence/shipwreck-search.json) · [Search script](../../scripts/shipwreck_search.py)
 
@@ -24,7 +24,7 @@ Cleo Abram’s [*The Shipwreck No One Could Find*](https://www.youtube.com/watch
 
 ## Reproduction
 
-The manifest pins the float32 Web Mercator survey exports and their SHA-256 hashes. To replay the original run, save the two `regions` source URLs under their indicated filenames. To reproduce the comparison graphic, also obtain the two Fernstream crops at the manifest’s export URLs. They use the same 258 m square in Web Mercator centered on the chart point, with raster IDs 1188 and 59 locked in separate requests at 201 by 201 pixels. The site’s relative elevation panel uses the median of each view as its reference. The raw search receipt is written locally so exploratory coordinates are available with their search scores.
+The manifest pins the float32 Web Mercator survey exports and their SHA-256 hashes. To replay the original run, save the two `regions` source URLs under their indicated filenames. To reproduce the comparison graphic, also obtain the two Fernstream crops at the manifest’s export URLs. They use the same 258 m square in Web Mercator centered on the chart point, with raster IDs 1188 and 59 locked in separate requests at 201 by 201 pixels. The site’s relative elevation panel uses the median of each view as its reference. The search output rounds positions to 0.1 degree, because no report of the unidentified feature was found. `--exact-positions` prints full positions for local checks; do not publish that output.
 
 ```sh
 python3 -B scripts/shipwreck_search.py --data-dir data/raw > data/raw/shipwreck-search-results.json

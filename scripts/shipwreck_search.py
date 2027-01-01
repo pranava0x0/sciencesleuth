@@ -124,6 +124,13 @@ def run(data_dir, manifest):
     return results
 
 
+def rounded(results):
+    """Copy the results with positions rounded to 0.1 degree, for output that may be shared."""
+    return {region: {**found, "ranked_returns": [
+        {**hit, "longitude_latitude": [round(value, 1) for value in hit["longitude_latitude"]]}
+        for hit in found["ranked_returns"]]} for region, found in results.items()}
+
+
 def draw_figure(data_dir, manifest, results, destination):
     """Render the documented controls and the highest-ranked Golden Gate return."""
     from matplotlib import pyplot as plt
@@ -167,9 +174,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data/raw")
     parser.add_argument("--figure", type=Path, help="also render the comparison figure")
+    parser.add_argument("--exact-positions", action="store_true",
+                        help="print full positions of unidentified features; local use only")
     args = parser.parse_args()
     manifest = json.loads(MANIFEST.read_text())
     results = run(args.data_dir, manifest)
     if args.figure:
         draw_figure(args.data_dir, manifest, results, args.figure)
-    print(json.dumps(results, indent=2, allow_nan=False))
+    print(json.dumps(results if args.exact_positions else rounded(results), indent=2, allow_nan=False))
