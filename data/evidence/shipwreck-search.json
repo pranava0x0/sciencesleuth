@@ -1,0 +1,88 @@
+{
+  "regions": [
+    {
+      "id": "golden-gate",
+      "name": "Golden Gate",
+      "file": "shipwreck-golden-gate-2m.tif",
+      "source_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/bag_bathymetry/ImageServer",
+      "sha256": "2490e3392c20f886952dcc4f8b2380866622e81c565285f1b0a4c6bd23b7cba9",
+      "controls": [
+        {
+          "name": "Fernstream",
+          "longitude_latitude": [
+            -122.4590623,
+            37.8199859
+          ],
+          "source_url": "https://www.ngdc.noaa.gov/nos/D00001-D02000/D00182.html"
+        }
+      ],
+      "window": "withheld",
+      "window_note": "The exact search window and export request are not published, because we found no report of the unidentified feature inside it. The file hash still pins the input we used."
+    },
+    {
+      "id": "rocky-point",
+      "name": "Offshore of Rocky Point",
+      "bounds_west_south_east_north": [
+        -72.412,
+        41.1,
+        -72.317,
+        41.164
+      ],
+      "file": "shipwreck-rocky-point-2m.tif",
+      "source_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/bag_bathymetry/ImageServer/exportImage?bbox=-8060866.9673225265%2C5027102.849122585%2C-8050291.615697165%2C5036561.804219324&bboxSR=3857&imageSR=3857&size=3980%2C3600&format=tiff&pixelType=F32&noData=-9999&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&f=image&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B606%5D%7D",
+      "sha256": "0e5f99bf4d8dc5a25dd03636f9f3a9f99722bebf9a834f6fcb99794c7ba7dee5",
+      "controls": [
+        {
+          "name": "Charted wreck, H11251",
+          "longitude_latitude": [
+            -72.3836808,
+            41.1211331
+          ],
+          "source_url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39"
+        }
+      ]
+    }
+  ],
+  "verification_sources": [
+    {
+      "file": "shipwreck-gg-fernstream-59.tif",
+      "source_url": "https://www.ngdc.noaa.gov/nos/D00001-D02000/D00182.html",
+      "sha256": "3a1bd5faab1fca5d727f01e21d49f89fd7611dec78c44c824c7cf1d93fdb1ae4",
+      "export_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/bag_bathymetry/ImageServer/exportImage?bbox=-13632209.458257763%2C4553897.976368158%2C-13631951.458257763%2C4554155.976368158&bboxSR=3857&imageSR=3857&size=201%2C201&format=tiff&pixelType=F32&noData=-9999&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&f=image&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B59%5D%7D"
+    },
+    {
+      "file": "shipwreck-gg-fernstream-1188.tif",
+      "source_url": "https://www.ngdc.noaa.gov/nos/H10001-H12000/H11640.html",
+      "sha256": "e5903d9b794b2a598b6dc8abb80ee18cbde96a40acdc93726e4f883daf516a63",
+      "export_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/bag_bathymetry/ImageServer/exportImage?bbox=-13632209.458257763%2C4553897.976368158%2C-13631951.458257763%2C4554155.976368158&bboxSR=3857&imageSR=3857&size=201%2C201&format=tiff&pixelType=F32&noData=-9999&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&f=image&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1188%5D%7D"
+    },
+    {
+      "file": "shipwreck-rocky-point-sidescan.tif",
+      "source_url": "https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H11251/TIFF/H11251_SSSAB_1m_455kHz_1of1.tif",
+      "sha256": "491c5bb50d0fb9adde6b3661bd6434676aa143a9dd329ef8af74bb32a148c470"
+    },
+    {
+      "file": "shipwreck-gg-native-1-2204.tif",
+      "source_url": "https://www.ngdc.noaa.gov/nos/H12001-H14000/H12112.html",
+      "sha256": "c3491de61066311eba712bbedb491081513b5807239fa83554eca877d5891d8f"
+    }
+  ],
+  "video_sources": [
+    {
+      "title": "The Shipwreck No One Could Find",
+      "source_url": "https://www.youtube.com/watch?v=mcLOZrgNmsw"
+    },
+    {
+      "title": "Quest discovery, 2024",
+      "source_url": "https://rcgs.org/about/news-releases/rcgs-finds-wreck-of-quest/"
+    },
+    {
+      "title": "Quest close-up survey, 2026",
+      "source_url": "https://rcgs.org/about/news-releases/expedition-captures-first-images-of-ernest-shackletons-last-ship-quest-in-labrador-sea-using-cutting-edge-technology/"
+    },
+    {
+      "title": "Endurance discovery",
+      "source_url": "https://fmht.co.uk/news/on-this-day-in-history-5th-march-2022-shackletons-endurance-found/"
+    }
+  ]
+}
