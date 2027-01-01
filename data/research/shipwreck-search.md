@@ -10,6 +10,10 @@ Cleo Abram’s [*The Shipwreck No One Could Find*](https://www.youtube.com/watch
 
 *Endurance* was located by Endurance22 in the Weddell Sea in 2022. Its under-ice search was a separate expedition. The NOAA pilot uses accessible coastal data with surveyed positives to test the method before interpreting unknown features. [Endurance22 account](https://fmht.co.uk/news/on-this-day-in-history-5th-march-2022-shackletons-endurance-found/)
 
+## Earlier work
+
+Automatic wreck detection in public bathymetry is established, so this pilot is a small test of a simple filter, not a new method. Character, Ortiz, Beach and Luzzadder-Beach (2021) trained a YOLOv3 detector on NOAA topo-bathymetric data and the NOAA wreck database for the US coasts and reported recall 0.946 and precision 0.897 on 40 test wrecks. Sheppard and others (2025) released ShipwreckFinder, a QGIS plugin that segments wrecks in multibeam grids, and compared it with the earlier Davis and others (2020) method. The filter here missed one of two controls, which is worse than either. The search record is in [shipwreck-search-prior-work.json](../../docs/data/shipwreck-search-prior-work.json). [Character et al. 2021](https://www.mdpi.com/2072-4292/13/9/1759) · [Sheppard et al. 2025](https://arxiv.org/abs/2509.21386)
+
 ## Results and source checks
 
 | Area | Searchable area | Raised patches | After shape and relief filters |

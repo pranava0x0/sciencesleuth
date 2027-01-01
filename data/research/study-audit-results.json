@@ -126,15 +126,10 @@
         {
           "kind": "claim_scope",
           "question": "Does the published before-March-31 count use a strict boundary?",
-          "status": "flag",
-          "summary": "1 scope differences, 0 fields without evidence.",
+          "status": "pass",
+          "summary": "0 scope differences, 0 fields without evidence.",
           "metrics": {
-            "differences": {
-              "strictly_before_count": {
-                "requested": "14",
-                "evidence": "16"
-              }
-            },
+            "differences": {},
             "missing": []
           }
         }
@@ -1507,8 +1502,8 @@
     }
   ],
   "counts": {
-    "flag": 27,
-    "pass": 30,
+    "flag": 26,
+    "pass": 31,
     "unresolved": 3
   }
 }
