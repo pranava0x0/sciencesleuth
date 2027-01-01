@@ -3,6 +3,7 @@ import json
 import math
 import unittest
 
+import m49_novae_catalogues as c
 import m49_novae_chart as n
 
 
@@ -43,6 +44,35 @@ class Page(unittest.TestCase):
     def test_chart_is_current(self):
         for name, size in n.SIZES:
             self.assertEqual((n.ASSETS / name).read_text(), n.svg(self.data['objects'], *size))
+
+
+class Catalogues(unittest.TestCase):
+    EMPTY = '#\n#   VizieR Astronomical Server\n#INFO\trequest_date=2027-01-01T00:00:00\n#Name: J/X/1/2\n#Name: J/X/1/2/table2\n#Column\tID\n'
+
+    def test_empty_answer_is_not_an_error(self):
+        self.assertEqual(c.parse(self.EMPTY, 'J/X/1/2', 'table2'), [])
+        rows = c.parse(self.EMPTY + 'ID\tmag\n \tmag\n---\t---\n 7\t21.5\n', 'J/X/1/2', 'table2')
+        self.assertEqual(rows, [{'table': 'J/X/1/2/table2', 'ID': '7', 'mag': '21.5'}])
+
+    def test_errors_are_not_empty_answers(self):
+        header = '#\n#   VizieR Astronomical Server\n'
+        for reply in ('', '<html><h1>404</h1>This page is currently unavailable</html>',
+                      '<html><title>301 Moved Permanently</title></html>',
+                      header + '#INFO\tError=Table or Catalog not found: J/X/1/2\n',
+                      header + '#RESOURCE=\n#Name:\n#Title:\n',
+                      self.EMPTY + 'ID\tmag\n'):
+            with self.assertRaises(c.BadAnswer):
+                c.parse(reply, 'J/X/1/2', 'table2')
+
+    def test_totals_match_page_record(self):
+        lists = json.loads(c.OUT.read_text())['lists']
+        page = json.loads(n.DATA.read_text())['searches']['cluster_and_compact_galaxy_lists']
+        self.assertEqual(set(lists), set(page['cover_both_positions']) | set(page['do_not_appear_to_cover']))
+        self.assertEqual(set(lists), set(c.LISTS))
+        answers = [a for entry in lists.values() for a in entry['positions'].values()]
+        self.assertTrue(all(a['success'] and a['row_count'] == len(a['rows']) for a in answers))
+        self.assertEqual(sum(a['row_count'] for a in answers), page['matches'])
+        self.assertTrue(all(entry['control']['returned'] for entry in lists.values()))
 
 
 if __name__ == '__main__':
