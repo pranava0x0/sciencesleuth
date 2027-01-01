@@ -1,0 +1,50 @@
+{
+  "question": "Has anyone already searched edge-on Gaia DR4 binaries for self-lensing flashes, and is any star in our list already reported?",
+  "new_if_it_holds": "Little. Others searched the same kinds of stars first and also found none. This is an independent check of 180 named stars.",
+  "searches": [
+    {
+      "date": "2027-01-01",
+      "when": "after the analysis, before publication",
+      "source": "SkyDex public ledger (synced 1 January 2027)",
+      "queries": [
+        "self-lensing"
+      ],
+      "result": "15 entries have self-lensing in the title. Wolk (15 December 2026) searched 578 stars chosen to fill the gaps in Kawahara et al. and found none; that is the same gap this search set out to fill. Coll (15 December), SinatrasC (16, 18, 19 and 29 December), Korhonen (20 December) and Jordan (21 and 28 December) also report none. Most entries do not list every star, so full overlap could not be counted.",
+      "links": [
+        "https://skydex.org/gaia-dr4-tess-self-lensing-bh-null",
+        "https://skydex.org/cross-dataset-self-lensing-bh-null",
+        "https://skydex.org/gaia-dr4-tess-whole-sky-self-lensing-bh-null",
+        "https://skydex.org/gaia-dr4-tess-edge-on-self-lensing-null-and-hidden-eclipses",
+        "https://skydex.org/gaia-dr4-ztf-edge-on-binaries-self-lensing-null"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "when": "after the analysis, before publication",
+      "source": "SkyDex, by star",
+      "queries": [
+        "all 180 Gaia DR4 source numbers"
+      ],
+      "result": "12 of the 180 stars are named. One, Gaia DR4 5583084926455785728 (TIC 52869343), was posted as a self-lensing candidate on 19 December 2026 and reclassified as an eclipse by another user on 29 December. Here it scores 3.3 against a threshold of 8.06 and fails the shape check. Gaia DR4 2325938753170457216 was already refuted as self-lensing; here it fails the shape check because of an eclipse.",
+      "links": [
+        "https://skydex.org/tess-gaia-dr4-double-self-lensing-candidates",
+        "https://skydex.org/gaia-dr4-2325938753170457216-triple-syzygy-refutation"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "when": "after the analysis, before publication",
+      "source": "arXiv",
+      "queries": [
+        "abstracts containing \"self-lensing\", newest 25",
+        "full text of 2612.16695 and 2612.19298"
+      ],
+      "result": "Kawahara et al. (arXiv:2612.16695) searched 14,344 binaries and found SLB5 and SLB6. Rowan (arXiv:2612.19298) searched 997 and found SLB5. 20 of our 180 targets meet the cuts Kawahara et al. state, so those were probably searched already."
+    }
+  ],
+  "not_done": [
+    "No search was recorded before the analysis began.",
+    "Signed-in X, GitHub and Zenodo were not searched.",
+    "The papers do not list every star they searched, so the overlap of 20 is worked out from their stated cuts."
+  ]
+}
