@@ -65,6 +65,13 @@ class Page(unittest.TestCase):
             else:
                 self.assertTrue(row['source'].startswith('https://'))
 
+    def test_every_summary_counts_the_same_fireballs(self):
+        self.assertEqual(len(f.CASES), 4)
+        self.assertIn('at the places of four fireballs, 3 to 55 seconds', self.html)
+        for name in ('docs/index.html', 'README.md'):
+            self.assertIn('glow 3 to 55 seconds after four fireballs', (f.ROOT / name).read_text(encoding='utf-8'))
+        self.assertIn('Four fireballs show a clear glow', (f.DOCS / 'contributions.html').read_text(encoding='utf-8'))
+
     def test_page_has_no_unfilled_values(self):
         self.assertIsNone(re.search(r'\{[a-z]|None|nan\b', self.html.split('<main')[1]))
 
