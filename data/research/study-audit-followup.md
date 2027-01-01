@@ -1,6 +1,6 @@
 # Science Sleuthing study audit follow-up
 
-This targeted review covered 24 primary papers, 13 on prostate cancer and 11 on celiac disease or non-celiac gluten sensitivity. It used 16 groups of related papers or questions and ran 60 structured checks, with 25 passes, 32 flags and 3 unresolved results. A flag can mark a real reporting discrepancy, a claim that exceeds the evidence, or a deliberate test of an incorrect reading. The sample was selected for informative comparisons. The counts give no estimate of how common these issues are in either literature.
+This targeted review covered 24 primary papers, 13 on prostate cancer and 11 on celiac disease or non-celiac gluten sensitivity. It used 16 groups of related papers or questions and ran 60 structured checks, with 25 passes, 32 flags and 3 unresolved results. Many flags are deliberate tests of wrong readings, so 32 flags are not 32 errors. By our reading, four are real discrepancies: two printed ERSPC intervals that disagree, a celiac biomarker paper that claims noninferiority without a stated margin, and the two Oslo registry issues already counted in the first audit. The sample was selected for informative comparisons. The counts give no estimate of how common these issues are in either literature.
 
 [Paper manifest](../evidence/study-audit-followup-papers.json) · [Machine-readable results](study-audit-followup-results.json) · [Initial project and paper audit](study-audit.md)
 

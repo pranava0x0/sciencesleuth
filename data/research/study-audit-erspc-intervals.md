@@ -25,7 +25,7 @@ The inversion matches three of the five Table 2 horizons. At nine years it gives
 
 ## Applying the check to 10 additional papers
 
-The 11-paper run includes ERSPC 2025 and five additional prostate papers and five celiac papers. It checks exact printed fields or chart readings at stated precision, and checks whether a chart and table refer to the same population, estimator, outcome and time horizon. The 35 checks recorded 18 passes, 16 flags and one unresolved check. Some flags are deliberate tests of readings that the source resolves.
+The 11-paper run includes ERSPC 2025 and five additional prostate papers and five celiac papers. It checks exact printed fields or chart readings at stated precision, and checks whether a chart and table refer to the same population, estimator, outcome and time horizon. The 35 checks recorded 18 passes, 16 flags and one unresolved check. Most flags are deliberate tests of wrong readings or mark different estimates, so 16 flags are not 16 errors. By our reading, six are discrepancies in print, across four papers: one in ERSPC 2025 (also counted in the follow-up audit), one in STAMPEDE 2018, two in Bergman 2023 and two in Janatuinen 2002.
 
 | Paper and locators | Result |
 | --- | --- |
