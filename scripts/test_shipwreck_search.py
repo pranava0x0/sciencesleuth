@@ -36,6 +36,29 @@ class ShipwreckPage(unittest.TestCase):
         self.assertNotIn('recovered', PAGE.lower())
         self.assertIn('noindex', PAGE)
 
+    def test_golden_gate_window_is_withheld(self):
+        region = MANIFEST['regions'][0]
+        self.assertEqual(region['id'], 'golden-gate')
+        self.assertNotIn('bounds_west_south_east_north', region)
+        self.assertNotIn('bbox', region['source_url'])
+        source = (ROOT / 'scripts/shipwreck_search.py').read_text()
+        self.assertNotIn('exact', source)
+        self.assertIn('print(json.dumps(rounded(results)', source)
+
+    def test_output_positions_are_rounded(self):
+        import ast
+        source = (ROOT / 'scripts/shipwreck_search.py').read_text()
+        tree = ast.parse(source)
+        function = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'rounded')
+        scope = {}
+        exec(compile(ast.Module(body=[function], type_ignores=[]), 'rounded', 'exec'), scope)
+        out = scope['rounded']({
+            'a': {'survivors': 1, 'ranked_returns': [{'longitude_latitude': [-122.123456, 37.654321], 'cells': 5}]},
+            'b': {'skipped': 'input file not present'}})
+        self.assertEqual(out['a']['ranked_returns'][0]['longitude_latitude'], [-122.1, 37.7])
+        self.assertEqual(out['b'], {'skipped': 'input file not present'})
+        self.assertNotRegex(json.dumps(out), r'\d\.\d{2,}')
+
     def test_unidentified_position_is_not_published(self):
         controls = {round(v, 2) for r in MANIFEST['regions'] for c in r['controls'] for v in c['longitude_latitude']}
         for text in (PAGE, NOTES, (ROOT / 'docs/data/contributions.json').read_text()):
