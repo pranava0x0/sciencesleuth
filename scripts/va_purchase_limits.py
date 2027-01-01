@@ -8,13 +8,14 @@ from compact inputs kept in data/evidence/va-purchase-limits/.
 
 --freeze needs the four eVA CSV files and the rule documents saved by
 scripts/va_purchase_limits_fetch.py (default folder data/raw/new/virginia/ in the
-main checkout; set SLEUTH_VA_RAW to use another). It loads about 7.4 million order
+main checkout; set SLEUTH_VA_RAW to use another). Each CSV may be stored as .csv.gz. It loads about 7.4 million order
 lines into a scratch SQLite file, which takes several minutes.
 
 An amount just under a limit is not evidence of misconduct. No person is named, and
 buyer and requester fields are not read. Python standard library only.
 """
 import csv
+import gzip
 import html
 import json
 import math
@@ -90,6 +91,14 @@ def bin_index(cents, limit):
 
 # ---------------------------------------------------------------- freeze
 
+def open_csv(name):
+    """Open a raw file, or its .gz copy when only that is kept."""
+    path = RAW / name
+    if path.exists():
+        return open(path, newline='', encoding='utf-8-sig')
+    return gzip.open(RAW / (name + '.gz'), 'rt', newline='', encoding='utf-8-sig')
+
+
 def build_db(path):
     csv.field_size_limit(10 ** 9)
     if path.exists():
@@ -106,7 +115,7 @@ def build_db(path):
 
     counts = {}
     for name in SOURCE_FILES:
-        with open(RAW / name, newline='', encoding='utf-8-sig') as f:
+        with open_csv(name) as f:
             rd = csv.reader(f)
             h = [c.replace('_', ' ') for c in next(rd)]
             ix = {c: i for i, c in enumerate(h)}
