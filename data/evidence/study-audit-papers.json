@@ -1,0 +1,608 @@
+[
+  {
+    "id": "prostate-cap",
+    "title": "CAP prostate screening across trial reports",
+    "sources": [
+      "https://jamanetwork.com/journals/jama/fullarticle/2673968",
+      "https://jamanetwork.com/journals/jama/fullarticle/2817322",
+      "https://www.isrctn.com/pdf/ISRCTN92187251#page=4",
+      "https://research-information.bris.ac.uk/en/publications/cluster-randomised-trial-of-psa-testing-for-prostate-cancer-cap-s/"
+    ],
+    "checks": [
+      {
+        "kind": "unit_overlap",
+        "question": "Are the 10-year and 15-year papers independent cohorts?",
+        "inputs": {
+          "groups": {
+            "10-year report": [
+              "ISRCTN92187251"
+            ],
+            "15-year report": [
+              "ISRCTN92187251"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "count_partition",
+        "question": "Does the CAP 15-year follow-up reconcile to its eligible population?",
+        "inputs": {
+          "total": 415357,
+          "buckets": {
+            "invitation_followup": 189326,
+            "control_followup": 219395,
+            "invitation_without_followup": 6586,
+            "control_without_followup": 50
+          }
+        }
+      },
+      {
+        "kind": "retention_gap",
+        "question": "Did practice consent differ by more than five percentage points?",
+        "inputs": {
+          "groups": {
+            "invitation": {
+              "retained": 271,
+              "eligible": 398
+            },
+            "usual_care": {
+              "retained": 302,
+              "eligible": 387
+            }
+          },
+          "max_gap": 0.05
+        }
+      },
+      {
+        "kind": "retention_gap",
+        "question": "Did follow-up availability differ by more than five percentage points?",
+        "inputs": {
+          "groups": {
+            "invitation": {
+              "retained": 189326,
+              "eligible": 195912
+            },
+            "usual_care": {
+              "retained": 219395,
+              "eligible": 219445
+            }
+          },
+          "max_gap": 0.05
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Is the 15-year mortality endpoint labeled the same in the current registry and paper?",
+        "inputs": {
+          "question": {
+            "15_year_mortality_role": "primary in registry after 2021 update"
+          },
+          "evidence": {
+            "15_year_mortality_role": "secondary relative to original trial primary outcome"
+          }
+        }
+      },
+      {
+        "kind": "evidence_timing",
+        "question": "Was the dated 15-year analysis plan available before follow-up ended?",
+        "inputs": {
+          "rows": [
+            {
+              "label": "15-year plan",
+              "available": "2021-01-13",
+              "boundary": "2021-03-31"
+            }
+          ]
+        }
+      }
+    ],
+    "interpretation": "The registry promotes the 15-year outcome for the later analysis. The 2024 article explicitly calls it a prespecified secondary outcome relative to the original 10-year primary endpoint. The dated plan predates the end of follow-up, which cannot alone establish analyst blinding. Practice-level differential participation merits scrutiny and does not establish biased mortality results. The consent and follow-up thresholds are audit thresholds.",
+    "measurements": {
+      "original_primary_years": 10,
+      "later_followup_years": 15,
+      "mortality_risk_pct": {
+        "invitation": 0.69,
+        "usual_care": 0.78
+      },
+      "absolute_risk_difference_percentage_points": -0.09,
+      "risk_difference_ci95_percentage_points": [
+        -0.15,
+        -0.03
+      ]
+    }
+  },
+  {
+    "id": "prostate-plco",
+    "title": "PLCO comparator and precision",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/27911486/",
+      "https://clinicaltrials.gov/study/NCT00002540"
+    ],
+    "checks": [
+      {
+        "kind": "count_partition",
+        "question": "Do the reported randomized arm sizes reconcile?",
+        "inputs": {
+          "total": 76683,
+          "buckets": {
+            "organized_screening": 38340,
+            "usual_care": 38343
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Can the follow-up be described as PSA screening versus no PSA testing?",
+        "inputs": {
+          "question": {
+            "comparator": "no PSA testing"
+          },
+          "evidence": {
+            "comparator": "usual care with opportunistic PSA testing"
+          }
+        }
+      },
+      {
+        "kind": "equivalence_support",
+        "question": "Does the reported rate ratio establish practical equivalence?",
+        "inputs": {
+          "interval": [
+            0.87,
+            1.24
+          ],
+          "margin": null,
+          "null": 1
+        }
+      }
+    ],
+    "interpretation": "The trial compared invitations to organized screening with usual care. Any PSA testing is an estimate for the observed trial arms. The reported confidence interval refers to that contrast, not a policy comparison with a never-tested group.",
+    "measurements": {
+      "intervention_any_psa_estimated_pct": 99,
+      "control_any_psa_estimated_pct": 86,
+      "prostate_mortality_deaths": {
+        "intervention": 255,
+        "control": 244
+      },
+      "prostate_mortality_rate_ratio": 1.04,
+      "prostate_mortality_rate_ratio_ci95": [
+        0.87,
+        1.24
+      ]
+    }
+  },
+  {
+    "id": "prostate-mri-verification",
+    "title": "PRECISION versus PROMIS prostate MRI verification",
+    "sources": [
+      "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1801993#page=7",
+      "https://pubmed.ncbi.nlm.nih.gov/28110982/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK513443/?report=printable"
+    ],
+    "checks": [
+      {
+        "kind": "count_partition",
+        "question": "Does the PRECISION MRI-arm assessment reconcile?",
+        "inputs": {
+          "total": 252,
+          "buckets": {
+            "MRI_negative": 71,
+            "MRI_positive": 175,
+            "MRI_not_completed": 6
+          }
+        }
+      },
+      {
+        "kind": "count_partition",
+        "question": "Do follow-up routes for the 71 MRI-negative participants reconcile?",
+        "inputs": {
+          "total": 71,
+          "buckets": {
+            "discharged": 3,
+            "PSA_monitoring": 62,
+            "subsequent_biopsy": 3,
+            "repeat_MRI": 1,
+            "missing_information": 2
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Can PRECISION directly measure false negatives in everyone with a negative MRI?",
+        "inputs": {
+          "question": {
+            "reference_test": "uniform reference verification for MRI-negative participants"
+          },
+          "evidence": {
+            "reference_test": "protocol biopsy omitted for negative MRI"
+          }
+        }
+      },
+      {
+        "kind": "count_partition",
+        "question": "Does the paired PROMIS sample reconcile for MRI-negative results?",
+        "inputs": {
+          "total": 158,
+          "buckets": {
+            "clinically_significant_on_reference": 17,
+            "without_clinically_significant_on_reference": 141
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Does the paired PROMIS design apply a common reference to its evaluated cohort?",
+        "inputs": {
+          "question": {
+            "reference_test": "template mapping biopsy for both MRI outcomes"
+          },
+          "evidence": {
+            "reference_test": "template mapping biopsy for both MRI outcomes"
+          }
+        }
+      }
+    ],
+    "interpretation": "PRECISION tests the performance of a diagnostic pathway. PROMIS estimates diagnostic accuracy using a common reference standard in its evaluated sample. The counts are from separate studies and do not estimate the false negatives among the 71 PRECISION participants.",
+    "measurements": {
+      "PRECISION_negative_MRI_without_protocol_biopsy": 71,
+      "PRECISION_eligible_for_MRI_pathway": 252,
+      "PRECISION_negative_MRI_with_later_biopsy": 3,
+      "PROMIS_negative_MRI_paired_sample": 158,
+      "PROMIS_clinically_significant_cancers_on_reference_in_that_subset": 17
+    }
+  },
+  {
+    "id": "gluten-fructan-symptoms",
+    "title": "Skodje fructan crossover reporting and endpoint scope",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0016508517363023",
+      "https://hdl.handle.net/10852/65660",
+      "https://clinicaltrials.gov/study/NCT02464150",
+      "https://pubmed.ncbi.nlm.nih.gov/28779027/"
+    ],
+    "checks": [
+      {
+        "kind": "count_partition",
+        "question": "Does the randomized participant flow reconcile to the analyzed cohort?",
+        "inputs": {
+          "total": 68,
+          "buckets": {
+            "not_allocated": 2,
+            "no_followup": 4,
+            "excluded_from_analysis": 3,
+            "analyzed": 59
+          }
+        }
+      },
+      {
+        "kind": "count_partition",
+        "question": "Do planned periods reconcile with early cessations among analyzed participants?",
+        "inputs": {
+          "total": 177,
+          "buckets": {
+            "completed_planned_period": 159,
+            "gluten_stopped_early": 7,
+            "fructan_stopped_early": 7,
+            "placebo_stopped_early": 4
+          }
+        }
+      },
+      {
+        "kind": "contrast_support",
+        "question": "Did fructan score higher than gluten on the overall symptom endpoint?",
+        "inputs": {
+          "target_comparison": "fructan vs gluten",
+          "reported_comparison": "fructan vs gluten",
+          "p_value": 0.049
+        }
+      },
+      {
+        "kind": "contrast_support",
+        "question": "Does that same result establish fructan superiority over placebo?",
+        "inputs": {
+          "target_comparison": "fructan vs placebo",
+          "reported_comparison": "fructan vs gluten",
+          "p_value": 0.049
+        }
+      },
+      {
+        "kind": "contrast_support",
+        "question": "Did the direct fructan-versus-placebo comparison cross 0.05 on that endpoint?",
+        "inputs": {
+          "target_comparison": "fructan vs placebo",
+          "reported_comparison": "fructan vs placebo",
+          "p_value": 0.19
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Does the trial population support a claim about confirmed celiac disease?",
+        "inputs": {
+          "question": {
+            "population": "confirmed celiac disease",
+            "endpoint": "celiac disease activity"
+          },
+          "evidence": {
+            "population": "self-reported sensitivity with celiac disease excluded",
+            "endpoint": "patient-reported gastrointestinal symptoms"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Does the cited current registry match the symptom trial?",
+        "inputs": {
+          "question": {
+            "population": "self-reported sensitivity with celiac disease excluded",
+            "primary_endpoint": "overall gastrointestinal symptom score"
+          },
+          "evidence": {
+            "population": "treated celiac disease",
+            "primary_endpoint": "gluten-specific T-cell transcriptome"
+          }
+        }
+      },
+      {
+        "kind": "evidence_timing",
+        "question": "Was the cited record publicly posted by the reported study start month?",
+        "inputs": {
+          "rows": [
+            {
+              "label": "latest possible date in reported start month",
+              "available": "2015-06-08",
+              "boundary": "2014-10-31"
+            }
+          ]
+        }
+      }
+    ],
+    "interpretation": "The direct adjusted pairwise values above refer to the overall GSRS-IBS period scores. The article also reports change-score analyses that use a different outcome definition. The present registry description and first-post date do not verify the proposed symptom analysis prospectively. An original archived registration or protocol is still needed. A separate celiac diagnostic paper also cites this registry number and studies an endpoint closer to the current entry.",
+    "measurements": {
+      "analyzed_of_randomized": {
+        "analyzed": 59,
+        "randomized": 68
+      },
+      "overall_mean_gsrs_ibs": {
+        "gluten": 33.1,
+        "fructan": 38.6,
+        "placebo": 34.3
+      },
+      "overall_pairwise_adjusted_p": {
+        "fructan_vs_gluten": 0.049,
+        "fructan_vs_placebo": 0.19,
+        "gluten_vs_placebo": 0.99
+      },
+      "challenge_periods_stopped_early": 18,
+      "challenge_periods_expected_among_analyzed": 177
+    }
+  },
+  {
+    "id": "gluten-fructan-followup",
+    "title": "Gluten crossover publications and cohort dependence",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0016508517363023",
+      "https://link.springer.com/article/10.1186/s12916-024-03562-1",
+      "https://clinicaltrials.gov/study/NCT02464150"
+    ],
+    "checks": [
+      {
+        "kind": "unit_overlap",
+        "question": "Do the symptom and microbiota reports supply independent cohorts?",
+        "inputs": {
+          "groups": {
+            "2018 symptom report": [
+              "Oslo_2014_2016_crossover"
+            ],
+            "2024 microbiota report": [
+              "Oslo_2014_2016_crossover"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Can the microbiota article replicate the symptom trial's primary endpoint?",
+        "inputs": {
+          "question": {
+            "analysis_endpoint": "gastrointestinal symptom score as primary outcome"
+          },
+          "evidence": {
+            "analysis_endpoint": "microbiota, metabolites and intestinal inflammation marker"
+          }
+        }
+      },
+      {
+        "kind": "count_partition",
+        "question": "Does the stated missing stool collection reconcile to the planned sample slots?",
+        "inputs": {
+          "total": 236,
+          "buckets": {
+            "sample_slots_with_no_reported_collection_gap": 227,
+            "missing_baseline": 1,
+            "missing_gluten": 4,
+            "missing_fructan": 1,
+            "missing_placebo": 3
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Do all 59 participants have every planned stool collection?",
+        "inputs": {
+          "question": {
+            "all_planned_collections": "59 complete participant series"
+          },
+          "evidence": {
+            "all_planned_collections": "54 complete series from the reported collection gaps"
+          }
+        }
+      }
+    ],
+    "interpretation": "The methods identify the same crossover study and 59 participants. The later paper extends the analyses with stool-based endpoints. The reused cohort is disclosed in the publication lineage. The reported collection gaps concern five people and nine measurement slots. Assay-specific exclusions further reduce some endpoints.",
+    "measurements": {
+      "participants_in_each_article": 59,
+      "missing_planned_stool_collection_slots": 9,
+      "expected_stool_collection_slots": 236
+    }
+  },
+  {
+    "id": "celiac-catassi",
+    "title": "Catassi celiac microchallenge flow and safety inference",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/17209192/",
+      "https://celiac.org/wp-content/uploads/2009/12/catassi-study-on-gluten-tolerance.pdf"
+    ],
+    "checks": [
+      {
+        "kind": "count_partition",
+        "question": "Does the full flow reconcile enrolled participants with completers?",
+        "inputs": {
+          "total": 49,
+          "buckets": {
+            "excluded_at_baseline": 7,
+            "did_not_complete_challenge": 3,
+            "placebo_completers": 13,
+            "low_dose_completers": 13,
+            "high_dose_completers": 13
+          }
+        }
+      },
+      {
+        "kind": "equivalence_support",
+        "question": "Does the article establish equivalence for low-dose exposure versus placebo?",
+        "inputs": {
+          "interval": null,
+          "margin": null
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Can completer-only histology account for every participant's post-challenge outcome?",
+        "inputs": {
+          "question": {
+            "coverage": "all enrolled participants",
+            "symptom_withdrawals": "included in post-challenge histology"
+          },
+          "evidence": {
+            "coverage": "39 completers",
+            "symptom_withdrawals": "no repeat biopsy in one symptomatic withdrawal"
+          }
+        }
+      }
+    ],
+    "interpretation": "The published low-dose uncertainty is for change within an arm. It is not an equivalence interval for that arm versus placebo. The missing repeat biopsy is documented. These checks do not determine an individual safe exposure.",
+    "measurements": {
+      "enrolled": 49,
+      "completed": 39,
+      "low_dose_within_arm_histology_change_ci95_pct": [
+        -18,
+        68
+      ],
+      "documented_symptomatic_withdrawals_without_repeat_biopsy": 1
+    }
+  },
+  {
+    "id": "celiac-infant-introduction",
+    "title": "PreventCD and CELIPREV scope and endpoint timing",
+    "sources": [
+      "https://www.nejm.org/doi/10.1056/NEJMoa1404172",
+      "https://www.nejm.org/doi/10.1056/NEJMoa1400697"
+    ],
+    "checks": [
+      {
+        "kind": "count_partition",
+        "question": "Do the reported PreventCD randomization arms reconcile?",
+        "inputs": {
+          "total": 944,
+          "buckets": {
+            "gluten": 475,
+            "placebo": 469
+          }
+        }
+      },
+      {
+        "kind": "count_partition",
+        "question": "Can the CELIPREV enrollment and completed HLA subset be reconciled?",
+        "inputs": {
+          "total": 832,
+          "buckets": {
+            "not_remaining_at_36_months": 125,
+            "remaining_outside_reported_completed_HLA_subset": 154,
+            "completed_standard_or_high_HLA_risk_subset": 553
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Did the two trials test the same feeding intervention at the same endpoint time?",
+        "inputs": {
+          "question": {
+            "intervention": "small fixed early dose versus placebo",
+            "endpoint_time": "age three years"
+          },
+          "evidence": {
+            "intervention": "introduce dietary gluten at six versus twelve months",
+            "endpoint_time": "age five years"
+          }
+        }
+      },
+      {
+        "kind": "equivalence_support",
+        "question": "Does the PreventCD hazard ratio establish equivalence?",
+        "inputs": {
+          "interval": [
+            0.79,
+            1.91
+          ],
+          "margin": null,
+          "null": 1
+        }
+      }
+    ],
+    "interpretation": "Both studies concern selected at-risk infants. Their intervention schedules and endpoint ages differ. The 154 CELIPREV records are a residual category, with no inferred exclusion reason.",
+    "measurements": {
+      "preventcd_clinical_celiac_hr": 1.23,
+      "preventcd_hr_ci95": [
+        0.79,
+        1.91
+      ],
+      "celiprev_overt_celiac_pct": {
+        "age_two_years": [
+          12,
+          5
+        ],
+        "age_five_years": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "id": "imaging-hospital-holdout",
+    "title": "Radiograph classifier internal and external evaluations",
+    "sources": [
+      "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683"
+    ],
+    "checks": [
+      {
+        "kind": "claim_scope",
+        "question": "Can the pooled internal AUROC be quoted as the held-out hospital score?",
+        "inputs": {
+          "question": {
+            "validation_population": "Indiana external cohort",
+            "AUROC": "0.815"
+          },
+          "evidence": {
+            "validation_population": "pooled NIH and Mount Sinai internal test",
+            "AUROC": "0.931"
+          }
+        }
+      }
+    ],
+    "interpretation": "The publication itself reports the lower external performance. This is a known-answer scope control for the checker.",
+    "measurements": {
+      "pooled_internal_auc": 0.931,
+      "heldout_indiana_auc": 0.815
+    }
+  }
+]
