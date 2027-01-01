@@ -48,6 +48,10 @@ GitHub Pages serves `main:/docs`. No runtime API calls beyond loading static JSO
 
 Everything here comes from public records, and each saved file names its source. Names on public contracts and orders are shown. Phone numbers and street addresses are not shown on the site: `python3 scripts/site_privacy.py` hides them in `docs/` and must run after any page or data build (`scripts/test_site_privacy.py` checks it). Requester, buyer and cardholder fields are never saved. Working notes are not published.
 
+## Evidence audit
+
+Run `python3 -B scripts/study_audit.py` to check saved project results and source-coded published studies. The [audit guide and cases](data/research/study-audit.md) describe the inputs, findings and limits. Add `--json` to get the machine-readable results.
+
 ## Snapshot validation
 
 The [DC source recheck](data/research/dc-snapshot-recheck.json) records the fresh official capture used by the four annual input hashes. Its aggregate results reproduce the earlier publication; the original 22 December bytes were not recovered. Keep annual inputs in private storage and select that directory explicitly:

@@ -1,0 +1,826 @@
+[
+  {
+    "id": "erspc-2025-interval-reconstruction",
+    "title": "ERSPC 23-year mortality interval and chart comparison",
+    "sources": [
+      "https://pure.eur.nl/ws/portalfiles/portal/212967818/NEJMoa2503223.pdf",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2503223",
+      "https://www.nejm.org/doi/10.1056/NEJMx250018",
+      "https://www.erspc.org/wp-content/uploads/Study-protocol-ERSPC.pdf",
+      "https://www.erspc.org/wp-content/uploads/Admission-criteria-ERSPC.pdf",
+      "https://www.isrctn.com/ISRCTN49127736",
+      "https://www.erspc.org/16-yr-follow-data-european-randomized-study-screening-prostate-cancer/"
+    ],
+    "interpretation": "The Figure 2B arm bands imply a normal approximation that rounds to the abstract interval. The inverse of the printed invitation interval rounds to the 23-year Table 2 interval. These are reconstructions from publication artifacts and leave the authors’ precise bootstrap computation unresolved.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does the 23-year abstract interval match Table 2?",
+        "inputs": {
+          "left": {
+            "estimate": "0.22",
+            "lower_95_ci": "0.10",
+            "upper_95_ci": "0.34"
+          },
+          "right": {
+            "estimate": "0.22",
+            "lower_95_ci": "0.11",
+            "upper_95_ci": "0.33"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does the independent-normal reconstruction from Figure 2B reproduce the abstract interval at its printed precision?",
+        "inputs": {
+          "left": {
+            "estimate": "0.22",
+            "lower_95_ci": "0.10",
+            "upper_95_ci": "0.34"
+          },
+          "right": {
+            "estimate": "0.22",
+            "lower_95_ci": "0.10",
+            "upper_95_ci": "0.34"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Does Figure 2B directly plot the bootstrap interval for the absolute risk difference?",
+        "inputs": {
+          "question": {
+            "interval_target": "between-group absolute risk difference"
+          },
+          "evidence": {
+            "interval_target": "each arm’s cumulative risk"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does inversion of the 9-year invitation interval reproduce Table 2 to printed precision?",
+        "inputs": {
+          "left": {
+            "estimate": "0.05",
+            "lower_95_ci": "0.00",
+            "upper_95_ci": "0.09"
+          },
+          "right": {
+            "estimate": "0.05",
+            "lower_95_ci": "0.01",
+            "upper_95_ci": "0.11"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does inversion of the 11-year invitation interval reproduce Table 2 to printed precision?",
+        "inputs": {
+          "left": {
+            "estimate": "0.10",
+            "lower_95_ci": "0.03",
+            "upper_95_ci": "0.15"
+          },
+          "right": {
+            "estimate": "0.10",
+            "lower_95_ci": "0.03",
+            "upper_95_ci": "0.15"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does inversion of the 13-year invitation interval reproduce Table 2 to printed precision?",
+        "inputs": {
+          "left": {
+            "estimate": "0.12",
+            "lower_95_ci": "0.05",
+            "upper_95_ci": "0.18"
+          },
+          "right": {
+            "estimate": "0.12",
+            "lower_95_ci": "0.05",
+            "upper_95_ci": "0.19"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does inversion of the 16-year invitation interval reproduce Table 2 to printed precision?",
+        "inputs": {
+          "left": {
+            "estimate": "0.16",
+            "lower_95_ci": "0.07",
+            "upper_95_ci": "0.24"
+          },
+          "right": {
+            "estimate": "0.16",
+            "lower_95_ci": "0.07",
+            "upper_95_ci": "0.24"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does inversion of the 23-year invitation interval reproduce Table 2 to printed precision?",
+        "inputs": {
+          "left": {
+            "estimate": "0.22",
+            "lower_95_ci": "0.11",
+            "upper_95_ci": "0.33"
+          },
+          "right": {
+            "estimate": "0.22",
+            "lower_95_ci": "0.11",
+            "upper_95_ci": "0.33"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Do public sources verify which interval rule the authors used at each location?",
+        "inputs": {
+          "question": {
+            "abstract_interval_rule": "documented rule for the abstract",
+            "table_interval_rule": "documented rule for Table 2"
+          },
+          "evidence": {
+            "abstract_interval_rule": null,
+            "table_interval_rule": null
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "figure_page": 1676,
+      "pdf_sha256": "e4c391c4c2e63e63d9cb99a0088cb4a5ff6e9ed1fa9d5708734302a8de418b08",
+      "plot_axis_pdf_points": {
+        "0_percent": 385.8280944824219,
+        "2_percent": 308.07861328125
+      },
+      "arms": {
+        "screening": {
+          "risk_percent": 1.3756748747397156,
+          "pointwise_interval_percent": [
+            1.291353164330895,
+            1.464061435925415
+          ]
+        },
+        "control": {
+          "risk_percent": 1.5949946912797646,
+          "pointwise_interval_percent": [
+            1.5130830024787112,
+            1.6803636228041425
+          ]
+        }
+      },
+      "curve_difference_percentage_points": 0.21931981654004895,
+      "independent_normal_approximation_percentage_points": [
+        0.0991002746452019,
+        0.339539358434896
+      ],
+      "reciprocal_percentage_points": {
+        "9": [
+          0.05211047420531527,
+          0.00698909700866648,
+          0.11074197120708748
+        ],
+        "11": [
+          0.09606147934678194,
+          0.02868617326448652,
+          0.14727540500736377
+        ],
+        "13": [
+          0.12453300124533001,
+          0.05189413596263622,
+          0.18587360594795538
+        ],
+        "16": [
+          0.1592356687898089,
+          0.0675219446320054,
+          0.2386634844868735
+        ],
+        "23": [
+          0.21929824561403508,
+          0.10604453870625663,
+          0.32679738562091504
+        ]
+      },
+      "protocol_access": {
+        "original_study_book": {
+          "version": "1998-09-10",
+          "sha256": "f36bbc6b73ecef449eb00b1076a99bac38ce8ac3ccf5ffe28af40a63097e13da",
+          "reading_scope": "cover, endpoint and statistical sections"
+        },
+        "admission_criteria": {
+          "version": "2",
+          "sha256": "3c31d693361b334d14c34a00bad05143c85b4437f9ac92078640bc20db05bcd3",
+          "reading_scope": "governance and data access"
+        },
+        "journal_attachments": {
+          "files": [
+            "nejmoa2503223_protocol.pdf",
+            "nejmoa2503223_appendix.pdf",
+            "nejmoa2503223_data-sharing.pdf"
+          ],
+          "reading_scope": "journal listing only",
+          "access": "direct requests blocked or challenged"
+        },
+        "separate_23_year_sap": "unverified"
+      }
+    }
+  },
+  {
+    "id": "erspc-2019-figure",
+    "title": "ERSPC 16-year report and published inverse interval",
+    "sources": [
+      "https://helda.helsinki.fi/server/api/core/bitstreams/5fd98e88-4930-4a0a-9185-d77a4458faca/content",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7513694/"
+    ],
+    "interpretation": "The earlier report explicitly obtains invitation intervals by inversion. Figure 2 uses Nelson–Aalen and competing-risk curves. Its Nelson–Aalen diagnosis risks and Table 2’s crude risks represent different statistics.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does inversion of 570 (380 to 1137) agree with Table 3’s risk difference to two decimals in percentage points?",
+        "inputs": {
+          "left": {
+            "estimate": "0.18",
+            "lower_95_ci": "0.09",
+            "upper_95_ci": "0.26"
+          },
+          "right": {
+            "estimate": "0.18",
+            "lower_95_ci": "0.09",
+            "upper_95_ci": "0.26"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Can the Figure 2A diagnosis curves be substituted for the Table 2 crude diagnosis risks?",
+        "inputs": {
+          "question": {
+            "estimate": "crude risk per randomized participant"
+          },
+          "evidence": {
+            "estimate": "Nelson–Aalen cumulative diagnosis estimate"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "figure_2a_screening_and_control_diagnosis_risk_percent": [
+        13.3,
+        10.3
+      ],
+      "table_2_screening_and_control_diagnosis_risk_percent": [
+        11.651,
+        8.695
+      ],
+      "table_3_mortality_absolute_risk_reduction_per_1000": [
+        1.76,
+        0.88,
+        2.63
+      ]
+    }
+  },
+  {
+    "id": "stampede-2018-figure",
+    "title": "STAMPEDE 2018 Figure 4 and Table 2 intervals",
+    "sources": [
+      "https://eprints.gla.ac.uk/173139/1/173139.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269599/",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC6269599.1/gr4.jpg"
+    ],
+    "interpretation": "Figure 4D gives 0.71 for the lower confidence limit for high-burden failure-free survival. Table 2 and Results give 0.77. The point estimate, upper limit and p-value agree where reported. A rough log-Wald check favors 0.77 without rerunning the Cox model.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 4D match Table 2 for high-burden failure-free survival?",
+        "inputs": {
+          "left": {
+            "estimate": "0.88",
+            "lower_95_ci": "0.71",
+            "upper_95_ci": "1.01"
+          },
+          "right": {
+            "estimate": "0.88",
+            "lower_95_ci": "0.77",
+            "upper_95_ci": "1.01"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 4C match Table 2 for low-burden failure-free survival?",
+        "inputs": {
+          "left": {
+            "estimate": "0.59",
+            "lower_95_ci": "0.49",
+            "upper_95_ci": "0.72"
+          },
+          "right": {
+            "estimate": "0.59",
+            "lower_95_ci": "0.49",
+            "upper_95_ci": "0.72"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 4B match Table 2 for high-burden overall survival?",
+        "inputs": {
+          "left": {
+            "estimate": "1.07",
+            "lower_95_ci": "0.90",
+            "upper_95_ci": "1.28"
+          },
+          "right": {
+            "estimate": "1.07",
+            "lower_95_ci": "0.90",
+            "upper_95_ci": "1.28"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 4A match Table 2 for low-burden overall survival?",
+        "inputs": {
+          "left": {
+            "estimate": "0.68",
+            "lower_95_ci": "0.52",
+            "upper_95_ci": "0.90"
+          },
+          "right": {
+            "estimate": "0.68",
+            "lower_95_ci": "0.52",
+            "upper_95_ci": "0.90"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "figure_4d_reported_p": 0.059,
+      "locators": [
+        "Table 2 p. 2358",
+        "Figure 4 on p. 2360 and its adjacent Results"
+      ]
+    }
+  },
+  {
+    "id": "stampede-2022-figures",
+    "title": "STAMPEDE 2022 adjusted overall mortality results",
+    "sources": [
+      "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003998"
+    ],
+    "interpretation": "The overall, low-burden and high-burden adjusted survival figures match their Table 2 columns. The separate unadjusted low-burden hazard ratio is 0.66.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 2 match Table 2 for adjusted overall survival in the full population?",
+        "inputs": {
+          "left": {
+            "estimate": "0.90",
+            "lower_95_ci": "0.81",
+            "upper_95_ci": "1.01"
+          },
+          "right": {
+            "estimate": "0.90",
+            "lower_95_ci": "0.81",
+            "upper_95_ci": "1.01"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 3 match Table 2 for adjusted overall survival in the low-burden population?",
+        "inputs": {
+          "left": {
+            "estimate": "0.64",
+            "lower_95_ci": "0.52",
+            "upper_95_ci": "0.79"
+          },
+          "right": {
+            "estimate": "0.64",
+            "lower_95_ci": "0.52",
+            "upper_95_ci": "0.79"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 4 match Table 2 for adjusted overall survival in the high-burden population?",
+        "inputs": {
+          "left": {
+            "estimate": "1.11",
+            "lower_95_ci": "0.96",
+            "upper_95_ci": "1.28"
+          },
+          "right": {
+            "estimate": "1.11",
+            "lower_95_ci": "0.96",
+            "upper_95_ci": "1.28"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "locators": [
+        "Table 2 adjusted HR column",
+        "Figures 2, 3 and 4"
+      ]
+    }
+  },
+  {
+    "id": "precision-figure",
+    "title": "PRECISION 2018 MRI-targeted biopsy strategy",
+    "sources": [
+      "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1801993",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9084630/"
+    ],
+    "interpretation": "The primary intention-to-treat adjusted risk difference matches Figure 2 and Table 2. The other rows in the figure use different analysis populations.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does the intention-to-treat Figure 2 contrast match Table 2 in percentage points?",
+        "inputs": {
+          "left": {
+            "estimate": "12",
+            "lower_95_ci": "4",
+            "upper_95_ci": "20"
+          },
+          "right": {
+            "estimate": "12",
+            "lower_95_ci": "4",
+            "upper_95_ci": "20"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Is the per-protocol row the same analysis population as the Table 2 primary contrast?",
+        "inputs": {
+          "question": {
+            "population": "intention to treat"
+          },
+          "evidence": {
+            "population": "per protocol"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sthlm3-figure",
+    "title": "STHLM3-MRI 2021 Figure 2 noninferiority contrast",
+    "sources": [
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2100852",
+      "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2100852?articleTools=true#page=9"
+    ],
+    "interpretation": "The Figure 2 intention-to-treat row is consistent with Table 2 at whole-percentage-point precision. Its small p-value refers to the −4 percentage-point noninferiority margin. The interval includes zero.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does the intention-to-treat Figure 2 reading match the Table 2 risk difference?",
+        "inputs": {
+          "left": {
+            "estimate": "3",
+            "lower_95_ci": "-1",
+            "upper_95_ci": "7"
+          },
+          "right": {
+            "estimate": "3",
+            "lower_95_ci": "-1",
+            "upper_95_ci": "7"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Does the plotted p-value test superiority at a zero difference?",
+        "inputs": {
+          "question": {
+            "null_boundary_pp": "0"
+          },
+          "evidence": {
+            "null_boundary_pp": "-4"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "experimentally_assigned_detected": [
+        192,
+        929
+      ],
+      "standard_assigned_detected": [
+        106,
+        603
+      ],
+      "figure_2_p_for_noninferiority": "less than 0.001"
+    }
+  },
+  {
+    "id": "bergman-celiac-figure",
+    "title": "Celiac disease and microscopic colitis chart caption and incidence rate",
+    "sources": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1002/ueg2.12374",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10039793.1/PMC10039793.1.pdf"
+    ],
+    "interpretation": "Figure 2 draws two arm-specific Kaplan–Meier failure curves and their bands. Its caption labels them absolute risk differences. The celiac case count divided by Table 2 person-years reproduces 86.1, the table and abstract rate. Results prints 86.6 with the same interval. The other crude divisions are recorded for review because the reported rates’ exact construction was unavailable.",
+    "checks": [
+      {
+        "kind": "claim_scope",
+        "question": "Is Figure 2’s caption describing the plotted estimate?",
+        "inputs": {
+          "question": {
+            "quantity": "between-group absolute risk difference and its interval"
+          },
+          "evidence": {
+            "quantity": "separate Kaplan–Meier risks and arm-specific intervals"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does the celiac incidence rate in Results match Table 2?",
+        "inputs": {
+          "left": {
+            "estimate": "86.6",
+            "lower_95_ci": "78.6",
+            "upper_95_ci": "94.5"
+          },
+          "right": {
+            "estimate": "86.1",
+            "lower_95_ci": "78.6",
+            "upper_95_ci": "94.5"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does crude recalculation of the celiac cohort incidence rate agree with Table 2?",
+        "inputs": {
+          "left": {
+            "rate_per_100000_person_years": "86.1"
+          },
+          "right": {
+            "rate_per_100000_person_years": "86.145284"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "cases": [
+        452,
+        197,
+        88
+      ],
+      "person_years": [
+        524695,
+        2602493,
+        584392
+      ],
+      "crude_rates": [
+        86.14528440332002,
+        7.569664932816342,
+        15.05838546728908
+      ],
+      "table_rates": [
+        86.1,
+        7.5,
+        14.9
+      ],
+      "locators": [
+        "Results, pp. 193–194",
+        "Table 2, p. 194",
+        "Figure 2, p. 195"
+      ]
+    }
+  },
+  {
+    "id": "oats-celiac-figure",
+    "title": "Janatuinen five-year oats flow and villous atrophy rows",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1773136/",
+      "https://oatcosmetics.com/wp-content/uploads/2024/02/No-Harm-from-Five-Year-Ingestion-of-Oats-in-Coeliac-Disease.pdf"
+    ],
+    "interpretation": "Figure 1 and Table 2 agree on the 35 assigned oats and 28 controls examined at five years, with 23 still eating oats. The listed group mean changes imply a −0.03 difference on the table’s oats-minus-control convention. The table reports +0.03 and −0.14 in the two analyses. Rounded group means leave both differences unexplained.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Does Figure 1 agree with Table 2 about the reported follow-up denominators?",
+        "inputs": {
+          "left": {
+            "assigned_oats": "35",
+            "still_eating_oats": "23",
+            "control": "28"
+          },
+          "right": {
+            "assigned_oats": "35",
+            "still_eating_oats": "23",
+            "control": "28"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Is the printed assigned-group mean difference compatible with the arm means?",
+        "inputs": {
+          "left": {
+            "difference": "0.03"
+          },
+          "right": {
+            "difference": "-0.03"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Is the printed per-protocol mean difference compatible with the arm means?",
+        "inputs": {
+          "left": {
+            "difference": "-0.14"
+          },
+          "right": {
+            "difference": "-0.03"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "original_n": [
+        45,
+        47
+      ],
+      "five_year_n": [
+        35,
+        28
+      ],
+      "still_eating_oats": 23,
+      "arm_mean_changes": [
+        -0.55,
+        -0.55,
+        -0.52
+      ],
+      "published_differences": [
+        0.03,
+        -0.14
+      ]
+    }
+  },
+  {
+    "id": "eat-celiac-figure",
+    "title": "EAT celiac analysis testing flow and gluten dose chart",
+    "sources": [
+      "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2770801",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522778/"
+    ],
+    "interpretation": "Figure 1 confirms the counts and denominators for the seven diagnoses versus zero. The 299 randomized children without celiac testing are outside that comparison. Figure 2 shows a smoothed intake curve and includes a separate trial’s postintervention recommendation as a dashed line.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Do the Figure 1 tested denominators and case counts agree with the Results?",
+        "inputs": {
+          "left": {
+            "standard_tested": "516",
+            "early_tested": "488",
+            "standard_cases": "7",
+            "early_cases": "0"
+          },
+          "right": {
+            "standard_tested": "516",
+            "early_tested": "488",
+            "standard_cases": "7",
+            "early_cases": "0"
+          }
+        }
+      },
+      {
+        "kind": "printed_numbers",
+        "question": "Does the observed testing-group risk difference round to the report’s 1.4 percentage points?",
+        "inputs": {
+          "left": {
+            "risk_difference_pp": "1.4"
+          },
+          "right": {
+            "risk_difference_pp": "1.356589"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Is Figure 2’s dashed PreventCD line measured intake?",
+        "inputs": {
+          "question": {
+            "quantity": "observed dose"
+          },
+          "evidence": {
+            "quantity": "postintervention recommended dose"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "randomized": [
+        651,
+        652
+      ],
+      "screened": [
+        516,
+        488
+      ],
+      "untested": 299
+    }
+  },
+  {
+    "id": "tak101-celiac-figure",
+    "title": "TAK-101 celiac histology chart contrasts",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9053078/"
+    ],
+    "interpretation": "Figure 3A reports changes within each group. Figure 3B supplies the randomized between-group histology contrast with p=.080. The primary IFN-γ outcome in Figure 2 is a different measure.",
+    "checks": [
+      {
+        "kind": "claim_scope",
+        "question": "Does the placebo within-group result in Figure 3A test the randomized contrast?",
+        "inputs": {
+          "question": {
+            "comparison": "between groups"
+          },
+          "evidence": {
+            "comparison": "placebo versus its baseline"
+          }
+        }
+      },
+      {
+        "kind": "contrast_support",
+        "question": "Does the direct Figure 3B histology test cross 0.05?",
+        "inputs": {
+          "target_comparison": "between-group histology change",
+          "reported_comparison": "between-group histology change",
+          "p_value": 0.08
+        }
+      }
+    ],
+    "measurements": {
+      "placebo_histology_change": -0.63,
+      "tak_histology_change": -0.18,
+      "locators": [
+        "Results",
+        "Figures 2 and 3"
+      ]
+    }
+  },
+  {
+    "id": "leffler-2013-celiac-figure",
+    "title": "Leffler 2013 gluten challenge histology timing",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3525791/"
+    ],
+    "interpretation": "The mean morphology values reported with Figure 1 reconcile to the rounded abstract. Table 2 counts people reaching a Marsh III threshold and has no day-28 histology values. The 17/19 combined responder measure can use later serology.",
+    "checks": [
+      {
+        "kind": "printed_numbers",
+        "question": "Do the Figure 1 results reproduce the abstract’s mean morphology values at its precision?",
+        "inputs": {
+          "left": {
+            "baseline_villus_crypt_ratio": "2.2",
+            "day_14_villus_crypt_ratio": "1.1",
+            "baseline_iel_count": "32.6",
+            "day_14_iel_count": "51.8"
+          },
+          "right": {
+            "baseline_villus_crypt_ratio": "2.21",
+            "day_14_villus_crypt_ratio": "1.12",
+            "baseline_iel_count": "32.59",
+            "day_14_iel_count": "51.81"
+          }
+        }
+      },
+      {
+        "kind": "claim_scope",
+        "question": "Can the Table 2 17/19 composite be attributed to day-14 histology alone?",
+        "inputs": {
+          "question": {
+            "definition": "day-14 Marsh III histology"
+          },
+          "evidence": {
+            "definition": "day-14 histology or day-14/day-28 serology"
+          }
+        }
+      }
+    ],
+    "measurements": {
+      "day_14_marsh_iii": [
+        13,
+        19
+      ],
+      "day_14_or_28_composite": [
+        17,
+        19
+      ]
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "question": "Has anyone already reported the printed discrepancies this audit found (ERSPC 2025 intervals, STAMPEDE 2018 Figure 4D, Bergman 2023 rate and caption, Janatuinen 2002 Table 2 sign), and do tools for this kind of check exist?",
+  "new_if_it_holds": "Four small print discrepancies in published papers that a correction could fix. None changes a paper's conclusion.",
+  "searches": [
+    {
+      "date": "2026-12-30",
+      "when": "during the analysis",
+      "source": "Notes in study-audit.md and study-audit-followup.md",
+      "queries": [
+        "earlier audit tools",
+        "one X search"
+      ],
+      "result": "The notes name COMPare (registration records against trial endpoints) and Trialstreamer (field extraction from trial reports). Checking printed numbers against each other is a known practice; this audit adds no new method."
+    },
+    {
+      "date": "2027-01-01",
+      "when": "before merging",
+      "source": "Web search and the papers' own pages",
+      "queries": [
+        "ERSPC 23-year follow-up 0.10 to 0.34 0.11 to 0.33 discrepancy",
+        "pubpeer European Study of Prostate Cancer Screening 23-Year Follow-up confidence interval",
+        "STAMPEDE 2018 figure 4 high burden failure-free survival 0.71 0.77 erratum"
+      ],
+      "result": "No earlier report found for ERSPC 2025 or STAMPEDE 2018. Bergman 2023 and Janatuinen 2002 were re-read at the source but not searched for earlier reports. ERSPC 2025: abstract and Results print 0.10 to 0.34, Table 2 prints 0.11 to 0.33 (re-read 1 January 2027); the 2026 correction concerns another sentence; a reply to letters appeared 21 January 2026 (NEJM 394:410) and its text was not read. STAMPEDE 2018: the archived publisher figure prints 0.71 and the text and Table 2 print 0.77; no correction listed on the PubMed Central copy. Janatuinen 2002: Table 2 prints 0.03 (-0.29; 0.23) as re-read 1 January 2027."
+    }
+  ],
+  "not_done": [
+    "No search was recorded before the analysis began.",
+    "No search for earlier reports of the Bergman 2023 or Janatuinen 2002 items.",
+    "PubPeer itself, arXiv, GitHub, Zenodo and signed-in X were not searched for these four items.",
+    "The NEJM letters about ERSPC 2025 were not read.",
+    "Nothing has been sent to any journal or author."
+  ]
+}
