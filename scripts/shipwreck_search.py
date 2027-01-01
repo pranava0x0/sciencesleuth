@@ -137,21 +137,20 @@ def rounded(results):
 
 
 def draw_figure(data_dir, manifest, results, destination):
-    """Render the documented controls and the highest-ranked Golden Gate return."""
+    """Render the documented controls. The unidentified Golden Gate return is not drawn."""
     from matplotlib import pyplot as plt
 
     golden_gate, rocky_point = manifest["regions"]
     checks = {source["file"]: source for source in manifest["verification_sources"]}
     fernstream = golden_gate["controls"][0]["longitude_latitude"]
     rocky_wreck = rocky_point["controls"][0]["longitude_latitude"]
-    lead = results["golden-gate"]["ranked_returns"][0]["longitude_latitude"]
     panels = (
         ("Fernstream · 2010", checks["shipwreck-gg-fernstream-1188.tif"], fernstream),
         ("Fernstream · 2013", checks["shipwreck-gg-fernstream-59.tif"], fernstream),
         ("Rocky Point · charted wreck", rocky_point, rocky_wreck),
-        ("Golden Gate · unidentified return", golden_gate, lead),
     )
     fig, axes = plt.subplots(2, 2, figsize=(8.3, 7.3), layout="constrained")
+    axes.flat[3].set_axis_off()
     for ax, (title, item, location) in zip(axes.flat, panels):
         depth, transform, metres = read_grid(data_dir / item["file"], item["sha256"])
         x0, y0, sx, sy = transform

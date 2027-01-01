@@ -35,6 +35,8 @@ class ShipwreckPage(unittest.TestCase):
             self.assertIn(phrase, PAGE)
         self.assertNotIn('recovered', PAGE.lower())
         self.assertIn('noindex', PAGE)
+        self.assertIn('We do not show the unidentified Golden Gate feature', PAGE)
+        self.assertNotIn('unidentified return', (ROOT / 'scripts/shipwreck_search.py').read_text())
 
     def test_golden_gate_window_is_withheld(self):
         region = MANIFEST['regions'][0]
