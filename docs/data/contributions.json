@@ -789,9 +789,9 @@
       "category": "science",
       "kind": "lead",
       "known": "NOAA documented Fernstream and a charted wreck off Rocky Point.",
-      "work": "We screened 29.7 square kilometres of bathymetry and checked the two wrecks against survey imagery.",
-      "limit": "A separate sonar pass is needed to identify one compact Golden Gate return.",
-      "title": "Can public sonar data recover shipwrecks?"
+      "work": "We screened 29.7 square kilometres of depth data. The filter missed one of the two known wrecks, located the other weakly and kept 317 patches.",
+      "limit": "The false-alarm rate is not measured. One Golden Gate feature is unidentified and not confirmed as a wreck.",
+      "title": "Can public sonar data find shipwrecks?"
     }
   ]
 }
