@@ -1,8 +1,9 @@
 # Evidence checks for Science Sleuthing
 
-The audit ran 60 checks across 10 project cases and 8 external cases. The first run recorded 29 passes, 28 flags and 3 unresolved checks. The current data gives 31 passes, 26 flags and 3 unresolved, because two flagged items on this site have since been corrected. Some flags are deliberate tests of wrong readings, so 26 flags are not 26 errors. The saved data does not label which is which. By our reading, the first run found three real discrepancies:
+The audit ran 60 checks across 10 project cases and 8 external cases. The first run recorded 29 passes, 28 flags and 3 unresolved checks. The current data gives 31 passes, 26 flags and 3 unresolved, because two flagged items on this site have since been corrected. Some flags are deliberate tests of wrong readings, so 26 flags are not 26 errors. The saved data does not label which is which. By our reading, the first run found four real discrepancies:
 
 - One was in this site’s own text: the cherry-blossom page counted 16 early peaks, but 14 came before March 31 and 2 came on that day. The page and its code now say 14.
+- One was in this site’s contract summary, which described 58 of 69 flagged contract-years and left out 11 that were not searched. The summary now states all 69.
 - Two are in the Oslo trial’s registry record: its current entry does not match the symptom trial, and it was first posted after the study started. The follow-up audit traces the mismatch to a later revision of the entry.
 
 The other 24 mark limits, reused participants or readings that the sources do not support. Counts, decisions and source locators are in the [full results](study-audit-results.json).
