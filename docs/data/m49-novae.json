@@ -461,7 +461,8 @@
    "date": "2026-12-31",
    "radius_arcsec": 3,
    "matches": 0,
-   "control": "A known M49 star cluster was returned by three of the six lists",
+   "control": "Each of the six lists returned an entry known to be in it when searched at that entry's position (repeated 2027-01-01)",
+   "results": "m49-novae-catalogues.json",
    "cover_both_positions": {
     "J/ApJ/591/850": "star clusters with measured speeds (Cote 2003)",
     "J/ApJS/250/17": "ultra-compact dwarf galaxies (Liu 2020)",
