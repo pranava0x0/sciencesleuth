@@ -449,7 +449,7 @@ def analyze():
         'sources': sources, 'crosscheck': crosscheck, 'join': join, 'manifest': man,
         'coverage': {'bloom_years': len(years), 'usable_years': len(usable), 'unusable_years': [y for y in years if y not in usable],
                      'years_with_filled_gaps': sum(1 for y in years if miss[y]['filled_days']), 'filled_days': sum(miss[y]['filled_days'] for y in years),
-                     'train_years': len(train), 'test_years': len(test), 'test_bloom_before_31_march': sum(actual[y] < 91 for y in test), 'train_range': f'{train[0]}–{train[-1]}', 'test_range': f'{test[0]}–{test[-1]}',
+                     'train_years': len(train), 'test_years': len(test), 'test_bloom_before_31_march': sum(actual[y] < 90 for y in test), 'train_range': f'{train[0]}–{train[-1]}', 'test_range': f'{test[0]}–{test[-1]}',
                      'earliest': {'year': min(years, key=lambda y: (actual[y], y)), 'date': dn_label(min(actual.values()))},
                      'latest': {'year': max(years, key=lambda y: (actual[y], -y)), 'date': dn_label(max(actual.values()))}},
         'models': {'a': {'name': 'Mean February-March temperature, straight line', 'slope_days_per_F': A['slope'], 'intercept': A['intercept'], 'r2_in_sample': A['r2'], 'se_slope': A['se']},
