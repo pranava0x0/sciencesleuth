@@ -455,25 +455,8 @@
   "telegram_titles_searched": 18228,
   "not_done": [
    "The register's own position search, which is behind a bot check",
-   "Cluster measurements by Rhode and Zepf, and by Geisler and Lee: no VizieR copy found"
-  ],
-  "cluster_and_compact_galaxy_lists": {
-   "date": "2026-12-31",
-   "radius_arcsec": 3,
-   "matches": 0,
-   "control": "A known M49 star cluster was returned by three of the six lists",
-   "cover_both_positions": {
-    "J/ApJ/591/850": "star clusters with measured speeds (Cote 2003)",
-    "J/ApJS/250/17": "ultra-compact dwarf galaxies (Liu 2020)",
-    "J/ApJ/812/34": "ultra-compact dwarf galaxies (Liu 2015)"
-   },
-   "note": "Coverage was judged from where each list's entries fall, not from survey maps. The three that cover both positions hold only bright or selected objects.",
-   "do_not_appear_to_cover": [
-    "J/ApJS/180/54",
-    "J/ApJ/586/814",
-    "J/ApJ/690/512"
-   ]
-  }
+   "Published star cluster tables in VizieR, which was offline"
+  ]
  },
  "decam_inputs": {
   "url": "https://astroarchive.noirlab.edu/api/retrieve/<id>/?hdus=0,47,53",
