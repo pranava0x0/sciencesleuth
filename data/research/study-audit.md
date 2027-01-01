@@ -1,6 +1,11 @@
 # Evidence checks for Science Sleuthing
 
-The audit ran 60 checks across 10 project cases and 8 external cases. It recorded 29 passes, 28 flags, and 3 unresolved checks. Some flagged questions are deliberate tests of claims that exceed the evidence, including known negative controls. A flag identifies a specific discrepancy or limit. Counts, decisions and source locators are in the [full results](study-audit-results.json).
+The audit ran 60 checks across 10 project cases and 8 external cases. It recorded 29 passes, 28 flags, and 3 unresolved checks. Some flags are deliberate tests of wrong readings, so 28 flags are not 28 errors. The saved data does not label which is which. By our reading, four are real discrepancies:
+
+- Two are in this site’s own text: the contract summary left out 11 of its 69 cases, and the cherry-blossom page counts 16 early peaks where 14 came before March 31.
+- Two are in the Oslo trial’s registry record: its current entry does not match the symptom trial, and it was first posted after the study started. The follow-up audit traces the mismatch to a later revision of the entry.
+
+The other 24 mark limits, reused participants or readings that the sources do not support. Counts, decisions and source locators are in the [full results](study-audit-results.json).
 
 The [follow-up audit](study-audit-followup.md) recovers the archived Oslo symptom endpoint, checks contemporaneous ethics documents and expands the prostate cancer and celiac coverage. It updates the interpretation of the current-registry mismatch described below.
 
