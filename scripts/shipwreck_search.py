@@ -114,6 +114,10 @@ def compare_control(control, relief, transform, metres, hits):
 def run(data_dir, manifest):
     results = {}
     for region in manifest["regions"]:
+        if region.get("window") == "withheld" and not (data_dir / region["file"]).exists():
+            # This region's input is not published; replay the others. Any other missing file is an error.
+            results[region["id"]] = {"skipped": "input file not present"}
+            continue
         depth, transform, metres = read_grid(data_dir / region["file"], region["sha256"])
         relief = local_relief(depth, *metres)
         count, hits = scan(depth, relief, transform, metres)
@@ -128,7 +132,8 @@ def rounded(results):
     """Copy the results with positions rounded to 0.1 degree, for output that may be shared."""
     return {region: {**found, "ranked_returns": [
         {**hit, "longitude_latitude": [round(value, 1) for value in hit["longitude_latitude"]]}
-        for hit in found["ranked_returns"]]} for region, found in results.items()}
+        for hit in found.get("ranked_returns", [])]} if "ranked_returns" in found else found
+            for region, found in results.items()}
 
 
 def draw_figure(data_dir, manifest, results, destination):
@@ -174,11 +179,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data/raw")
     parser.add_argument("--figure", type=Path, help="also render the comparison figure")
-    parser.add_argument("--exact-positions", action="store_true",
-                        help="print full positions of unidentified features; local use only")
     args = parser.parse_args()
     manifest = json.loads(MANIFEST.read_text())
     results = run(args.data_dir, manifest)
+    if args.figure and any("skipped" in found for found in results.values()):
+        parser.exit(2, "The figure needs every region's input, including the withheld one.\n")
     if args.figure:
         draw_figure(args.data_dir, manifest, results, args.figure)
-    print(json.dumps(results if args.exact_positions else rounded(results), indent=2, allow_nan=False))
+    print(json.dumps(rounded(results), indent=2, allow_nan=False))

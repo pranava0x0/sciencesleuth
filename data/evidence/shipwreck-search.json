@@ -3,14 +3,8 @@
     {
       "id": "golden-gate",
       "name": "Golden Gate",
-      "bounds_west_south_east_north": [
-        -122.514,
-        37.802,
-        -122.451,
-        37.832
-      ],
       "file": "shipwreck-golden-gate-2m.tif",
-      "source_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/bag_bathymetry/ImageServer/exportImage?bbox=-13638196.095047118%2C4551492.689714635%2C-13631182.967127142%2C4555720.156073552&bboxSR=3857&imageSR=3857&size=2750%2C1660&format=tiff&pixelType=F32&noData=-9999&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&f=image",
+      "source_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/bag_bathymetry/ImageServer",
       "sha256": "2490e3392c20f886952dcc4f8b2380866622e81c565285f1b0a4c6bd23b7cba9",
       "controls": [
         {
@@ -21,7 +15,9 @@
           ],
           "source_url": "https://www.ngdc.noaa.gov/nos/D00001-D02000/D00182.html"
         }
-      ]
+      ],
+      "window": "withheld",
+      "window_note": "The exact search window and export request are not published, because we found no report of the unidentified feature inside it. The file hash still pins the input we used."
     },
     {
       "id": "rocky-point",
