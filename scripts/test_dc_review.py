@@ -1,12 +1,12 @@
 """Independent checks of published evidence against downloaded source records."""
 import hashlib,json,unittest,re
-import sys,os
+import sys
 from pathlib import Path
 from decimal import Decimal
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from dc_dates import order_day
 RAW=ROOT/'data/raw/new';OUT=ROOT/'docs/data'
-ORDER_RAW=Path(os.environ.get('DC_ORDER_RAW',RAW))
+from dc_four_years import RAW as ORDER_RAW, verified_orders
 def read(p):return json.loads(p.read_text())
 def need(*paths):
  """Skip a check whose saved source files are not in this checkout."""
@@ -18,7 +18,7 @@ class DCReviewTests(unittest.TestCase):
  def setUpClass(cls):
   cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json');cls.d=read(OUT/'dc-four-years.json')
   # The raw downloads are not committed. Skip, rather than error, where they are absent.
-  if not (ORDER_RAW/'dc-all-2022.json').exists():raise unittest.SkipTest('data/raw/new is not in this checkout; raw-record checks skipped')
+  if not (ORDER_RAW/'dc-all-2022.json').exists():raise unittest.SkipTest('Verified order snapshot absent, raw-record checks skipped')
   cls.raw=[r for y in range(2022,2026) for r in read(ORDER_RAW/f'dc-all-{y}.json')];cls.pos={(r['PONUMBER'] or '').strip():r for r in cls.raw if (r['PONUMBER'] or '').strip()}
  def test_report_files_and_scope(self):
   need(*(RAW/r['raw_file'] for r in self.inv))
@@ -72,6 +72,11 @@ class DCReviewPublishedTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.inv=read(OUT/'dc-report-inventory.json')['reports'];cls.e=read(OUT/'dc-review-evidence.json')
+ def test_wrong_snapshot_cannot_replace_published_data(self):
+  from unittest.mock import patch
+  with patch.object(Path, 'is_file', return_value=True), patch.object(Path, 'read_bytes', return_value=b'[]'):
+   with self.assertRaisesRegex(ValueError, 'Wrong 2022'):
+    verified_orders(ORDER_RAW)
  def test_recheck_provenance_matches_published_snapshot_hashes(self):
   d=read(ROOT/'data/research/dc-snapshot-recheck.json')
   years=read(OUT/'dc-four-years.json')['years']

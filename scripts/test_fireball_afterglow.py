@@ -5,6 +5,30 @@ import re
 import unittest
 
 import fireball_afterglow as f
+import fireball_holdout as holdout
+
+
+class Holdout(unittest.TestCase):
+    def test_excludes_discovery_sample_and_repeated_events(self):
+        with self.assertRaises(ValueError):
+            holdout.selected((f.EVIDENCE / "looks.csv").read_bytes())
+        header = b"time_utc,latitude,longitude\n"
+        row = b"2027-01-02T00:00:00,0,0\n"
+        self.assertEqual(len(holdout.selected(header + row)), 1)
+        with self.assertRaises(ValueError):
+            holdout.selected(header + row + row)
+
+    def test_requires_paired_controls_and_counts_each_event_once(self):
+        events = [dict(time_utc=t) for t in ("first", "second")]
+        row = dict(time_utc="first", satellite="A", picture="full disk", seconds_after=5,
+                   test="after", event_score=20, event_chance=.005, before_score=19.9,
+                   before_chance=0, next_score=21, next_chance=.006)
+        result = holdout.summary(events, [row, dict(row, satellite="B"),
+                                          dict(row, time_utc="second", before_score=None)])
+        self.assertEqual(result["events_passing"], {"event": 1, "before": 0, "next": 0})
+        self.assertEqual(result["unscored_events"], 1)
+        with self.assertRaises(ValueError):
+            holdout.summary(events, [row, row])
 
 
 class Page(unittest.TestCase):

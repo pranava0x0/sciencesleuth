@@ -62,6 +62,8 @@ class Checks(unittest.TestCase):
         self.assertEqual(null_tail(4, [], 0.25)["status"], "unresolved")
 
     def test_direct_contrast_and_equivalence_have_different_criteria(self):
+        for labels in [(None, None), ("", " "), ("A vs B", None), (" ", "A vs B")]:
+            self.assertEqual(contrast_support(*labels, 0.001)["status"], "unresolved")
         self.assertEqual(contrast_support("A vs B", "A vs C", 0.001)["status"], "flag")
         self.assertEqual(contrast_support("A vs B", "A vs B", 0.05)["status"], "flag")
         self.assertEqual(contrast_support("A vs B", "A vs B", 0.049)["status"], "pass")

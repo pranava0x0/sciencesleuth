@@ -90,10 +90,6 @@ try {
     await evaluate("document.activeElement.blur();if(innerWidth<1000)document.querySelector('.site-menu').open=false");
     await evaluate("Promise.all([...document.images].filter(x=>!x.loading||x.getBoundingClientRect().top<innerHeight).map(x=>x.complete?Promise.resolve():new Promise(r=>{x.onload=r;x.onerror=r})))");
     console.log('BROWSER '+JSON.stringify({width,height,cards:count,filters:'passed',overflow:0}));
-    if(width===375||width===1280){
-      const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-      for(let i=0;i<shot.data.length;i+=16000)console.log('SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
-    }
   }
   assert.deepEqual(errors,[]);
   for (const width of [800,375,1280]) {
@@ -111,10 +107,6 @@ try {
         const widths=await evaluate("([...document.querySelectorAll('.investigation-card:not(:has(>img))')].map(x=>({row:x.clientWidth,text:x.querySelector('div').clientWidth})))");
         assert.ok(widths.length>0);assert.ok(widths.every(x=>x.text>x.row*.85),JSON.stringify(widths));
         await evaluate("document.querySelector('.investigation-card[href=\"dc-record-checks.html\"]').scrollIntoView()");
-        if(width!==800){
-          const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-          for(let i=0;i<shot.data.length;i+=16000)console.log('CARD_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
-        }
       }
       if(page==='federal.html'){
         assert.ok(await evaluate("([...document.querySelectorAll('.reading-section>h3')].some(h=>h.textContent==='What the purchasing terms say'))"));
@@ -129,8 +121,6 @@ try {
         await evaluate("(()=>{const input=document.querySelector('.table-search input');input.value='no-such-record-zzz';input.dispatchEvent(new Event('input'))})()");
         assert.ok(await evaluate("document.querySelector('.table-search output').textContent.startsWith('0 of ')"));
         await evaluate("(()=>{const input=document.querySelector('.table-search input');input.value='';input.dispatchEvent(new Event('input'));document.querySelector('#cases').scrollIntoView()})()");
-        const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-        for(let i=0;i<shot.data.length;i+=16000)if(width!==800)console.log('READING_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
       }
       const dimensions=await evaluate("({width:innerWidth,scroll:document.documentElement.scrollWidth})");
       assert.ok(dimensions.scroll<=width+1,JSON.stringify({page,...dimensions}));
@@ -141,9 +131,6 @@ try {
         assert.ok(await evaluate("document.querySelector('#itemized-prices').textContent.includes('$13,478,554.40')"));
         await evaluate("document.querySelector('#quantity-reconciliation').scrollIntoView()");
         await evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
-        const caseShot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-        for(let i=0;i<caseShot.data.length;i+=16000)if(width!==800)console.log('CASE_SHOT '+width+' '+i+' '+caseShot.data.slice(i,i+16000));
-
       }
       console.log('CASE_BROWSER '+JSON.stringify({page,width,tables:'present',navigation:'one menu',overflow:0}));
     }
@@ -164,9 +151,15 @@ try {
     await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
     assert.equal(await evaluate("document.querySelectorAll('.hardware-order').length"),5);
     assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
-    if(width!==800){
-      const shot=await call('Page.captureScreenshot',{format:'jpeg',quality:75});
-      for(let i=0;i<shot.data.length;i+=16000)console.log('HARDWARE_SHOT '+width+' '+i+' '+shot.data.slice(i,i+16000));
+  }
+  for(const width of [375,1280]) {
+    await call('Emulation.setDeviceMetricsOverride',{width,height:812,deviceScaleFactor:1,mobile:false});
+    for (const page of ['whale-52hz.html','fireball-afterglow.html']) {
+      await call('Page.navigate',{url:origin+'/'+page});
+      await evaluate("new Promise(resolve=>{const done=()=>document.readyState==='complete'?resolve():setTimeout(done,50);done()})");
+      assert.equal(await evaluate("document.querySelectorAll('nav[aria-label=\"Main menu\"]').length"),1);
+      assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
+      assert.ok(await evaluate("Promise.all([...document.querySelectorAll('main img')].map(x=>x.decode())).then(()=>[...document.querySelectorAll('main img')].every(x=>x.naturalWidth>0&&x.clientWidth<=innerWidth))"));
     }
   }
   // Also load the affected case page, whose optional measurements must render.
@@ -185,6 +178,6 @@ for (const folder of ['docs','scripts']) {
     if(!(folder==='docs'?name.endsWith('.html'):name.endsWith('.py')))continue;
     const path=folder+'/'+name, text=await readFile(path,'utf8');
     for(const match of text.matchAll(/checked out|deep dive|our addition is a strict test|this one does|comprehensive|game.chang/gi))
-      console.log('COPY '+JSON.stringify({path,phrase:match[0],context:text.slice(Math.max(0,match.index-90),match.index+130)}));
+      console.log('COPY '+JSON.stringify({path,phrase:match[0],offset:match.index}));
   }
 }

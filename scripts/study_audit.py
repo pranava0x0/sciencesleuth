@@ -151,7 +151,10 @@ def contrast_support(target_comparison, reported_comparison, p_value=None, alpha
     """Check a named superiority contrast. A non-rejection leaves equivalence open."""
     if not 0 < alpha < 1 or p_value is not None and not 0 <= p_value <= 1:
         raise ValueError("contrast probabilities must be between zero and one")
-    if target_comparison != reported_comparison:
+    if any(not isinstance(label, str) or not label.strip()
+           for label in (target_comparison, reported_comparison)):
+        status, summary = "unresolved", "Both comparisons need a label."
+    elif target_comparison.strip() != reported_comparison.strip():
         status, summary = "flag", "The cited test compares a different pair of groups."
     elif p_value is None:
         status, summary = "unresolved", "A p-value for the named contrast was unavailable."

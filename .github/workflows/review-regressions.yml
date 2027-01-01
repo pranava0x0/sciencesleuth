@@ -2,7 +2,7 @@ name: Review regressions
 on:
   pull_request:
   push:
-    branches-ignore: [main]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -19,8 +19,16 @@ jobs:
           git remote add origin "https://github.com/${REPOSITORY}.git"
           git fetch --depth=1 origin "$EVENT_SHA"
           git checkout --detach FETCH_HEAD
+      - name: Set up current Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - name: Check committed pages before generation
-        run: python3 scripts/site_privacy.py --check
+        run: |
+          python3 scripts/site_privacy.py --check
+          python3 scripts/site_index.py --check
+          python3 scripts/whale_52hz.py --check
+          python3 scripts/fireball_afterglow.py --check
       - name: Build school and supplier follow-up worksheets
         run: |
           python3 scripts/dc_methods_page.py
@@ -40,15 +48,7 @@ jobs:
               page.main()
           assert before == [hashlib.sha256(p.read_bytes()).hexdigest() for p in files], 'Follow-up build is not idempotent'
           PY
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          for filename in ['docs/dc-detectors.html','docs/index.html','docs/navigation.js']:
-              text=Path(filename).read_text()
-              for offset in range(0,len(text),10000):
-                  print('GENERATED_CHUNK '+json.dumps(dict(path=filename,offset=offset,text=text[offset:offset+10000])))
-          PY
-          git diff --exit-code -- docs/data/dc-school-reconciliation.json docs/dc-school-laptops.html docs/dc-record-checks.html docs/dc-detectors.html docs/index.html docs/navigation.js
+          git diff --quiet -- docs/data/dc-school-reconciliation.json docs/dc-school-laptops.html docs/dc-record-checks.html docs/dc-detectors.html docs/index.html docs/navigation.js
       - name: Run offline failure-path regressions
         run: python3 scripts/test_review_regressions.py -v
       - name: Run all standard-library test scripts
@@ -75,3 +75,52 @@ jobs:
       - name: Check responsive homepage in Chrome
         if: always()
         run: node scripts/check_home.mjs
+
+  pages:
+    permissions:
+      contents: read
+      pages: read
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Review the exact committed documents and images
+        env:
+          OMP_THREAD_LIMIT: '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr
+          python3 scripts/contact_privacy_audit.py
+      - uses: actions/configure-pages@v6
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./docs
+          destination: ./_site
+          verbose: false
+      - name: Check rendered pages without logging their contents
+        run: python3 scripts/check_rendered_pages.py _site
+      - uses: actions/upload-pages-artifact@v5
+
+  deploy:
+    needs: [regressions, pages]
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: science-pages
+      cancel-in-progress: false
+    steps:
+      - name: Require the latest main revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -2,11 +2,13 @@
 
 Usage: run in a folder for raw responses: python3 m49_novae_catalogues.py
 Asks a VizieR mirror for entries within 3 arcsec of each candidate. It also asks each list for one entry known to be
-in it (the control), so that an empty answer can be trusted. Every response is saved with its time in the name.
+in it (the control), so that an empty answer can be trusted. Validated replies are cached by full query, table, time and file digest.
 If a request fails, the newest saved response to the same question is used and the result says so.
 Writes docs/data/m49-novae-catalogues.json. Exits with an error if any answer is missing or any control is not found.
 """
 import glob
+import os
+import tempfile
 import hashlib
 import json
 import sys
@@ -81,32 +83,48 @@ def parse(text, catalogue, table):
     return rows
 
 
+def checked(raw, catalogue, table):
+    text = raw.decode("utf-8", "replace")
+    rows = parse(text, catalogue, table)
+    date = next((line.partition("request_date=")[2][:19] for line in text.splitlines()
+                 if line.startswith("#INFO") and "request_date=" in line), "")
+    try:
+        time.strptime(date, "%Y-%m-%dT%H:%M:%S")
+    except ValueError as exc:
+        raise BadAnswer("missing or invalid server timestamp") from exc
+    return rows, date
+
+
 def ask(catalogue, place, position):
     table = LISTS[catalogue][0]
     url = f"{SERVER}?-source={catalogue}&-c={position}&-c.rs={RADIUS}&-out.add=_r&-out.max=50"
-    stem = f"{catalogue.replace('/', '_')}_{place}"
+    key = hashlib.sha256((url + "#" + table).encode()).hexdigest()
+    stem = f"{catalogue.replace('/', '_')}_{place}_{key}"
     answer = {"url": url}
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "python-urllib"})
         with urllib.request.urlopen(req, timeout=45) as r:
             raw = r.read()
-        Path(f"{stem}_{time.strftime('%Y%m%dT%H%M%SZ', time.gmtime())}.tsv").write_bytes(raw)
-        rows = parse(raw.decode("utf-8", "replace"), catalogue, table)
+        rows, date = checked(raw, catalogue, table)
+        digest = hashlib.sha256(raw).hexdigest()
+        Path(f"{stem}_{time.time_ns()}_{digest}.tsv").write_bytes(raw)
         answer["source"] = "live query"
-    except (OSError, BadAnswer) as e:
-        answer["live_query_error"] = str(e)
+    except (OSError, BadAnswer):
+        answer["live_query_error"] = "Query unavailable or invalid"
         for path in sorted(glob.glob(f"{stem}_*.tsv"), reverse=True):
-            raw = Path(path).read_bytes()
             try:
-                rows = parse(raw.decode("utf-8", "replace"), catalogue, table)
-            except BadAnswer:
+                raw = Path(path).read_bytes()
+                digest = hashlib.sha256(raw).hexdigest()
+                if not Path(path).stem.endswith("_" + digest):
+                    continue
+                rows, date = checked(raw, catalogue, table)
+            except (OSError, BadAnswer):
                 continue
             answer["source"] = "saved response; the live query failed"
             break
         else:
             return {**answer, "success": False, "rows": None}
-    date = next(x.split("request_date=")[1][:19] for x in raw.decode("utf-8", "replace").splitlines() if "request_date=" in x)
-    return {**answer, "success": True, "server_time": date, "sha256": hashlib.sha256(raw).hexdigest(), "rows": rows}
+    return {**answer, "success": True, "server_time": date, "sha256": digest, "rows": rows}
 
 
 def main():
@@ -126,9 +144,16 @@ def main():
         print(c, {p: lists[c]["positions"][p]["row_count"] for p in POSITIONS}, "control", name, found)
     result = {"radius_arcsec": RADIUS, "positions": POSITIONS, "server": SERVER, "lists": lists,
               "earlier_failed_attempts": FAILED}
-    OUT.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     if problems:
         sys.exit("\n".join(problems))
+    payload = json.dumps(result, indent=1, ensure_ascii=False) + "\n"
+    temp = tempfile.NamedTemporaryFile("w", dir=OUT.parent, encoding="utf-8", delete=False)
+    try:
+        with temp:
+            temp.write(payload)
+        os.replace(temp.name, OUT)
+    finally:
+        Path(temp.name).unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

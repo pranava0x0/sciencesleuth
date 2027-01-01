@@ -73,10 +73,10 @@ def around(pictures, i):
     return [pictures[j][0] if 0 <= j < len(pictures) else None for j in (i - 1, i, i + 1)]
 
 
-def looks_after(row):
+def looks_after(row, satellites=None):
     """Every picture that looked at the place 3 to 150 seconds after a listed fireball."""
     moment, la, lo = dt.datetime.fromisoformat(row['time_utc']), float(row['latitude']), float(row['longitude'])
-    for satellite, longitude, first, last in search.SATELLITES:
+    for satellite, longitude, first, last in (search.SATELLITES if satellites is None else satellites):
         angle = search.zenith_angle(la, lo, longitude)
         if angle is None or angle > 75 or not dt.datetime.fromisoformat(first) <= moment <= dt.datetime.fromisoformat(last):
             continue
@@ -328,6 +328,12 @@ def main():
     pairs = list(csv.DictReader(open(EVIDENCE / 'mapper-pairs.csv', newline='')))
     with ThreadPoolExecutor(24) as pool:
         looks = [k for found in pool.map(lambda r: list(looks_after(r)), listed) for k in found] + list(pool.map(look_during, pairs))
+    measured = measure_all(looks)
+    save_original(measured)
+
+
+def measure_all(looks):
+    CACHE.mkdir(parents=True, exist_ok=True)
     todo = [k for k in looks if not frames(k).exists()]
     print(len(looks), 'pictures to check,', len(todo), 'to download', flush=True)
     for chosen, workers in ([k for k in todo if k['satellite'].startswith('goes')], 32), ([k for k in todo if k['satellite'].startswith('hima')], 4):
@@ -340,7 +346,10 @@ def main():
                 partial.write_bytes(pickle.dumps(bands))
                 partial.replace(frames(k))
     with ProcessPoolExecutor(4) as pool:
-        measured = list(pool.map(measure, looks))
+        return list(pool.map(measure, looks))
+
+
+def save_original(measured):
     with open(EVIDENCE / 'looks.csv', 'w', newline='') as f:
         writer = csv.DictWriter(f, ['test', 'time_utc', 'latitude', 'longitude', 'satellite', 'picture', 'seconds_after', 'event_score', 'event_chance',
                                     'before_score', 'before_chance', 'next_score', 'next_chance'], lineterminator='\n')

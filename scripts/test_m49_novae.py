@@ -64,6 +64,30 @@ class Catalogues(unittest.TestCase):
             with self.assertRaises(c.BadAnswer):
                 c.parse(reply, 'J/X/1/2', 'table2')
 
+    def test_cache_is_bound_to_query_and_contents(self):
+        from unittest.mock import patch
+        import fnmatch
+        catalogue = next(iter(c.LISTS))
+        raw = self.EMPTY.replace('J/X/1/2', catalogue).encode()
+        saved = {}
+        def write(path, data):
+            saved[str(path)] = data
+        with patch.object(c.urllib.request, 'urlopen') as request, \
+             patch.object(c.Path, 'write_bytes', write), \
+             patch.object(c.Path, 'read_bytes', lambda p: saved[str(p)]), \
+             patch.object(c.glob, 'glob', lambda pattern: fnmatch.filter(saved, pattern)):
+            request.return_value.__enter__.return_value.read.return_value = raw
+            self.assertTrue(c.ask(catalogue, 'candidate1', 'first')['success'])
+            request.side_effect = OSError('offline')
+            self.assertFalse(c.ask(catalogue, 'candidate1', 'second')['success'])
+            self.assertTrue(c.ask(catalogue, 'candidate1', 'first')['success'])
+            saved[next(iter(saved))] += b'x'
+            self.assertFalse(c.ask(catalogue, 'candidate1', 'first')['success'])
+
+    def test_missing_date_is_not_a_successful_search(self):
+        with self.assertRaises(c.BadAnswer):
+            c.checked(self.EMPTY.replace('request_date=', 'missing=').encode(), 'J/X/1/2', 'table2')
+
     def test_totals_match_page_record(self):
         lists = json.loads(c.OUT.read_text())['lists']
         page = json.loads(n.DATA.read_text())['searches']['cluster_and_compact_galaxy_lists']
