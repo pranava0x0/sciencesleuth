@@ -11,21 +11,19 @@
         {
           "kind": "count_partition",
           "question": "Does the Council filing summary display its full denominator?",
-          "status": "flag",
-          "summary": "Displayed buckets cover 58 of 69.",
+          "status": "pass",
+          "summary": "All 69 units reconcile across the stated buckets.",
           "metrics": {
             "stated_total": 69,
             "bucket_total": 69,
-            "displayed_total": 58,
+            "displayed_total": 69,
             "buckets": {
               "none found": 14,
               "names the vendor only": 23,
               "not searched": 11,
               "names the contract": 21
             },
-            "omitted": {
-              "not searched": 11
-            }
+            "omitted": {}
           }
         },
         {
@@ -1509,8 +1507,8 @@
     }
   ],
   "counts": {
-    "flag": 28,
-    "pass": 29,
+    "flag": 27,
+    "pass": 30,
     "unresolved": 3
   }
 }

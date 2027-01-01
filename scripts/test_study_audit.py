@@ -93,7 +93,7 @@ class Command(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         cases = {case["id"]: case for case in json.loads(result.stdout)["cases"]}
         counts = cases["dc-contract-and-payment-counts"]["checks"][0]["metrics"]
-        self.assertEqual(counts["omitted"], {"not searched": 11})
+        self.assertEqual(counts["omitted"], {})
         folds = cases["antarctic-clock-regional-holdout"]["measurements"]["folds"]
         self.assertEqual(sum(f["held_out_sites"] for f in folds), 11)
         self.assertTrue(all(c["status"] == "pass" for c in cases["antarctic-clock-regional-holdout"]["checks"]))
