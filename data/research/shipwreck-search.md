@@ -1,6 +1,6 @@
 # Searching public sonar for shipwrecks
 
-The first search screened 29.70 km² of NOAA bathymetry near the Golden Gate and off Rocky Point, New York. The automatic filter missed one of two known wrecks, the unnamed charted wreck off Rocky Point, and located the other, *Fernstream*, only weakly. Both were seen by checking their charted positions. The filter kept 317 patches, including natural topography and survey artifacts, and its false-alarm rate has not been measured. One isolated Golden Gate feature is unidentified and is not confirmed as a wreck.
+The first search screened 29.70 km² of NOAA bathymetry near the Golden Gate and off Rocky Point, New York. The automatic filter missed one of two known wrecks, the unnamed charted wreck off Rocky Point, and did not clearly find the other, *Fernstream*: its nearest patch was 63 m from the charted point, with no test of whether that patch is the wreck. Both were seen by checking their charted positions. The filter kept 317 patches, including natural topography and survey artifacts, and its false-alarm rate has not been measured. One isolated Golden Gate feature is unidentified and is not confirmed as a wreck.
 
 [Investigation page](../../docs/shipwreck-search.html) · [Source and hash manifest](../evidence/shipwreck-search.json) · [Search script](../../scripts/shipwreck_search.py)
 
@@ -12,7 +12,7 @@ Cleo Abram’s [*The Shipwreck No One Could Find*](https://www.youtube.com/watch
 
 ## Earlier work
 
-Automatic wreck detection in public bathymetry is established, so this pilot is a small test of a simple filter, not a new method. Character, Ortiz, Beach and Luzzadder-Beach (2021) trained a YOLOv3 detector on NOAA topo-bathymetric data and the NOAA wreck database for the US coasts and reported recall 0.946 and precision 0.897 on 40 test wrecks. Sheppard and others (2025) released ShipwreckFinder, a QGIS plugin that segments wrecks in multibeam grids, and compared it with the earlier Davis and others (2020) method. The filter here missed one of two controls, which is worse than either. The search record is in [shipwreck-search-prior-work.json](../../docs/data/shipwreck-search-prior-work.json). [Character et al. 2021](https://www.mdpi.com/2072-4292/13/9/1759) · [Sheppard et al. 2025](https://arxiv.org/abs/2509.21386)
+Automatic wreck detection in public bathymetry is established, so this pilot is a small test of a simple filter, not a new method. Character, Ortiz, Beach and Luzzadder-Beach (2021) trained a YOLOv3 detector on NOAA topo-bathymetric data and the NOAA wreck database for the US coasts and reported recall 0.946 and precision 0.897 on 40 test wrecks. Sheppard and others (2025) released ShipwreckFinder, a QGIS plugin that segments wrecks in multibeam grids, and compared it with the earlier Davis and others (2020) method. The filter here missed one of two controls. Neither published tool was run on these two wrecks. The search record is in [shipwreck-search-prior-work.json](../../docs/data/shipwreck-search-prior-work.json). [Character et al. 2021](https://www.mdpi.com/2072-4292/13/9/1759) · [Sheppard et al. 2025](https://arxiv.org/abs/2509.21386)
 
 ## Results and source checks
 
